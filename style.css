@@ -64,6 +64,9 @@ button { -webkit-tap-highlight-color: transparent; }
 }
 .logo span { color: var(--red); }
 .logo:hover { text-decoration: none; }
+/* Logo oficial do Portal LivreSom (10/12/2026) — NÃO ALTERAR (Ordem Permanente nº 2). */
+.logo-img { display: block; height: 92px; width: auto; }
+@media (max-width: 768px) { .logo-img { height: 68px; } }
 .tagline {
   margin-top: 6px;
   font-size: 14px;
