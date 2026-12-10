@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal LivreSom — Notícias do Sul de Santa Catarina | AMESC</title>
+<meta name="description" content="Portal LivreSom: as principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+</head>
+<body id="inicio">
+
+<!-- ============ TOPO / MASTHEAD (estilo CNN: preto, branco e vermelho) ============ -->
+<header class="masthead">
+  <div class="masthead-top">
+    <div class="masthead-date">
+      <span id="data-hoje">quinta-feira, 10 de dezembro de 2026</span>
+      <span class="masthead-place">Sombrio — SC</span>
+    </div>
+    <div class="masthead-weather-mini">
+      <span class="mini-temp">28°C</span>
+      <span class="mini-cond">Parcialmente nublado · Sombrio</span>
+    </div>
+  </div>
+
+  <div class="logo-row">
+    <a href="#inicio" class="logo">PORTAL <span>LIVRESOM</span></a>
+    <p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p>
+  </div>
+
+  <nav class="main-nav" aria-label="Seções">
+    <button class="nav-link active" data-filter="todas">Início</button>
+    <button class="nav-link" data-filter="amesc">AMESC</button>
+    <button class="nav-link" data-filter="policia">Polícia</button>
+    <button class="nav-link" data-filter="esporte">Esporte</button>
+    <button class="nav-link" data-filter="torres">Torres/RS</button>
+    <a class="nav-link" href="#escolas">Escolas</a>
+    <a class="nav-link" href="#tempo">Tempo</a>
+    <a class="nav-link" href="#videos">Vídeos</a>
+    <a class="nav-link" href="#tv-amesc">TV AMESC</a>
+  </nav>
+</header>
+
+<!-- ============ FILTRO POR CIDADE ============ -->
+<section class="city-filter" aria-label="Filtrar notícias por cidade">
+  <div class="city-filter-inner">
+    <span class="city-filter-label">Filtrar por cidade</span>
+    <div class="city-buttons" id="city-buttons">
+      <button type="button" class="city-btn active" data-city="todas"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Todas as cidades</span></button>
+      <button type="button" class="city-btn" data-city="sombrio"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Sombrio</span></button>
+      <button type="button" class="city-btn" data-city="gaivota"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Balneário Gaivota</span></button>
+      <button type="button" class="city-btn" data-city="ararangua"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Araranguá</span></button>
+      <button type="button" class="city-btn" data-city="criciuma"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Criciúma</span></button>
+      <button type="button" class="city-btn" data-city="turvo"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Turvo</span></button>
+      <button type="button" class="city-btn" data-city="meleiro"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Meleiro</span></button>
+      <button type="button" class="city-btn" data-city="jacinto-machado"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Jacinto Machado</span></button>
+      <button type="button" class="city-btn" data-city="praia-grande"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Praia Grande</span></button>
+      <button type="button" class="city-btn" data-city="sao-joao-do-sul"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>São João do Sul</span></button>
+      <button type="button" class="city-btn" data-city="ermo"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Ermo</span></button>
+      <button type="button" class="city-btn" data-city="santa-rosa-do-sul"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Santa Rosa do Sul</span></button>
+      <button type="button" class="city-btn" data-city="passo-de-torres"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Passo de Torres</span></button>
+      <button type="button" class="city-btn" data-city="morro-grande"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Morro Grande</span></button>
+      <button type="button" class="city-btn" data-city="timbe-do-sul"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Timbé do Sul</span></button>
+      <button type="button" class="city-btn" data-city="arroio-do-silva"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Balneário Arroio do Silva</span></button>
+      <button type="button" class="city-btn" data-city="torres"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Torres/RS</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CORREDOR DE LED ============ -->
+<div class="led-ticker" aria-label="Corredor de informações">
+  <span class="led-label">● AO VIVO</span>
+  <div class="led-viewport">
+    <div class="led-track" id="led-track"><span class="led-item">DÓLAR: R$ 5,76 — em alta (+1,34%, por volta das 15h54)</span><span class="led-sep">•</span><span class="led-item">GASOLINA: média de SC R$ 6,31/L (ANP, semana 29/11–05/12)</span><span class="led-sep">•</span><span class="led-item">BR-101: PRF inicia a Operação Rodovida nesta sexta (11/12) para o verão</span><span class="led-sep">•</span><span class="led-item">DEFESA CIVIL: alerta de temporal no Sul de SC; INMET: vendaval de 60 a 100 km/h até 23h59; sexta (11) com temporais isolados, risco moderado</span><span class="led-sep">•</span><span class="led-item">ATUALIZADO EM 10/12, 16:21</span><span class="led-sep">•</span></div>
+  </div>
+</div>
+
+<!-- ============ BARRA DE ÚLTIMAS NOTÍCIAS / BREAKING ============ -->
+<div class="breaking" role="alert">
+  <span class="breaking-label">Últimas notícias</span>
+  <span class="breaking-text" id="breaking-text">Defesa Civil alerta para temporal com raios, rajadas de vento e alagamentos no Sul de SC</span>
+</div>
+
+<main class="layout">
+
+  <!-- ============ COLUNA PRINCIPAL ============ -->
+  <div class="content">
+
+    <!-- MANCHETE PRINCIPAL -->
+    <article class="headline" data-city="regiao">
+      <div class="headline-visual" aria-label="Alerta da Defesa Civil">
+        <span class="headline-visual-badge">⚠ Alerta</span>
+        <span class="headline-visual-big">Temporal no Sul de SC</span>
+        <span class="headline-visual-sub">Raios · Rajadas de vento · Alagamentos</span>
+      </div>
+      <figure class="headline-img">
+        <img src="images/temporal-sul-sc.jpg" alt="Nuvens de tempestade sobre o sul de Santa Catarina" loading="lazy">
+        <figcaption>Imagem ilustrativa</figcaption>
+      </figure>
+      <div class="headline-body">
+        <span class="section-label">Defesa Civil · 10/12, 03:11</span>
+        <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+        <h1>Defesa Civil alerta para temporal com raios, rajadas de vento e alagamentos no Sul de Santa Catarina</h1>
+        <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+        <p class="headline-lead">A Proteção e Defesa Civil de Santa Catarina emitiu na madrugada desta quinta-feira (10) um alerta de curtíssimo prazo, com <strong>risco alto</strong>, para temporal no sul do estado. O aviso, válido a partir das 03:11, cita Araranguá, Turvo, Sombrio, Jacinto Machado, Meleiro e outros municípios da região. A recomendação é buscar abrigo longe de árvores e da rede elétrica, ficar longe de janelas, evitar a água e não atravessar áreas alagadas.</p>
+        <p class="headline-lead">Em caso de emergência, ligue <strong>199</strong> (Defesa Civil) ou <strong>193</strong> (Bombeiros). O alerta foi assinado pela meteorologista Francine Sacco.</p>
+        <p class="headline-lead"><strong>Atualização 11:30:</strong> a Defesa Civil emitiu nova observação meteorológica: temporais isolados com chuva pontualmente intensa ao longo de <strong>sexta-feira (11)</strong>, com risco <strong>moderado</strong> para alagamentos, enxurradas pontuais, destelhamentos, danos na rede elétrica e queda de galhos e árvores.</p>
+        <p class="source">Fonte: <a href="https://www.facebook.com/defesacivilsc/posts/pfbid0Vd1G7DqgqVsFgY957mtqS9AKr3m9vqngNVCH5rhoBzZqMLp9gNqRe5KA6hwG7bDfl" target="_blank" rel="noopener">Defesa Civil de Santa Catarina (Facebook oficial)</a> · <a href="https://www.defesacivil.sc.gov.br/2026/12/10/observacao-meteorologica-sdc-sc-10-12-1130-temporais-isolados-com-chuva-pontualmente-intensa-ao-longo-da-sexta-feira-11/" target="_blank" rel="noopener">Observação Meteorológica SDC/SC 10/12 11:30</a></p>
+      </div>
+    </article>
+
+    <!-- GRADE DE NOTÍCIAS -->
+    <section id="noticias" class="news-section">
+      <h2 class="section-title"><span>Mais notícias</span></h2>
+      <p class="filter-note" id="filter-note">Mostrando todas as notícias do dia.</p>
+
+      <div class="news-grid" id="news-grid">
+
+        <article class="news-card" data-cat="amesc" data-city="ararangua">
+          <figure class="news-thumb"><img src="images/jovem-jazida-ararangua.jpg" alt="Bombeiros em busca em jazida alagada em Araranguá" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Polícia · Araranguá · 07/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://sctd.com.br/seguranca/jovem-de-18-anos-desaparece-em-jazida-e-e-encontrado-morto-em-sc/" target="_blank" rel="noopener">Jovem de 18 anos morre afogado em jazida desativada em Araranguá</a></h3>
+            <p>Rodrigo Martins, de 18 anos, desapareceu na tarde de domingo (6) após se afogar em uma jazida de areia desativada no bairro Sanga da Toca, em Araranguá. O Corpo de Bombeiros foi acionado por volta das 17h30 e fez mergulhos e varreduras, com apoio de bombeiros de Sombrio, mas interrompeu os trabalhos à noite por falta de visibilidade. Na manhã de segunda-feira (7), os mergulhadores retomaram as buscas e encontraram o corpo do jovem. A Polícia Militar isolou a área e a Polícia Civil e o IGP apuram o caso.</p>
+            <p class="source">Fonte: <a href="https://sctd.com.br/seguranca/jovem-de-18-anos-desaparece-em-jazida-e-e-encontrado-morto-em-sc/" target="_blank" rel="noopener">SCTODODIA</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="gaivota">
+          <figure class="news-thumb"><img src="images/festa-do-peixe-gaivota.jpg" alt="Festa do Peixe em Balneário Gaivota" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">AMESC · Balneário Gaivota · 09/12, 19:52</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://www.gaivotaonline.com.br/2026/12/09/prefeitura-de-balneario-gaivota-esclarece-participacao-na-festa-do-peixe-apos-denuncias-e-diz-que-colaborara-com-investigacoes/" target="_blank" rel="noopener">Prefeitura de Gaivota esclarece patrocínio à Festa do Peixe e promete colaborar com investigações</a></h3>
+            <p>A Prefeitura de Balneário Gaivota divulgou nota oficial nesta quarta-feira (9) após denúncias sobre a tradicional Festa do Peixe. Segundo o município, a festa é organizada por uma associação privada e a Prefeitura atuou apenas como patrocinadora, com R$ 108 mil — R$ 60 mil de recursos próprios e R$ 48 mil para a sonorização, contratada por licitação. A administração afirma que vai colocar toda a documentação à disposição do Ministério Público. Não há decisão judicial nem conclusão oficial sobre as denúncias, que seguem em apuração.</p>
+            <p class="source">Fonte: <a href="https://www.gaivotaonline.com.br/2026/12/09/prefeitura-de-balneario-gaivota-esclarece-participacao-na-festa-do-peixe-apos-denuncias-e-diz-que-colaborara-com-investigacoes/" target="_blank" rel="noopener">Gaivota Online</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="gaivota">
+          <figure class="news-thumb"><img src="images/reveillon-gaivota-orla.jpg" alt="Festa de Réveillon na beira-mar de Balneário Gaivota" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Litoral · Balneário Gaivota · 10/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon de Balneário Gaivota terá três dias de festa, com Novos Garotos, Elton &amp; Everton e fogos à meia-noite</a></h3>
+            <p>Balneário Gaivota confirmou a festa da virada na orla: na noite de 31 de dezembro, os Novos Garotos sobem ao palco às 22h, a queima de fogos acontece à meia-noite — com show pirotécnico de no mínimo 7 minutos — e Elton &amp; Everton se apresentam a partir das 00h10, com duas horas de show. A festa celebra os 31 anos do município e continua na pré-virada: em 29/12, às 19h30, cerimonial da emancipação com bolo de 31 metros e Banda GDO; em 30/12, a escolha da Garota Verão Rádio 93 FM e show da Banda Plano B.</p>
+            <p class="source">Fonte: <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon no Brasil 2027</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="torres" data-city="torres">
+          <figure class="news-thumb"><img src="images/camara-torres-plenario.jpg" alt="Plenário de câmara de vereadores durante sessão" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Política · Torres/RS · Extra · 10/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://www.folhadolitoralnorte.com.br/noticia/c3e2153e-351b-48f1-a3e3-ba77faeb336b" target="_blank" rel="noopener">Rafael Silveira é eleito presidente da Câmara de Vereadores de Torres para 2027</a></h3>
+            <p>Na tarde de segunda-feira (7), os vereadores de Torres elegeram a nova Mesa Diretora que conduzirá os trabalhos da Casa em 2027. O vereador Rafael Silveira (PSDB) foi eleito presidente — é a terceira vez que ele assume a função, após já ter presidido a Câmara em 2022 e 2024. A Mesa fica completa com Dilson Boaventura (MDB) como vice-presidente, Zé Milanez (PL) como 1º secretário e Gibraltar Cipriano Vidal (PP) como 2º secretário.</p>
+            <p class="source">Fonte: <a href="https://www.folhadolitoralnorte.com.br/noticia/c3e2153e-351b-48f1-a3e3-ba77faeb336b" target="_blank" rel="noopener">Folha do Litoral Norte</a> (com informações de Da Praia News)</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="torres" data-city="torres">
+          <figure class="news-thumb"><img src="images/maconha-apreendida-torres.jpg" alt="Droga apreendida sobre a mesa da polícia" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Polícia · Torres/RS · Extra · 09/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://www.folhadolitoralnorte.com.br/noticia/54a09bc7-f67e-42d0-9a79-fd9c43952ceb" target="_blank" rel="noopener">PRF apreende 80 kg de maconha na BR-101 em Torres</a></h3>
+            <p>Dois jovens, de 18 e 20 anos, foram detidos na manhã desta quarta-feira (9) na BR-101, em Torres, transportando cerca de 80 kg de maconha em um Chevrolet Celta. A abordagem foi feita pela Polícia Rodoviária Federal em uma operação de combate ao tráfico de drogas na região. Os dois foram encaminhados à autoridade competente.</p>
+            <p class="source">Fonte: <a href="https://www.folhadolitoralnorte.com.br/noticia/54a09bc7-f67e-42d0-9a79-fd9c43952ceb" target="_blank" rel="noopener">Folha do Litoral Norte</a> (com informações de Litoralmania)</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="torres" data-city="torres">
+          <figure class="news-thumb"><img src="images/pista-skate-torres.jpg" alt="Pista de skate em Torres" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Torres/RS · Extra · 09/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://torres.rs.gov.br/2026/12/09/esporte-e-mais-estrutura-torres-avanca-no-projeto-da-nova-pista-de-skate-e-define-revitalizacao-do-espaco-atual-para-o-verao/" target="_blank" rel="noopener">Torres avança no projeto da nova pista de skate e revitaliza a atual para o verão</a></h3>
+            <p>Em reunião na terça-feira (8), a Prefeitura de Torres alinhou as adequações do projeto da nova pista de skate da cidade e confirmou melhorias imediatas na pista atual, que vai receber o Campeonato de Skate em janeiro de 2027 e acolher moradores, veranistas e turistas durante toda a temporada de verão.</p>
+            <p class="source">Fonte: <a href="https://torres.rs.gov.br/2026/12/09/esporte-e-mais-estrutura-torres-avanca-no-projeto-da-nova-pista-de-skate-e-define-revitalizacao-do-espaco-atual-para-o-verao/" target="_blank" rel="noopener">Prefeitura de Torres/RS</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="torres" data-city="torres">
+          <figure class="news-thumb"><img src="images/natal-torres-bairros.jpg" alt="Papai Noel com famílias em praça de bairro durante o Natal" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Torres/RS · Extra · 08/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://torres.rs.gov.br/2026/12/08/aproximacao-com-a-comunidade-natal-de-torres-leva-papai-noel-cultura-e-shows-locais-aos-bairros/" target="_blank" rel="noopener">Natal de Torres leva Papai Noel, cultura e shows locais aos bairros</a></h3>
+            <p>A Prefeitura de Torres ampliou a programação do Natal de Torres e leva o “Papai Noel nos Bairros” a sete pontos do município a partir desta sexta-feira (11), sempre às 19h, com Papai Noel, atividades culturais e show de artista local. O roteiro passa por Praia Paraíso (11/12), Praia Itapeva (12/12), Vila São João (13/12), Pirataba (18/12), São Braz (19/12), São Jorge (20/12) e José Bonifácio (22/12). O Papai Noel também recebe o público na Praça XV de Novembro, no Centro, às 19h, nos dias 11, 12, 13, 18, 19, 20, 21, 22 e 23 de dezembro.</p>
+            <p class="source">Fonte: <a href="https://torres.rs.gov.br/2026/12/08/aproximacao-com-a-comunidade-natal-de-torres-leva-papai-noel-cultura-e-shows-locais-aos-bairros/" target="_blank" rel="noopener">Prefeitura de Torres/RS</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="torres" data-city="torres">
+          <figure class="news-thumb"><img src="images/fiscalizacao-alimentos-torres.jpg" alt="Fiscalização sanitária inspecionando alimentos em feira do produtor" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Torres/RS · Extra · 08/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://torres.rs.gov.br/2026/12/08/procedencia-e-seguranca-alimentar-fiscalizacao-apreende-cerca-de-320-kg-de-alimentos-irregulares/" target="_blank" rel="noopener">Fiscalização apreende cerca de 320 kg de alimentos irregulares na Feira do Produtor em Torres</a></h3>
+            <p>A Vigilância Sanitária de Torres apreendeu aproximadamente 320 kg de alimentos irregulares durante fiscalização na Feira do Produtor, no dia 17 de outubro. Foram recolhidos principalmente produtos de origem animal sem comprovação de procedência e sem rotulagem regulamentar — queijos coloniais, galinhas, mel, ovos, torresmo e salames — e seis comerciantes foram autuados. Todo o material foi descartado na Usina de Reciclagem Serra Litoral.</p>
+            <p class="source">Fonte: <a href="https://torres.rs.gov.br/2026/12/08/procedencia-e-seguranca-alimentar-fiscalizacao-apreende-cerca-de-320-kg-de-alimentos-irregulares/" target="_blank" rel="noopener">Prefeitura de Torres/RS</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="criciuma">
+          <figure class="news-thumb"><img src="images/selo-empresa-solidaria.jpg" alt="Sessão da Câmara de Criciúma" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">AMESC · Criciúma · 10/12, 10:00</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://portallitoralsul.com.br/noticia/59930/projeto-que-incentiva-empresas-a-contratar-pessoas-em-situacao-de-rua-e-aprovado-na" target="_blank" rel="noopener">Câmara de Criciúma aprova Selo “Empresa Solidária” para empresas que contratam pessoas em situação de rua</a></h3>
+            <p>Empresas de Criciúma que oferecerem oportunidades de trabalho e capacitação profissional a pessoas em situação de rua poderão receber o Selo “Empresa Solidária”. A iniciativa está no Projeto de Lei nº 127/2026, do vereador Juceli Sebastião Alano (PSD), aprovado na sessão ordinária de terça-feira (8).</p>
+            <p class="source">Fonte: <a href="https://portallitoralsul.com.br/noticia/59930/projeto-que-incentiva-empresas-a-contratar-pessoas-em-situacao-de-rua-e-aprovado-na" target="_blank" rel="noopener">Portal Litoral Sul</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="criciuma">
+          <figure class="news-thumb"><img src="images/praca-santa-luzia-criciuma.jpg" alt="Praça da Santa Luzia revitalizada em Criciúma" loading="lazy"></figure>
+            <p class="img-caption">Foto: Gregori Flauzino / Prefeitura de Criciúma</p>
+          <div class="news-card-body">
+            <span class="section-label">AMESC · Criciúma · 10/12, 16:00</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://portallitoralsul.com.br/noticia/59936/criciuma-entrega-revitalizacao-da-praca-santa-luzia-sera-entregue-nesta-sextafeira" target="_blank" rel="noopener">Revitalização da Praça da Santa Luzia será entregue nesta sexta-feira em Criciúma</a></h3>
+            <p>A Prefeitura de Criciúma entrega nesta sexta-feira (11), às 20h, a revitalização da Praça da Santa Luzia — também chamada de Praça da Resistência Democrática —, com investimento superior a R$ 1,7 milhão. O espaço de 6.358 m² ganhou calçadão central, passeios acessíveis, bancos, luminárias, paisagismo, playground, mesas de xadrez e vagas de estacionamento, em um trecho de cerca de 450 metros entre a Avenida Monte Negro e a Rua Ana Mafioletti Lima. A entrega acontece após o desfile natalino no bairro, protagonizado por estudantes das escolas municipais.</p>
+            <p class="source">Fonte: <a href="https://portallitoralsul.com.br/noticia/59936/criciuma-entrega-revitalizacao-da-praca-santa-luzia-sera-entregue-nesta-sextafeira" target="_blank" rel="noopener">Portal Litoral Sul</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="passo-de-torres">
+          <figure class="news-thumb"><img src="images/arvore-croche-passo-torres.jpg" alt="Árvore de Natal de crochê" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">AMESC · Passo de Torres · 08/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://xmnews.com.br/artesas-de-passo-de-torres-inauguram-arvore-de-croche-no-natal-iluminado-2026/" target="_blank" rel="noopener">Artesãs de Passo de Torres inauguram árvore de crochê no Natal Iluminado</a></h3>
+            <p>O Natal Iluminado de Passo de Torres ganhou um atrativo especial: uma árvore de Natal de crochê confeccionada pelas artesãs do Grupo de Amigas Artesãs, dentro do projeto Mãos que Aquecem. A peça foi apresentada à comunidade durante as festividades natalinas do município.</p>
+            <p class="source">Fonte: <a href="https://xmnews.com.br/artesas-de-passo-de-torres-inauguram-arvore-de-croche-no-natal-iluminado-2026/" target="_blank" rel="noopener">XM News</a> (Fonte: Pref. de Passo de Torres)</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="regiao">
+          <figure class="news-thumb"><img src="images/mapeamento-riscos-sul.jpg" alt="Vista aérea do sul catarinense" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">AMESC · Sombrio e região · 10/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://destaquesc.com.br/news/sul-catarinense-recebe-mapeamento-de-riscos-de-deslizamentos-5311" target="_blank" rel="noopener">Sul catarinense recebe mapeamento de riscos de deslizamentos e inundações</a></h3>
+            <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+            <p>Dez municípios da região estão entre as 50 cidades contempladas na primeira etapa das Cartas de Suscetibilidade a Movimentos de Massa e Inundações, da Defesa Civil estadual com o Serviço Geológico do Brasil. Na lista: Balneário Arroio do Silva, Balneário Gaivota, Ermo, Morro Grande, Passo de Torres, Praia Grande, Santa Rosa do Sul, São João do Sul, Sombrio e Balneário Rincão. A meta é cobrir os 295 municípios catarinenses até 2028.</p>
+            <p class="source">Fonte: <a href="https://destaquesc.com.br/news/sul-catarinense-recebe-mapeamento-de-riscos-de-deslizamentos-5311" target="_blank" rel="noopener">Destaque SC</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="ararangua">
+          <figure class="news-thumb"><img src="images/unidade-saude-bom-pastor.jpg" alt="Unidade de saúde em Araranguá" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Araranguá · 08/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://cantodagaivota.com.br/saude/ararangua-inaugura-unidade-de-saude-bom-pastor-no-dia-15" target="_blank" rel="noopener">Bom Pastor reabre dia 15 após obra de R$ 11,6 milhões</a></h3>
+            <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+            <p>A Unidade Central de Saúde Bom Pastor, na Rua Coronel Apolinário Pereira, 254, no Centro de Araranguá, será inaugurada na terça-feira, 15 de dezembro, às 19h. A reforma e ampliação custou R$ 11.617.265,88. O complexo terá 94 salas, mais de 35 tipos de serviço, prédio exclusivo para as farmácias municipais, tomógrafo e mais de 100 profissionais.</p>
+            <p class="source">Fonte: <a href="https://cantodagaivota.com.br/saude/ararangua-inaugura-unidade-de-saude-bom-pastor-no-dia-15" target="_blank" rel="noopener">Canto da Gaivota</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="ararangua">
+          <figure class="news-thumb"><img src="images/papai-noel-shopping-ararangua.jpg" alt="Papai Noel em shopping center" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Araranguá · 10/12, 10:33</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://olhardosul.com.br/papai-noel-e-afastado-apos-ser-flagrado-assistindo-a-videos-pornograficos-em-shopping-de-ararangua/" target="_blank" rel="noopener">Papai Noel é afastado após ser flagrado assistindo a vídeos pornográficos em shopping de Araranguá</a></h3>
+            <p>Um Papai Noel foi afastado de suas funções após ser flagrado assistindo a conteúdos pornográficos durante o horário de trabalho em um shopping de Araranguá, nesta quarta-feira (9). A situação foi confirmada pela administração do Infinity Business &amp; Shopping, que considerou o comportamento inadequado e adotou medidas imediatas. O nome do homem não foi divulgado. Segundo o shopping, o profissional também presta serviços em outros centros comerciais da região e em festas familiares.</p>
+            <p class="source">Fonte: <a href="https://olhardosul.com.br/papai-noel-e-afastado-apos-ser-flagrado-assistindo-a-videos-pornograficos-em-shopping-de-ararangua/" target="_blank" rel="noopener">Olhar do Sul</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="gaivota">
+          <figure class="news-thumb"><img src="images/festa-31-anos-gaivota.jpg" alt="Festa de fim de ano na praia da Gaivota" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Balneário Gaivota · 08/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="http://www.gaivotaonline.com.br/2026/12/08/balneario-gaivota-prepara-tres-dias-de-festa-para-celebrar-os-31-anos-do-municipio-e-a-chegada-de-2027/" target="_blank" rel="noopener">Gaivota prepara três dias de festa para os 31 anos e a chegada de 2027</a></h3>
+            <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+            <p>Entre 29 e 31 de dezembro, a orla recebe programação gratuita: no dia 29, Cerimonial da Emancipação às 19h30, corte do bolo de 31 metros e show da Banda GDO; no dia 30, Escolha da Garota Verão Rádio 93 FM e Banda Plano B; no dia 31, Novos Garotos às 22h, queima de fogos à meia-noite e Elton &amp; Everton às 00h10.</p>
+            <p class="source">Fonte: <a href="http://www.gaivotaonline.com.br/2026/12/08/balneario-gaivota-prepara-tres-dias-de-festa-para-celebrar-os-31-anos-do-municipio-e-a-chegada-de-2027/" target="_blank" rel="noopener">Gaivota Online</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="ararangua">
+          <figure class="news-thumb"><img src="images/reveillon-ararangua-morro-conventos.jpg" alt="Show de Réveillon na praia do Morro dos Conventos" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Araranguá · 10/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon de Araranguá terá show da Dazaranha no Morro dos Conventos</a></h3>
+            <p>O show da virada em Araranguá será da banda Dazaranha, a partir das 23h da quinta-feira (31/12), na beira-mar do Morro dos Conventos, com cerca de 1h40 de duração. O contrato de R$ 70 mil foi publicado no PNCP em 3 de dezembro. A queima de fogos ainda não está confirmada: está prevista em licitação, com propostas até 18 de dezembro.</p>
+            <p class="source">Fonte: <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon no Brasil 2027</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="arroio-do-silva">
+          <figure class="news-thumb"><img src="images/reveillon-arroio-silva-praca.jpg" alt="Festa de Réveillon na Praça Central de Balneário Arroio do Silva" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Balneário Arroio do Silva · 10/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Arroio do Silva terá Jonas &amp; Thiago, fogos e Banda Matusa na virada</a></h3>
+            <p>A festa da virada em Balneário Arroio do Silva será na Praça Central: Jonas &amp; Thiago se apresentam às 21h30, a queima de fogos acontece às 23h59 e a Banda Matusa sobe ao palco às 00h20. A programação de fim de ano ainda inclui shows nos dias 29 e 30 de dezembro e em 1º de janeiro.</p>
+            <p class="source">Fonte: <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon no Brasil 2027</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="amesc" data-city="passo-de-torres">
+          <figure class="news-thumb"><img src="images/reveillon-passo-torres-praia.jpg" alt="Show de Réveillon na beira-mar de Passo de Torres" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Passo de Torres · 10/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Passo de Torres terá Banda Indústria Nacional na virada, na beira-mar</a></h3>
+            <p>O Réveillon de Passo de Torres terá show da Banda Indústria Nacional às 23h da quinta-feira (31/12), no campo à beira-mar Bellatorres. A festa é organizada pela Prefeitura, por meio da Secretaria de Turismo, em espaço público à beira-mar.</p>
+            <p class="source">Fonte: <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon no Brasil 2027</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="policia" data-city="ararangua">
+          <figure class="news-thumb"><img src="images/presidio-ararangua.jpg" alt="Presídio Regional de Araranguá" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Polícia · Araranguá · 09/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://jornalrealtime.com.br/noticia/policial-penal-e-afastado-apos-denuncia-de-assedio-sexual-contra-cozinheira-em-presidio-de-ararangua" target="_blank" rel="noopener">Policial penal é afastado após denúncia de assédio sexual contra cozinheira em presídio de Araranguá</a></h3>
+            <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+            <p>Um policial penal do Presídio Regional de Araranguá foi afastado preventivamente por 60 dias após ser denunciado por assédio sexual contra uma cozinheira da unidade. O fato teria ocorrido na sexta-feira (4), dentro do presídio. A Secretaria de Estado da Justiça e Reintegração Social abriu procedimento administrativo para apurar o caso.</p>
+            <p class="source">Fonte: <a href="https://jornalrealtime.com.br/noticia/policial-penal-e-afastado-apos-denuncia-de-assedio-sexual-contra-cozinheira-em-presidio-de-ararangua" target="_blank" rel="noopener">Jornal Real Time</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="esporte" data-city="criciuma">
+          <div class="news-thumb thumb-cr"><img src="https://sctd.com.br/wp-content/uploads/2026/12/Ex-Chapecoense-pode-ser-a-primeira-novidade-do-Criciuma-para-2027.jpeg" alt="Lateral-direito Everton, ex-Chapecoense" loading="lazy"></div>
+            <p class="img-caption">Foto: Julliana Paulino/ACF</p>
+          <div class="news-card-body">
+            <span class="section-label">Esporte · Criciúma · 10/12, 09:55</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://sctd.com.br/esporte/ex-chapecoense-pode-ser-a-primeira-novidade-do-criciuma-para-2027/" target="_blank" rel="noopener">Ex-Chapecoense pode ser a primeira novidade do Criciúma para 2027</a></h3>
+            <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+            <p>O Criciúma encaminhou a contratação do lateral-direito Everton, de 31 anos, que rescindiu com a Chapecoense e deve reforçar o Tigre no Campeonato Catarinense de 2027. O jogador é esperado na próxima semana para exames médicos. Nesta noite, às 19h, o Conselho Deliberativo vota o orçamento do futebol, estimado em R$ 2,9 milhões.</p>
+            <p class="source">Fonte: <a href="https://sctd.com.br/esporte/ex-chapecoense-pode-ser-a-primeira-novidade-do-criciuma-para-2027/" target="_blank" rel="noopener">SCTODODIA</a> · Foto: Julliana Paulino/ACF</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="policia" data-city="sombrio">
+          <figure class="news-thumb"><img src="images/patrulha-sombrio-noite.jpg" alt="Viatura policial em rua de Sombrio à noite" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Polícia · Sombrio · 09/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://www.instagram.com/p/DgvERMshC6g/" target="_blank" rel="noopener">Homem e adolescente são conduzidos por tráfico de drogas no bairro Januária, em Sombrio</a></h3>
+            <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+            <p>Uma ocorrência de tráfico de drogas e ato infracional análogo foi registrada na noite de terça-feira (8), no bairro Januária, em Sombrio. A Polícia Militar apreendeu drogas e conduziu um homem e um adolescente.</p>
+            <p class="source">Fonte: <a href="https://www.instagram.com/p/DgvERMshC6g/" target="_blank" rel="noopener">Portal C1</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ESCOLAS -->
+    <section id="escolas" class="news-section">
+      <h2 class="section-title"><span>Escolas</span></h2>
+
+      <div class="news-grid">
+
+        <article class="news-card" data-cat="escolas" data-city="passo-de-torres">
+          <figure class="news-thumb"><img src="images/proerd-formatura.jpg" alt="Formatura do Proerd" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Escolas · Passo de Torres · 01/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://cantodagaivota.com.br/educacao/proerd-forma-250-alunos-das-escolas-municipais-de-passo-de-torres" target="_blank" rel="noopener">Proerd forma 251 alunos em Passo de Torres; região soma 529 formandos</a></h3>
+            <p>A Polícia Militar formou na noite de 1º de dezembro 251 alunos do 5º ano das escolas municipais Vila Nova e Manoel Rodrigues da Silva, em cerimônia no ginásio da Escola Estadual Governador Ildo Meneghetti, com premiação de redações e sorteio de bicicletas. Na mesma semana, a 2ª Companhia formou 124 alunos em São João do Sul e 115 em Praia Grande, e a 3ª Companhia, 39 em Morro Grande — 529 formandos em três dias.</p>
+            <p class="source">Fonte: <a href="https://cantodagaivota.com.br/educacao/proerd-forma-250-alunos-das-escolas-municipais-de-passo-de-torres" target="_blank" rel="noopener">Canto da Gaivota</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="escolas" data-city="criciuma">
+          <figure class="news-thumb"><img src="images/natal-da-gente-criciuma.jpg" alt="Cortejo de Natal com alunos" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Escolas · Criciúma · 10/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://tribunacriciuma.com.br/noticias/natal-da-gente-2026-criciuma-desfiles" target="_blank" rel="noopener">Alunos de escolas municipais são protagonistas dos cortejos do Natal da Gente; hoje é a vez da Quarta Linha</a></h3>
+            <p>A programação do Natal da Gente 2026 leva desfiles temáticos a sete bairros de Criciúma até 17 de dezembro, com participação de alunos da rede municipal — entre elas as EMEBs Ângelo de Luca, Iria Zandomenego de Luca, Pascoal Meller e Professora Lili Coelho. Nesta quinta-feira (10), o cortejo passa pela Quarta Linha, às 20h.</p>
+            <p class="source">Fonte: <a href="https://tribunacriciuma.com.br/noticias/natal-da-gente-2026-criciuma-desfiles" target="_blank" rel="noopener">Tribuna Criciúma</a></p>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="escolas" data-city="regiao">
+          <figure class="news-thumb"><img src="images/novos-caminhos-jovens.jpg" alt="Cerimônia do Programa Novos Caminhos" loading="lazy"></figure>
+            <p class="img-caption">Imagem ilustrativa</p>
+          <div class="news-card-body">
+            <span class="section-label">Escolas · Região Sul · 03/12</span>
+            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            <h3><a href="https://www.tjsc.jus.br/web/imprensa/-/novos-caminhos-abre-a-primeira-e-todas-as-demais-portas-para-jovens-acolhidos-em-sc" target="_blank" rel="noopener">Programa Novos Caminhos celebra 60 jovens destaque da Regional Sul em Criciúma</a></h3>
+            <p>O Programa Novos Caminhos, que promove a inclusão educacional e profissional de adolescentes e jovens em acolhimento institucional, celebrou na quarta-feira (2), no Senac Criciúma, os resultados de 2026 na Regional Sul — que reúne as comarcas de Criciúma, Araranguá, Meleiro, Santa Rosa do Sul, Sombrio, Turvo e outras. Foram homenageados 60 jovens destaque, além de empresas e voluntários parceiros.</p>
+            <p class="source">Fonte: <a href="https://www.tjsc.jus.br/web/imprensa/-/novos-caminhos-abre-a-primeira-e-todas-as-demais-portas-para-jovens-acolhidos-em-sc" target="_blank" rel="noopener">TJSC</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- TEMPO -->
+    <section id="tempo" class="weather-section">
+      <h2 class="section-title"><span>Tempo</span></h2>
+      <div class="weather-alert">
+        <strong>⚠ Atenção:</strong> Defesa Civil alerta para temporal com raios, rajadas de vento e alagamentos no Sul de SC nesta quinta-feira (10/12). Emergências: <strong>199</strong> ou <strong>193</strong>.
+        <a href="https://www.facebook.com/defesacivilsc/posts/pfbid0Vd1G7DqgqVsFgY957mtqS9AKr3m9vqngNVCH5rhoBzZqMLp9gNqRe5KA6hwG7bDfl" target="_blank" rel="noopener">Ver o alerta</a>
+      </div>
+      <div class="weather-cards">
+        <div class="weather-card weather-main">
+          <h3>Sombrio</h3>
+          <p class="w-temp">28°C</p>
+          <p class="w-cond">Parcialmente nublado</p>
+          <p class="w-detail">Máx. 33°C · Mín. 22°C<br>Chuva: 0% (dia) · 20% (noite)<br>Vento NNE 11 km/h · Umidade 70%</p>
+          <p class="w-next">Amanhã (11/12): chuva, máx. 25°C, 70% de chance</p>
+        </div>
+        <div class="weather-card">
+          <h3>Araranguá</h3>
+          <p class="w-temp">29°C</p>
+          <p class="w-cond">Parcialmente nublado</p>
+          <p class="w-detail">Máx. 33°C · Mín. 22°C<br>Chuva: 0% (dia)<br>Vento N 10 km/h</p>
+          <p class="w-next">Amanhã (11/12): chuva, máx. 25°C</p>
+        </div>
+        <div class="weather-card">
+          <h3>Criciúma</h3>
+          <p class="w-temp">31°C</p>
+          <p class="w-cond">Parcialmente nublado</p>
+          <p class="w-detail">Máx. 34°C · Mín. 22°C<br>Sensação térmica 36°C<br>Chuva: 0% (dia) · 10% (noite)</p>
+          <p class="w-next">Amanhã (11/12): chuva, máx. 25°C</p>
+        </div>
+      </div>
+      <p class="source">Fonte da previsão: <a href="https://weather.com/br/santa-catarina/city/sombrio/tenday" target="_blank" rel="noopener">weather.com — Sombrio</a> · <a href="https://weather.com/br/santa-catarina/city/ararangua/today" target="_blank" rel="noopener">Araranguá</a> · <a href="https://weather.com/br/sc/city/criciuma/today" target="_blank" rel="noopener">Criciúma</a> (consulta em 10/12/2026)</p>
+    </section>
+
+    <!-- VÍDEOS -->
+    <section id="videos" class="videos-section">
+      <h2 class="section-title"><span>Vídeos</span></h2>
+      <div class="video-grid">
+        <a class="video-card" href="https://www.instagram.com/reel/DgxH1MluT9M/" target="_blank" rel="noopener">
+          <span class="video-thumb"><span class="play">▶</span></span>
+          <span class="video-title">Giro de Notícias: ciclone se intensifica, Operação Lusocoin e pavimentação da SC-414</span>
+          <span class="video-source">Portal No Momento · Instagram · 10/12</span>
+        </a>
+        <a class="video-card" href="https://www.instagram.com/reel/DgwBcfPhBxv/" target="_blank" rel="noopener">
+          <span class="video-thumb"><span class="play">▶</span></span>
+          <span class="video-title">Coleta de lixo é prorrogada por 90 dias em Araranguá</span>
+          <span class="video-source">A Post TV · Instagram · 10/12</span>
+        </a>
+        <a class="video-card" href="https://www.youtube.com/shorts/8T-ikWhItZs" target="_blank" rel="noopener">
+          <span class="video-thumb"><span class="play">▶</span></span>
+          <span class="video-title">Dois cabos da PM impedem agressão contra mulher no bairro Vila Rica, em Criciúma</span>
+          <span class="video-source">Jornal Razão · YouTube · 09/12</span>
+        </a>
+      </div>
+      <p class="videos-note">Os vídeos abrem nas páginas dos veículos que os publicaram. Novos vídeos da região entram aqui a cada atualização do portal.</p>
+    </section>
+
+    <!-- TV AMESC -->
+    <section id="tv-amesc" class="tv-section">
+      <h2 class="section-title"><span>TV AMESC</span></h2>
+      <div class="tv-layout">
+        <div class="tv-player">
+          <iframe src="https://www.youtube.com/embed/8T-ikWhItZs" title="Dois cabos da PM impedem agressão contra mulher em Criciúma — Jornal Razão" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="tv-info">
+          <h3 class="tv-title">“Merecido!”: dois cabos da PMSC impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma</h3>
+          <p class="tv-meta">Jornal Razão · YouTube · 09/12/2026</p>
+          <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
+          <p class="tv-desc">Na manhã de 26 de outubro, dois cabos da Polícia Militar impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma. O suspeito, de 29 anos, agredia a mulher com coronhadas e foi baleado após desobedecer a ordem dos policiais. Os cabos Ramon Zilli Stradiotto e Mauricio Silva de Oliveira foram homenageados pelo prefeito de Criciúma e receberam pedido de moção de aplausos na Câmara dos Deputados.</p>
+          <p class="source">Fonte: <a href="https://www.youtube.com/shorts/8T-ikWhItZs" target="_blank" rel="noopener">Assistir no YouTube — Jornal Razão</a></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============ COLUNA LATERAL ============ -->
+  <aside class="sidebar">
+    <section class="latest">
+      <h2 class="section-title"><span>Últimas notícias</span></h2>
+      <ul class="latest-list">
+        <li data-city="ararangua">
+          <span class="latest-time">07/12</span>
+          <a href="https://sctd.com.br/seguranca/jovem-de-18-anos-desaparece-em-jazida-e-e-encontrado-morto-em-sc/" target="_blank" rel="noopener">Jovem de 18 anos morre afogado em jazida desativada em Araranguá</a>
+          <span class="latest-source">SCTODODIA</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="gaivota">
+          <span class="latest-time">10/12</span>
+          <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon de Balneário Gaivota terá três dias de festa, com Novos Garotos, Elton &amp; Everton e fogos à meia-noite</a>
+          <span class="latest-source">Réveillon no Brasil 2027</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="criciuma">
+          <span class="latest-time">10/12 · 16:00</span>
+          <a href="https://portallitoralsul.com.br/noticia/59936/criciuma-entrega-revitalizacao-da-praca-santa-luzia-sera-entregue-nesta-sextafeira" target="_blank" rel="noopener">Revitalização da Praça da Santa Luzia será entregue nesta sexta-feira em Criciúma</a>
+          <span class="latest-source">Portal Litoral Sul</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="ararangua">
+          <span class="latest-time">10/12 · 15:00</span>
+          <a href="https://portallitoralsul.com.br/noticia/59935/promotor-de-justica-gabriel-meyer-recebe-mocao-reconhecimento-pelos-servicos-prestados-a-a" target="_blank" rel="noopener">Promotor Gabriel Meyer recebe Moção de Reconhecimento da Câmara de Araranguá por mais de uma década de atuação</a>
+          <span class="latest-source">Portal Litoral Sul</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="torres">
+          <span class="latest-time">10/12</span>
+          <a href="https://www.folhadolitoralnorte.com.br/noticia/716ff69c-8c81-4692-8027-7a20b154c6a1" target="_blank" rel="noopener">Fecomércio-RS projeta desaceleração da economia em 2027 e anuncia investimentos no Litoral Norte</a>
+          <span class="latest-source">Folha do Litoral Norte</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="ararangua">
+          <span class="latest-time">10/12</span>
+          <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Réveillon de Araranguá terá show da Dazaranha no Morro dos Conventos</a>
+          <span class="latest-source">Réveillon no Brasil 2027</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="arroio-do-silva">
+          <span class="latest-time">10/12</span>
+          <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Arroio do Silva terá Jonas &amp; Thiago, fogos e Banda Matusa na virada</a>
+          <span class="latest-source">Réveillon no Brasil 2027</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="passo-de-torres">
+          <span class="latest-time">10/12</span>
+          <a href="https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/" target="_blank" rel="noopener">Passo de Torres terá Banda Indústria Nacional na virada, na beira-mar</a>
+          <span class="latest-source">Réveillon no Brasil 2027</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="ararangua">
+          <span class="latest-time">10/12 · 10:33</span>
+          <a href="https://olhardosul.com.br/papai-noel-e-afastado-apos-ser-flagrado-assistindo-a-videos-pornograficos-em-shopping-de-ararangua/" target="_blank" rel="noopener">Papai Noel é afastado após ser flagrado assistindo a vídeos pornográficos em shopping de Araranguá</a>
+          <span class="latest-source">Olhar do Sul</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="torres">
+          <span class="latest-time">10/12</span>
+          <a href="https://www.folhadolitoralnorte.com.br/noticia/c3e2153e-351b-48f1-a3e3-ba77faeb336b" target="_blank" rel="noopener">Rafael Silveira é eleito presidente da Câmara de Vereadores de Torres para 2027</a>
+          <span class="latest-source">Folha do Litoral Norte</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="regiao">
+          <span class="latest-time">10/12</span>
+          <a href="https://sctd.com.br/geral/mpf-cobra-transparencia-sobre-novos-valores-do-pedagio-na-br-101/" target="_blank" rel="noopener">MPF cobra transparência sobre novos valores do pedágio na BR-101</a>
+          <span class="latest-source">SCTODODIA</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="sombrio">
+          <span class="latest-time">10/12</span>
+          <a href="https://boletim.radarregulatorio.org/posts/radar-contratacoes-2026-12-10" target="_blank" rel="noopener">Licitação de R$ 578 mil prevê projetos da Rodovia de Acesso II entre Sombrio e Gaivota, com ponte sobre o Rio Caverá</a>
+          <span class="latest-source">Radar Regulatório (PNCP)</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="torres">
+          <span class="latest-time">08/12</span>
+          <a href="https://torres.rs.gov.br/2026/12/08/procedencia-e-seguranca-alimentar-fiscalizacao-apreende-cerca-de-320-kg-de-alimentos-irregulares/" target="_blank" rel="noopener">Fiscalização apreende cerca de 320 kg de alimentos irregulares na Feira do Produtor em Torres</a>
+          <span class="latest-source">Prefeitura de Torres/RS</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="torres">
+          <span class="latest-time">08/12</span>
+          <a href="https://torres.rs.gov.br/2026/12/08/aproximacao-com-a-comunidade-natal-de-torres-leva-papai-noel-cultura-e-shows-locais-aos-bairros/" target="_blank" rel="noopener">Natal de Torres leva Papai Noel, cultura e shows locais aos bairros a partir de sexta (11/12)</a>
+          <span class="latest-source">Prefeitura de Torres/RS</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="criciuma">
+          <span class="latest-time">10/12 · 10:15</span>
+          <a href="https://portallitoralsul.com.br/noticia/59941/jovem-e-detido-apos-resistir-a-abordagem-policial-em-criciuma" target="_blank" rel="noopener">Jovem é detido após resistir à abordagem policial em Criciúma</a>
+          <span class="latest-source">Portal Litoral Sul</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="criciuma">
+          <span class="latest-time">10/12</span>
+          <a href="https://portallitoralsul.com.br/noticia/59940/homem-embriagado-ameaca-a-propria-mae-e-detido-em-criciuma" target="_blank" rel="noopener">Homem embriagado ameaça a própria mãe e é detido em Criciúma</a>
+          <span class="latest-source">Portal Litoral Sul</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="criciuma">
+          <span class="latest-time">10/12 · 10:00</span>
+          <a href="https://portallitoralsul.com.br/noticia/59930/projeto-que-incentiva-empresas-a-contratar-pessoas-em-situacao-de-rua-e-aprovado-na" target="_blank" rel="noopener">Câmara de Criciúma aprova Selo “Empresa Solidária” para empresas que contratam pessoas em situação de rua</a>
+          <span class="latest-source">Portal Litoral Sul</span>
+        </li>
+        <li data-city="gaivota">
+          <span class="latest-time">09/12 · 19:52</span>
+          <a href="https://www.gaivotaonline.com.br/2026/12/09/prefeitura-de-balneario-gaivota-esclarece-participacao-na-festa-do-peixe-apos-denuncias-e-diz-que-colaborara-com-investigacoes/" target="_blank" rel="noopener">Prefeitura de Gaivota esclarece patrocínio à Festa do Peixe e promete colaborar com investigações</a>
+          <span class="latest-source">Gaivota Online</span>
+        </li>
+        <li data-city="torres">
+          <span class="latest-time">09/12</span>
+          <a href="https://www.folhadolitoralnorte.com.br/noticia/54a09bc7-f67e-42d0-9a79-fd9c43952ceb" target="_blank" rel="noopener">PRF apreende 80 kg de maconha na BR-101 em Torres</a>
+          <span class="latest-source">Folha do Litoral Norte</span>
+        </li>
+        <li data-city="regiao">
+          <span class="latest-time">11/12</span>
+          <a href="https://lerunica.com.br/santa-catarina/prf-lanca-operacao-rodovida-para-reforcar-fiscalizacao-nas-estradas-de-sc-18037" target="_blank" rel="noopener">PRF inicia Operação Rodovida nesta sexta (11/12) nas estradas de SC para o verão</a>
+          <span class="latest-source">Revista Única</span>
+        </li>
+        <li data-city="regiao">
+          <span class="latest-time">03:11</span>
+          <a href="https://www.facebook.com/defesacivilsc/posts/pfbid0Vd1G7DqgqVsFgY957mtqS9AKr3m9vqngNVCH5rhoBzZqMLp9gNqRe5KA6hwG7bDfl" target="_blank" rel="noopener">Defesa Civil emite alerta de temporal com raios e alagamentos para o Sul de SC</a>
+          <span class="latest-source">Defesa Civil SC</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="criciuma">
+          <span class="latest-time">08:12</span>
+          <a href="https://www.futebolrs.com.br/noticia/criciuma-bate-na-trave-outra-vez-e-perde-o-acesso-a-serie-a-para-o-fortaleza" target="_blank" rel="noopener">Criciúma perde o acesso à Série A para o Fortaleza e fica na Série B em 2027</a>
+          <span class="latest-source">Futebol RS</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="gaivota">
+          <span class="latest-time">09/12 · 18:28</span>
+          <a href="http://www.pm.sc.gov.br/tudo-sobre-a-regiao/balneario-gaivota" target="_blank" rel="noopener">Homem é preso por furto de energia elétrica em Balneário Gaivota</a>
+          <span class="latest-source">Polícia Militar de SC</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="ararangua">
+          <span class="latest-time">07/12 · 08:44</span>
+          <a href="https://portallitoralsul.com.br/noticia/59903/jovem-desaparece-apos-submergir-em-jazida-de-areia-desativada-ararangua" target="_blank" rel="noopener">Jovem de 18 anos morre afogado em jazida desativada em Araranguá</a>
+          <span class="latest-source">Portal Litoral Sul</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+        <li data-city="ararangua">
+          <span class="latest-time">07/12 · 11:00</span>
+          <a href="https://portallitoralsul.com.br/noticia/59907/sabado-mais-comercio-de-ararangua-estara-aberto-ate-as-17-horas-neste" target="_blank" rel="noopener">Sábado Mais: comércio de Araranguá aberto até as 17h neste sábado (12/12)</a>
+          <span class="latest-source">Portal Litoral Sul</span>
+        <span class="latest-byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="service-box">
+      <h2 class="section-title"><span>Serviço</span></h2>
+      <p><strong>Emergências</strong><br>SAMU: <strong>192</strong><br>Polícia Militar: <strong>190</strong><br>Bombeiros: <strong>193</strong><br>Polícia Civil: <strong>197</strong><br>Defesa Civil: <strong>199</strong></p>
+      <p><strong>Animais perdidos e denúncias</strong><br>S.O.S Peludos (Balneário Gaivota): <strong>(48) 99666-3253</strong><br>Resgatados Sombrio (Sombrio): <strong>(48) 99946-5400</strong><br>Gatil dos Resgatados (Sombrio): <strong>(48) 99611-8451</strong><br>Arroio do Silva — Meio Ambiente (castrações): <strong>(48) 93505-0209</strong><br>Animais marinhos na praia: <strong>0800 642 3341</strong> (PMP-BS)</p>
+      <p><strong>Portal LivreSom</strong><br>Sombrio — SC<br>Contato: (48) 99995-1729</p>
+    </section>
+  </aside>
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="footer-logo">PORTAL <span>LIVRESOM</span></p>
+    <p>Portal LivreSom — Sombrio/SC · As principais notícias do sul de Santa Catarina, região da AMESC.</p>
+    <p>Contato: (48) 99995-1729 · Todas as matérias citam a fonte original. Conteúdo atualizado em 10/12/2026.</p>
+    <p class="footer-note">© 2026 Portal LivreSom. As notícias são de responsabilidade dos veículos citados.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
