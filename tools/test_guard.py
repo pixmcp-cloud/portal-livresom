@@ -1,0 +1,23 @@
+from verify_portal import *
+import tempfile, shutil
+# Run against a temporary copy; never mutate the official working files.
+import verify_portal as v
+original=v.ROOT
+with tempfile.TemporaryDirectory() as d:
+ p=Path(d)/'portal'
+ shutil.copytree(original,p,ignore=shutil.ignore_patterns('.git','__pycache__'))
+ v.ROOT=p
+ assert v.check()==0
+ f=p/'index.html'; b=f.read_bytes()
+ f.write_text(v.text(f).replace('data-city="gaivota"','data-city="removed"',1),encoding='utf-8')
+ assert v.check()==1
+ f.write_bytes(b)
+ f=p/'favicon.png'; b=f.read_bytes(); f.write_bytes(b+b'changed')
+ assert v.check()==1
+ f.write_bytes(b)
+ f=p/'noticias.json'; b=f.read_bytes(); j=json.loads(v.text(f)); f.write_text(json.dumps(j[:-1]),encoding='utf-8')
+ assert v.check()==1
+ f.write_bytes(b)
+ assert v.check()==0
+v.ROOT=original
+print('PASS: baseline and three simulated regressions blocked')

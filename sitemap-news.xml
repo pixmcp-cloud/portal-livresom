@@ -480,4 +480,12 @@
       <news:keywords>Passo de Torres, Educação</news:keywords>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/salvetti-gaivota.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt</news:language></news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Rede Salvetti inaugura unidade atacadista em Balneário Gaivota</news:title>
+    </news:news>
+  </url>
 </urlset>
