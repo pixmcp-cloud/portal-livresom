@@ -1146,5 +1146,42 @@
     "label": "Polícia · Sombrio · 09/12",
     "data_cat": "",
     "data_city": ""
+  },
+  {
+    "categoria": "Economia",
+    "categoria_key": "economia",
+    "cidade": "Balneario Gaivota",
+    "cidade_key": "gaivota",
+    "corpo": [
+      "Após dois anos operando como Super das Frutas, a família Viecelli/Salvetti inaugurou nesta quinta-feira (10) o Atacado Salvetti, ampliando o atendimento a consumidores finais e empresas de Balneário Gaivota e região.",
+      "O empresário Lucas Salvetti e sua irmã Gabriela recepcionaram o público, enquanto a matriarca, Mara Salvetti, cortou a fita inaugural.",
+      "O evento reuniu autoridades e lideranças locais, incluindo o prefeito em exercício Jonatã Coelho, o presidente da ACIBG, Moacir Lenzi Sant’Ana, a diretora do Núcleo da Mulher Empreendedora, Fabiane Cato Tatin, e o vereador Dinei da Farmácia.",
+      "Em seu discurso, o prefeito destacou o impacto positivo do investimento na geração de empregos e no fortalecimento da economia local.",
+      "Açougue tecnológico: carnes embaladas com atmosfera modificada (Best Beef) para garantir maior frescor e maciez.",
+      "Mix e promoções: variedade de itens de mercearia, bebidas, cuidados pessoais, produtos sazonais de Natal e campanhas recorrentes de descontos, como o “Dia D” e o “Fecha Mês”.",
+      "Autoatendimento: terminais de self-checkout em dois formatos (para carrinhos e cestinhas), com apoio de fiscais.",
+      "Facilidades: aplicativo próprio da Rede Viecelli e Salvetti para ofertas, além de previsão de caixas eletrônicos para saques.",
+      "O Atacado Salvetti funciona na Avenida Santa Catarina, esquina com a Avenida Interpraias."
+    ],
+    "data": "2026-12-10",
+    "destaque": false,
+    "fonte_nome": "Jornalista Jorge Pimentel",
+    "fonte_url": "",
+    "hora": null,
+    "imagem": "salvetti-inauguracao.webp",
+    "imagem_credito": "Jornalista Jorge Pimentel",
+    "imagem_tipo": "original",
+    "img_h": 691,
+    "img_w": 1536,
+    "ordem": 27,
+    "resumo": "Após dois anos operando como Super das Frutas, a família Viecelli/Salvetti inaugurou nesta quinta-feira (10) o Atacado Salvetti, ampliando o atendimento a consumidores finais e empresas de Balneário Gaivota e região.",
+    "secao": "amesc",
+    "slug": "salvetti-gaivota",
+    "subtitulo": "",
+    "titulo": "Rede Salvetti inaugura unidade atacadista em Balneário Gaivota",
+    "img_alt": "Cerimonia de inauguracao do Atacado Salvetti",
+    "label": "AMESC - Balneario Gaivota - 10/12",
+    "data_cat": "amesc",
+    "data_city": "gaivota"
   }
 ]
