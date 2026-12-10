@@ -1,0 +1,112 @@
+{
+  "cidade_sede": "Sombrio — SC",
+  "contato": "(48) 99995-1729",
+  "emergencia": [
+    [
+      "SAMU",
+      "192"
+    ],
+    [
+      "Polícia Militar",
+      "190"
+    ],
+    [
+      "Bombeiros",
+      "193"
+    ],
+    [
+      "Polícia Civil",
+      "197"
+    ],
+    [
+      "Defesa Civil",
+      "199"
+    ]
+  ],
+  "led": [
+    "DÓLAR: R$ 5,78 — em alta (+1,71%, fechamento de 10/12)",
+    "GASOLINA: média de SC R$ 6,31/L (ANP, semana 29/11–05/12)",
+    "BR-101: Operação Verão começa nesta sexta (11/12); 9,4 mi de veículos esperados no verão; PRF lança a Operação Rodovida",
+    "DEFESA CIVIL: alerta de temporal no Sul de SC; INMET: vendaval de 60 a 100 km/h até 23h59; sexta (11) com temporais isolados, risco moderado",
+    "ATUALIZADO EM 10/12, 19:21"
+  ],
+  "ongs_animais": [
+    [
+      "S.O.S Peludos (Balneário Gaivota)",
+      "(48) 99666-3253"
+    ],
+    [
+      "Resgatados Sombrio (Sombrio)",
+      "(48) 99946-5400"
+    ],
+    [
+      "Gatil dos Resgatados (Sombrio)",
+      "(48) 99611-8451"
+    ],
+    [
+      "Arroio do Silva — Meio Ambiente (castrações)",
+      "(48) 93505-0209"
+    ],
+    [
+      "Animais marinhos na praia",
+      "0800 642 3341 (PMP-BS)"
+    ]
+  ],
+  "site_nome": "Portal LivreSom",
+  "site_url": "https://portal.livresom.com",
+  "tagline": "O jornal do sul de Santa Catarina — região da AMESC",
+  "tempo": [
+    {
+      "cidade": "Sombrio",
+      "cond": "Parcialmente nublado",
+      "detalhe": "Máx. 33°C · Mín. 22°C<br>Chuva: 0% (dia) · 20% (noite)<br>Vento NNE 11 km/h · Umidade 70%",
+      "principal": true,
+      "proximo": "Amanhã (11/12): chuva, máx. 25°C, 70% de chance",
+      "temp": "28°C"
+    },
+    {
+      "cidade": "Araranguá",
+      "cond": "Parcialmente nublado",
+      "detalhe": "Máx. 33°C · Mín. 22°C<br>Chuva: 0% (dia)<br>Vento N 10 km/h",
+      "principal": false,
+      "proximo": "Amanhã (11/12): chuva, máx. 25°C",
+      "temp": "29°C"
+    },
+    {
+      "cidade": "Criciúma",
+      "cond": "Parcialmente nublado",
+      "detalhe": "Máx. 34°C · Mín. 22°C<br>Sensação térmica 36°C<br>Chuva: 0% (dia) · 10% (noite)",
+      "principal": false,
+      "proximo": "Amanhã (11/12): chuva, máx. 25°C",
+      "temp": "31°C"
+    }
+  ],
+  "tempo_alerta": "Defesa Civil alerta para temporal com raios, rajadas de vento e alagamentos no Sul de SC nesta quinta-feira (10/12). Emergências: <strong>199</strong> ou <strong>193</strong>.",
+  "tempo_alerta_link": "https://www.facebook.com/defesacivilsc/posts/pfbid0Vd1G7DqgqVsFgY957mtqS9AKr3m9vqngNVCH5rhoBzZqMLp9gNqRe5KA6hwG7bDfl",
+  "tempo_fonte": "Fonte da previsão: <a href=\"https://weather.com/br/santa-catarina/city/sombrio/tenday\" target=\"_blank\" rel=\"noopener\">weather.com — Sombrio</a> · <a href=\"https://weather.com/br/santa-catarina/city/ararangua/today\" target=\"_blank\" rel=\"noopener\">Araranguá</a> · <a href=\"https://weather.com/br/sc/city/criciuma/today\" target=\"_blank\" rel=\"noopener\">Criciúma</a> (consulta em 10/12/2026)",
+  "tv": {
+    "descricao": "Na manhã de 26 de outubro, dois cabos da Polícia Militar impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma. O suspeito, de 29 anos, agredia a mulher com coronhadas e foi baleado após desobedecer a ordem dos policiais. Os cabos Ramon Zilli Stradiotto e Mauricio Silva de Oliveira foram homenageados pelo prefeito de Criciúma e receberam pedido de moção de aplausos na Câmara dos Deputados.",
+    "fonte_nome": "Assistir no YouTube — Jornal Razão",
+    "fonte_url": "https://www.youtube.com/shorts/8T-ikWhItZs",
+    "meta": "Jornal Razão · YouTube · 09/12/2026",
+    "titulo": "“Merecido!”: dois cabos da PMSC impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma",
+    "video_id": "8T-ikWhItZs"
+  },
+  "videos": [
+    {
+      "fonte": "Portal No Momento · Instagram · 10/12",
+      "titulo": "Giro de Notícias: ciclone se intensifica, Operação Lusocoin e pavimentação da SC-414",
+      "url": "https://www.instagram.com/reel/DgxH1MluT9M/"
+    },
+    {
+      "fonte": "A Post TV · Instagram · 10/12",
+      "titulo": "Coleta de lixo é prorrogada por 90 dias em Araranguá",
+      "url": "https://www.instagram.com/reel/DgwBcfPhBxv/"
+    },
+    {
+      "fonte": "Jornal Razão · YouTube · 09/12",
+      "titulo": "Dois cabos da PM impedem agressão contra mulher no bairro Vila Rica, em Criciúma",
+      "url": "https://www.youtube.com/shorts/8T-ikWhItZs"
+    }
+  ]
+}

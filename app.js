@@ -23,13 +23,13 @@
 
   /* ---- Barra de últimas notícias: rotação ---- */
   var breakingItens = [
+    "Prefeitura de Criciúma remove mais de 9,4 toneladas de cabos inativos das ruas",
     "Festa da Família do CRAS celebra vínculos e conquistas em Araranguá",
     "Agricultura de Sombrio soma mais de 5 mil horas de serviços com máquinas agrícolas",
     "Revitalização da Praça da Santa Luzia será entregue nesta sexta-feira em Criciúma",
     "Promotor Gabriel Meyer recebe Moção de Reconhecimento da Câmara de Araranguá por mais de uma década de atuação",
     "MPF cobra transparência sobre novos valores do pedágio na BR-101",
-    "Papai Noel é afastado após ser flagrado assistindo a vídeos pornográficos em shopping de Araranguá",
-    "Jovem é detido após resistir à abordagem policial em Criciúma"
+    "Papai Noel é afastado após ser flagrado assistindo a vídeos pornográficos em shopping de Araranguá"
   ];
   var breakingEl = document.getElementById('breaking-text');
   var idx = 0;
