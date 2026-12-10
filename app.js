@@ -23,13 +23,13 @@
 
   /* ---- Barra de últimas notícias: rotação ---- */
   var breakingItens = [
-    'Defesa Civil alerta para temporal com raios, rajadas de vento e alagamentos no Sul de SC',
-    'Prefeitura de Gaivota esclarece patrocínio à Festa do Peixe e promete colaborar com investigações',
-    'PRF apreende 80 kg de maconha na BR-101 em Torres',
-    'Câmara de Criciúma aprova Selo Empresa Solidária',
-    'Criciúma perde o acesso à Série A para o Fortaleza e fica na Série B em 2027',
-    'Bom Pastor reabre dia 15 em Araranguá após obra de R$ 11,6 milhões',
-    'Balneário Gaivota prepara três dias de festa para os 31 anos e o Réveillon 2027'
+    "Festa da Família do CRAS celebra vínculos e conquistas em Araranguá",
+    "Agricultura de Sombrio soma mais de 5 mil horas de serviços com máquinas agrícolas",
+    "Revitalização da Praça da Santa Luzia será entregue nesta sexta-feira em Criciúma",
+    "Promotor Gabriel Meyer recebe Moção de Reconhecimento da Câmara de Araranguá por mais de uma década de atuação",
+    "MPF cobra transparência sobre novos valores do pedágio na BR-101",
+    "Papai Noel é afastado após ser flagrado assistindo a vídeos pornográficos em shopping de Araranguá",
+    "Jovem é detido após resistir à abordagem policial em Criciúma"
   ];
   var breakingEl = document.getElementById('breaking-text');
   var idx = 0;
@@ -167,4 +167,139 @@
       if (secoes) secoes.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
+
+  /* ---- Tempo ao vivo (Open-Meteo, sem chave) ----
+     Atualiza a temperatura do topo, os 3 cartões de Tempo e a previsão
+     de 7 dias de cada cidade. Se a consulta falhar, os valores fixos
+     do HTML ficam como estão. Atualiza a cada 30 minutos. */
+  var cidadesTempo = [
+    { chave: 'sombrio', lat: -29.11, lon: -49.81 },
+    { chave: 'ararangua', lat: -28.94, lon: -49.49 },
+    { chave: 'criciuma', lat: -28.68, lon: -49.37 }
+  ];
+
+  var condicoes = {
+    0: 'Céu limpo', 1: 'Quase limpo', 2: 'Parcialmente nublado', 3: 'Nublado',
+    45: 'Nevoeiro', 48: 'Nevoeiro', 51: 'Garoa', 53: 'Garoa', 55: 'Garoa',
+    56: 'Garoa congelante', 57: 'Garoa congelante',
+    61: 'Chuva fraca', 63: 'Chuva', 65: 'Chuva forte',
+    66: 'Chuva congelante', 67: 'Chuva congelante',
+    71: 'Neve fraca', 73: 'Neve', 75: 'Neve forte', 77: 'Granizo fino',
+    80: 'Pancadas de chuva', 81: 'Pancadas de chuva', 82: 'Pancadas fortes',
+    85: 'Pancadas de neve', 86: 'Pancadas de neve',
+    95: 'Temporal', 96: 'Temporal com granizo', 99: 'Temporal com granizo'
+  };
+  var condCurta = {
+    0: 'Limpo', 1: 'Limpo', 2: 'Nublado', 3: 'Nublado',
+    45: 'Nevoeiro', 48: 'Nevoeiro', 51: 'Garoa', 53: 'Garoa', 55: 'Garoa',
+    56: 'Garoa', 57: 'Garoa', 61: 'Chuva', 63: 'Chuva', 65: 'Chuva',
+    66: 'Chuva', 67: 'Chuva', 71: 'Neve', 73: 'Neve', 75: 'Neve',
+    77: 'Neve', 80: 'Chuva', 81: 'Chuva', 82: 'Chuva', 85: 'Neve',
+    86: 'Neve', 95: 'Temporal', 96: 'Temporal', 99: 'Temporal'
+  };
+  var diasSemana = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+
+  function rumoVento(graus) {
+    var dirs = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE',
+      'S', 'SSO', 'SO', 'OSO', 'O', 'ONO', 'NO', 'NNO'];
+    return dirs[Math.round(graus / 22.5) % 16];
+  }
+
+  function dataCurta(iso) {
+    var partes = iso.split('-');
+    return partes[2] + '/' + partes[1];
+  }
+
+  function diaSemana(iso) {
+    var d = new Date(iso + 'T12:00:00');
+    return diasSemana[d.getDay()];
+  }
+
+  function atualizarTempo() {
+    var lats = cidadesTempo.map(function (c) { return c.lat; }).join(',');
+    var lons = cidadesTempo.map(function (c) { return c.lon; }).join(',');
+    var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + lats +
+      '&longitude=' + lons +
+      '&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m' +
+      '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
+      '&timezone=America%2FSao_Paulo&forecast_days=7';
+    fetch(url).then(function (resp) {
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      return resp.json();
+    }).then(function (dados) {
+      var lista = Array.isArray(dados) ? dados : [dados];
+      lista.forEach(function (cid, i) {
+        var chave = cidadesTempo[i].chave;
+        var cur = cid.current;
+        var dia = cid.daily;
+        var card = document.querySelector('.weather-card[data-cidade="' + chave + '"]');
+        if (!card) return;
+
+        var temp = card.querySelector('.w-temp');
+        if (temp) temp.textContent = Math.round(cur.temperature_2m) + '°C';
+        var cond = card.querySelector('.w-cond');
+        if (cond) cond.textContent = condicoes[cur.weather_code] || '—';
+        var det = card.querySelector('.w-detail');
+        if (det) {
+          det.innerHTML =
+            'Máx. ' + Math.round(dia.temperature_2m_max[0]) + '°C · Mín. ' +
+            Math.round(dia.temperature_2m_min[0]) + '°C<br>' +
+            'Chuva: ' + (dia.precipitation_probability_max[0] == null ? '—' : dia.precipitation_probability_max[0] + '%') +
+            ' · Sensação ' + Math.round(cur.apparent_temperature) + '°C<br>' +
+            'Vento ' + rumoVento(cur.wind_direction_10m) + ' ' +
+            Math.round(cur.wind_speed_10m) + ' km/h · Umidade ' +
+            cur.relative_humidity_2m + '%';
+        }
+        var next = card.querySelector('.w-next');
+        if (next) {
+          next.textContent = 'Amanhã (' + dataCurta(dia.time[1]) + '): ' +
+            (condicoes[dia.weather_code[1]] || '—').toLowerCase() + ', máx. ' +
+            Math.round(dia.temperature_2m_max[1]) + '°C, ' +
+            (dia.precipitation_probability_max[1] == null ? '—' : dia.precipitation_probability_max[1] + '%') +
+            ' de chance';
+        }
+
+        /* Faixa de 7 dias dentro do cartão */
+        var faixa = card.querySelector('.w-week');
+        if (!faixa) {
+          faixa = document.createElement('div');
+          faixa.className = 'w-week';
+          card.appendChild(faixa);
+        }
+        var htmlSemana = '';
+        for (var d = 0; d < 7; d++) {
+          htmlSemana += '<div class="w-day"><span class="w-day-name">' +
+            (d === 0 ? 'Hoje' : diaSemana(dia.time[d])) + '</span>' +
+            '<span class="w-day-cond">' + (condCurta[dia.weather_code[d]] || '—') + '</span>' +
+            '<span class="w-day-temp">' + Math.round(dia.temperature_2m_max[d]) + '° / ' +
+            Math.round(dia.temperature_2m_min[d]) + '°</span>' +
+            '<span class="w-day-rain">' +
+            (dia.precipitation_probability_max[d] == null ? '—' : dia.precipitation_probability_max[d] + '%') +
+            ' chuva</span></div>';
+        }
+        faixa.innerHTML = htmlSemana;
+
+        /* Topo: temperatura de Sombrio */
+        if (chave === 'sombrio') {
+          var miniTemp = document.getElementById('mini-temp');
+          if (miniTemp) miniTemp.textContent = Math.round(cur.temperature_2m) + '°C';
+          var miniCond = document.getElementById('mini-cond');
+          if (miniCond) {
+            miniCond.textContent = (condicoes[cur.weather_code] || '—') + ' · Sombrio';
+          }
+        }
+      });
+      var upd = document.getElementById('weather-updated');
+      if (upd) {
+        var agora = new Date();
+        upd.textContent = 'atualizado às ' +
+          agora.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+      }
+    }).catch(function () {
+      /* Sem conexão com o serviço: mantém os valores fixos do HTML. */
+    });
+  }
+
+  atualizarTempo();
+  setInterval(atualizarTempo, 30 * 60 * 1000);
 })();
