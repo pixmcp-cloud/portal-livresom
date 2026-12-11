@@ -85,6 +85,162 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/balneabilidade-ima-200-pontos-proprios-sul-sc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Balneabilidade melhora no litoral catarinense: 200 de 263 pontos estão próprios para banho</news:title>
+      <news:keywords>Balneário Arroio do Silva, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/hospital-torres-comissao-saude-assembleia-transicao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Comissão de Saúde da Assembleia gaúcha debate transição da gestão do hospital de Torres</news:title>
+      <news:keywords>Torres, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-reforcos-2027-orcamento-30-milhoes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Criciúma projeta de oito a dez reforços e reduz orçamento para R$ 30 milhões em 2027</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/amrec-alerta-pec-ajuste-fiscal-fundeb-fpm.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Amrec alerta para perdas na educação e no FPM com a PEC do ajuste fiscal</news:title>
+      <news:keywords>Criciúma, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/nascimentos-superam-mortes-torres-divisa-ibge.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Nascimentos superam mortes em Torres e nas cidades catarinenses da divisa, aponta IBGE</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/mpsc-regularizacao-loteamentos-extremo-sul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>MPSC cobra regularização de loteamentos irregulares no Extremo Sul catarinense</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/operacao-verao-bombeiros-rs-18-dezembro-torres.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Operação Verão dos Bombeiros do RS começa em 18 de dezembro nas praias gaúchas, incluindo Torres</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/camaras-passo-torres-sao-joao-sul-mesa-diretora-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Câmaras de Passo de Torres e São João do Sul elegem Mesa Diretora para 2027</news:title>
+      <news:keywords>Passo de Torres, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/handebol-feminino-criciuma-semifinal-liga-nacional-pinheiros.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Handebol feminino de Criciúma disputa semifinal inédita da Liga Nacional contra o Pinheiros</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-limpa-fios-9-toneladas-cabos-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Operação Limpa Fios fecha 2026 com mais de 9,4 toneladas de cabos inativos retirados em Criciúma</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/projeto-golfinho-meleiro-80-criancas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Projeto Golfinho reúne mais de 80 crianças em Meleiro para prevenção de acidentes na água</news:title>
+      <news:keywords>Meleiro, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/comarca-santa-rosa-do-sul-23-anos-forum-reforma.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Comarca de Santa Rosa do Sul completa 23 anos no dia 18 com fórum em reforma e ampliação</news:title>
+      <news:keywords>Santa Rosa do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-futsal-vice-copa-santa-catarina-publico-recorde.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Criciúma Futsal é vice-campeão da Copa Santa Catarina com público recorde no ginásio</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/meleiro-recebe-nova-ambulancia-saude.html</loc>
     <news:news>
       <news:publication>

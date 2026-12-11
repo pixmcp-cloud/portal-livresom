@@ -226,5 +226,57 @@
   "criciuma-30-quilometros-limpeza-rios-2026": {
     "src": "/audios/criciuma-30-quilometros-limpeza-rios-2026.mp3",
     "seconds": 118
+  },
+  "balneabilidade-ima-200-pontos-proprios-sul-sc": {
+    "seconds": 139.8,
+    "src": "/audios/balneabilidade-ima-200-pontos-proprios-sul-sc.mp3"
+  },
+  "hospital-torres-comissao-saude-assembleia-transicao": {
+    "seconds": 119.64,
+    "src": "/audios/hospital-torres-comissao-saude-assembleia-transicao.mp3"
+  },
+  "criciuma-reforcos-2027-orcamento-30-milhoes": {
+    "seconds": 77.92,
+    "src": "/audios/criciuma-reforcos-2027-orcamento-30-milhoes.mp3"
+  },
+  "amrec-alerta-pec-ajuste-fiscal-fundeb-fpm": {
+    "seconds": 77.36,
+    "src": "/audios/amrec-alerta-pec-ajuste-fiscal-fundeb-fpm.mp3"
+  },
+  "nascimentos-superam-mortes-torres-divisa-ibge": {
+    "seconds": 116.84,
+    "src": "/audios/nascimentos-superam-mortes-torres-divisa-ibge.mp3"
+  },
+  "mpsc-regularizacao-loteamentos-extremo-sul": {
+    "seconds": 158.6,
+    "src": "/audios/mpsc-regularizacao-loteamentos-extremo-sul.mp3"
+  },
+  "operacao-verao-bombeiros-rs-18-dezembro-torres": {
+    "seconds": 128.76,
+    "src": "/audios/operacao-verao-bombeiros-rs-18-dezembro-torres.mp3"
+  },
+  "camaras-passo-torres-sao-joao-sul-mesa-diretora-2027": {
+    "seconds": 70.72,
+    "src": "/audios/camaras-passo-torres-sao-joao-sul-mesa-diretora-2027.mp3"
+  },
+  "handebol-feminino-criciuma-semifinal-liga-nacional-pinheiros": {
+    "seconds": 107.2,
+    "src": "/audios/handebol-feminino-criciuma-semifinal-liga-nacional-pinheiros.mp3"
+  },
+  "criciuma-limpa-fios-9-toneladas-cabos-2026": {
+    "seconds": 64.92,
+    "src": "/audios/criciuma-limpa-fios-9-toneladas-cabos-2026.mp3"
+  },
+  "projeto-golfinho-meleiro-80-criancas": {
+    "seconds": 65.0,
+    "src": "/audios/projeto-golfinho-meleiro-80-criancas.mp3"
+  },
+  "comarca-santa-rosa-do-sul-23-anos-forum-reforma": {
+    "seconds": 76.2,
+    "src": "/audios/comarca-santa-rosa-do-sul-23-anos-forum-reforma.mp3"
+  },
+  "criciuma-futsal-vice-copa-santa-catarina-publico-recorde": {
+    "seconds": 66.52,
+    "src": "/audios/criciuma-futsal-vice-copa-santa-catarina-publico-recorde.mp3"
   }
 }
