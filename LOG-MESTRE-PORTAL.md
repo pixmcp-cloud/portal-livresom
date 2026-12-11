@@ -218,3 +218,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Integração via weather-clips.js no cartão de previsão, com seleção pelo estado real, fallback SVG, pausa e redução de movimento, carregamento de apenas um clipe. Corrigida altura do vídeo NOAA para respeitar 5:3. Radar, dados meteorológicos e demais editorias intactos. Sem gastos; QA e publicação pendentes.
 
 - QA local aprovado: 12 MP4 H.264, 480×270, 4 segundos cada, 1.071.561 bytes no total; Chrome móvel 390 px reproduziu os 12 estados, pausa/retomada, redução de movimento e ausência de overflow. Capturas de tempestade e neblina inspecionadas. Satélite corrigido de 338×540 para 338×203 px (5:3). Oito regressões bloqueadas; 41 notícias, 43 páginas e 17 opções preservadas. Publicação seletiva a seguir.
+
+### 2026-12-10 23:58:24 -03:00 — ChatGPT / Commander — Homologação pública dos vídeos climáticos
+
+- PR #16 integrado em 9913d4c. Primeiro acesso 404 durante sincronização, resolvido sem nova publicação; 20 arquivos públicos conferidos e idênticos ao GitHub, incluindo 12 MP4 com MIME video/mp4. Primeira tentativa de teste disparou antes da inicialização completa; após aguardar carregamento, 12 estados reproduzidos em Chrome móvel 390 px, pausa, retomada e redução de movimento aprovadas. Estado real padrão também validado. Satélite 338×203 px, radar e avisos preservados. Oito regressões bloqueadas; 41 notícias intactas. Nenhum gasto. Clipes ilustrativos, não registros observados; teste em emulação móvel, não telefone físico. Status: publicado e operacional.
