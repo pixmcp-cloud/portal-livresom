@@ -109,6 +109,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-lanca-fototeca-arquivo-fotografico-faustino-zappellini.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:00:00-03:00</news:publication_date>
+      <news:title>Criciúma lança Fototeca com mais de 30 mil fotos históricas digitalizadas</news:title>
+      <news:keywords>Criciúma, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-negocia-goleiro-gabriel-vasconcelos-ex-milan-napoli.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:00:00-03:00</news:publication_date>
+      <news:title>Criciúma negocia com o goleiro Gabriel Vasconcelos, ex-Milan e Napoli</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/homem-preso-arrastar-ex-companheira-ararangua.html</loc>
     <news:news>
       <news:publication>
