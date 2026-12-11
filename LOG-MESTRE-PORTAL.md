@@ -222,3 +222,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-10 23:58:24 -03:00 — ChatGPT / Commander — Homologação pública dos vídeos climáticos
 
 - PR #16 integrado em 9913d4c. Primeiro acesso 404 durante sincronização, resolvido sem nova publicação; 20 arquivos públicos conferidos e idênticos ao GitHub, incluindo 12 MP4 com MIME video/mp4. Primeira tentativa de teste disparou antes da inicialização completa; após aguardar carregamento, 12 estados reproduzidos em Chrome móvel 390 px, pausa, retomada e redução de movimento aprovadas. Estado real padrão também validado. Satélite 338×203 px, radar e avisos preservados. Oito regressões bloqueadas; 41 notícias intactas. Nenhum gasto. Clipes ilustrativos, não registros observados; teste em emulação móvel, não telefone físico. Status: publicado e operacional.
+
+### 2026-12-11T00:15:08-03:00 — ChatGPT / Commander — Área comercial privada
+
+- Ordem do titular: apresentação comercial isolada, sem links na navegação pública. Criado conteúdo responsivo com propostas de planos, patrocínios, demonstrações de espaços, argumentos e simulador. Dados de audiência não inventados; inventário ainda proposto. Conteúdo cifrado AES-256-GCM no repositório público; chave aleatória fora do Git, enviada pelo titular somente a destinatários autorizados. Sessão de oito horas, cookie seguro, sem cache, noindex, sem link nos menus ou sitemaps. Nenhuma chave ou tabela de preços registrada neste log.
+- Testes locais: conteúdo indisponível sem chave, chave incorreta recusada, sessão válida com conteúdo integral, cabeçalhos e oito regressões aprovados; 41 notícias e páginas preservadas. Sem gastos. Publicação e verificação pública a seguir.
