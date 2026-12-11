@@ -581,3 +581,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Execução: bloco do selo removido da página da matéria da Alpha; selo pequeno mantido no card da home. Remover o da home quando o pin expirar (a partir de 2026-12-12).
 - Testes: página ao vivo sem selo; home com selo.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 12:24 -03 — Muse (Miss Minutes) — Selo Fixado no canto inferior direito da foto
+- Objetivo: ordem do Maikon — em cima da foto não fica bom; o selo 📍 Fixado vai para o rodapé da foto, canto inferior direito, onde não tem nada.
+- Execução: CSS do selo na home ajustado (bottom/right). Selo segue só no feed; remover quando o pin expirar (a partir de 2026-12-12).
+- Testes: home ao vivo com o CSS novo.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
