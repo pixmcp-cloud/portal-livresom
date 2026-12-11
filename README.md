@@ -37,3 +37,8 @@ Consulta do catálogo NOAA pela Hostinger retornou 503; substituída pelo MP4 of
 
 ## Cidades — dados IBGE
 Aba /cidades.html com 16 municípios, tabelas oficiais SIDRA 4714 (Censo, área e densidade 2022), 202 (Censo 2010), 6579 (última estimativa anual, 2026). Snapshot cidades.json versionado. Atualizar apenas em QA com python tools/fetch_cidades.py, validar fonte, ano, 16 IDs e diff, atualizar manifesto autorizado e Log Mestre. Não confundir estimativa com Censo nem atribuir área/densidade de 2022 a ano posterior.
+
+## Edições diárias e diagramação editorial
+A home abre na data corrente de America/Sao_Paulo, filtra manchete, cards, lateral e breaking pelo campo data de noticias.json (data editorial). À meia-noite troca automaticamente somente se o leitor estiver na edição atual; arquivo por data mantém todas as URLs. Muse: preservar app.js, editorial.css, controles ed-* e o manifesto. Não recolocar horóscopo ou previsão completa na home. Atualizar horoscopo.html somente dentro dos marcadores HOROSCOPO-INICIO/FIM, manter 12 signos e data real, não regenerar o layout. Atualizar noticias.json e páginas individuais juntas; não excluir registros nem inventar datas.
+
+Vídeos e TV AMESC agora residem em /videos.html; preservar as duas seções e seus links. O LED permanece apenas na edição corrente se a data de atualização corresponder ao dia atual.

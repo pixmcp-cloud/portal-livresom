@@ -31,5 +31,13 @@ with tempfile.TemporaryDirectory() as d:
  assert v.check()==1
  f.write_bytes(b)
  assert v.check()==0
+ f=p/'horoscopo.html'; b=f.read_bytes(); f.unlink()
+ assert v.check()==1
+ f.write_bytes(b)
+ assert v.check()==0
+ f=p/'index.html'; b=f.read_bytes(); f.write_text(v.text(f).replace('ed-prev','removed-prev'),encoding='utf-8')
+ assert v.check()==1
+ f.write_bytes(b)
+ assert v.check()==0
 v.ROOT=original
-print('PASS: baseline and six simulated regressions blocked')
+print('PASS: baseline and eight simulated regressions blocked')

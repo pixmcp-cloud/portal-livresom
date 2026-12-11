@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/favicon.png?v=20261210-identidade-final2"><link rel="apple-touch-icon" href="/logo-quadrado.webp?v=20261210-identidade-final2">
-</head>
+<link rel="stylesheet" href="/editorial.css?v=1"></head>
 <body id="inicio">
 
 <!-- ============ TOPO / MASTHEAD (estilo CNN: preto, branco e vermelho) ============ -->
@@ -40,8 +40,8 @@
       <span class="masthead-place">Sombrio — SC</span>
     </div>
     <div class="masthead-weather-mini">
-      <span class="mini-temp" id="mini-temp">28°C</span>
-      <span class="mini-cond" id="mini-cond">Parcialmente nublado · Sombrio</span>
+      <span class="mini-temp" id="mini-temp">—</span>
+      <span class="mini-cond" id="mini-cond">Previsão · Sombrio</span>
     </div>
   </div>
 
@@ -58,8 +58,9 @@
     <a class="nav-link" href="#escolas">Escolas</a>
     <a class="nav-link" href="/tempo.html">Tempo</a>
     <a class="nav-link" href="/cidades.html">Cidades</a>
-    <a class="nav-link" href="#videos">Vídeos</a>
-    <a class="nav-link" href="#tv-amesc">TV AMESC</a>
+    <a class="nav-link" href="/horoscopo.html">Horóscopo</a>
+    <a class="nav-link" href="/videos.html#videos">Vídeos</a>
+    <a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a>
   </nav>
 </header>
 
@@ -107,6 +108,7 @@
   <span class="breaking-text" id="breaking-text">Prefeitura de Criciúma remove mais de 9,4 toneladas de cabos inativos das ruas</span>
 </div>
 
+<section class="ed-day" aria-label="Edição diária"><div><p class="ed-kicker">EDIÇÃO DO DIA</p><h2 id="ed-date">Carregando edição…</h2><p id="ed-count" role="status">Consultando arquivo de notícias.</p></div><div class="ed-day-actions"><button type="button" id="ed-prev">‹ Ver dia anterior</button><label for="ed-picker">Escolher data<input type="date" id="ed-picker"></label><button type="button" id="ed-next">Dia seguinte ›</button><button type="button" id="ed-today">Voltar a hoje</button></div></section>
 <main class="layout">
 
   <!-- ============ COLUNA PRINCIPAL ============ -->
@@ -489,170 +491,15 @@
     </section>
 
     <!-- TEMPO -->
-    <section id="tempo" class="weather-section">
-      <h2 class="section-title"><span>Tempo</span> <span class="live-badge"><span class="live-dot"></span>AO VIVO</span></h2>
-      <div class="weather-alert">
-        <strong>⚠ Atenção:</strong> Defesa Civil alerta para temporal com raios, rajadas de vento e alagamentos no Sul de SC nesta quinta-feira (10/12). Emergências: <strong>199</strong> ou <strong>193</strong>.
-        <a href="https://www.facebook.com/defesacivilsc/posts/pfbid0Vd1G7DqgqVsFgY957mtqS9AKr3m9vqngNVCH5rhoBzZqMLp9gNqRe5KA6hwG7bDfl" target="_blank" rel="noopener">Ver o alerta</a>
-      </div>
-      <div class="weather-cards">
-        <div class="weather-card weather-main" data-cidade="sombrio">
-          <h3>Sombrio</h3>
-          <p class="w-temp">28°C</p>
-          <p class="w-cond">Parcialmente nublado</p>
-          <p class="w-detail">Máx. 33°C · Mín. 22°C<br>Chuva: 0% (dia) · 20% (noite)<br>Vento NNE 11 km/h · Umidade 70%</p>
-          <p class="w-next">Amanhã (11/12): chuva, máx. 25°C, 70% de chance</p>
-        </div>
-        <div class="weather-card" data-cidade="ararangua">
-          <h3>Araranguá</h3>
-          <p class="w-temp">29°C</p>
-          <p class="w-cond">Parcialmente nublado</p>
-          <p class="w-detail">Máx. 33°C · Mín. 22°C<br>Chuva: 0% (dia)<br>Vento N 10 km/h</p>
-          <p class="w-next">Amanhã (11/12): chuva, máx. 25°C</p>
-        </div>
-        <div class="weather-card" data-cidade="criciuma">
-          <h3>Criciúma</h3>
-          <p class="w-temp">31°C</p>
-          <p class="w-cond">Parcialmente nublado</p>
-          <p class="w-detail">Máx. 34°C · Mín. 22°C<br>Sensação térmica 36°C<br>Chuva: 0% (dia) · 10% (noite)</p>
-          <p class="w-next">Amanhã (11/12): chuva, máx. 25°C</p>
-        </div>
-      </div>
-      <p class="source" id="weather-source">Tempo ao vivo · Fonte: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · <span id="weather-updated">atualizando…</span></p>
-    </section>
 
-    <!-- HOROSCOPO-INICIO -->
-<section id="horoscopo" class="horoscope-section">
-  <h2 class="section-title"><span>Horóscopo do dia</span> <span class="horo-date">Thursday, 10 de December de 2026</span></h2>
-  <div class="horo-grid">
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♈</span> Áries</h3>
-      <p class="horo-dates">21/03 a 20/04 · Fogo</p>
-      <p class="horo-topic"><strong>Trabalho e dindin:</strong> a manhã promete mudanças bem boas, inclusive um acordo desenrolando, negociação engordando o bolso e você subindo um degrau na carreira. Só cautela à tarde, pois vejo risco de demora, atraso e cobrança.</p>
-      <p class="horo-topic"><strong>Saúde:</strong> quintou com disposição pra se mexer e se cuidar, e suas iniciativas prometem trazer ótimos resultados logo cedo. À tarde, o clima pode pesar e derrubar sua energia. Já à noite, tende a enxergar o que precisa mudar.</p>
-      <p class="horo-topic"><strong>Amor:</strong> a temperatura promete subir logo cedo! Se tá na pista, pode rolar aquela química de milhões, inclusive por colega de profissão, e emoções intensas. Se tá in love, tem tudo pra caprichar na intimidade e chegar lá!</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♉</span> Touro</h3>
-      <p class="horo-dates">21/04 a 20/05 · Terra</p>
-      <p class="horo-topic"><strong>Trabalho:</strong> a Lua em Capricórnio te instiga a tirar ideias da gaveta e alçar voos mais altos, enquanto Vênus na Casa das Parcerias te leva a encontrar gente disposta a ajudar. Uma aliança pode beneficiar seus planos logo de manhã.</p>
-      <p class="horo-topic"><strong>Bemestar:</strong> bons momentos com quem ama prometem deixar o coração quentinho de manhã. Mas, à tarde, pode bater cansaço e baixoastral. Ôxe! Já a partir da noite, tende a priorizar seu sossego e mandar as neuras passearem.</p>
-      <p class="horo-topic"><strong>Amor:</strong> você tá com a faca e o queijo na mão pra deixar o crush caidinho de amores. E as chances de engatar romance são grandes, inclusive a distância. Com o love, sua sensualidade e empenho prometem tirar a relação da rotina.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♊</span> Gêmeos</h3>
-      <p class="horo-dates">21/05 a 20/06 · Ar</p>
-      <p class="horo-topic"><strong>Trabalho:</strong> com sua dedicação e habilidade pra lidar com os outros ativadas, quintou com chances de cair nas graças dos colegas, clientes e até da chefia. E vejo uma oportunidade de ganhar mais pintando logo pela manhã.</p>
-      <p class="horo-topic"><strong>Dinheiro:</strong> pela manhã, os astros dão aquela força pra conseguir uma graninha extra e resolver imbróglios do orçamento familiar. Já à tarde, Lua e Saturno pedem que você abra o zóio com empréstimos, inclusive entre amigos.</p>
-      <p class="horo-topic"><strong>Amor:</strong> tudo indica que os desejos vão ficar acesos e você vai caprichar nas artes do amor! A manhã tende a correr às mil maravilhas, com direito a muito lovezinho. Mas os astros podem frustrar alguns planos à tarde. Atenção!</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♋</span> Câncer</h3>
-      <p class="horo-dates">21/06 a 21/07 · Água</p>
-      <p class="horo-topic"><strong>Trabalho:</strong> tudo indica que vai saber jogar em time, vender seu peixe e fazer bonito nas parcerias. Mas tem sinal de pressão por resultados à tarde. Já à noite, pode ter maior clareza pra redirecionar sua carreira.</p>
-      <p class="horo-topic"><strong>Relacionamentos:</strong> bom dia pra ficar perto de quem faz bem ao seu coração, e a manhã promete encontros, conversas animadas e momentos de descontração. Só cautela à tarde, pois pode rolar aquela torta de climão superazedinha.</p>
-      <p class="horo-topic"><strong>Amor:</strong> a Lua na Casa 7 e bem aspectada com Vênus e Marte de manhã manda avisar que você tem tudo pra fisgar um coração e ficar de romancinho. Mas fica esperta(o) à tarde, pois uma desilusão emocional não está descartada.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♌</span> Leão</h3>
-      <p class="horo-dates">22/07 a 22/08 · Fogo</p>
-      <p class="horo-topic"><strong>Trabalho e dindin:</strong> a Lua na Casa 6 te dá gás pra colocar a mão na massa e tirar os atrasados da frente. Manhã boa pra quem trampa de casa e pra faturar uns trocados a mais. À tarde, perrengues podem pintar e exigir paciência.</p>
-      <p class="horo-topic"><strong>Saúde e bemestar:</strong> tende a encontrar prazer nas pequenas coisas e até na rotina da manhã, sendo uma boa hora pra se mexer e cuidar da alimentação. À tarde, pode bater cansaço e desânimo, mas o clima promete melhorar à noite.</p>
-      <p class="horo-topic"><strong>Amor:</strong> se tá só, tem chance de pintar um crush numa tarefa rotineira ou no trampo. Se já tem alguém, pode ter pouca paciência pra denguinho – que não seja o seu, claro. Brincadeira à parte, cuidado pra não ficar na defensiva.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♍</span> Virgem</h3>
-      <p class="horo-dates">23/08 a 22/09 · Terra</p>
-      <p class="horo-topic"><strong>Trabalho:</strong> os astros abrem caminho pra você conseguir apoios importantes e fazer bons acordos pela manhã. Sua lábia convincente e jeito prático prometem ser uma baita carta na manga hoje, então bora soltar o verbo e ir à luta!</p>
-      <p class="horo-topic"><strong>Sorte e dindin:</strong> sua boa estrela brilha hoje, e é a manhã que promete surpresas melhores! A tarde pode trazer B.O. com grana, até de terceiros. Já à noite, tende a mexer seus pauzinhos pra fazer a bufunfa circular a seu favor.</p>
-      <p class="horo-topic"><strong>Amor:</strong> é dia de trocar olhares, ideias e carícias quentes! Um papo delicinha promete acabar em convite pra um date e em romance. O clima pode até esfriar à tarde, mas tudo indica que vai voltar a pegar fogo à noite.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♎</span> Libra</h3>
-      <p class="horo-dates">23/09 a 22/10 · Ar</p>
-      <p class="horo-topic"><strong>Dinheiro:</strong> Vênus no setor da bufunfa dá uma turbinada nos seus instintos, e você pode descobrir oportunidades de faturar. O sextil com a Lua pela manhã favorece ganhos ligados a negócios de família, imóveis ou luxos pra casa.</p>
-      <p class="horo-topic"><strong>Família:</strong> a manhã promete momentos tranquilinhos, acertos no lar e a conquista de um bem material pro conforto de todos. Já a tarde traz responsabilidades e caras feias. Pode ser um dia de cobrar respeito, sem botar banca, ok?</p>
-      <p class="horo-topic"><strong>Amor:</strong> pode ficar dividida(o) entre se jogar no amor e se proteger de antigas decepções. Pra completar, tem risco de velhas mágoas e cobranças retornarem à tarde, causando DRs. Já à noite, sinal de maturidade e compromisso.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♏</span> Escorpião</h3>
-      <p class="horo-dates">23/10 a 21/11 · Água</p>
-      <p class="horo-topic"><strong>Trabalho:</strong> seu bom papo pode conquistar aliados, destravar assuntos emperrados com a chefia e causar boa impressão em entrevistas. Mas, à tarde, corre o risco de acumular tarefas, atrasos e cobranças, exigindo organização.</p>
-      <p class="horo-topic"><strong>Saúde:</strong> seu corpo pode dar umas indiretas nada discretas se continuar nos corres, sobretudo à tarde! Hora de parar de judiar do corpinho e dar mais atenção à saúde. À noite, tende a ser mais fácil botar a rotina nos trilhos.</p>
-      <p class="horo-topic"><strong>Amor:</strong> tudo indica que você vai estar mais irresistível que promoção de Black Friday! Vênus no seu signo e em sextil com a Lua mostra que jeito seduzente tem tudo pra conquistar o crush ou deixar o momozin comendo na sua mão.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♐</span> Sagitário</h3>
-      <p class="horo-dates">22/11 a 21/12 · Fogo</p>
-      <p class="horo-topic"><strong>Trabalho:</strong> quintou com ótimas notícias! Sua capacidade de trabalhar duro, encarar desafios e fazer um serviço bemfeito pode ganhar reconhecimento. Será que o job dos sonhos ou a tão esperada promoção vem? Tudo indica que sim!</p>
-      <p class="horo-topic"><strong>Sorte e dinheiro:</strong> a Lua entra na 2ª Casa e ativa seu lado Tio Patinhas. Os aspectos positivos da manhã favorecem ganhos extras, mas a tensão da tarde pede pra apertar os cintos. À noite, a sorte começa a sorrir pra você!</p>
-      <p class="horo-topic"><strong>Amor:</strong> a vontade de se amarrar pra valer vem que vem com tudo, mas fazer marcação cerrada no crush ou mozão pode deixar o love na corda bamba. Cuidado com a possessividade! Paquera e romance tendem a fluir melhor à noite.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♑</span> Capricórnio</h3>
-      <p class="horo-dates">22/12 a 20/01 · Terra</p>
-      <p class="horo-topic"><strong>Trabalho:</strong> seu jeito mais prático, decidido e firme de se posicionar tende a fazer a diferença. Um contato e até um curso, inclusive a distância, podem dar uma forcinha para os seus planos de crescimento se concretizarem.</p>
-      <p class="horo-topic"><strong>Família e amizades:</strong> o clima em casa não deve ser aquela maravilha, e tem risco de forrobodó à tarde. Mas as coisas podem ir se resolvendo à noite. Já com os amigos, a vibe é outra: mais união, carinho e rolês gostosinhos.</p>
-      <p class="horo-topic"><strong>Amor:</strong> um gelo? Que nada! Com a Lua no seu signo, tende a mostrar que de frio não tem nada e é, sim, sensual e quente, muito quente! Boas chances de colocar cor numa amizade. Se tem um mô, podem sonhar e fazer planos juntos.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♒</span> Aquário</h3>
-      <p class="horo-dates">21/01 a 19/02 · Ar</p>
-      <p class="horo-topic"><strong>Trabalho e dindin:</strong> pode ter a chance de dar um salto na carreira pela manhã. Só cautela à tarde, pois conversas e acordos não tendem a correr tão bem. Nas finanças, tem tudo pra transformar uma ideia num negocinho lucrativo.</p>
-      <p class="horo-topic"><strong>Bem-estar:</strong> sua bateria social pode descarregar, mas tirar um tempinho pra ficar só, relaxar, cuidar da cabeça e do lado espiritual tem tudo pra restaurar suas energias. Manhã boa pra detonar as neuras e aliviar tensões.</p>
-      <p class="horo-topic"><strong>Amor:</strong> tem tudo pra rolar uma atração fortíssima e uns pega delicinha, que promete ganhar uma segunda, terceira, quarta... rodada. Se já achou sua carametade, o bembom tende a ferver. Podem até mudar o status da relação.</p>
-    </article>
-    <article class="horo-card">
-      <h3><span class="horo-symbol">♓</span> Peixes</h3>
-      <p class="horo-dates">20/02 a 20/03 · Água</p>
-      <p class="horo-topic"><strong>Dinheiro:</strong> com Saturno retrô na Casa 2 e tensionado com a Lua, pode precisar de um banho de juízo. Afinal, não tem mágica que estique o salário! À noite, o senhor do carma fica direto e te ajuda a aprender com os erros.</p>
-      <p class="horo-topic"><strong>Amizades:</strong> pode preferir fazer algo tranquilo, e a manhã tá bem boa pra juntar os amigos e fortalecer amizades, até com gente de longe. Mas as coisas tendem a degringolar à tarde por causa de grana ou interesses pessoais.</p>
-      <p class="horo-topic"><strong>Amor:</strong> tudo indica que vai acabar com a enrolação e começar a fazer, cristalzinho. E os astros mostram que chamar o paquera, ficante ou amorzinho pra um date promete dar bom, muito bom. Lance com amigo(a) pode se firmar.</p>
-    </article>
-  </div>
-  <p class="source">Fonte: <a href="https://joaobidu.com.br/horoscopo-do-dia/" target="_blank" rel="noopener">João Bidu — Horóscopo do dia</a> · atualizado em 10/12/2026</p>
-</section>
-<!-- HOROSCOPO-FIM -->
+
+
 
     <!-- VÍDEOS -->
-    <section id="videos" class="videos-section">
-      <h2 class="section-title"><span>Vídeos</span></h2>
-      <div class="video-grid">
-        <a class="video-card" href="https://www.instagram.com/reel/DgxH1MluT9M/" target="_blank" rel="noopener">
-          <span class="video-thumb"><span class="play">▶</span></span>
-          <span class="video-title">Giro de Notícias: ciclone se intensifica, Operação Lusocoin e pavimentação da SC-414</span>
-          <span class="video-source">Portal No Momento · Instagram · 10/12</span>
-        </a>
-        <a class="video-card" href="https://www.instagram.com/reel/DgwBcfPhBxv/" target="_blank" rel="noopener">
-          <span class="video-thumb"><span class="play">▶</span></span>
-          <span class="video-title">Coleta de lixo é prorrogada por 90 dias em Araranguá</span>
-          <span class="video-source">A Post TV · Instagram · 10/12</span>
-        </a>
-        <a class="video-card" href="https://www.youtube.com/shorts/8T-ikWhItZs" target="_blank" rel="noopener">
-          <span class="video-thumb"><span class="play">▶</span></span>
-          <span class="video-title">Dois cabos da PM impedem agressão contra mulher no bairro Vila Rica, em Criciúma</span>
-          <span class="video-source">Jornal Razão · YouTube · 09/12</span>
-        </a>
-      </div>
-      <p class="videos-note">Os vídeos abrem nas páginas dos veículos que os publicaram. Novos vídeos da região entram aqui a cada atualização do portal.</p>
-    </section>
+
 
     <!-- TV AMESC -->
-    <section id="tv-amesc" class="tv-section">
-      <h2 class="section-title"><span>TV AMESC</span></h2>
-      <div class="tv-layout">
-        <div class="tv-player">
-          <iframe src="https://www.youtube.com/embed/8T-ikWhItZs" title="Dois cabos da PM impedem agressão contra mulher em Criciúma — Jornal Razão" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-        <div class="tv-info">
-          <h3 class="tv-title">“Merecido!”: dois cabos da PMSC impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma</h3>
-          <p class="tv-meta">Jornal Razão · YouTube · 09/12/2026</p>
-          <p class="byline">Por <strong>Maikon Cristian</strong> — Portal LivreSom</p>
-          <p class="tv-desc">Na manhã de 26 de outubro, dois cabos da Polícia Militar impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma. O suspeito, de 29 anos, agredia a mulher com coronhadas e foi baleado após desobedecer a ordem dos policiais. Os cabos Ramon Zilli Stradiotto e Mauricio Silva de Oliveira foram homenageados pelo prefeito de Criciúma e receberam pedido de moção de aplausos na Câmara dos Deputados.</p>
-          <p class="source">Fonte: <a href="https://www.youtube.com/shorts/8T-ikWhItZs" target="_blank" rel="noopener">Assistir no YouTube — Jornal Razão</a></p>
-        </div>
-      </div>
-    </section>
+
 
   </div>
 
@@ -925,6 +772,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261210-cidades"></script>
+<script src="app.js?v=20261210-edicoes"></script>
 </body>
 </html>

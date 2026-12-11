@@ -177,3 +177,13 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 - PR #13 integrado à main em a83f2ee. Onze arquivos públicos coincidem com GitHub, incluindo home, dados municipais, previsão, radar, central e notícias. Chrome em 320/390/768/1440 px aprovado: 16 municípios, seis comparativos, valores oficiais e soma 506.207, sem overflow global. Proteção preserva 41 registros, 43 páginas HTML jornalísticas e 17 opções da home; seis regressões bloqueadas. Nenhuma notícia ou mídia modificada. Gastos adicionais: R$ 0,00.
 - Status: aba publicada, operacional e validada. Dados 2026 são estimativas oficiais, não Censo; área/densidade de 2022. Atualização futura do snapshot exige nova consulta, validação e registro. Não há atualização automática agendada.
+
+### 2026-12-10T23:13:56-03:00 — ChatGPT / Commander — Diagramação editorial e edição diária
+
+- Base 9691c42. Titular relatou ausência de animações visíveis e radar estático, solicitou horóscopo separado e feed diário com arquivo. Verificação: vídeo anterior exigia clique e estava abaixo dos módulos; radar público retornou quadros idênticos e stale=true. Não foi possível confirmar movimento de ecos reais.
+- Movidos 12 signos para horoscopo.html com identidade e data preservadas; seção de previsão duplicada removida da home, mantendo mini previsão via MET. 31 elementos jornalísticos originais preservados integralmente; 41 registros e páginas intactos. Navegação Horóscopo adicionada. Edição diária usa data de noticias.json, fuso Brasília, arquivo por data, filtros de cidade e categoria, manchete/lateral/últimas coerentes, estados vazios e virada automática.
+- Tempo: atalhos visíveis, radar e satélite antes da previsão detalhada; vídeo original com autoplay mudo e controles, respeitando redução de movimento; radar só anima quadros distintos, recentes e não obsoletos, com indicação de indisponibilidade. Fonte oficial mantida. Sem gastos. Status: QA pendente.
+
+- Refinamento: vídeos e TV AMESC transferidos integralmente para /videos.html, preservando conteúdo e atalhos antigos por redirecionamento de fragmento. LED ocultado em arquivo ou quando sua data de atualização não corresponde à edição corrente. Horóscopo preserva data da edição.
+
+- QA local Chrome 390/1440 px: relógio simulado de 23:59:55 de 10/12 a 00:00:01 de 11/12 (Brasília); 26 notícias no dia 10, seis no dia 09, zero na nova edição, retorno ao dia anterior recupera 26, todas as datas do acervo total de 41 registros conferidas. Filtro de cidade, páginas Horóscopo (12 signos), Vídeos/TV e atalhos de Tempo aprovados. Testes não excluíram nenhum registro. Publicação em seguida.
