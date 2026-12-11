@@ -369,3 +369,13 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - QA local aprovado em 24 combinações de página e largura, 11 abas preservadas, sem overflow; validação pública da ordem a seguir.
 
 - Homologação pública: c83096d e aad0c5d. Tempo na terceira posição, AMESC em Mais, 11 abas e testes em quatro resoluções. Atualização de cache nas reportagens; alterações simultâneas de áudios do Muse preservadas. Sem gastos.
+
+### 2026-12-11T02:30:00-03:00 — Muse (Miss Minutes) — Horóscopo 11/12 + narração Homespun Basket
+
+- Agente: Muse (Miss Minutes)
+- Objetivo/autorização: ordem do Maikon — atualizar o horóscopo todo dia; narração com a voz Homespun Basket (escolha dele, 02:24).
+- Ações: buscado o horóscopo do dia (João Bidu, 12 signos); horoscopo.html atualizado (data 11/12/2026); 12 MP3s narrados com Homespun Basket (avocado_v2:myrtle), mono 24 kHz 64 kbps, ~52–60s cada; horoscopo-audio.json com edition 2026-12-11 e 12 signos.
+- Arquivos: horoscopo.html, horoscopo-audio.json, audios/horoscopo/2026-12-11/<signo>.mp3 (12).
+- Testes: ao vivo — horoscopo.html com "atualizado em 11/12/2026"; horoscopo-audio.json HTTP 200 (edition 2026-12-11, 12 signos); MP3 Áries HTTP 200 audio/mpeg.
+- Status: concluído e publicado.
+- Commits: horoscopo.html 6e9c9647; horoscopo-audio.json 2d568848; MP3s em commits separados via upload.
