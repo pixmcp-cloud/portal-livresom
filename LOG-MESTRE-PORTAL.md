@@ -497,3 +497,11 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Atenção: tudo está só no HTML da página; se ela for regenerada um dia a partir do noticias.json, reinserir vídeos, EFX e camada premium.
 - Testes: página ao vivo HTTP 200 com destaques, citação, balões, 2 vídeos, botão flutuante e meta portal:audio única preservada.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 11:08 -03 — Muse (Miss Minutes) — Capa da matéria da Telemensagem Alpha em full-bleed
+- Objetivo: ordem do Maikon (com print da página no celular): "a capa deve ser ajustada em todo espaço no topo, não pode ficar como uma figurinha colada, tem que ser igual a capa do feed; ajustem e escreva tudo no log".
+- Problema: a foto de capa aparecia contida na coluna do texto, com margens, cantos arredondados e sombra — visual de figurinha colada, diferente das capas do feed/home, que preenchem todo o espaço.
+- Correção (só nesta página, CSS/JS inline escopados; identidade global, index.html e noticias.json intocados): classe capa-fullbleed aplicada à figure.artigo-cover — largura 100vw de ponta a ponta (margin calc(50% - 50vw)), sem cantos arredondados nem sombra, imagem 16:9 com object-fit cover e teto de 78vh, legenda sobreposta em gradiente escuro no rodapé da foto. A camada de balões EFX foi reajustada para acompanhar a nova altura da imagem (reajuste em requestAnimationFrame, resize e load).
+- Regra para o padrão premium de merchan: capa sempre full-bleed preenchendo todo o espaço no topo, igual à capa do feed.
+- Testes: página ao vivo HTTP 200 com capa-fullbleed, balões EFX e meta portal:audio única preservados.
+- Status: publicado via GitHub (2 commits: capa full-bleed + reajuste da camada de balões), deploy Hostinger confirmado.
