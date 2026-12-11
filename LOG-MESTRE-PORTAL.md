@@ -187,3 +187,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Refinamento: vídeos e TV AMESC transferidos integralmente para /videos.html, preservando conteúdo e atalhos antigos por redirecionamento de fragmento. LED ocultado em arquivo ou quando sua data de atualização não corresponde à edição corrente. Horóscopo preserva data da edição.
 
 - QA local Chrome 390/1440 px: relógio simulado de 23:59:55 de 10/12 a 00:00:01 de 11/12 (Brasília); 26 notícias no dia 10, seis no dia 09, zero na nova edição, retorno ao dia anterior recupera 26, todas as datas do acervo total de 41 registros conferidas. Filtro de cidade, páginas Horóscopo (12 signos), Vídeos/TV e atalhos de Tempo aprovados. Testes não excluíram nenhum registro. Publicação em seguida.
+
+### 2026-12-10 23:18:23 -03:00 — ChatGPT / Commander — Homologação pública das edições diárias
+
+- PR #14 integrado à main em 09d2c1c. Treze arquivos públicos coincidem com GitHub. Chrome público em 390 e 1440 px aprovado com relógio simulado: 26 notícias em 10/12, seis em 09/12, nenhuma notícia de 11/12 no acervo testado; virada à meia-noite e retorno à edição anterior confirmados. Todos os 41 registros acessíveis por data, filtros, 17 opções, páginas dedicadas e controles meteorológicos aprovados. Oito regressões bloqueadas. Nenhum registro excluído; sem gastos.
+- Radar: fonte apresentou quadros idênticos/desatualizados na consulta; movimento real não comprovado. Satélite: reprodução automática solicitada quando visível, respeitando movimento reduzido, com controles nativos. QA deste ciclo confirmou presença de controles e navegação, não reprodução efetiva em cada dispositivo. Muse deve sincronizar main e respeitar edições diárias e páginas separadas.
