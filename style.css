@@ -727,3 +727,16 @@ button { -webkit-tap-highlight-color: transparent; }
 }
 .city-select option { color: var(--black); background: var(--white); }
 .city-select:focus-visible { outline: 3px solid var(--black); outline-offset: 3px; }
+
+/* Ajuste autorizado: arte oficial ocupa a largura do topo no celular.
+   Mantem a proporcao original, sem cortar ou modificar a imagem. */
+@media (max-width: 768px) {
+  .masthead .logo-row { padding-inline: 0; }
+  .masthead .logo-row .logo { display: block; }
+  .masthead .logo-row .logo img {
+    width: 100% !important;
+    height: auto;
+    display: block;
+  }
+  .masthead .logo-row .tagline { padding-inline: 16px; }
+}
