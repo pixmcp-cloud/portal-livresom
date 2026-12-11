@@ -319,3 +319,25 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-11 01:44:08 -03:00 — ChatGPT / Commander — Homologação pública da editoria POLÍTICA
 
 - Publicada em e4b57e6. Conferência pública: index.html, app.js, leitor-noticias.js, leitor-noticias.css e noticias.json coincidem com GitHub. Chrome 320/390/768/1440 px: aba após Início, filtro político, arquivo por data, município, URL direta e retorno a Início aprovados. Cinco matérias políticas existentes (duas de 10/12 e três de 11/12); 51 registros e 53 páginas preservados. Player 3D aprovado e arquivos de narração não modificados. Adendo do Muse registrado. Sem gastos. Status: publicado e homologado em navegador.
+
+### 2026-12-11T01:43:00-03:00 — Muse (Miss Minutes) — Edição 11/12: 10 matérias novas + lançamento com Instagram
+
+- Agente: Muse (Miss Minutes)
+- Objetivo/autorização: Ordem Mestre Editorial — pesquisar, verificar, produzir, narrar e publicar as notícias frescas de 11/12, incluindo política; lançar junto com o Instagram (ordem do Maikon 01:29).
+- Base Git: main @ 4f91f885ad617fcab817165ae579981944e4ec3c (após este ciclo).
+- Notícias publicadas (10, todas com data 11/12, fonte citada, sem duplicata):
+  - Política (3): Câmara de Araranguá aprova contas de 2025 e prorroga Refis Social até 2027 (XM News); Câmara de Criciúma realiza sessão solene e entrega Títulos Honoríficos (Karina Manarin); Donisete lança candidatura à presidência da Câmara de Sombrio contra Joelmo (Jarbas Vieira).
+  - Trânsito: BR-101 terá interdição parcial em Criciúma entre sexta e domingo (Estradas.com.br).
+  - Clima: SC registra maior temperatura da primavera, 37,17°C; Criciúma 36,4°C (Defesa Civil SC / Epagri) — manchete do dia.
+  - Infraestrutura: SAMAE de Araranguá apresenta balanço de 2026 e projeta obras para 2027 (SAMAE).
+  - Cultura: Viva o Natal chega a Araranguá e Sombrio neste fim de semana (Rede Imigrantes).
+  - Saúde: Meleiro recebe nova ambulância e reforça atendimento de saúde (SES/SC).
+  - Educação: Proerd certifica 228 estudantes em Balneário Arroio do Silva (XM News).
+  - Esporte: Criciúma conquista título inédito do Catarinense Feminino (FCF).
+- Municípios: Araranguá, Balneário Arroio do Silva, Criciúma, Meleiro, Sombrio e Região.
+- Ações e arquivos: noticias.json 41 → 51 registros; 10 páginas individuais em noticias/; 10 MP3s em audios/ (mono 24 kHz 64 kbps); 10 imagens em images/ (3 fotos reais com crédito, 7 ilustrativas com "Imagem ilustrativa"); sitemap.xml e sitemap-news.xml atualizados. Home renderiza via JS a partir de noticias.json (sem rebuild do index.html).
+- Instagram @portal.livresom (lançamento junto): carrossel 5 slides media_fbid 18110960507334008; story media_fbid 18113738222621030.
+- Testes: validação de áudio 10/10 páginas novas; ao vivo — página e MP3 HTTP 200 audio/mpeg; noticias.json no ar com 51 registros (10 de 11/12).
+- Status: concluído e publicado (portal + Instagram).
+- Commit: 4f91f885ad617fcab817165ae579981944e4ec3c (noticias.json + 10 páginas + sitemaps); MP3s e imagens em commits separados via upload.
+- Pendências: nenhuma neste ciclo. Próxima edição: 12/12.
