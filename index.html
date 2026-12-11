@@ -24,7 +24,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebSite", "name": "Portal LivreSom", "url": "https://portal.livresom.com/", "inLanguage": "pt-BR", "publisher": {"@type": "Organization", "name": "Portal LivreSom", "url": "https://portal.livresom.com/", "logo": {"@type": "ImageObject", "url": "https://portal.livresom.com/images/logo-portal.png"}}}
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261210-cidades">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
@@ -66,26 +66,26 @@
 <!-- ============ FILTRO POR CIDADE ============ -->
 <section class="city-filter" aria-label="Filtrar notícias por cidade">
   <div class="city-filter-inner">
-    <span class="city-filter-label">Filtrar por cidade</span>
-    <div class="city-buttons" id="city-buttons">
-      <button type="button" class="city-btn active" data-city="todas"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Todas as cidades</span></button>
-      <button type="button" class="city-btn" data-city="sombrio"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Sombrio</span></button>
-      <button type="button" class="city-btn" data-city="gaivota"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Balneário Gaivota</span></button>
-      <button type="button" class="city-btn" data-city="ararangua"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Araranguá</span></button>
-      <button type="button" class="city-btn" data-city="criciuma"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Criciúma</span></button>
-      <button type="button" class="city-btn" data-city="turvo"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Turvo</span></button>
-      <button type="button" class="city-btn" data-city="meleiro"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Meleiro</span></button>
-      <button type="button" class="city-btn" data-city="jacinto-machado"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Jacinto Machado</span></button>
-      <button type="button" class="city-btn" data-city="praia-grande"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Praia Grande</span></button>
-      <button type="button" class="city-btn" data-city="sao-joao-do-sul"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>São João do Sul</span></button>
-      <button type="button" class="city-btn" data-city="ermo"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Ermo</span></button>
-      <button type="button" class="city-btn" data-city="santa-rosa-do-sul"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Santa Rosa do Sul</span></button>
-      <button type="button" class="city-btn" data-city="passo-de-torres"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Passo de Torres</span></button>
-      <button type="button" class="city-btn" data-city="morro-grande"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Morro Grande</span></button>
-      <button type="button" class="city-btn" data-city="timbe-do-sul"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Timbé do Sul</span></button>
-      <button type="button" class="city-btn" data-city="arroio-do-silva"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Balneário Arroio do Silva</span></button>
-      <button type="button" class="city-btn" data-city="torres"><svg class="city-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Torres/RS</span></button>
-    </div>
+    <label class="city-filter-label" for="city-select">Filtrar por cidade</label>
+    <select class="city-select" id="city-select">
+      <option value="todas">Todas as cidades</option>
+      <option value="ararangua">Araranguá</option>
+      <option value="arroio-do-silva">Balneário Arroio do Silva</option>
+      <option value="gaivota">Balneário Gaivota</option>
+      <option value="criciuma">Criciúma</option>
+      <option value="ermo">Ermo</option>
+      <option value="jacinto-machado">Jacinto Machado</option>
+      <option value="meleiro">Meleiro</option>
+      <option value="morro-grande">Morro Grande</option>
+      <option value="passo-de-torres">Passo de Torres</option>
+      <option value="praia-grande">Praia Grande</option>
+      <option value="santa-rosa-do-sul">Santa Rosa do Sul</option>
+      <option value="sao-joao-do-sul">São João do Sul</option>
+      <option value="sombrio">Sombrio</option>
+      <option value="timbe-do-sul">Timbé do Sul</option>
+      <option value="torres">Torres/RS</option>
+      <option value="turvo">Turvo</option>
+    </select>
   </div>
 </section>
 
@@ -925,6 +925,6 @@
   </div>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=20261210-cidades"></script>
 </body>
 </html>
