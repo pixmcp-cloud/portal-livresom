@@ -351,3 +351,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-11 01:53:17 -03:00 — ChatGPT / Commander — Homologação pública dos cartões com áudio direto
 
 - Publicação em 5d35399, após reconciliação do registro do Muse. Oito arquivos públicos coincidem com GitHub. Chrome 320/390/768/1440 px: 10 cartões da edição 11/12, reprodução real, alternância exclusiva, pausa/retomada, duração verdadeira, botão abaixo da miniatura, links individuais de compartilhamento e filtro por data/Política aprovados. 51 MP3 medidos; player individual, notícias e áudios preservados. Validação em navegador, não aparelho físico. Sem gastos. Status: publicado e homologado.
+
+### 2026-12-11T02:13:06-03:00 — ChatGPT / Commander — Navegação superior e áudio do horóscopo
+
+- Ordens do titular: locutores separados por editoria, players nos 12 signos e menu superior profissional para 11 abas. Navegação compartilhada em 55 páginas com menu existente; SVG locais, menu mobile expansível, links diretos para categorias e acesso a todas as editorias. Preservados cabeçalhos, identidade, filtros, player das notícias e MP3. Horóscopo com player individual, reprodução exclusiva, catálogo vinculado à data do conteúdo e fallback nativo. Nenhuma gravação de signo existente; manifesto vazio, sem geração de novos áudios. Instruções do Muse atualizadas. QA pendente. Sem gastos.
+
+- QA local em 320/390/768/1440 px: 24 combinações de páginas e resolução, 11 abas e ícones, expansão e fechamento por Escape, links de categoria, sem overflow. Horóscopo: 12 controles, troca exclusiva, pausa e retomada validadas com síntese simulada; nenhum MP3 de signo disponível. Onze regressões bloqueadas. Player jornalístico e arquivos de áudio preservados. Publicação seletiva.

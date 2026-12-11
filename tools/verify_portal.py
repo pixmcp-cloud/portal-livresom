@@ -5,7 +5,7 @@ import hashlib,json,re,sys
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://portal.livresom.com/'
 def text(p):return p.read_text(encoding='utf-8')
-def digest(p):return hashlib.sha256(text(p).encode("utf-8") if p.suffix==".css" or p.name in ("tempo.html","tempo.js","tempo-api.php","radar.js","radar-api.php","central.js","central-api.php","weather-clips.js","tempo-layout.js","leitor-noticias.js","comercial.php","cidades.html","cidades.js","cidades.json","app.js","home-audio.js") else p.read_bytes()).hexdigest()
+def digest(p):return hashlib.sha256(text(p).encode("utf-8") if p.suffix==".css" or p.name in ("tempo.html","tempo.js","tempo-api.php","radar.js","radar-api.php","central.js","central-api.php","weather-clips.js","tempo-layout.js","leitor-noticias.js","comercial.php","cidades.html","cidades.js","cidades.json","app.js","home-audio.js","portal-nav.js","horoscopo-audio.js") else p.read_bytes()).hexdigest()
 def block(h,pattern):
  m=re.search(pattern,h,re.S); return re.sub(r'\s+',' ',m.group(0)).strip() if m else ''
 CITY=r'<section\b[^>]*class="city-filter"[\s\S]*?</section>'
@@ -51,6 +51,8 @@ def check():
  mp=ROOT/'videos.html'
  expect(mp.is_file() and 'id="videos"' in text(mp) and 'id="tv-amesc"' in text(mp) and 'id="videos"' not in h and 'id="tv-amesc"' not in h,'Media services missing or leaked into home')
  hp=ROOT/'horoscopo.html'
+ expect('/portal-nav.js' in h and '/portal-nav.css' in h,'Shared navigation missing')
+ expect(hp.is_file() and '/horoscopo-audio.js' in text(hp) and '/horoscopo-audio.css' in text(hp),'Horoscope audio missing')
  expect(hp.is_file() and len(re.findall(r'<article\b',text(hp)))==12 and 'HOROSCOPO-INICIO' in text(hp) and '/logo-portal.webp' in text(hp),'Horoscope page incomplete')
  for slug in slugs:
   expect((ROOT/'noticias'/f'{slug}.html').is_file(),'Missing page '+slug)

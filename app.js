@@ -10,7 +10,7 @@ const validDate=d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(Da
 let current=today(),day=current,cat='todas',city='todas',records=[],bySlug=new Map(),loaded=false,ticker=[],idx=0,loading=false;
 if(location.hash==='#videos'||location.hash==='#tv-amesc')location.replace('/videos.html'+location.hash);if(location.hash==='#horoscopo')location.replace('/horoscopo.html');if(location.hash==='#tempo')location.replace('/tempo.html');
 const q=new URLSearchParams(location.search).get('dia');if(validDate(q)&&q<=current)day=q;
-if(new URLSearchParams(location.search).get('categoria')==='politica')cat='politica';
+const requestedCategory=new URLSearchParams(location.search).get('categoria');if(['politica','amesc','policia','esporte','escolas'].includes(requestedCategory))cat=requestedCategory;
 const nav=[...document.querySelectorAll('.main-nav .nav-link[data-filter]')],select=$('city-select'),headline=document.querySelector('.headline'),grid=$('news-grid'),schools=$('escolas'),latest=document.querySelector('.sidebar .latest'),note=$('filter-note'),breaking=$('breaking-text');
 function slug(el){for(const a of el.querySelectorAll('a[href]')){const u=new URL(a.getAttribute('href'),location.href);if(u.origin!==location.origin)continue;const p=u.pathname.match(/^\/(?:noticias\/)?([a-z0-9-]+)\.html$/);if(p&&bySlug.has(p[1]))return p[1]}return null}
 const category=(rec,el)=>el?.dataset.cat||rec.data_cat|| (rec.secao==='escolas'?'escolas':rec.categoria_key==='policia'?'policia':rec.categoria_key==='esporte'?'esporte':rec.cidade_key==='torres'?'torres':'amesc');
@@ -45,7 +45,7 @@ async function fetchNews(){if(loading)return;loading=true;try{const r=await fetc
 function clock(){const t=today();if(t!==current){const follow=day===current;current=t;if(follow)setDay(t);else render();fetchNews()}}
 $('ed-prev').addEventListener('click',()=>setDay(shift(day,-1)));$('ed-next').addEventListener('click',()=>setDay(shift(day,1)));$('ed-today').addEventListener('click',()=>setDay(current));$('ed-picker').addEventListener('change',e=>setDay(e.target.value));
 document.querySelector('.main-nav a[href="#escolas"]')?.addEventListener('click',e=>{e.preventDefault();cat='escolas';city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
-function syncCategoryURL(){const u=new URL(location.href);if(cat==='politica')u.searchParams.set('categoria','politica');else u.searchParams.delete('categoria');history.replaceState(null,'',u)}
+function syncCategoryURL(){const u=new URL(location.href);if(cat!=='todas')u.searchParams.set('categoria',cat);else u.searchParams.delete('categoria');history.replaceState(null,'',u)}
 nav.forEach(b=>b.addEventListener('click',()=>{cat=b.dataset.filter;city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})}));select?.addEventListener('change',()=>{city=select.value;if(cat!=='politica')cat='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
 $('home-previous')?.addEventListener('click',()=>setDay(shift(day,-1)));
  let tickerPaused=matchMedia('(prefers-reduced-motion: reduce)').matches;
