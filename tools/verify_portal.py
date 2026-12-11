@@ -41,6 +41,17 @@ def check():
  for key,pat in [('city',CITY),('logo',LOGO),('footer',FOOT),('nav',NAV)]:
   expect(block(h,pat)==manifest[key],'Home protected block changed: '+key)
  expect('/portal-compartilhar.jpg' in h,'Missing home OG')
+ home_cities=re.findall(r'<option value="([^"]+)">',block(h,CITY))
+ expected_cities=set(home_cities)-{'todas'}
+ expect(len(home_cities)==18 and len(expected_cities)==17 and 'maracaja' in expected_cities,'Municipal coverage incomplete')
+ weather=text(ROOT/'tempo.html') if (ROOT/'tempo.html').is_file() else ''
+ wx=re.search(r'<select[^>]*id="wx-city"[^>]*>[\s\S]*?</select>',weather)
+ expect(bool(wx) and set(re.findall(r'<option value="([^"]+)"',wx.group(0)))==expected_cities,'Weather municipal coverage mismatch')
+ ibge=json.loads(text(ROOT/'cidades.json')) if (ROOT/'cidades.json').is_file() else {'cidades':[]}
+ expect(len(ibge['cidades'])==17 and {c['slug'] for c in ibge['cidades']}==expected_cities,'IBGE municipal coverage mismatch')
+ expect(any(c['slug']=='maracaja' and c['ibge']=='4210407' for c in ibge['cidades']),'IBGE Maracaja missing')
+ expect((ROOT/'radar.js').is_file() and set(re.findall(r'"([a-z-]+)":\[-?\d',text(ROOT/'radar.js')))==expected_cities,'Radar municipal coverage mismatch')
+ expect((ROOT/'tempo-api.php').is_file() and set(re.findall(r"'([a-z-]+)'=>\[-?\d",text(ROOT/'tempo-api.php')))==expected_cities,'MET municipal coverage mismatch')
  j=json.loads(text(ROOT/'noticias.json')); slugs=[x['slug'] for x in j]
  expect(len(slugs)==len(set(slugs)),'Duplicate news slug')
  expect(set(manifest['slugs'])<=set(slugs),'Lost news record(s)')
@@ -69,6 +80,6 @@ def check():
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))
  if errors:
   print('\n'.join(errors));return 1
- print(f'PASS: {len(slugs)} news records, {len(pages)} HTML pages, 17 city options, protected assets and navigation.')
+ print(f'PASS: {len(slugs)} news records, {len(pages)} HTML pages, 18 city options, protected assets and navigation.')
  return 0
 if __name__=='__main__':sys.exit(check())

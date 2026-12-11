@@ -7,7 +7,7 @@ def fetch(url):
  with u.urlopen(u.Request(url,headers={'User-Agent':'PortalLivreSom/1.0 (+https://portal.livresom.com/)'}),timeout=30) as f:return json.load(f)
 def norm(s):return ''.join(c for c in unicodedata.normalize('NFD',s.casefold()) if not unicodedata.combining(c)).replace('/rs','').strip()
 options=re.findall(r'<option value="([^"]+)">([^<]+)</option>',(R/'index.html').read_text(encoding='utf-8'))
-assert len(options)==17
+assert len(options)==18
 municipios=[]
 for uf in (42,43):municipios.extend((uf,m) for m in fetch(f'https://servicodados.ibge.gov.br/api/v1/localidades/estados/{uf}/municipios'))
 cities=[]
@@ -21,7 +21,7 @@ ids=','.join(c['ibge'] for c in cities)
 base='https://apisidra.ibge.gov.br/values/'
 paths={'censo':f't/4714/n6/{ids}/v/93,6318,614/p/2022','estimativa':f't/6579/n6/{ids}/v/9324/p/last','historico':f't/202/n6/{ids}/v/93/p/2010'}
 data={k:fetch(base+p)[1:] for k,p in paths.items()}
-for k,rows in data.items():assert len(rows)==(48 if k=='censo' else 16),(k,len(rows))
+for k,rows in data.items():assert len(rows)==(51 if k=='censo' else 17),(k,len(rows))
 years={x['D3C'] for x in data['estimativa']};assert len(years)==1
 year=int(years.pop());assert year>=2026
 for c in cities:

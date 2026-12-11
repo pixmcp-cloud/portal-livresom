@@ -125,3 +125,6 @@ Conferência somente leitura: 63 entradas medidas/tentadas, 45 divergências aci
 - Titular aprovou o resultado visual mais recente. Não repetir etapas homologadas nem alterar design sem nova autorização.
 - Limitações: teste em navegador não equivale a teste em aparelho físico; disponibilidade dos dados meteorológicos externos varia; qualidade das vozes nativas varia. SEO/Google Notícias, sistema comercial operacional e métricas reais não são declarados concluídos neste documento.
 - Esta consolidação altera apenas documentação. Nenhuma página, script, notícia, áudio, imagem, configuração ou credencial é modificada. Sem gastos adicionais.
+
+## Ampliação de cobertura — Maracajá (11/12/2026)
+Maracajá integra os 15 municípios da AMESC; cobertura total: 17 municípios (AMESC + Criciúma e Torres), 18 opções no filtro contando Todas. Slug maracaja, código IBGE 4210407. Muse deve incluir a prefeitura, Câmara, comunidade e fontes locais na pesquisa diária, classificar cidade_key/data_city como maracaja quando pertinente, sem inventar matérias ou alterar as antigas. Cobertura comercial municipal disponível nas mesmas condições existentes, sem mudança de preços. Indicadores SIDRA oficiais de 2010, 2022 e estimativa 2026; radar e MET usam ponto municipal aproximado -28.8475, -49.4539. Não atribuir previsão a estação local. Preservar os demais municípios.

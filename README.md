@@ -36,7 +36,7 @@ GOES-19 GeoColor NOAA/CIRA, setor sul da América do Sul, imagens originais com 
 Consulta do catálogo NOAA pela Hostinger retornou 503; substituída pelo MP4 oficial rolante de 900×540, diretamente no navegador, controles nativos e carregamento sob demanda. Consulta HEAD verifica atualização do arquivo (não horário de observação); RSS independente permanece funcional. Não usar o endpoint sat legado, que retorna 410.
 
 ## Cidades — dados IBGE
-Aba /cidades.html com 16 municípios, tabelas oficiais SIDRA 4714 (Censo, área e densidade 2022), 202 (Censo 2010), 6579 (última estimativa anual, 2026). Snapshot cidades.json versionado. Atualizar apenas em QA com python tools/fetch_cidades.py, validar fonte, ano, 16 IDs e diff, atualizar manifesto autorizado e Log Mestre. Não confundir estimativa com Censo nem atribuir área/densidade de 2022 a ano posterior.
+Aba /cidades.html com 17 municípios, tabelas oficiais SIDRA 4714 (Censo, área e densidade 2022), 202 (Censo 2010), 6579 (última estimativa anual, 2026). Snapshot cidades.json versionado. Atualizar apenas em QA com python tools/fetch_cidades.py, validar fonte, ano, 17 IDs e diff, atualizar manifesto autorizado e Log Mestre. Não confundir estimativa com Censo nem atribuir área/densidade de 2022 a ano posterior.
 
 ## Edições diárias e diagramação editorial
 A home abre na data corrente de America/Sao_Paulo, filtra manchete, cards, lateral e breaking pelo campo data de noticias.json (data editorial). À meia-noite troca automaticamente somente se o leitor estiver na edição atual; arquivo por data mantém todas as URLs. Muse: preservar app.js, editorial.css, controles ed-* e o manifesto. Não recolocar horóscopo ou previsão completa na home. Atualizar horoscopo.html somente dentro dos marcadores HOROSCOPO-INICIO/FIM, manter 12 signos e data real, não regenerar o layout. Atualizar noticias.json e páginas individuais juntas; não excluir registros nem inventar datas.
@@ -76,3 +76,6 @@ Preservar os assets /portal-nav.css?v=1 e /portal-nav.js?v=3 nas páginas com na
 
 ## Referência consolidada — 11/12/2026
 Consultar [Estado oficial do Portal LivreSom](docs/ESTADO-OFICIAL-PORTAL.md) antes de intervir. Preservar o menu com nuvem e raio, radar ampliável, player aprovado e locutores por editoria. O catálogo de áudio deve acompanhar toda renarração, inclusive substituição do mesmo MP3. A data do horóscopo deve ser DD/MM/AAAA. Não alterar funcionalidades sem autorização.
+
+## Ampliação de cobertura — Maracajá (11/12/2026)
+Maracajá integra os 15 municípios da AMESC; cobertura total: 17 municípios (AMESC + Criciúma e Torres), 18 opções no filtro contando Todas. Slug maracaja, código IBGE 4210407. Muse deve incluir a prefeitura, Câmara, comunidade e fontes locais na pesquisa diária, classificar cidade_key/data_city como maracaja quando pertinente, sem inventar matérias ou alterar as antigas. Cobertura comercial municipal disponível nas mesmas condições existentes, sem mudança de preços. Indicadores SIDRA oficiais de 2010, 2022 e estimativa 2026; radar e MET usam ponto municipal aproximado -28.8475, -49.4539. Não atribuir previsão a estação local. Preservar os demais municípios.

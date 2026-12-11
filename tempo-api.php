@@ -14,7 +14,7 @@ function nextAllowed(int $now,array $headers):int {
 function portalMetCities():array {
     // Municipal reference points, not street-level or station observations.
     // Source: kelvins/municipios-brasileiros, revision 503e2f70 (MIT).
-    return ['ararangua'=>[-28.9356,-49.4918],'arroio-do-silva'=>[-28.9806,-49.4237],'gaivota'=>[-29.1527,-49.5841],'criciuma'=>[-28.6723,-49.3729],'ermo'=>[-28.9869,-49.6430],'jacinto-machado'=>[-28.9961,-49.7623],'meleiro'=>[-28.8244,-49.6378],'morro-grande'=>[-28.8006,-49.7214],'passo-de-torres'=>[-29.3099,-49.7220],'praia-grande'=>[-29.1918,-49.9525],'santa-rosa-do-sul'=>[-29.1313,-49.7109],'sao-joao-do-sul'=>[-29.2154,-49.8094],'sombrio'=>[-29.1080,-49.6328],'timbe-do-sul'=>[-28.8287,-49.8420],'torres'=>[-29.3334,-49.7333],'turvo'=>[-28.9272,-49.6831]];
+    return ['ararangua'=>[-28.9356,-49.4918],'arroio-do-silva'=>[-28.9806,-49.4237],'gaivota'=>[-29.1527,-49.5841],'criciuma'=>[-28.6723,-49.3729],'ermo'=>[-28.9869,-49.6430],'jacinto-machado'=>[-28.9961,-49.7623],'maracaja'=>[-28.8475,-49.4539],'meleiro'=>[-28.8244,-49.6378],'morro-grande'=>[-28.8006,-49.7214],'passo-de-torres'=>[-29.3099,-49.7220],'praia-grande'=>[-29.1918,-49.9525],'santa-rosa-do-sul'=>[-29.1313,-49.7109],'sao-joao-do-sul'=>[-29.2154,-49.8094],'sombrio'=>[-29.1080,-49.6328],'timbe-do-sul'=>[-28.8287,-49.8420],'torres'=>[-29.3334,-49.7333],'turvo'=>[-28.9272,-49.6831]];
 }
 function validForecast($data,int $now):bool {
     if(!is_array($data))return false;

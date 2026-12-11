@@ -62,7 +62,7 @@ Caso encontre algum problema estrutural, documente-o no Log Mestre e informe o p
 
 ## 4. Cobertura jornalística
 
-Pesquise diariamente acontecimentos relevantes nos seguintes 16 municípios:
+Pesquise diariamente acontecimentos relevantes nos seguintes 17 municípios:
 
 - Araranguá
 - Balneário Arroio do Silva
@@ -70,6 +70,7 @@ Pesquise diariamente acontecimentos relevantes nos seguintes 16 municípios:
 - Criciúma
 - Ermo
 - Jacinto Machado
+- Maracajá
 - Meleiro
 - Morro Grande
 - Passo de Torres
@@ -321,7 +322,7 @@ Não altere APIs, fontes meteorológicas, scripts ou configurações.
 - Indicadores populacionais.
 - Comparativos municipais.
 - Gráficos e tabelas.
-- Seleção dos 16 municípios.
+- Seleção dos 17 municípios.
 
 Não invente ou substitua indicadores oficiais.
 
@@ -476,7 +477,7 @@ Esta ordem permanece válida para todas as futuras atualizações editoriais do 
 
 ## Adendo editorial autorizado — Política
 
-A editoria POLÍTICA é a primeira categoria jornalística, imediatamente após Início. Priorizar diariamente decisões do Governo de Santa Catarina, Assembleia Legislativa, Governo Federal e Congresso Nacional com relevância pública, além da política regional. Cobrir medidas, projetos, orçamento, serviços, fiscalizações e seus efeitos concretos; distinguir proposta, aprovação e execução. Manter independência editorial, consultar fontes oficiais e contraditório quando pertinente, sem propaganda partidária nem inventar fatos. Classificar as matérias políticas com categoria_key igual a politica em noticias.json; preservar cidade ou abrangência regional verdadeira, data, página individual, narração e WhatsApp. Para pautas estaduais e federais sem município específico, utilizar cidade_key regiao e identificação textual da abrangência. Não mudar as 17 opções do seletor municipal. A aba respeita a edição diária e o arquivo por data; não republicar material antigo como atual. Preservar o botão e o filtro no layout oficial.
+A editoria POLÍTICA é a primeira categoria jornalística, imediatamente após Início. Priorizar diariamente decisões do Governo de Santa Catarina, Assembleia Legislativa, Governo Federal e Congresso Nacional com relevância pública, além da política regional. Cobrir medidas, projetos, orçamento, serviços, fiscalizações e seus efeitos concretos; distinguir proposta, aprovação e execução. Manter independência editorial, consultar fontes oficiais e contraditório quando pertinente, sem propaganda partidária nem inventar fatos. Classificar as matérias políticas com categoria_key igual a politica em noticias.json; preservar cidade ou abrangência regional verdadeira, data, página individual, narração e WhatsApp. Para pautas estaduais e federais sem município específico, utilizar cidade_key regiao e identificação textual da abrangência. Não mudar as 18 opções do seletor municipal. A aba respeita a edição diária e o arquivo por data; não republicar material antigo como atual. Preservar o botão e o filtro no layout oficial.
 
 ## Adendo — áudio direto na home
 Manter home-audio.json atualizado com caminho e duração real dos MP3 (python tools/build_home_audio.py ou medição efetiva equivalente). Não alterar os cartões nem o player aprovado. Preservar todas as entradas anteriores.
@@ -486,3 +487,6 @@ Preservar os assets /portal-nav.css?v=1 e /portal-nav.js?v=3 nas páginas com na
 
 ## Referência consolidada — 11/12/2026
 Consultar [Estado oficial do Portal LivreSom](docs/ESTADO-OFICIAL-PORTAL.md) antes de intervir. Preservar o menu com nuvem e raio, radar ampliável, player aprovado e locutores por editoria. O catálogo de áudio deve acompanhar toda renarração, inclusive substituição do mesmo MP3. A data do horóscopo deve ser DD/MM/AAAA. Não alterar funcionalidades sem autorização.
+
+## Ampliação de cobertura — Maracajá (11/12/2026)
+Maracajá integra os 15 municípios da AMESC; cobertura total: 17 municípios (AMESC + Criciúma e Torres), 18 opções no filtro contando Todas. Slug maracaja, código IBGE 4210407. Muse deve incluir a prefeitura, Câmara, comunidade e fontes locais na pesquisa diária, classificar cidade_key/data_city como maracaja quando pertinente, sem inventar matérias ou alterar as antigas. Cobertura comercial municipal disponível nas mesmas condições existentes, sem mudança de preços. Indicadores SIDRA oficiais de 2010, 2022 e estimativa 2026; radar e MET usam ponto municipal aproximado -28.8475, -49.4539. Não atribuir previsão a estação local. Preservar os demais municípios.
