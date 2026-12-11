@@ -347,3 +347,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Ordem do titular: aplicar referência móvel com foto à direita, botão vermelho 3D abaixo, duração real, reprodução direta e compartilhamento individual. Player único na home, pausa ao trocar notícia ou ocultar seleção, animação com respeito a movimento reduzido, fallback para leitor individual. Catálogo medido por ffprobe e instruções do Muse atualizadas. Player individual, notícias, MP3 e editorias preservados. QA pendente. Sem gastos.
 
 - QA local aprovado em Chrome 320/390/768/1440 px, 10 cartões da edição 11/12: duração medida, compartilhar individual, reprodução direta com clique, troca entre notícias, pausa e retomada, mudança de edição e filtro Política, sem overflow; 51 durações verificadas por ffprobe. Onze regressões bloqueadas. Player individual e MP3 não alterados. Publicação seletiva.
+
+### 2026-12-11 01:53:17 -03:00 — ChatGPT / Commander — Homologação pública dos cartões com áudio direto
+
+- Publicação em 5d35399, após reconciliação do registro do Muse. Oito arquivos públicos coincidem com GitHub. Chrome 320/390/768/1440 px: 10 cartões da edição 11/12, reprodução real, alternância exclusiva, pausa/retomada, duração verdadeira, botão abaixo da miniatura, links individuais de compartilhamento e filtro por data/Política aprovados. 51 MP3 medidos; player individual, notícias e áudios preservados. Validação em navegador, não aparelho físico. Sem gastos. Status: publicado e homologado.
