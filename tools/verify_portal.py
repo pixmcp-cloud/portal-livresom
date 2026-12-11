@@ -5,7 +5,7 @@ import hashlib,json,re,sys
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://portal.livresom.com/'
 def text(p):return p.read_text(encoding='utf-8')
-def digest(p):return hashlib.sha256(text(p).encode("utf-8") if p.suffix==".css" or p.name in ("tempo.html","tempo.js","tempo-api.php","radar.js","radar-api.php","central.js","central-api.php","weather-clips.js","tempo-layout.js","comercial.php","cidades.html","cidades.js","cidades.json","app.js") else p.read_bytes()).hexdigest()
+def digest(p):return hashlib.sha256(text(p).encode("utf-8") if p.suffix==".css" or p.name in ("tempo.html","tempo.js","tempo-api.php","radar.js","radar-api.php","central.js","central-api.php","weather-clips.js","tempo-layout.js","leitor-noticias.js","comercial.php","cidades.html","cidades.js","cidades.json","app.js") else p.read_bytes()).hexdigest()
 def block(h,pattern):
  m=re.search(pattern,h,re.S); return re.sub(r'\s+',' ',m.group(0)).strip() if m else ''
 CITY=r'<section\b[^>]*class="city-filter"[\s\S]*?</section>'
@@ -31,6 +31,7 @@ def check():
  expect(len(re.findall(r'<article\b',h))>=manifest['min_home_articles'],'Home article count decreased')
  expect('id="horoscopo"' not in h and 'id="tempo" class="weather-section"' not in h,'Services leaked into home')
  expect('id="ed-date"' in h and 'id="ed-prev"' in h,'Daily edition controls missing')
+ expect('/home-desk.css' in h and 'id="home-empty"' in h and 'data-ad-slot="home-after-headline"' in h,'Home desk missing')
  mp=ROOT/'videos.html'
  expect(mp.is_file() and 'id="videos"' in text(mp) and 'id="tv-amesc"' in text(mp) and 'id="videos"' not in h and 'id="tv-amesc"' not in h,'Media services missing or leaked into home')
  hp=ROOT/'horoscopo.html'
@@ -44,6 +45,7 @@ def check():
   expect('/logo-portal.webp' in h and '/favicon.png' in h,'Brand missing '+p.name)
   if p.name!='index.html':
    expect('wa.me/' in h or 'api.whatsapp.com/' in h,'WhatsApp missing '+p.name)
+   expect('/leitor-noticias.js' in h and '/leitor-noticias.css' in h,'Audio accessibility missing '+p.name)
   if p.name=='salvetti-gaivota.html':
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))
  if errors:

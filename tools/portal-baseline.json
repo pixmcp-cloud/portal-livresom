@@ -10,7 +10,7 @@
     "salvetti-cerimonia.webp": "f74979b9d568970d660194be20cbf0ba9a1b32a2a8c2c192b4063b1f67024744",
     "salvetti-compartilhar.jpg": "2da2c71a4ed7ed23671316f65ab47f36cdbe24a1b52089aed9334bbc48f1efb6",
     "salvetti-video.mp4": "6c57f570012dbc61bb8c211e635d7d1f439a6c25f604c1c7e848c87c3da445f7",
-    "app.js": "610fcdc4c30428c361462d3bab3ad64cfd3d56f493c823776831f3161c7fef0d",
+    "app.js": "62efecf6ac7747c82afa73ae710a06dc051e82496cb8f0c8159b1053b10e4d97",
     "tempo.html": "dec0753f77cb346adbf234697852978b31f309171496dd01dbfd1f1f0bca907c",
     "tempo.css": "530a84b171284fb7c3b0b9bdeb0abe2c12a4c3175bde12b6e5307006a0a64454",
     "tempo.js": "6520e30a8a166f56aa3b0423ebb8a2e0570e3a62ef640994a73c81f4a279590a",
@@ -40,7 +40,10 @@
     "weather-clips/sun.mp4": "32d62c127221433aa44a03fb6683d32ee8d34df2e79bac66743f3561fc93fca4",
     "weather-clips/wind.mp4": "e45826a3da952e1cd7b31f8ca3cc6087449eca308e0962f7d0483d701ae88816",
     "comercial.php": "89b02d8127d19250d82af64635faeaf5f6f2dbb32d37c027583c3c470286d86d",
-    "tempo-layout.js": "9599edc4796c3cef92997965558f4b9b8abbbac336bb1d96daefdb29942a86a1"
+    "tempo-layout.js": "9599edc4796c3cef92997965558f4b9b8abbbac336bb1d96daefdb29942a86a1",
+    "leitor-noticias.js": "9aa8d5579397494a125a7e170f87188f62037889fbee75781ebef001e9b4e981",
+    "leitor-noticias.css": "64fa19ebe7015e94691b2e30b6ccfd93fdcf17cc7d9dc36b0115f4a0e70ad67a",
+    "home-desk.css": "7bb7176b27f1043030fc4486a88461e07dc85ba8e4d7a8c58d4a889e7cb7aca9"
   },
   "city": "<section class=\"city-filter\" aria-label=\"Filtrar notícias por cidade\"> <div class=\"city-filter-inner\"> <label class=\"city-filter-label\" for=\"city-select\">Filtrar por cidade</label> <select class=\"city-select\" id=\"city-select\"> <option value=\"todas\">Todas as cidades</option> <option value=\"ararangua\">Araranguá</option> <option value=\"arroio-do-silva\">Balneário Arroio do Silva</option> <option value=\"gaivota\">Balneário Gaivota</option> <option value=\"criciuma\">Criciúma</option> <option value=\"ermo\">Ermo</option> <option value=\"jacinto-machado\">Jacinto Machado</option> <option value=\"meleiro\">Meleiro</option> <option value=\"morro-grande\">Morro Grande</option> <option value=\"passo-de-torres\">Passo de Torres</option> <option value=\"praia-grande\">Praia Grande</option> <option value=\"santa-rosa-do-sul\">Santa Rosa do Sul</option> <option value=\"sao-joao-do-sul\">São João do Sul</option> <option value=\"sombrio\">Sombrio</option> <option value=\"timbe-do-sul\">Timbé do Sul</option> <option value=\"torres\">Torres/RS</option> <option value=\"turvo\">Turvo</option> </select> </div> </section>",
   "logo": "<a href=\"#inicio\" class=\"logo\"><img src=\"/logo-portal.webp?v=20261210-identidade-final2\" alt=\"Portal LivreSom\" style=\"display:block;width:min(440px,85vw);height:auto;margin:auto\"></a>",

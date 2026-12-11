@@ -51,3 +51,9 @@ Incorporação oficial https://weatherscope.com/embed autorizada gratuitamente p
 
 ## Diagramação Tempo (mobile-first)
 Previsão, métricas, link Defesa Civil, 24 horas e sete dias antes do monitoramento. Radar, GOES-19 e avisos em abas acessíveis com links diretos; demonstrações recolhidas (12 estados), retorno explícito ao modo real. Não alterar identidade, fontes, avisos nem os clipes.
+
+## Leitura acessível
+Cada nova página jornalística deve manter /leitor-noticias.css e /leitor-noticias.js. O leitor usa Web Speech API do navegador, prioriza voz pt-BR, sem API comercial. O texto do título e corpo é narrado em trechos, sem anúncios ou matérias relacionadas. Pausa repete o trecho ao continuar. Disponibilidade da voz depende do dispositivo; não alterar os textos ou links de compartilhamento.
+
+## Home editorial compacta
+Preservar home-desk.css, identidade e marcadores GERADOR. Resumos compactados apenas na apresentação, links Ler/Ouvir para páginas completas. Arquivo com rótulo de data e aviso em manchete histórica; sem notícias antigas inseridas automaticamente. Espaços data-ad-slot permanecem ocultos até contratação e implantação do sistema comercial. Não ativar anúncios sem autorização.
