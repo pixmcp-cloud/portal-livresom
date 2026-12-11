@@ -218,5 +218,13 @@
   "viva-o-natal-ararangua-sombrio-fim-de-semana": {
     "seconds": 106.96,
     "src": "/audios/viva-o-natal-ararangua-sombrio-fim-de-semana.mp3"
+  },
+  "operacao-alem-da-divisa-passo-de-torres-torres": {
+    "src": "/audios/operacao-alem-da-divisa-passo-de-torres-torres.mp3",
+    "seconds": 119
+  },
+  "criciuma-30-quilometros-limpeza-rios-2026": {
+    "src": "/audios/criciuma-30-quilometros-limpeza-rios-2026.mp3",
+    "seconds": 118
   }
 }
