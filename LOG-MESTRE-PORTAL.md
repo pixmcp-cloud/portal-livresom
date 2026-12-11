@@ -235,3 +235,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-11 00:22:39 -03:00 — ChatGPT / Commander — Separação da proposta comercial e simulador interno
 
 - Titular solicitou retirar projeções de receita da apresentação destinada a anunciantes. Removidos simulador e script da apresentação compartilhável; ferramenta preservada separadamente em arquivo local privado, fora do Git e da hospedagem. Mantidos planos, preços, cotas e demonstrações, mesma chave de acesso e proteção criptográfica. QA local de privacidade aprovado. Nenhuma alteração editorial. Sem gastos. Publicação e conferência pública a seguir.
+
+- Homologação pública: PR #18 integrado em d57f529. Conteúdo autenticado coincide integralmente com a apresentação sem simulador; acesso anônimo e chave incorreta não revelam preços; cabeçalhos e ausência de links públicos preservados. Mesmo link comercial. Simulador interno salvo somente no computador do titular. Sem gastos.
