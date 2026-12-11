@@ -536,3 +536,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes ao vivo: página HTTP 200 com meta única e carrossel; capa e 4 fotos HTTP 200 image/jpeg; MP3 HTTP 200 audio/mpeg com tamanho e MD5 idênticos ao local; noticias.json ao vivo com 59 registros e Alpha destaque no topo.
 - Instagram: carrossel gerado com a matéria na frente e metadados limpos, mas publicação recusada novamente (HTTP 403 Account Action Required, mesmo bloqueio das 11h). Nada publicado; slugs removidos do instagram/log.json para a próxima rodada. Pendência: Maikon abrir o @portal.livresom no app e resolver a verificação da conta.
 - Status: portal publicado e verificado; Instagram pendente por bloqueio da plataforma.
+
+## 2026-12-11 11:52 -03 — Muse (Miss Minutes) — Fonte das matérias de réveillon corrigida para Jorge Pimentel
+- Objetivo: Maikon questionou a fonte "Réveillon no Brasil 2027" (site reveillonnobrasil.com) nas matérias de réveillon e determinou: fonte é o jornalista Jorge Pimentel.
+- Correção: fonte trocada para "Jornalista Jorge Pimentel" nas duas matérias (reveillon-gaivota-tres-dias e reveillon-ararangua-dazaranha), na página e no noticias.json. Nenhum outro conteúdo alterado.
+- Testes: páginas ao vivo exibindo a nova fonte.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
