@@ -67,3 +67,6 @@ Antes de qualquer atualização jornalística, consulte integralmente a [Ordem M
 
 ## Editoria Política
 Primeira categoria jornalística após Início; cobertura estadual, federal e regional, categoria_key politica. Seguir o adendo em [ORDEM-MESTRE-MUSE.md](ORDEM-MESTRE-MUSE.md). Acesso direto: /?categoria=politica. Preservar filtro diário e municipal.
+
+## Áudio direto nos cartões da home
+Preservar home-audio.js, home-desk.css e o catálogo home-audio.json. Após publicar novas narrações, atualizar o catálogo com python tools/build_home_audio.py (ffprobe) ou durações efetivamente verificadas dos MP3, conforme docs/MUSE-AUDIO.md. Não inventar duração. Se o catálogo ainda não contiver uma matéria, o botão consulta seu metadado ao tocar; se não houver MP3 válido, abre o leitor individual. Apenas uma narração toca por vez.

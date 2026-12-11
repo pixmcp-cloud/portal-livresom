@@ -10,7 +10,7 @@
     "salvetti-cerimonia.webp": "f74979b9d568970d660194be20cbf0ba9a1b32a2a8c2c192b4063b1f67024744",
     "salvetti-compartilhar.jpg": "2da2c71a4ed7ed23671316f65ab47f36cdbe24a1b52089aed9334bbc48f1efb6",
     "salvetti-video.mp4": "6c57f570012dbc61bb8c211e635d7d1f439a6c25f604c1c7e848c87c3da445f7",
-    "app.js": "66d2dc53f2ded194525de51be9422e0b14540a6fae276f01a8cd9f66ca38527d",
+    "app.js": "c32bd2b5345263fd134e6e79a71250c4820c8b13b08241aafee3669e2727d95e",
     "tempo.html": "dec0753f77cb346adbf234697852978b31f309171496dd01dbfd1f1f0bca907c",
     "tempo.css": "530a84b171284fb7c3b0b9bdeb0abe2c12a4c3175bde12b6e5307006a0a64454",
     "tempo.js": "6520e30a8a166f56aa3b0423ebb8a2e0570e3a62ef640994a73c81f4a279590a",
@@ -43,7 +43,8 @@
     "tempo-layout.js": "9599edc4796c3cef92997965558f4b9b8abbbac336bb1d96daefdb29942a86a1",
     "leitor-noticias.js": "786848024e3dce8874b8222d867bd43d3d8a79cc6520ae17464f7c43e457a844",
     "leitor-noticias.css": "e11500245642dad5f3be781a99d3f67ed971a6a65b459192d41ea6d5cf0b016f",
-    "home-desk.css": "7bb7176b27f1043030fc4486a88461e07dc85ba8e4d7a8c58d4a889e7cb7aca9"
+    "home-desk.css": "ee7c1c2abc4f96b5cfeda6d0e547efba191a453bd59c5663ba610614b04496df",
+    "home-audio.js": "09e5f172ba2070b7e973cc94e1fbbfa04b0042f7b8c9016860e6c005658cfcad"
   },
   "city": "<section class=\"city-filter\" aria-label=\"Filtrar notícias por cidade\"> <div class=\"city-filter-inner\"> <label class=\"city-filter-label\" for=\"city-select\">Filtrar por cidade</label> <select class=\"city-select\" id=\"city-select\"> <option value=\"todas\">Todas as cidades</option> <option value=\"ararangua\">Araranguá</option> <option value=\"arroio-do-silva\">Balneário Arroio do Silva</option> <option value=\"gaivota\">Balneário Gaivota</option> <option value=\"criciuma\">Criciúma</option> <option value=\"ermo\">Ermo</option> <option value=\"jacinto-machado\">Jacinto Machado</option> <option value=\"meleiro\">Meleiro</option> <option value=\"morro-grande\">Morro Grande</option> <option value=\"passo-de-torres\">Passo de Torres</option> <option value=\"praia-grande\">Praia Grande</option> <option value=\"santa-rosa-do-sul\">Santa Rosa do Sul</option> <option value=\"sao-joao-do-sul\">São João do Sul</option> <option value=\"sombrio\">Sombrio</option> <option value=\"timbe-do-sul\">Timbé do Sul</option> <option value=\"torres\">Torres/RS</option> <option value=\"turvo\">Turvo</option> </select> </div> </section>",
   "logo": "<a href=\"#inicio\" class=\"logo\"><img src=\"/logo-portal.webp?v=20261210-identidade-final2\" alt=\"Portal LivreSom\" style=\"display:block;width:min(440px,85vw);height:auto;margin:auto\"></a>",

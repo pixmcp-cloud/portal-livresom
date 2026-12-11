@@ -12,3 +12,6 @@
 6. Publique MP3, HTML, registro de noticias.json, imagens e demais arquivos editoriais necessários no mesmo conjunto de mudanças. Não altere o manifesto de proteção, scripts ou layout para atualizar notícias. Execute python tools/verify_portal.py antes do commit; valide também o MP3 com um decodificador real, pois o guard apenas confere caminho, presença, tamanho e cabeçalho.
 7. Após publicação, confira HTTPS, tipo audio/mpeg (ou equivalente), reprodução, busca na linha do tempo e fallback em celular. Registre data/hora, slug, duração, arquivo e resultado no Log Mestre. Não prometa armazenamento ou tráfego ilimitado; monitore a hospedagem.
 8. Se não houver narração pronta, publique normalmente sem meta portal:audio. Nunca use arquivo fictício, áudio de outra reportagem ou narração de teste no portal.
+
+## Catálogo de áudio da home
+Após adicionar ou corrigir MP3, execute python tools/build_home_audio.py com ffprobe disponível e inclua home-audio.json no commit editorial. Alternativamente, acrescente somente a entrada do slug, com src igual ao meta portal:audio e seconds obtido da duração real do MP3. Nunca estime ou repita duração fictícia. Preserve entradas anteriores e os scripts/estilos protegidos. A home consulta o metadado individual ao tocar quando a entrada ainda não existe.

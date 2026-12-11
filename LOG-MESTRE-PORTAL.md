@@ -341,3 +341,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Status: concluído e publicado (portal + Instagram).
 - Commit: 4f91f885ad617fcab817165ae579981944e4ec3c (noticias.json + 10 páginas + sitemaps); MP3s e imagens em commits separados via upload.
 - Pendências: nenhuma neste ciclo. Próxima edição: 12/12.
+
+### 2026-12-11T01:50:54-03:00 — ChatGPT / Commander — Cartões jornalísticos com áudio direto
+
+- Ordem do titular: aplicar referência móvel com foto à direita, botão vermelho 3D abaixo, duração real, reprodução direta e compartilhamento individual. Player único na home, pausa ao trocar notícia ou ocultar seleção, animação com respeito a movimento reduzido, fallback para leitor individual. Catálogo medido por ffprobe e instruções do Muse atualizadas. Player individual, notícias, MP3 e editorias preservados. QA pendente. Sem gastos.
+
+- QA local aprovado em Chrome 320/390/768/1440 px, 10 cartões da edição 11/12: duração medida, compartilhar individual, reprodução direta com clique, troca entre notícias, pausa e retomada, mudança de edição e filtro Política, sem overflow; 51 durações verificadas por ffprobe. Onze regressões bloqueadas. Player individual e MP3 não alterados. Publicação seletiva.
