@@ -423,3 +423,13 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Arquivos: audios/vozes-por-categoria.json (local), audios/<slug>.mp3 (5).
 - Testes: ao vivo — MP3 Meleiro (Saúde) HTTP 200 audio/mpeg; MP3 37°C (Clima) HTTP 200 audio/mpeg.
 - Status: concluído e publicado.
+
+### 2026-12-11T02:59:00-03:00 — Muse (Miss Minutes) — Correção: MP3 Saúde (Meleiro) não estava no ar
+
+- Agente: Muse (Miss Minutes)
+- Objetivo/autorização: Maikon avisou que as últimas vozes não tinham mudado no portal.
+- Causa: o MP3 meleiro-recebe-nova-ambulancia-saude.mp3 (Saúde, Peculiar Root) estava correto no GitHub (859.661 bytes), mas o site servia uma página HTML de erro (2.970 bytes) — o deploy da Hostinger não tinha sincronizado esse arquivo. Os outros 8 MP3s recentes (4 Trânsito + 1 Saúde + 3 Clima) já estavam corretos ao vivo.
+- Correção: republicado o MP3 do Meleiro para forçar novo deploy; confirmado ao vivo com 859.661 bytes e cabeçalho ID3 válido.
+- Arquivos: audios/meleiro-recebe-nova-ambulancia-saude.mp3.
+- Testes: ao vivo — Meleiro 859.661 bytes (ID3); Trânsito 4/4 OK; Saúde 2/2 OK; Clima 3/3 OK.
+- Status: concluído e publicado.
