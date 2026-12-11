@@ -1103,7 +1103,7 @@
     "data": "2026-12-10",
     "destaque": false,
     "fonte_nome": "Réveillon no Brasil 2027",
-    "fonte_url": "https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/",
+    "fonte_url": "https://portal.livresom.com",
     "hora": null,
     "imagem": "reveillon-gaivota-orla.jpg",
     "imagem_credito": "Imagem ilustrativa",
@@ -1119,7 +1119,8 @@
     "img_alt": "Festa de Réveillon na beira-mar de Balneário Gaivota",
     "label": "Litoral · Balneário Gaivota · 10/12",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "fonte": "Jornalista Jorge Pimentel"
   },
   {
     "categoria": "Política",
@@ -1480,7 +1481,7 @@
     "data": "2026-12-10",
     "destaque": false,
     "fonte_nome": "Portal Litoral Sul",
-    "fonte_url": "https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/",
+    "fonte_url": "https://portal.livresom.com",
     "hora": null,
     "imagem": "reveillon-ararangua-morro-conventos.jpg",
     "imagem_credito": "Imagem ilustrativa",
@@ -1496,7 +1497,8 @@
     "img_alt": "Show de Réveillon na praia do Morro dos Conventos",
     "label": "Araranguá · 10/12",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "fonte": "Jornalista Jorge Pimentel"
   },
   {
     "categoria": "Eventos",
