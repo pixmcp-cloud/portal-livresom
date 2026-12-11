@@ -489,3 +489,11 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Atenção: os embeds estão só no HTML da página (o campo corpo do noticias.json é escapado na renderização); se a página for regenerada um dia, reinserir os vídeos.
 - Testes: página ao vivo HTTP 200 com os dois embeds presentes e meta portal:audio única preservada.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 11:01 -03 — Muse (Miss Minutes) — Matéria da Telemensagem Alpha vira showroom premium
+- Objetivo: a pedido do Maikon, transformar a página da matéria especial da Telemensagem Alpha em showroom premium, com efeito de balões subindo na foto de capa.
+- Arquivo alterado (só esta página, CSS/JS inline escopados; identidade global, index.html e noticias.json intocados): noticias/telemensagem-alpha-homenagem-ao-vivo-criancas-amesc.html
+- O que entrou: (1) EFX de 16 balões coloridos subindo com balanço sobre a foto de capa (CSS/JS, pointer-events none, respeita prefers-reduced-motion); (2) botão CTA verde para o WhatsApp da Alpha com mensagem pré-preenchida citando a matéria; (3) faixa de 4 destaques showroom (Desde 2004, Toda a AMESC, Música exclusiva, Mascote de coração — fatos já presentes no texto, nada inventado); (4) citação de destaque retirada do próprio texto; (5) camada premium: selo da editoria em gradiente vermelho/dourado, capa com zoom lento (Ken Burns), sombra e cantos arredondados, capitular vermelha, h2 com barra em gradiente, vídeos com sombra, revelar ao rolar (IntersectionObserver) e botão flutuante de WhatsApp após rolagem.
+- Atenção: tudo está só no HTML da página; se ela for regenerada um dia a partir do noticias.json, reinserir vídeos, EFX e camada premium.
+- Testes: página ao vivo HTTP 200 com destaques, citação, balões, 2 vídeos, botão flutuante e meta portal:audio única preservada.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
