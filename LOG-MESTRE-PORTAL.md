@@ -593,3 +593,29 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Execução: cron portal-livresom-coletor-horario criado (1h, 17 municípios, arquivo hidden_files/coletor-noticias.md, sem publicar nem avisar, exceto urgente); cron das edições atualizado (consumir a coleta + publicar tudo); selo 🔴 URGENTE pequeno instalado na home (script lê o campo "urgente" do noticias.json e marca o card do feed).
 - Testes: home ao vivo com o selo urgente instalado.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 15:00 -03 — Muse (Miss Minutes) — Edição das 15h (cron portal-livresom-monitoramento-horario)
+- Objetivo: varredura dos 17 municípios + consumo da coleta horária (13:21 e 14:21) e publicação de todas as notícias verificadas; Alpha fixada no topo até o fim do dia (regra temporária).
+- Sincronização: main em ceba361 (coleta horária/volume/URGENTE); noticias.json e LOG-MESTRE sincronizados do publicado (61 registros, Alpha 1ª do array, destaque=true, ordem 18); assets protegidos sincronizados localmente da main para o verify rodar sobre a versão oficial. Horóscopo do dia já renovado (edição 2026-12-11, 12 MP3s Homespun Basket).
+- Notícias adicionadas (13, todas destaque=false, ordens 17,99–17,87, inseridas após a Alpha no array):
+  1. Balneabilidade IMA 200/263 próprios (Saúde, Balneário Arroio do Silva) — relatório novo de 11/12; foto Jonatã Rocha/Secom GOVSC. /noticias/balneabilidade-ima-200-pontos-proprios-sul-sc.html
+  2. Comissão de Saúde AL-RS e transição do hospital de Torres + decisão do FGTS (Saúde, Torres) — Folha do Litoral Norte/Da Praia News/Litoral na Rede. /noticias/hospital-torres-comissao-saude-assembleia-transicao.html
+  3. Criciúma 8–10 reforços e orçamento R$ 30 mi em 2027 (Esporte, Criciúma) — Jornal Panorama SC; ilustrativa IA com camisa amarela. /noticias/criciuma-reforcos-2027-orcamento-30-milhoes.html
+  4. Amrec alerta PEC do ajuste fiscal/Fundeb/FPM (Política, Criciúma) — Portal Litoral Sul, foto Gregori Flauzino. /noticias/amrec-alerta-pec-ajuste-fiscal-fundeb-fpm.html
+  5. Nascimentos superam mortes em Torres e na divisa, IBGE 2025 (Cidade, Torres) — Jornal do Mar. /noticias/nascimentos-superam-mortes-torres-divisa-ibge.html
+  6. MPSC regularização de loteamentos no Extremo Sul (Cidade, Balneário Gaivota) — Santa Catarina em Pauta/MPSC, foto Divulgação/MPSC. /noticias/mpsc-regularizacao-loteamentos-extremo-sul.html
+  7. Operação Verão Bombeiros RS a partir de 18/12 (Cidade, Torres) — O Bairrista. /noticias/operacao-verao-bombeiros-rs-18-dezembro-torres.html
+  8. Câmaras de Passo de Torres (14/12) e São João do Sul (17/12) elegem Mesa 2027 (Política, Passo de Torres) — Jornal do Mar. /noticias/camaras-passo-torres-sao-joao-sul-mesa-diretora-2027.html
+  9. Handebol feminino de Criciúma na semifinal da Liga Nacional vs Pinheiros, 17/12 (Esporte, Criciúma) — O Diário do Rio. /noticias/handebol-feminino-criciuma-semifinal-liga-nacional-pinheiros.html
+  10. Operação Limpa Fios 9,4 t em Criciúma (Cidade) — Portal Litoral Sul, foto Decom/Prefeitura. /noticias/criciuma-limpa-fios-9-toneladas-cabos-2026.html
+  11. Projeto Golfinho com 80+ crianças em Meleiro (Educação) — Portal Litoral Sul. /noticias/projeto-golfinho-meleiro-80-criancas.html
+  12. Comarca de Santa Rosa do Sul 23 anos em 18/12, fórum em reforma (Cidade, Santa Rosa do Sul) — TJSC; ilustrativa IA (foto do TJSC inacessível). /noticias/comarca-santa-rosa-do-sul-23-anos-forum-reforma.html
+  13. Criciúma Futsal vice da Copa SC com público recorde (Esporte, Criciúma) — Jornal Panorama SC, foto real da final. /noticias/criciuma-futsal-vice-copa-santa-catarina-publico-recorde.html
+- Não publicados nesta edição (coleta, ficam para avaliação às 18h): secretária interina de Torres, prova de vida RPPS Torres (prazo 15/12), Robalo Master (05/12) e licitação de pavimentação em Gaivota (divergência de prazo/valor a confirmar no PNCP).
+- Topo fixado preservado: Telemensagem Alpha 1ª do array, destaque=true, ordem 18 (maior do dia), único destaque; selo 📍 Fixado presente na home ao vivo, sem alteração.
+- Áudios: 13 MP3 mono 24 kHz 64 kbps, vozes por categoria (Saúde Peculiar Root; Esporte Bantering Waterfall; Política Irked Stewpot; demais Stalwart Gong), durações 64,9s–158,6s; meta portal:audio única em cada página; home-audio.json atualizado com durações medidas.
+- Arquivos: noticias.json (74 registros), home-audio.json, sitemap.xml, sitemap-news.xml, 13 páginas, 13 imagens, 13 MP3. index.html não tocado; nenhum build() executado; identidade preservada.
+- Commit único via Git Data API: 2486947f1553 (sobre ceba361, sem force push).
+- Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" — divergência pré-existente da logo autorizada pelo Maikon às 11:23; manifesto não alterado. Ao vivo: 13/13 páginas HTTP 200 com meta única; 13/13 MP3 HTTP 200 audio/mpeg com tamanho e hash MD5 iguais ao local; noticias.json ao vivo com 74 registros e Alpha no topo; home HTTP 200 com selo Fixado.
+- Instagram @portal.livresom: carrossel + story gerados uma vez (20261211-1813; balneabilidade, hospital Torres, Criciúma reforços, Amrec, nascimentos IBGE) e com metadados limpos, mas publicação recusada novamente (HTTP 403 Account Action Required). Nada publicado; story não tentado; slugs removidos do instagram/log.json. Pendência: Maikon abrir a conta no app e resolver a verificação.
+- Status: portal publicado e verificado; Instagram pendente por bloqueio da plataforma.
