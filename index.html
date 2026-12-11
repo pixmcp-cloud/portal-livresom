@@ -787,5 +787,29 @@
 
 <script src="/home-audio.js?v=1"></script>
 <script src="app.js?v=20261211-nav"></script>
-<script src="/portal-nav.js?v=3" defer></script></body>
+<script src="/portal-nav.js?v=3" defer></script>
+<style>
+/* Selo de matéria fixada no topo (ordem do Maikon 2026-12-11; remover quando o pin expirar) */
+.selo-fixado{position:absolute;top:8px;left:8px;z-index:5;background:#c8102e;color:#fff;font-weight:800;font-size:13px;padding:5px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35);letter-spacing:.3px;pointer-events:none;}
+</style>
+<script>
+(function(){
+  var slug='telemensagem-alpha-homenagem-ao-vivo-criancas-amesc';
+  function marcar(){
+    var link=document.querySelector('#news-grid a[href*="'+slug+'"]');
+    if(!link)return false;
+    var card=link.closest('.news-card')||link.closest('article');
+    if(!card)return false;
+    if(card.querySelector('.selo-fixado'))return true;
+    var alvo=card.querySelector('.news-thumb')||card;
+    if(getComputedStyle(alvo).position==='static')alvo.style.position='relative';
+    var s=document.createElement('span');s.className='selo-fixado';s.textContent='\u{1F4CD} Fixado';
+    alvo.appendChild(s);return true;
+  }
+  if(marcar())return;
+  var tentativas=0;
+  var timer=setInterval(function(){tentativas++;if(marcar()||tentativas>40)clearInterval(timer);},500);
+})();
+</script>
+</body>
 </html>
