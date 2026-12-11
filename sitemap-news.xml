@@ -109,6 +109,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/gta-6-vendas-santa-catarina.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:30:00-03:00</news:publication_date>
+      <news:title>GTA 6 bate recorde mundial de vendas, mas Santa Catarina não tem número oficial</news:title>
+      <news:keywords>Santa Catarina, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/br-101-interdicao-parcial-criciuma-11-a-13-dezembro.html</loc>
     <news:news>
       <news:publication>
