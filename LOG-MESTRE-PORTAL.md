@@ -519,3 +519,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Regra do padrão premium de merchan atualizada: capa full-bleed no topo da matéria, antes do título, igual à capa do feed.
 - Testes: HTML ao vivo HTTP 200 com a capa antes do h1 e meta portal:audio única.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 11:23 -03 — Muse (Miss Minutes) — Logo do Portal em toda a largura do topo; capa infantil restaurada ao original
+- Esclarecimento do Maikon: a "capa" da ordem das 11:08 era a LOGO do Portal LivreSom no topo (comparada por ele à capa do feed), não a foto da matéria. A capa infantil da matéria da Alpha não tinha problema nenhum e deve ficar como no início, original.
+- Correção de rota: revertidas as alterações na capa infantil (figure de volta à posição original após a data, sem full-bleed, mantidos balões EFX e camada premium aprovados às 11:05).
+- Ajuste da logo (ordem expressa do Maikon): a imagem da logo preenche agora toda a largura do topo, de ponta a ponta, sem margens de figurinha colada — CSS: .masthead .logo-row sem max-width/padding, img width 100%, teto de 340px de altura com object-fit cover no desktop, tagline centralizada abaixo. Aplicado em três lugares: página da matéria da Alpha (inline, efeito imediato), index.html (inline no head, efeito imediato na home) e style.css global (vale para as demais páginas quando o cache de 7 dias do CSS renovar; páginas antigas de matéria só pegam o logo novo após o cache ou com versionamento do style.css — pendência registrada para o ChatGPT).
+- Testes: home e matéria ao vivo HTTP 200 com o CSS da logo presente; capa infantil na posição original, balões e meta portal:audio preservados.
+- Status: publicado via GitHub (artigo, index.html, style.css), deploy Hostinger confirmado.
