@@ -1,6 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/camara-criciuma-sessao-solene-titulos-honorificos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:47:00-03:00</news:publication_date>
+      <news:title>Câmara de Criciúma realiza sessão solene e entrega Títulos Honoríficos</news:title>
+      <news:keywords>Criciúma, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-campea-inedito-catarinense-feminino.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-03:00</news:publication_date>
+      <news:title>Criciúma conquista título inédito do Catarinense Feminino</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/viva-o-natal-ararangua-sombrio-fim-de-semana.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-03:00</news:publication_date>
+      <news:title>Viva o Natal chega a Araranguá e Sombrio neste fim de semana</news:title>
+      <news:keywords>Araranguá, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/camara-sombrio-donisete-lanca-candidatura-presidencia-joelmo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:00-03:00</news:publication_date>
+      <news:title>Donisete lança candidatura à presidência da Câmara de Sombrio contra Joelmo</news:title>
+      <news:keywords>Sombrio, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/samae-ararangua-balanco-2026-obras-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>SAMAE de Araranguá apresenta balanço de 2026 e projeta obras para 2027</news:title>
+      <news:keywords>Araranguá, Infraestrutura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sc-maior-temperatura-primavera-37-graus-criciuma-36.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:39:00-03:00</news:publication_date>
+      <news:title>Santa Catarina registra maior temperatura da primavera, com 37,17°C; Criciúma chega a 36,4°C</news:title>
+      <news:keywords>Região, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/proerd-certifica-228-estudantes-arroio-do-silva.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:20:00-03:00</news:publication_date>
+      <news:title>Proerd certifica 228 estudantes em Balneário Arroio do Silva</news:title>
+      <news:keywords>Balneário Arroio do Silva, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-recebe-nova-ambulancia-saude.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00-03:00</news:publication_date>
+      <news:title>Meleiro recebe nova ambulância e reforça atendimento de saúde</news:title>
+      <news:keywords>Meleiro, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/camara-ararangua-aprova-contas-2025-refis-social-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T10:05:00-03:00</news:publication_date>
+      <news:title>Câmara de Araranguá aprova contas de 2025 e prorroga Refis Social até 2027</news:title>
+      <news:keywords>Araranguá, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/br-101-interdicao-parcial-criciuma-11-a-13-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:01:00-03:00</news:publication_date>
+      <news:title>BR-101 terá interdição parcial em Criciúma entre sexta e domingo</news:title>
+      <news:keywords>Criciúma, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/prefeitura-de-criciuma-remove-mais-de-9-4-toneladas-de-cabos-inativos-das-ruas.html</loc>
     <news:news>
       <news:publication>
@@ -205,6 +325,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/salvetti-gaivota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00-03:00</news:publication_date>
+      <news:title>Rede Salvetti inaugura unidade atacadista em Balneário Gaivota</news:title>
+      <news:keywords>Balneario Gaivota, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/papai-noel-nos-bairros-leva-musica-e-magia-natalina-a-praia-paraiso-em-torres-ne.html</loc>
     <news:news>
       <news:publication>
@@ -298,18 +430,6 @@
       <news:publication_date>2026-12-10T12:00:00-03:00</news:publication_date>
       <news:title>Passo de Torres terá Banda Indústria Nacional na virada, na beira-mar</news:title>
       <news:keywords>Passo de Torres, Eventos</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/salvetti-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:00:00-03:00</news:publication_date>
-      <news:title>Rede Salvetti inaugura unidade atacadista em Balneário Gaivota</news:title>
-      <news:keywords>Balneario Gaivota, Economia</news:keywords>
     </news:news>
   </url>
   <url>
