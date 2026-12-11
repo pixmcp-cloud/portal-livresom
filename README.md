@@ -22,3 +22,6 @@ ChatGPT, Muse e demais agentes devem ler e atualizar [LOG-MESTRE-PORTAL.md](LOG-
 
 ## Conformidade da fonte meteorológica (10/12/2026)
 MET Norway Locationforecast 2.0: uso comercial gratuito com atribuição CC BY 4.0, termos revisados em 05/11/2026. Cache por cidade de no mínimo 3 horas, respeitando Expires/Retry-After, If-Modified-Since, identificação do portal, HTTPS, cache privado e apenas uma consulta externa simultânea. Coordenadas municipais: kelvins/municipios-brasileiros, revisão 503e2f70. Modelo regional ECMWF (~9 km), não radar local. Testes: node tools/test_tempo_model.cjs; php tools/test_tempo_cache.php; python tools/test_guard.py. Não habilitar PORTAL_MET_ENABLED antes de o titular ler, compreender e aceitar os termos em https://docs.api.met.no/doc/TermsOfService.html . Depois do aceite, testar a fonte real, comparar com observações e validar cache; não prometer precisão pontual. Dados fictícios ficam somente em demonstração identificada.
+
+## Ativação MET Norway — 10/12/2026
+O titular aceitou expressamente os termos. Fonte habilitada por padrão; PORTAL_MET_ENABLED=0 é desligamento de emergência. Previsão real é o modo inicial; demonstração continua separada. Cache mínimo de três horas e intervalo global de dois segundos. Não alterar por iniciativa editorial. Não há cobrança pela API; resultados são previsões de modelo, não observações.
