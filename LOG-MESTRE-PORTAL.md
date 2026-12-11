@@ -305,3 +305,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Botão vermelho circular em relevo, barra de progresso real e tempo, silenciar/ativar som, controles secundários discretos com alvos de toque de 44px, foco acessível. Preservados MP3 do Muse, fallback nativo, sem autoplay, reinício e velocidade. Atualizadas apenas referências dos assets nas 42 páginas. Sem novos áudios, gastos ou alteração das matérias. QA pendente.
 
 - QA local Chrome 320/390/768/1440 px: reprodução real da narração Muse de Criciúma (58,96 s), play/pause, avanço, mute, velocidade, reinício, fallback manual e erro simulado; botão 58–62 px e sem overflow. Captura 390 px revisada. Sem novos MP3. Publicação seletiva a seguir.
+
+### 2026-12-11 01:41:18 -03:00 — ChatGPT / Commander — Homologação pública do player 3D
+
+- Commit ca9d4f0 sincronizado: 44 arquivos públicos idênticos ao GitHub. Chrome 320/390/768/1440 px confirmou MP3 real Muse de Criciúma (58,96 s), play/pause, avanço, mute, velocidade, reinício, fallback e ausência de overflow. Timeout transitório em duas tentativas públicas; execução final aprovada. Teste em navegador, não em celular físico. 41 notícias preservadas e 10 novos MP3 e 10 imagens do Muse incorporados por fast-forward até c43e333, sem alterações nesses arquivos. Nenhum novo áudio gerado por este agente, custo ou alteração editorial. Status: publicado e homologado.
