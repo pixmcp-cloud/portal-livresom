@@ -361,3 +361,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-11 02:16:05 -03:00 — ChatGPT / Commander — Homologação pública do menu superior e horóscopo em áudio
 
 - Publicação 497e872; 11 arquivos públicos conferidos contra GitHub. Chrome 320/390/768/1440 px, 24 combinações de navegação, 11 abas, ícones, menu expansível, acesso por categoria e sem overflow. Doze botões no horóscopo; troca, pausa e retomada testadas com síntese simulada. MP3 específicos de signo ainda não fornecidos pelo Muse; não houve geração ou teste de voz real. Preservados 51 registros, 53 páginas jornalísticas, áudios, identidade e player oficial. Sem gastos. Status: menu publicado; infraestrutura de áudio dos signos publicada.
+
+### 2026-12-11T02:23:13-03:00 — ChatGPT / Commander — Ajuste pontual do menu
+
+- Ordem do titular: trocar as posições de AMESC e Tempo, com ícone de termômetro. Início, POLÍTICA e Tempo visíveis no celular; AMESC em Mais, mantendo filtro e acesso. Todos os outros destinos, textos, locutores, áudios e players preservados. Referências atualizadas nas páginas principais. Sem gastos. QA a seguir.
+
+- QA local aprovado em 24 combinações de página e largura, 11 abas preservadas, sem overflow; validação pública da ordem a seguir.
