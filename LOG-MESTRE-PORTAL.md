@@ -272,3 +272,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-11 01:15:43 -03:00 — ChatGPT / Commander — Homologação da integração Muse
 
 - PR #21 integrado em 07aac27; 51 arquivos públicos conferidos contra GitHub, incluindo 42 páginas jornalísticas e assets do leitor. Fallback nas matérias existentes confirmado em Chrome 320/390/1440 px com síntese simulada, sem gerar narração. Teste real de reprodução do MP3 preexistente ocorreu exclusivamente em ambiente local; nenhum áudio do Muse foi fornecido para validar em produção. Onze regressões bloqueadas, 41 registros e funcionalidades preservados. Contrato permanente docs/MUSE-AUDIO.md. Sem gastos, novos áudios, instalações ou alteração do feed. Status: infraestrutura publicada; primeira narração real depende do Muse.
+
+
+### 2026-12-11T01:27:21-03:00 — ChatGPT / Commander — Oficialização da Ordem Mestre Editorial do Muse
+
+- Ordem do titular: salvar integralmente o prompt aprovado em [ORDEM-MESTRE-MUSE.md](ORDEM-MESTRE-MUSE.md), vinculado ao README e a este Log Mestre. Base oficial: d2d8114828b9608c55884720e48ac1fdebf41e2d; preservadas as atualizações editoriais e narrações existentes na main. Documento integral com 19 seções. O checkpoint 7e59622 é referência histórica, não base para regressão.
+- Validação: somente três arquivos de documentação. Guard de integridade executado antes do commit. Nenhuma alteração em páginas, assets, dados, scripts, áudios, configurações ou hospedagem. Sem deploy manual ou gastos.

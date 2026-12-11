@@ -60,3 +60,7 @@ Preservar home-desk.css, identidade e marcadores GERADOR. Resumos compactados ap
 
 ## Narração editorial do Muse
 Siga [o contrato de publicação de áudio](docs/MUSE-AUDIO.md). Cada matéria pode declarar um MP3 próprio por meta portal:audio; o player prioriza essa narração e mantém a voz nativa como alternativa, sem buscar arquivos quando a declaração não existe. Não remover os assets compartilhados nem gerar narrações pelo portal.
+
+
+## Ordem Mestre Editorial do Muse
+Antes de qualquer atualização jornalística, consulte integralmente a [Ordem Mestre Editorial do Portal LivreSom](ORDEM-MESTRE-MUSE.md). Sincronize a branch main e siga também o [Log Mestre](LOG-MESTRE-PORTAL.md) e o [contrato de publicação de áudio](docs/MUSE-AUDIO.md).
