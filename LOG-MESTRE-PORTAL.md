@@ -123,3 +123,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Ativação PR #8, merge f6ede67. Endpoint público HTTP 200 em Sombrio, Balneário Gaivota e Torres; 93 horários por cidade, cache idêntico em segunda consulta e TTL 10800s comprovados. Amostra MET para 22h locais de 10/12: Sombrio 25,6°C, Gaivota 25,6°C, Torres 24°C. São previsões do modelo, não medições.
 - Tentativa de consulta à estação INMET A808 (Torres), intervalo 10–11/12/2026: conexão encerrada sem resposta. Comparação observacional não concluída, sem alegação de precisão medida.
 - Previsão real definida como modo inicial; laboratório demonstrativo mantido e identificado. Sem alterações nas notícias ou identidade. Sem contratação ou gastos. Validação pública da interface final a seguir.
+
+### 2026-12-10 22:44:59 -03:00 — ChatGPT / Commander — Homologação pública da previsão real
+
+- PR #9 integrado à main em 3ba505a. Previsão real padrão confirmada em produção; Sombrio e Balneário Gaivota renderizados com dados reais, 24 horas, 7 dias, 16 cidades disponíveis, 10 animações demonstrativas separadas. Quatro telas (320/390/768/1440 px) aprovadas sem overflow; captura visual local 390 px conferida. Oito arquivos públicos coincidem com GitHub; 41 registros jornalísticos preservados, sem alterações na home ou marca.
+- API homologada com amostra de três cidades (Sombrio, Gaivota, Torres), cache de três horas verificado; demais cidades configuradas, ainda não consultadas individualmente em produção para evitar tráfego desnecessário. Comparação observacional INMET A808 pendente por conexão encerrada sem resposta. Previsão regional não equivale a medição ou radar. Sem gastos.
+- Status: integração real operacional, monitoramento observacional pendente. Não ativar atualizações adicionais sem respeitar cache e termos. Evidências locais preservadas.
