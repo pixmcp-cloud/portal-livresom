@@ -587,3 +587,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Execução: CSS do selo na home ajustado (bottom/right). Selo segue só no feed; remover quando o pin expirar (a partir de 2026-12-12).
 - Testes: home ao vivo com o CSS novo.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 13:13 -03 — Muse (Miss Minutes) — Coleta horária, volume total e selo URGENTE
+- Objetivo: ordens do Maikon — (1) coletar notícias a cada 1h e guardar para a hora certa da edição; (2) publicar todas as notícias verificadas por edição (5 ou 10, volume é o diferencial); (3) notícia urgente e indispensável sai do cronograma e publica na hora com selo de urgente.
+- Execução: cron portal-livresom-coletor-horario criado (1h, 17 municípios, arquivo hidden_files/coletor-noticias.md, sem publicar nem avisar, exceto urgente); cron das edições atualizado (consumir a coleta + publicar tudo); selo 🔴 URGENTE pequeno instalado na home (script lê o campo "urgente" do noticias.json e marca o card do feed).
+- Testes: home ao vivo com o selo urgente instalado.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
