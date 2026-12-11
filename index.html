@@ -811,5 +811,36 @@
   var timer=setInterval(function(){tentativas++;if(marcar()||tentativas>40)clearInterval(timer);},500);
 })();
 </script>
+
+<style>
+/* Selo de notícia urgente (ordem do Maikon 2026-12-11): pequeno, só no feed, canto superior esquerdo da foto */
+.selo-urgente{position:absolute;top:6px;left:6px;z-index:5;background:#c8102e;color:#fff;font-weight:800;font-size:11px !important;line-height:1;padding:3px 8px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.35);letter-spacing:.4px;pointer-events:none;width:auto;height:auto;}
+.selo-urgente img{width:11px !important;height:11px !important;display:inline-block;vertical-align:-1px;}
+</style>
+<script>
+(function(){
+  function marcarUrgentes(records){
+    records.filter(function(r){return r.urgente;}).forEach(function(r){
+      var link=document.querySelector('#news-grid a[href*="'+r.slug+'"]');
+      if(!link)return;
+      var card=link.closest('.news-card')||link.closest('article');
+      if(!card||card.querySelector('.selo-urgente'))return;
+      var alvo=card.querySelector('.news-thumb')||card;
+      if(getComputedStyle(alvo).position==='static')alvo.style.position='relative';
+      var s=document.createElement('span');s.className='selo-urgente';s.textContent='\u{1F534} URGENTE';
+      alvo.appendChild(s);
+    });
+  }
+  var tentativas=0;
+  var timer=setInterval(function(){
+    tentativas++;
+    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+      var records=Array.isArray(d)?d:(d.noticias||[]);
+      marcarUrgentes(records);
+    }).catch(function(){});
+    if(tentativas>20)clearInterval(timer);
+  },1500);
+})();
+</script>
 </body>
 </html>
