@@ -138,3 +138,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Previsão MET Norway e home preservadas; manifesto atualizado. Status: implementação em QA, sem gastos; publicação e testes públicos pendentes.
 
 - QA local aprovado: oito verificações PHP (ordem, limite, URL, bbox, radar, dados antigos, duplicidade e cache); cinco regressões bloqueadas; Chrome 390/1440 px com três imagens reais de catálogo, reprodução/pausa, seleção temporal, zoom, integração de cidade e previsão MET preservada. Quadros idênticos sinalizados, captura visual conferida. Sem observação de movimento real nesta amostra transparente. Publicação autorizada em seguida.
+
+### 2026-12-10 22:52:54 -03:00 — ChatGPT / Commander — Homologação pública do radar de Araranguá
+
+- PR #10 integrado à main em 32bb5ae. Dez arquivos públicos coincidem com GitHub. Endpoint HTTP 200 retornou 12 observações reais entre 20:54 e 22:33 locais de 10/12, cache idêntico na segunda consulta, sem sinalização de atraso no momento do teste. Todos os hashes das imagens eram idênticos; amostra transparente. Não foi possível observar deslocamento efetivo de ecos nesta sequência. Aviso correto na interface, sem inferir tempo seco.
+- Chrome em 390 e 1440 px aprovado: 12 imagens carregadas, timestamps, reprodução/pausa, seleção manual, zoom e centralização em Balneário Gaivota; previsão MET real continua padrão, sete dias disponíveis. Verificador preserva 41 notícias, 43 páginas HTML e 17 opções da home; cinco regressões bloqueadas. Sem mudança de home, logomarca, notícias ou fonte meteorológica MET. Sem gasto adicional.
+- Status: radar operacional e publicado; aferição visual com ecos distintos ainda pendente de condição meteorológica e disponibilidade da fonte. Evidências locais radar-public-evidence.json e radar-publicado.png preservadas. Não substituir o radar ou alterar o manifesto por iniciativa editorial.
