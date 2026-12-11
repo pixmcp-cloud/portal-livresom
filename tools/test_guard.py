@@ -19,5 +19,9 @@ with tempfile.TemporaryDirectory() as d:
  assert v.check()==1
  f.write_bytes(b)
  assert v.check()==0
+ f=p/'tempo.js'; b=f.read_bytes(); f.unlink()
+ assert v.check()==1
+ f.write_bytes(b)
+ assert v.check()==0
 v.ROOT=original
-print('PASS: baseline and three simulated regressions blocked')
+print('PASS: baseline and four simulated regressions blocked')
