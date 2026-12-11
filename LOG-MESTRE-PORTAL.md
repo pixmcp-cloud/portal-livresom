@@ -512,3 +512,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Correção aplicada nesta página (CSS/JS inline escopados): script formata o topo como data + hora (America/Sao_Paulo, atualiza a cada 30s, reaplica após o carregamento para vencer o JS antigo em cache); CSS organiza .masthead-top/.masthead-date/.masthead-weather-mini em linha limpa (data · hora · Sombrio — SC à esquerda, tempo à direita; no celular quebra sem indentação estranha); overflow-x hidden no body para a capa 100vw não gerar rolagem horizontal.
 - Testes: página ao vivo HTTP 200 com topo-formatado e capa-fullbleed presentes.
 - Status: publicado via GitHub, deploy Hostinger confirmado. Pendência global registrada acima para o ChatGPT (app.js + versionamento).
+
+## 2026-12-11 11:19 -03 — Muse (Miss Minutes) — Capa da matéria da Alpha no topo, igual à capa do feed
+- Objetivo: Maikon relatou que nenhum navegador mostrava a capa ajustada. Causa provável: a capa continuava abaixo de título, subtítulo, assinatura, data e player de áudio, e no celular a coluna já é quase a largura da tela, então o full-bleed sozinho não mudava a percepção — continuava parecendo figurinha.
+- Correção (só nesta página): a figure da capa foi movida no HTML para o topo da matéria, antes do título (como a capa do feed: imagem primeiro, ocupando todo o espaço), já com a classe capa-fullbleed direto no HTML (sem depender de JS), proporção 16:10 no desktop e 4:3 no celular, object-fit cover, legenda em gradiente e balões EFX por cima. Título, subtítulo, assinatura, player, destaques, texto, vídeos e CTAs preservados na sequência.
+- Regra do padrão premium de merchan atualizada: capa full-bleed no topo da matéria, antes do título, igual à capa do feed.
+- Testes: HTML ao vivo HTTP 200 com a capa antes do h1 e meta portal:audio única.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
