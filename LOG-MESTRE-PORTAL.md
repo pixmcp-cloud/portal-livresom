@@ -231,3 +231,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-11 00:16:52 -03:00 — ChatGPT / Commander — Homologação pública da área comercial privada
 
 - PR #17 integrado em 0534842. HTTPS público testado: acesso anônimo sem preços, chave incorreta HTTP 403, chave válida HTTP 204 e sessão autenticada com conteúdo integral; cookie Secure/HttpOnly/SameSite, noindex e no-store. Menus e sitemaps não contêm links da área. Chrome 390 e 1440 px confirmou fluxo pelo link privado, remoção da chave da barra após autenticação, layout sem overflow e simulador recalculando corretamente. Captura móvel inspecionada. Chave e apresentação editável mantidas fora do Git; link compartilhável concede acesso a qualquer portador, sem revogação individual. Nenhuma notícia ou interface editorial modificada. Sem gastos. Status: publicado e validado; sistema de anúncios e métricas ainda não implantado.
+
+### 2026-12-11 00:22:39 -03:00 — ChatGPT / Commander — Separação da proposta comercial e simulador interno
+
+- Titular solicitou retirar projeções de receita da apresentação destinada a anunciantes. Removidos simulador e script da apresentação compartilhável; ferramenta preservada separadamente em arquivo local privado, fora do Git e da hospedagem. Mantidos planos, preços, cotas e demonstrações, mesma chave de acesso e proteção criptográfica. QA local de privacidade aprovado. Nenhuma alteração editorial. Sem gastos. Publicação e conferência pública a seguir.
