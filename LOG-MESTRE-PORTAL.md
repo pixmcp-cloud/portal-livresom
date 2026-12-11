@@ -172,3 +172,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Manifesto atualizado; home editorial intacta. Status: QA e publicação pendentes. Sem gastos.
 
 - QA Chrome local aprovado em 320/390/768/1440 px: 16 seleções municipais e seis comparativos em cada tela, totais oficiais conferidos, soma das estimativas 506.207 habitantes (conjunto das cidades atendidas), tabela sem overflow global e captura visual conferida. Guard bloqueia seis regressões, incluindo exclusão de cidades.json. Publicação seletiva em seguida.
+
+### 2026-12-10 23:07:30 -03:00 — ChatGPT / Commander — Homologação pública da aba Cidades
+
+- PR #13 integrado à main em a83f2ee. Onze arquivos públicos coincidem com GitHub, incluindo home, dados municipais, previsão, radar, central e notícias. Chrome em 320/390/768/1440 px aprovado: 16 municípios, seis comparativos, valores oficiais e soma 506.207, sem overflow global. Proteção preserva 41 registros, 43 páginas HTML jornalísticas e 17 opções da home; seis regressões bloqueadas. Nenhuma notícia ou mídia modificada. Gastos adicionais: R$ 0,00.
+- Status: aba publicada, operacional e validada. Dados 2026 são estimativas oficiais, não Censo; área/densidade de 2022. Atualização futura do snapshot exige nova consulta, validação e registro. Não há atualização automática agendada.
