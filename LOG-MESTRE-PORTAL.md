@@ -367,3 +367,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Ordem do titular: trocar as posições de AMESC e Tempo, com ícone de termômetro. Início, POLÍTICA e Tempo visíveis no celular; AMESC em Mais, mantendo filtro e acesso. Todos os outros destinos, textos, locutores, áudios e players preservados. Referências atualizadas nas páginas principais. Sem gastos. QA a seguir.
 
 - QA local aprovado em 24 combinações de página e largura, 11 abas preservadas, sem overflow; validação pública da ordem a seguir.
+
+- Homologação pública: c83096d e aad0c5d. Tempo na terceira posição, AMESC em Mais, 11 abas e testes em quatro resoluções. Atualização de cache nas reportagens; alterações simultâneas de áudios do Muse preservadas. Sem gastos.
