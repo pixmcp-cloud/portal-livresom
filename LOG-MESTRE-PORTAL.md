@@ -398,3 +398,12 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: ao vivo — título "11/12/2026"; horoscopo-audio.json HTTP 200 (edition 2026-12-11, 12 signos); MP3 Áries HTTP 200 audio/mpeg.
 - Status: concluído e publicado.
 - Commit: horoscopo.html 2ec9372b.
+
+### 2026-12-11T02:47:00-03:00 — Muse (Miss Minutes) — Voz de Trânsito: Dynamic Sparkler
+
+- Agente: Muse (Miss Minutes)
+- Objetivo/autorização: Maikon escolheu a voz Dynamic Sparkler (avocado_v2:melody) para Trânsito — "tudo sobre trânsito".
+- Ações: mapa de vozes atualizado (audios/vozes-por-categoria.json: Trânsito = avocado_v2:melody); 4 MP3s de Trânsito regenerados com a nova voz (mono 24 kHz 64 kbps) e republicados nos mesmos caminhos: mpf-pedagio-br101-transparencia, rodovida-prf-sc, br-101-interdicao-parcial-criciuma-11-a-13-dezembro, operacao-verao-br101-9-milhoes. Páginas não precisaram ser tocadas. Matérias futuras de Trânsito já saem com essa voz (o gerador lê o mapa).
+- Arquivos: audios/vozes-por-categoria.json (local), audios/<slug>.mp3 (4).
+- Testes: ao vivo — MP3 br-101-interdicao-parcial-criciuma-11-a-13-dezembro HTTP 200 audio/mpeg.
+- Status: concluído e publicado.
