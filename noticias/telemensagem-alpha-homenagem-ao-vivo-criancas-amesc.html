@@ -337,5 +337,37 @@
   if (img && !img.complete) img.addEventListener('load', reajustar);
 })();
 </script>
+
+<style>
+/* ===== Topo formatado (ordem do Maikon 2026-12-11): data + hora, sem "atualizado às" ===== */
+html,body{overflow-x:hidden;}
+.masthead-top{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;}
+.masthead-date{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
+.masthead-date #data-hoje{white-space:nowrap;}
+.masthead-place{opacity:.82;white-space:nowrap;}
+.masthead-place::before{content:"· ";}
+.masthead-weather-mini{display:flex;align-items:baseline;gap:8px;white-space:nowrap;}
+@media(max-width:640px){
+  .masthead-top{justify-content:flex-start;}
+  .masthead-date #data-hoje{white-space:normal;}
+}
+</style>
+<script>
+(function(){
+  document.body.classList.add('topo-formatado');
+  function formatarTopo(){
+    var el = document.getElementById('data-hoje');
+    if (!el) return;
+    var agora = new Date();
+    var data = agora.toLocaleDateString('pt-BR', {weekday:'long', day:'2-digit', month:'long', year:'numeric', timeZone:'America/Sao_Paulo'});
+    var hora = agora.toLocaleTimeString('pt-BR', {hour:'2-digit', minute:'2-digit', timeZone:'America/Sao_Paulo'});
+    el.textContent = data + ' · ' + hora;
+  }
+  formatarTopo();
+  setTimeout(formatarTopo, 600);
+  setTimeout(formatarTopo, 2500);
+  setInterval(formatarTopo, 30000);
+})();
+</script>
 </body>
 </html>
