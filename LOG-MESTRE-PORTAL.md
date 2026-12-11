@@ -542,3 +542,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Correção: fonte trocada para "Jornalista Jorge Pimentel" nas duas matérias (reveillon-gaivota-tres-dias e reveillon-ararangua-dazaranha), na página e no noticias.json. Nenhum outro conteúdo alterado.
 - Testes: páginas ao vivo exibindo a nova fonte.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 12:01 -03 — Muse (Miss Minutes) — Fonte Jorge Pimentel completada nas 4 matérias de réveillon
+- Objetivo: completar a correção de fonte ordenada pelo Maikon às 11:52. A primeira correção cobriu Balneário Gaivota e Araranguá; restavam Arroio do Silva (arroio-silva-reveillon-jonas-thiago) e Passo de Torres (passo-torres-reveillon-industria-nacional), que exibiam "Portal Litoral Sul" linkando para reveillonnobrasil.com.
+- Correção: fonte trocada para "Jornalista Jorge Pimentel" nas duas páginas e nos registros do noticias.json. Nenhuma ocorrência de reveillonnobrasil.com resta no noticias.json nem nas 4 páginas de réveillon.
+- Testes: 4 páginas ao vivo exibindo a nova fonte, zero links para o site antigo.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
