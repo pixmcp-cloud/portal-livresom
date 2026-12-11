@@ -385,3 +385,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Referência do titular: cartão WeatherScope em tema claro, cabeçalho Radar ao vivo e botão Expandir mapa. Mesmo iframe oficial, sem ocultar marca, controles de camada e timeline preservados; expansão no próprio portal e link de origem. Distinção entre previsão e observação mantida; INPE, satélite, avisos, previsões e vídeos não alterados. Ícone de Tempo atualizado para nuvem com raio conforme pedido anterior. Sem gastos; QA pendente.
 
 - QA local: 320/390/768/1440 px, abertura e fechamento por botão/Escape, mesmo iframe, seleção de Gaivota, ausência de overflow, parâmetros oficiais de camada e timeline e INPE preservado. Onze regressões bloqueadas. Publicação seletiva a seguir.
+
+- Homologação pública: cinco arquivos conferidos, expansão e retorno com mesmo iframe em quatro resoluções, seleção municipal e ausência de overflow. Alterações simultâneas do Muse preservadas. Normalização de quebras de linha do novo JS no verificador. A interface interna e disponibilidade dos dados dependem do WeatherScope; não houve teste físico. Sem gastos.
