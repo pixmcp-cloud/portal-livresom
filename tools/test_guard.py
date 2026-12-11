@@ -9,7 +9,7 @@ with tempfile.TemporaryDirectory() as d:
  v.ROOT=p
  assert v.check()==0
  f=p/'index.html'; b=f.read_bytes()
- f.write_text(v.text(f).replace('data-city="gaivota"','data-city="removed"',1),encoding='utf-8')
+ f.write_text(v.text(f).replace('value="gaivota"','value="removed"',1),encoding='utf-8')
  assert v.check()==1
  f.write_bytes(b)
  f=p/'favicon.png'; b=f.read_bytes(); f.write_bytes(b+b'changed')

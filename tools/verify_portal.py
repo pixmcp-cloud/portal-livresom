@@ -42,6 +42,6 @@ def check():
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))
  if errors:
   print('\n'.join(errors));return 1
- print(f'PASS: {len(slugs)} news records, {len(pages)} HTML pages, 17 city buttons, protected assets and navigation.')
+ print(f'PASS: {len(slugs)} news records, {len(pages)} HTML pages, 17 city options, protected assets and navigation.')
  return 0
 if __name__=='__main__':sys.exit(check())

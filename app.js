@@ -2,7 +2,7 @@
    - Data de hoje em pt-BR
    - Rotação da barra de últimas notícias (breaking)
    - Filtro do menu por seção (Início / AMESC / Polícia / Esporte)
-   - Filtro por cidade (botões 3D com ícone de jornal)
+   - Filtro por cidade (seletor único)
      Só um filtro fica ativo por vez: clicar numa cidade zera a seção
      do menu e vice-versa. "Todas as cidades" mostra o feed misturado.
 */
@@ -48,7 +48,7 @@
 
   /* ---- Filtros: seção do menu + cidade ---- */
   var navLinks = document.querySelectorAll('.main-nav .nav-link[data-filter]');
-  var cityBtns = document.querySelectorAll('#city-buttons .city-btn');
+  var citySelect = document.getElementById('city-select');
   var headline = document.querySelector('.headline');
   var cards = document.querySelectorAll('#news-grid .news-card, #escolas .news-card');
   var latestItems = document.querySelectorAll('.latest-list li');
@@ -143,9 +143,7 @@
     navLinks.forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-filter') === filtroAtual.cat);
     });
-    cityBtns.forEach(function (b) {
-      b.classList.toggle('active', b.getAttribute('data-city') === filtroAtual.cidade);
-    });
+    if (citySelect) citySelect.value = filtroAtual.cidade;
   }
 
   navLinks.forEach(function (btn) {
@@ -158,14 +156,12 @@
     });
   });
 
-  cityBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      filtroAtual.cidade = btn.getAttribute('data-city');
+  if (citySelect) citySelect.addEventListener('change', function () {
+    filtroAtual.cidade = citySelect.value;
       filtroAtual.cat = 'todas';
       marcarAtivos();
       aplicarFiltros();
       if (secoes) secoes.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
   });
 
   /* ---- Tempo ao vivo (Open-Meteo, sem chave) ----

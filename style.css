@@ -710,3 +710,20 @@ button { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 560px) {
   .horo-grid { grid-template-columns: 1fr; }
 }
+
+/* Seletor de cidades: mesma identidade, menos espaço. */
+.city-select {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 340px;
+  min-height: 44px;
+  padding: 10px 14px;
+  font: 800 16px var(--font);
+  color: var(--white);
+  background: var(--red);
+  border: 2px solid #7a0000;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.city-select option { color: var(--black); background: var(--white); }
+.city-select:focus-visible { outline: 3px solid var(--black); outline-offset: 3px; }
