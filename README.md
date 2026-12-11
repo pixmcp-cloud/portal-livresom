@@ -57,3 +57,6 @@ Cada nova página jornalística deve manter /leitor-noticias.css e /leitor-notic
 
 ## Home editorial compacta
 Preservar home-desk.css, identidade e marcadores GERADOR. Resumos compactados apenas na apresentação, links Ler/Ouvir para páginas completas. Arquivo com rótulo de data e aviso em manchete histórica; sem notícias antigas inseridas automaticamente. Espaços data-ad-slot permanecem ocultos até contratação e implantação do sistema comercial. Não ativar anúncios sem autorização.
+
+## Narração editorial do Muse
+Siga [o contrato de publicação de áudio](docs/MUSE-AUDIO.md). Cada matéria pode declarar um MP3 próprio por meta portal:audio; o player prioriza essa narração e mantém a voz nativa como alternativa, sem buscar arquivos quando a declaração não existe. Não remover os assets compartilhados nem gerar narrações pelo portal.
