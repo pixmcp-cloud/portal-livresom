@@ -16,3 +16,6 @@ Base anterior: ab578a8. Correções provenientes da restauração homologada V2,
 
 ## Aba Tempo — teste autorizado
 Tempo abre /tempo.html. Preserve os quatro arquivos tempo.html, tempo.css, tempo.js e tempo-api.php; a verificacao protege seus hashes. Modo demonstracao sinalizado, 16 cidades, 10 animacoes, 24 horas e 7 dias simulados. A fonte real MET Norway esta preparada, mas desativada ate o titular ler e aceitar os termos em https://docs.api.met.no/doc/TermsOfService . A ativacao requer PORTAL_MET_ENABLED=1 no ambiente PHP e homologacao da consulta e cache. Nao habilite por iniciativa editorial. A pagina de teste tem noindex. O menu e as noticias existentes permanecem intactos.
+
+## Log Mestre obrigatório
+ChatGPT, Muse e demais agentes devem ler e atualizar [LOG-MESTRE-PORTAL.md](LOG-MESTRE-PORTAL.md) a cada ação, conforme seu procedimento permanente. Não apagar entradas anteriores. Incluir registro no mesmo PR/commit da mudança e acrescentar validação pública depois. Não armazenar credenciais. A obrigação é operacional e deve ser incorporada ao gerador externo do Muse.
