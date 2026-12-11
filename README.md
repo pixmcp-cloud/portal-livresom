@@ -48,3 +48,6 @@ Incorporação oficial https://weatherscope.com/embed autorizada gratuitamente p
 
 ## Vídeos ilustrativos das condições meteorológicas
 12 clipes MP4 originais, gerados proceduralmente por tools/generate_weather_clips.py (Pillow, NumPy, ffmpeg), sem áudio. weather-clips.js alterna somente o clipe correspondente ao estado real do modelo ou demonstração. Não representam observações, radar ou gravação real; rótulo visível e fallback SVG. Carregamento sob demanda, pausa manual, respeito à redução de movimento. Preservar arquivos e hashes. Vídeo NOAA mantém proporção nativa.
+
+## Diagramação Tempo (mobile-first)
+Previsão, métricas, link Defesa Civil, 24 horas e sete dias antes do monitoramento. Radar, GOES-19 e avisos em abas acessíveis com links diretos; demonstrações recolhidas (12 estados), retorno explícito ao modo real. Não alterar identidade, fontes, avisos nem os clipes.
