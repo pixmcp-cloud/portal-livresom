@@ -13,6 +13,22 @@ LOGO=r'<a\b[^>]*class="logo"[^>]*>[\s\S]*?</a>'
 FOOT=r'<p\b[^>]*class="footer-logo"[^>]*>[\s\S]*?</p>'
 NAV=r'<nav\b[^>]*class="main-nav"[\s\S]*?</nav>'
 ASSETS=['logo-portal.webp','logo-quadrado.webp','favicon.png','favicon.ico','portal-compartilhar.jpg','style.css','salvetti-inauguracao.webp','salvetti-cerimonia.webp','salvetti-compartilhar.jpg','salvetti-video.mp4']
+class AudioMetadata(HTMLParser):
+ def __init__(self):
+  super().__init__();self.paths=[]
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=='meta' and a.get('name')=='portal:audio':self.paths.append(a.get('content') or '')
+def validate_audio(p,h):
+ parser=AudioMetadata();parser.feed(h)
+ if not parser.paths:return True
+ if len(parser.paths)!=1:return False
+ path=parser.paths[0]
+ if not re.fullmatch(r'/audios/'+re.escape(p.stem)+r'(?:-v(?:[2-9]|[1-9][0-9]+))?\.mp3',path):return False
+ f=ROOT/path.lstrip('/')
+ if not f.is_file() or not 0<f.stat().st_size<=20*1024*1024:return False
+ with f.open('rb') as a:head=a.read(3)
+ return head.startswith(b'ID3') or (len(head)>=2 and head[0]==255 and head[1]&224==224)
 def check():
  manifest=json.loads(text(ROOT/'tools'/'portal-baseline.json'))
  errors=[]
@@ -46,6 +62,7 @@ def check():
   if p.name!='index.html':
    expect('wa.me/' in h or 'api.whatsapp.com/' in h,'WhatsApp missing '+p.name)
    expect('/leitor-noticias.js' in h and '/leitor-noticias.css' in h,'Audio accessibility missing '+p.name)
+   expect(validate_audio(p,h),'Invalid editorial audio '+p.name)
   if p.name=='salvetti-gaivota.html':
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))
  if errors:

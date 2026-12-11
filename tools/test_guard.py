@@ -39,5 +39,11 @@ with tempfile.TemporaryDirectory() as d:
  assert v.check()==1
  f.write_bytes(b)
  assert v.check()==0
+ f=p/'noticias'/'agricultura-sombrio-5-mil-horas.html'; b=f.read_bytes()
+ for path in ('/audios/agricultura-sombrio-5-mil-horas.mp3','https://example.com/a.mp3','/audios/outra-noticia.mp3'):
+  f.write_bytes(b.replace(b'</head>',('<meta name="portal:audio" content="'+path+'"></head>').encode(),1))
+  assert v.check()==1
+ f.write_bytes(b)
+ assert v.check()==0
 v.ROOT=original
-print('PASS: baseline and eight simulated regressions blocked')
+print('PASS: baseline and eleven simulated regressions blocked')
