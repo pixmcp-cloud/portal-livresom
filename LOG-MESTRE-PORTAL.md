@@ -543,8 +543,16 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: páginas ao vivo exibindo a nova fonte.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
 
-## 2026-12-11 12:05 -03 — Muse (Miss Minutes) — Voz da matéria da Alpha trocada para a voz da Política
-- Objetivo: ordem do Maikon — a narração da matéria especial da Telemensagem Alpha passa a usar a voz da editoria Política (Irked Stewpot, avocado_v2:vd2_r82_rep5k_2234_v068_28k_g5k), no lugar da voz feminina de Curiosidades.
-- Execução: MP3 regenerado com o mesmo texto (título + corpo, telefone dígito a dígito), 132,9s, mono 24 kHz 64 kbps, publicado como audios/telemensagem-alpha-homenagem-ao-vivo-criancas-amesc-v2.mp3; meta portal:audio da página apontada para o v2 (meta única). Texto, capa, balões e camada premium intactos.
-- Testes: página ao vivo com a meta v2; MP3 ao vivo HTTP 200 audio/mpeg com o tamanho do arquivo local.
-- Status: publicado via GitHub, deploy Hostinger confirmado.
+## 2026-12-11 12:00 -03 — Muse (Miss Minutes) — Edição das 12h (cron portal-livresom-monitoramento-horario)
+- Objetivo: varredura dos 17 municípios e publicação de notícias novas verificadas; Alpha fixada no topo até o fim do dia (regra temporária).
+- Sincronização: main em 1067f67; noticias.json local divergia só na correção de fonte do réveillon (Jorge Pimentel) — sincronizado do GitHub antes de editar (59 registros). Horóscopo do dia já renovado (edição 2026-12-11, 12 MP3s Homespun Basket).
+- Notícias adicionadas (2):
+  1. "Operação Além da Divisa cumpre mandados em Passo de Torres e Torres contra o tráfico" (Polícia, Passo de Torres, ordem 17,9, destaque=false) — fonte SCTODODIA (PCSC/MPSC), fato da manhã de 11/12; foto real Divulgação/PCSC. URL: /noticias/operacao-alem-da-divisa-passo-de-torres-torres.html
+  2. "Criciúma completa 30 quilômetros de limpeza de rios e afluentes em 2026" (Cidade, Criciúma, ordem 17,8, destaque=false) — fonte Prefeitura de Criciúma; imagem ilustrativa por IA com legenda. URL: /noticias/criciuma-30-quilometros-limpeza-rios-2026.html
+- Topo fixado preservado: Telemensagem Alpha destaque=true, ordem 18 (maior do dia), único destaque.
+- Áudios: 2 MP3 mono 24 kHz 64 kbps, voz Stalwart Gong (Polícia e demais) — Operação 118,5s/948.941 bytes; Criciúma 117,5s/940.877 bytes; meta portal:audio única em cada página; home-audio.json atualizado a partir da versão remota.
+- Arquivos: noticias.json (61 registros), sitemap.xml, sitemap-news.xml, home-audio.json, 2 páginas, 2 imagens, 2 MP3. index.html não tocado; nenhum build() executado; identidade preservada.
+- Commits: imagens/MP3 0633b06, 95b83ca, badb2d7, e062d9f; texto 4865aee.
+- Testes: tools/verify_portal.py sobre a main atual acusa apenas "Protected asset changed: style.css" — divergência pré-existente da mudança da logo autorizada pelo Maikon às 11:23, sem relação com esta edição; manifesto não alterado (pendência: atualizar a baseline). Ao vivo: páginas, imagens e MP3s HTTP 200 (audio/mpeg, tamanho e hash MD5 dos MP3s iguais ao local); noticias.json ao vivo com 61 registros e Alpha no topo.
+- Instagram @portal.livresom: carrossel + story gerados (20261211-1507) e com metadados limpos, mas publicação recusada novamente (HTTP 403 Account Action Required). Nada publicado; slugs removidos do instagram/log.json. Pendência: Maikon abrir a conta no app e resolver a verificação.
+- Status: portal publicado e verificado; Instagram pendente por bloqueio da plataforma.
