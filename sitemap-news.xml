@@ -121,6 +121,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/maracaja-leilao-prefeitura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:25:00-03:00</news:publication_date>
+      <news:title>Prefeitura de Maracajá realiza leilão on-line de máquinas e veículo nesta sexta-feira</news:title>
+      <news:keywords>Maracajá, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/br-101-interdicao-parcial-criciuma-11-a-13-dezembro.html</loc>
     <news:news>
       <news:publication>
