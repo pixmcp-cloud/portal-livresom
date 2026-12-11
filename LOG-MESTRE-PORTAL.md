@@ -164,3 +164,11 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 - PR #12 integrado à main em a4e6a15. Dez arquivos públicos coincidem com o GitHub. Chrome 390 e 1440 px: MP4 NOAA 900×540 reproduzido com progresso temporal, controles e loop; duração 3,93s, atualização do arquivo 22:35 de 10/12. RSS HTTP 200, oito publicações com links oficiais, data e aviso explícito de que a vigência não foi aferida. Radar presente e MET real preservado; 41 registros jornalísticos protegidos. Sem gastos adicionais.
 - Status: satélite e avisos oficiais publicados e operacionais. Limitações: GeoColor experimental, não operacional; RSS não identifica vigência municipal, não é sistema de emergência. Pendência de melhoria solicitada pelo titular: área de população municipal, Censo e estimativas oficiais IBGE, em etapa posterior.
+
+### 2026-12-10T23:05:29-03:00 — ChatGPT / Commander — Aba Cidades e população IBGE
+
+- Base b211016; ordem do titular para criar aba Cidades com 16 municípios e preservar meteorologia e notícias. Consulta direta a Localidades IBGE e SIDRA tabelas 4714, 202 e 6579. Última estimativa retornada: 2026, referência 01/07/2026. Dados oficiais 16 IDs validados, 48 observações Censo/área/densidade, 16 estimativas e 16 totais 2010.
+- Criados cidades.html, cidades.css, cidades.js, cidades.json e tools/fetch_cidades.py. Seletor municipal, indicadores, comparativo ordenável por seis métricas, gráfico e tabela, fontes e metodologia. Área/densidade 2022; variações não anualizadas, sem harmonização territorial. Snapshot versionado, não consulta em tempo real. Menu recebeu apenas Cidades; link adicionado também em Tempo.
+- Manifesto atualizado; home editorial intacta. Status: QA e publicação pendentes. Sem gastos.
+
+- QA Chrome local aprovado em 320/390/768/1440 px: 16 seleções municipais e seis comparativos em cada tela, totais oficiais conferidos, soma das estimativas 506.207 habitantes (conjunto das cidades atendidas), tabela sem overflow global e captura visual conferida. Guard bloqueia seis regressões, incluindo exclusão de cidades.json. Publicação seletiva em seguida.
