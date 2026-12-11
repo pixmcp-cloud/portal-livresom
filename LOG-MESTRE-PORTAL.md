@@ -482,3 +482,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes ao vivo: página HTTP 200 com meta portal:audio correta e categoria Curiosidades; imagem HTTP 200 image/jpeg; MP3 HTTP 200 audio/mpeg com tamanho e hash MD5 idênticos ao local (1.234.253 bytes); noticias.json ao vivo com 58 registros, matéria presente com destaque=true e nenhum outro destaque.
 - Instagram @portal.livresom: carrossel media 17929919988202715 (Telemensagem Alpha na frente + árvore de crochê Passo de Torres, fiscalização alimentos Torres, Natal Torres bairros, jovem afogado Araranguá) + story media 17912861106670303; metadados limpos; registrado em instagram/rotina-log.md.
 - Status: concluído e publicado. Pendência: ao virar o dia (edição da meia-noite), o destaque fixo desta matéria deve ser liberado conforme o fluxo normal das edições.
+
+## 2026-12-11 10:52 -03 — Muse (Miss Minutes) — Vídeos de amostra na matéria da Telemensagem Alpha
+- Objetivo: a pedido do Maikon, incorporar dois vídeos de amostra do YouTube na página da matéria especial da Telemensagem Alpha (editoria Curiosidades).
+- Arquivo alterado: noticias/telemensagem-alpha-homenagem-ao-vivo-criancas-amesc.html — seção "Veja como é uma homenagem ao vivo" com dois embeds responsivos 16:9 (youtube-nocookie, lazy loading) antes do parágrafo de serviço: kqEdW1-r2qA e C3BmD3DSiZ4. Sem alteração de identidade/layout; index.html e noticias.json intocados.
+- Atenção: os embeds estão só no HTML da página (o campo corpo do noticias.json é escapado na renderização); se a página for regenerada um dia, reinserir os vídeos.
+- Testes: página ao vivo HTTP 200 com os dois embeds presentes e meta portal:audio única preservada.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
