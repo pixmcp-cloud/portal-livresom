@@ -97,6 +97,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/surf-eficiente-dia-nacional-surf-pessoa-deficiencia-balneario-gaivota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T11:43:00-03:00</news:publication_date>
+      <news:title>Surf Eficiente leva a inclusão ao mar de Balneário Gaivota neste sábado</news:title>
+      <news:keywords>Balneário Gaivota, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/telemensagem-alpha-homenagem-ao-vivo-criancas-amesc.html</loc>
     <news:news>
       <news:publication>
