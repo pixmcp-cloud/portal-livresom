@@ -298,3 +298,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Status: concluído e publicado.
 - Commit/PR/checkpoint: d2d8114828b9608c55884720e48ac1fdebf41e2d (42 páginas, um commit); MP3s em audios/ via 41 uploads (um commit por arquivo).
 - Pendências e próximo passo: nenhuma neste ciclo. Próximas matérias: gerar o MP3, incluir a meta e publicar no mesmo conjunto de mudanças, seguindo docs/MUSE-AUDIO.md.
+
+
+### 2026-12-11T01:38:07-03:00 — ChatGPT / Commander — Player 3D conforme referência do titular
+
+- Botão vermelho circular em relevo, barra de progresso real e tempo, silenciar/ativar som, controles secundários discretos com alvos de toque de 44px, foco acessível. Preservados MP3 do Muse, fallback nativo, sem autoplay, reinício e velocidade. Atualizadas apenas referências dos assets nas 42 páginas. Sem novos áudios, gastos ou alteração das matérias. QA pendente.
+
+- QA local Chrome 320/390/768/1440 px: reprodução real da narração Muse de Criciúma (58,96 s), play/pause, avanço, mute, velocidade, reinício, fallback manual e erro simulado; botão 58–62 px e sem overflow. Captura 390 px revisada. Sem novos MP3. Publicação seletiva a seguir.

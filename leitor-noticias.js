@@ -29,9 +29,20 @@ if(validPath){
  const native=document.createElement('div');native.className='pl-audio-native';
  while(box.firstChild)native.append(box.firstChild);
  const recorded=document.createElement('div');recorded.className='pl-recorded';
- recorded.innerHTML='<div class="pl-recorded-heading"><strong>Ouvir notícia</strong><p>Narração jornalística em português brasileiro · voz de IA do Portal LivreSom</p></div><audio controls preload="none" aria-label="Narração da reportagem"></audio><div class="pl-recorded-controls"><button type="button" class="pl-recorded-restart">Recomeçar</button><label>Velocidade <select aria-label="Velocidade do áudio"><option value="0.85">Lenta</option><option value="1" selected>Normal</option><option value="1.2">Rápida</option><option value="1.5">1,5×</option></select></label></div><p class="pl-recorded-status" role="status">Toque em reproduzir para ouvir.</p><button type="button" class="pl-recorded-fallback">Usar voz do aparelho</button>';
+ recorded.innerHTML='<div class="pl-recorded-heading"><strong>🎧 Ouvir notícia</strong><p>Narração jornalística em português brasileiro · voz de IA do Portal LivreSom</p></div><audio preload="none" aria-label="Narração da reportagem"></audio><div class="pl-player-row"><button type="button" class="pl-recorded-play pl-round-play" aria-label="Reproduzir notícia"><span aria-hidden="true">▶</span></button><div class="pl-timeline"><input class="pl-seek" type="range" min="0" max="1" step="0.1" value="0" disabled aria-label="Posição da narração"><div class="pl-time" aria-hidden="true">0:00 / —:—</div></div><button type="button" class="pl-mute" aria-label="Silenciar áudio" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="pl-volume-wave" d="M16 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></svg></button></div><p class="pl-recorded-status" role="status">Toque em reproduzir para ouvir.</p><div class="pl-recorded-controls"><button type="button" class="pl-recorded-restart">↻ Recomeçar</button><label>Velocidade <select aria-label="Velocidade do áudio"><option value="0.85">Lenta</option><option value="1" selected>Normal</option><option value="1.2">Rápida</option><option value="1.5">1,5×</option></select></label></div><button type="button" class="pl-recorded-fallback">Usar voz do aparelho</button>';
+
  const audio=recorded.querySelector('audio'),rs=recorded.querySelector('.pl-recorded-status'),fallback=recorded.querySelector('.pl-recorded-fallback'),restart=recorded.querySelector('.pl-recorded-restart');
  native.hidden=true;box.append(recorded,native);
+ const rp=recorded.querySelector('.pl-recorded-play'),seek=recorded.querySelector('.pl-seek'),clock=recorded.querySelector('.pl-time'),mute=recorded.querySelector('.pl-mute');
+ const fmt=n=>Number.isFinite(n)?Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0'):'—:—';
+ function updateMedia(){const known=Number.isFinite(audio.duration)&&audio.duration>0;seek.disabled=!known;seek.max=known?audio.duration:1;seek.value=known?Math.min(audio.currentTime,audio.duration):0;seek.style.setProperty('--played',known?(audio.currentTime/audio.duration*100)+'%':'0%');seek.setAttribute('aria-valuetext',fmt(audio.currentTime)+' de '+fmt(audio.duration));clock.textContent=fmt(audio.currentTime)+' / '+fmt(audio.duration);const playing=!audio.paused&&!audio.ended;rp.querySelector('span').textContent=playing?'Ⅱ':'▶';rp.setAttribute('aria-label',playing?'Pausar notícia':'Reproduzir notícia');rp.classList.toggle('is-playing',playing);mute.setAttribute('aria-pressed',String(audio.muted));mute.setAttribute('aria-label',audio.muted?'Ativar som':'Silenciar áudio');}
+ function begin(){if(audio.ended)audio.currentTime=0;audio.play().catch(()=>{if(!recorded.hidden)rs.textContent='Não foi possível iniciar. Tente novamente ou use a voz do aparelho.'});}
+ rp.addEventListener('click',()=>{if(audio.paused||audio.ended)begin();else audio.pause()});
+ seek.addEventListener('input',()=>{if(Number.isFinite(audio.duration)){audio.currentTime=Number(seek.value);updateMedia()}});
+ mute.addEventListener('click',()=>{audio.muted=!audio.muted;updateMedia()});
+ for(const event of ['loadedmetadata','durationchange','timeupdate','play','pause','ended','volumechange','seeked'])audio.addEventListener(event,updateMedia);
+ updateMedia();
+
  function useNative(failed){audio.pause();recorded.hidden=true;native.hidden=false;reset(failed?'Áudio da reportagem indisponível. Toque para ouvir pela voz do aparelho.':'Toque para ouvir pela voz do aparelho.');if(!supported)sayStatus('Áudio indisponível ou voz do aparelho selecionada. Este navegador não oferece síntese de voz.');if(!failed)play.focus();}
  fallback.addEventListener('click',()=>useNative(false));
  audio.addEventListener('error',()=>useNative(true));
@@ -41,7 +52,7 @@ if(validPath){
  audio.addEventListener('waiting',()=>{rs.textContent='Carregando áudio…'});
  audio.addEventListener('playing',()=>{rs.textContent='Reproduzindo a narração.'});
  recorded.querySelector('select').addEventListener('change',e=>{audio.playbackRate=Number(e.target.value)});
- restart.addEventListener('click',()=>{audio.currentTime=0;audio.play().catch(()=>{rs.textContent='Não foi possível iniciar. Toque em reproduzir ou use a voz do aparelho.'})});
+ restart.addEventListener('click',()=>{if(Number.isFinite(audio.duration))audio.currentTime=0;begin()});
  window.addEventListener('pagehide',()=>audio.pause());
  audio.src=path;
 }
