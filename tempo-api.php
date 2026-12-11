@@ -1,7 +1,8 @@
 <?php
 declare(strict_types=1);
 // MET Norway: https://docs.api.met.no/doc/TermsOfService.html
-// Enable PORTAL_MET_ENABLED=1 only after the responsible human accepts the terms.
+// Owner explicitly accepted MET terms and authorized free activation on 2026-12-10.
+// PORTAL_MET_ENABLED=0 remains an emergency shutdown override.
 // Global Locationforecast: >=3 hours between identical upstream requests.
 const PORTAL_MET_MIN_TTL=10800;
 function nextAllowed(int $now,array $headers):int {
@@ -50,7 +51,7 @@ function deliver(array $cached,bool $stale=false):void {
 if(($_SERVER['REQUEST_METHOD']??'GET')!=='GET')fail(405,'Método não permitido.');
 $cities=portalMetCities();$city=$_GET['city']??'sombrio';
 if(!is_string($city)||!isset($cities[$city]))fail(400,'Cidade inválida.');
-if(getenv('PORTAL_MET_ENABLED')!=='1')fail(503,'A fonte externa aguarda a leitura e o aceite dos termos pelo responsável do portal.');
+if(getenv('PORTAL_MET_ENABLED')==='0')fail(503,'Fonte meteorológica temporariamente desativada.');
 if(!function_exists('curl_init'))fail(503,'Conexão meteorológica indisponível.');
 $dir=dirname(__DIR__,2).'/portal-tempo-cache-v2';
 if(!is_dir($dir)&&!@mkdir($dir,0700,true)&&!is_dir($dir))fail(503,'Cache indisponível.');
@@ -68,12 +69,15 @@ if(($cached['retry_after']??0)>$now)staleOrFail($cached,$valid,$now);
 // One outbound request at a time across all sixteen municipalities.
 $global=@fopen($dir.'/upstream.lock','c');
 if(!$global||!flock($global,LOCK_EX|LOCK_NB))staleOrFail($cached,$valid,$now);
+$rateFile=$dir.'/upstream-rate.json';
+$rate=is_file($rateFile)?json_decode((string)@file_get_contents($rateFile),true):null;
+if(($rate['until']??0)>$now)staleOrFail($cached,$valid,$now);
 $pauseFile=$dir.'/upstream-pause.json';
 $pause=is_file($pauseFile)?json_decode((string)@file_get_contents($pauseFile),true):null;
 if(($pause['until']??0)>$now)staleOrFail($cached,$valid,$now);
 // Reserve the minimum retry interval before any network request; fail closed if unwritable.
 $cached['retry_after']=$now+PORTAL_MET_MIN_TTL;
-if(!store($file,$cached))fail(503,'Não foi possível reservar o cache.');
+if(!store($file,$cached)||!store($rateFile,['until'=>$now+2]))fail(503,'Não foi possível reservar o cache.');
 [$lat,$lon]=$cities[$city];
 $url='https://api.met.no/weatherapi/locationforecast/2.0/compact?'.http_build_query(['lat'=>$lat,'lon'=>$lon]);
 $headers=[];$req=['Accept: application/json'];if($valid&&!empty($cached['last_modified']))$req[]='If-Modified-Since: '.$cached['last_modified'];

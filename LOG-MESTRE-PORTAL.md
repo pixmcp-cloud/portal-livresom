@@ -110,3 +110,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 - PR #7 integrado à main em 158fe11. Oito arquivos públicos conferidos contra GitHub, incluindo home, notícias, identidade e interface Tempo; todos coincidem. Testes públicos Chrome 320/390/768/1440 px aprovados: dez animações, 16 cidades, 24h/7 dias demonstrativos, movimento reduzido e falha segura. Endpoint da fonte desativada HTTP 503 controlado; cidade inválida HTTP 400. Nenhuma chamada à MET Norway realizada. Sem gastos.
 - Status: revisão técnica publicada e validada; ativação real e comparação com medições observadas aguardam leitura, compreensão e aceite dos termos pelo titular. A demonstração continua sinalizada. Próxima etapa: após aceite, habilitar servidor autorizado, homologar resposta real e cache, tornar previsão real padrão sem remover laboratório, registrar evidências.
+
+### 2026-12-10T22:41:03-03:00 — ChatGPT / Commander — Aceite e ativação MET Norway
+
+- Titular declarou: “Li, compreendi e aceito os termos do MET Norway. Autorizo a ativação gratuita da API meteorológica, a homologação dos dados reais e a atualização do Log Mestre do Portal LivreSom.”
+- Termos oficiais revisados novamente: https://docs.api.met.no/doc/TermsOfService.html e https://docs.api.met.no/2026/11/05/service-distruptions-revised-tos.html . Base 3b147b7; ativação gratuita autorizada.
+- Habilitação versionada no endpoint, com opção de desligamento por PORTAL_MET_ENABLED=0; cache mínimo 10800s preservado, acrescentado intervalo global de dois segundos entre consultas. Demonstração permanece padrão até homologação pública. Nenhuma notícia alterada.
+- Status: ativação preparada; validação de dados reais pendente.
