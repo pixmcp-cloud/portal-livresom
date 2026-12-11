@@ -740,3 +740,9 @@ button { -webkit-tap-highlight-color: transparent; }
   }
   .masthead .logo-row .tagline { padding-inline: 16px; }
 }
+
+/* ===== Logo do Portal em toda a largura do topo (ordem do Maikon 2026-12-11): nada de figurinha colada ===== */
+.masthead .logo-row{max-width:none;padding:0;}
+.masthead .logo{display:block;}
+.masthead .logo img{width:100% !important;max-width:none;height:auto;max-height:340px;object-fit:cover;object-position:center;display:block;margin:0;}
+.masthead .tagline{text-align:center;padding:10px 16px 14px;margin:0;}
