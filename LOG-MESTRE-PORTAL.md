@@ -153,3 +153,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Status: QA em andamento; sem gastos.
 
 - QA aprovado: PHP e JavaScript sintaticamente válidos; testes de seleção cronológica, duplicação, datas futuras/vencidas, URLs oficiais e XML seguro. Capturas reais das fontes interpretadas: 12 imagens GOES-19 e oito publicações recentes da Defesa Civil. Cinco regressões anteriores bloqueadas. Publicação seletiva em seguida.
+
+### 2026-12-10T23:00:48-03:00 — ChatGPT / Commander — Correção da animação NOAA em produção
+
+- PR #11 merge bccf87b; dez arquivos públicos idênticos ao GitHub após propagação. RSS oficial HTTP 200, oito publicações; consulta do catálogo NOAA pelo servidor HTTP 503.
+- Fonte alternativa oficial comprovada HTTP 200: https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ssa/GEOCOLOR/GOES19-SSA-GEOCOLOR-900x540.mp4 (video/mp4, CORS aberto, 3.364.893 bytes, Last-Modified 11/12 01:35:50 UTC na amostra). Vídeo com controles nativos, loop, carregamento sob demanda e atualização manual; consulta HEAD indica atualização do arquivo, não horário de cada quadro. Endpoint legado sat retorna 410; avisos independentes.
+- Status: correção preparada; testes públicos a seguir. Sem gastos.
