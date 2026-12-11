@@ -49,6 +49,234 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/pesqueiro-alalunga-v-10-resgatados-15-desaparecidos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Pesqueiro de Itajaí naufraga no litoral gaúcho: 10 resgatados e 15 desaparecidos</news:title>
+      <news:keywords>Região, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/acusado-atirar-arbitros-criciuma-juri-popular.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Homem acusado de atirar contra árbitros após jogo infantil em Criciúma irá a júri popular</news:title>
+      <news:keywords>Criciúma, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/clima-fim-de-semana-sul-sc-sol-pancadas-vento-mar-agitado.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Fim de semana no Sul de SC terá sol entre nuvens, pancadas e mar agitado no domingo</news:title>
+      <news:keywords>Sul de SC, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/natal-dunas-encantadas-gaivota-abertura-domingo-13.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>6º Natal Dunas Encantadas abre domingo (13) em Balneário Gaivota, com chegada do Papai Noel às 20h</news:title>
+      <news:keywords>Balneário Gaivota, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Réveillon de Torres terá Paralamas do Sucesso e fogos sem estampido, com limite de 100 decibéis</news:title>
+      <news:keywords>Torres, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/crise-banana-preco-50-centavos-emergencia-extremo-sul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Crise da banana: preço cai a R$ 0,50 o quilo e cidades do Extremo Sul decretam emergência econômica</news:title>
+      <news:keywords>Jacinto Machado, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/escola-skrabski-criciuma-reforma-ampliacao-2-7-milhoes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Prefeitura entrega reforma e ampliação da escola Professor Francisco Skrabski, em Criciúma</news:title>
+      <news:keywords>Criciúma, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/centro-comunitario-boa-vista-criciuma-reformado-585-mil.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Centro Comunitário do bairro Boa Vista, em Criciúma, é entregue reformado</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-case-sucesso-seguranca-tecnologia-dgt.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Torres recebe equipe da DGT para gravação de case de sucesso em segurança com tecnologia</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/samera-elias-gil-secretaria-interina-trabalho-torres.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Prefeito nomeia Sâmera Elias Gil secretária interina do Trabalho, Indústria e Comércio de Torres</news:title>
+      <news:keywords>Torres, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/prova-vida-rpps-torres-prorrogada-15-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Prova de vida de aposentados e pensionistas do RPPS de Torres é prorrogada até 15 de dezembro</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/robalo-master-torres-igor-dal-pont-52-atletas-mampituba.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Igor Dal Pont vence o Robalo Master de caiaque no Rio Mampituba, com 52 atletas</news:title>
+      <news:keywords>Torres, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/equipamentos-agricolas-113-municipios-sul-sc-sc-rural.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Estado entrega 113 equipamentos agrícolas a 49 municípios; dez cidades da região estão na lista</news:title>
+      <news:keywords>Região, Agricultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/amesc-orcamento-2027-2-93-milhoes-rateio-municipios.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>AMESC aprova orçamento de R$ 2,93 milhões para 2027 e define rateio mensal dos municípios</news:title>
+      <news:keywords>Araranguá, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meio-ambiente-sombrio-mil-castracoes-gratuitas-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Meio Ambiente de Sombrio realiza mais de mil castrações gratuitas em 2026</news:title>
+      <news:keywords>Sombrio, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/casa-cultura-sombrio-850-alunos-21-oficinas-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Casa da Cultura de Sombrio atende mais de 850 alunos em 21 oficinas</news:title>
+      <news:keywords>Sombrio, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-forma-112-alunos-defesa-civil-na-escola.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Turvo forma 112 alunos no programa Defesa Civil na Escola</news:title>
+      <news:keywords>Turvo, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>São João do Sul terá horário especial nos dias 24 e 31 e feriado da emancipação em 26 de dezembro</news:title>
+      <news:keywords>São João do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/rodovia-timbe-do-sul-morro-grande-alfredo-biava.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
+      <news:title>Rodovia que liga Timbé do Sul a Morro Grande passa a se chamar Rodovia Intermunicipal Alfredo Biava</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/samae-ararangua-balanco-2026-obras-2027.html</loc>
     <news:news>
       <news:publication>
