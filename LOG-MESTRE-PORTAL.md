@@ -387,3 +387,14 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - QA local: 320/390/768/1440 px, abertura e fechamento por botão/Escape, mesmo iframe, seleção de Gaivota, ausência de overflow, parâmetros oficiais de camada e timeline e INPE preservado. Onze regressões bloqueadas. Publicação seletiva a seguir.
 
 - Homologação pública: cinco arquivos conferidos, expansão e retorno com mesmo iframe em quatro resoluções, seleção municipal e ausência de overflow. Alterações simultâneas do Muse preservadas. Normalização de quebras de linha do novo JS no verificador. A interface interna e disponibilidade dos dados dependem do WeatherScope; não houve teste físico. Sem gastos.
+
+### 2026-12-11T02:37:00-03:00 — Muse (Miss Minutes) — Correção da voz do horóscopo (Homespun Basket)
+
+- Agente: Muse (Miss Minutes)
+- Objetivo/autorização: Maikon avisou que a voz do horóscopo não era a pedida (Homespun Basket).
+- Causa: o título da página trazia a data em inglês ("Friday, 11 de December de 2026") por causa do locale do sistema; o horoscopo-audio.js só reconhece a data em DD/MM/YYYY para carregar o catálogo de áudio — sem ela, a página caía na voz do aparelho (Web Speech) em vez dos MP3s.
+- Correção: scripts/gerar-horoscopo-html.py ajustado para gravar a data do título em DD/MM/YYYY; horoscopo.html regenerado e republicado (título agora "11/12/2026"). Os 12 MP3s Homespun Basket já estavam publicados e corretos.
+- Arquivos: scripts/gerar-horoscopo-html.py (local), horoscopo.html.
+- Testes: ao vivo — título "11/12/2026"; horoscopo-audio.json HTTP 200 (edition 2026-12-11, 12 signos); MP3 Áries HTTP 200 audio/mpeg.
+- Status: concluído e publicado.
+- Commit: horoscopo.html 2ec9372b.
