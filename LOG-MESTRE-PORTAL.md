@@ -568,3 +568,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Objetivo: Maikon apontou por print que o selo 📍 ficou gigante sobre a miniatura do card. Correção: selo reduzido a pequena marca (11px, padding 3px 8px, emoji travado em 11px) na home e na capa da matéria.
 - Testes: home e página ao vivo com o CSS novo.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 12:17 -03 — Muse (Miss Minutes) — Regra de pronúncia Máikon + telefone agrupado; áudio v3 da Alpha
+- Objetivo: ordem do Maikon — a voz falava "Maikôn"; o certo é "Máikon". Telefones devem ser narrados agrupados (ex.: 9 9995 17 29).
+- Regra permanente registrada: no texto do TTS escrever sempre "Máikon" com acento; telefone = DDD dígito a dígito + número em grupos ("nove, nove nove nove cinco, um sete, dois nove"). Regra incluída no cron das edições.
+- Execução: áudio da matéria da Alpha regenerado (v3, voz da Política, 136,3s, mono 24 kHz 64 kbps) com a pronúncia e o telefone agrupado; meta portal:audio apontada para o v3.
+- Testes: página ao vivo com meta v3; MP3 ao vivo HTTP 200 audio/mpeg com o tamanho local.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
