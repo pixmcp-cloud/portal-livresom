@@ -563,3 +563,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Selo de fixado (ordem do Maikon 12:09): selo vermelho "📍 Fixado" sobre a capa da matéria da Alpha e sobre o card dela na home (script inline no index.html que marca o card pelo slug). Remover os dois selos quando o pin expirar, a partir de 2026-12-12.
 - Testes: home e página ao vivo com o selo; noticias.json com a Alpha em primeiro.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 12:12 -03 — Muse (Miss Minutes) — Selo Fixado reduzido a pequena marca
+- Objetivo: Maikon apontou por print que o selo 📍 ficou gigante sobre a miniatura do card. Correção: selo reduzido a pequena marca (11px, padding 3px 8px, emoji travado em 11px) na home e na capa da matéria.
+- Testes: home e página ao vivo com o CSS novo.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
