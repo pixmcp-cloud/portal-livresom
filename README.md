@@ -42,3 +42,6 @@ Aba /cidades.html com 16 municípios, tabelas oficiais SIDRA 4714 (Censo, área 
 A home abre na data corrente de America/Sao_Paulo, filtra manchete, cards, lateral e breaking pelo campo data de noticias.json (data editorial). À meia-noite troca automaticamente somente se o leitor estiver na edição atual; arquivo por data mantém todas as URLs. Muse: preservar app.js, editorial.css, controles ed-* e o manifesto. Não recolocar horóscopo ou previsão completa na home. Atualizar horoscopo.html somente dentro dos marcadores HOROSCOPO-INICIO/FIM, manter 12 signos e data real, não regenerar o layout. Atualizar noticias.json e páginas individuais juntas; não excluir registros nem inventar datas.
 
 Vídeos e TV AMESC agora residem em /videos.html; preservar as duas seções e seus links. O LED permanece apenas na edição corrente se a data de atualização corresponder ao dia atual.
+
+## Mapa de chuva complementar (WeatherScope)
+Incorporação oficial https://weatherscope.com/embed autorizada gratuitamente para sites editoriais/comerciais, com badge visível. O mapa pode mostrar radar global e previsão; não atribuir os dados ao radar de Araranguá. Radar INPE original preservado em seção expansível, carregado sob demanda. Seletor municipal sincronizado pela interface postMessage documentada, sem chave nem localização pessoal. Não ocultar a marca do fornecedor.
