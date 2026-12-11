@@ -31,3 +31,6 @@ Radar de Araranguá: coleção oficial CAPPI, licença CC BY 4.0, https://data.i
 
 ## Satélite e avisos oficiais
 GOES-19 GeoColor NOAA/CIRA, setor sul da América do Sul, imagens originais com crédito e aviso de produto não operacional. Até 12 imagens, cache 10 min. Defesa Civil SC RSS público: apenas títulos, datas e links oficiais, cache 3 min; não classificar vigência sem dados oficiais. Não confundir falha com ausência de risco. central-api.php, central.js e central.css protegidos. PORTAL_CENTRAL_ENABLED=0 desliga fontes.
+
+### Ajuste de produção
+Consulta do catálogo NOAA pela Hostinger retornou 503; substituída pelo MP4 oficial rolante de 900×540, diretamente no navegador, controles nativos e carregamento sob demanda. Consulta HEAD verifica atualização do arquivo (não horário de observação); RSS independente permanece funcional. Não usar o endpoint sat legado, que retorna 410.

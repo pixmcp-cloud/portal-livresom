@@ -29,7 +29,7 @@ if(PHP_SAPI==='cli'&&defined('PORTAL_CENTRAL_TEST'))return;
 header('Content-Type: application/json; charset=utf-8');header('X-Content-Type-Options: nosniff');header('Cache-Control: no-store');
 function answer(int $code,array $d):void{http_response_code($code);echo json_encode($d,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_INVALID_UTF8_SUBSTITUTE);exit;}
 if(($_SERVER['REQUEST_METHOD']??'GET')!=='GET')answer(405,['message'=>'Método não permitido.']);
-$kind=$_GET['kind']??'';if(!is_string($kind)||!in_array($kind,['sat','alerts'],true))answer(400,['message'=>'Fonte inválida.']);
+$kind=$_GET['kind']??'';if($kind==='sat')answer(410,['message'=>'A animação oficial está disponível diretamente no vídeo NOAA.','url'=>SAT_ROOT.'GOES19-SSA-GEOCOLOR-900x540.mp4']);if($kind!=='alerts')answer(400,['message'=>'Fonte inválida.']);
 if(getenv('PORTAL_CENTRAL_ENABLED')==='0')answer(503,['message'=>'Fonte temporariamente desativada.']);
 $ttl=$kind==='sat'?600:180;$dir=dirname(__DIR__,2).'/portal-central-cache';
 if(!is_dir($dir)&&!@mkdir($dir,0700,true)&&!is_dir($dir))answer(503,['message'=>'Cache indisponível.']);
