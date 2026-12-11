@@ -117,3 +117,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Termos oficiais revisados novamente: https://docs.api.met.no/doc/TermsOfService.html e https://docs.api.met.no/2026/11/05/service-distruptions-revised-tos.html . Base 3b147b7; ativação gratuita autorizada.
 - Habilitação versionada no endpoint, com opção de desligamento por PORTAL_MET_ENABLED=0; cache mínimo 10800s preservado, acrescentado intervalo global de dois segundos entre consultas. Demonstração permanece padrão até homologação pública. Nenhuma notícia alterada.
 - Status: ativação preparada; validação de dados reais pendente.
+
+### 2026-12-10T22:43:31-03:00 — ChatGPT / Commander — Homologação real e previsão como padrão
+
+- Ativação PR #8, merge f6ede67. Endpoint público HTTP 200 em Sombrio, Balneário Gaivota e Torres; 93 horários por cidade, cache idêntico em segunda consulta e TTL 10800s comprovados. Amostra MET para 22h locais de 10/12: Sombrio 25,6°C, Gaivota 25,6°C, Torres 24°C. São previsões do modelo, não medições.
+- Tentativa de consulta à estação INMET A808 (Torres), intervalo 10–11/12/2026: conexão encerrada sem resposta. Comparação observacional não concluída, sem alegação de precisão medida.
+- Previsão real definida como modo inicial; laboratório demonstrativo mantido e identificado. Sem alterações nas notícias ou identidade. Sem contratação ou gastos. Validação pública da interface final a seguir.
