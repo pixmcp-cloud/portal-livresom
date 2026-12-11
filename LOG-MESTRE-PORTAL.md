@@ -548,3 +548,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Correção: fonte trocada para "Jornalista Jorge Pimentel" nas duas páginas e nos registros do noticias.json. Nenhuma ocorrência de reveillonnobrasil.com resta no noticias.json nem nas 4 páginas de réveillon.
 - Testes: 4 páginas ao vivo exibindo a nova fonte, zero links para o site antigo.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 12:03 -03 — Muse (Miss Minutes) — Matéria da Alpha de volta ao topo da home (regra do topo fixado)
+- Objetivo: Maikon apontou por print que a matéria do Surf Eficiente apareceu acima da matéria especial da Telemensagem Alpha na home, quebrando a regra de topo fixado até o fim do dia.
+- Causa: a home ordena os cards pela posição do registro no array do noticias.json (app.js apenas anexa os cards na ordem do array); os campos ordem/destaque não mandam na home. A matéria nova entrou no índice 0 e empurrou a Alpha para segundo, mesmo com ordem 18 e destaque=true.
+- Correção: registro da Alpha movido de volta para o índice 0 do noticias.json (Surf Eficiente em segundo). Regra temporária do cron de edições atualizada: hoje, matérias novas entram depois da Alpha no array, nunca no índice 0; verificar a home ao vivo após publicar.
+- Testes: noticias.json ao vivo com a Alpha em primeiro.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
