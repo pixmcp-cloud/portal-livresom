@@ -619,3 +619,35 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" — divergência pré-existente da logo autorizada pelo Maikon às 11:23; manifesto não alterado. Ao vivo: 13/13 páginas HTTP 200 com meta única; 13/13 MP3 HTTP 200 audio/mpeg com tamanho e hash MD5 iguais ao local; noticias.json ao vivo com 74 registros e Alpha no topo; home HTTP 200 com selo Fixado.
 - Instagram @portal.livresom: carrossel + story gerados uma vez (20261211-1813; balneabilidade, hospital Torres, Criciúma reforços, Amrec, nascimentos IBGE) e com metadados limpos, mas publicação recusada novamente (HTTP 403 Account Action Required). Nada publicado; story não tentado; slugs removidos do instagram/log.json. Pendência: Maikon abrir a conta no app e resolver a verificação.
 - Status: portal publicado e verificado; Instagram pendente por bloqueio da plataforma.
+
+## 2026-12-11 18:00 -03 — Muse (Miss Minutes) — Edição das 18h (cron portal-livresom-monitoramento-horario)
+- Objetivo: varredura dos 17 municípios + consumo da coleta horária (itens 12–34) e publicação de todas as notícias verificadas; Alpha fixada no topo até o fim do dia (regra temporária).
+- Sincronização: main em d7f4b16; noticias.json, LOG-MESTRE, README, docs/MUSE-AUDIO.md, home-audio.json, index.html e style.css locais idênticos aos da main (74 registros, Alpha 1ª do array, destaque=true, ordem 18). Horóscopo do dia já renovado (edição 2026-12-11, 12 MP3s Homespun Basket).
+- Notícias adicionadas (19, todas destaque=false, ordens 17,999–17,981, inseridas após a Alpha no array):
+  1. Pesqueiro Alalunga V: 10 resgatados, 15 desaparecidos (Polícia, Região) — SCTODODIA/Marinha; relato de mortes sem confirmação oficial, balanço oficial mantido. /noticias/pesqueiro-alalunga-v-10-resgatados-15-desaparecidos.html
+  2. Acusado de atirar contra árbitros irá a júri popular (Polícia, Criciúma) — decisão de pronúncia, presunção de inocência. /noticias/acusado-atirar-arbitros-criciuma-juri-popular.html
+  3. Clima do fim de semana: sol, pancadas e mar agitado domingo (Clima, Sul de SC) — Defesa Civil SC boletim 345/2026. /noticias/clima-fim-de-semana-sul-sc-sol-pancadas-vento-mar-agitado.html
+  4. 6º Natal Dunas Encantadas abre domingo 13 (Eventos, Balneário Gaivota) — Prefeitura/Assecom; foto do monumento da gaivota (arquivo). /noticias/natal-dunas-encantadas-gaivota-abertura-domingo-13.html
+  5. Réveillon de Torres: Paralamas e fogos sem estampido até 100 dB (Eventos, Torres) — Jornal do Mar/MPRS, foto MPRS. /noticias/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis.html
+  6. Crise da banana R$ 0,50/kg, emergência no Extremo Sul (Economia, Jacinto Machado) — Rádio Líder FM/ND Mais/Epagri. /noticias/crise-banana-preco-50-centavos-emergencia-extremo-sul.html
+  7. Escola Skrabski reformada e ampliada, R$ 2,7 mi+ (Educação, Criciúma) — Prefeitura; dia da entrega não cravado (nota oficial diz "quarta-feira (11)", divergente). /noticias/escola-skrabski-criciuma-reforma-ampliacao-2-7-milhoes.html
+  8. Centro Comunitário Boa Vista reformado, R$ 585 mil (Cidade, Criciúma) — SCTODODIA, foto Prefeitura. /noticias/centro-comunitario-boa-vista-criciuma-reformado-585-mil.html
+  9. Torres grava case de sucesso de segurança com a DGT (Cidade, Torres) — Prefeitura, sem indicadores inventados. /noticias/torres-case-sucesso-seguranca-tecnologia-dgt.html
+  10. Sâmera Elias Gil secretária interina do Trabalho (Política, Torres) — Prefeitura, Portaria 1.276/2026. /noticias/samera-elias-gil-secretaria-interina-trabalho-torres.html
+  11. Prova de vida RPPS Torres até 15/12 (Cidade, Torres) — Folha do Litoral Norte/Prefeitura. /noticias/prova-vida-rpps-torres-prorrogada-15-dezembro.html
+  12. Robalo Master: Igor Dal Pont campeão, 52 atletas (Esporte, Torres) — Prefeitura. /noticias/robalo-master-torres-igor-dal-pont-52-atletas-mampituba.html
+  13. 113 equipamentos agrícolas, dez cidades da região (Agricultura) — DeOlhoNaIlha. /noticias/equipamentos-agricolas-113-municipios-sul-sc-sc-rural.html
+  14. AMESC orçamento 2027 R$ 2,93 mi e rateio (Política, Araranguá) — Resolução 010/2026 DOM/SC, valores conferidos no PDF. /noticias/amesc-orcamento-2027-2-93-milhoes-rateio-municipios.html
+  15. Mais de mil castrações gratuitas em Sombrio (Cidade) — Portal Litoral Sul. /noticias/meio-ambiente-sombrio-mil-castracoes-gratuitas-2026.html
+  16. Casa da Cultura de Sombrio: 850+ alunos, 21 oficinas (Cultura) — Portal Litoral Sul. /noticias/casa-cultura-sombrio-850-alunos-21-oficinas-2026.html
+  17. Turvo forma 112 alunos no Defesa Civil na Escola (Educação) — Portal Litoral Sul. /noticias/turvo-forma-112-alunos-defesa-civil-na-escola.html
+  18. São João do Sul: horário especial 24/31 e feriado 26/12 (Cidade) — Decreto 132/2026 DOM/SC. /noticias/sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao.html
+  19. Rodovia Timbé–Morro Grande vira Rodovia Intermunicipal Alfredo Biava (Cidade) — Lei 2.324/2026 DOM/SC. /noticias/rodovia-timbe-do-sul-morro-grande-alfredo-biava.html
+- Não publicados: licitação de pavimentação em Gaivota (divergência de prazo/valor no PNCP), 13º salário do Arroio do Silva (sem confirmação na prefeitura) e desfecho do desaparecido de Araranguá (nota fraca). Varredura fresca sem fato novo além da coleta (Coopera/títulos da Câmara e feminino do Criciúma já publicados).
+- Topo fixado preservado: Telemensagem Alpha 1ª do array, destaque=true, ordem 18 (maior do dia), único destaque; selo 📍 Fixado presente na home ao vivo, sem alteração; áudio da Alpha não regenerado.
+- Áudios: 19 MP3 mono 24 kHz 64 kbps, vozes por categoria (Polícia e demais Stalwart Gong; Política Irked Stewpot; Esporte Bantering Waterfall; Clima Solemn Pillar), durações 52,0s–141,8s; meta portal:audio única em cada página; home-audio.json atualizado com durações medidas.
+- Arquivos: noticias.json (93 registros), home-audio.json, sitemap.xml, sitemap-news.xml, 19 páginas, 19 imagens, 19 MP3. index.html não tocado; nenhum build() executado; identidade preservada.
+- Commit único via Git Data API: 4f2d7e21be7f (sobre d7f4b16, sem force push).
+- Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" — divergência pré-existente da logo autorizada pelo Maikon às 11:23; manifesto não alterado. Ao vivo: 19/19 páginas HTTP 200 com meta única; 19/19 MP3 HTTP 200 audio/mpeg com tamanho e hash MD5 iguais ao local; 19/19 imagens HTTP 200; noticias.json ao vivo com 93 registros e Alpha no topo; home HTTP 200 com selo Fixado.
+- Instagram @portal.livresom: carrossel + story gerados uma vez (20261211-2113; pesqueiro, júri, clima, Natal Gaivota, Réveillon Torres) e com metadados limpos, mas publicação recusada novamente (HTTP 403 Account Action Required). Nada publicado; story não tentado; slugs removidos do instagram/log.json. Pendência: Maikon abrir a conta no app e resolver a verificação.
+- Status: portal publicado e verificado; Instagram pendente por bloqueio da plataforma.
