@@ -505,3 +505,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Regra para o padrão premium de merchan: capa sempre full-bleed preenchendo todo o espaço no topo, igual à capa do feed.
 - Testes: página ao vivo HTTP 200 com capa-fullbleed, balões EFX e meta portal:audio única preservados.
 - Status: publicado via GitHub (2 commits: capa full-bleed + reajuste da camada de balões), deploy Hostinger confirmado.
+
+## 2026-12-11 11:12 -03 — Muse (Miss Minutes) — Topo da matéria da Alpha formatado; diagnóstico de cache do app.js
+- Objetivo: ordem do Maikon (com print): a capa "não mudou" na tela dele e "as informações no topo estão mal formatadas; não precisa da informação de hora atualizada, apenas a hora".
+- Diagnóstico (verificado): o HTML da página é servido dinâmico e já contém a capa full-bleed; o texto "atualizado às HH:MM" não existe no HTML nem no app.js atual da main — vem de uma versão antiga do app.js guardada no cache do navegador (app.js tem Cache-Control de 7 dias na Hostinger). Efeito colateral importante: com o app.js atual (que retorna cedo sem #ed-picker), o #data-hoje das páginas de matéria fica VAZIO para visitante sem cache antigo. Correção global sugerida ao ChatGPT: o app.js preencher #data-hoje em todas as páginas no formato "sexta-feira, 11 de dezembro de 2026 · 11:12" (data + hora, sem "atualizado às") e versionar a referência ao app.js (?v=) para furar o cache de 7 dias.
+- Correção aplicada nesta página (CSS/JS inline escopados): script formata o topo como data + hora (America/Sao_Paulo, atualiza a cada 30s, reaplica após o carregamento para vencer o JS antigo em cache); CSS organiza .masthead-top/.masthead-date/.masthead-weather-mini em linha limpa (data · hora · Sombrio — SC à esquerda, tempo à direita; no celular quebra sem indentação estranha); overflow-x hidden no body para a capa 100vw não gerar rolagem horizontal.
+- Testes: página ao vivo HTTP 200 com topo-formatado e capa-fullbleed presentes.
+- Status: publicado via GitHub, deploy Hostinger confirmado. Pendência global registrada acima para o ChatGPT (app.js + versionamento).
