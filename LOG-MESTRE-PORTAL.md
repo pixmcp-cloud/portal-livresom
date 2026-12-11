@@ -1,0 +1,93 @@
+# Log Mestre — Portal LivreSom
+
+Registro oficial compartilhado pelo ChatGPT, Muse e demais agentes autorizados.
+Repositório: pixmcp-cloud/portal-livresom | Branch oficial: main
+Horário de referência: America/Sao_Paulo (UTC−03:00 em dezembro de 2026).
+
+## Ordem permanente de registro
+
+- Antes de atuar, sincronizar com a main, ler este log e verificar a versão publicada. Não repetir etapas homologadas.
+- Registrar toda ação relevante: pesquisa editorial, inclusão ou correção de notícia, alteração técnica, testes, backups, publicação, falhas, bloqueios, reversões e reconciliações. Registrar também ações que não geraram alterações.
+- Identificar data e hora com fuso, agente, objetivo/autorização, base inicial, ações realizadas, arquivos/URLs afetados, fontes (nas notícias), testes e resultados, status de publicação, checkpoint/commit ou PR, pendências e próximo passo.
+- Acrescentar registros em ordem cronológica. Não apagar, reescrever nem esconder registros anteriores; corrigir informações por meio de uma nova entrada.
+- Toda alteração de código ou conteúdo deve incluir o registro correspondente no mesmo PR/commit sempre que possível. Após publicação, acrescentar o resultado da validação pública. Ações sem mudança de código podem gerar commit exclusivamente documental.
+- Se outro agente atualizar a main durante o trabalho, reconciliar os registros e preservar os dois históricos; nunca sobrescrever o log.
+- Não registrar senhas, tokens, chaves, dados pessoais desnecessários, detalhes privados de infraestrutura ou conteúdo confidencial. Este arquivo pode ser acessível publicamente.
+- O Muse tem autorização editorial, não autorização para alterar componentes protegidos. Executar python tools/verify_portal.py antes de publicar.
+- Este log é a referência compartilhada, não um mecanismo automático de captura de ações externas. Cada agente deve cumprir o procedimento em toda atuação.
+
+### Modelo de entrada
+
+- Data e hora: AAAA-MM-DD HH:mm:ss ±HH:mm
+- Agente:
+- Objetivo/autorização:
+- Base Git:
+- Ações e arquivos/URLs:
+- Fontes e créditos, quando aplicáveis:
+- Testes, evidências e resultados:
+- Status: planejado / em execução / bloqueado / concluído / revertido
+- Commit/PR/checkpoint:
+- Pendências e próximo passo:
+
+## Histórico recuperado — 10/12/2026
+
+Os horários abaixo foram recuperados do registro local de restauração e do histórico Git. Não representam uma auditoria completa de ações anteriores do Muse.
+
+### 2026-12-10 20:30:39 -03:00 — Histórico Git; autoria operacional não confirmada
+
+- Commit ab578a8: registro de identidade oficial, logo no cabeçalho, favicon e Open Graph. Informação recuperada da mensagem do commit; não atribuir alterações específicas a um agente sem evidência.
+
+### 2026-12-10 20:44:30 -03:00 — ChatGPT / Commander — Restauração V2
+
+- Recuperados cabeçalho, logotipos, favicon, rodapé, compartilhamento institucional e filtros por cidade. Matéria Salvetti, fotos, vídeo e créditos recuperados.
+- Preservados 42 elementos anteriores; 43 após restauração. 40 páginas anteriores HTTP 200; 17 filtros visíveis em desktop e celular.
+- Backup e referência local preservados. Origem automática do Muse ainda precisava sincronizar.
+- Status: restauração concluída.
+
+### 2026-12-10 20:54:30 -03:00 — ChatGPT / Commander — Reconciliação GitHub e Hostinger
+
+- PR #1, merge 4e208722, base ab578a8 preservada; 61 arquivos reconciliados, nenhum excluído.
+- 40 registros anteriores intactos, 41 totais, 43 elementos na home, 17 filtros. Identidade e matéria Salvetti incorporadas.
+- Criados tools/verify_portal.py, tools/portal-baseline.json e tools/test_guard.py; três regressões simuladas bloqueadas.
+- HTML público conferido contra GitHub. Sem deploy manual adicional. Gerador externo do Muse não localizado no repositório.
+- Status: concluído; adoção do verificador pelo Muse depende dele.
+
+### 2026-12-10 21:06:32 -03:00 — ChatGPT / Commander — Seletor único de cidades
+
+- PR #2, merge 2c39d768. Todas as cidades primeiro e 16 cidades em ordem alfabética. Atualizados index.html, app.js, style.css e proteção.
+- 34 verificações de filtro em desktop e celular aprovadas em produção; 41 registros preservados; três regressões bloqueadas; sete arquivos públicos conferidos contra main.
+- Status: publicado e validado.
+
+### 2026-12-10 21:49:20 -03:00 — ChatGPT / Commander — Menu superior
+
+- PR #3, merge 52d1e221. Removido apenas destaque Torres/RS; cidade continua no seletor.
+- 17 opções, 41 registros, 43 elementos da home preservados; HTML público igual ao GitHub; filtros desktop/mobile validados; manifesto atualizado.
+- Status: publicado e validado.
+
+### 2026-12-10 21:57:01 -03:00 — ChatGPT / Commander — Logo responsiva
+
+- PR #4, merge 4a941f18. Logo original ocupa toda largura em telas até 768 px, sem deformação. Desktop mantém 440 px.
+- Testes em 320, 390, 430, 768 e 1440 px; sem overflow; 43 elementos, 17 opções e 41 registros preservados; sete arquivos públicos conferidos.
+- Status: publicado e validado.
+
+### 2026-12-10 22:00:57 -03:00 — Atualização concorrente registrada no GitHub
+
+- Commit b82bfbd: reconciliação de Salvetti nos sitemaps e metadados do gerador. Modificações em noticias.json, sitemap.xml e sitemap-news.xml. Autor operacional não confirmado nesta auditoria.
+- Alterações incorporadas à base da aba Tempo sem sobrescrita.
+
+### 2026-12-10 22:07:14 -03:00 — ChatGPT / Commander — Aba exclusiva Tempo
+
+- PR #5, merge fd64c0a. Menu Tempo aponta para /tempo.html. Criados tempo.html, tempo.css, tempo.js e tempo-api.php.
+- 16 cidades, 10 animações (sol, sol entre nuvens, noite, nublado, garoa, chuva, tempestade, neblina, vento, neve), 24 horas e sete dias simulados. Modo de demonstração claramente sinalizado; página de teste noindex.
+- Quatro tamanhos de tela validados, movimento reduzido e falha segura testados. Quatro regressões bloqueadas. Oito arquivos públicos conferidos; 41 registros e 43 elementos da home preservados. Atualização concorrente b82bfbd preservada.
+- Fonte MET Norway preparada, mas desativada por decisão conservadora até revisão dos termos e homologação do serviço pelo titular. Endpoint retorna HTTP 503 controlado. Nenhuma previsão real nova foi ativada.
+- Status: demonstração publicada e validada; integração meteorológica real pendente. Sem gastos adicionais.
+
+## Registros posteriores
+
+### 2026-12-10 22:08:39 -03:00 — ChatGPT / Commander — Criação do Log Mestre compartilhado
+
+- Ordem direta do titular para documentar todas as ações do ChatGPT e Muse, com data, hora e detalhes.
+- Criado LOG-MESTRE-PORTAL.md, com histórico recuperado dos registros locais e commits, modelo de entrada e regras permanentes. README vinculado ao log.
+- Base fd64c0a. Nenhum arquivo editorial ou visual alterado nesta etapa.
+- Status: preparado para integração ao GitHub; adoção pelo Muse ainda não confirmada.
