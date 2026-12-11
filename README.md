@@ -28,3 +28,6 @@ O titular aceitou expressamente os termos. Fonte habilitada por padrão; PORTAL_
 
 ## Radar regional — INPE / Defesa Civil SC
 Radar de Araranguá: coleção oficial CAPPI, licença CC BY 4.0, https://data.inpe.br/dados/radares-meteorologicos/ . A página Tempo carrega radar-api.php, radar.js e radar.css quando o radar entra na tela. O catálogo usa POST STAC com cache privado de cinco minutos, até 12 quadros das últimas duas horas e filtro fixo de fonte; as imagens são acessadas diretamente no INPE. Limites estaduais IBGE, simplificados. Não confundir ausência de eco com garantia de tempo seco; imagens antigas são sinalizadas. PORTAL_RADAR_ENABLED=0 é desligamento emergencial. Preservar arquivos e manifesto; não alterar por iniciativa editorial.
+
+## Satélite e avisos oficiais
+GOES-19 GeoColor NOAA/CIRA, setor sul da América do Sul, imagens originais com crédito e aviso de produto não operacional. Até 12 imagens, cache 10 min. Defesa Civil SC RSS público: apenas títulos, datas e links oficiais, cache 3 min; não classificar vigência sem dados oficiais. Não confundir falha com ausência de risco. central-api.php, central.js e central.css protegidos. PORTAL_CENTRAL_ENABLED=0 desliga fontes.
