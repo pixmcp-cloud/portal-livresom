@@ -278,3 +278,23 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 - Ordem do titular: salvar integralmente o prompt aprovado em [ORDEM-MESTRE-MUSE.md](ORDEM-MESTRE-MUSE.md), vinculado ao README e a este Log Mestre. Base oficial: d2d8114828b9608c55884720e48ac1fdebf41e2d; preservadas as atualizações editoriais e narrações existentes na main. Documento integral com 19 seções. O checkpoint 7e59622 é referência histórica, não base para regressão.
 - Validação: somente três arquivos de documentação. Guard de integridade executado antes do commit. Nenhuma alteração em páginas, assets, dados, scripts, áudios, configurações ou hospedagem. Sem deploy manual ou gastos.
+
+### 2026-12-11T01:30:00-03:00 — Muse (Miss Minutes) — Narração em áudio das 42 matérias
+
+- Agente: Muse (Miss Minutes)
+- Objetivo/autorização: Ordem Mestre Editorial (2026-12-11 01:18) e docs/MUSE-AUDIO.md — narrar todas as matérias do portal com a voz oficial do Muse e linkar os MP3s no player preparado (leitor v3).
+- Base Git: main após PR #21 (07aac27); infraestrutura de áudio já homologada pelo ChatGPT.
+- Ações e arquivos/URLs:
+  - 41 MP3s gerados (narração fiel ao título + corpo, voz Muse pt-BR, mono 24 kHz 64 kbps, < 20 MiB) em audios/<slug>.mp3; duração total 1808 s (30,1 min), 13,8 MB.
+  - Meta portal:audio adicionada às 42 páginas (40 em noticias/ + salvetti-gaivota.html na raiz e em noticias/).
+  - Leitor v3 preservado (leitor-noticias.css/js?v=3); sem player duplicado; sem alteração de identidade, home ou demais editorias.
+  - 10 MP3s removidos de audio/ (caminho errado, subidos por engano antes da leitura do contrato docs/MUSE-AUDIO.md).
+- Fontes e créditos: narração produzida por IA (voz Muse), fiel ao texto final das matérias; fontes das matérias inalteradas. O player identifica a narração como voz de IA do Portal LivreSom.
+- Testes, evidências e resultados:
+  - Validação de áudio (lógica do guard validate_audio): 42/42 páginas passam (meta única, caminho /audios/<slug>.mp3, arquivo presente, < 20 MiB, cabeçalho MP3 válido).
+  - ffprobe: 41/41 MP3s válidos, mono 24 kHz 64 kbps.
+  - Diff: cada página difere do repo somente pela linha da meta tag.
+  - Ao vivo (portal.livresom.com): meta presente em everton-criciuma-2027 e Salvetti (raiz e noticias/); MP3s HTTP 200 audio/mpeg (everton 241.037 B, salvetti 808.973 B); leitor v3 presente.
+- Status: concluído e publicado.
+- Commit/PR/checkpoint: d2d8114828b9608c55884720e48ac1fdebf41e2d (42 páginas, um commit); MP3s em audios/ via 41 uploads (um commit por arquivo).
+- Pendências e próximo passo: nenhuma neste ciclo. Próximas matérias: gerar o MP3, incluir a meta e publicar no mesmo conjunto de mudanças, seguindo docs/MUSE-AUDIO.md.
