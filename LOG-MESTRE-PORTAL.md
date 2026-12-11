@@ -379,3 +379,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: ao vivo — horoscopo.html com "atualizado em 11/12/2026"; horoscopo-audio.json HTTP 200 (edition 2026-12-11, 12 signos); MP3 Áries HTTP 200 audio/mpeg.
 - Status: concluído e publicado.
 - Commits: horoscopo.html 6e9c9647; horoscopo-audio.json 2d568848; MP3s em commits separados via upload.
+
+### 2026-12-11T02:32:25-03:00 — ChatGPT / Commander — Radar compacto expansível
+
+- Referência do titular: cartão WeatherScope em tema claro, cabeçalho Radar ao vivo e botão Expandir mapa. Mesmo iframe oficial, sem ocultar marca, controles de camada e timeline preservados; expansão no próprio portal e link de origem. Distinção entre previsão e observação mantida; INPE, satélite, avisos, previsões e vídeos não alterados. Ícone de Tempo atualizado para nuvem com raio conforme pedido anterior. Sem gastos; QA pendente.
+
+- QA local: 320/390/768/1440 px, abertura e fechamento por botão/Escape, mesmo iframe, seleção de Gaivota, ausência de overflow, parâmetros oficiais de camada e timeline e INPE preservado. Onze regressões bloqueadas. Publicação seletiva a seguir.
