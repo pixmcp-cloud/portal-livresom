@@ -25,3 +25,6 @@ MET Norway Locationforecast 2.0: uso comercial gratuito com atribuição CC BY 4
 
 ## Ativação MET Norway — 10/12/2026
 O titular aceitou expressamente os termos. Fonte habilitada por padrão; PORTAL_MET_ENABLED=0 é desligamento de emergência. Previsão real é o modo inicial; demonstração continua separada. Cache mínimo de três horas e intervalo global de dois segundos. Não alterar por iniciativa editorial. Não há cobrança pela API; resultados são previsões de modelo, não observações.
+
+## Radar regional — INPE / Defesa Civil SC
+Radar de Araranguá: coleção oficial CAPPI, licença CC BY 4.0, https://data.inpe.br/dados/radares-meteorologicos/ . A página Tempo carrega radar-api.php, radar.js e radar.css quando o radar entra na tela. O catálogo usa POST STAC com cache privado de cinco minutos, até 12 quadros das últimas duas horas e filtro fixo de fonte; as imagens são acessadas diretamente no INPE. Limites estaduais IBGE, simplificados. Não confundir ausência de eco com garantia de tempo seco; imagens antigas são sinalizadas. PORTAL_RADAR_ENABLED=0 é desligamento emergencial. Preservar arquivos e manifesto; não alterar por iniciativa editorial.

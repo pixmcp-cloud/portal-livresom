@@ -5,7 +5,7 @@ import hashlib,json,re,sys
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://portal.livresom.com/'
 def text(p):return p.read_text(encoding='utf-8')
-def digest(p):return hashlib.sha256(text(p).encode("utf-8") if p.suffix==".css" or p.name in ("tempo.html","tempo.js","tempo-api.php") else p.read_bytes()).hexdigest()
+def digest(p):return hashlib.sha256(text(p).encode("utf-8") if p.suffix==".css" or p.name in ("tempo.html","tempo.js","tempo-api.php","radar.js","radar-api.php") else p.read_bytes()).hexdigest()
 def block(h,pattern):
  m=re.search(pattern,h,re.S); return re.sub(r'\s+',' ',m.group(0)).strip() if m else ''
 CITY=r'<section\b[^>]*class="city-filter"[\s\S]*?</section>'
