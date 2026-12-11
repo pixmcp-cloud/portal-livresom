@@ -1179,9 +1179,12 @@
     "slug": "salvetti-gaivota",
     "subtitulo": "",
     "titulo": "Rede Salvetti inaugura unidade atacadista em Balneário Gaivota",
-    "img_alt": "Cerimonia de inauguracao do Atacado Salvetti",
+    "img_alt": "Cerimônia de inauguração do Atacado Salvetti",
     "label": "AMESC - Balneario Gaivota - 10/12",
     "data_cat": "amesc",
-    "data_city": "gaivota"
+    "data_city": "gaivota",
+    "pagina_raiz": true,
+    "resumo_card": "Após dois anos operando como Super das Frutas, a família Viecelli/Salvetti inaugurou o Atacado Salvetti, ampliando o atendimento a consumidores e empresas da região. Confira fotos e vídeo da cerimônia.",
+    "label_card": "AMESC · Balneário Gaivota · 10/12"
   }
 ]
