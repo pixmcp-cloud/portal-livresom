@@ -123,6 +123,9 @@
           <iframe src="https://www.youtube-nocookie.com/embed/C3BmD3DSiZ4" title="Telemensagem Alpha — amostra de homenagem ao vivo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>
         </div>
         <p>Quem quiser surpreender alguém na região pode falar com a Telemensagem Alpha pelo WhatsApp (48) 99995-1729.</p>
+        <p style="text-align:center;margin:24px 0 8px;">
+          <a href="https://wa.me/5548999951729?text=Ol%C3%A1!%20Vi%20a%20mat%C3%A9ria%20no%20Portal%20LivreSom%20e%20quero%20uma%20homenagem%20da%20Telemensagem%20Alpha" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;font-weight:700;font-size:1.05rem;padding:14px 28px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(37,211,102,.45);">🎈 Chamar a Telemensagem Alpha no WhatsApp</a>
+        </p>
     </div>
     <p class="source fonte-box">Fonte: <a href="https://portal.livresom.com" target="_blank" rel="noopener">Portal LivreSom (matéria especial da redação)</a></p>
     <div class="share-row">
@@ -186,5 +189,63 @@
 </footer>
 
 <script src="../app.js"></script>
-<script src="/leitor-noticias.js?v=3" defer></script></body>
+<script src="/leitor-noticias.js?v=3" defer></script>
+<style>
+.artigo-cover{position:relative;}
+.balao-efx-camada{position:absolute;left:0;top:0;width:100%;overflow:hidden;pointer-events:none;z-index:5;border-radius:inherit;}
+.balao-efx{position:absolute;bottom:-90px;border-radius:50% 50% 50% 50%/55% 55% 45% 45%;opacity:.92;animation:balao-sobe linear infinite;will-change:transform;}
+.balao-efx::before{content:"";position:absolute;left:22%;top:12%;width:32%;height:22%;border-radius:50%;background:rgba(255,255,255,.55);transform:rotate(-20deg);}
+.balao-efx::after{content:"";position:absolute;left:50%;bottom:-7px;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:8px solid inherit;}
+.balao-efx .cordao{position:absolute;left:50%;top:100%;width:1px;height:46px;background:rgba(255,255,255,.75);transform-origin:top;animation:cordao-balanca 2.2s ease-in-out infinite alternate;}
+@keyframes balao-sobe{
+ 0%{transform:translate3d(0,0,0) rotate(-3deg);}
+ 25%{transform:translate3d(14px,-28vh,0) rotate(3deg);}
+ 50%{transform:translate3d(-12px,-55vh,0) rotate(-3deg);}
+ 75%{transform:translate3d(12px,-82vh,0) rotate(3deg);}
+ 100%{transform:translate3d(0,-115vh,0) rotate(-2deg);}
+}
+@keyframes cordao-balanca{from{transform:rotate(-7deg);}to{transform:rotate(7deg);}}
+@media (prefers-reduced-motion: reduce){.balao-efx-camada{display:none;}}
+</style>
+<script>
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fig = document.querySelector('.artigo-cover');
+  if (!fig) return;
+  var img = fig.querySelector('img');
+  if (!img) return;
+  var camada = document.createElement('div');
+  camada.className = 'balao-efx-camada';
+  camada.setAttribute('aria-hidden','true');
+  function ajustar(){ camada.style.height = img.offsetHeight + 'px'; }
+  fig.appendChild(camada);
+  ajustar();
+  window.addEventListener('resize', ajustar);
+  if (img.complete) ajustar(); else img.addEventListener('load', ajustar);
+  var cores = [
+    'radial-gradient(circle at 32% 28%, #ff8a8a, #e02020 62%, #a30d0d)',
+    'radial-gradient(circle at 32% 28%, #ffe29a, #f5a623 62%, #c47b06)',
+    'radial-gradient(circle at 32% 28%, #ffb3d9, #ec2c8c 62%, #b31263)',
+    'radial-gradient(circle at 32% 28%, #a8e6ff, #1e9be0 62%, #0d6ea8)',
+    'radial-gradient(circle at 32% 28%, #d3b3ff, #7b2ff7 62%, #5218b8)',
+    'radial-gradient(circle at 32% 28%, #b8ffd0, #1fbf6b 62%, #0e8a48)'
+  ];
+  for (var i = 0; i < 16; i++) {
+    var b = document.createElement('div');
+    b.className = 'balao-efx';
+    var tam = 26 + Math.random() * 34;
+    b.style.width = tam + 'px';
+    b.style.height = (tam * 1.18) + 'px';
+    b.style.left = (2 + Math.random() * 92) + '%';
+    b.style.background = cores[i % cores.length];
+    b.style.animationDuration = (7 + Math.random() * 7) + 's';
+    b.style.animationDelay = (-Math.random() * 12) + 's';
+    var c = document.createElement('span');
+    c.className = 'cordao';
+    b.appendChild(c);
+    camada.appendChild(b);
+  }
+})();
+</script>
+</body>
 </html>
