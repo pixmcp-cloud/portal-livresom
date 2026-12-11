@@ -414,3 +414,12 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Criado [Dossiê de referência](docs/ESTADO-OFICIAL-PORTAL.md), com índice de checkpoints, identidade, home, Política, arquivo, menu, player, locutores, horóscopo, Tempo, radar expansível, Cidades, Comercial, segurança, fluxo Git e limites de homologação. README, Ordem Mestre e contrato de áudio vinculados; versões dos assets alinhadas à versão vigente. Registros anteriores mantidos.
 - Conferência somente leitura: 63 entradas medidas/tentadas, 45 divergências acima de 0,5 s ou falhas de medição. A reprodução usa a duração real depois do carregamento; antes disso o cartão pode exibir duração antiga. Muse deve atualizar o catálogo a cada renarração. Não corrigido nesta ordem exclusivamente documental.
 - Escopo exclusivamente documental: cinco arquivos Markdown, sem modificação de site, notícias, áudios, scripts ou configuração; sem gastos. Próximas intervenções devem partir da main atual e preservar o estado aprovado.
+
+### 2026-12-11T02:56:00-03:00 — Muse (Miss Minutes) — Vozes de Saúde (Peculiar Root) e Clima (Solemn Pillar)
+
+- Agente: Muse (Miss Minutes)
+- Objetivo/autorização: Maikon escolheu Peculiar Root para Saúde e Solemn Pillar para Clima (02:55).
+- Ações: mapa de vozes atualizado (audios/vozes-por-categoria.json: Saúde = avocado_v2:qvd_03311, Clima = avocado_v2:vdc_5723); 5 MP3s regenerados com as novas vozes (mono 24 kHz 64 kbps) e republicados nos mesmos caminhos: Saúde — meleiro-recebe-nova-ambulancia-saude, bom-pastor-ararangua-reabre; Clima — sc-maior-temperatura-primavera-37-graus-criciuma-36, temporal-sul-sc, mapeamento-riscos-sul. Páginas não precisaram ser tocadas. Matérias futuras dessas categorias já saem com essas vozes.
+- Arquivos: audios/vozes-por-categoria.json (local), audios/<slug>.mp3 (5).
+- Testes: ao vivo — MP3 Meleiro (Saúde) HTTP 200 audio/mpeg; MP3 37°C (Clima) HTTP 200 audio/mpeg.
+- Status: concluído e publicado.
