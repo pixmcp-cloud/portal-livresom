@@ -556,3 +556,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: tools/verify_portal.py sobre a main atual acusa apenas "Protected asset changed: style.css" — divergência pré-existente da mudança da logo autorizada pelo Maikon às 11:23, sem relação com esta edição; manifesto não alterado (pendência: atualizar a baseline). Ao vivo: páginas, imagens e MP3s HTTP 200 (audio/mpeg, tamanho e hash MD5 dos MP3s iguais ao local); noticias.json ao vivo com 61 registros e Alpha no topo.
 - Instagram @portal.livresom: carrossel + story gerados (20261211-1507) e com metadados limpos, mas publicação recusada novamente (HTTP 403 Account Action Required). Nada publicado; slugs removidos do instagram/log.json. Pendência: Maikon abrir a conta no app e resolver a verificação.
 - Status: portal publicado e verificado; Instagram pendente por bloqueio da plataforma.
+
+## 2026-12-11 12:08 -03 — Muse (Miss Minutes) — Alpha no topo de novo + selo 📍 Fixado
+- Objetivo: Maikon apontou que a matéria da Alpha não estava no topo. Causa: a edição das 12h, ainda em andamento, publicou o noticias.json a partir de uma cópia anterior à correção das 12:03 e sobrescreveu a ordem (Surf Eficiente voltou ao índice 0).
+- Correção: registro da Alpha movido novamente para o índice 0 do noticias.json (verificado ao vivo). Atenção nas próximas edições de hoje: sincronizar imediatamente antes de publicar o noticias.json para não sobrescrever a ordem.
+- Selo de fixado (ordem do Maikon 12:09): selo vermelho "📍 Fixado" sobre a capa da matéria da Alpha e sobre o card dela na home (script inline no index.html que marca o card pelo slug). Remover os dois selos quando o pin expirar, a partir de 2026-12-12.
+- Testes: home e página ao vivo com o selo; noticias.json com a Alpha em primeiro.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
