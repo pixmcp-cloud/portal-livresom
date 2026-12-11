@@ -29,8 +29,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/favicon.png?v=20261210-identidade-final2"><link rel="apple-touch-icon" href="/logo-quadrado.webp?v=20261210-identidade-final2">
-<link rel="stylesheet" href="/editorial.css?v=1"></head>
-<body id="inicio">
+<link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/home-desk.css?v=1"></head>
+<body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
 <!-- ============ TOPO / MASTHEAD (estilo CNN: preto, branco e vermelho) ============ -->
 <header class="masthead">
@@ -61,7 +61,7 @@
     <a class="nav-link" href="/horoscopo.html">Horóscopo</a>
     <a class="nav-link" href="/videos.html#videos">Vídeos</a>
     <a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a>
-  </nav>
+  </nav><p class="home-nav-hint">Deslize para ver mais seções ›</p>
 </header>
 
 <!-- ============ FILTRO POR CIDADE ============ -->
@@ -103,13 +103,13 @@
 </div>
 
 <!-- ============ BARRA DE ÚLTIMAS NOTÍCIAS / BREAKING ============ -->
-<div class="breaking" role="alert">
+<div class="breaking" role="region" aria-label="Manchetes da edição">
   <span class="breaking-label">Últimas notícias</span>
   <span class="breaking-text" id="breaking-text">Prefeitura de Criciúma remove mais de 9,4 toneladas de cabos inativos das ruas</span>
 </div>
 
 <section class="ed-day" aria-label="Edição diária"><div><p class="ed-kicker">EDIÇÃO DO DIA</p><h2 id="ed-date">Carregando edição…</h2><p id="ed-count" role="status">Consultando arquivo de notícias.</p></div><div class="ed-day-actions"><button type="button" id="ed-prev">‹ Ver dia anterior</button><label for="ed-picker">Escolher data<input type="date" id="ed-picker"></label><button type="button" id="ed-next">Dia seguinte ›</button><button type="button" id="ed-today">Voltar a hoje</button></div></section>
-<main class="layout">
+<main class="layout" id="home-content">
 
   <!-- ============ COLUNA PRINCIPAL ============ -->
   <div class="content">
@@ -138,6 +138,8 @@
       </div>
     </article>
 <!-- GERADOR:FIM:MANCHETE -->
+    <div id="ad-after-headline" data-ad-slot="home-after-headline" hidden></div>
+    <div class="home-empty" id="home-empty" hidden><h2 id="home-empty-title">Edição sem notícias</h2><p id="home-empty-text">Consulte a edição anterior.</p><button type="button" id="home-previous">Ver dia anterior</button></div>
 
     <!-- GRADE DE NOTÍCIAS -->
     <section id="noticias" class="news-section">
@@ -752,6 +754,7 @@
 <!-- GERADOR:FIM:ULTIMAS --></ul>
     </section>
 
+    <div id="ad-sidebar" data-ad-slot="home-sidebar" hidden></div>
     <section class="service-box">
       <h2 class="section-title"><span>Serviço</span></h2>
       <p><strong>Emergências</strong><br>SAMU: <strong>192</strong><br>Polícia Militar: <strong>190</strong><br>Bombeiros: <strong>193</strong><br>Polícia Civil: <strong>197</strong><br>Defesa Civil: <strong>199</strong></p>
@@ -772,6 +775,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261210-edicoes"></script>
+<script src="app.js?v=20261211-desk"></script>
 </body>
 </html>
