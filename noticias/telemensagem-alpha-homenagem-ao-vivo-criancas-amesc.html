@@ -324,7 +324,17 @@
 <script>
 (function(){
   var fig = document.querySelector('.artigo-cover');
-  if (fig) fig.classList.add('capa-fullbleed');
+  if (!fig) return;
+  fig.classList.add('capa-fullbleed');
+  function reajustar(){
+    var img = fig.querySelector('img');
+    var camada = fig.querySelector('.balao-efx-camada');
+    if (img && camada) camada.style.height = img.offsetHeight + 'px';
+  }
+  requestAnimationFrame(reajustar);
+  window.addEventListener('resize', reajustar);
+  var img = fig.querySelector('img');
+  if (img && !img.complete) img.addEventListener('load', reajustar);
 })();
 </script>
 </body>
