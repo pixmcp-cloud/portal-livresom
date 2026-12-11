@@ -64,3 +64,6 @@ Siga [o contrato de publicação de áudio](docs/MUSE-AUDIO.md). Cada matéria p
 
 ## Ordem Mestre Editorial do Muse
 Antes de qualquer atualização jornalística, consulte integralmente a [Ordem Mestre Editorial do Portal LivreSom](ORDEM-MESTRE-MUSE.md). Sincronize a branch main e siga também o [Log Mestre](LOG-MESTRE-PORTAL.md) e o [contrato de publicação de áudio](docs/MUSE-AUDIO.md).
+
+## Editoria Política
+Primeira categoria jornalística após Início; cobertura estadual, federal e regional, categoria_key politica. Seguir o adendo em [ORDEM-MESTRE-MUSE.md](ORDEM-MESTRE-MUSE.md). Acesso direto: /?categoria=politica. Preservar filtro diário e municipal.

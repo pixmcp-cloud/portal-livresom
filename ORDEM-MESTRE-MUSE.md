@@ -472,3 +472,8 @@ Em caso de divergência entre sua cópia local e o GitHub oficial, interrompa a 
 **ATUALIZE AS NOTÍCIAS. PRESERVE O PORTAL. NARRE COM QUALIDADE. VERIFIQUE OS FATOS. DOCUMENTE TODAS AS AÇÕES.**
 
 Esta ordem permanece válida para todas as futuras atualizações editoriais do Portal LivreSom, até determinação expressa do proprietário.
+
+
+## Adendo editorial autorizado — Política
+
+A editoria POLÍTICA é a primeira categoria jornalística, imediatamente após Início. Priorizar diariamente decisões do Governo de Santa Catarina, Assembleia Legislativa, Governo Federal e Congresso Nacional com relevância pública, além da política regional. Cobrir medidas, projetos, orçamento, serviços, fiscalizações e seus efeitos concretos; distinguir proposta, aprovação e execução. Manter independência editorial, consultar fontes oficiais e contraditório quando pertinente, sem propaganda partidária nem inventar fatos. Classificar as matérias políticas com categoria_key igual a politica em noticias.json; preservar cidade ou abrangência regional verdadeira, data, página individual, narração e WhatsApp. Para pautas estaduais e federais sem município específico, utilizar cidade_key regiao e identificação textual da abrangência. Não mudar as 17 opções do seletor municipal. A aba respeita a edição diária e o arquivo por data; não republicar material antigo como atual. Preservar o botão e o filtro no layout oficial.

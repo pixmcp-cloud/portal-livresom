@@ -309,3 +309,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ### 2026-12-11 01:41:18 -03:00 — ChatGPT / Commander — Homologação pública do player 3D
 
 - Commit ca9d4f0 sincronizado: 44 arquivos públicos idênticos ao GitHub. Chrome 320/390/768/1440 px confirmou MP3 real Muse de Criciúma (58,96 s), play/pause, avanço, mute, velocidade, reinício, fallback e ausência de overflow. Timeout transitório em duas tentativas públicas; execução final aprovada. Teste em navegador, não em celular físico. 41 notícias preservadas e 10 novos MP3 e 10 imagens do Muse incorporados por fast-forward até c43e333, sem alterações nesses arquivos. Nenhum novo áudio gerado por este agente, custo ou alteração editorial. Status: publicado e homologado.
+
+### 2026-12-11T01:43:06-03:00 — ChatGPT / Commander — Editoria Política prioritária
+
+- Ordem adicional do titular: incluir POLÍTICA como primeira categoria após Início, com cobertura estadual e federal de relevância pública e política regional. Botão, filtro por categoria_key, URL direta, combinação com município e arquivo diário; categorias antigas preservadas. Sem alteração em registros, matérias, áudios, serviços ou identidade. Atualizado manifesto somente para a mudança autorizada e adendo editorial do Muse. QA pendente. Sem gastos.
+
+- QA final: reaproveitamento da implementação já homologada sobre base b6e82a03922d617d066c0d75e64cb5b1082d975b, incluindo as 10 novas matérias do Muse e o player 3D aprovado. Chrome 320/390/768/1440 px, ordem das abas, todas as datas do arquivo (incluindo 3 notícias políticas de 11/12), filtro municipal, link direto e retorno a Início. Guard: 51 notícias, 53 páginas HTML, 17 opções municipais; 11 regressões bloqueadas. Somente os seis arquivos autorizados serão integrados. Sem alteração do player, áudios, matérias ou identidade.
