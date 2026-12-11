@@ -109,6 +109,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/homem-preso-arrastar-ex-companheira-ararangua.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-03:00</news:publication_date>
+      <news:title>Homem é preso após arrastar ex-companheira com carro em Araranguá</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/chuva-temporais-sexta-feira-sul-sc-defesa-civil.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-03:00</news:publication_date>
+      <news:title>Sexta-feira terá chuva e temporais isolados no Sul catarinense, alerta a Defesa Civil</news:title>
+      <news:keywords>Sul de SC, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/gta-6-vendas-santa-catarina.html</loc>
     <news:news>
       <news:publication>
