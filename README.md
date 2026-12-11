@@ -13,3 +13,6 @@ Se houver um gerador ou automação fora deste repositório, incorporar esta ver
 ## Checkpoint
 
 Base anterior: ab578a8. Correções provenientes da restauração homologada V2, em 10/12/2026. Mantidos os registros anteriores sem alteração e as imagens já versionadas; adicionados arquivos oficiais e a reportagem recuperada. Sitemaps incluem a URL canônica Salvetti. Nenhum novo repositório ou reescrita de histórico.
+
+## Aba Tempo — teste autorizado
+Tempo abre /tempo.html. Preserve os quatro arquivos tempo.html, tempo.css, tempo.js e tempo-api.php; a verificacao protege seus hashes. Modo demonstracao sinalizado, 16 cidades, 10 animacoes, 24 horas e 7 dias simulados. A fonte real MET Norway esta preparada, mas desativada ate o titular ler e aceitar os termos em https://docs.api.met.no/doc/TermsOfService . A ativacao requer PORTAL_MET_ENABLED=1 no ambiente PHP e homologacao da consulta e cache. Nao habilite por iniciativa editorial. A pagina de teste tem noindex. O menu e as noticias existentes permanecem intactos.
