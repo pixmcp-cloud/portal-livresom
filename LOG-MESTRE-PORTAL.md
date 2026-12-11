@@ -575,3 +575,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Execução: áudio da matéria da Alpha regenerado (v3, voz da Política, 136,3s, mono 24 kHz 64 kbps) com a pronúncia e o telefone agrupado; meta portal:audio apontada para o v3.
 - Testes: página ao vivo com meta v3; MP3 ao vivo HTTP 200 audio/mpeg com o tamanho local.
 - Status: publicado via GitHub, deploy Hostinger confirmado.
+
+## 2026-12-11 12:20 -03 — Muse (Miss Minutes) — Selo Fixado só no feed
+- Objetivo: ordem do Maikon — dentro da página da notícia não precisa do selo 📍 Fixado, só no feed (home).
+- Execução: bloco do selo removido da página da matéria da Alpha; selo pequeno mantido no card da home. Remover o da home quando o pin expirar (a partir de 2026-12-12).
+- Testes: página ao vivo sem selo; home com selo.
+- Status: publicado via GitHub, deploy Hostinger confirmado.
