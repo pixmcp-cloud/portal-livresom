@@ -45,3 +45,6 @@ Vídeos e TV AMESC agora residem em /videos.html; preservar as duas seções e s
 
 ## Mapa de chuva complementar (WeatherScope)
 Incorporação oficial https://weatherscope.com/embed autorizada gratuitamente para sites editoriais/comerciais, com badge visível. O mapa pode mostrar radar global e previsão; não atribuir os dados ao radar de Araranguá. Radar INPE original preservado em seção expansível, carregado sob demanda. Seletor municipal sincronizado pela interface postMessage documentada, sem chave nem localização pessoal. Não ocultar a marca do fornecedor.
+
+## Vídeos ilustrativos das condições meteorológicas
+12 clipes MP4 originais, gerados proceduralmente por tools/generate_weather_clips.py (Pillow, NumPy, ffmpeg), sem áudio. weather-clips.js alterna somente o clipe correspondente ao estado real do modelo ou demonstração. Não representam observações, radar ou gravação real; rótulo visível e fallback SVG. Carregamento sob demanda, pausa manual, respeito à redução de movimento. Preservar arquivos e hashes. Vídeo NOAA mantém proporção nativa.
