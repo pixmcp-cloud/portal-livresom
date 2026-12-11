@@ -159,3 +159,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - PR #11 merge bccf87b; dez arquivos públicos idênticos ao GitHub após propagação. RSS oficial HTTP 200, oito publicações; consulta do catálogo NOAA pelo servidor HTTP 503.
 - Fonte alternativa oficial comprovada HTTP 200: https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ssa/GEOCOLOR/GOES19-SSA-GEOCOLOR-900x540.mp4 (video/mp4, CORS aberto, 3.364.893 bytes, Last-Modified 11/12 01:35:50 UTC na amostra). Vídeo com controles nativos, loop, carregamento sob demanda e atualização manual; consulta HEAD indica atualização do arquivo, não horário de cada quadro. Endpoint legado sat retorna 410; avisos independentes.
 - Status: correção preparada; testes públicos a seguir. Sem gastos.
+
+### 2026-12-10 23:02:24 -03:00 — ChatGPT / Commander — Homologação pública do GOES-19 e Defesa Civil
+
+- PR #12 integrado à main em a4e6a15. Dez arquivos públicos coincidem com o GitHub. Chrome 390 e 1440 px: MP4 NOAA 900×540 reproduzido com progresso temporal, controles e loop; duração 3,93s, atualização do arquivo 22:35 de 10/12. RSS HTTP 200, oito publicações com links oficiais, data e aviso explícito de que a vigência não foi aferida. Radar presente e MET real preservado; 41 registros jornalísticos protegidos. Sem gastos adicionais.
+- Status: satélite e avisos oficiais publicados e operacionais. Limitações: GeoColor experimental, não operacional; RSS não identifica vigência municipal, não é sistema de emergência. Pendência de melhoria solicitada pelo titular: área de população municipal, Censo e estimativas oficiais IBGE, em etapa posterior.
