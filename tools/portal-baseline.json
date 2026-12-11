@@ -11,10 +11,10 @@
     "salvetti-compartilhar.jpg": "2da2c71a4ed7ed23671316f65ab47f36cdbe24a1b52089aed9334bbc48f1efb6",
     "salvetti-video.mp4": "6c57f570012dbc61bb8c211e635d7d1f439a6c25f604c1c7e848c87c3da445f7",
     "app.js": "45d23fb8b3eae975528ea4e635e4d4a9351ecfa993eb7134080e62789448005d",
-    "tempo.html": "5572644c377a6e60dc4cce83dfa26a176162612dd718e1fe82bff0f39c7cc3e3",
-    "tempo.css": "c364b2213916fa98206d9e7b6d192f0614b40d249b0f4674e3ee778a855cfe20",
-    "tempo.js": "a51411d772bab4865fc100a6a8b0dd477f5d43ee3f740aee0976ecd133e1d38b",
-    "tempo-api.php": "43c409dec8cc557c7118213ed07c9673fda7d5540f8cb5c31018fbccf1380b29"
+    "tempo.html": "cb967624a74872e21b9b43e26bf30bf3166d96f9f1edb4b129e979acb9f54761",
+    "tempo.css": "153b9a3ae87de1c85436ab9128a24944b91de13e5742e106c3a15b58a74b68df",
+    "tempo.js": "193f26ca5542fd08be57c245cc54869925843fe19d661c469427f759a56eae40",
+    "tempo-api.php": "58fcb1e6a803108d205736d7edccfcd041a95741b7a1bbea88e768553e06274f"
   },
   "city": "<section class=\"city-filter\" aria-label=\"Filtrar notícias por cidade\"> <div class=\"city-filter-inner\"> <label class=\"city-filter-label\" for=\"city-select\">Filtrar por cidade</label> <select class=\"city-select\" id=\"city-select\"> <option value=\"todas\">Todas as cidades</option> <option value=\"ararangua\">Araranguá</option> <option value=\"arroio-do-silva\">Balneário Arroio do Silva</option> <option value=\"gaivota\">Balneário Gaivota</option> <option value=\"criciuma\">Criciúma</option> <option value=\"ermo\">Ermo</option> <option value=\"jacinto-machado\">Jacinto Machado</option> <option value=\"meleiro\">Meleiro</option> <option value=\"morro-grande\">Morro Grande</option> <option value=\"passo-de-torres\">Passo de Torres</option> <option value=\"praia-grande\">Praia Grande</option> <option value=\"santa-rosa-do-sul\">Santa Rosa do Sul</option> <option value=\"sao-joao-do-sul\">São João do Sul</option> <option value=\"sombrio\">Sombrio</option> <option value=\"timbe-do-sul\">Timbé do Sul</option> <option value=\"torres\">Torres/RS</option> <option value=\"turvo\">Turvo</option> </select> </div> </section>",
   "logo": "<a href=\"#inicio\" class=\"logo\"><img src=\"/logo-portal.webp?v=20261210-identidade-final2\" alt=\"Portal LivreSom\" style=\"display:block;width:min(440px,85vw);height:auto;margin:auto\"></a>",
