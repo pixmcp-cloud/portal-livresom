@@ -876,5 +876,48 @@
   setInterval(garantirFixados,5000);
 })();
 </script>
+<script>
+(function(){
+  /* Hora da publicação ao lado da data nos cards (ordem do Maikon 2026-12-12:
+     "Clima · Sul de SC · 12/12/2026 hr12:00"). Os cards criados pelo app.js
+     trazem .news-meta só com a data; aqui acrescentamos " hrHH:MM" do campo
+     hora do noticias.json. Registro sem hora fica só com a data. */
+  var horas=null;
+  function aplicar(){
+    if(!horas)return;
+    document.querySelectorAll('.headline,.news-card').forEach(function(card){
+      var meta=card.querySelector('.news-meta');
+      if(!meta||meta.dataset.hrOk)return;
+      var link=card.querySelector('a[href*=".html"]');
+      if(!link)return;
+      var m=(link.getAttribute('href')||'').match(/([a-z0-9-]+)\.html/);
+      if(!m)return;
+      var hora=horas[m[1]];
+      meta.dataset.hrOk='1';
+      if(hora&&meta.textContent.indexOf('hr'+hora)===-1)
+        meta.textContent=meta.textContent.trim()+' hr'+hora;
+    });
+  }
+  function carregar(){
+    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+      var records=Array.isArray(d)?d:(d.noticias||[]);
+      horas={};
+      records.forEach(function(r){if(r.hora)horas[r.slug]=r.hora;});
+      aplicar();
+    }).catch(function(){});
+  }
+  carregar();
+  var tentativas=0;
+  var timer=setInterval(function(){
+    aplicar();
+    if(++tentativas>40)clearInterval(timer);
+  },1500);
+  var grid=document.getElementById('news-grid');
+  if(grid&&window.MutationObserver){
+    new MutationObserver(function(){aplicar();})
+      .observe(grid,{childList:true,subtree:true});
+  }
+})();
+</script>
 </body>
 </html>
