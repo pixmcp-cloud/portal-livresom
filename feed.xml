@@ -5,13 +5,68 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 12 Dec 2026 17:55:08 -0300</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 18:23:27 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Morre Edmilson Paulo da Silva, mestre do Alalunga V resgatado após 36 horas à deriva; 15 seguem desaparecidos</title>
+<link>https://portal.livresom.com/noticias/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.html</guid>
+<pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<category>Polícia</category>
+<category>Região</category>
+<description>Pescador de 53 anos, natural de Itajaí, morreu neste sábado (12) na UTI do Hospital de Tramandaí; balanço do naufrágio passa a 1 morto, 9 sobreviventes e 15 des</description>
+<enclosure url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" length="125258" type="image/jpeg"/>
+<media:content url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+<title>Estação Verão dos Bombeiros entra na alta temporada em 17 de dezembro, com guarda-vidas nas praias do sul</title>
+<link>https://portal.livresom.com/noticias/estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul.html</guid>
+<pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<category>Cidade</category>
+<category>Araranguá</category>
+<description>Operação 2026/2027 do CBMSC terá cerca de 2.300 guarda-vidas civis voluntários em aproximadamente 500 postos até 14 de fevereiro; postos ativos podem ser consul</description>
+<enclosure url="https://portal.livresom.com/images/estacao-verao-bombeiros-alta-temporada-17-dezembro.jpg" length="75307" type="image/jpeg"/>
+<media:content url="https://portal.livresom.com/images/estacao-verao-bombeiros-alta-temporada-17-dezembro.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+<title>Unesc Vôlei recebe o Sesi Bauru às 18h30 deste sábado, com entrada gratuita e arrecadação de brinquedos</title>
+<link>https://portal.livresom.com/noticias/unesc-volei-sesi-bauru-18h30-sabado-entrada-gratuita.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/unesc-volei-sesi-bauru-18h30-sabado-entrada-gratuita.html</guid>
+<pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<category>Esporte</category>
+<category>Criciúma</category>
+<description>Primeiro jogo em casa na Superliga B Feminina 2026/2027 é no Ginásio José Antônio Carrilho, no campus da Unesc, em Criciúma; técnico Luciano Iribarrem busca a p</description>
+<enclosure url="https://portal.livresom.com/images/unesc-volei-superliga-b-sesi-bauru.jpg" length="179193" type="image/jpeg"/>
+<media:content url="https://portal.livresom.com/images/unesc-volei-superliga-b-sesi-bauru.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+<title>Saque calamidade do FGTS segue aberto para sete cidades da região, com prazos até 28 de dezembro e 11 de janeiro</title>
+<link>https://portal.livresom.com/noticias/fgts-saque-calamidade-sete-cidades-regiao-prazos.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/fgts-saque-calamidade-sete-cidades-regiao-prazos.html</guid>
+<pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<category>Economia</category>
+<category>Região</category>
+<description>Turvo, Ermo, Timbé do Sul, Criciúma, Meleiro, Morro Grande e Santa Rosa do Sul estão na lista vigente; saque é de até R$ 6.220 por conta, limitado ao saldo, pel</description>
+<enclosure url="https://portal.livresom.com/images/fgts-saque-calamidade-sete-cidades-regiao.jpg" length="63356" type="image/jpeg"/>
+<media:content url="https://portal.livresom.com/images/fgts-saque-calamidade-sete-cidades-regiao.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+<title>Egressa da Unesc, Ana Paula Mattos lança livro sobre desenvolvimento infantil de 0 a 5 anos</title>
+<link>https://portal.livresom.com/noticias/livro-infancia-nao-espera-ana-paula-mattos-unesc.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/livro-infancia-nao-espera-ana-paula-mattos-unesc.html</guid>
+<pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<category>Educação</category>
+<category>Criciúma</category>
+<description>“A infância não espera”, publicado pela EdiUnesc, trata de vínculo afetivo, autonomia, limites, brincadeiras e uso de telas; lançamento foi no Auditório Edson R</description>
+<enclosure url="https://portal.livresom.com/images/livro-infancia-nao-espera-ana-paula-mattos-unesc.jpg" length="112486" type="image/jpeg"/>
+<media:content url="https://portal.livresom.com/images/livro-infancia-nao-espera-ana-paula-mattos-unesc.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
 <title>Obras no pátio do Giassi, em Sombrio: o que será essa obra? Vamos descobrir!</title>
 <link>https://portal.livresom.com/noticias/obras-patio-giassi-sombrio-o-que-sera.html</link>
@@ -506,61 +561,6 @@
 <description>Marcos Machado, líder do governo, terá os dias de ausência descontados; ele afirma que houve equívoco da assessoria no artigo do regimento citado no pedido</description>
 <enclosure url="https://portal.livresom.com/images/camara-criciuma-vereador-viagem-desconto.jpg" length="108454" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/camara-criciuma-vereador-viagem-desconto.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Criciúma projeta folha salarial de R$ 1,8 milhão para 2027, com corte de 48,9% nas despesas do futebol</title>
-<link>https://portal.livresom.com/noticias/criciuma-folha-salarial-1-8-milhao-2027.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-folha-salarial-1-8-milhao-2027.html</guid>
-<pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
-<category>Esporte</category>
-<category>Criciúma</category>
-<description>Números aprovados no Conselho Deliberativo reduzem as despesas do departamento de futebol de R$ 56,7 milhões em 2026 para cerca de R$ 29 milhões em 2027</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-folha-salarial-2027.jpg" length="338267" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/criciuma-folha-salarial-2027.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Proerd forma 529 alunos em quatro cidades da região em três dias</title>
-<link>https://portal.livresom.com/noticias/proerd-forma-529-alunos-quatro-cidades-regiao.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/proerd-forma-529-alunos-quatro-cidades-regiao.html</guid>
-<pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
-<category>Educação</category>
-<category>Passo de Torres</category>
-<description>Formaturas da Polícia Militar reuniram estudantes de Passo de Torres, São João do Sul, Praia Grande e Morro Grande entre 1º e 3 de dezembro</description>
-<enclosure url="https://portal.livresom.com/images/proerd-529-alunos-regiao.jpg" length="262111" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/proerd-529-alunos-regiao.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Câmara de Criciúma realiza sessão solene e entrega Títulos Honoríficos</title>
-<link>https://portal.livresom.com/noticias/camara-criciuma-sessao-solene-titulos-honorificos.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/camara-criciuma-sessao-solene-titulos-honorificos.html</guid>
-<pubDate>Fri, 11 Dec 2026 22:47:00 -0300</pubDate>
-<category>Política</category>
-<category>Criciúma</category>
-<description>Solenidade na noite de quinta-feira (10) reconheceu personalidades e instituições indicadas pelos vereadores, com a presença do prefeito Vagner Espíndola e de a</description>
-<enclosure url="https://portal.livresom.com/images/camara-criciuma-titulos-honorificos.jpg" length="99025" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/camara-criciuma-titulos-honorificos.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Criciúma conquista título inédito do Catarinense Feminino</title>
-<link>https://portal.livresom.com/noticias/criciuma-campea-inedito-catarinense-feminino.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-campea-inedito-catarinense-feminino.html</guid>
-<pubDate>Fri, 11 Dec 2026 22:00:00 -0300</pubDate>
-<category>Esporte</category>
-<category>Criciúma</category>
-<description>Meninas Carvoeiras venceram o AJAP por 5 a 2 na final, em Nova Veneza, e encerraram campanha invicta com 100% de aproveitamento, quebrando o domínio do Avaí/Kin</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-feminino-campea-v2.jpg" length="519336" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/criciuma-feminino-campea-v2.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Defesa Civil alerta para temporais isolados e chuva pontualmente intensa neste domingo (13)</title>
-<link>https://portal.livresom.com/noticias/defesa-civil-temporais-isolados-domingo-13-sul-sc.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/defesa-civil-temporais-isolados-domingo-13-sul-sc.html</guid>
-<pubDate>Fri, 11 Dec 2026 21:00:00 -0300</pubDate>
-<category>Clima</category>
-<category>Sul de SC</category>
-<description>Observação Meteorológica nº 220/2026, emitida às 19h20 desta sexta (11), prevê granizo, rajadas de vento e avanço das instabilidades até o Litoral Sul entre a t</description>
-<enclosure url="https://portal.livresom.com/images/clima-domingo-13-temporais-sul-sc.jpg" length="271977" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/clima-domingo-13-temporais-sul-sc.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
