@@ -73,6 +73,26 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+def meta_description(a):
+    """Meta description única por matéria (SEO, 12/12/2026): o resumo do
+    registro; sem resumo, o 1º parágrafo. Acima de 160 caracteres, corta
+    na última palavra inteira (o Google trunca ~155-160)."""
+    texto = " ".join((a.get("resumo") or
+                      (a["corpo"][0] if a.get("corpo") else "")).split())
+    if len(texto) > 160:
+        texto = texto[:157].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+    return texto
+
+
+def img_alt_texto(a):
+    """Alt da foto de capa: img_alt do registro; sem ele, título + cidade
+    (nunca vazio — acessibilidade e busca de imagens)."""
+    if a.get("img_alt"):
+        return a["img_alt"]
+    cidade = a.get("cidade", "")
+    return f"{a['titulo']} — {cidade}" if cidade else a["titulo"]
+
+
 def slugify(texto):
     t = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
     t = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
@@ -353,13 +373,14 @@ def relacionadas(a, artigos):
                  and x not in mesmas_cidade]
     resto = [x for x in ordenar_recentes(cands)
              if x not in mesmas_cidade and x not in mesma_cat]
-    escolha = (mesmas_cidade + mesma_cat + resto)[:3]
+    escolha = (ordenar_recentes(mesmas_cidade)
+               + ordenar_recentes(mesma_cat) + resto)[:3]
     cards = []
     for x in escolha:
         resumo = x["corpo"][0] if x.get("corpo") else x.get("resumo", "")
         cards.append(f"""
         <article class="news-card" data-cat="{esc(data_cat(x))}" data-city="{esc(x.get('cidade_key', 'regiao'))}">
-          <figure class="news-thumb"><img src="../images/{esc(x['imagem'])}" alt="{esc(x.get('img_alt', x['titulo']))}" loading="lazy"></figure>
+          <figure class="news-thumb"><img src="../images/{esc(x['imagem'])}" alt="{esc(img_alt_texto(x))}" loading="lazy"></figure>
             <p class="img-caption">{esc(x.get('imagem_credito', 'Imagem ilustrativa'))}</p>
           <div class="news-card-body">
             <span class="section-label">{esc(label(x))}</span>
@@ -379,7 +400,7 @@ def json_ld(a):
         "@type": "NewsArticle",
         "mainEntityOfPage": {"@type": "WebPage", "@id": url_artigo(a)},
         "headline": a["titulo"],
-        "description": a.get("resumo", ""),
+        "description": meta_description(a),
         "image": [img_url],
         "datePublished": data_iso(a),
         "dateModified": data_iso(a),
@@ -422,11 +443,11 @@ def render_artigo(a, artigos):
     else:
         audio_meta = ""
     tokens = {
-        "{{PAGE_TITLE}}": f"{a['titulo']} — Portal LivreSom",
-        "{{META_DESCRIPTION}}": a.get("resumo", ""),
+        "{{PAGE_TITLE}}": esc(f"{a['titulo']} — Portal LivreSom"),
+        "{{META_DESCRIPTION}}": esc(meta_description(a)),
         "{{CANONICAL}}": url_artigo(a),
-        "{{OG_TITLE}}": a["titulo"],
-        "{{OG_DESCRIPTION}}": a.get("resumo", ""),
+        "{{OG_TITLE}}": esc(a["titulo"]),
+        "{{OG_DESCRIPTION}}": esc(meta_description(a)),
         "{{OG_IMAGE}}": f"{SITE_URL}/images/{a['imagem']}",
         "{{OG_IMAGE_W}}": str(a.get("img_w", 1200)),
         "{{OG_IMAGE_H}}": str(a.get("img_h", 630)),
@@ -434,14 +455,15 @@ def render_artigo(a, artigos):
         "{{JSON_LD}}": json_ld(a),
         "{{DATA_ISO}}": data_iso(a),
         "{{DATA_BR}}": data_br_longa(a),
-        "{{CIDADE}}": a["cidade"],
-        "{{CATEGORIA}}": a.get("categoria", ""),
-        "{{LABEL}}": label(a),
-        "{{TITULO}}": a["titulo"],
+        "{{CIDADE}}": esc(a["cidade"]),
+        "{{CATEGORIA}}": esc(a.get("categoria", "")),
+        "{{LABEL}}": esc(label(a)),
+        "{{TITULO}}": esc(a["titulo"]),
         "{{SUBTITULO_HTML}}": subtitulo,
         "{{IMG_SRC}}": f"../images/{a['imagem']}",
-        "{{IMG_ALT}}": a.get("img_alt", a["titulo"]),
-        "{{IMG_CREDITO}}": a.get("imagem_credito", "Imagem ilustrativa"),
+        "{{IMG_ALT}}": esc(img_alt_texto(a)),
+        "{{IMG_CREDITO}}": esc(a.get("imagem_credito",
+                                     "Imagem ilustrativa")),
         "{{AUDIO_META}}": audio_meta,
         "{{CORPO_HTML}}": corpo,
         "{{FONTE_HTML}}": fonte_html(a),
@@ -460,6 +482,18 @@ def render_artigo(a, artigos):
     # não são regeneradas nem têm URL/imagem tocadas).
     # Assinatura ligada à página de autor (Google News/Discover, 12/12/2026):
     # inserção escopada, template protegido intacto.
+    # Link interno (SEO, 12/12/2026): a cidade do breadcrumb leva à página
+    # da cidade (/cidades.html?cidade=<slug>, slugs de cidades.json).
+    _slugs_cidades = {"ararangua", "arroio-do-silva", "gaivota", "criciuma",
+                      "ermo", "jacinto-machado", "maracaja", "meleiro",
+                      "morro-grande", "passo-de-torres", "praia-grande",
+                      "santa-rosa-do-sul", "sao-joao-do-sul", "sombrio",
+                      "timbe-do-sul", "torres", "turvo"}
+    if a.get("cidade_key") in _slugs_cidades:
+        tpl = tpl.replace(
+            f" / {esc(a['cidade'])} / ",
+            f' / <a href="/cidades.html?cidade={a["cidade_key"]}">'
+            f"{esc(a['cidade'])}</a> / ", 1)
     tpl = tpl.replace(
         '<p class="byline">Por Maikon Cristian — Portal LivreSom</p>',
         '<p class="byline">Por <a href="/autor-maikon-cristian.html">'
@@ -667,6 +701,20 @@ def validar(artigos=None):
     slugs = [a["slug"] for a in artigos]
     if len(slugs) != len(set(slugs)):
         erros.append("slugs duplicados em noticias.json")
+    # SEO (12/12/2026): título e meta description únicos por matéria
+    for campo in ("titulo", "resumo"):
+        vals = [a.get(campo, "") for a in artigos if a.get(campo)]
+        if len(vals) != len(set(vals)):
+            erros.append(f"{campo} duplicado em noticias.json "
+                         "(título/description devem ser únicos)")
+    for a in artigos:
+        if len(a.get("resumo") or "") > 160:
+            avisos.append(f"{a['slug']}: resumo com "
+                          f"{len(a['resumo'])} caracteres (>160; a meta "
+                          "description é cortada na geração)")
+        if not a.get("img_alt"):
+            avisos.append(f"{a['slug']}: sem img_alt no registro "
+                          "(alt gerado do título + cidade)")
     for a in artigos:
         raiz = bool(a.get("pagina_raiz"))
         for campo in ("titulo", "resumo", "fonte_nome",
