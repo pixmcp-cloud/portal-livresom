@@ -923,3 +923,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: tools/verify_portal.py acusa apenas as 2 divergências pré-existentes já documentadas (style.css da logo autorizada; cidades.html do lote estrutural autorizado); manifesto não alterado. Sitemap XML válido.
 - Publicação: commit único via Git Data API ca47db6e11fc sobre 9034977216aa, sem force push, main reconferida imediatamente antes. Verificação ao vivo (Hostinger, após deploy): expediente/correcoes/privacidade/transparencia-ia/sobre/contato/anuncie/agenda/home/página da Alpha/sitemap HTTP 200 com MD5 igual ao local; selo comercial, camada premium e áudio v3 presentes na Alpha; links novos presentes no rodapé da home com selo Fixado preservado.
 - Pendências reais: nenhuma desta tarefa. Se analytics for instalado no futuro, atualizar /privacidade.html antes de ativar a coleta.
+
+## 2026-12-12 18:32 -03 — Muse (Miss Minutes) — Arquivo de verificação do Google Search Console
+- Objetivo: publicar na raiz o arquivo de verificação de propriedade do Search Console (propriedade de prefixo de URL https://portal.livresom.com, conta telemensagemalpha@gmail.com), para concluir a verificação e enviar sitemap.xml e sitemap-news.xml.
+- Sincronização: main conferida imediatamente antes da publicação; trabalho dos demais agentes preservado, sem force push; identidade visual, manifesto, núcleo da home e Alpha fixada em 1º intactos; nenhuma matéria tocada.
+- Arquivo novo: googleb2b321521c483c49.html na raiz, conteúdo exato de verificação do Google. NÃO remover após a verificação (o Google reconfere periodicamente).
+- Verificação: tools/verify_portal.py acusa apenas as 2 divergências pré-existentes documentadas (style.css da logo autorizada; cidades.html do lote estrutural autorizado); manifesto não alterado.
+- Pendência: concluir a verificação no Search Console, enviar os dois sitemaps e conferir indexação.
