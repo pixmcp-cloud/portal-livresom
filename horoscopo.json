@@ -1,0 +1,257 @@
+{
+  "fonte": "João Bidu",
+  "signos": [
+    {
+      "slug": "aries",
+      "nome": "Áries",
+      "datas": "21/03 a 20/04",
+      "elemento": "Fogo",
+      "simbolo": "♈",
+      "topicos": [
+        {
+          "rotulo": "Amizades",
+          "texto": "prepara o pique e o estoque de assunto, porque seu sabadão promete ferver de batepapos, programas e rolês. Convites podem surgir aos montes, inclusive de última hora! De quebra, tende a conhecer gente diferente."
+        },
+        {
+          "rotulo": "Bem-estar",
+          "texto": "o corpo pode dar uns sinais de que tá na hora de diminuir o passo, bebê. Os astros mostram que momentos de lazer prometem ajudar a espantar a tensão à tarde. Já à noite, tende a recuperar suas forças e confiança."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "o dia começa mais sério, exigente e cauteloso. A partir da tarde, o clima fica mais descontraído, criativo e sonhador. Já à noite, pode bater vontade de reviver uma antiga paixão, mas veja bem se vale repeteco, hein!"
+        }
+      ]
+    },
+    {
+      "slug": "touro",
+      "nome": "Touro",
+      "datas": "21/04 a 20/05",
+      "elemento": "Terra",
+      "simbolo": "♉",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e grana",
+          "texto": "tende a fazer bons contatos, captar oportunidades e tomar decisões profissionais importantes. Só não vá atropelar ninguém na corrida pelo sucesso, ok? Ideia diferentona pode virar fonte de renda e encher o bolso."
+        },
+        {
+          "rotulo": "Bem-estar",
+          "texto": "atividades que alimentam o corpo, mente e alma estão mais estimuladas de manhã. À tarde, tem tudo pra aliviar a tensão. Já à noite, pode ser bom tirar um tempo pra olhar pra dentro e dar atenção ao emocional."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "o coração pode fazer tum tum mais forte por alguém que tenha a cabeça no lugar, os pés no chão e planos pro futuro. Se já tem um amorzinho, é um bom dia pra vocês pensarem nos próximos capítulos do romance."
+        }
+      ]
+    },
+    {
+      "slug": "gemeos",
+      "nome": "Gêmeos",
+      "datas": "21/05 a 20/06",
+      "elemento": "Ar",
+      "simbolo": "♊",
+      "topicos": [
+        {
+          "rotulo": "Amizades",
+          "texto": "encontros com amigos estão mais favorecidos à tarde e tendem a render assunto, boas ideias e até planos de viagem. À noite, suas conexões ganham impulso e podem se expandir. Só cuidado com a língua de chicote, ok?"
+        },
+        {
+          "rotulo": "Viagem e estudos",
+          "texto": "a vontade de expandir os horizontes tende a crescer a partir da tarde. E pode sonhar alto, pois tem grandes chances de realizar algo que deseja! Só mais atenção com documentos, horários e informações à noite."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "até o início da tarde, os desejos e a vontade de ficar nos braços do mozão tendem a ficar fortes. Se tá de paquera ou vivendo um affair, pode rolar mudança. Depois, tem tudo pra experimentar uma nova forma de se relacionar."
+        }
+      ]
+    },
+    {
+      "slug": "cancer",
+      "nome": "Câncer",
+      "datas": "21/06 a 21/07",
+      "elemento": "Água",
+      "simbolo": "♋",
+      "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "se tá na escala do sabadão, saber jogar em time pode render bons frutos. Tudo indica que vai ter uma ideia de negócio sensacional e com potencial de dar certo. É hora de pensar grande e correr atrás do que quer!"
+        },
+        {
+          "rotulo": "Dinheiro",
+          "texto": "dia favorável pra olhar fundo nas finanças e buscar saídas pros boletos acumulados. Pode ter boas ideias pra reforçar o orçamento e virar o jogo. Mas Júpiter retrô na 2ª Casa à noite pede pra fechar o pix e ter juízo."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "pode sabadar querendo um compromisso pra valer. A partir da tarde, a criatividade rola solta e esquenta a intimidade. O ápice promete acontecer à noite, quando sentimentos que estavam guardadinhos tendem a vir à tona."
+        }
+      ]
+    },
+    {
+      "slug": "leao",
+      "nome": "Leão",
+      "datas": "22/07 a 22/08",
+      "elemento": "Fogo",
+      "simbolo": "♌",
+      "topicos": [
+        {
+          "rotulo": "Relacionamentos",
+          "texto": "tendem a ficar mais movimentados a partir da tarde. Os astros favorecem um convívio gostosinho, bons papos, novos contatos e encontros surpreendentes. Só não queira rugir mais alto que todo mundo à noite, ok?"
+        },
+        {
+          "rotulo": "Saúde e bemestar",
+          "texto": "pode sabadar no modo prático e cauteloso, sobretudo com relação a horários e alimentação. À noite, atividades que renovam a fé e trazem paz de espírito estão favorecidas. Só evite exageros e autocobranças."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "pode pintar um flerte inesperado e até romance, inclusive a distância ou com amigo(a). Se tem um xodó, não devem faltar ideias pra agitar as coisas. À noite, os desejos ficam on, mas a vontade de ter razão também. Cautela!"
+        }
+      ]
+    },
+    {
+      "slug": "virgem",
+      "nome": "Virgem",
+      "datas": "23/08 a 22/09",
+      "elemento": "Terra",
+      "simbolo": "♍",
+      "topicos": [
+        {
+          "rotulo": "Sorte e dinheiro",
+          "texto": "sabadou com a promessa de novidades positivas! Até o início da tarde, pode contar com uma forcinha da sorte. Boa hora pra fazer uma fezinha. Depois, tem tudo pra ganhar dindin com um bico e acertar as contas."
+        },
+        {
+          "rotulo": "Saúde e bemestar",
+          "texto": "a saúde ganha mais destaque a partir da tarde, e tudo indica que as mudanças que fizer vão surtir ótimos efeitos. Bom também abandonar costumes que só sugam sua energia. À noite, bora respeitar seus limites."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "pode começar o dia com boas chances de viver momentos delicinha, seja na paquera ou romance! À tarde, tem tudo pra manter a chama acesa. No início da noite em diante, seu signo tende a ficar mais inspirado no bembom."
+        }
+      ]
+    },
+    {
+      "slug": "libra",
+      "nome": "Libra",
+      "datas": "23/09 a 22/10",
+      "elemento": "Ar",
+      "simbolo": "♎",
+      "topicos": [
+        {
+          "rotulo": "Sorte",
+          "texto": "a sorte promete sair pra passear com você! Com a Lua na Casa 5 a partir da tarde e bem aspectada, pode ter gratas surpresas em sorteios, palpites, viagem e programas divertidos. Ouça seus instintos, mas vai com cautela!"
+        },
+        {
+          "rotulo": "Família e amizades",
+          "texto": "pode mostrar um lado mais prático, responsável e um tiquinho autoritário em casa até o início da tarde. O dia tende a ser animado e intenso com os amigos, mas a noite pede atenção com certas ligações."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "os astros podem aprontar das suas, mas tudo indica que vai ser das boas. Paquera, rolo ou romance promete sair do zero a cem rapidinho e render muita diversão. Pode desenrolar os nós da relação, mas evite forçar a barra."
+        }
+      ]
+    },
+    {
+      "slug": "escorpiao",
+      "nome": "Escorpião",
+      "datas": "23/10 a 21/11",
+      "elemento": "Água",
+      "simbolo": "♏",
+      "topicos": [
+        {
+          "rotulo": "Família",
+          "texto": "pode se cansar da rotina e inovar, inclusive com as tarefas e finanças. Tudo indica que vai ser fácil dividir as obrigações sem chororô e contornar antigos perrengues. À noite, os astros mexem fundo com as emoções."
+        },
+        {
+          "rotulo": "Saúde",
+          "texto": "o corpo pode dar uns recadinhos, como dor de cabeça, então bora prestar atenção aos sinais físicos e emocionais. Momentos de sossego em casa estão favorecidos à tarde. À noite, tende a deixar neuras pra trás e se cuidar."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "tende a iniciar o dia pensando no que falar pro crush, peguete ou amô, e tem tudo pra caprichar e ser certeira(o)! À tarde, pode entrar no modo caseiro, mas não deve ser só sofá e streaming, não. E aí, pega fogo o cabaré!"
+        }
+      ]
+    },
+    {
+      "slug": "sagitario",
+      "nome": "Sagitário",
+      "datas": "22/11 a 21/12",
+      "elemento": "Fogo",
+      "simbolo": "♐",
+      "topicos": [
+        {
+          "rotulo": "Sorte e dindin",
+          "texto": "pode virar a(o) gerente financeira(o) da própria conta e fechar a mão, pelo menos até a hora do almoço. A tarde e a noite trazem aquele empurrãozinho do Universo pra você fazer sua fezinha com mais confiança."
+        },
+        {
+          "rotulo": "Relacionamentos",
+          "texto": "com a Lua em Aquário à tarde, não deve faltar repertório sobre o que quer que seja com quem quer que seja. Esbanjando simpatia, pode atrair conhecidos e gente nova pra perto. Só cautela pra não falar demais."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "paixonite pode começar num papo descontraído, ir pra uns pega fogoso e acabar em romance. Se tem um love, seu lado controlador tende a pintar, mas, a partir da tarde, o diálogo flui e surpresas bem boas estão previstas."
+        }
+      ]
+    },
+    {
+      "slug": "capricornio",
+      "nome": "Capricórnio",
+      "datas": "22/12 a 20/01",
+      "elemento": "Terra",
+      "simbolo": "♑",
+      "topicos": [
+        {
+          "rotulo": "Dinheiro",
+          "texto": "seu saldo tem tudo pra melhorar a partir da tarde! É que uma ideia ligada à casa ou família, uma mudança inesperada e até uma estratégia diferente podem pintar e render bons frutos. Só mais prudência à noite, beleza?"
+        },
+        {
+          "rotulo": "Família",
+          "texto": "questões antigas tendem a vir à tona e é bem capaz que queira escapar disso tudo. Mas, à tarde, pode desenrolar qualquer parada e tomar boas decisões. E à noite, deve ficar mais perto de conseguir o que sonha pro lar."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "sabadou sabendo direitinho o que quer, e aí deve ser difícil aceitar flerte mixuruca ou migalhas do mozinho. Errado não tá! A partir da tarde, a energia é de desapego. Já à noite, as coisas podem não correr como esperava."
+        }
+      ]
+    },
+    {
+      "slug": "aquario",
+      "nome": "Aquário",
+      "datas": "21/01 a 19/02",
+      "elemento": "Ar",
+      "simbolo": "♒",
+      "topicos": [
+        {
+          "rotulo": "Relacionamentos",
+          "texto": "com a Lua no seu signo a partir da tarde, sua presença não deve passar batida. Boas conversas tendem a rolar e ajudar a desfazer até malentendidos. Mas, à noite, pode ser hora de filtrar as relações."
+        },
+        {
+          "rotulo": "Bem-estar",
+          "texto": "pode sabadar querendo sombra e água fresca. Já a partir da tarde, tende a receber uma injeção de ânimo! Boas conversas, diversões, mudanças e programas diferentes prometem fazer maravilhas pelo seu humor."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "tudo indica que seu signo vai ficar soltinho, cheio de charme e atraindo atenções. Pode rolar um match assim do nada. Se tem um benzin, tende a tirar o romance da rotina. Só cautela com expectativas exageradas, valeu?"
+        }
+      ]
+    },
+    {
+      "slug": "peixes",
+      "nome": "Peixes",
+      "datas": "20/02 a 20/03",
+      "elemento": "Água",
+      "simbolo": "♓",
+      "topicos": [
+        {
+          "rotulo": "Dinheiro",
+          "texto": "segura a mão coçando pra gastar e confira tudo antes de assinar ou pôr a senha, pois tem risco de confusões. À tarde, pode achar uma saída pros apertos. E à noite, tende a ter mais clareza sobre suas prioridades."
+        },
+        {
+          "rotulo": "Saúde e bem-estar",
+          "texto": "sabadou fazendo a linha zen, e tudo indica que dar um descanso pra cabeça e investir em momentos de autocuidado vão te fazer um bem danado. À noite, pode ser hora de rever hábitos e ajustar sua rotina."
+        },
+        {
+          "rotulo": "Amor",
+          "texto": "manhã boa pra sair, pois pode pintar um clima com amigo(a) ou alguém interessante que conhecer no rolê. Depois, tem chance de pintar uma relação inusitada e no modo off. No romance, a vibe tende a ser mais intimista."
+        }
+      ]
+    }
+  ]
+}
