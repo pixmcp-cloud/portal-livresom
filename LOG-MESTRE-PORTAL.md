@@ -687,3 +687,29 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo, manifesto não alterado). Ao vivo: imagem nova HTTP 200 (984×738; servidor recomprime, MD5 difere do local); página HTTP 200 com imagem nova (4 referências), zero referência à imagem antiga e crédito presente; noticias.json ao vivo com 106 registros, Alpha no topo e imagem nova no registro do pesqueiro; home com selo 📍 Fixado presente.
 - Instagram: não postado nesta correção (tratado separadamente; conta segue com bloqueio 403).
 - Status: correção publicada e verificada ao vivo.
+
+## 2026-12-12 00:00 -03 — Muse (Miss Minutes) — Edição da meia-noite (cron portal-livresom-monitoramento-horario)
+- Objetivo: primeira edição de 12/12 (sábado) — varredura dos 17 municípios + consumo da coleta horária (itens 48–57 e 59, coletas 21:21/22:21/23:21), horóscopo do dia e expiração automática do pin da Telemensagem Alpha.
+- Sincronização: main em 2ab6ee3; noticias.json e LOG-MESTRE locais idênticos aos publicados (106 registros, Alpha 1ª do array). Varredura fresca sem fato novo além da coleta.
+- Pin expirado (regra temporária de 11/12 encerrada): selo 📍 Fixado removido do index.html (só o bloco do selo; selo URGENTE preservado), destaque da Alpha retirado e topo devolvido ao fluxo normal (matérias de 12/12 na frente do array).
+- Notícias adicionadas (11, data 2026-12-12, hora 00:00, ordens 11–1, primeira com destaque=true):
+  1. Cinco pescadores do Alalunga V recebem alta; buscas pelos 15 continuam (Polícia, Região) — Portal das Rádios/CBN, foto CBN. /noticias/alalunga-v-cinco-pescadores-alta-buscas-15.html
+  2. Rogério Bráz Feller (Coopera) recebe título de Cidadão Honorário (Cidade, Criciúma) — Portal Litoral Sul. /noticias/rogerio-feller-coopera-cidadao-honorario-criciuma.html
+  3. Comércio de Criciúma sábado até 17h e domingo 16h–22h (Economia) — Portal Litoral Sul/CDL. /noticias/comercio-criciuma-horario-natal-sabado-domingo.html
+  4. Novos gestores da Educação, Fundação Cultural e Comunicação (Política, Criciúma) — Prefeitura. /noticias/criciuma-novos-gestores-educacao-cultura-comunicacao.html
+  5. Natal Solidário presenteia cerca de 500 crianças/adolescentes dos CRAS (Cidade, Criciúma) — Prefeitura. /noticias/natal-solidario-criciuma-500-criancas-cras.html
+  6. Refis adesão até 23/12, até 99% de redução de juros/multas (Economia, Criciúma) — Prefeitura. /noticias/refis-criciuma-adesao-ate-23-dezembro.html
+  7. Nota fiscal de aluguel em 2027 não obrigatória para todos (Economia, Criciúma) — Portal Conexão Sul/XM News. /noticias/nota-fiscal-aluguel-2027-criciuma-orientacao.html
+  8. Sensores de glicose podem chegar a adolescentes até 18 anos (Saúde, Criciúma) — Visor Notícias. /noticias/sensores-glicose-diabetes-adolescentes-criciuma.html
+  9. Viagem internacional de vereador e desconto de salário (Política, Criciúma) — Blog Karina Manarin. /noticias/vereador-criciuma-viagem-internacional-desconto-salario.html
+  10. Criciúma projeta folha de R$ 1,8 milhão para 2027, corte de 48,9% no futebol (Esporte) — ge via Portal Noroeste Paulista, imagem ilustrativa de arquivo. /noticias/criciuma-folha-salarial-1-8-milhao-2027.html
+  11. Proerd forma 529 alunos em Passo de Torres, São João do Sul, Praia Grande e Morro Grande (Educação) — Canto da Gaivota, imagem ilustrativa. /noticias/proerd-forma-529-alunos-quatro-cidades-regiao.html
+- Não publicados: item 58 Mostra de Arte de Sombrio (só agregador, fonte original não localizada); pendentes antigos 15 (licitação Gaivota), 24 (13º Arroio do Silva) e 29 (desfecho Araranguá).
+- Imagens conferidas visualmente antes de publicar (foto real com crédito em 9; ilustrativa rotulada em folha Criciúma e Proerd).
+- Áudios: 11 MP3 mono 24 kHz 64 kbps, vozes por categoria (Política Irked Stewpot; Esporte Bantering Waterfall; Saúde Peculiar Root; demais Stalwart Gong), durações 37,7s–104,3s; meta portal:audio única; home-audio.json atualizado.
+- Horóscopo 12/12/2026 renovado: 12 signos (João Bidu; fonte atualizava signo a signo após a meia-noite, textos novos acumulados até 12/12), horoscopo.html com data 12/12/2026, 12 MP3 Homespun Basket (59s–69s) em /audios/horoscopo/2026-12-12/ e horoscopo-audio.json edition 2026-12-12.
+- Arquivos: noticias.json (117 registros), home-audio.json, sitemap.xml, sitemap-news.xml, index.html (só remoção do selo), 11 páginas, 11 imagens, 11 MP3; horoscopo.html/json, horoscopo-audio.json, 12 MP3. Nenhum build() executado; identidade preservada.
+- Commits via Git Data API, sem force push: e1fc35f (edição 00h, sobre 2ab6ee3) e 7d41fd3 (horóscopo).
+- Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado). Ao vivo: noticias.json 117 registros com Alalunga no topo e Alpha sem destaque; home sem selo-fixado e com selo-urgente; 11/11 páginas HTTP 200 com meta única; 11/11 MP3 HTTP 200 audio/mpeg com tamanho/hash iguais ao local; 11/11 imagens HTTP 200; horoscopo.html com 12/12/2026 e 12/12 MP3 HTTP 200 audio/mpeg com hash igual.
+- Instagram @portal.livresom: carrossel + story gerados uma vez (20261212-0308; Alalunga, Coopera, comércio, gestores, Natal Solidário) com metadados limpos. post-feed retornou HTTP 403 "Account Action Required", mas a verificação no perfil confirmou a publicação (403 falso): https://www.instagram.com/p/Dg1Tb-dD3mZ/ — slugs mantidos no instagram/log.json. Story publicado (media 18122072468094107).
+- Status: edição da meia-noite publicada e verificada no portal e no Instagram.
