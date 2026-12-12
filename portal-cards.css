@@ -1,0 +1,38 @@
+/* Portal LivreSom — busca interna + notícias por cidade (2026-12-12).
+   CSS escopado .pl-* no padrão visual do portal; identidade não é alterada. */
+.pl-busca{max-width:1240px;margin:0 auto;padding:12px 16px 4px}
+.pl-busca-form{display:flex;gap:8px;align-items:stretch}
+.pl-busca-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pl-busca-input{flex:1;min-width:0;min-height:48px;padding:10px 14px;border:2px solid #a71919;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:#111}
+.pl-busca-input:focus-visible{outline:3px solid #888;outline-offset:2px}
+.pl-busca-btn{min-height:48px;padding:10px 18px;border:2px solid #a71919;border-radius:8px;background:#c8102e;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.pl-busca-limpar{min-height:48px;padding:10px 14px;border:1px solid #999;border-radius:8px;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.pl-busca-oculto{display:none!important}
+.pl-resultados{max-width:1240px;margin:0 auto;padding:16px}
+.pl-resultados .pl-status{font-size:14px;margin:6px 0 14px}
+.pl-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pl-grade .pl-card{padding-top:10px;border-top:1px solid #bbb;min-width:0}
+.pl-grade .pl-card .news-thumb{height:auto;aspect-ratio:16/9;margin-bottom:6px;border-radius:4px;overflow:hidden}
+.pl-grade .pl-card .news-thumb>a{width:100%;height:100%;display:block}
+.pl-grade .pl-card .news-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pl-grade .pl-card h3{font-size:19px;line-height:1.22;margin:5px 0}
+.pl-grade .pl-card p{font-size:14px;line-height:1.45}
+.pl-cid-destaques{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.pl-cid-chip{min-height:44px;padding:9px 16px;border:2px solid #a71919;border-radius:999px;background:#fff;color:#a71919;font:inherit;font-weight:800;cursor:pointer}
+.pl-cid-chip:hover,.pl-cid-chip:focus-visible{background:#c8102e;color:#fff}
+.pl-cid-noticias .pl-status{font-size:14px;margin:6px 0 14px}
+@media(max-width:768px){
+  .pl-busca{padding:10px 12px 2px}
+  .pl-resultados{padding:12px}
+  .pl-grade{grid-template-columns:1fr;gap:10px}
+  .pl-grade .pl-card{display:grid;grid-template-columns:minmax(0,1fr) 108px;column-gap:10px;align-items:start}
+  .pl-grade .pl-card .news-thumb{grid-column:2;grid-row:1;width:100%;aspect-ratio:4/3;margin:3px 0 0}
+  .pl-grade .pl-card>.news-card-body{grid-column:1;grid-row:1;min-width:0}
+  .pl-grade .pl-card:not(:has(.news-thumb)){grid-template-columns:1fr}
+  .pl-grade .pl-card h3{font-size:17px}
+  .pl-grade .pl-card p{font-size:13px}
+  .pl-busca-btn{padding:10px 12px}
+}
+@media(max-width:360px){
+  .pl-grade .pl-card{grid-template-columns:minmax(0,1fr) 88px}
+}

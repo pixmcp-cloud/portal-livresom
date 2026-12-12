@@ -6,6 +6,7 @@
 <title>Portal LivreSom — Notícias do Sul de Santa Catarina | AMESC</title>
 <meta name="description" content="Portal LivreSom: as principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.">
 <link rel="canonical" href="https://portal.livresom.com/">
+<link rel="alternate" type="application/rss+xml" title="Portal LivreSom — RSS" href="https://portal.livresom.com/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Portal LivreSom">
 <meta property="og:title" content="Portal LivreSom — Notícias do Sul de Santa Catarina | AMESC">
@@ -29,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/favicon.png?v=20261210-identidade-final2"><link rel="apple-touch-icon" href="/logo-quadrado.webp?v=20261210-identidade-final2">
-<link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/home-desk.css?v=2"><link rel="stylesheet" href="/portal-nav.css?v=1">
+<link rel="stylesheet" href="/portal-cards.css?v=20261212-busca1"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/home-desk.css?v=2"><link rel="stylesheet" href="/portal-nav.css?v=1">
 <style>
 /* ===== Logo do Portal em toda a largura do topo (ordem do Maikon 2026-12-11): nada de figurinha colada ===== */
 .masthead .logo-row{max-width:none;padding:0;}
@@ -98,6 +99,21 @@
       <option value="turvo">Turvo</option>
     </select>
   </div>
+</section>
+
+<!-- ============ BUSCA INTERNA (acréscimo escopado 2026-12-12) ============ -->
+<section class="pl-busca" aria-label="Buscar notícias">
+  <form class="pl-busca-form" id="pl-busca-form" role="search">
+    <label class="pl-busca-label" for="pl-busca-input">Buscar notícias por título, cidade ou categoria</label>
+    <input class="pl-busca-input" id="pl-busca-input" type="search" name="busca" placeholder="Buscar notícia, cidade ou categoria…" autocomplete="off" enterkeyhint="search">
+    <button class="pl-busca-btn" type="submit">Buscar</button>
+    <button class="pl-busca-limpar" type="button" id="pl-busca-limpar" hidden>Limpar</button>
+  </form>
+</section>
+<section class="pl-resultados" id="pl-busca-resultados" aria-label="Resultados da busca" hidden>
+  <h2 class="section-title"><span>Resultados da busca</span></h2>
+  <p class="pl-status" id="pl-busca-status" role="status"></p>
+  <div class="news-grid pl-grade" id="pl-busca-grade"></div>
 </section>
 
 <!-- ============ CORREDOR DE LED ============ -->
@@ -929,5 +945,7 @@
   }
 })();
 </script>
+<script src="/portal-cards.js?v=20261212-busca1" defer></script>
+<script src="/portal-busca.js?v=20261212-busca1" defer></script>
 </body>
 </html>
