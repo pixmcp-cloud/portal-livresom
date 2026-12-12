@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Portal LivreSom — Notícias do Sul de Santa Catarina</title>
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 12 Dec 2026 18:23:27 -0300</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 19:21:51 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
@@ -17,9 +17,10 @@
 <link>https://portal.livresom.com/noticias/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.html</guid>
 <pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Polícia</category>
 <category>Região</category>
-<description>Pescador de 53 anos, natural de Itajaí, morreu neste sábado (12) na UTI do Hospital de Tramandaí; balanço do naufrágio passa a 1 morto, 9 sobreviventes e 15 des</description>
+<description>Pescador de 53 anos, natural de Itajaí, morreu neste sábado (12) na UTI do Hospital de Tramandaí; balanço do naufrágio passa a 1 morto, 9 sobreviventes e 15 desaparecidos. Edmilson Paulo da Silva, de 53 anos, mestre do pesqueiro Alalunga V, morreu neste sábado, 12 de dezembro, na Unidade de Terapia Intensiva do Hospital de Tramandaí, no Litoral Norte do Rio Grande do Sul. Segundo nota do hospital, ele apresentava rabdomiólise de grande intensidade, insuficiência renal aguda, infarto tipo 2 e síndrome compartimental nos membros inferiores. Foi necessária uma cirurgia de emergência, além de suporte intensivo, ventilação mecânica e sessões de hemodiálise.</description>
 <enclosure url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" length="125258" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -28,9 +29,10 @@
 <link>https://portal.livresom.com/noticias/estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul.html</guid>
 <pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Araranguá</category>
-<description>Operação 2026/2027 do CBMSC terá cerca de 2.300 guarda-vidas civis voluntários em aproximadamente 500 postos até 14 de fevereiro; postos ativos podem ser consul</description>
+<description>Operação 2026/2027 do CBMSC terá cerca de 2.300 guarda-vidas civis voluntários em aproximadamente 500 postos até 14 de fevereiro; postos ativos podem ser consultados no aplicativo CBMSC Cidadão. A Estação Verão 2026/2027 do Corpo de Bombeiros Militar de Santa Catarina entra na alta temporada na quinta-feira, 17 de dezembro, e segue até 14 de fevereiro de 2027, período de maior fluxo de pessoas nas praias catarinenses, incluindo as do litoral sul, como Balneário Gaivota, Balneário Arroio do Silva, Araranguá e Passo de Torres. Nesta etapa, a corporação atuará com estrutura reforçada: aproximadamente 2.300 guarda-vidas civis voluntários distribuídos em cerca de 500 postos pelo estado.</description>
 <enclosure url="https://portal.livresom.com/images/estacao-verao-bombeiros-alta-temporada-17-dezembro.jpg" length="75307" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/estacao-verao-bombeiros-alta-temporada-17-dezembro.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -39,9 +41,10 @@
 <link>https://portal.livresom.com/noticias/unesc-volei-sesi-bauru-18h30-sabado-entrada-gratuita.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/unesc-volei-sesi-bauru-18h30-sabado-entrada-gratuita.html</guid>
 <pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Criciúma</category>
-<description>Primeiro jogo em casa na Superliga B Feminina 2026/2027 é no Ginásio José Antônio Carrilho, no campus da Unesc, em Criciúma; técnico Luciano Iribarrem busca a p</description>
+<description>Primeiro jogo em casa na Superliga B Feminina 2026/2027 é no Ginásio José Antônio Carrilho, no campus da Unesc, em Criciúma; técnico Luciano Iribarrem busca a primeira vitória. O Unesc Vôlei faz neste sábado, 12 de dezembro, o primeiro jogo em casa pela Superliga B Feminina 2026/2027. A equipe recebe o Sesi Bauru às 18 horas e 30 minutos, no Ginásio José Antônio Carrilho, no campus da Unesc, em Criciúma, com entrada gratuita mediante inscrição pelo endereço unesc.net/volei, aberta até o meio-dia deste sábado.</description>
 <enclosure url="https://portal.livresom.com/images/unesc-volei-superliga-b-sesi-bauru.jpg" length="179193" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/unesc-volei-superliga-b-sesi-bauru.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -50,9 +53,10 @@
 <link>https://portal.livresom.com/noticias/fgts-saque-calamidade-sete-cidades-regiao-prazos.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/fgts-saque-calamidade-sete-cidades-regiao-prazos.html</guid>
 <pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Economia</category>
 <category>Região</category>
-<description>Turvo, Ermo, Timbé do Sul, Criciúma, Meleiro, Morro Grande e Santa Rosa do Sul estão na lista vigente; saque é de até R$ 6.220 por conta, limitado ao saldo, pel</description>
+<description>Turvo, Ermo, Timbé do Sul, Criciúma, Meleiro, Morro Grande e Santa Rosa do Sul estão na lista vigente; saque é de até R$ 6.220 por conta, limitado ao saldo, pelo aplicativo FGTS ou em agência da Caixa. Trabalhadores de sete cidades da cobertura do Portal LivreSom seguem habilitados ao saque calamidade do FGTS, segundo a lista oficial de municípios vigentes da Caixa. Os prazos para solicitar são: Turvo até 28 de dezembro de 2026; Ermo até 29 de dezembro; Timbé do Sul até 30 de dezembro; e Criciúma, Meleiro, Morro Grande e Santa Rosa do Sul até 11 de janeiro de 2027.</description>
 <enclosure url="https://portal.livresom.com/images/fgts-saque-calamidade-sete-cidades-regiao.jpg" length="63356" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/fgts-saque-calamidade-sete-cidades-regiao.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -61,9 +65,10 @@
 <link>https://portal.livresom.com/noticias/livro-infancia-nao-espera-ana-paula-mattos-unesc.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/livro-infancia-nao-espera-ana-paula-mattos-unesc.html</guid>
 <pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Educação</category>
 <category>Criciúma</category>
-<description>“A infância não espera”, publicado pela EdiUnesc, trata de vínculo afetivo, autonomia, limites, brincadeiras e uso de telas; lançamento foi no Auditório Edson R</description>
+<description>“A infância não espera”, publicado pela EdiUnesc, trata de vínculo afetivo, autonomia, limites, brincadeiras e uso de telas; lançamento foi no Auditório Edson Rodrigues, em Criciúma. A pedagoga Ana Paula Mattos, formada pela Unesc, lançou seu primeiro livro, “A infância não espera – o que todo pai e mãe deveriam saber dos 0 aos 5 anos”, publicado pela Editora da Unesc, a EdiUnesc. O lançamento foi na quinta-feira, 3 de dezembro, no Auditório Edson Rodrigues da universidade, em Criciúma, reunindo familiares, amigos, colegas de profissão, professores e integrantes da comunidade acadêmica.</description>
 <enclosure url="https://portal.livresom.com/images/livro-infancia-nao-espera-ana-paula-mattos-unesc.jpg" length="112486" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/livro-infancia-nao-espera-ana-paula-mattos-unesc.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -72,9 +77,10 @@
 <link>https://portal.livresom.com/noticias/obras-patio-giassi-sombrio-o-que-sera.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/obras-patio-giassi-sombrio-o-que-sera.html</guid>
 <pubDate>Sat, 12 Dec 2026 17:02:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Curiosidades</category>
 <category>Sombrio</category>
-<description>Movimentação com pilares, alvenaria e máquinas no estacionamento da loja do Centro chama a atenção de quem passa. Construtoras falam em ampliação, mas o Giassi </description>
+<description>Movimentação com pilares, alvenaria e máquinas no estacionamento da loja do Centro chama a atenção de quem passa. Construtoras falam em ampliação, mas o Giassi ainda não detalhou o que vem aí. Quem passa pelo Centro de Sombrio já percebeu a movimentação diferente no pátio do Giassi Supermercados, na Rua João José Guimarães. Tapumes, máquinas, pilares em concretagem e paredes de alvenaria subindo no estacionamento da loja levantaram a pergunta que todo mundo faz: o que será essa obra?</description>
 <enclosure url="https://portal.livresom.com/images/obras-patio-giassi-sombrio.jpg" length="152420" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/obras-patio-giassi-sombrio.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -83,9 +89,10 @@
 <link>https://portal.livresom.com/noticias/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.html</guid>
 <pubDate>Sat, 12 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Clima</category>
 <category>Sul de SC</category>
-<description>Boletim nº 221/2026, elaborado às 12h40 deste sábado (12), alerta para raios, chuva pontualmente intensa, rajadas fortes e granizo, com risco alto nas áreas em </description>
+<description>Boletim nº 221/2026, elaborado às 12h40 deste sábado (12), alerta para raios, chuva pontualmente intensa, rajadas fortes e granizo, com risco alto nas áreas em laranja do mapa oficial. A Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina emitiu neste sábado, 12 de dezembro, a Atenção Meteorológica número 221 de 2026, elaborada às 12 horas e 40 minutos pelo meteorologista Fernando Rafael. Entre domingo, 13, e terça-feira, 15, a instabilidade volta a ganhar força em várias regiões do estado, especialmente nas áreas próximas às divisas com o Rio Grande do Sul e o Paraná e à fronteira com a Argentina.</description>
 <enclosure url="https://portal.livresom.com/images/defesa-civil-atencao-221-temporais-domingo-terca.jpg" length="271977" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/defesa-civil-atencao-221-temporais-domingo-terca.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -94,9 +101,10 @@
 <link>https://portal.livresom.com/noticias/morre-jayme-zanatta-fundador-farben-tintas-92-anos.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/morre-jayme-zanatta-fundador-farben-tintas-92-anos.html</guid>
 <pubDate>Sat, 12 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Criciúma</category>
-<description>Empresário morreu às 5h deste sábado (12); velório das 14h às 20h no Crematório Millenium, com celebração às 19h</description>
+<description>Empresário morreu às 5h deste sábado (12); velório das 14h às 20h no Crematório Millenium, com celebração às 19h. Morreu às 5 horas deste sábado, 12 de dezembro, aos 92 anos, o empresário Jayme Antônio Zanatta, fundador da Farben Tintas, empresa com sede em Içara. Ele deixa a esposa, Dilza Zanatta, quatro filhos, Edmilson, Edilson, Jayme Filho e Elton, e nove netos. O velório é realizado das 14 às 20 horas deste sábado, no Crematório Millenium, com uma celebração em homenagem ao empresário marcada para as 19 horas.</description>
 <enclosure url="https://portal.livresom.com/images/jayme-zanatta-farben-92-anos.jpg" length="105414" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/jayme-zanatta-farben-92-anos.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -105,9 +113,10 @@
 <link>https://portal.livresom.com/noticias/alalunga-v-destrocos-avistados-buscas-15-sabado.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/alalunga-v-destrocos-avistados-buscas-15-sabado.html</guid>
 <pubDate>Sat, 12 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Polícia</category>
 <category>Região</category>
-<description>Marinha divulgou neste sábado (12) que o material foi identificado nos sobrevoos de sexta-feira (11) na área do naufrágio, perto de Tramandaí</description>
+<description>Marinha divulgou neste sábado (12) que o material foi identificado nos sobrevoos de sexta-feira (11) na área do naufrágio, perto de Tramandaí. Aeronaves que participam das buscas pelos 15 tripulantes desaparecidos após o naufrágio do pesqueiro Alalunga V, no Litoral Norte do Rio Grande do Sul, avistaram prováveis destroços da embarcação na sexta-feira, 11 de dezembro. A informação foi divulgada pela Marinha do Brasil neste sábado, 12, enquanto as operações de busca e salvamento continuam na região. Segundo o Comando do 5º Distrito Naval, o material foi identificado durante os sobrevoos realizados na área do naufrágio.</description>
 <enclosure url="https://portal.livresom.com/images/alalunga-v-destrocos-avistados-buscas-sabado.jpg" length="125258" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/alalunga-v-destrocos-avistados-buscas-sabado.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -116,9 +125,10 @@
 <link>https://portal.livresom.com/noticias/criciuma-quatro-reforcos-encaminhados-2027-orcamento-2-4-milhoes.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-quatro-reforcos-encaminhados-2027-orcamento-2-4-milhoes.html</guid>
 <pubDate>Sat, 12 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Criciúma</category>
-<description>Segundo o SCTODODIA, Gabriel Vasconcelos, Everton, Douglas Teixeira e Paulo Vítor devem se apresentar na quarta-feira (16); clube ainda não anunciou oficialment</description>
+<description>Segundo o SCTODODIA, Gabriel Vasconcelos, Everton, Douglas Teixeira e Paulo Vítor devem se apresentar na quarta-feira (16); clube ainda não anunciou oficialmente. O Criciúma prepara a reformulação do elenco para a temporada 2027 e, segundo o SCTODODIA, tem quatro reforços encaminhados, que devem se apresentar na próxima quarta-feira, 16 de dezembro, para o início da pré-temporada no CT Antenor Angeloni. O clube ainda não fez anúncio oficial das contratações.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-quatro-reforcos-encaminhados-2027.jpg" length="246240" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/criciuma-quatro-reforcos-encaminhados-2027.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -127,9 +137,10 @@
 <link>https://portal.livresom.com/noticias/torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro.html</guid>
 <pubDate>Sat, 12 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Torres</category>
-<description>Prova de jet ski freeride reúne pilotos do Brasil e do exterior, entre eles Bruno Jacob, bicampeão mundial e brasileiro da modalidade</description>
+<description>Prova de jet ski freeride reúne pilotos do Brasil e do exterior, entre eles Bruno Jacob, bicampeão mundial e brasileiro da modalidade. Torres será o cenário da quinta etapa do Campeonato Sul-Americano de Jet Waves, que acontece nos dias 19 e 20 de dezembro, na Praia dos Molhes. O evento reunirá pilotos de jet ski freeride do Brasil e do exterior, com manobras radicais ao longo da orla torrense, e a expectativa é de grande público acompanhando as disputas.</description>
 <enclosure url="https://portal.livresom.com/images/jet-waves-torres-praia-molhes.jpg" length="26003" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/jet-waves-torres-praia-molhes.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -138,9 +149,10 @@
 <link>https://portal.livresom.com/noticias/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul.html</guid>
 <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Clima</category>
 <category>Sul de SC</category>
-<description>Aviso de perigo cobre Araranguá, Arroio do Silva, Balneário Gaivota, Criciúma e Torres, com chuva de até 100 milímetros no dia e ventos de 60 a 100 km/h</description>
+<description>Aviso de perigo cobre Araranguá, Arroio do Silva, Balneário Gaivota, Criciúma e Torres, com chuva de até 100 milímetros no dia e ventos de 60 a 100 km/h. O Instituto Nacional de Meteorologia, o INMET, emitiu aviso de tempestade de severidade perigo, o nível laranja, válido para a segunda-feira, 14 de dezembro, até as 12 horas. O aviso, publicado na noite de sexta-feira, 11, cobre 838 municípios de Santa Catarina, do Rio Grande do Sul e do Paraná, incluindo Araranguá, Balneário Arroio do Silva, Balneário Gaivota, Criciúma e Torres.</description>
 <enclosure url="https://portal.livresom.com/images/clima-inmet-laranja-segunda-14-litoral-sul.jpg" length="165449" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/clima-inmet-laranja-segunda-14-litoral-sul.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -149,9 +161,10 @@
 <link>https://portal.livresom.com/noticias/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.html</guid>
 <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Polícia</category>
 <category>Região</category>
-<description>Quadro grave de rabdomiólise foi divulgado neste sábado (12) pelo Hospital Tramandaí; Marinha e FAB mantêm buscas com cerca de 70 militares</description>
+<description>Quadro grave de rabdomiólise foi divulgado neste sábado (12) pelo Hospital Tramandaí; Marinha e FAB mantêm buscas com cerca de 70 militares. Um dos sobreviventes do naufrágio do pesqueiro Alalunga V, que sofreu um infarto após o resgate, passa por hemodiálise neste sábado, 12 de dezembro, na Unidade de Terapia Intensiva do Hospital Tramandaí, no Rio Grande do Sul. O diretor-técnico do hospital, Noslen Rodrigues de Souza, descreveu o quadro como uma brutal rabdomiólise, condição de destruição das fibras musculares que pode comprometer rins e coração.</description>
 <enclosure url="https://portal.livresom.com/images/alalunga-v-sobrevivente-hemodialise-uti.jpg" length="114568" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/alalunga-v-sobrevivente-hemodialise-uti.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -160,9 +173,10 @@
 <link>https://portal.livresom.com/noticias/incendio-predio-construcao-progresso-criciuma-bombeiros.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/incendio-predio-construcao-progresso-criciuma-bombeiros.html</guid>
 <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Polícia</category>
 <category>Criciúma</category>
-<description>Fogo começou em quadro provisório de energia, se espalhou pela fiação até o quarto pavimento e foi controlado pelos próprios trabalhadores</description>
+<description>Fogo começou em quadro provisório de energia, se espalhou pela fiação até o quarto pavimento e foi controlado pelos próprios trabalhadores. Um incêndio atingiu um prédio em construção na manhã deste sábado, 12 de dezembro, no bairro Progresso, em Criciúma. A ocorrência foi registrada por volta das 7 horas e 9 minutos, na rua Líbano José Gomes.</description>
 <enclosure url="https://portal.livresom.com/images/incendio-predio-progresso-criciuma.jpg" length="76239" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/incendio-predio-progresso-criciuma.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -171,9 +185,10 @@
 <link>https://portal.livresom.com/noticias/centro-uniao-artes-marciais-40-alunos-exame-faixa-gaivota.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/centro-uniao-artes-marciais-40-alunos-exame-faixa-gaivota.html</guid>
 <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Balneário Gaivota</category>
-<description>Cerimônia na noite de quinta-feira (10), no Salão do Clube dos Artistas, também entregou os destaques de 2026 da escola do Mestre Pierre Lopes</description>
+<description>Cerimônia na noite de quinta-feira (10), no Salão do Clube dos Artistas, também entregou os destaques de 2026 da escola do Mestre Pierre Lopes. O Centro União de Artes Marciais, escola de taekwondo e hapkido de Balneário Gaivota comandada pelo Mestre Pierre Lopes, realizou na noite de quinta-feira, 10 de dezembro, o exame de faixa de taekwondo e a entrega dos destaques de 2026. Mais de 40 alunos, entre crianças, adolescentes e adultos, foram avaliados no Salão do Clube dos Artistas, em cerimônia que começou às 19 horas.</description>
 <enclosure url="https://portal.livresom.com/images/taekwondo-exame-faixa-gaivota.jpg" length="505738" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/taekwondo-exame-faixa-gaivota.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -182,9 +197,10 @@
 <link>https://portal.livresom.com/noticias/dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro.html</guid>
 <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Saúde</category>
 <category>Balneário Gaivota</category>
-<description>Vigilância em Saúde e Setor de Endemias fazem vistorias, aplicação de produtos e recolhimento de materiais que acumulam água</description>
+<description>Vigilância em Saúde e Setor de Endemias fazem vistorias, aplicação de produtos e recolhimento de materiais que acumulam água. O combate à dengue em Balneário Gaivota chega à última etapa do cronograma divulgado pela prefeitura: de segunda-feira, 14, a sexta-feira, 18 de dezembro, as ações serão na Vila Matias, na Vila Regina e na Lagoa de Fora.</description>
 <enclosure url="https://portal.livresom.com/images/dengue-gaivota-cronograma-dezembro.jpg" length="124107" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/dengue-gaivota-cronograma-dezembro.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -193,9 +209,10 @@
 <link>https://portal.livresom.com/noticias/gaivo-acor-32-acor-itapema-sombrio-extremo-sul.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/gaivo-acor-32-acor-itapema-sombrio-extremo-sul.html</guid>
 <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cultura</category>
 <category>Balneário Gaivota</category>
-<description>Festa da Cultura Açoriana de Santa Catarina reuniu 20 municípios, 34 instituições e 36 apresentações de 20 a 22 de novembro</description>
+<description>Festa da Cultura Açoriana de Santa Catarina reuniu 20 municípios, 34 instituições e 36 apresentações de 20 a 22 de novembro. O Grupo Folclórico Gaivo Açor representou Balneário Gaivota no 32º Açor, a Festa da Cultura Açoriana de Santa Catarina, realizada de 20 a 22 de novembro na Orla do Centro de Itapema, que sediou o evento pela primeira vez. O grupo apresentou danças açorianas e participou do Desfile Folclórico e Etnográfico.</description>
 <enclosure url="https://portal.livresom.com/images/gaivo-acor-festa-acoriana.jpg" length="865258" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/gaivo-acor-festa-acoriana.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -204,9 +221,10 @@
 <link>https://portal.livresom.com/noticias/mpsc-segunda-promotoria-santa-rosa-do-sul.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/mpsc-segunda-promotoria-santa-rosa-do-sul.html</guid>
 <pubDate>Sat, 12 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Santa Rosa do Sul</category>
-<description>Unidade instalada na quarta (9) atende também Passo de Torres, São João do Sul e Praia Grande, com mais de 40 mil habitantes; sede tem cerca de 190 metros quadr</description>
+<description>Unidade instalada na quarta (9) atende também Passo de Torres, São João do Sul e Praia Grande, com mais de 40 mil habitantes; sede tem cerca de 190 metros quadrados. O Ministério Público de Santa Catarina instalou, na quarta-feira, 9 de dezembro, a 2ª Promotoria de Justiça de Santa Rosa do Sul. A comarca também abrange Passo de Torres, São João do Sul e Praia Grande, com mais de 40 mil habitantes.</description>
 <enclosure url="https://portal.livresom.com/images/mpsc-santa-rosa-segunda-promotoria.jpg" length="364098" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/mpsc-santa-rosa-segunda-promotoria.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -215,9 +233,10 @@
 <link>https://portal.livresom.com/noticias/unesc-volei-primeiro-jogo-casa-superliga-b-sesi-bauru.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/unesc-volei-primeiro-jogo-casa-superliga-b-sesi-bauru.html</guid>
 <pubDate>Sat, 12 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Criciúma</category>
-<description>Equipe lançada em 3 de dezembro estreou fora de casa na terça (8) e joga diante da torcida no Ginásio José Antonio Carrilho, no campus da Unesc</description>
+<description>Equipe lançada em 3 de dezembro estreou fora de casa na terça (8) e joga diante da torcida no Ginásio José Antonio Carrilho, no campus da Unesc. A equipe feminina adulta Unesc Vôlei faz neste sábado, 12 de dezembro, o primeiro jogo em casa na Superliga B Feminina 2026/2027, contra o Sesi Bauru, no Ginásio José Antonio Carrilho, no campus da Unesc, em Criciúma. O horário da partida não foi informado na nota oficial da universidade.</description>
 <enclosure url="https://portal.livresom.com/images/unesc-volei-superliga-b-sesi-bauru.jpg" length="179193" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/unesc-volei-superliga-b-sesi-bauru.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -226,9 +245,10 @@
 <link>https://portal.livresom.com/noticias/natal-criciuma-desfiles-rio-maina-sao-luiz-pinheirinho.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/natal-criciuma-desfiles-rio-maina-sao-luiz-pinheirinho.html</guid>
 <pubDate>Sat, 12 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Eventos</category>
 <category>Criciúma</category>
-<description>Natal da Gente já passou por Centro, Próspera, Quarta Linha e Santa Luzia; Cantata de Natal será em 20 de dezembro, às 18h, na Praça Nereu Ramos</description>
+<description>Natal da Gente já passou por Centro, Próspera, Quarta Linha e Santa Luzia; Cantata de Natal será em 20 de dezembro, às 18h, na Praça Nereu Ramos. Os desfiles de Natal de Criciúma continuam na próxima semana em três bairros: Rio Maina, na segunda-feira, 14 de dezembro; São Luiz, na quarta-feira, 16; e Pinheirinho, na quinta-feira, 17. Todos os cortejos começam às 20 horas.</description>
 <enclosure url="https://portal.livresom.com/images/natal-criciuma-desfiles-bairros.jpg" length="185774" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/natal-criciuma-desfiles-bairros.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -237,9 +257,10 @@
 <link>https://portal.livresom.com/noticias/simers-mediacao-trt-pagamentos-medicos-hospital-torres.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/simers-mediacao-trt-pagamentos-medicos-hospital-torres.html</guid>
 <pubDate>Sat, 12 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Saúde</category>
 <category>Torres</category>
-<description>Valores em aberto são do período do IB Saúde, afastado após a intervenção estadual; sindicato quer reunir IB Saúde, município e Estado</description>
+<description>Valores em aberto são do período do IB Saúde, afastado após a intervenção estadual; sindicato quer reunir IB Saúde, município e Estado. O Sindicato Médico do Rio Grande do Sul, o Simers, articula uma mesa de mediação no Tribunal Regional do Trabalho para regularizar os pagamentos atrasados dos médicos do Hospital Nossa Senhora dos Navegantes, em Torres.</description>
 <enclosure url="https://portal.livresom.com/images/simers-hospital-torres-medicos.jpg" length="45726" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/simers-hospital-torres-medicos.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -248,9 +269,10 @@
 <link>https://portal.livresom.com/noticias/stjd-multa-criciuma-10-mil-suspende-tres-profissionais.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/stjd-multa-criciuma-10-mil-suspende-tres-profissionais.html</guid>
 <pubDate>Sat, 12 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Criciúma</category>
-<description>Punições são por reclamações contra a arbitragem de Raphael Claus no jogo contra o Fortaleza; receita estimada na Copa do Brasil é de R$ 1,5 milhão a R$ 1,6 mil</description>
+<description>Punições são por reclamações contra a arbitragem de Raphael Claus no jogo contra o Fortaleza; receita estimada na Copa do Brasil é de R$ 1,5 milhão a R$ 1,6 milhão. O Superior Tribunal de Justiça Desportiva multou o Criciúma em 10 mil reais e suspendeu três profissionais do departamento de futebol, em julgamento realizado na noite de segunda-feira, 7 de dezembro.</description>
 <enclosure url="https://portal.livresom.com/images/stjd-criciuma-multa-10-mil.jpg" length="202378" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/stjd-criciuma-multa-10-mil.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -259,9 +281,10 @@
 <link>https://portal.livresom.com/noticias/unesc-selo-ods-educacao-2026-17-projetos.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/unesc-selo-ods-educacao-2026-17-projetos.html</guid>
 <pubDate>Sat, 12 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Educação</category>
 <category>Criciúma</category>
-<description>Reconhecimento do Instituto Selo Social abrange 13 projetos de Extensão, um de Pesquisa, um de Ensino e dois de gestão; cerimônia será em março de 2027, em Mace</description>
+<description>Reconhecimento do Instituto Selo Social abrange 13 projetos de Extensão, um de Pesquisa, um de Ensino e dois de gestão; cerimônia será em março de 2027, em Maceió. A Universidade do Extremo Sul Catarinense, a Unesc, de Criciúma, está entre as instituições certificadas pelo Selo ODS Educação 2026, reconhecimento nacional do Instituto Selo Social para iniciativas alinhadas aos Objetivos de Desenvolvimento Sustentável e à Agenda 2030 da Organização das Nações Unidas.</description>
 <enclosure url="https://portal.livresom.com/images/unesc-selo-ods-educacao-2026.jpg" length="81393" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/unesc-selo-ods-educacao-2026.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -270,9 +293,10 @@
 <link>https://portal.livresom.com/noticias/dsc-rede-radios-sete-emissoras-criciuma-ararangua.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/dsc-rede-radios-sete-emissoras-criciuma-ararangua.html</guid>
 <pubDate>Sat, 12 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Criciúma</category>
-<description>Integração vale desde 1º de dezembro e, segundo a rede, alcança 57% de Santa Catarina, com área de influência de 141 municípios e 4,5 milhões de habitantes</description>
+<description>Integração vale desde 1º de dezembro e, segundo a rede, alcança 57% de Santa Catarina, com área de influência de 141 municípios e 4,5 milhões de habitantes. A DSC Rede de Rádios integrou, desde 1º de dezembro, sete emissoras catarinenses: Florianópolis 88.3 FM, a matriz, Itajaí 93.5, Tubarão 88.5, Criciúma 101.5, Araranguá 104.3, Imbituba 95.9 e Pinhalzinho 100.9 FM.</description>
 <enclosure url="https://portal.livresom.com/images/dsc-rede-radios-sete-emissoras.jpg" length="56950" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/dsc-rede-radios-sete-emissoras.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -281,9 +305,10 @@
 <link>https://portal.livresom.com/noticias/clima-sabado-12-domingo-13-litoral-sul-temporais.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/clima-sabado-12-domingo-13-litoral-sul-temporais.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Clima</category>
 <category>Sul de SC</category>
-<description>Boletim da Defesa Civil das 5h prevê chuva a qualquer hora neste sábado (12) e temporais mais fortes no domingo (13), com vento de 60 a 75 km/h e ondas de 2 a 2</description>
+<description>Boletim da Defesa Civil das 5h prevê chuva a qualquer hora neste sábado (12) e temporais mais fortes no domingo (13), com vento de 60 a 75 km/h e ondas de 2 a 2,5 metros. A Defesa Civil de Santa Catarina prevê um fim de semana instável no Litoral Sul. No boletim número 346 de 2026, elaborado às 5 horas deste sábado, 12 de dezembro, pela meteorologista Jéssica Silva, a circulação marítima mantém nebulosidade variável e chuva a qualquer hora no litoral ao longo do dia.</description>
 <enclosure url="https://portal.livresom.com/images/clima-sabado-12-domingo-13-litoral-sul.jpg" length="165449" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/clima-sabado-12-domingo-13-litoral-sul.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -292,9 +317,10 @@
 <link>https://portal.livresom.com/noticias/alalunga-v-53-anos-27-dias-buscas-15.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/alalunga-v-53-anos-27-dias-buscas-15.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Polícia</category>
 <category>Região</category>
-<description>Pesqueiro partiu de Itajaí em 12 de novembro e retornava quando naufragou na quarta (9); Marinha só foi avisada na manhã de quinta (10), e cerca de 70 militares</description>
+<description>Pesqueiro partiu de Itajaí em 12 de novembro e retornava quando naufragou na quarta (9); Marinha só foi avisada na manhã de quinta (10), e cerca de 70 militares participam das buscas. O pesqueiro Alalunga V, que naufragou no litoral norte do Rio Grande do Sul, tinha 53 anos e navegava há 27 dias. Segundo a Marinha, a embarcação era de 1973, partiu de Itajaí em 12 de novembro e retornava a Santa Catarina quando naufragou na manhã de quarta-feira, 9 de dezembro, em meio a ciclone, temporais em alto-mar e ondas elevadas.</description>
 <enclosure url="https://portal.livresom.com/images/alalunga-v-53-anos-buscas-15-desaparecidos.jpg" length="114568" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/alalunga-v-53-anos-buscas-15-desaparecidos.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -303,9 +329,10 @@
 <link>https://portal.livresom.com/noticias/papai-noel-ararangua-defesa-imagem-instagram.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/papai-noel-ararangua-defesa-imagem-instagram.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Araranguá</category>
-<description>Profissional de 70 anos afirma que ouvia músicas natalinas no YouTube e nega ter buscado conteúdo adulto; shopping confirmou o afastamento por conduta inadequad</description>
+<description>Profissional de 70 anos afirma que ouvia músicas natalinas no YouTube e nega ter buscado conteúdo adulto; shopping confirmou o afastamento por conduta inadequada. O profissional que trabalhava como Papai Noel no Infinity Business &amp; Shopping, em Araranguá, e foi afastado após ser flagrado com uma imagem de mulher com pouca roupa no celular durante o expediente, apresentou a sua versão dos fatos.</description>
 <enclosure url="https://portal.livresom.com/images/papai-noel-ararangua-defesa-instagram.jpg" length="223087" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/papai-noel-ararangua-defesa-instagram.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -314,9 +341,10 @@
 <link>https://portal.livresom.com/noticias/pet-levado-serio-gaivota-1100-castracoes-2026.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/pet-levado-serio-gaivota-1100-castracoes-2026.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Balneário Gaivota</category>
-<description>Última etapa do ano foi no pátio da Unidade de Saúde do bairro Fernão Capelo; prefeito anuncia meta de 100 castrações mensais em 2027</description>
+<description>Última etapa do ano foi no pátio da Unidade de Saúde do bairro Fernão Capelo; prefeito anuncia meta de 100 castrações mensais em 2027. O programa Pet Levado a Sério encerrou o ano de 2026 com aproximadamente 1.100 cães e gatos castrados em Balneário Gaivota. A última etapa do ano foi realizada no pátio da Unidade de Saúde do bairro Fernão Capelo.</description>
 <enclosure url="https://portal.livresom.com/images/pet-levado-serio-gaivota-1100-castracoes.jpg" length="302641" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/pet-levado-serio-gaivota-1100-castracoes.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -325,9 +353,10 @@
 <link>https://portal.livresom.com/noticias/proerd-forma-437-alunos-maracaja-turvo-santa-rosa.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/proerd-forma-437-alunos-maracaja-turvo-santa-rosa.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Educação</category>
 <category>Maracajá</category>
-<description>Formaturas da Polícia Militar reuniram 129 estudantes em Maracajá e 163 em Turvo na terça (8) e 145 em Santa Rosa do Sul na quarta (9)</description>
+<description>Formaturas da Polícia Militar reuniram 129 estudantes em Maracajá e 163 em Turvo na terça (8) e 145 em Santa Rosa do Sul na quarta (9). A Polícia Militar formou 437 alunos do Programa Educacional de Resistência às Drogas e à Violência, o Proerd, em três cidades da região nesta semana. Na terça-feira, 8 de dezembro, às 19 horas, o 19º Batalhão formou 129 estudantes do quinto ano da rede municipal de Maracajá, no Parque Ecológico Municipal Prefeito Thomaz Pedro da Rocha, com premiação das melhores redações. No mesmo dia, a 3ª Companhia formou 163 estudantes do quinto ano em Turvo, de oito turmas das redes municipal, estadual e particular.</description>
 <enclosure url="https://portal.livresom.com/images/proerd-forma-437-alunos-maracaja-turvo-santa-rosa.jpg" length="65559" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/proerd-forma-437-alunos-maracaja-turvo-santa-rosa.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -336,9 +365,10 @@
 <link>https://portal.livresom.com/noticias/jerva-gaivota-quarto-lugar-72-pontos-2026.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/jerva-gaivota-quarto-lugar-72-pontos-2026.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Balneário Gaivota</category>
-<description>Gaivota venceu futsal e vôlei masculinos e o tênis de mesa feminino; prefeitura fala em melhor campanha, mas em 2017 a cidade somou 76 pontos e ficou em 3º</description>
+<description>Gaivota venceu futsal e vôlei masculinos e o tênis de mesa feminino; prefeitura fala em melhor campanha, mas em 2017 a cidade somou 76 pontos e ficou em 3º. Balneário Gaivota terminou o 54º JERVA, os Jogos Escolares da Região do Vale do Araranguá, na quarta colocação geral, com 72 pontos, segundo o Boletim Oficial número 9 da competição. Os jogos foram disputados em Araranguá, de 7 a 14 de novembro, e Araranguá foi a campeã geral.</description>
 <enclosure url="https://portal.livresom.com/images/jerva-gaivota-quarto-lugar-72-pontos.jpg" length="163438" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/jerva-gaivota-quarto-lugar-72-pontos.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -347,9 +377,10 @@
 <link>https://portal.livresom.com/noticias/criciuma-permanencias-2027-waguininho-jonatha-robert.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-permanencias-2027-waguininho-jonatha-robert.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Esporte</category>
 <category>Criciúma</category>
-<description>Segundo a imprensa esportiva, clube tem entre 18 e 21 jogadores aproveitáveis e busca reforços para ataque, laterais e meio-campo, sem confirmação oficial de sa</description>
+<description>Segundo a imprensa esportiva, clube tem entre 18 e 21 jogadores aproveitáveis e busca reforços para ataque, laterais e meio-campo, sem confirmação oficial de saídas. O Criciúma avalia quais jogadores permanecem para a temporada de 2027. Segundo a Rádio Cidade em Dia, o Tigre tem entre 18 e 21 jogadores aproveitáveis para o elenco principal, incluindo atletas da base como Lucas Bugs, Kauã Lira, Fabrício Lentes e Capela.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-permanencias-2027-waguininho-jonatha.jpg" length="174679" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/criciuma-permanencias-2027-waguininho-jonatha.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -358,9 +389,10 @@
 <link>https://portal.livresom.com/noticias/conferencia-regional-amesc-direitos-crianca-adolescente.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/conferencia-regional-amesc-direitos-crianca-adolescente.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Balneário Arroio do Silva</category>
-<description>Encontro foi em 26 de novembro, no Centro Multiuso Esther Pacheco Mucillo, em Balneário Arroio do Silva, como etapa do ciclo da 13ª Conferência Nacional</description>
+<description>Encontro foi em 26 de novembro, no Centro Multiuso Esther Pacheco Mucillo, em Balneário Arroio do Silva, como etapa do ciclo da 13ª Conferência Nacional. A 1ª Conferência Regional dos Direitos da Criança e do Adolescente da AMESC reuniu delegações de 12 dos 15 municípios da associação, em 26 de novembro, no Centro Multiuso Esther Pacheco Mucillo, em Balneário Arroio do Silva.</description>
 <enclosure url="https://portal.livresom.com/images/conferencia-regional-amesc-crianca-adolescente.jpg" length="145296" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/conferencia-regional-amesc-crianca-adolescente.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -369,9 +401,10 @@
 <link>https://portal.livresom.com/noticias/morro-dos-conventos-melhorias-temporada-verao.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/morro-dos-conventos-melhorias-temporada-verao.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Araranguá</category>
-<description>Secretaria de Obras recupera rodovia de acesso, revitaliza praça e reforma banheiros, vestiários e cabine de imprensa do campo</description>
+<description>Secretaria de Obras recupera rodovia de acesso, revitaliza praça e reforma banheiros, vestiários e cabine de imprensa do campo. A Secretaria de Obras de Araranguá iniciou melhorias no balneário Morro dos Conventos para a temporada de verão. Os trabalhos incluem a recuperação da Rodovia Valmiro Manoel Gonçalves, roçada e limpeza, revitalização da praça, melhorias no campo de futebol, nos vestiários e na cabine de imprensa e a reforma dos banheiros. Valores e prazos não foram informados na nota oficial.</description>
 <enclosure url="https://portal.livresom.com/images/morro-dos-conventos-melhorias-verao-ararangua.jpg" length="140662" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/morro-dos-conventos-melhorias-verao-ararangua.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -380,9 +413,10 @@
 <link>https://portal.livresom.com/noticias/natal-premiado-torres-2026-moto-eletrica-vales.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/natal-premiado-torres-2026-moto-eletrica-vales.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Economia</category>
 <category>Torres</category>
-<description>Campanha da Prefeitura incentiva a participação nas atividades natalinas e o comércio local; sorteio será em dezembro, antes do Natal</description>
+<description>Campanha da Prefeitura incentiva a participação nas atividades natalinas e o comércio local; sorteio será em dezembro, antes do Natal. A Prefeitura de Torres lançou o Natal Premiado 2026, campanha que vai sortear uma motocicleta elétrica, vales-compras para uso no comércio local e um fim de semana completo nas Termas da Guarda.</description>
 <enclosure url="https://portal.livresom.com/images/natal-premiado-torres-2026-moto-eletrica.jpg" length="210698" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/natal-premiado-torres-2026-moto-eletrica.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -391,9 +425,10 @@
 <link>https://portal.livresom.com/noticias/acidente-sc290-sao-joao-do-sul-mulher-ferida.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/acidente-sc290-sao-joao-do-sul-mulher-ferida.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Polícia</category>
 <category>São João do Sul</category>
-<description>Bombeiros de Passo de Torres atenderam a ocorrência na madrugada de segunda (7), no bairro Vila Conceição; ferida foi levada ao hospital de Praia Grande</description>
+<description>Bombeiros de Passo de Torres atenderam a ocorrência na madrugada de segunda (7), no bairro Vila Conceição; ferida foi levada ao hospital de Praia Grande. Um acidente na rodovia SC-290, no bairro Vila Conceição, em São João do Sul, deixou uma mulher de 35 anos ferida na madrugada de segunda-feira, 7 de dezembro.</description>
 <enclosure url="https://portal.livresom.com/images/acidente-sc290-sao-joao-do-sul-mulher-ferida.jpg" length="164016" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/acidente-sc290-sao-joao-do-sul-mulher-ferida.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -402,9 +437,10 @@
 <link>https://portal.livresom.com/noticias/arroio-do-silva-proibe-cigarro-vape-playgrounds.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-proibe-cigarro-vape-playgrounds.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Saúde</category>
 <category>Balneário Arroio do Silva</category>
-<description>Lei número 1.230, de 30 de novembro, vale para playgrounds, espaços públicos de lazer infantil e arquibancadas de praças esportivas do município</description>
+<description>Lei número 1.230, de 30 de novembro, vale para playgrounds, espaços públicos de lazer infantil e arquibancadas de praças esportivas do município. Balneário Arroio do Silva proibiu o consumo de cigarros e dispositivos eletrônicos para fumar, o vape, em playgrounds, espaços públicos destinados ao lazer infantil e arquibancadas de praças esportivas públicas do município.</description>
 <enclosure url="https://portal.livresom.com/images/arroio-silva-proibe-vape-playgrounds.jpg" length="168552" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/arroio-silva-proibe-vape-playgrounds.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -413,9 +449,10 @@
 <link>https://portal.livresom.com/noticias/prefeitura-torres-simto-revisao-salarial-concurso.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/prefeitura-torres-simto-revisao-salarial-concurso.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Torres</category>
-<description>Reunião de quinta (10) tratou de cinco pautas dos servidores municipais; nota oficial não informa acordos, percentuais nem prazos</description>
+<description>Reunião de quinta (10) tratou de cinco pautas dos servidores municipais; nota oficial não informa acordos, percentuais nem prazos. A Prefeitura de Torres recebeu, na quinta-feira, 10 de dezembro, a diretoria do Sindicato dos Servidores Públicos Municipais de Torres, o SIMTO, para tratar das pautas do funcionalismo.</description>
 <enclosure url="https://portal.livresom.com/images/prefeitura-torres-simto-pautas-servidores.jpg" length="180363" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/prefeitura-torres-simto-pautas-servidores.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -424,9 +461,10 @@
 <link>https://portal.livresom.com/noticias/grande-encontro-gaucho-torres-janeiro-2027.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/grande-encontro-gaucho-torres-janeiro-2027.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cultura</category>
 <category>Torres</category>
-<description>Prefeitura e organizadores iniciaram os preparativos do evento à beira-mar; programação, local exato e atrações ainda serão divulgados</description>
+<description>Prefeitura e organizadores iniciaram os preparativos do evento à beira-mar; programação, local exato e atrações ainda serão divulgados. O evento O Grande Encontro Gaúcho confirmou o retorno a Torres em janeiro de 2027, à beira-mar. A Prefeitura, pela Secretaria de Cultura e do Esporte, do secretário Gilberto Beier, recebeu em 3 de dezembro a equipe organizadora para iniciar os preparativos da próxima edição.</description>
 <enclosure url="https://portal.livresom.com/images/grande-encontro-gaucho-torres-janeiro-2027.jpg" length="202945" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/grande-encontro-gaucho-torres-janeiro-2027.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -435,9 +473,10 @@
 <link>https://portal.livresom.com/noticias/rua-do-balonismo-torres-limpeza-cameras-descarte.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/rua-do-balonismo-torres-limpeza-cameras-descarte.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Torres</category>
-<description>Secretaria de Obras retirou entulhos acumulados; placas de proibição, rondas da Guarda Municipal e videomonitoramento devem coibir novos descartes</description>
+<description>Secretaria de Obras retirou entulhos acumulados; placas de proibição, rondas da Guarda Municipal e videomonitoramento devem coibir novos descartes. A Secretaria de Obras e Serviços Públicos de Torres concluiu a limpeza e a retirada de entulhos acumulados na Rua do Balonismo. Para coibir novos descartes irregulares, a Prefeitura anunciou placas de proibição, intensificação das rondas da Guarda Municipal e instalação de câmeras de videomonitoramento nos próximos dias.</description>
 <enclosure url="https://portal.livresom.com/images/rua-balonismo-torres-limpeza-cameras.jpg" length="281988" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/rua-balonismo-torres-limpeza-cameras.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -446,9 +485,10 @@
 <link>https://portal.livresom.com/noticias/plantio-arvores-praca-escoteiros-torres-rotary.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/plantio-arvores-praca-escoteiros-torres-rotary.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Torres</category>
-<description>Mudas foram doadas pela Secretaria de Meio Ambiente e Urbanismo; moradores podem solicitar mudas e orientações pelo telefone da Prefeitura</description>
+<description>Mudas foram doadas pela Secretaria de Meio Ambiente e Urbanismo; moradores podem solicitar mudas e orientações pelo telefone da Prefeitura. A Prefeitura de Torres e o Rotary Club de Torres fizeram um plantio conjunto de árvores na Praça dos Escoteiros, com o prefeito Delci Behenck Dimer, a governadora do Distrito 4670 do Rotary, Ângela Kolberg, e o presidente do Rotary Club de Torres, Emiliano da Silva Prudêncio.</description>
 <enclosure url="https://portal.livresom.com/images/plantio-arvores-praca-escoteiros-torres.jpg" length="273337" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/plantio-arvores-praca-escoteiros-torres.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -457,9 +497,10 @@
 <link>https://portal.livresom.com/noticias/associacao-moradores-praia-meta-utilidade-publica.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/associacao-moradores-praia-meta-utilidade-publica.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Balneário Arroio do Silva</category>
-<description>Declaração consta da Lei número 1.231, de 7 de dezembro, sancionada pelo prefeito Jorge Luiz Freitas após aprovação da Câmara</description>
+<description>Declaração consta da Lei número 1.231, de 7 de dezembro, sancionada pelo prefeito Jorge Luiz Freitas após aprovação da Câmara. A Associação de Moradores Praia da Meta foi declarada de utilidade pública em Balneário Arroio do Silva. A declaração consta da Lei número 1.231, de 7 de dezembro de 2026, sancionada pelo prefeito Jorge Luiz Freitas após aprovação da Câmara de Vereadores.</description>
 <enclosure url="https://portal.livresom.com/images/associacao-praia-meta-utilidade-publica-arroio.jpg" length="131611" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/associacao-praia-meta-utilidade-publica-arroio.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -468,9 +509,10 @@
 <link>https://portal.livresom.com/noticias/alalunga-v-cinco-pescadores-alta-buscas-15.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/alalunga-v-cinco-pescadores-alta-buscas-15.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Polícia</category>
 <category>Região</category>
-<description>Resgatados deixaram unidades de saúde de Imbé e Tramandaí nesta sexta (11) e retornam a Santa Catarina; outros cinco seguem internados, estáveis</description>
+<description>Resgatados deixaram unidades de saúde de Imbé e Tramandaí nesta sexta (11) e retornam a Santa Catarina; outros cinco seguem internados, estáveis. Cinco dos dez tripulantes resgatados do pesqueiro Alalunga V receberam alta nesta sexta-feira, 11 de dezembro, de unidades de saúde de Imbé e Tramandaí, no litoral gaúcho, e retornam a Santa Catarina.</description>
 <enclosure url="https://portal.livresom.com/images/alalunga-v-cinco-alta-buscas.jpg" length="39727" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/alalunga-v-cinco-alta-buscas.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -479,9 +521,10 @@
 <link>https://portal.livresom.com/noticias/rogerio-feller-coopera-cidadao-honorario-criciuma.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/rogerio-feller-coopera-cidadao-honorario-criciuma.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Criciúma</category>
-<description>Homenagem, de autoria do vereador Neri Xavier, foi entregue em sessão solene da Câmara no Teatro Elias Angeloni, que reconheceu 17 personalidades e instituições</description>
+<description>Homenagem, de autoria do vereador Neri Xavier, foi entregue em sessão solene da Câmara no Teatro Elias Angeloni, que reconheceu 17 personalidades e instituições. O presidente da Coopera, Rogério Bráz Feller, recebeu na noite de quinta-feira, 10 de dezembro, o Título de Cidadão Honorário de Criciúma. A homenagem, de autoria do vereador Neri Xavier, foi entregue em sessão solene da Câmara de Vereadores no Teatro Elias Angeloni.</description>
 <enclosure url="https://portal.livresom.com/images/rogerio-feller-coopera-cidadao-honorario.jpg" length="90935" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/rogerio-feller-coopera-cidadao-honorario.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -490,9 +533,10 @@
 <link>https://portal.livresom.com/noticias/comercio-criciuma-horario-natal-sabado-domingo.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/comercio-criciuma-horario-natal-sabado-domingo.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Economia</category>
 <category>Criciúma</category>
-<description>Calendário de Natal da CDL prevê ainda atendimento até as 22h de 14 a 18 e de 21 a 23 de dezembro; dias 25, 26 e 31, lojas fechadas</description>
+<description>Calendário de Natal da CDL prevê ainda atendimento até as 22h de 14 a 18 e de 21 a 23 de dezembro; dias 25, 26 e 31, lojas fechadas. Pelo calendário de Natal da CDL de Criciúma, o comércio da cidade atende em horário especial neste fim de semana. Neste sábado, 12 de dezembro, Sábado Mais, as lojas abrem das 9h às 17h. No domingo, 13, o atendimento é das 16h às 22h.</description>
 <enclosure url="https://portal.livresom.com/images/comercio-criciuma-horario-natal-2026.jpg" length="102788" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/comercio-criciuma-horario-natal-2026.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -501,9 +545,10 @@
 <link>https://portal.livresom.com/noticias/criciuma-novos-gestores-educacao-cultura-comunicacao.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-novos-gestores-educacao-cultura-comunicacao.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Política</category>
 <category>Criciúma</category>
-<description>Cristiane Maccari Uliana Zappellini assume a Educação; Fátima Guimarães, a Fundação Cultural; e Eduardo Prestes, a Diretoria de Comunicação</description>
+<description>Cristiane Maccari Uliana Zappellini assume a Educação; Fátima Guimarães, a Fundação Cultural; e Eduardo Prestes, a Diretoria de Comunicação. A Prefeitura de Criciúma oficializou nesta sexta-feira, 11 de dezembro, os novos gestores da Educação, da Cultura e da Comunicação do município. A professora Cristiane Maccari Uliana Zappellini assumiu a Secretaria Municipal de Educação, na vaga de Geovana Benedet Zanette, que retorna à Câmara de Vereadores. Cristiane já havia comandado a pasta em 2020.</description>
 <enclosure url="https://portal.livresom.com/images/novos-gestores-criciuma-educacao-cultura.jpg" length="186481" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/novos-gestores-criciuma-educacao-cultura.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -512,9 +557,10 @@
 <link>https://portal.livresom.com/noticias/natal-solidario-criciuma-500-criancas-cras.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/natal-solidario-criciuma-500-criancas-cras.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Criciúma</category>
-<description>Quinta edição da ação, em parceria com a AFASC, entregou presentes apadrinhados por servidores municipais no hall do Paço Municipal Marcos Rovaris</description>
+<description>Quinta edição da ação, em parceria com a AFASC, entregou presentes apadrinhados por servidores municipais no hall do Paço Municipal Marcos Rovaris. A quinta edição do Natal Solidário de Criciúma entregou presentes a cerca de 500 crianças e adolescentes em situação de vulnerabilidade cadastrados nos Centros de Referência de Assistência Social, os CRAS, do município.</description>
 <enclosure url="https://portal.livresom.com/images/natal-solidario-criciuma-500-criancas.jpg" length="332504" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/natal-solidario-criciuma-500-criancas.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -523,9 +569,10 @@
 <link>https://portal.livresom.com/noticias/refis-criciuma-adesao-ate-23-dezembro.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/refis-criciuma-adesao-ate-23-dezembro.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Economia</category>
 <category>Criciúma</category>
-<description>Programa abrange débitos tributários e não tributários com o município, inscritos em dívida ativa ou em cobrança judicial; atendimento no Paço Municipal</description>
+<description>Programa abrange débitos tributários e não tributários com o município, inscritos em dívida ativa ou em cobrança judicial; atendimento no Paço Municipal. Contribuintes com débito junto ao Município de Criciúma podem aderir ao Refis até 23 de dezembro. O programa prevê redução de até 99% sobre juros e multas de débitos com a Fazenda Pública Municipal, conforme a legislação.</description>
 <enclosure url="https://portal.livresom.com/images/refis-criciuma-adesao-23-dezembro.jpg" length="504662" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/refis-criciuma-adesao-23-dezembro.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -534,9 +581,10 @@
 <link>https://portal.livresom.com/noticias/nota-fiscal-aluguel-2027-criciuma-orientacao.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/nota-fiscal-aluguel-2027-criciuma-orientacao.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Economia</category>
 <category>Criciúma</category>
-<description>Para pessoa física, a exigência vale só para quem tem ao menos quatro imóveis alugados e receita anual acima de R$ 240 mil, segundo a Secretaria da Fazenda</description>
+<description>Para pessoa física, a exigência vale só para quem tem ao menos quatro imóveis alugados e receita anual acima de R$ 240 mil, segundo a Secretaria da Fazenda. A Secretaria Municipal da Fazenda de Criciúma orienta os contribuintes sobre as exigências da reforma tributária a partir de 1º de janeiro de 2027, entre elas a emissão de nota fiscal de aluguel.</description>
 <enclosure url="https://portal.livresom.com/images/nota-fiscal-aluguel-2027-criciuma.jpg" length="113957" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/nota-fiscal-aluguel-2027-criciuma.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -545,9 +593,10 @@
 <link>https://portal.livresom.com/noticias/sensores-glicose-diabetes-adolescentes-criciuma.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/sensores-glicose-diabetes-adolescentes-criciuma.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Saúde</category>
 <category>Criciúma</category>
-<description>Projeto do Executivo amplia o fornecimento hoje destinado a crianças e adolescentes de 2 a menos de 14 anos; cerca de 70 adolescentes poderiam ser incluídos</description>
+<description>Projeto do Executivo amplia o fornecimento hoje destinado a crianças e adolescentes de 2 a menos de 14 anos; cerca de 70 adolescentes poderiam ser incluídos. A Câmara de Vereadores de Criciúma acompanha uma articulação para ampliar até os 18 anos o fornecimento de sensores de monitoramento contínuo de glicose a pacientes com diabetes tipo 1. Hoje, o benefício vale para crianças e adolescentes de 2 anos a menores de 14 anos.</description>
 <enclosure url="https://portal.livresom.com/images/sensores-glicose-diabetes-criciuma.jpg" length="38728" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/sensores-glicose-diabetes-criciuma.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -556,9 +605,10 @@
 <link>https://portal.livresom.com/noticias/vereador-criciuma-viagem-internacional-desconto-salario.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/vereador-criciuma-viagem-internacional-desconto-salario.html</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
 <category>Política</category>
 <category>Criciúma</category>
-<description>Marcos Machado, líder do governo, terá os dias de ausência descontados; ele afirma que houve equívoco da assessoria no artigo do regimento citado no pedido</description>
+<description>Marcos Machado, líder do governo, terá os dias de ausência descontados; ele afirma que houve equívoco da assessoria no artigo do regimento citado no pedido. O vereador Marcos Machado, do MDB, líder do governo do prefeito Vaguinho, discutiu com servidores da Câmara de Criciúma na tarde de quinta-feira, 10 de dezembro, após ser comunicado, por memorando interno, de que terá descontados os dias de ausência por viagem ao exterior.</description>
 <enclosure url="https://portal.livresom.com/images/camara-criciuma-vereador-viagem-desconto.jpg" length="108454" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/camara-criciuma-vereador-viagem-desconto.jpg" medium="image" type="image/jpeg"/>
 </item>
