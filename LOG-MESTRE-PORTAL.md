@@ -713,3 +713,33 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado). Ao vivo: noticias.json 117 registros com Alalunga no topo e Alpha sem destaque; home sem selo-fixado e com selo-urgente; 11/11 páginas HTTP 200 com meta única; 11/11 MP3 HTTP 200 audio/mpeg com tamanho/hash iguais ao local; 11/11 imagens HTTP 200; horoscopo.html com 12/12/2026 e 12/12 MP3 HTTP 200 audio/mpeg com hash igual.
 - Instagram @portal.livresom: carrossel + story gerados uma vez (20261212-0308; Alalunga, Coopera, comércio, gestores, Natal Solidário) com metadados limpos. post-feed retornou HTTP 403 "Account Action Required", mas a verificação no perfil confirmou a publicação (403 falso): https://www.instagram.com/p/Dg1Tb-dD3mZ/ — slugs mantidos no instagram/log.json. Story publicado (media 18122072468094107).
 - Status: edição da meia-noite publicada e verificada no portal e no Instagram.
+
+## 2026-12-12 06:00 -03 — Muse (Miss Minutes) — Edição das 06h (cron portal-livresom-monitoramento-horario)
+- Objetivo: segunda leva do dia — varredura dos 17 municípios + consumo da coleta horária (itens 60–87, coletas 00:21–05:21) e publicação de todas as notícias verificadas.
+- Sincronização: main em 4efe829; noticias.json, LOG-MESTRE, index.html, home-audio.json, README, docs/MUSE-AUDIO.md, horoscopo e sitemaps locais idênticos aos da main (117 registros). Horóscopo de 12/12 já renovado na edição da meia-noite (12 MP3 Homespun Basket). Varredura fresca sem fato novo além da coleta.
+- Notícias adicionadas (17, data 2026-12-12, hora 06:00, ordens 29–13, primeira com destaque=true):
+  1. Sábado instável e domingo com risco moderado a alto de temporais e mar agitado (Clima, Sul de SC) — Defesa Civil boletim 346/2026 + aviso INMET segunda; imagem ilustrativa. /noticias/clima-sabado-12-domingo-13-litoral-sul-temporais.html
+  2. Alalunga V tinha 53 anos e navegava há 27 dias; buscas pelos 15 por tempo indeterminado (Polícia, Região) — Jornal de Canoas/g1 RS + FAB/DECEA; foto Igor Santiago (arquivo). /noticias/alalunga-v-53-anos-27-dias-buscas-15.html
+  3. Papai Noel afastado em Araranguá se defende: imagem apareceu ao abrir o Instagram (Cidade) — ND Mais/Jornal Razão, versão do profissional. /noticias/papai-noel-ararangua-defesa-imagem-instagram.html
+  4. Pet Levado a Sério encerra 2026 com cerca de 1.100 castrações (Cidade, Balneário Gaivota) — Prefeitura, foto Turma do Bem. /noticias/pet-levado-serio-gaivota-1100-castracoes-2026.html
+  5. Proerd forma 437 alunos em Maracajá, Turvo e Santa Rosa do Sul (Educação) — PMSC, foto oficial. /noticias/proerd-forma-437-alunos-maracaja-turvo-santa-rosa.html
+  6. Gaivota 4ª no 54º JERVA com 72 pontos; Araranguá campeã (Esporte) — Canto da Gaivota, com ressalva 2017 (76 pontos, 3º); ilustrativa. /noticias/jerva-gaivota-quarto-lugar-72-pontos-2026.html
+  7. Criciúma avalia permanências 2027; Waguininho e Jonatha Robert podem sair (Esporte) — SCTODODIA/Rádio Cidade em Dia, sem confirmação oficial. /noticias/criciuma-permanencias-2027-waguininho-jonatha-robert.html
+  8. 1ª Conferência Regional da AMESC, 12 municípios (Cidade, Arroio do Silva) — Canto da Gaivota; ilustrativa. /noticias/conferencia-regional-amesc-direitos-crianca-adolescente.html
+  9. Morro dos Conventos recebe melhorias para o verão (Cidade, Araranguá) — Portal Litoral Sul/Prefeitura. /noticias/morro-dos-conventos-melhorias-temporada-verao.html
+  10. Natal Premiado Torres 2026: moto elétrica, vales e Termas da Guarda (Economia, Torres) — Folha do Litoral Norte/Prefeitura. /noticias/natal-premiado-torres-2026-moto-eletrica-vales.html
+  11. Acidente na SC-290 em São João do Sul, mulher de 35 anos ferida (Polícia) — SCTODODIA, foto CBMSC. /noticias/acidente-sc290-sao-joao-do-sul-mulher-ferida.html
+  12. Arroio do Silva proíbe cigarro e vape em playgrounds (Saúde) — Lei 1.230/2026 DOM/SC; ilustrativa. /noticias/arroio-do-silva-proibe-cigarro-vape-playgrounds.html
+  13. Prefeitura de Torres e SIMTO debatem pautas dos servidores (Cidade, Torres) — Prefeitura; ilustrativa. /noticias/prefeitura-torres-simto-revisao-salarial-concurso.html
+  14. Grande Encontro Gaúcho retorna a Torres em janeiro/2027 (Cultura, Torres) — Prefeitura, foto oficial. /noticias/grande-encontro-gaucho-torres-janeiro-2027.html
+  15. Rua do Balonismo limpa, câmeras contra descarte irregular (Cidade, Torres) — Prefeitura; ilustrativa. /noticias/rua-do-balonismo-torres-limpeza-cameras-descarte.html
+  16. Plantio de árvores na Praça dos Escoteiros com o Rotary (Cidade, Torres) — Prefeitura; ilustrativa. /noticias/plantio-arvores-praca-escoteiros-torres-rotary.html
+  17. Associação Praia da Meta declarada de utilidade pública (Cidade, Arroio do Silva) — Lei 1.231/2026 DOM/SC; ilustrativa. /noticias/associacao-moradores-praia-meta-utilidade-publica.html
+- Não publicados: item 62 Operação Verão BR-101 (duplicidade: já publicado em 10/12 como operacao-verao-br101-9-milhoes); itens 75 e 76 (só agregador, fonte original não localizada); pendentes antigos 15, 24, 29 e 58.
+- Imagens conferidas visualmente em folha de contato antes de publicar (foto real com crédito em 8; ilustrativa rotulada em 9). Imagem da Motiva (só logotipo) e foto de réveillon descartadas na conferência.
+- Áudios: 17 MP3 mono 24 kHz 64 kbps, vozes por categoria (Clima Solemn Pillar; Esporte Bantering Waterfall; Saúde Peculiar Root; demais Stalwart Gong), durações 24,9s–140,3s; meta portal:audio única; home-audio.json atualizado.
+- Arquivos: noticias.json (134 registros), home-audio.json, sitemap.xml, sitemap-news.xml, 17 páginas, 17 imagens, 17 MP3. index.html não tocado; nenhum build() executado; identidade preservada.
+- Commit único via Git Data API: c4be46c5a642 (sobre 4efe829, sem force push).
+- Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado). Ao vivo: noticias.json 134 registros com clima no topo; 17/17 páginas HTTP 200 com meta única; 17/17 MP3 HTTP 200 audio/mpeg com tamanho/hash iguais ao local; 17/17 imagens HTTP 200; home HTTP 200 sem selo-fixado.
+- Instagram @portal.livresom: carrossel + story gerados uma vez (20261212-0915; clima, Alalunga, Papai Noel Araranguá, castrações Gaivota, Proerd 437) com metadados limpos. post-feed retornou HTTP 403 "Account Action Required", mas a verificação no perfil confirmou a publicação (403 falso): https://www.instagram.com/p/Dg19bl-jCKD/ — slugs mantidos no instagram/log.json. Story publicado (media 18138021373820775).
+- Status: edição das 06h publicada e verificada no portal e no Instagram.
