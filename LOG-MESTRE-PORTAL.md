@@ -828,3 +828,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Alteração: script inline escopado no index.html (mesmo padrão do selo/fixada) acrescenta " hrHH:MM" do campo hora do noticias.json à .news-meta de cada card; registro sem hora (24 antigos) fica só com a data, sem inventar. app.js global, identidade, menus e funções homologadas intactos; nenhum build(); páginas de matéria não regeneradas (já mostravam a hora; camada premium da Alpha preservada).
 - Arquivos: index.html, LOG-MESTRE-PORTAL.md.
 - Testes: renderização simulada com jsdom (index.html + app.js + noticias.json reais): primeiro card visível = Alpha fixada com "Curiosidades · Sombrio · 11/12/2026 hr10:38"; cards de hoje "Clima · Sul de SC · 12/12/2026 hr15:00"; 119/121 metas com hr (restantes sem campo hora). tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado).
+
+## 2026-12-12 16:55 -03 — Muse (Miss Minutes) — Moldura verde serrilhada no card fixado
+- Objetivo: ordem do Maikon (com print da home) — a moldura do card da matéria fixada deve ser verde e serrilhada.
+- Sincronização: index.html e LOG-MESTRE locais idênticos aos da main antes da edição (152 registros; Alpha fixada em primeiro com selo 📍 e hora nos cards já no ar).
+- Alteração: no CSS/JS inline escopado da fixada no index.html, nova classe .card-fixado aplicada pelo garantirFixados() a qualquer card com fixado=true: border 3px dashed #22c55e (verde serrilhado, estilo recorte) + brilho/sombra verde em volta do card inteiro. Selo 📍 Fixado mantido como está; outros cards e identidade global intactos; app.js não tocado; nenhum build().
+- Arquivos: index.html, LOG-MESTRE-PORTAL.md.
+- Testes: renderização simulada com jsdom (index.html + app.js + noticias.json reais): primeiro card visível = Alpha com classe card-fixado, regra CSS dashed #22c55e presente e selo 📍 — PASS. tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado).
