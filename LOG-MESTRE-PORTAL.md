@@ -812,3 +812,11 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Regra permanente gravada no cron portal-livresom-monitoramento-horario: Alpha fixada no topo em TODAS as edições até ordem expressa do Maikon; matérias novas entram depois dela no array; sincronizar noticias.json imediatamente antes de publicar; conferir home ao vivo.
 - Arquivos: noticias.json, index.html, LOG-MESTRE-PORTAL.md.
 - Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado).
+
+## 2026-12-12 16:51 -03 — Muse (Miss Minutes) — CORREÇÃO: fixada some pelo filtro "Edição do dia"
+- Objetivo: ordem do Maikon (Alpha fixada no topo até ele mandar tirar) — ele mandou print provando que a matéria NÃO aparecia na home, mesmo em 1º no array com destaque=true/fixado=true.
+- Causa raiz: a home filtra pela "Edição do dia" (app.js, matches(): rec.data===day); a Alpha é de 11/12, então o card era escondido (classe hidden) na edição de 12/12. Posição no array e selo estavam certos; o filtro de data excluía a fixada. Data da matéria antiga NÃO foi alterada.
+- Sincronização: index.html, noticias.json e LOG-MESTRE locais idênticos aos da main antes da edição (152 registros).
+- Correção: script inline escopado da fixada no index.html (mesmo padrão do selo .selo-fixado) agora também garante o card no topo: garantirFixados() desoculta o card de quem tem fixado=true, move para primeiro filho do #news-grid e reaplica o selo após cada renderização (MutationObserver + rechecagem periódica), independente do filtro de data/edição e de cidade. app.js global não foi tocado; identidade, menus e funções homologadas preservados; nenhum build().
+- Arquivos: index.html, LOG-MESTRE-PORTAL.md. Cron portal-livresom-monitoramento-horario atualizado: regra permanente menciona que a fixada aparece no topo mesmo sendo de data anterior e que o script garantirFixados não pode ser removido.
+- Testes: renderização simulada com jsdom (index.html + app.js + noticias.json reais): edição de hoje com 46 notícias e primeiro card visível = telemensagem-alpha-homenagem-ao-vivo-criancas-amesc com selo 📍 Fixado — PASS (versão anterior falhava). tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado).
