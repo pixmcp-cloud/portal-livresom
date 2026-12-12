@@ -449,6 +449,26 @@ def render_artigo(a, artigos):
         if k not in tpl:
             print(f"AVISO: token {k} não existe no template do artigo")
         tpl = tpl.replace(k, v)
+    # Acréscimos estruturais escopados (2026-12-12, lote 2): PWA (manifest +
+    # theme-color) e espaço de anúncio próprio dentro da matéria, via
+    # portal-extras.css/js. Template protegido NÃO é alterado; a inserção é
+    # feita aqui, só em matérias geradas daqui em diante (matérias antigas
+    # não são regeneradas nem têm URL/imagem tocadas).
+    if "portal-extras" not in tpl:
+        tpl = tpl.replace(
+            "</head>",
+            '<meta name="theme-color" content="#0a0a0a">\n'
+            '<link rel="manifest" href="/manifest.json">\n'
+            '<link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">\n'
+            "</head>", 1)
+        tpl = tpl.replace(
+            "<!-- ============ NOTÍCIAS RELACIONADAS ============ -->",
+            '<div class="pl-ad-materia" data-ad-slot="materia"></div>\n\n'
+            "  <!-- ============ NOTÍCIAS RELACIONADAS ============ -->", 1)
+        tpl = tpl.replace(
+            "</body>",
+            '<script src="/portal-extras.js?v=20261212-extras1" defer></script>\n'
+            "</body>", 1)
     return tpl
 
 

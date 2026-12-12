@@ -1,0 +1,33 @@
+/* Portal LivreSom — acréscimos estruturais escopados (2026-12-12, lote 2):
+   espaços de anúncio próprios + bloco "Mais lidas" (oculto até existir
+   medição real). Identidade visual não é alterada: só classes .pl-*. */
+.pl-ad{box-sizing:border-box;max-width:1240px;margin:14px auto;padding:0 16px}
+.pl-ad-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  min-height:84px;padding:12px 16px;border:1px dashed #b5b5b5;border-radius:8px;background:#f4f4f4;
+  text-align:center;text-decoration:none}
+.pl-ad-box:hover{border-color:#cc0000;text-decoration:none}
+.pl-ad-rotulo{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#777}
+.pl-ad-titulo{font-size:17px;font-weight:800;color:#1a1a1a;line-height:1.25}
+.pl-ad-sub{font-size:13px;color:#555;line-height:1.35}
+/* Slot existente após a manchete e slot da barra lateral (preenchidos pelo JS) */
+#ad-after-headline.pl-ad,#ad-sidebar.pl-ad{padding:0}
+#ad-sidebar .pl-ad-box{min-height:180px}
+/* Entre cards do feed: ocupa a linha inteira da grade, nunca desloca a fixada */
+.pl-ad-feed{grid-column:1/-1;margin:2px 0;padding:0}
+.pl-ad-feed .pl-ad-box{min-height:76px}
+/* Dentro da matéria (mecanismo p/ matérias futuras via gerar-portal.py) */
+.pl-ad-materia{margin:22px 0;padding:0}
+/* Mais lidas: nasce oculto; só aparece com /mais-lidas.json real e recente */
+.pl-mais-lidas-lista{list-style:none;counter-reset:pl-ml;margin:0;padding:0}
+.pl-mais-lidas-lista li{counter-increment:pl-ml;display:flex;gap:10px;align-items:baseline;
+  padding:9px 0;border-top:1px solid #e5e5e5}
+.pl-mais-lidas-lista li::before{content:counter(pl-ml);font-size:22px;font-weight:900;color:#cc0000;line-height:1}
+.pl-mais-lidas-lista a{color:#1a1a1a;font-weight:700;font-size:15px;line-height:1.3}
+.pl-mais-lidas-lista a:hover{color:#cc0000}
+@media(max-width:768px){
+  .pl-ad{padding:0 12px;margin:10px auto}
+  #ad-after-headline.pl-ad,#ad-sidebar.pl-ad,.pl-ad-feed,.pl-ad-materia{padding:0}
+  .pl-ad-box{min-height:72px;padding:10px 12px}
+  .pl-ad-titulo{font-size:15px}
+  .pl-ad-sub{font-size:12px}
+}

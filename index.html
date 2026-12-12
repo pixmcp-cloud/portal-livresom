@@ -38,6 +38,9 @@
 .masthead .logo img{width:100% !important;max-width:none;height:auto;max-height:340px;object-fit:cover;object-position:center;display:block;margin:0;}
 .masthead .tagline{text-align:center;padding:10px 16px 14px;margin:0;}
 </style>
+<meta name="theme-color" content="#0a0a0a">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 </head>
 <body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
@@ -134,6 +137,8 @@
   <span class="breaking-text" id="breaking-text">Prefeitura de Criciúma remove mais de 9,4 toneladas de cabos inativos das ruas</span>
 </div>
 
+<!-- Espaço de anúncio próprio (2026-12-12): placeholder discreto -> /anuncie.html -->
+<div id="pl-ad-topo" data-ad-slot="home-topo"></div>
 <section class="ed-day" aria-label="Edição diária"><div><p class="ed-kicker">EDIÇÃO DO DIA</p><h2 id="ed-date">Carregando edição…</h2><p id="ed-count" role="status">Consultando arquivo de notícias.</p></div><div class="ed-day-actions"><button type="button" id="ed-prev">‹ Ver dia anterior</button><label for="ed-picker">Escolher data<input type="date" id="ed-picker"></label><button type="button" id="ed-next">Dia seguinte ›</button><button type="button" id="ed-today">Voltar a hoje</button></div></section>
 <main class="layout" id="home-content">
 
@@ -780,6 +785,13 @@
 <!-- GERADOR:FIM:ULTIMAS --></ul>
     </section>
 
+    <!-- Mais lidas (2026-12-12): OCULTO até existir medição real (/mais-lidas.json
+     gerado do GA4 por tools/gerar-mais-lidas.py). Nunca ranking inventado. -->
+    <section class="pl-mais-lidas" id="pl-mais-lidas" aria-label="Mais lidas" hidden>
+      <h2 class="section-title"><span>Mais lidas</span></h2>
+      <ol class="pl-mais-lidas-lista" id="pl-mais-lidas-lista"></ol>
+    </section>
+
     <div id="ad-sidebar" data-ad-slot="home-sidebar" hidden></div>
     <section class="service-box">
       <h2 class="section-title"><span>Serviço</span></h2>
@@ -947,5 +959,6 @@
 </script>
 <script src="/portal-cards.js?v=20261212-busca1" defer></script>
 <script src="/portal-busca.js?v=20261212-busca1" defer></script>
+<script src="/portal-extras.js?v=20261212-extras1" defer></script>
 </body>
 </html>
