@@ -37,7 +37,7 @@ import re
 import subprocess
 import sys
 import unicodedata
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 BASE = pathlib.Path(__file__).resolve().parent
 SITE_URL = "https://portal.livresom.com"
@@ -384,7 +384,8 @@ def json_ld(a):
         "datePublished": data_iso(a),
         "dateModified": data_iso(a),
         "author": {"@type": "Person", "name": "Maikon Cristian",
-                   "url": SITE_URL},
+                   "@id": f"{SITE_URL}/autor-maikon-cristian.html#person",
+                   "url": f"{SITE_URL}/autor-maikon-cristian.html"},
         "publisher": {"@type": "NewsMediaOrganization",
                       "@id": f"{SITE_URL}/#organization",
                       "name": "Portal LivreSom",
@@ -457,6 +458,12 @@ def render_artigo(a, artigos):
     # portal-extras.css/js. Template protegido NÃO é alterado; a inserção é
     # feita aqui, só em matérias geradas daqui em diante (matérias antigas
     # não são regeneradas nem têm URL/imagem tocadas).
+    # Assinatura ligada à página de autor (Google News/Discover, 12/12/2026):
+    # inserção escopada, template protegido intacto.
+    tpl = tpl.replace(
+        '<p class="byline">Por Maikon Cristian — Portal LivreSom</p>',
+        '<p class="byline">Por <a href="/autor-maikon-cristian.html">'
+        'Maikon Cristian</a> — Portal LivreSom</p>', 1)
     if "portal-extras" not in tpl:
         tpl = tpl.replace(
             "</head>",
@@ -487,6 +494,20 @@ def render_sitemap(artigos):
                "    <changefreq>hourly</changefreq>",
                "    <priority>1.0</priority>",
                "  </url>"]
+    # Páginas institucionais (credibilidade/autor): sem isto, regenerar o
+    # sitemap apagava expediente/autor/etc. da lista (auditoria 12/12/2026).
+    for pagina in ("sobre.html", "contato.html", "anuncie.html",
+                   "agenda.html", "utilidade.html", "expediente.html",
+                   "autor-maikon-cristian.html", "correcoes.html",
+                   "privacidade.html", "transparencia-ia.html",
+                   "cidades.html", "horoscopo.html", "videos.html",
+                   "tempo.html"):
+        linhas += ["  <url>",
+                   f"    <loc>{SITE_URL}/{pagina}</loc>",
+                   f"    <lastmod>{hoje}</lastmod>",
+                   "    <changefreq>weekly</changefreq>",
+                   "    <priority>0.5</priority>",
+                   "  </url>"]
     for a in ordenar_recentes(artigos):
         # página-raiz entra no sitemap com a URL raiz (reconciliação 10/12)
         linhas += ["  <url>",
@@ -500,10 +521,23 @@ def render_sitemap(artigos):
 
 
 def render_sitemap_news(artigos):
+    # REGRA GOOGLE NEWS (auditoria 12/12/2026, docs/GOOGLE-NEWS-DISCOVER.md):
+    # sitemap de notícias leva SÓ as últimas 48h, no máximo 1.000 URLs,
+    # com news:publication_date ORIGINAL da matéria. Matéria antiga sai
+    # daqui (continua no sitemap.xml geral e na página permanente).
+    # Regenerar a cada edição junto com o noticias.json.
+    agora = datetime.now(timezone(timedelta(hours=-3)))
+    corte = agora - timedelta(hours=48)
+    recentes = []
+    for a in ordenar_recentes(artigos):
+        publicado = datetime.fromisoformat(data_iso(a))
+        if publicado >= corte:
+            recentes.append(a)
+    recentes = recentes[:1000]
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
-    for a in ordenar_recentes(artigos):
+    for a in recentes:
         # página-raiz entra no sitemap de notícias com a URL raiz (reconciliação 10/12)
         linhas += ["  <url>",
                     f"    <loc>{url_artigo(a)}</loc>",
@@ -844,7 +878,7 @@ def add(args):
     if not validar(artigos):
         raise SystemExit("ERRO: validação falhou após adicionar a matéria")
     # LOG-MESTRE + monitor-log
-    from datetime import datetime
+    from datetime import date, datetime, timedelta, timezonetime
     agora = datetime.now().strftime("%d/%m/%Y — %H:%M")
     entrada = (f"\n## {agora} — nova matéria (gerar-portal.py add)\n\n"
                f"- **{novo['titulo']}** — {novo['fonte_nome']}, "

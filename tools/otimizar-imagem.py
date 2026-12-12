@@ -5,8 +5,14 @@ Fluxo das edições: antes de publicar a foto de uma matéria nova, rode
 
     python3 tools/otimizar-imagem.py foto-original.jpg -o images/minha-foto.webp
 
-Resultado: WebP com no máximo 120 KB (padrão) e largura máxima de 1200 px
-(suficiente p/ card, matéria e compartilhamento), sem distorcer a imagem.
+Resultado: WebP com no máximo 120 KB (padrão) e largura de 1200 px
+quando a foto original permite — o Google Discover quer imagem de capa
+com pelo menos 1200 px de largura (auditoria 12/12/2026,
+docs/GOOGLE-NEWS-DISCOVER.md). A largura de 1200 px é preservada mesmo
+que a qualidade precise cair (piso q35); só se nem q35 couber no teto
+de peso a largura é reduzida, com aviso. Foto original menor que
+1200 px NUNCA é ampliada (ampliar não cria detalhe): sai no tamanho
+original, com aviso de que fica abaixo do ideal do Discover.
 Com --og, gera também a versão Open Graph 1200x628 (recorte central):
 
     python3 tools/otimizar-imagem.py foto.jpg -o images/x.webp --og images/x-og.jpg
@@ -38,25 +44,27 @@ def _melhor_qualidade(img, max_bytes):
 
 
 def salvar_webp(img, destino, max_bytes):
-    """Salva WebP cabendo em max_bytes.
+    """Salva WebP cabendo em max_bytes preservando a largura.
 
-    Prefere qualidade >= 55: se a foto detalhada exigir qualidade menor
-    que isso na largura cheia, reduz a largura em degraus (foto um pouco
-    menor e nítida vence foto grande e borrada)."""
-    atual, reserva = img, None
+    Discover >= 1200 px (12/12/2026): se a imagem já está em 1200 px,
+    aceita qualidade até q35 antes de pensar em reduzir a largura —
+    capa grande um pouco mais comprimida vence capa pequena nítida.
+    Só reduz a largura (degraus de 15%, piso 800 px) se nem q35 couber
+    no teto de peso, e avisa no terminal."""
+    atual = img
     while True:
         melhor = _melhor_qualidade(atual, max_bytes)
-        if melhor and melhor[0] >= 55:
+        if melhor and melhor[0] >= 35:
             destino.write_bytes(melhor[1])
             return melhor[0], atual.size, len(melhor[1])
-        if melhor and reserva is None:
-            reserva = (melhor[0], atual.size, melhor[1])
         if atual.width <= 800:
-            if reserva:
-                destino.write_bytes(reserva[2])
-                return reserva[0], reserva[1], len(reserva[2])
+            if melhor:
+                destino.write_bytes(melhor[1])
+                return melhor[0], atual.size, len(melhor[1])
             raise SystemExit("ERRO: não coube no limite nem em 800 px de largura.")
         novo_w = int(atual.width * 0.85)
+        print(f"AVISO: nem q35 coube em {atual.width}px; reduzindo p/ {novo_w}px "
+              "(abaixo dos 1200px do Discover)")
         novo_h = max(1, round(atual.height * novo_w / atual.width))
         atual = atual.resize((novo_w, novo_h), Image.LANCZOS)
 
@@ -81,6 +89,9 @@ def main():
     antes = entrada.stat().st_size
     img = ImageOps.exif_transpose(Image.open(entrada)).convert("RGB")
     dims_antes = img.size
+    if img.width < 1200:
+        print(f"AVISO: foto original com {img.width}px de largura (< 1200px do "
+              "Discover); mantida sem ampliar. Prefira foto >= 1200px.")
     if img.width > args.largura:
         h = max(1, round(img.height * args.largura / img.width))
         img = img.resize((args.largura, h), Image.LANCZOS)
