@@ -797,3 +797,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado). Ao vivo: noticias.json 152 registros com Defesa Civil 221 no topo; 5/5 páginas HTTP 200 com meta única e MD5 igual ao local; 5/5 MP3 HTTP 200 audio/mpeg com tamanho e hash MD5 iguais ao local; 5/5 imagens HTTP 200 image/jpeg; home HTTP 200.
 - Instagram @portal.livresom: carrossel + story gerados uma vez (20261212-1806; Defesa Civil 221, Jayme Zanatta, Alalunga destroços, reforços Criciúma, Jet Waves Torres) com metadados limpos e marcações verificadas na legenda (@defesacivilsc, @unescoficial, @criciumaoficial). post-feed retornou HTTP 403 "Account Action Required", mas a verificação no perfil confirmou a publicação (403 falso): https://www.instagram.com/p/Dg26SpSEz--/ — slugs mantidos no instagram/log.json. Story publicado (media 18083316071419774).
 - Status: edição das 15h publicada e verificada no portal e no Instagram.
+
+## 2026-12-12 15:20 -03 — Muse (Miss Minutes) — Vídeo do portal na seção Vídeos
+- Objetivo: ordem do Maikon ("e nos vídeos do site") — divulgar o @portal.livresom também na seção Vídeos/TV AMESC do site.
+- Sincronização: main 8ecbebc; videos.html e LOG-MESTRE locais idênticos aos publicados antes da edição.
+- Investigação: videos.html é página editorial estática com cards de vídeo (link externo, título, fonte/data) — conteúdo editorial editável, fora do manifesto de identidade; nenhuma função, menu, cabeçalho ou script alterado.
+- Alteração: novo card no topo da grade de vídeos, no padrão existente, apontando para o reel próprio do portal "Obras no pátio do Giassi, em Sombrio: o que será essa obra? Siga o @portal.livresom e fique por dentro" (Portal LivreSom · Instagram · 12/12, https://www.instagram.com/reel/Dg266XXTIcS/). TV AMESC preservada sem alteração.
+- Arquivos: videos.html, LOG-MESTRE-PORTAL.md. index.html não tocado; nenhum build(); identidade preservada.
