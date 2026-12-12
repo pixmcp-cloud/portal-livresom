@@ -1,6 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/alalunga-v-cinco-pescadores-alta-buscas-15.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Cinco pescadores resgatados do Alalunga V recebem alta; buscas pelos outros 15 continuam</news:title>
+      <news:keywords>Região, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/rogerio-feller-coopera-cidadao-honorario-criciuma.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Presidente da Coopera, Rogério Bráz Feller, recebe título de Cidadão Honorário de Criciúma</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/comercio-criciuma-horario-natal-sabado-domingo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Comércio de Criciúma abre neste sábado (12) até as 17h e no domingo (13) das 16h às 22h</news:title>
+      <news:keywords>Criciúma, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-novos-gestores-educacao-cultura-comunicacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Prefeitura de Criciúma empossa novos gestores da Educação, da Fundação Cultural e da Comunicação</news:title>
+      <news:keywords>Criciúma, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/natal-solidario-criciuma-500-criancas-cras.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Natal Solidário de Criciúma presenteia cerca de 500 crianças e adolescentes dos CRAS</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/refis-criciuma-adesao-ate-23-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Refis de Criciúma aceita adesão até 23 de dezembro, com redução de até 99% de juros e multas</news:title>
+      <news:keywords>Criciúma, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/nota-fiscal-aluguel-2027-criciuma-orientacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Criciúma orienta que nota fiscal de aluguel em 2027 não será obrigatória para todos os proprietários</news:title>
+      <news:keywords>Criciúma, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sensores-glicose-diabetes-adolescentes-criciuma.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Sensores de glicose para diabetes tipo 1 podem chegar a adolescentes até 18 anos em Criciúma</news:title>
+      <news:keywords>Criciúma, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/vereador-criciuma-viagem-internacional-desconto-salario.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Viagem internacional de vereador gera discussão com servidores da Câmara de Criciúma por desconto de salário</news:title>
+      <news:keywords>Criciúma, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-folha-salarial-1-8-milhao-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Criciúma projeta folha salarial de R$ 1,8 milhão para 2027, com corte de 48,9% nas despesas do futebol</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/proerd-forma-529-alunos-quatro-cidades-regiao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
+      <news:title>Proerd forma 529 alunos em quatro cidades da região em três dias</news:title>
+      <news:keywords>Passo de Torres, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/camara-criciuma-sessao-solene-titulos-honorificos.html</loc>
     <news:news>
       <news:publication>
