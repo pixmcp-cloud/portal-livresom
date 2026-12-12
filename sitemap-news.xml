@@ -1,6 +1,90 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/mpsc-segunda-promotoria-santa-rosa-do-sul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-03:00</news:publication_date>
+      <news:title>MPSC instala 2ª Promotoria de Justiça em Santa Rosa do Sul, em nova sede com as duas promotorias da comarca</news:title>
+      <news:keywords>Santa Rosa do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/unesc-volei-primeiro-jogo-casa-superliga-b-sesi-bauru.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-03:00</news:publication_date>
+      <news:title>Unesc Vôlei faz primeiro jogo em casa na Superliga B Feminina neste sábado (12), contra o Sesi Bauru</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/natal-criciuma-desfiles-rio-maina-sao-luiz-pinheirinho.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-03:00</news:publication_date>
+      <news:title>Desfiles de Natal de Criciúma seguem nos bairros Rio Maina (14), São Luiz (16) e Pinheirinho (17), sempre às 20h</news:title>
+      <news:keywords>Criciúma, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/simers-mediacao-trt-pagamentos-medicos-hospital-torres.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-03:00</news:publication_date>
+      <news:title>Simers articula mesa de mediação no TRT para regularizar pagamentos atrasados de médicos do hospital de Torres</news:title>
+      <news:keywords>Torres, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/stjd-multa-criciuma-10-mil-suspende-tres-profissionais.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-03:00</news:publication_date>
+      <news:title>STJD multa Criciúma em R$ 10 mil e suspende três profissionais; Tigre garante vaga na terceira fase da Copa do Brasil 2027</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/unesc-selo-ods-educacao-2026-17-projetos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-03:00</news:publication_date>
+      <news:title>Unesc conquista certificação nacional do Selo ODS Educação 2026 com 17 projetos</news:title>
+      <news:keywords>Criciúma, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/dsc-rede-radios-sete-emissoras-criciuma-ararangua.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-03:00</news:publication_date>
+      <news:title>DSC Rede de Rádios integra sete emissoras, incluindo Criciúma 101.5 FM e Araranguá 104.3 FM</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/clima-sabado-12-domingo-13-litoral-sul-temporais.html</loc>
     <news:news>
       <news:publication>
