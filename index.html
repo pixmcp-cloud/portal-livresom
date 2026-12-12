@@ -826,27 +826,54 @@
 </style>
 <script>
 (function(){
-  function marcarFixados(records){
-    records.filter(function(r){return r.fixado;}).forEach(function(r){
-      var link=document.querySelector('#news-grid a[href*="'+r.slug+'"]');
-      if(!link)return;
-      var card=link.closest('.news-card')||link.closest('article');
-      if(!card||card.querySelector('.selo-fixado'))return;
-      var alvo=card.querySelector('.news-thumb')||card;
-      if(getComputedStyle(alvo).position==='static')alvo.style.position='relative';
-      var s=document.createElement('span');s.className='selo-fixado';s.textContent='\u{1F4CD} Fixado';
-      alvo.appendChild(s);
-    });
+  /* Matéria fixada (fixado=true) fica SEMPRE em primeiro na home, mesmo sendo de
+     data anterior: o filtro "Edição do dia" do app.js esconde cards de outra data,
+     então aqui o card da fixada é desocultado e movido para o topo do #news-grid
+     após cada renderização (ordem do Maikon 2026-12-12: Alpha fixada até ele mandar tirar). */
+  var fixados=null, aplicando=false;
+  function garantirFixados(){
+    if(!fixados||aplicando)return;
+    var grid=document.getElementById('news-grid');
+    if(!grid)return;
+    aplicando=true;
+    try{
+      fixados.forEach(function(r){
+        var link=grid.querySelector('a[href*="'+r.slug+'"]');
+        if(!link)return;
+        var card=link.closest('.news-card')||link.closest('article');
+        if(!card)return;
+        if(card.classList.contains('hidden'))card.classList.remove('hidden');
+        if(grid.firstElementChild!==card)grid.insertBefore(card,grid.firstElementChild);
+        if(!card.querySelector('.selo-fixado')){
+          var alvo=card.querySelector('.news-thumb')||card;
+          if(getComputedStyle(alvo).position==='static')alvo.style.position='relative';
+          var s=document.createElement('span');s.className='selo-fixado';s.textContent='\u{1F4CD} Fixado';
+          alvo.appendChild(s);
+        }
+      });
+      if(fixados.length&&grid.classList.contains('hidden'))grid.classList.remove('hidden');
+    }finally{aplicando=false;}
   }
+  function carregar(){
+    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+      var records=Array.isArray(d)?d:(d.noticias||[]);
+      fixados=records.filter(function(r){return r.fixado;});
+      garantirFixados();
+    }).catch(function(){});
+  }
+  carregar();
   var tentativas=0;
   var timer=setInterval(function(){
     tentativas++;
-    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
-      var records=Array.isArray(d)?d:(d.noticias||[]);
-      marcarFixados(records);
-    }).catch(function(){});
-    if(tentativas>20)clearInterval(timer);
+    if(!fixados)carregar();else garantirFixados();
+    if(tentativas>40)clearInterval(timer);
   },1500);
+  var grid=document.getElementById('news-grid');
+  if(grid&&window.MutationObserver){
+    new MutationObserver(function(){garantirFixados();})
+      .observe(grid,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+  }
+  setInterval(garantirFixados,5000);
 })();
 </script>
 </body>
