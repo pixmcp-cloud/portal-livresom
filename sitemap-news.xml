@@ -1,6 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-03:00</news:publication_date>
+      <news:title>Morre Edmilson Paulo da Silva, mestre do Alalunga V resgatado após 36 horas à deriva; 15 seguem desaparecidos</news:title>
+      <news:keywords>Região, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-03:00</news:publication_date>
+      <news:title>Estação Verão dos Bombeiros entra na alta temporada em 17 de dezembro, com guarda-vidas nas praias do sul</news:title>
+      <news:keywords>Araranguá, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/unesc-volei-sesi-bauru-18h30-sabado-entrada-gratuita.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-03:00</news:publication_date>
+      <news:title>Unesc Vôlei recebe o Sesi Bauru às 18h30 deste sábado, com entrada gratuita e arrecadação de brinquedos</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/fgts-saque-calamidade-sete-cidades-regiao-prazos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-03:00</news:publication_date>
+      <news:title>Saque calamidade do FGTS segue aberto para sete cidades da região, com prazos até 28 de dezembro e 11 de janeiro</news:title>
+      <news:keywords>Região, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/livro-infancia-nao-espera-ana-paula-mattos-unesc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-03:00</news:publication_date>
+      <news:title>Egressa da Unesc, Ana Paula Mattos lança livro sobre desenvolvimento infantil de 0 a 5 anos</news:title>
+      <news:keywords>Criciúma, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/obras-patio-giassi-sombrio-o-que-sera.html</loc>
     <news:news>
       <news:publication>
