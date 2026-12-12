@@ -819,5 +819,35 @@
   },1500);
 })();
 </script>
+<style>
+/* Selo de matéria fixada (ordem do Maikon 2026-12-12: Alpha fixada no topo até ele mandar tirar): pequeno, só no card do feed/home, canto inferior direito da foto, nunca dentro da página da notícia */
+.selo-fixado{position:absolute;bottom:6px;right:6px;z-index:5;background:#c8102e;color:#fff;font-weight:800;font-size:11px !important;line-height:1;padding:3px 8px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.35);letter-spacing:.4px;pointer-events:none;width:auto;height:auto;}
+.selo-fixado img{width:11px !important;height:11px !important;display:inline-block;vertical-align:-1px;}
+</style>
+<script>
+(function(){
+  function marcarFixados(records){
+    records.filter(function(r){return r.fixado;}).forEach(function(r){
+      var link=document.querySelector('#news-grid a[href*="'+r.slug+'"]');
+      if(!link)return;
+      var card=link.closest('.news-card')||link.closest('article');
+      if(!card||card.querySelector('.selo-fixado'))return;
+      var alvo=card.querySelector('.news-thumb')||card;
+      if(getComputedStyle(alvo).position==='static')alvo.style.position='relative';
+      var s=document.createElement('span');s.className='selo-fixado';s.textContent='\u{1F4CD} Fixado';
+      alvo.appendChild(s);
+    });
+  }
+  var tentativas=0;
+  var timer=setInterval(function(){
+    tentativas++;
+    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+      var records=Array.isArray(d)?d:(d.noticias||[]);
+      marcarFixados(records);
+    }).catch(function(){});
+    if(tentativas>20)clearInterval(timer);
+  },1500);
+})();
+</script>
 </body>
 </html>

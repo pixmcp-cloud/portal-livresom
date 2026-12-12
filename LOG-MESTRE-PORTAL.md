@@ -804,3 +804,11 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Investigação: videos.html é página editorial estática com cards de vídeo (link externo, título, fonte/data) — conteúdo editorial editável, fora do manifesto de identidade; nenhuma função, menu, cabeçalho ou script alterado.
 - Alteração: novo card no topo da grade de vídeos, no padrão existente, apontando para o reel próprio do portal "Obras no pátio do Giassi, em Sombrio: o que será essa obra? Siga o @portal.livresom e fique por dentro" (Portal LivreSom · Instagram · 12/12, https://www.instagram.com/reel/Dg266XXTIcS/). TV AMESC preservada sem alteração.
 - Arquivos: videos.html, LOG-MESTRE-PORTAL.md. index.html não tocado; nenhum build(); identidade preservada.
+
+## 2026-12-12 15:16 -03 — Muse (Miss Minutes) — Alpha fixada no topo SEM PRAZO (ordem do Maikon)
+- Objetivo: ordem expressa do Maikon — manter a matéria da Telemensagem Alpha (telemensagem-alpha-homenagem-ao-vivo-criancas-amesc) fixada no topo do portal até ele mandar tirar, sem expiração automática (substitui a regra temporária de 11/12, que expirou na meia-noite de 12/12).
+- Sincronização: noticias.json, index.html e LOG-MESTRE locais idênticos aos publicados antes da edição (152 registros; Alpha no índice 46, sem destaque).
+- Alterações: registro da Alpha movido para o índice 0 do array (home ordena por posição), destaque=true (único destaque), fixado=true, ordem 48 (maior do dia); selo 📍 Fixado reaplicado no padrão de 11/12 — pequeno (11px), só no card do feed/home, canto inferior direito da foto, nunca dentro da página da notícia (CSS/JS inline escopado no index.html, lê o campo "fixado" do noticias.json; selo URGENTE preservado). Nenhum build(); identidade preservada.
+- Regra permanente gravada no cron portal-livresom-monitoramento-horario: Alpha fixada no topo em TODAS as edições até ordem expressa do Maikon; matérias novas entram depois dela no array; sincronizar noticias.json imediatamente antes de publicar; conferir home ao vivo.
+- Arquivos: noticias.json, index.html, LOG-MESTRE-PORTAL.md.
+- Testes: tools/verify_portal.py acusa apenas "Protected asset changed: style.css" (divergência pré-existente da logo autorizada; manifesto não alterado).
