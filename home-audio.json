@@ -546,5 +546,29 @@
   "dsc-rede-radios-sete-emissoras-criciuma-ararangua": {
     "seconds": 62.84,
     "src": "/audios/dsc-rede-radios-sete-emissoras-criciuma-ararangua.mp3"
+  },
+  "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
+    "seconds": 126.84,
+    "src": "/audios/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul.mp3"
+  },
+  "alalunga-v-sobrevivente-hemodialise-uti-buscas-15": {
+    "seconds": 95.2,
+    "src": "/audios/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.mp3"
+  },
+  "incendio-predio-construcao-progresso-criciuma-bombeiros": {
+    "seconds": 58.2,
+    "src": "/audios/incendio-predio-construcao-progresso-criciuma-bombeiros.mp3"
+  },
+  "centro-uniao-artes-marciais-40-alunos-exame-faixa-gaivota": {
+    "seconds": 82.36,
+    "src": "/audios/centro-uniao-artes-marciais-40-alunos-exame-faixa-gaivota.mp3"
+  },
+  "dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro": {
+    "seconds": 75.2,
+    "src": "/audios/dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro.mp3"
+  },
+  "gaivo-acor-32-acor-itapema-sombrio-extremo-sul": {
+    "seconds": 75.48,
+    "src": "/audios/gaivo-acor-32-acor-itapema-sombrio-extremo-sul.mp3"
   }
 }

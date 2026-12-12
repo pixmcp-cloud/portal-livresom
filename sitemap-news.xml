@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-03:00</news:publication_date>
+      <news:title>INMET emite aviso laranja de tempestade para segunda-feira (14); domingo tem risco moderado a alto de temporais no Sul de SC</news:title>
+      <news:keywords>Sul de SC, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-03:00</news:publication_date>
+      <news:title>Sobrevivente do Alalunga V que infartou passa por hemodiálise na UTI; outros quatro seguem internados e 15 estão desaparecidos</news:title>
+      <news:keywords>Região, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/incendio-predio-construcao-progresso-criciuma-bombeiros.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-03:00</news:publication_date>
+      <news:title>Incêndio em prédio em construção no bairro Progresso mobiliza bombeiros na manhã de sábado em Criciúma</news:title>
+      <news:keywords>Criciúma, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/centro-uniao-artes-marciais-40-alunos-exame-faixa-gaivota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-03:00</news:publication_date>
+      <news:title>Centro União de Artes Marciais gradua mais de 40 alunos em exame de faixa de taekwondo em Balneário Gaivota</news:title>
+      <news:keywords>Balneário Gaivota, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-03:00</news:publication_date>
+      <news:title>Combate à dengue em Balneário Gaivota chega à última etapa do cronograma: Vila Matias, Vila Regina e Lagoa de Fora de 14 a 18 de dezembro</news:title>
+      <news:keywords>Balneário Gaivota, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/gaivo-acor-32-acor-itapema-sombrio-extremo-sul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-03:00</news:publication_date>
+      <news:title>Gaivo Açor representa Balneário Gaivota no 32º Açor, em Itapema, ao lado do Grupo Açor Sul Catarinense, de Sombrio</news:title>
+      <news:keywords>Balneário Gaivota, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/mpsc-segunda-promotoria-santa-rosa-do-sul.html</loc>
     <news:news>
       <news:publication>
