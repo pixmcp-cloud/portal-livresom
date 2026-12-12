@@ -1,6 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00-03:00</news:publication_date>
+      <news:title>Defesa Civil emite Atenção Meteorológica para temporais entre domingo (13) e terça-feira (15) em Santa Catarina</news:title>
+      <news:keywords>Sul de SC, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/morre-jayme-zanatta-fundador-farben-tintas-92-anos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00-03:00</news:publication_date>
+      <news:title>Morre aos 92 anos Jayme Zanatta, fundador da Farben Tintas; Unesc Vôlei fará minuto de silêncio neste sábado</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/alalunga-v-destrocos-avistados-buscas-15-sabado.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00-03:00</news:publication_date>
+      <news:title>Aeronaves avistam prováveis destroços do Alalunga V; buscas pelos 15 desaparecidos seguem neste sábado</news:title>
+      <news:keywords>Região, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-quatro-reforcos-encaminhados-2027-orcamento-2-4-milhoes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00-03:00</news:publication_date>
+      <news:title>Criciúma tem quatro reforços encaminhados para 2027 e orçamento mensal de R$ 2,4 milhões no futebol</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00-03:00</news:publication_date>
+      <news:title>Torres recebe a quinta etapa do Campeonato Sul-Americano de Jet Waves nos dias 19 e 20 de dezembro, na Praia dos Molhes</news:title>
+      <news:keywords>Torres, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul.html</loc>
     <news:news>
       <news:publication>
