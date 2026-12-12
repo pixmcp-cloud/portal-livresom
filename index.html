@@ -22,8 +22,44 @@
 
 
 
+<meta name="robots" content="max-image-preview:large">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebSite", "name": "Portal LivreSom", "url": "https://portal.livresom.com/", "inLanguage": "pt-BR", "publisher": {"@type": "Organization", "name": "Portal LivreSom", "url": "https://portal.livresom.com/", "logo": {"@type": "ImageObject", "url": "https://portal.livresom.com/images/logo-portal.png"}}}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NewsMediaOrganization",
+      "@id": "https://portal.livresom.com/#organization",
+      "name": "Portal LivreSom",
+      "url": "https://portal.livresom.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://portal.livresom.com/images/logo-portal.png"
+      },
+      "sameAs": [
+        "https://www.instagram.com/portal.livresom/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://portal.livresom.com/#website",
+      "name": "Portal LivreSom",
+      "url": "https://portal.livresom.com/",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://portal.livresom.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://portal.livresom.com/?busca={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
 </script>
 <link rel="stylesheet" href="style.css?v=20261210-logo-largura">
 <link rel="preconnect" href="https://fonts.googleapis.com">

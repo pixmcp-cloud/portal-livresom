@@ -930,3 +930,12 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Arquivo novo: googleb2b321521c483c49.html na raiz, conteúdo exato de verificação do Google. NÃO remover após a verificação (o Google reconfere periodicamente).
 - Verificação: tools/verify_portal.py acusa apenas as 2 divergências pré-existentes documentadas (style.css da logo autorizada; cidades.html do lote estrutural autorizado); manifesto não alterado.
 - Pendência: concluir a verificação no Search Console, enviar os dois sitemaps e conferir indexação.
+
+## 2026-12-12 18:50 -03 — Muse (subagente SEO técnico) — robots, dados estruturados, max-image-preview e IndexNow
+- Objetivo: frente técnica de SEO/Discover sem tocar identidade visual, manifesto, home (núcleo) nem a matéria Alpha fixada em 1º no noticias.json (158 registros, intacta).
+- Sincronização: main em 4d09bf7b5175 conferida antes da edição; robots.txt, index.html, gerar-portal.py, noticias.json, LOG-MESTRE, verify_portal.py e portal-baseline.json locais idênticos aos da main; sem force push.
+- robots.txt: já liberava `*` e declarava sitemap.xml + sitemap-news.xml; acrescentados blocos explícitos `Allow: /` para Googlebot, Googlebot-News e Bingbot.
+- Dados estruturados (home): JSON-LD único virou `@graph` com NewsMediaOrganization (@id /#organization, logo images/logo-portal.png, sameAs só https://www.instagram.com/portal.livresom/ — nenhuma URL de página Facebook do grupo confirmada no site, por isso nenhuma inventada) + WebSite com SearchAction (`/?busca={search_term_string}`, parâmetro real da busca interna em portal-busca.js). Sintaxe JSON validada.
+- max-image-preview: `<meta name="robots" content="max-image-preview:large">` na home e no gerador de matérias (render_artigo, inserção escopada no head). Matérias antigas NÃO regeneradas (risco/custo): só ganham a meta e o publisher NewsMediaOrganization+sameAs do NewsArticle quando forem regeneradas; matérias novas já saem com os dois.
+- IndexNow: chave pública 1528e142cb6345889b5e4a2acf0d9076, arquivo 1528e142cb6345889b5e4a2acf0d9076.txt na raiz (não apagar); script tools/indexnow-ping.py e passo da rotina em docs/INDEXNOW.md — a cada edição, após deploy confirmado, pingar só as URLs novas.
+- Conferências (só reporte): canonical da home presente, og:image presente (portal-compartilhar.jpg, HTTP 200), favicon presente (favicon.png, HTTP 200), NewsArticle presente e válido nas matérias.

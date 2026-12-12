@@ -385,10 +385,13 @@ def json_ld(a):
         "dateModified": data_iso(a),
         "author": {"@type": "Person", "name": "Maikon Cristian",
                    "url": SITE_URL},
-        "publisher": {"@type": "Organization", "name": "Portal LivreSom",
+        "publisher": {"@type": "NewsMediaOrganization",
+                      "@id": f"{SITE_URL}/#organization",
+                      "name": "Portal LivreSom",
                       "url": SITE_URL,
                       "logo": {"@type": "ImageObject",
-                               "url": f"{SITE_URL}/images/logo-portal.png"}},
+                               "url": f"{SITE_URL}/images/logo-portal.png"},
+                      "sameAs": ["https://www.instagram.com/portal.livresom/"]},
         "articleSection": a.get("categoria", ""),
         "inLanguage": "pt-BR",
     }
@@ -457,6 +460,7 @@ def render_artigo(a, artigos):
     if "portal-extras" not in tpl:
         tpl = tpl.replace(
             "</head>",
+            '<meta name="robots" content="max-image-preview:large">\n'
             '<meta name="theme-color" content="#0a0a0a">\n'
             '<link rel="manifest" href="/manifest.json">\n'
             '<link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">\n'
