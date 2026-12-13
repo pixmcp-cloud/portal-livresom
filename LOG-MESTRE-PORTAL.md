@@ -1241,3 +1241,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ## 13/12/2026 13:58 BRT — Muse — Menu: ícones de Vídeos e Esporte invertidos (correção do Maikon)
 - Maikon esclareceu: queria os ÍCONES trocados de lugar, não os itens. Invertidos os ícones em portal-nav.js (índices 4↔9): item Vídeos (5ª posição) agora com ícone de bola de futebol; item Esporte (10ª posição, antes de TV AMESC) agora com ícone de vídeo/play. Rótulos, posições e destinos inalterados.
 - Versão do script subida para portal-nav.js?v=5 em 80 páginas + gerador municipal (tools/gerar-seo-municipal.cjs) para furar o cache de 7 dias; baseline de identidade atualizada só nos hashes de portal-nav.js, cidades.html e tempo.html. editorial_municipal.py e verify_portal.py PASS (207 registros). Restante do layout/GPT/Alpha preservado. Sem gastos.
+
+- 13/12/2026 14:01:05 BRT — TV AMESC automático: 0 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
