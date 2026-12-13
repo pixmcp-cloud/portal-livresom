@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-cacs-fundeb-mandato-2027-2030-decreto-098.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota nomeia membros do CACS-Fundeb para o mandato de 2027 a 2030</news:title>
+      <news:keywords>Balneário Gaivota, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/unesc-volei-vence-sesi-bauru-3x0-primeira-vitoria-superliga-b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-03:00</news:publication_date>
+      <news:title>Unesc Vôlei vence o Sesi Bauru por 3 a 0 e conquista a primeira vitória na Superliga B</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/alalunga-v-policia-federal-apuracao-protesto-familias-buscas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-03:00</news:publication_date>
+      <news:title>Polícia Federal vai apurar naufrágio do Alalunga V; famílias protestam em Itajaí e buscas seguem em área de 6 mil km²</news:title>
+      <news:keywords>Sul de SC, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/prefeitos-sul-sc-voo-direto-forquilhinha-sao-paulo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-03:00</news:publication_date>
+      <news:title>Prefeitos do Sul de SC se mobilizam por voo direto entre Forquilhinha e São Paulo</news:title>
+      <news:keywords>Criciúma, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-sub9-terceiro-lugar-copa-litoral-melhor-ataque-defesa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-03:00</news:publication_date>
+      <news:title>Turvo fica em 3º lugar no Sub-9 da Copa Litoral, com melhor ataque e melhor defesa</news:title>
+      <news:keywords>Turvo, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/site-criciuma-ataque-cibernetico-resgate-clube-recuperacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-03:00</news:publication_date>
+      <news:title>Site oficial do Criciúma sofre ataque cibernético e clube trabalha na recuperação</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta.html</loc>
     <news:news>
       <news:publication>
@@ -1606,18 +1678,6 @@
       <news:publication_date>2026-12-11T03:25:00-03:00</news:publication_date>
       <news:title>Prefeitura de Maracajá realiza leilão on-line de máquinas e veículo nesta sexta-feira</news:title>
       <news:keywords>Maracajá, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/br-101-interdicao-parcial-criciuma-11-a-13-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:01:00-03:00</news:publication_date>
-      <news:title>BR-101 terá interdição parcial em Criciúma entre sexta e domingo</news:title>
-      <news:keywords>Criciúma, Trânsito</news:keywords>
     </news:news>
   </url>
 </urlset>
