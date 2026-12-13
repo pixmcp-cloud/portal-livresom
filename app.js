@@ -82,7 +82,17 @@ function resetHome(e){
  render();window.scrollTo({top:0,behavior:'auto'});
 }
 nav.forEach(b=>b.addEventListener('click',e=>{if(b.dataset.filter==='todas'){resetHome(e);return}cat=b.dataset.filter;city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})}));
-document.querySelector('.masthead .logo')?.addEventListener('click',resetHome);
+document.querySelector('.masthead .logo[href="#inicio"]')?.addEventListener('click',resetHome);
+// Links HTTPS universais: fallback normal em qualquer dispositivo.
+// Android Chrome: encaminhamento explícito ao Instagram instalado, com fallback HTTPS.
+for(const a of document.querySelectorAll('[data-pl-instagram]'))a.addEventListener('click',e=>{
+ if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const ua=navigator.userAgent;
+ if(/Android/i.test(ua)&&/Chrome\//i.test(ua)&&!/(; wv\)|Instagram|FBAN|FBAV|EdgA|OPR|SamsungBrowser)/i.test(ua)){
+  e.preventDefault();
+  location.href='intent://www.instagram.com/portal.livresom/#Intent;scheme=https;package=com.instagram.android;S.browser_fallback_url='+encodeURIComponent(a.href)+';end';
+ }
+});
 select?.addEventListener('change',()=>{city=select.value;cat='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
 $('home-previous')?.addEventListener('click',()=>setDay(shift(day,-1)));
 const archiveToggle=$('pl-date-toggle'),archiveControls=$('pl-archive-controls');

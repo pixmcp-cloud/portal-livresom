@@ -1,0 +1,22 @@
+name: QA Instagram capa e rádio - edição atual
+on:
+  push:
+    branches: [qa/instagram-capa-radio-20261213]
+    paths: ['.github/workflows/qa-instagram-links.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify_portal.py
+      - run: node --check app.js
+      - run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          python3 -m playwright install chromium
+      - run: python3 tools/test_layout_navfix.py
+      - run: python3 tools/test_layout_integration.py

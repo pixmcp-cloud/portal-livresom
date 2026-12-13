@@ -29,7 +29,9 @@ try:
             p.clock.set_fixed_time(datetime.fromisoformat(day+'T12:00:00-03:00'))
             p.goto(url+'/?categoria=politica',wait_until='domcontentloaded')
             p.wait_for_function("document.documentElement.dataset.edReady==='1'")
-            def count(n): return p.locator('#ed-count').text_content().startswith(str(n)+' notícias')
+            def count(n):
+                msg=p.locator('#ed-count').text_content()
+                return msg.startswith(str(n)+' notícias') if n else msg.startswith('Nenhuma notícia nesta edição')
             check(str(w)+' explicit politics filter',count(len(pol)))
             p.locator('[data-filter=todas]').click()
             check(str(w)+' home resets category and shows all '+str(len(edition)),count(len(edition)) and 'categoria=' not in p.url)
@@ -39,8 +41,11 @@ try:
             p.locator('#ed-next').click()
             check(str(w)+' next returns to current edition',count(len(edition)) and p.locator('#ed-next').is_disabled())
             p.locator('[data-filter=politica]').click()
-            p.locator('.masthead .logo').click()
-            check(str(w)+' logo resets politics',count(len(edition)) and 'categoria=' not in p.url)
+            for target in ('.masthead .logo','.pl-radio-instagram'):
+                a=p.locator(target)
+                check(str(w)+' Instagram link '+target,a.get_attribute('href')=='https://www.instagram.com/portal.livresom/' and a.is_visible())
+            p.locator('[data-filter=todas]').click()
+            check(str(w)+' Início still resets politics',count(len(edition)) and 'categoria=' not in p.url)
             p.locator('[data-filter=politica]').click()
             p.locator('#city-select').select_option('todas')
             # Force change even if the selection is already Todas.
@@ -50,6 +55,14 @@ try:
             p.locator('.card-fixado').first.wait_for(state='visible')
             p.wait_for_function("document.querySelector('.pl-ad-feed')?.previousElementSibling?.classList.contains('card-fixado')")
             check(str(w)+' pin and one ad preserved',p.locator('#news-grid > .pl-ad-feed').count()==1)
+            # Test actual click navigation without accessing Instagram externally.
+            p.route('https://www.instagram.com/portal.livresom/',lambda r:r.fulfill(status=200,content_type='text/html',body='<title>Instagram test fixture</title>'))
+            for target in ('.masthead .logo','.pl-radio-instagram'):
+                p.locator(target).click()
+                p.wait_for_url('https://www.instagram.com/portal.livresom/')
+                check(str(w)+' click reaches official profile '+target,p.title()=='Instagram test fixture')
+                p.goto(url+'/',wait_until='domcontentloaded')
+                p.wait_for_function("document.documentElement.dataset.edReady==='1'")
             ctx.close()
         browser.close()
 finally:

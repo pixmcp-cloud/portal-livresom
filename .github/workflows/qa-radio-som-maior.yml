@@ -1,0 +1,33 @@
+name: QA radio Som Maior - sinal e controles
+on:
+  push:
+    branches: [qa/radio-som-maior-20261213]
+    paths: ['.github/workflows/qa-radio-som-maior.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify_portal.py
+      - run: node --check home-audio.js
+      - name: Confirm official audio signal
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          url='https://cast2.youngtech.radio.br:8320/radio'
+          with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Icy-MetaData':'0'}),timeout=15) as r:
+              mime=r.headers.get('Content-Type','')
+              data=r.read(4096)
+              print('SIGNAL',r.status,mime,len(data),r.geturl(),flush=True)
+              assert r.status==200 and mime.startswith('audio/') and len(data)>1024
+          PY
+      - run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          python3 -m playwright install chromium
+      - run: python3 tools/test_layout_navfix.py
+      - run: python3 tools/test_layout_integration.py

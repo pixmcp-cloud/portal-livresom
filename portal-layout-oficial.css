@@ -114,7 +114,7 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .masthead-place::before{content:"·";margin-right:5px}
 #inicio .pl-web-radio.pl-radio-banner{position:relative;display:block;width:calc(100% - 24px);max-width:700px;min-height:0;height:auto;padding:0;margin:0 auto 7px;background:transparent;border:0;border-radius:8px;overflow:hidden;aspect-ratio:400/85}
 #inicio .pl-web-radio.pl-radio-banner img{display:block;width:100%;height:auto;margin:0;aspect-ratio:400/85}
-#inicio .pl-web-radio.pl-radio-banner button:disabled{position:absolute;left:67%;top:56%;width:20%;height:23%;min-height:0;padding:0;border:0;border-radius:3px;background:#790f0a;color:#fff;font-size:clamp(10px,2.6vw,16px);font-weight:700;line-height:1;white-space:nowrap;opacity:1;cursor:default}
+#inicio .pl-web-radio.pl-radio-banner .pl-radio-status{position:absolute;left:67%;top:56%;width:20%;height:23%;min-height:0;padding:0;border:0;border-radius:3px;background:#790f0a;color:#fff;font-size:clamp(10px,2.6vw,16px);font-weight:700;line-height:1;white-space:nowrap;opacity:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
 
 /* Selos compactos de editoria: texto explícito, alto contraste e cor por tema. */
 #inicio .pl-category-meta{letter-spacing:0;text-transform:none;line-height:1.5;color:#d4d4d4}
@@ -129,3 +129,25 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .pl-category-badge[data-theme="cultura"],#inicio .pl-category-badge[data-theme="eventos"]{--theme-bg:#542c48;--theme-line:#b471a0;--theme-ink:#f9cce9}
 #inicio .pl-category-badge[data-theme="clima"],#inicio .pl-category-badge[data-theme="defesa-civil"]{--theme-bg:#153f49;--theme-line:#4898a6;--theme-ink:#b9f5ff}
 #inicio .pl-category-badge[data-theme="curiosidades"],#inicio .pl-category-badge[data-theme="comunidade"]{--theme-bg:#3c404d;--theme-line:#858ca0;--theme-ink:#e1e6f6}
+
+#inicio .pl-radio-instagram{position:relative;display:block;width:100%;height:100%;cursor:pointer;text-decoration:none}
+#inicio .pl-radio-instagram:focus-visible,#inicio .masthead .logo[data-pl-instagram]:focus-visible{outline:2px solid #ff9da2;outline-offset:-3px}
+
+/* Som Maior: botão independente sobre o banner; arte e link Instagram preservados. */
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play{position:absolute;z-index:2;right:8%;top:11%;width:clamp(44px,13vw,60px);height:clamp(44px,13vw,60px);padding:0;border:2px solid #ffc6c8;border-radius:50%;background:radial-gradient(circle at 36% 20%,#fff1ed 0%,#ff7776 13%,#e72e36 38%,#a00612 67%,#57030a 100%);color:#fff;box-shadow:0 4px 0 #4c080a,0 5px 10px #000b,inset 0 1px 4px #fff9;display:grid;place-items:center;cursor:pointer;font-size:clamp(19px,6vw,28px);line-height:1;text-shadow:0 2px 3px #520008}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play:active{transform:translateY(2px);box-shadow:0 1px 0 #4c080a}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play:focus-visible{outline:2px solid white;outline-offset:2px}
+#inicio .pl-web-radio.pl-radio-banner .pl-radio-status{left:auto;right:1%;top:auto;bottom:1%;width:39%;height:auto;padding:2px 3px;background:#191419;color:#fff;font-size:clamp(8px,2.2vw,12px);line-height:1.15;white-space:nowrap}
+#inicio #pl-radio-feedback,#inicio #pl-radio-fallback{margin:0 auto 6px;text-align:center;font-size:12px;max-width:calc(100% - 24px);color:#eee}
+#inicio #pl-radio-fallback:not([hidden]){display:block;text-decoration:underline}
+#inicio #pl-radio-feedback[hidden],#inicio #pl-radio-fallback[hidden]{display:none!important}
+
+/* 13/12: arte do botão fornecida pelo titular; suprimir o play impresso na arte antiga. */
+#inicio .pl-radio-banner .pl-radio-instagram::after{content:"";position:absolute;left:67.2%;right:12.7%;top:2%;bottom:2%;background:linear-gradient(120deg,#49090a 0%,#620909 60%,#922009 100%);mask-image:linear-gradient(to right,transparent,#000 10%,#000 91%,transparent);pointer-events:none;z-index:1}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play{left:77.6%;right:auto;top:42%;transform:translate(-50%,-50%);height:77%;width:auto;min-width:0;max-width:none;aspect-ratio:1;padding:0;opacity:1;border:0;border-radius:50%;background:transparent url('/images/som-maior-play.webp?v=39662ef') center/cover no-repeat;box-shadow:0 2px 5px #0009;display:grid;place-items:center}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play:active{transform:translate(-50%,-48%);box-shadow:0 1px 2px #0009}
+#inicio .pl-radio-banner #pl-radio-play span{display:none}
+#inicio .pl-radio-banner #pl-radio-play[data-state="playing"] span,#inicio .pl-radio-banner #pl-radio-play[data-state="loading"] span{display:grid;place-items:center;width:43%;height:43%;border-radius:35%;background:linear-gradient(#315273,#10253f);font-size:clamp(13px,4.1vw,29px);color:#fff;text-shadow:0 1px 2px #000;box-shadow:0 0 3px #9bc7e8}
+#inicio .pl-web-radio.pl-radio-banner .pl-radio-status{z-index:2;left:66.8%;right:10.8%;width:auto;bottom:3%;padding:1px 2px;background:#27090a;color:#ffe66c;font-size:clamp(7px,1.85vw,12px);font-weight:700}
+#inicio .pl-radio-banner .pl-radio-coming{position:absolute;z-index:2;left:30.8%;bottom:5%;width:31%;padding:2px 0;background:#e4ad41;color:white;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);text-align:center;font-size:clamp(10px,3vw,21px);font-weight:900;font-style:italic;line-height:1.05;white-space:nowrap;isolation:isolate}
+#inicio .pl-radio-banner .pl-radio-coming::before{content:"";position:absolute;inset:1px 2px;background:linear-gradient(#c80009,#8e0000);clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);z-index:-1}
