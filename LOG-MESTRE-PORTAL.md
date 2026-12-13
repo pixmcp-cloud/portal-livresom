@@ -1250,3 +1250,6 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: sem carrossel novo nesta hora — limite diário (429) atingido às 13h46 no carrossel do clube de tiro, que segue na fila pronta (carrossel-20261213-1650) para quando liberar, sem regerar; atualização de clima não gera post novo. Sem texto de canal do WhatsApp (sem notícia nova). Publicação e verificação ao vivo registradas na entrada seguinte.
 
 - 13/12/2026 14:02:04 BRT — TV AMESC automático: 0 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 13/12/2026 14:04 BRT — GPT — Troca pontual dos ícones de Vídeos e Esporte
+- Por solicitação do titular: Vídeos recebe ícone play; Esporte recebe bola. Rótulos, posição das abas, destinos e handlers intactos. Versionamento v6 aplicado em 81 arquivos HTML/gerador; somente hashes de assets efetivamente alterados atualizados. Nenhuma alteração de matéria, mídia, CSS ou catálogo. Sem gastos.
