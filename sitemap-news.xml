@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
+      <news:title>INMET eleva para laranja o alerta de tempestade deste domingo em Sombrio, Balneário Gaivota e toda a região</news:title>
+      <news:keywords>Sombrio, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/prova-concurso-pm-sc-soldado-domingo-criciuma-portoes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
+      <news:title>Candidatos a soldado da PM-SC fazem prova neste domingo; Criciúma é cidade de aplicação, com portões às 12h30</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/natal-descentralizado-torres-bairro-sao-bras-domingo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
+      <news:title>Natal descentralizado de Torres chega hoje ao bairro São Brás e segue pelos bairros até 23 de dezembro</news:title>
+      <news:keywords>Torres, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-dezembro-vermelho-laranja-testes-rapidos-ubs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
+      <news:title>Criciúma mantém em dezembro testes rápidos de HIV, sífilis e hepatites nas UBSs e alerta para o câncer de pele</news:title>
+      <news:keywords>Criciúma, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/abertura-verao-torres-parque-guarita-19-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
+      <news:title>Abertura do Verão de Torres será no sábado (19), às 10h, no Parque da Guarita, com programação musical</news:title>
+      <news:keywords>Torres, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/jacinto-machado-formaturas-9o-ano-maos-que-criam.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
+      <news:title>Jacinto Machado tem formatura do 9º ano de três escolas municipais na segunda (14) e do Projeto Mãos que Criam na quinta (17)</news:title>
+      <news:keywords>Jacinto Machado, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-13.html</loc>
     <news:news>
       <news:publication>
@@ -1762,30 +1834,6 @@
       <news:publication_date>2026-12-11T10:05:00-03:00</news:publication_date>
       <news:title>Câmara de Araranguá aprova contas de 2025 e prorroga Refis Social até 2027</news:title>
       <news:keywords>Araranguá, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-lanca-fototeca-arquivo-fotografico-faustino-zappellini.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-03:00</news:publication_date>
-      <news:title>Criciúma lança Fototeca com mais de 30 mil fotos históricas digitalizadas</news:title>
-      <news:keywords>Criciúma, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-negocia-goleiro-gabriel-vasconcelos-ex-milan-napoli.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-03:00</news:publication_date>
-      <news:title>Criciúma negocia com o goleiro Gabriel Vasconcelos, ex-Milan e Napoli</news:title>
-      <news:keywords>Criciúma, Esporte</news:keywords>
     </news:news>
   </url>
 </urlset>
