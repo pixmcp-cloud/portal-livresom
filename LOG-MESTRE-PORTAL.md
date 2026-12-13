@@ -1278,3 +1278,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Relato do titular confirmado: portal-layout-oficial.css mantinha seletor href="/videos.html#videos" com display:flex!important;order:-1, anulando a intenção do HTML/JS. Trocado exclusivamente para data-filter="esporte", cache CSS nav8. Teste Chromium 320/390/430px aprovou coordenadas das abas, visibilidade com menu fechado/aberto, ícones e destinos. Guard oficial aprovado. Sem alterações em matérias, áudio, catálogo ou outras regras. Sem gastos.
 
 - QA 49138813899 SUCCESS, posições verificadas por coordenadas e cliques em 320/390/430px. Promoção pontual para main, verificação pública pendente. Sem gastos.
+
+- 13/12/2026 14:13 BRT — GPT — Confirmação visual pública Hostinger: run 49139014341 SUCCESS; Chromium 390px, CSS nav8, Esporte na primeira linha com menu fechado, Vídeos oculto até expandir e abaixo de Esporte quando aberto. Corrigida causa real no CSS; diagnóstico anterior de cache não explicava a posição. Sem gastos.
