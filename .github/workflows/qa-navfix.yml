@@ -1,0 +1,20 @@
+name: QA correção filtro e navegação
+on:
+  push:
+    branches: [qa/layout-filtros-navegacao-20261212]
+    paths: ['.github/workflows/qa-navfix.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify_portal.py
+      - run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          python3 -m playwright install chromium
+      - run: python3 tools/test_layout_navfix.py
