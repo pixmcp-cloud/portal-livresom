@@ -1,0 +1,17 @@
+name: A04 desempenho baseline
+on:
+  push:
+    branches: [qa/crescimento-a04-20261213]
+    paths: ['.github/workflows/qa-a04-baseline.yml']
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - run: python3 tools/test_a04_performance.py
