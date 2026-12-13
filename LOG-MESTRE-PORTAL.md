@@ -1255,6 +1255,14 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Sincronização: main 94daa8c54cd5 conferida via API antes de editar (noticias.json, LOG, feed.xml, home-audio.json, agenda.html e index.html idênticos local/GitHub). Identidade/manifesto intactos, sem build/add legado, sem force push.
 - Instagram: sem carrossel novo nesta hora — limite diário (429) atingido às 13h46 no carrossel do clube de tiro, que segue na fila pronta (carrossel-20261213-1650) para quando liberar, sem regerar; atualização de clima não gera post novo. Sem texto de canal do WhatsApp (sem notícia nova). Publicação e verificação ao vivo registradas na entrada seguinte.
 
+
+- 13/12/2026 14:02:04 BRT — TV AMESC automático: 0 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 13/12/2026 14:04 BRT — GPT — Troca pontual dos ícones de Vídeos e Esporte
+- Por solicitação do titular: Vídeos recebe ícone play; Esporte recebe bola. Rótulos, posição das abas, destinos e handlers intactos. Versionamento v6 aplicado em 81 arquivos HTML/gerador; somente hashes de assets efetivamente alterados atualizados. Nenhuma alteração de matéria, mídia, CSS ou catálogo. Sem gastos.
+
+- 13/12/2026 14:05 BRT — Guard QA 49138054219 SUCCESS (207 registros, 209 páginas, 18 opções; sintaxe JS OK). Promoção pontual autorizada, excluídos workflow QA e cache Python gerado. Validação HTTP pública ainda pendente; sem gastos.
+
 ## 2026-12-13 14:00 (Brasília) — Edição das 14h: publicação e verificação ao vivo (Muse)
 - Publicação: commit 783c1dd91cff (10 arquivos, Git Data API, sem force push, sobre 7e8c7728f1e8 — TV AMESC automático das 14:01 incorporado; entradas do menu/ícones 13:58 e da TV AMESC 14:01 restauradas neste registro após sobrescrita inicial do Log). Verificação ao vivo após propagação do deploy: noticias.json 207 registros com a atualização hr14:00 nas duas matérias e Alpha fixada em 1º; 2/2 páginas HTTP 200 com bloco de atualização e exatamente uma meta portal:audio apontando para os MP3 -v2; 2/2 MP3 HTTP 200 audio/mpeg com tamanho e hash MD5 iguais ao local; feed.xml ao vivo (64.422 bytes) com primeira entrada = clube de tiro (13h46, matéria mais recente, sem matéria nova nesta hora).
 - IndexNow: sem ping nesta edição (nenhuma URL nova; regra é pingar só matérias novas). Instagram segue com carrossel do clube de tiro na fila por limite diário (429 das 13h46), sem gerar novo. Pendência: item 158 da coleta (INMET amarelo terça 15/12) para edição mais perto da data.
