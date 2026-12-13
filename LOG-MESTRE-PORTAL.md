@@ -1391,3 +1391,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - RSS: feed.xml regenerado com tools/gerar-feed.py --limite 50, primeira entrada = matéria das 17h, incluído no commit. Conferência ao vivo registrada na entrada seguinte.
 - Validação: tools/editorial_municipal.py executado (derivados sitemap.xml e cidades/criciuma.html), tools/verify_portal.py PASS (210 registros, 212 páginas, 18 opções, assets protegidos) e auditoria-portal.py sem aumento de contadores (filtro quebrado 12 e capas repetidas 2, pré-existentes).
 - Instagram: sem carrossel novo nesta hora — limite diário (429) segue com fila pronta (clube de tiro 13h46, matérias das 15h e 16h); matéria das 17h entra na fila para a próxima janela que liberar, sem gerar novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h).
+
+## 2026-12-13 17:00 (Brasília) — Edição das 17h: publicação e verificação ao vivo (Muse)
+- Publicação: commit 5b11cc66ce06 (29 arquivos, Git Data API, sem force push, sobre 1bda4ab45267). Verificação ao vivo após propagação do deploy: noticias.json 210 registros, Alpha fixada em 1º e matéria das 17h em 2º; página HTTP 200 com exatamente uma meta portal:audio; MP3 HTTP 200 audio/mpeg (707.373 bytes) com MD5 igual ao local; imagem WebP HTTP 200 (117.266 bytes) com MD5 igual ao local; feed.xml ao vivo (64.264 bytes, MD5 igual ao local) com primeira entrada = matéria das 17h.
+- IndexNow: ping das URLs das 17h, 16h e 15h falhou de novo (RemoteDisconnected, sem resposta do api.indexnow.org) — registrado, edição mantida; repingar na próxima edição.
+- Instagram segue com fila por limite diário (429): clube de tiro (13h46) e matérias das 15h, 16h e 17h aguardando a próxima janela, sem gerar carrossel novo. Item 158 da coleta segue pendente.
