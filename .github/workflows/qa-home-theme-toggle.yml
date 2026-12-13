@@ -1,0 +1,132 @@
+name: Tema claro e escuro com seletor
+on:
+  push:
+    branches: [qa/home-theme-toggle-20261213]
+    paths: ['.github/workflows/qa-home-theme-toggle.yml']
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add theme toggle, keep approved palettes
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('portal-layout-oficial.css')
+          s=p.read_text(encoding='utf-8')
+          marker='/* Tema claro autorizado pelo titular; somente cores, preservando a marca e a geometria. */'
+          assert s.count(marker)==1
+          base,light=s.split(marker)
+          assert base.count('body#inicio{background:#fff;color:#222;color-scheme:light}')==1
+          base=base.replace('body#inicio{background:#fff;color:#222;color-scheme:light}','body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}')
+          # Preserve both exact approved palettes. Only the light palette is conditional.
+          s=base+marker+'\nhtml:not([data-portal-theme="dark"]) body#inicio{background:#fff;color:#222;color-scheme:light}\n'+light.replace('#inicio','html:not([data-portal-theme="dark"]) #inicio')
+          s+='''
+          /* Seletor de tema da home: entre Próximo e Play, sem mudar os demais controles. */
+          #inicio .pl-compact-controls>.pl-ed-navigation{grid-template-columns:minmax(0,21%) minmax(0,21%) 44px minmax(0,1fr)}
+          #inicio .pl-compact-controls .pl-ed-navigation #pl-theme-toggle{display:grid;place-items:center;width:44px;min-width:44px;min-height:44px;padding:0;border:1px solid #eb6666;border-radius:8px;background:#111215;color:#fff;cursor:pointer}
+          #inicio #pl-theme-toggle svg{display:block;width:22px;height:22px}
+          #inicio #pl-theme-toggle .pl-theme-sun{display:none}
+          html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-moon{display:none}
+          html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-sun{display:block}
+          html:not([data-portal-theme="dark"]) #inicio .pl-compact-controls .pl-ed-navigation #pl-theme-toggle{background:#fff;color:#222}
+          #inicio .pl-compact-controls .pl-ed-navigation #pl-play-all{white-space:normal;line-height:1.15;overflow-wrap:normal}
+          '''
+          p.write_text(s,encoding='utf-8')
+          p=Path('index.html');s=p.read_text(encoding='utf-8')
+          assert s.count('portal-layout-oficial.css?v=20261213-light1')==1
+          assert s.count('<head>')==1
+          boot="""<script>
+          (function(){
+            var root=document.documentElement,key='portal-livresom-theme';
+            function saved(){try{return localStorage.getItem(key)==='dark'?'dark':'light'}catch(e){return 'light'}}
+            function apply(mode){
+              root.dataset.portalTheme=mode;
+              var meta=document.querySelector('meta[name="theme-color"]');
+              if(meta)meta.content=mode==='dark'?'#08090b':'#ffffff';
+              var button=document.getElementById('pl-theme-toggle');
+              if(button){var label=mode==='dark'?'Ativar tema claro':'Ativar tema escuro';button.setAttribute('aria-label',label);button.title=label;}
+            }
+            root.dataset.portalTheme=saved();
+            document.addEventListener('DOMContentLoaded',function(){
+              apply(root.dataset.portalTheme);
+              var button=document.getElementById('pl-theme-toggle');
+              if(button)button.addEventListener('click',function(){
+                var mode=root.dataset.portalTheme==='dark'?'light':'dark';
+                apply(mode);
+                try{localStorage.setItem(key,mode)}catch(e){}
+              });
+              window.addEventListener('storage',function(e){if(e.key===key)apply(saved());});
+            });
+          })();
+          </script>"""
+          button='<button type="button" id="pl-theme-toggle" aria-label="Ativar tema escuro" title="Ativar tema escuro"><svg class="pl-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg><svg class="pl-theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>'
+          anchor='<button type="button" id="pl-play-all" disabled aria-pressed="false">'
+          assert s.count(anchor)==1 and 'id="pl-theme-toggle"' not in s
+          s=s.replace('<head>','<head>\n'+boot,1).replace(anchor,button+anchor,1).replace('portal-layout-oficial.css?v=20261213-light1','portal-layout-oficial.css?v=20261213-theme2')
+          p.write_text(s,encoding='utf-8')
+          p=Path('tools/portal-baseline.json');m=json.loads(p.read_text());m['assets']['portal-layout-oficial.css']=hashlib.sha256(Path('portal-layout-oficial.css').read_text(encoding='utf-8').encode()).hexdigest();p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          p=Path('ORDEM-MESTRE-MUSE.md')
+          with p.open('a',encoding='utf-8') as f:f.write('\n- Ordem mais recente do titular: substitui tema claro fixo por seletor claro/escuro na home, padrão claro, escolha local persistida, botão lua/sol entre Próximo e Play todas as notícias. Preservar id pl-theme-toggle, script de tema no head, CSS theme2, grid de quatro controles, marca, Alpha e funções. Não forçar tema na edição editorial. Serviços especializados não alterados.\n')
+          PY
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_portal.py
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - name: Verify toggles, persistence and responsive controls
+        run: |
+          python3 - <<'PY'
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from threading import Thread
+          import shutil
+          from playwright.sync_api import sync_playwright
+          srv=ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler)
+          Thread(target=srv.serve_forever,daemon=True).start()
+          url='http://127.0.0.1:'+str(srv.server_port)
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for w in (320,390,1440):
+                  c=b.new_context(viewport={'width':w,'height':900},color_scheme='dark',timezone_id='America/Sao_Paulo',service_workers='block')
+                  c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') else r.abort())
+                  p=c.new_page()
+                  p.goto(url+'/?categoria=esporte',wait_until='domcontentloaded')
+                  p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                  btn=p.locator('#pl-theme-toggle')
+                  def check(mode):
+                      assert p.locator('html').get_attribute('data-portal-theme')==mode
+                      assert p.locator('body').evaluate('(e)=>getComputedStyle(e).colorScheme')==mode
+                      assert p.locator('body').evaluate('(e)=>getComputedStyle(e).backgroundColor')==('rgb(255, 255, 255)' if mode=='light' else 'rgb(8, 9, 11)')
+                      assert btn.locator('.pl-theme-moon').is_visible()==(mode=='light')
+                      assert btn.locator('.pl-theme-sun').is_visible()==(mode=='dark')
+                      assert p.locator('meta[name=theme-color]').get_attribute('content')==('#ffffff' if mode=='light' else '#08090b')
+                      boxes=[p.locator(x).bounding_box() for x in ['#ed-prev','#ed-next','#pl-theme-toggle','#pl-play-all']]
+                      assert all(boxes) and [x['x'] for x in boxes]==sorted(x['x'] for x in boxes)
+                      assert all(abs(x['y']-boxes[0]['y'])<2 for x in boxes) and boxes[-1]['x']+boxes[-1]['width']<=w+1
+                      assert p.locator('#pl-play-all').is_enabled()
+                      if w<769:
+                          es=p.locator('.main-nav [data-filter=esporte]');tempo=p.locator('.main-nav [href="/tempo.html"]');more=p.locator('.pl-nav-more')
+                          assert es.bounding_box()['x']<tempo.bounding_box()['x']
+                          assert es.evaluate('(e)=>getComputedStyle(e).borderBottomColor')=='rgba(0, 0, 0, 0)'
+                          assert more.evaluate('(e)=>getComputedStyle(e).borderBottomColor')=='rgb(230, 36, 48)'
+                  check('light');btn.click();check('dark')
+                  p.reload(wait_until='domcontentloaded');p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000);check('dark')
+                  btn.click();check('light')
+                  p.reload(wait_until='domcontentloaded');p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000);check('light')
+                  print('PASS THEME',w,flush=True)
+                  c.close()
+              b.close()
+          srv.shutdown()
+          PY
+      - name: Save approved changes
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from datetime import datetime,timezone,timedelta
+          stamp=datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y %H:%M BRT')
+          with Path('LOG-MESTRE-PORTAL.md').open('a',encoding='utf-8') as f:f.write('\n## '+stamp+' — GPT — Seletor de tema autorizado pelo titular\n- Home com tema claro padrão e alternância lua/sol entre Próximo e Play; escolha persistida localmente, sem conta, rede ou gasto; botão acessível, player reduzido sem alterar lógica. Paletas aprovadas, navegação Esporte/Tempo, destaque Mais, Alpha e mídias preservados. CSS theme2, hash autorizado atualizado. Guard e alternância/persistência/responsividade em Chromium 320/390/1440 aprovados. Sem alteração de serviços especializados. Sem gastos.\n')
+          PY
+          git add portal-layout-oficial.css index.html tools/portal-baseline.json ORDEM-MESTRE-MUSE.md LOG-MESTRE-PORTAL.md
+          git -c user.name='Portal QA' -c user.email='qa@users.noreply.github.com' commit -m 'feat: alternar tema claro e escuro na home [skip ci]'
+          git push origin HEAD:refs/heads/qa/home-theme-toggle-20261213
