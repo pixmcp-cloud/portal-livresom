@@ -696,8 +696,8 @@
     "src": "/audios/unesc-volei-vence-sesi-bauru-3x0-primeira-vitoria-superliga-b.mp3"
   },
   "alalunga-v-policia-federal-apuracao-protesto-familias-buscas": {
-    "seconds": 101.76,
-    "src": "/audios/alalunga-v-policia-federal-apuracao-protesto-familias-buscas.mp3"
+    "seconds": 136.84,
+    "src": "/audios/alalunga-v-policia-federal-apuracao-protesto-familias-buscas-v2.mp3"
   },
   "prefeitos-sul-sc-voo-direto-forquilhinha-sao-paulo": {
     "seconds": 93.48,
@@ -822,5 +822,9 @@
   "mulher-67-anos-afogamento-piscina-imigrantes-criciuma": {
     "seconds": 88.34,
     "src": "/audios/mulher-67-anos-afogamento-piscina-imigrantes-criciuma.mp3"
+  },
+  "capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal": {
+    "seconds": 100.52,
+    "src": "/audios/capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal.mp3"
   }
 }
