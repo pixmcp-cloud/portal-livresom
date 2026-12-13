@@ -1,0 +1,52 @@
+name: QA troca pontual de ícones
+on:
+  push:
+    branches: [qa/nav-icons-20261213-1403]
+    paths: ['.github/workflows/qa-nav-icons-1403.yml']
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swap icon drawings only and update script references
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, re, hashlib
+          from datetime import datetime, timezone, timedelta
+          p=Path('portal-nav.js'); s=p.read_text(encoding='utf-8')
+          m=re.search(r"const icons=\[(.*?)\];",s,re.S)
+          icons=re.findall(r"'([^']*)'",m[1])
+          assert len(icons)==11 and icons[4].startswith('M12 3a9') and icons[9].startswith('M3 5h18')
+          icons[4],icons[9]=icons[9],icons[4]
+          p.write_text(s[:m.start(1)]+','.join("'"+x+"'" for x in icons)+s[m.end(1):],encoding='utf-8')
+          manifest_path=Path('tools/portal-baseline.json')
+          manifest=json.loads(manifest_path.read_text())
+          changed=['portal-nav.js']
+          for p in sorted(Path('.').rglob('*.html'))+[Path('tools/gerar-seo-municipal.cjs')]:
+              raw=p.read_bytes()
+              new=re.sub(rb'(/portal-nav\.js)(?:\?v=[a-zA-Z0-9_.-]+)?(?=["\'])',rb'\g<1>?v=6',raw)
+              if raw!=new:
+                  p.write_bytes(new);changed.append(p.as_posix())
+          for name in changed:
+              if name in manifest['assets']:
+                  manifest['assets'][name]=hashlib.sha256(Path(name).read_text(encoding='utf-8').encode()).hexdigest()
+          manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          # Update only obsolete version references in editorial documentation.
+          for name in ['ORDEM-MESTRE-MUSE.md','ORDEM-MESTRE-EDITORIAL.md','README.md']:
+              p=Path(name); raw=p.read_bytes()
+              new=re.sub(rb'/portal-nav\.js\?v=[345](?![0-9])',b'/portal-nav.js?v=6',raw)
+              if raw!=new:p.write_bytes(new)
+          stamp=datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y %H:%M BRT')
+          with Path('LOG-MESTRE-PORTAL.md').open('a',encoding='utf-8') as f:
+              f.write('\n## '+stamp+' — GPT — Troca pontual dos ícones de Vídeos e Esporte\n- Por solicitação do titular: Vídeos recebe ícone play; Esporte recebe bola. Rótulos, posição das abas, destinos e handlers intactos. Versionamento v6 aplicado em '+str(len(changed)-1)+' arquivos HTML/gerador; somente hashes de assets efetivamente alterados atualizados. Nenhuma alteração de matéria, mídia, CSS ou catálogo. Sem gastos.\n')
+          print('PATCH_FILES',len(changed))
+          PY
+          node --check portal-nav.js
+          python3 tools/verify_portal.py
+          git add -A
+          git -c user.name='Portal QA' -c user.email='qa@users.noreply.github.com' commit -m 'fix: troca somente os desenhos dos icones Videos e Esporte [skip ci]'
+          git push origin HEAD:refs/heads/qa/nav-icons-20261213-1403
