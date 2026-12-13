@@ -1,0 +1,19 @@
+name: QA crescimento - casos históricos restantes
+on:
+  push:
+    branches: [qa/crescimento-a03-a05-20261213]
+    paths: ['.github/workflows/qa-crescimento-historico.yml']
+permissions:
+  contents: read
+jobs:
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          if ! command -v google-chrome && ! command -v chromium; then python3 -m playwright install chromium; fi
+      - run: python3 tools/test_crescimento_historico.py
