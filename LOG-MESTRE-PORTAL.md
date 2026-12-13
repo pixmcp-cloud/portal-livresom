@@ -1181,3 +1181,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Validação: tools/editorial_municipal.py executado (17 derivados municipais + sitemap), tools/verify_portal.py PASS (201 registros, 203 páginas, 18 opções, 54 assets) e auditoria-portal.py sem aumento de contadores (filtro quebrado 12 e capas repetidas 2, pré-existentes).
 - Publicação e verificação ao vivo: registradas na entrada seguinte.
 - Pendências reais: itens antigos 24, 29, 58 e 110 seguem sem confirmação em fonte original; script prefixar-sinal-portal.py ainda gera sinal de 2s (correção 3s+2s aplicada no fluxo da edição); Reels da madrugada e das 06h aguardando liberação do limite diário do Instagram.
+
+- 13/12/2026 09:09:13 BRT — TV AMESC automático: 0 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
