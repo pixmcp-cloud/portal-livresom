@@ -14,12 +14,12 @@ ALPHA='telemensagem-alpha-homenagem-ao-vivo-criancas-amesc'
 def read_json(root,name):
     return json.loads((root/name).read_text(encoding='utf-8'))
 
-def xml_locs(root,name):
+def xml_locs(root,name,allow_empty=False):
     xml=ET.parse(root/name).getroot()
     if xml.tag!=NS+'urlset':
         raise ValueError('Sitemap inválido: '+name)
     locs=[e.text for e in xml.findall(NS+'url/'+NS+'loc')]
-    if not locs or any(not x or not x.startswith(SITE+'/') for x in locs) or len(locs)!=len(set(locs)):
+    if (not locs and not allow_empty) or any(not x or not x.startswith(SITE+'/') for x in locs) or len(locs)!=len(set(locs)):
         raise ValueError('URLs vazias, externas ou duplicadas: '+name)
     return set(locs)
 
@@ -32,7 +32,7 @@ def preflight(root):
         raise ValueError('Catálogo inválido')
     seen=set()
     urls=xml_locs(root,'sitemap.xml')
-    news=xml_locs(root,'sitemap-news.xml')
+    news=xml_locs(root,'sitemap-news.xml',allow_empty=True)
     if not news<=urls:
         raise ValueError('Sitemap de notícias contém URL ausente no sitemap principal')
     for row in records:

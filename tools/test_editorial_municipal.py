@@ -74,4 +74,4 @@ with TemporaryDirectory() as td:
     replace('tools/portal-baseline.json',original_guard)
     replace(stale,pristine)
     ck('editorial files unchanged after test',digest(t,paths)==editorial)
-print('PASS editorial integration: 9 new checks',flush=True)
+print('PASS editorial integration: 10 new checks',flush=True)

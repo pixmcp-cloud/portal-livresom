@@ -1,0 +1,16 @@
+name: QA editorial - limites de sitemap
+on:
+  push:
+    branches: [qa/crescimento-a03-a05-20261213]
+    paths: ['.github/workflows/qa-crescimento-sitemap-limites.yml']
+permissions:
+  contents: read
+jobs:
+  limits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/test_editorial_sitemap_limits.py
