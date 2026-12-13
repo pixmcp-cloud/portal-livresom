@@ -115,3 +115,17 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .pl-web-radio.pl-radio-banner{position:relative;display:block;width:calc(100% - 24px);max-width:700px;min-height:0;height:auto;padding:0;margin:0 auto 7px;background:transparent;border:0;border-radius:8px;overflow:hidden;aspect-ratio:400/85}
 #inicio .pl-web-radio.pl-radio-banner img{display:block;width:100%;height:auto;margin:0;aspect-ratio:400/85}
 #inicio .pl-web-radio.pl-radio-banner button:disabled{position:absolute;left:67%;top:56%;width:20%;height:23%;min-height:0;padding:0;border:0;border-radius:3px;background:#790f0a;color:#fff;font-size:clamp(10px,2.6vw,16px);font-weight:700;line-height:1;white-space:nowrap;opacity:1;cursor:default}
+
+/* Selos compactos de editoria: texto explícito, alto contraste e cor por tema. */
+#inicio .pl-category-meta{letter-spacing:0;text-transform:none;line-height:1.5;color:#d4d4d4}
+#inicio .pl-category-badge{display:inline-block;vertical-align:baseline;max-width:100%;box-sizing:border-box;padding:2px 7px;border-radius:5px;border:1px solid var(--theme-line,#767b84);background:var(--theme-bg,#282e38);color:var(--theme-ink,#e5e7eb);font-size:10px;font-weight:800;letter-spacing:.3px;line-height:1.35;text-transform:uppercase;overflow-wrap:anywhere}
+#inicio .pl-category-badge[data-theme="saude"]{--theme-bg:#124536;--theme-line:#3e9f7d;--theme-ink:#9ff5d0}
+#inicio .pl-category-badge[data-theme="educacao"],#inicio .pl-category-badge[data-theme="escolas"]{--theme-bg:#17395e;--theme-line:#578bd0;--theme-ink:#c4dfff}
+#inicio .pl-category-badge[data-theme="politica"]{--theme-bg:#492d60;--theme-line:#9b75cc;--theme-ink:#e9d2ff}
+#inicio .pl-category-badge[data-theme="esporte"]{--theme-bg:#56340e;--theme-line:#c68d3c;--theme-ink:#ffdda0}
+#inicio .pl-category-badge[data-theme="policia"],#inicio .pl-category-badge[data-theme="seguranca"]{--theme-bg:#551b25;--theme-line:#bc5969;--theme-ink:#ffced5}
+#inicio .pl-category-badge[data-theme="economia"],#inicio .pl-category-badge[data-theme="agricultura"]{--theme-bg:#414718;--theme-line:#a2a64a;--theme-ink:#f2f5ad}
+#inicio .pl-category-badge[data-theme="cidade"],#inicio .pl-category-badge[data-theme="infraestrutura"],#inicio .pl-category-badge[data-theme="amesc"]{--theme-bg:#203e54;--theme-line:#558eb1;--theme-ink:#c0eaff}
+#inicio .pl-category-badge[data-theme="cultura"],#inicio .pl-category-badge[data-theme="eventos"]{--theme-bg:#542c48;--theme-line:#b471a0;--theme-ink:#f9cce9}
+#inicio .pl-category-badge[data-theme="clima"],#inicio .pl-category-badge[data-theme="defesa-civil"]{--theme-bg:#153f49;--theme-line:#4898a6;--theme-ink:#b9f5ff}
+#inicio .pl-category-badge[data-theme="curiosidades"],#inicio .pl-category-badge[data-theme="comunidade"]{--theme-bg:#3c404d;--theme-line:#858ca0;--theme-ink:#e1e6f6}
