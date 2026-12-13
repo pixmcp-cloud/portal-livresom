@@ -376,7 +376,7 @@ Execute as atividades na seguinte ordem:
 9. Criar as páginas individuais.
 10. Atualizar noticias.json e os blocos editoriais autorizados.
 11. Atualizar os metadados e sitemaps pertinentes.
-12. Executar a validação de integridade.
+12. Executar a finalização municipal e validação de integridade conforme regra A03.3/A05.3.
 13. Conferir o diff do Git.
 14. Publicar os arquivos necessários pelo fluxo oficial do GitHub.
 15. Confirmar a sincronização com a Hostinger.
@@ -516,3 +516,16 @@ Selos de editoria oficiais: usar a categoria real da matéria, com selo compacto
 - Autorização 13/12/2026: botão Play circular 3D sobre banner Web Rádio, independente do clique Instagram. Transmissão externa identificada Som Maior 100,7 FM, fonte oficial https://www.sommaiorfm.com.br/mobile/ e streaming https://cast2.youngtech.radio.br:8320/radio. Não chamar de rádio própria; preservar arte, Instagram e exclusividade com MP3 das notícias. Não restaurar selo Em breve sobre o controle. Sem autoplay.
 
 - Atualização visual autorizada em 13/12/2026: preservar a faixa Em Breve da Web Rádio LivreSom e o botão azul/laranja da Som Maior (images/som-maior-play.webp), sem sobreposição duplicada de símbolos. Manter link Instagram no restante do banner, áudio externo identificado e controles independentes.
+
+
+### Finalização municipal obrigatória (A03.3/A05.3)
+
+Depois de criar as páginas individuais, atualizar noticias.json, metadados, RSS/áudio conforme contratos existentes e os dois sitemaps editoriais, antes de conferir o diff:
+
+```bash
+python3 tools/editorial_municipal.py
+```
+
+Este comando atualiza somente os 17 arquivos de `cidades/` e as entradas municipais de `sitemap.xml`, executa o guard oficial e restaura esses derivados se a validação falhar. `python3 tools/editorial_municipal.py --check` é somente leitura; o guard `python3 tools/verify_portal.py` também bloqueia arquivos municipais desatualizados. Usar Python 3 e Node.js já disponíveis no ambiente; se faltarem, interromper e registrar, sem contratar serviços. Não executar `gerar-portal.py build` ou `add`: comandos legados bloqueados antes de qualquer escrita, pois o template não existe e o build integral ameaçaria o layout. Alias local: `python3 gerar-portal.py finalizar-edicao`.
+
+Para pauta envolvendo mais de um município, manter um único slug e URL, cidade principal e `cidades_keys` como lista de chaves oficiais distintas de cidades.json, com evidência editorial. Não deduzir município por ocorrência no texto. Notícias regionais sem relação municipal comprovada não recebem associação artificial. Nunca duplicar matérias, alterar a Alpha fixada nem regenerar páginas antigas em massa. Relacionadas podem ser atualizadas seletivamente com `node tools/atualizar-relacionadas.cjs SLUG` e `--check`, somente quando pertinente. O gerador municipal não toca RSS, imagens, áudio, home ou artigos. Se houver mudanças de main durante a edição, sincronizar e repetir apenas a finalização sobre a base atual; incluir derivados e Log Mestre no mesmo conjunto editorial autorizado. Esta integração é candidata QA até promoção explícita; não aciona a Muse externa nem publica por si só.

@@ -78,6 +78,12 @@ def check():
    expect(validate_audio(p,h),'Invalid editorial audio '+p.name)
   if p.name=='salvetti-gaivota.html':
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))
+ if not errors:
+  try:
+   from editorial_municipal import check_municipal
+   check_municipal(ROOT)
+  except Exception as exc:
+   errors.append('Municipal SEO gate: '+str(exc))
  if errors:
   print('\n'.join(errors));return 1
  print(f'PASS: {len(slugs)} news records, {len(pages)} HTML pages, 18 city options, protected assets and navigation.')

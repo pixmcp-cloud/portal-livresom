@@ -1,0 +1,17 @@
+name: QA integração editorial A03.3 A05.3
+on:
+  push:
+    branches: [qa/crescimento-a03-a05-20261213]
+    paths: ['.github/workflows/qa-crescimento-editorial.yml']
+permissions:
+  contents: read
+jobs:
+  editorial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: New editorial integration checks only
+        run: python3 tools/test_editorial_municipal.py

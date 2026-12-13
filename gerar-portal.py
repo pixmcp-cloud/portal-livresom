@@ -615,7 +615,14 @@ def atualizar_app_js(artigos):
 
 
 # ------------------------------------------------------------------- build
+def bloquear_geracao_legada():
+    raise SystemExit("BLOQUEADO: build/add integral aposentado; template legado ausente e layout protegido. "
+                     "Crie a página individual e atualize o catálogo/sitemaps pelo fluxo Muse; "
+                     "execute python tools/editorial_municipal.py. Sem alterações realizadas.")
+
+
 def build():
+    bloquear_geracao_legada()
     artigos, site = carregar()
     print(f"{len(artigos)} matérias em noticias.json")
     # 1. index.html (só blocos marcados)
@@ -863,6 +870,7 @@ def validar(artigos=None):
 
 # ---------------------------------------------------------------------- add
 def add(args):
+    bloquear_geracao_legada()
     artigos, _ = carregar()
     slug = slugify(args.titulo)
     if slug in PRESERVAR_PAGINAS:
@@ -967,9 +975,10 @@ def add(args):
 def main():
     ap = argparse.ArgumentParser(description="Gerador do Portal LivreSom")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("build", help="regenera index + matérias + sitemaps e valida")
-    sub.add_parser("validar", help="só valida o que está gerado")
-    pa = sub.add_parser("add", help="adiciona uma matéria e regenera tudo")
+    sub.add_parser("build", help="legado bloqueado: use finalizar-edicao")
+    sub.add_parser("validar", help="guard oficial e SEO municipal, somente leitura")
+    sub.add_parser("finalizar-edicao", help="atualização incremental local e guard oficial")
+    pa = sub.add_parser("add", help="legado bloqueado: siga o fluxo Muse")
     pa.add_argument("--titulo", required=True)
     pa.add_argument("--resumo", required=True)
     pa.add_argument("--fonte", required=True)
@@ -999,7 +1008,9 @@ def main():
         ok = validar(artigos)
         sys.exit(0 if ok else 1)
     if args.cmd == "validar":
-        sys.exit(0 if validar() else 1)
+        sys.exit(subprocess.call([sys.executable, str(BASE / "tools" / "editorial_municipal.py"), "--check"], cwd=BASE))
+    if args.cmd == "finalizar-edicao":
+        sys.exit(subprocess.call([sys.executable, str(BASE / "tools" / "editorial_municipal.py")], cwd=BASE))
     if args.cmd == "add":
         add(args)
 

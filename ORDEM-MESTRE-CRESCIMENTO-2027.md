@@ -49,3 +49,6 @@ A01 60%, A02 15%, A03–A09 0%; progresso ponderado estimado 9%, restante 91%. O
 
 ## A03.2/A05.2 — 2026-12-13 02:56 BRT
 Homologação direcionada QA aprovada: 137 verificações reais Chromium em dois runs SUCCESS (49073921734, 49074068181), guard, gerador incremental e pilotos. A03 95%, A05 90%, A06 75%, A01 60%, A02 15%, demais 0%; estimativa ponderada 38,3% / restante 61,7%. Pendências: integrar atualização incremental às rotinas editoriais, resolver/aposentar com segurança gerador legado sem template, reconciliação e validação pública após autorização. Não repetir casos homologados salvo alteração relevante. Sem publicação ou gastos.
+
+## A03.3/A05.3 — 2026-12-13 02:59 BRT
+Candidato de integração editorial: finalização municipal obrigatória pelo guard; comandos legados de mutação aposentados sem recriar template; regras Muse/Editorial e checklist de promoção. Homologação nova pendente, sem publicação.
