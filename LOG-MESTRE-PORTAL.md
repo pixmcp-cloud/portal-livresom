@@ -989,3 +989,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Verificador: expectativa do slot home-after-headline retirada de tools/verify_portal.py (ordem do proprietário); restam só as 2 divergências pré-existentes (style.css, cidades.html).
 - Commits: 849c5bb6 (index), 136bf6c1 (portal-extras.js), 9a32f43f (verify), d8613acf (Ordem Mestre).
 - Verificação ao vivo: home sem os 3 slots (grep=0), portal-extras novo servido com inserção após cards[0]; print desktop/mobile pendente de conferência visual do agente principal (subagente sem navegador).
+
+
+## 2026-12-12 — GPT — Layout oficial (QA, horário exato não aferido)
+- Base main conferida: 6678ca8911eb1b89b0d99d22e82a08fb4b3e5170. Branch qa/layout-oficial-20261212.
+- Autorização expressa do titular: referência visual definitiva e arquivo original da logo fornecidos nesta conversa. Regras permanentes registradas em ORDEM-MESTRE-MUSE.md, commit 796bbb2e7a239951723e86f9bc2a48e4f690cfd5.
+- Nenhuma alteração editorial, deploy ou merge. Código e logo ainda não gravados. Homologação pendente. Custo adicional autorizado: zero.
