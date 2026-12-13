@@ -58,7 +58,7 @@ def check():
  expect(len(re.findall(r'<article\b',h))>=manifest['min_home_articles'],'Home article count decreased')
  expect('id="horoscopo"' not in h and 'id="tempo" class="weather-section"' not in h,'Services leaked into home')
  expect('id="ed-date"' in h and 'id="ed-prev"' in h,'Daily edition controls missing')
- expect('/home-desk.css' in h and 'id="home-empty"' in h and 'data-ad-slot="home-after-headline"' in h,'Home desk missing')
+ expect('/home-desk.css' in h and 'id="home-empty"' in h,'Home desk missing')  # slot home-after-headline removido por ordem do Maikon 2026-12-12 22:51 (sem anúncio acima da fixada)
  mp=ROOT/'videos.html'
  expect(mp.is_file() and 'id="videos"' in text(mp) and 'id="tv-amesc"' in text(mp) and 'id="videos"' not in h and 'id="tv-amesc"' not in h,'Media services missing or leaked into home')
  hp=ROOT/'horoscopo.html'
