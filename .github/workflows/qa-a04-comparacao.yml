@@ -1,0 +1,29 @@
+name: A04 comparação pareada moderada
+on:
+  push:
+    branches: [qa/crescimento-a04-20261213]
+    paths: ['.github/workflows/qa-a04-comparacao.yml']
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f0889b2d10d0fa8b2762ef6f567cfb11631997fa
+          path: baseline
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - name: Identical baseline protocol
+        run: |
+          cp candidate/tools/test_a04_comparison.py baseline/tools/test_a04_comparison.py
+          python3 baseline/tools/test_a04_comparison.py
+      - name: Identical candidate protocol
+        if: always()
+        run: python3 candidate/tools/test_a04_comparison.py
