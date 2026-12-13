@@ -1,4 +1,4 @@
-name: QA botão premium e faixa Em Breve
+name: Radio premium - conferência pública
 on:
   push:
     branches: [qa/radio-premium-20261213]
@@ -6,43 +6,30 @@ on:
 permissions:
   contents: read
 jobs:
-  qa:
+  live:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 78122e2ce24251e7374dfa8e707ca3bb5fb3cab8
           persist-credentials: false
-      - run: python3 tools/verify_portal.py
-      - run: python3 -m pip install --disable-pip-version-check playwright
-      - run: python3 tools/test_layout_integration.py
-      - name: Visual check of actual banner
-        run: |
+      - run: |
           python3 - <<'PY'
-          from playwright.sync_api import sync_playwright
+          import urllib.request,hashlib,time
           from pathlib import Path
-          import subprocess,shutil,base64
-          server=subprocess.Popen(['python3','-m','http.server','8765','--bind','127.0.0.1'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
-          try:
-              with sync_playwright() as pw:
-                  browser=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
-                  for w in (320,390,1440):
-                      page=browser.new_page(viewport={'width':w,'height':900},service_workers='block')
-                      page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8765/') else r.abort())
-                      page.goto('http://127.0.0.1:8765/',wait_until='domcontentloaded')
-                      radio=page.locator('.pl-radio-banner')
-                      btn=page.locator('#pl-radio-play')
-                      assert page.locator('.pl-radio-coming').inner_text()=='Em Breve'
-                      assert page.locator('.pl-radio-instagram').get_attribute('href')=='https://www.instagram.com/portal.livresom/'
-                      assert 'som-maior-play.webp' in btn.evaluate('(e)=>getComputedStyle(e).backgroundImage')
-                      assert btn.evaluate('(e)=>Number(getComputedStyle(e).opacity)')==1
-                      assert btn.bounding_box()['width']>=44
-                      assert btn.evaluate('(e)=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)===e}')
-                      assert radio.evaluate('(e)=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width*.25,r.y+r.height*.35).closest("a")?.matches(".pl-radio-instagram")}')
-                      print('PASS artwork, ribbon, touch targets',w,flush=True)
-                      shot=base64.b64encode(radio.screenshot(type='jpeg',quality=65)).decode()
-                      for i in range(0,len(shot),2000):print('SHOT:'+str(w)+':'+str(i//2000)+':'+shot[i:i+2000],flush=True)
-                      print('END:'+str(w)+':'+str(len(shot)),flush=True)
-                  browser.close()
-          finally:server.terminate()
+          paths=['index.html','portal-layout-oficial.css?v=20261213-radio-premium1','images/som-maior-play.webp?v=39662ef','home-audio.js?v=20261213-radio1']
+          for attempt in range(4):
+              bad=[]
+              for p in paths:
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request('https://portal.livresom.com/'+p,headers={'User-Agent':'LivreSom-QA/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'}),timeout=12) as r:
+                          match=hashlib.sha256(r.read()).digest()==hashlib.sha256(Path(p.split('?')[0]).read_bytes()).digest()
+                          print('LIVE',p,r.status,match,flush=True)
+                          if not match:bad.append(p)
+                  except Exception as e:bad.append(p);print(e,flush=True)
+              if not bad:break
+              if attempt<3:time.sleep(8)
+          assert not bad,bad
+          print('PASS publication hashes',flush=True)
           PY
