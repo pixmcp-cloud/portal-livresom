@@ -45,32 +45,37 @@
     el.removeAttribute('hidden');
     el.appendChild(caixaAnuncio());
   }
-  /* Slots já existentes no HTML da home (nascem hidden) + slot do topo. */
-  preencherSlot(document.getElementById('ad-after-headline'));
-  preencherSlot(document.getElementById('ad-sidebar'));
-  preencherSlot(document.getElementById('pl-ad-topo'));
+  /* Ordem do Maikon (2026-12-12 22:51): NENHUM espaço publicitário acima
+     da matéria fixada e apenas UM na home, imediatamente abaixo dela
+     (inserido no feed logo após o 1º card). Slots de topo/pós-manchete/
+     sidebar removidos do HTML. */
   /* Slot dentro da matéria (matérias futuras, via gerar-portal.py). */
   var slotsMateria = document.querySelectorAll('[data-ad-slot="materia"]');
   for (var i = 0; i < slotsMateria.length; i++) preencherSlot(slotsMateria[i]);
 
-  /* Entre cards do feed: insere após o 6º card (a matéria fixada é o 1º
-     e nunca é deslocada). O feed é renderizado pelo app.js a partir do
-     noticias.json, então observamos a grade e reinserimos se ela for
-     redesenhada — sempre de forma idempotente. */
+  /* Único anúncio da home: imediatamente abaixo da matéria fixada
+     (1º card do feed). Observamos a grade e mantemos a posição mesmo
+     se ela for redesenhada — sempre de forma idempotente. */
   var grade = document.getElementById('news-grid');
   if (grade) {
     var inserindo = false;
     function inserirNoFeed() {
-      if (inserindo || grade.querySelector('.pl-ad-feed')) return;
+      var existente = grade.querySelector('.pl-ad-feed');
+      var cards0 = grade.querySelectorAll(':scope > .news-card');
+      if (existente) {
+        if (cards0.length && existente.previousElementSibling !== cards0[0]) cards0[0].after(existente);
+        return;
+      }
+      if (inserindo) return;
       var cards = grade.querySelectorAll(':scope > .news-card');
-      if (cards.length < 7) return; /* grade curta: sem anúncio no meio */
+      if (cards.length < 2) return; /* grade curta: sem anúncio */
       inserindo = true;
       var slot = document.createElement('div');
       slot.className = 'pl-ad pl-ad-feed';
       slot.dataset.adSlot = 'home-feed';
       slot.dataset.plAdPreenchido = '1';
       slot.appendChild(caixaAnuncio());
-      cards[5].after(slot); /* depois do 6º card */
+      cards[0].after(slot); /* imediatamente abaixo da fixada (1º card) */
       inserindo = false;
     }
     inserirNoFeed();
