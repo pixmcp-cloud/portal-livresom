@@ -1,4 +1,4 @@
-name: QA radio Som Maior - sinal e regressão
+name: QA radio Som Maior - sinal e controles
 on:
   push:
     branches: [qa/radio-som-maior-20261213]

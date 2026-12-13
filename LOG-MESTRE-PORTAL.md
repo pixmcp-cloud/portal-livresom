@@ -1088,3 +1088,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 ## 13/12/2026 — GPT — QA player Som Maior sobre banner
 - Base fdecb924, branch qa/radio-som-maior-20261213. Descoberta 49063022130: URL de streaming declarada pelo site oficial da emissora https://cast2.youngtech.radio.br:8320/radio. Player único reutilizado, play/parar, carregamento/falha e link oficial alternativo; botão 3D separado do link Instagram; fonte identificada, sem autoplay e sem proxy. Imagem e cinco blocos editoriais intactos; manifesto reconciliado em dois assets, total 53. Homologação pendente; não publicar antes de verificar sinal e regressão. Sem gastos.
+
+- QA: acrescentados testes de play/parar, independência do Instagram, exclusividade rádio/notícias e fallback de falha, com MP3 local como fixture. Sinal externo oficial testado separadamente, sem retransmissão. Publicação condicionada à aprovação.
