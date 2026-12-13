@@ -52,3 +52,5 @@ Homologação direcionada QA aprovada: 137 verificações reais Chromium em dois
 
 ## A03.3/A05.3 — 2026-12-13 02:59 BRT
 Candidato de integração editorial: finalização municipal obrigatória pelo guard; comandos legados de mutação aposentados sem recriar template; regras Muse/Editorial e checklist de promoção. Homologação nova pendente, sem publicação.
+
+- 2026-12-13 03:01 BRT — A03.3/A05.3 homologadas no escopo QA: 14 novos checks em dois workflows SUCCESS (49074341677 e 49074460661). Finalização incremental e bloqueios integrados ao contrato editorial e guard; dependência do gerador antigo contornada por aposentadoria segura, sem reconstrução. A01 60%, A02 15%, A03 98%, A05 95%, A06 90%, demais 0%; geral 41,0% / restante 59,0% pelos pesos oficiais. Pendências: confirmar adoção do agente externo, sincronizar main, obter autorização e validar produção; nenhuma promoção nesta etapa. Preservar evidências anteriores.
