@@ -24,7 +24,7 @@ jobs:
           paths=['index.html','noticias.json','feed.xml','tools/portal-baseline.json']
           # The tools directory may be deliberately excluded by the host. Check public assets only.
           paths.remove('tools/portal-baseline.json')
-          for name in ('app.js','home-audio.js','portal-layout-oficial.css'):
+          for name in ('app.js','home-audio.js','portal-layout-oficial.css','portal-extras.js'):
               matches=re.findall(r'(?:src|href)="([^"]*'+re.escape(name)+r'\?[^"]+)"',home)
               assert len(matches)==1,(name,matches)
               paths.append(matches[0].lstrip('/'))
@@ -71,7 +71,10 @@ jobs:
                   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
                   assert page.locator('.pl-news-bar #breaking-text').count()==1
                   assert page.locator('#news-grid > .pl-ad-feed').count()==1
+                  page.wait_for_function("""()=>{const ad=document.querySelector('#news-grid > .pl-ad-feed');return !!ad?.previousElementSibling?.classList.contains('card-fixado')}""",timeout=15000)
+                  page.wait_for_timeout(800)
                   assert page.locator('#news-grid > .pl-ad-feed').evaluate('(e)=>e.previousElementSibling.classList.contains("card-fixado")')
+                  print('PASS stable ad position',w,flush=True)
                   assert page.locator('.masthead .logo img').first.evaluate('(e)=>e.complete&&e.naturalWidth>0&&e.src.includes("logo-quadrado.webp")')
                   assert page.locator('.pl-web-radio button').is_disabled()
                   page.locator('#pl-play-all').click()
