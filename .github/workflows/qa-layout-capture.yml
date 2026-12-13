@@ -16,4 +16,14 @@ jobs:
       - run: |
           python3 -m pip install --disable-pip-version-check playwright
           python3 -m playwright install chromium
-      - run: python3 tools/capture_layout_qa.py
+      - name: Recheck integrated behavior after visual CSS correction
+        run: python3 tools/test_layout_integration.py
+      - name: Verify candidate with original guard (runner only)
+        run: |
+          cp tools/portal-baseline.json /tmp/portal-baseline-original.json
+          trap 'cp /tmp/portal-baseline-original.json tools/portal-baseline.json' EXIT
+          cp tools/portal-baseline-layout-candidate.json tools/portal-baseline.json
+          python3 tools/verify_portal.py
+      - name: Capture corrected visual
+        if: always()
+        run: python3 tools/capture_layout_qa.py
