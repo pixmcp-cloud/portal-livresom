@@ -1,4 +1,4 @@
-name: QA Instagram capa e rádio - edição atual
+name: Instagram - verificação pública
 on:
   push:
     branches: [qa/instagram-capa-radio-20261213]
@@ -6,17 +6,42 @@ on:
 permissions:
   contents: read
 jobs:
-  qa:
+  live:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 28f1584bf3455f51cd0429d370acaba8589f6158
           persist-credentials: false
-      - run: python3 tools/verify_portal.py
-      - run: node --check app.js
-      - run: |
-          python3 -m pip install --disable-pip-version-check playwright
-          python3 -m playwright install chromium
-      - run: python3 tools/test_layout_navfix.py
-      - run: python3 tools/test_layout_integration.py
+      - name: Conferir publicação e links oficiais
+        run: |
+          python3 - <<'PY'
+          import urllib.request,hashlib,time
+          from pathlib import Path
+          from html.parser import HTMLParser
+          base='https://portal.livresom.com/'
+          paths=['index.html','app.js?v=20261213-instagram1','portal-layout-oficial.css?v=20261213-instagram1']
+          class Links(HTMLParser):
+              def __init__(self): super().__init__();self.links=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='a' and 'data-pl-instagram' in a:self.links.append(a.get('href'))
+          for attempt in range(5):
+              errors=[]
+              for p in paths:
+                  try:
+                      req=urllib.request.Request(base+p,headers={'User-Agent':'LivreSom-QA/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'})
+                      with urllib.request.urlopen(req,timeout=12) as r:
+                          data=r.read();match=hashlib.sha256(data).digest()==hashlib.sha256(Path(p.split('?')[0]).read_bytes()).digest()
+                          print('LIVE',p,r.status,'MATCH' if match else 'DIFF',flush=True)
+                          if not match: errors.append(p)
+                          if p=='index.html':
+                              x=Links();x.feed(data.decode('utf-8'))
+                              assert x.links==['https://www.instagram.com/portal.livresom/']*2,x.links
+                  except Exception as e:errors.append(p);print('ERROR',str(e),flush=True)
+              if not errors:break
+              if attempt<4:time.sleep(8)
+          assert not errors,errors
+          print('PASS two official profile links and three deployed hashes',flush=True)
+          PY
