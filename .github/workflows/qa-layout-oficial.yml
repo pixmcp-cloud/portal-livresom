@@ -1,0 +1,21 @@
+name: QA layout oficial (isolado)
+on:
+  push:
+    branches: [qa/layout-oficial-20261212]
+    paths: ['.github/workflows/qa-layout-oficial.yml']
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare browser test
+        run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          python3 -m playwright install chromium
+      - name: Full home integration
+        run: python3 tools/test_layout_integration.py
