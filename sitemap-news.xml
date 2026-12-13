@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/enfermeiras-balneario-gaivota-curso-manejo-clinico-aps-florianopolis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00-03:00</news:publication_date>
+      <news:title>Enfermeiras de Balneário Gaivota participam de curso de aperfeiçoamento em manejo clínico na Atenção Primária, em Florianópolis</news:title>
+      <news:keywords>Balneário Gaivota, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/epagri-ciram-tendencia-natal-temporais-20-22-24-25-dezembro-sc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00-03:00</news:publication_date>
+      <news:title>Tendência para o Natal: Epagri/Ciram prevê temporais isolados nos dias 20 a 22 e novamente na véspera e no Natal em Santa Catarina</news:title>
+      <news:keywords>Sul de SC, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/natal-sombrio-rua-coberta-papai-noel-familias.html</loc>
     <news:news>
       <news:publication>
@@ -1462,18 +1486,6 @@
       <news:publication_date>2026-12-11T20:00:00-03:00</news:publication_date>
       <news:title>Viva o Natal chega a Araranguá e Sombrio neste fim de semana</news:title>
       <news:keywords>Araranguá, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/camara-sombrio-donisete-lanca-candidatura-presidencia-joelmo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:00:00-03:00</news:publication_date>
-      <news:title>Donisete lança candidatura à presidência da Câmara de Sombrio contra Joelmo</news:title>
-      <news:keywords>Sombrio, Política</news:keywords>
     </news:news>
   </url>
 </urlset>
