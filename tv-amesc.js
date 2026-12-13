@@ -1,0 +1,30 @@
+'use strict';
+(()=>{const root=document.getElementById('tv-amesc');if(!root)return;
+const list=root.querySelector('#tv-playlist'),status=root.querySelector('#tv-status'),local=root.querySelector('#tv-local');
+const player=root.querySelector('.tv-player'),info=root.querySelector('.tv-info');
+const priority=x=>['Sombrio','Balneário Gaivota'].includes(x.city);
+const text=(tag,value,cls)=>{const el=document.createElement(tag);el.textContent=value;if(cls)el.className=cls;return el};
+const safe=x=>x&&typeof x.title==='string'&&typeof x.source==='string'&&typeof x.city==='string'&&/^\d{4}-\d{2}-\d{2}(T[0-9:.+Z-]+)?$/.test(x.published)&&((x.platform==='youtube'&&/^[A-Za-z0-9_-]{11}$/.test(x.id))||(x.platform==='instagram'&&/^[A-Za-z0-9_-]{5,32}$/.test(x.id)));
+const url=x=>x.platform==='youtube'?'https://www.youtube.com/watch?v='+x.id:'https://www.instagram.com/reel/'+x.id+'/';
+const day=x=>x.published.slice(0,10).split('-').reverse().join('/');
+let items=[],selected=null,onlyLocal=false;
+function choose(x){
+ selected=x.platform+':'+x.id;player.replaceChildren();
+ if(x.platform==='youtube'&&x.embed===true&&x.available!==false){
+ const iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+x.id;iframe.title=x.title;iframe.allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';player.append(iframe);
+ }else{const box=text('div','','tv-external'),a=text('a',x.available===false?'Consultar vídeo na fonte':'Assistir na fonte original ↗');a.href=url(x);a.target='_blank';a.rel='noopener noreferrer';box.append(a);player.append(box)}
+ info.replaceChildren(text('h3',x.title,'tv-title'),text('p',[x.source,x.city,day(x)].join(' · '),'tv-meta'));
+ if(x.origin==='official-feed')info.append(text('p','Publicação da fonte institucional.','byline'));
+ if(x.description)info.append(text('p',x.description,'tv-desc'));
+ const link=text('a','Assistir na fonte original');link.href=url(x);link.target='_blank';link.rel='noopener noreferrer';const p=text('p','Fonte: ','source');p.append(link);info.append(p);
+ draw();
+}
+function draw(){list.replaceChildren();const shown=items.filter(x=>!onlyLocal||priority(x));if(!shown.length){list.append(text('p','Nenhum vídeo local no catálogo.'));return}
+ for(const x of shown){const b=text('button','','tv-clip');b.type='button';b.setAttribute('aria-current',String(selected===x.platform+':'+x.id));b.append(text('span',x.platform==='youtube'&&x.embed===true&&x.available!==false?'▶':'↗','tv-clip-icon'));const copy=text('span','','tv-clip-copy');copy.append(text('strong',x.title),text('small',[day(x),x.city,x.source,x.available===false?'Indisponível na última checagem':''].filter(Boolean).join(' · ')));b.append(copy);b.addEventListener('click',()=>choose(x));list.append(b)}}
+ local.addEventListener('click',()=>{onlyLocal=!onlyLocal;local.setAttribute('aria-pressed',String(onlyLocal));draw()});
+ fetch('/tv-amesc.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(d=>{
+ if(!Array.isArray(d.items))throw Error('catalog');const seen=new Set();items=d.items.filter(x=>{if(!safe(x))return false;const k=x.platform+':'+x.id;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)||Number(priority(b))-Number(priority(a))||a.id.localeCompare(b.id));
+ if(!items.length)throw Error('empty');status.textContent=items.length+' vídeos no acervo · '+(d.checked_at?'Última conferência: '+new Date(d.checked_at).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}):'Acervo editorial inicial')+(d.source_errors?.length?' · Algumas fontes indisponíveis; acervo preservado.':'');
+ const newest=items.find(x=>x.platform==='youtube'&&x.embed===true&&x.available!==false)||items[0];choose(newest)
+ }).catch(()=>{status.textContent='Catálogo indisponível no momento. Vídeo anterior preservado.'});
+})();

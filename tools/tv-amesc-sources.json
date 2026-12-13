@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "Prefeitura de Sombrio",
+      "city": "Sombrio",
+      "kind": "youtube-handle",
+      "handle": "SombrioSC",
+      "evidence": "https://www.sombrio.sc.gov.br/2023/04/14/prefeitura-de-sombrio-tem-novas-ferramentas-de-informacao/"
+    },
+    {
+      "name": "Câmara Municipal de Sombrio / SC",
+      "city": "Sombrio",
+      "kind": "youtube-channel",
+      "channel": "UCpnE8J84-4_uw-2MnhG4B4Q",
+      "evidence": "https://www.youtube.com/channel/UCpnE8J84-4_uw-2MnhG4B4Q"
+    },
+    {
+      "name": "Câmara Municipal de Balneário Gaivota / SC",
+      "city": "Balneário Gaivota",
+      "kind": "youtube-channel",
+      "channel": "UCIhU97YZPLFbLUNxqhlzoqQ",
+      "evidence": "https://www.youtube.com/channel/UCIhU97YZPLFbLUNxqhlzoqQ"
+    }
+  ],
+  "editorial_watch": [
+    {
+      "name": "Prefeitura Municipal de Balneário Gaivota",
+      "city": "Balneário Gaivota",
+      "url": "https://balneariogaivota.sc.gov.br/m/videos/",
+      "reason": "Página municipal sem feed de vídeo datado confirmado; curadoria Muse."
+    }
+  ]
+}

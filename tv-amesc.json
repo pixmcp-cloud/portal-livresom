@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "platform": "instagram",
+      "id": "Dg266XXTIcS",
+      "title": "Obras no pátio do Giassi, em Sombrio: o que será essa obra? Siga o @portal.livresom e fique por dentro",
+      "source": "Portal LivreSom",
+      "city": "Sombrio",
+      "published": "2026-12-12",
+      "url": "https://www.instagram.com/reel/Dg266XXTIcS/",
+      "origin": "editorial",
+      "embed": false
+    },
+    {
+      "platform": "instagram",
+      "id": "DgxH1MluT9M",
+      "title": "Giro de Notícias: ciclone se intensifica, Operação Lusocoin e pavimentação da SC-414",
+      "source": "Portal No Momento",
+      "city": "Região Sul",
+      "published": "2026-12-10",
+      "url": "https://www.instagram.com/reel/DgxH1MluT9M/",
+      "origin": "editorial",
+      "embed": false
+    },
+    {
+      "platform": "instagram",
+      "id": "DgwBcfPhBxv",
+      "title": "Coleta de lixo é prorrogada por 90 dias em Araranguá",
+      "source": "A Post TV",
+      "city": "Araranguá",
+      "published": "2026-12-10",
+      "url": "https://www.instagram.com/reel/DgwBcfPhBxv/",
+      "origin": "editorial",
+      "embed": false
+    },
+    {
+      "platform": "youtube",
+      "id": "8T-ikWhItZs",
+      "title": "“Merecido!”: dois cabos da PMSC impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma",
+      "source": "Jornal Razão",
+      "city": "Criciúma",
+      "published": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/8T-ikWhItZs",
+      "origin": "editorial",
+      "embed": true,
+      "description": "Na manhã de 26 de outubro, dois cabos da Polícia Militar impediram que um homem matasse a companheira no bairro Vila Rica, em Criciúma. O suspeito, de 29 anos, agredia a mulher com coronhadas e foi baleado após desobedecer a ordem dos policiais. Os cabos Ramon Zilli Stradiotto e Mauricio Silva de Oliveira foram homenageados pelo prefeito de Criciúma e receberam pedido de moção de aplausos na Câmara dos Deputados."
+    }
+  ],
+  "checked_at": null,
+  "source_errors": []
+}
