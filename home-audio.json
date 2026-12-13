@@ -826,5 +826,9 @@
   "capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal": {
     "seconds": 100.52,
     "src": "/audios/capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal.mp3"
+  },
+  "natal-sombrio-rua-coberta-papai-noel-familias": {
+    "seconds": 119.22,
+    "src": "/audios/natal-sombrio-rua-coberta-papai-noel-familias.mp3"
   }
 }
