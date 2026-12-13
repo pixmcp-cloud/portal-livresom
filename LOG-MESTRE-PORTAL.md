@@ -1291,3 +1291,6 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Causa: CSS oficial forçava color-scheme dark e fundos escuros. Tema branco fixo, textos escuros, menu claro e contraste revisado; artes oficiais, logotipo, rádio, publicidade, Alpha, geometria e funções preservados. CSS light1, theme-color branco, hash do único asset autorizado atualizado. Guard e Chromium 390/1440 em preferência de sistema escura aprovados. Sem alteração de serviços especializados, matérias ou mídia. Sem gastos.
 
 - QA 49140943901 SUCCESS; promoção autorizada do tema claro, somente cinco arquivos, verificação pública pendente. Sem gastos.
+
+## 13/12/2026 14:37 BRT — GPT — Seletor de tema autorizado pelo titular
+- Home com tema claro padrão e alternância lua/sol entre Próximo e Play; escolha persistida localmente, sem conta, rede ou gasto; botão acessível, player reduzido sem alterar lógica. Paletas aprovadas, navegação Esporte/Tempo, destaque Mais, Alpha e mídias preservados. CSS theme2, hash autorizado atualizado. Guard e alternância/persistência/responsividade em Chromium 320/390/1440 aprovados. Sem alteração de serviços especializados. Sem gastos.
