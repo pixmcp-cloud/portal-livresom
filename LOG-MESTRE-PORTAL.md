@@ -1047,3 +1047,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - 12/12/2026 23:49 BRT: execução 49058285721/job 150903579304 aprovada. Guard original PASS, 27/27 cenários em 320, 390 e 1440 px; filtro explícito Política preservado, Início/logo/cidade restauram as 70 notícias, Anterior/Próximo funcional, sem overflow, Alpha e anúncio único preservados. Candidato liberado para fast-forward sem force, condicionado à main intacta e verificação pública.
 
 - 12/12/2026 23:51 BRT: publicação 9a98d711 confirmada na Hostinger, execução 49058412204/job 150903987119 PASS, três arquivos públicos idênticos e navegador real 390/1440 px confirmou Início com 70 notícias, Anterior/Próximo e ausência de overflow. Sem alteração editorial e sem gastos.
+
+## 12/12/2026 — GPT — QA banner original e cabeçalho de uma linha
+- Base main 39b3b7ae, recorte aprovado gravado em 193fc96f, blob 73d51cbf0e118e90edc217bb5e4d14428cbab848, SHA-256 1795a76af46a96f24035adde754790c7afcf2a47bf299597452c5043f0eca70d, 400×85 WebP. Sobreposição Em breve para não prometer transmissão inexistente.
+- Autorização do Maikon: substituir card simplificado pela arte da prévia, cabeçalho sem temperatura e sem nome de cidade, AMESC e data/atualização em uma linha. Data abreviada, título acessível preservado; requisição meteorológica da home desativada quando não há indicador. Seção Tempo intacta. App, CSS e home versionados; cinco blocos editoriais idênticos; manifesto mantém 52 anteriores e acrescenta banner (53). Ordem Mestre atualizada. QA antes de publicar, sem gastos.

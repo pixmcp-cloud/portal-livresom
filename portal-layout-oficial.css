@@ -105,3 +105,13 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .pl-compact-controls .pl-ed-navigation #ed-prev,#inicio .pl-compact-controls .pl-ed-navigation #ed-next{display:block;min-width:0;min-height:44px;font-size:clamp(10px,2.8vw,13px);padding:5px 2px;white-space:nowrap;background:#111215;border:1px solid #eb6666;color:#fff}
 #inicio .pl-compact-controls .pl-ed-navigation #ed-next:disabled{display:block;opacity:.45;cursor:default}
 #inicio .pl-compact-controls .pl-ed-navigation #pl-play-all{font-size:clamp(10px,3vw,13px);min-width:0;padding-inline:3px}
+
+/* Maikon: cabeçalho sem temperatura e arte aprovada da rádio. */
+#inicio .masthead-top{flex-wrap:nowrap;padding:3px 8px;gap:0;font-size:clamp(10px,2.9vw,13px);white-space:nowrap}
+#inicio .masthead-date{flex-wrap:nowrap;white-space:nowrap;gap:5px;line-height:1.3}
+#inicio #pl-date-toggle{white-space:nowrap;padding:4px 0;font:inherit}
+#inicio .masthead-place{white-space:nowrap;font:inherit;font-weight:700}
+#inicio .masthead-place::before{content:"·";margin-right:5px}
+#inicio .pl-web-radio.pl-radio-banner{position:relative;display:block;width:calc(100% - 24px);max-width:700px;min-height:0;height:auto;padding:0;margin:0 auto 7px;background:transparent;border:0;border-radius:8px;overflow:hidden;aspect-ratio:400/85}
+#inicio .pl-web-radio.pl-radio-banner img{display:block;width:100%;height:auto;margin:0;aspect-ratio:400/85}
+#inicio .pl-web-radio.pl-radio-banner button:disabled{position:absolute;left:67%;top:56%;width:20%;height:23%;min-height:0;padding:0;border:0;border-radius:3px;background:#790f0a;color:#fff;font-size:clamp(10px,2.6vw,16px);font-weight:700;line-height:1;white-space:nowrap;opacity:1;cursor:default}
