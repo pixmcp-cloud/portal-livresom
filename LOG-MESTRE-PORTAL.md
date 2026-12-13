@@ -1298,3 +1298,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - QA 49141567354 SUCCESS; promoção autorizada do seletor claro/escuro, cinco arquivos, validação pública pendente. Sem gastos.
 
 - 2026-12-13 14:39 BRT — Hostinger confirmada ao vivo: run 49141735721 SUCCESS, Chromium 390px em preferência escura; tema inicial claro, lua ativa escuro e mostra sol, persistência após recarregar, sol retorna ao claro; botão entre Próximo e Play. Sem gastos.
+
+## 13/12/2026 14:43 BRT — GPT — Aceite final do titular: navegação e seletor de tema
+- Titular aprovou o resultado final ("perfeito") e solicitou registro no Log Mestre.
+- Consolidado o aceite das alterações registradas entre 14:07 e 14:39: Esporte acima de Vídeos, ordem móvel Início/POLÍTICA/Esporte/Tempo/Mais, destaque vermelho somente em Mais quando Esporte ativo, tema claro padrão, seletor lua/sol entre Próximo e Play todas as notícias, redução visual do Play e persistência local da preferência.
+- Evidências anteriores preservadas: QA 49141567354 SUCCESS e validação pública Hostinger 49141735721 SUCCESS às 14:39 BRT; alternância e persistência confirmadas no Chromium. Aceite do titular registrado nesta entrada; não houve nova execução de testes.
+- Status: concluído e aprovado pelo titular. Preservar este layout como referência para intervenções futuras; alterações posteriores dependem de autorização. Somente atualização documental nesta ação, sem alterar código, notícias, mídias, preços ou configurações da hospedagem. Sem gastos adicionais.
