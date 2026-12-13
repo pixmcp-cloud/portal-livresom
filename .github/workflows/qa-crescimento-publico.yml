@@ -1,0 +1,46 @@
+name: Verificação pública pós-promoção A03 A05 A06
+on:
+  push:
+    branches: [qa/crescimento-a03-a05-20261213]
+    paths: ['.github/workflows/qa-crescimento-publico.yml']
+permissions:
+  contents: read
+jobs:
+  public:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6035a18c6bc962e873de37854089ba2850d73ccc
+          persist-credentials: false
+      - name: Public HTTP comparison without credentials
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, hashlib, pathlib, json, time, concurrent.futures
+          from xml.etree import ElementTree as ET
+          base='https://portal.livresom.com/'
+          cities='ararangua arroio-do-silva gaivota criciuma ermo jacinto-machado maracaja meleiro morro-grande passo-de-torres praia-grande santa-rosa-do-sul sao-joao-do-sul sombrio timbe-do-sul torres turvo'.split()
+          paths=['index.html','app.js','portal-municipios.js','portal-cards.js','cidades.html','noticias.json','sitemap.xml','sitemap-news.xml','feed.xml','noticias/telemensagem-alpha-homenagem-ao-vivo-criancas-amesc.html','salvetti-gaivota.html','noticias/salvetti-gaivota.html','noticias/balneario-gaivota-cacs-fundeb-mandato-2027-2030-decreto-098.html','noticias/natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo.html']+['cidades/'+c+'.html' for c in cities]
+          def check(p):
+              try:
+                  url=base+('' if p=='index.html' else p)
+                  req=urllib.request.Request(url,headers={'User-Agent':'Portal-LivreSom-QA/1.0','Cache-Control':'no-cache'})
+                  with urllib.request.urlopen(req,timeout=12) as r:
+                      data=r.read(2000000); expected=pathlib.Path(p).read_bytes()
+                      if r.status==200 and data==expected:
+                          return p,'MATCH',len(data)
+                      return p,'DIFFERENT',r.status
+              except Exception as e: return p,'ERROR',str(e)[:180]
+          pending=paths[:]
+          for attempt in range(4):
+              with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+                  results=list(ex.map(check,pending))
+              for x in results: print('LIVE',*x,flush=True)
+              pending=[x[0] for x in results if x[1]!='MATCH']
+              if not pending: break
+              if attempt<3: time.sleep(12)
+          print('PUBLIC_MATCH',len(paths)-len(pending),'OF',len(paths),flush=True)
+          if pending: raise SystemExit('PUBLIC_PENDING '+','.join(pending))
+          print('PASS public HTML/JS/catalog/sitemaps exact bytes',flush=True)
+          PY
