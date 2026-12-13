@@ -672,8 +672,8 @@
     "src": "/audios/apae-torres-gigantes-ringue-4735-rizzo-day.mp3"
   },
   "praiano-torres-fim-janeiro-circuito-verao-sesc": {
-    "seconds": 91.92,
-    "src": "/audios/praiano-torres-fim-janeiro-circuito-verao-sesc.mp3"
+    "seconds": 159.61,
+    "src": "/audios/praiano-torres-fim-janeiro-circuito-verao-sesc-v2.mp3"
   },
   "reforma-torreao-morro-farol-torres-janeiro-centro-cultura": {
     "seconds": 71.84,
@@ -772,8 +772,8 @@
     "src": "/audios/prova-concurso-pm-sc-soldado-domingo-criciuma-portoes-v2.mp3"
   },
   "natal-descentralizado-torres-bairro-sao-bras-domingo": {
-    "seconds": 108.46,
-    "src": "/audios/natal-descentralizado-torres-bairro-sao-bras-domingo-v2.mp3"
+    "seconds": 119.06,
+    "src": "/audios/natal-descentralizado-torres-bairro-sao-bras-domingo-v3.mp3"
   },
   "criciuma-dezembro-vermelho-laranja-testes-rapidos-ubs": {
     "seconds": 145.86,
@@ -786,5 +786,21 @@
   "jacinto-machado-formaturas-9o-ano-maos-que-criam": {
     "seconds": 70.49,
     "src": "/audios/jacinto-machado-formaturas-9o-ano-maos-que-criam-v2.mp3"
+  },
+  "praia-das-gaivotas-pavimentacao-lajotas-998-mil": {
+    "seconds": 79.2,
+    "src": "/audios/praia-das-gaivotas-pavimentacao-lajotas-998-mil.mp3"
+  },
+  "criciuma-confirma-saida-rondinelli-executivo-futebol": {
+    "seconds": 73.48,
+    "src": "/audios/criciuma-confirma-saida-rondinelli-executivo-futebol.mp3"
+  },
+  "arroio-do-silva-tarifa-agua-pode-subir-26-17": {
+    "seconds": 101.22,
+    "src": "/audios/arroio-do-silva-tarifa-agua-pode-subir-26-17.mp3"
+  },
+  "ararangua-aldir-blanc-resultado-preliminar-1-fase": {
+    "seconds": 74.7,
+    "src": "/audios/ararangua-aldir-blanc-resultado-preliminar-1-fase.mp3"
   }
 }

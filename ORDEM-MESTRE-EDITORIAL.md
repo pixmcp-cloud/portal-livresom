@@ -87,7 +87,7 @@ Pt-BR, dicção clara, entonação jornalística, ritmo natural, pronúncia corr
 municípios, pausas adequadas, volume uniforme, naturalidade emocional proporcional ao
 assunto. Sem voz excessivamente dramática, artificial ou acelerada. Narração fiel ao texto
 final. Sem fatos inexistentes e sem música de fundo que prejudique a compreensão.
-**Identificar a narração como produzida por inteligência artificial.**
+**Fechamento padrão: "Narração: repórter do Portal LivreSom." Nunca mencionar IA na narração (ordem do Maikon 13/12/2026 11:22). Sino cristalino 3s + 2s de silêncio + narração em 1.15x, via `~/workspace/scripts/prefixar-sinal-portal.py`.**
 
 ## 10. Integração técnica dos MP3
 
@@ -209,3 +209,12 @@ Para pauta envolvendo mais de um município, manter um único slug e URL, cidade
 
 ## Narração sem menção a IA (ordem Maikon 13/12/2026 11:22)
 Nunca falar/escrever "narração produzida por inteligência artificial" — quebra a experiência do ouvinte. Fechamento padrão: "Narração: repórter do Portal LivreSom." Velocidade 1.25x aplicada só aos áudios de 13/12 refeitos nesta correção; padrão futuro aguarda confirmação dele (não é permanente ainda).
+
+## Velocidade das narrações (Maikon 13/12/2026 11:30)
+1.15x aprovado por ele ouvindo amostra (1.25x e 1.5x rejeitados, rápido demais). Narrações novas em 1.15x. Fechamento: "Narração: repórter do Portal LivreSom." — nunca "narração produzida por inteligência artificial".
+
+## Imagens foto-realistas (ordem Maikon 13/12/2026 11:54)
+NUNCA ilustração de desenho/vetor/cartoon nas matérias — mata a credibilidade. Só foto real com crédito ou imagem gerada FOTO-REALISTA (parece foto de verdade), sempre inédita, legenda "Imagem ilustrativa" quando gerada. Desenho proibido.
+
+## Edições de hora em hora (ordem Maikon 13/12/2026 12:06)
+Portal publica de hora em hora (00h-23h, sem 03h se ele não mandar): cada hora publica o que a coleta verificou (1-3 matérias); sem fato novo, atualização de serviço (tempo/BR-101/agenda) ou silêncio — nunca inventar pra preencher. Instagram acompanha sem estourar limite diário (429 = guardar fila).
