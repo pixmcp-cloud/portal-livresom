@@ -1,0 +1,49 @@
+name: Verificar ordem e destaque mobile publicados
+on:
+  push:
+    branches: [qa/nav-order-live-20261213]
+    paths: ['.github/workflows/qa-nav-order-live.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - run: |
+          python3 - <<'PY'
+          import shutil,time
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for attempt in range(4):
+                  c=b.new_context(viewport={'width':390,'height':844},service_workers='block')
+                  c.route('**/*',lambda r:r.continue_() if r.request.url.startswith('https://portal.livresom.com/') else r.abort())
+                  p=c.new_page()
+                  try:
+                      p.goto('https://portal.livresom.com/index.html?categoria=esporte&navcheck=10',wait_until='domcontentloaded',timeout=20000)
+                      p.wait_for_selector('.pl-nav-ready')
+                      assert p.locator('link[href*="portal-layout-oficial.css?v=20261213-nav10"]').count()==1
+                      p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                      p.wait_for_function("document.querySelector('[data-filter=esporte]').classList.contains('active') && document.querySelector('.pl-nav-more').classList.contains('active')")
+                      selectors=['[data-filter=todas]','[data-filter=politica]','[data-filter=esporte]','[href="/tempo.html"]','.pl-nav-more']
+                      nodes=[p.locator('.main-nav '+s) for s in selectors]
+                      boxes=[n.bounding_box() for n in nodes]
+                      assert all(boxes) and all(abs(r['y']-boxes[0]['y'])<2 for r in boxes)
+                      assert [r['x'] for r in boxes]==sorted(r['x'] for r in boxes)
+                      colors=[n.evaluate('(el)=>getComputedStyle(el).borderBottomColor') for n in nodes]
+                      assert colors[2]=='rgba(0, 0, 0, 0)' and colors[4]=='rgb(230, 36, 48)'
+                      print('LIVE PASS ORDER',boxes,'BORDERS',colors,flush=True)
+                      p.locator('.pl-nav-more').click()
+                      v=p.locator('.main-nav [href="/videos.html#videos"]')
+                      assert v.is_visible() and v.bounding_box()['y']>boxes[2]['y']
+                      print('LIVE PASS VIDEOS',v.bounding_box(),flush=True)
+                      break
+                  except Exception as exc:
+                      print('RETRY',attempt+1,str(exc)[:200],flush=True)
+                      if attempt==3:raise
+                      time.sleep(4)
+                  finally:c.close()
+              b.close()
+          PY
