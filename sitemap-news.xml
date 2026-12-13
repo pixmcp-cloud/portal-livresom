@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/natal-sombrio-rua-coberta-papai-noel-familias.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T18:45:00-03:00</news:publication_date>
+      <news:title>Natal de Sombrio lota a Rua Coberta com chegada do Papai Noel, música e famílias reunidas</news:title>
+      <news:keywords>Sombrio, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal.html</loc>
     <news:news>
       <news:publication>
