@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 16:01:18 -0300</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 17:00:07 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Mulher de 67 anos é reanimada após afogamento em piscina no bairro Imigrantes, em Criciúma</title>
+<link>https://portal.livresom.com/noticias/mulher-67-anos-afogamento-piscina-imigrantes-criciuma.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/mulher-67-anos-afogamento-piscina-imigrantes-criciuma.html</guid>
+<pubDate>Sun, 13 Dec 2026 17:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Criciúma</category>
+<description>Vítima estava inconsciente e sem sinais vitais; circulação voltou após cerca de 40 minutos de manobras e ela foi levada ao Hospital São José. Uma mulher de 67 anos foi atendida após se afogar em uma piscina no bairro Imigrantes, em Criciúma, na tarde deste domingo, 13 de dezembro. A ocorrência foi registrada por volta das 13h20 e mobilizou o Corpo de Bombeiros, o Samu e o serviço aeromédico.</description>
+<enclosure url="https://portal.livresom.com/images/afogamento-piscina-imigrantes-criciuma.webp" length="117266" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/afogamento-piscina-imigrantes-criciuma.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Funcionário usa extintor e apaga princípio de incêndio em câmara fria de padaria no bairro Dembosk, em Criciúma</title>
 <link>https://portal.livresom.com/noticias/funcionario-apaga-incendio-camara-fria-padaria-dembosk-criciuma.html</link>
@@ -599,18 +611,6 @@
 <description>Recuperação do Torreão é feita por empresa como contrapartida compensatória; Centro de Cultura ainda depende de captação de recursos. A reforma do Torreão, no Morro do Farol, em Torres, deve ser concluída em janeiro de 2027, antes do fim da temporada de verão. A informação é do secretário municipal de Cultura e Esportes, Gilberto Thumé Beier, em entrevista à Rádio Maristela divulgada pelo Jornal do Mar.</description>
 <enclosure url="https://portal.livresom.com/images/reforma-torreao-morro-farol-torres.jpg" length="55239" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/reforma-torreao-morro-farol-torres.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Havan confirma megaloja de R$ 100 milhões em Torres, com cerca de 200 empregos diretos previstos</title>
-<link>https://portal.livresom.com/noticias/havan-megaloja-torres-100-milhoes-200-empregos.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/havan-megaloja-torres-100-milhoes-200-empregos.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Economia</category>
-<category>Torres</category>
-<description>Projeto foi apresentado à Prefeitura em outubro, na confluência da Estrada do Mar com a Avenida Castelo Branco, e aguarda licenciamento. A Havan confirmou a instalação de uma megaloja em Torres, com investimento previsto de aproximadamente R$ 100 milhões e geração de cerca de 200 empregos diretos. O projeto foi apresentado oficialmente à Prefeitura em 22 de outubro de 2026, em reunião do prefeito Delci Dimer com o diretor de expansão da rede, Nilton Hang.</description>
-<enclosure url="https://portal.livresom.com/images/havan-megaloja-torres-projeto.jpg" length="60805" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/havan-megaloja-torres-projeto.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

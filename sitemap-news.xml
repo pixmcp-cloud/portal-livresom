@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/mulher-67-anos-afogamento-piscina-imigrantes-criciuma.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:00:00-03:00</news:publication_date>
+      <news:title>Mulher de 67 anos é reanimada após afogamento em piscina no bairro Imigrantes, em Criciúma</news:title>
+      <news:keywords>Criciúma, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/funcionario-apaga-incendio-camara-fria-padaria-dembosk-criciuma.html</loc>
     <news:news>
       <news:publication>
@@ -1678,18 +1690,6 @@
       <news:publication_date>2026-12-11T18:00:00-03:00</news:publication_date>
       <news:title>SAMAE de Araranguá apresenta balanço de 2026 e projeta obras para 2027</news:title>
       <news:keywords>Araranguá, Infraestrutura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sc-maior-temperatura-primavera-37-graus-criciuma-36.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:39:00-03:00</news:publication_date>
-      <news:title>Santa Catarina registra maior temperatura da primavera, com 37,17°C; Criciúma chega a 36,4°C</news:title>
-      <news:keywords>Região, Clima</news:keywords>
     </news:news>
   </url>
 </urlset>

@@ -223,7 +223,16 @@ Portal publica de hora em hora (00h-23h, sem 03h se ele não mandar): cada hora 
 Stories estavam cortando imagem e manchete nas laterais. Padrão novo do gerar-post.py: foto ENCAIXADA INTEIRA (contain, fundo desfocado nas sobras, nunca center-crop), story com safe area (nada importante nos 280px do topo nem 300px de baixo, margem lateral 90px), carrossel margem 72px, fonte da manchete encolhe até caber sem truncar nem sobrepor a chamada. Conferir visualmente antes de publicar.
 
 ## Reel resumo a cada 4h (ordem Maikon 13/12/2026 12:13)
-Reel de resumo das notícias no feed do @portal.livresom a cada 4h: 06h, 10h, 14h, 18h, 22h. Capa inédita foto-realista, narração sino 3s+2s silêncio+1.15x, texto com safe area sem corte. Respeitar limite diário Instagram (429 = fila).
+Reel de resumo das notícias no feed do @portal.livresom a cada 4h: 06h, 10h, 14h, 18h, 22h. Capa inédita foto-realista, narração DIRETA sem sino/silêncio inicial a 1.15x (ordem Maikon 13/12 16:55; sino 3s+2s continua só nas matérias individuais), texto com safe area sem corte. Respeitar limite diário Instagram (429 = fila).
 
 ## Layout homologado GPT (Maikon 13/12/2026 14:43–14:46)
 Referência oficial protegida, commit documental cb3b3f9768efbc15c78caabcc193dbfc649f4b3b: Esporte acima de Vídeos; menu móvel Início/POLÍTICA/Esporte/Tempo/Mais, Vídeos no menu expandido; destaque vermelho só em Mais quando Esporte selecionado; tema claro padrão; seletor lua/sol entre Próximo e Play todas as notícias (lua = escuro, sol = claro), preferência salva; Play reduzido. Não modificar seletor de tema, player ou menu sem autorização expressa do Maikon; não restaurar versões antigas nem sobrescrever o ChatGPT; sincronizar main antes de qualquer intervenção.
+
+## Vinheta final em todos os vídeos (ordem Maikon 13/12/2026 16:31)
+A vinheta oficial `video/vinheta-final-portal.mp4` (cópia em ~/workspace/portal-livresom/video/vinheta-final-portal.mp4, 7,04s, 360×640) entra no INÍCIO de TODOS os vídeos (ordem Maikon 13/12 16:50; antes era no final) do Portal LivreSom — Reels de resumo e qualquer vídeo futuro produzido pelo portal. Concatenar ANTES do conteúdo/narração. No FINAL entra a vinheta oficial `video/vinheta-final-portal-v3.mp4` (5,33s, 720×1280, ordem Maikon 13/12 16:54; a v2 foi excluída), reescalando para o formato do vídeo (9:16) sem cortar o logo. Não republicar vídeo antigo só para adicionar a vinheta; vale para os próximos.
+
+## Trilha do resumo de notícias (ordem Maikon 13/12/2026 16:46)
+A trilha jornalística oficial `audio/trilha-resumo-portal.mp3` (cópia em ~/workspace/portal-livresom/audio/trilha-resumo-portal.mp3, 102,4s) entra SOMENTE no RESUMO de notícias — os Reels de manhã, tarde e noite (rotina 06h/10h/14h/18h/22h) — como fundo sob a narração, a **7% do volume** (volume=0.07 no mix; ordem Maikon 13/12 16:50, antes 10%), em loop/corte conforme a duração do resumo, com fade-out no fim. NUNCA usar nas matérias individuais (áudio de matéria segue só sino 3s + silêncio 2s + narração 1.15x, sem trilha). Não republicar vídeo antigo só para adicionar a trilha; vale para os próximos resumos.
+
+## Resumo sem sino (ordem Maikon 13/12/2026 16:55)
+No RESUMO de notícias (Reels manhã/tarde/noite) a locução começa direta, SEM sino cristalino e SEM silêncio inicial — narração a 1.15x com trilha a 7% de fundo, entre a vinheta inicial de 7s e a vinheta final de 5s. O sino 3s + silêncio 2s continua obrigatório nas matérias individuais e no horóscopo. Não usar prefixar-sinal-portal.py no resumo (acelerar 1.15x direto).

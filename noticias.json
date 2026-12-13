@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "mulher-67-anos-afogamento-piscina-imigrantes-criciuma",
+    "titulo": "Mulher de 67 anos é reanimada após afogamento em piscina no bairro Imigrantes, em Criciúma",
+    "subtitulo": "Vítima estava inconsciente e sem sinais vitais; circulação voltou após cerca de 40 minutos de manobras e ela foi levada ao Hospital São José",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-13",
+    "hora": "17:00",
+    "resumo": "Vítima estava inconsciente e sem sinais vitais; circulação voltou após cerca de 40 minutos de manobras e ela foi levada ao Hospital São José",
+    "imagem": "afogamento-piscina-imigrantes-criciuma.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "Uma mulher de 67 anos foi atendida após se afogar em uma piscina no bairro Imigrantes, em Criciúma, na tarde deste domingo, 13 de dezembro. A ocorrência foi registrada por volta das 13h20 e mobilizou o Corpo de Bombeiros, o Samu e o serviço aeromédico.",
+      "Segundo os bombeiros, a mulher estava inconsciente e sem sinais vitais quando as equipes chegaram ao local. Confirmada a parada cardiorrespiratória, os socorristas iniciaram as manobras de reanimação, com uso de desfibrilação durante o atendimento.",
+      "A circulação voltou após cerca de 40 minutos de trabalho das equipes, ainda de acordo com os bombeiros. Depois de estabilizada, a mulher foi levada pelo Samu ao Hospital São José, com acompanhamento da equipe aeromédica. O estado de saúde dela após a internação não foi divulgado.",
+      "Em caso de afogamento, a orientação é retirar a pessoa da água apenas se isso for seguro, acionar imediatamente o Corpo de Bombeiros pelo 193 ou o Samu pelo 192 e iniciar as manobras de reanimação até a chegada do socorro.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Vitrine do Sul, do portal Engeplus e do Corpo de Bombeiros. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Vitrine do Sul, com informações do portal Engeplus e do Corpo de Bombeiros",
+    "fonte_url": "https://www.vitrinedosul.com.br/noticia/6318/idosa-e-levada-ao-hospital-apos-afogamento-em-piscina-em-criciuma-cn-63995",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 89,
+    "img_alt": "Socorristas do Samu e dos bombeiros de costas ao lado de piscina residencial com maca e desfibrilador, imagem ilustrativa do afogamento em Criciúma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "label": "Saúde · Criciúma · 13/12, 17:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "funcionario-apaga-incendio-camara-fria-padaria-dembosk-criciuma",
     "titulo": "Funcionário usa extintor e apaga princípio de incêndio em câmara fria de padaria no bairro Dembosk, em Criciúma",
     "subtitulo": "Chamas começaram em componente elétrico do equipamento na noite de sábado; alimentos guardados foram atingidos pela fuligem e ninguém ficou ferido",
