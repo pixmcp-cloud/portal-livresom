@@ -41,3 +41,6 @@ Código da home e amostras de artigos sem tag GA4 na auditoria; política de pri
 
 ## Checkpoint e continuidade
 A01 60%, A02 15%, A03–A09 0%; progresso ponderado estimado 9%, restante 91%. Ordem documental concluída. Próximo passo: obter relatórios de indexação Páginas e Sitemaps, inspeção amostral de URLs e inventário GA4; aceitar exportações/capturas, sem criar nova propriedade, sem gastos. Desempenho Web inicial já registrado. Registrar novas evidências antes de recalcular.
+
+## A03.1/A05.1 — candidato QA 2026-12-13 02:48 BRT
+- A03: contrato municipal comum, 12 recuperações verificadas em lógica, quatro associações explícitas; regressão em navegador/data/busca/Alpha/áudio pendente. A05: links Salvetti, 17 arquivos estáticos e sitemap coerentes; relacionadas no gerador, validação HTML/JS e geração incremental pendentes. A06: preparação das páginas sem publicação. Status: candidato QA, não homologado. Pesos originais mantidos; A01 60%, A02 15%; sem nova consulta administrativa.
