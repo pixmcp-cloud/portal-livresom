@@ -1,4 +1,4 @@
-name: QA TV AMESC - testes e consulta real
+name: QA TV AMESC - feeds reais e navegador
 on:
   push:
     branches: [qa/tv-amesc-20261213]
@@ -8,11 +8,61 @@ permissions:
 jobs:
   qa:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - run: python3 tools/test_tv_amesc.py
       - run: python3 tools/verify_portal.py
-      - run: python3 tools/atualizar-tv-amesc.py --dry-run
+      - name: Actual public feed collection in isolated checkout
+        run: |
+          python3 tools/atualizar-tv-amesc.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('tv-amesc.json').read_text())
+          print('REAL',json.dumps(dict(total=len(d['items']),new=d['new_count'],sources=d['sources_checked'],errors=d['source_errors']),ensure_ascii=False))
+          for x in d['items'][:8]:print('VIDEO',x['id'],x['published'],x['city'],x['source'],x['title'],x['embed'])
+          assert len(d['sources_checked'])>=1,'Nenhum feed real validado'
+          assert len(d['items'])>=4
+          PY
+      - run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          python3 -m playwright install chromium
+      - name: TV layout and playlist browser verification
+        run: |
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from threading import Thread
+          from pathlib import Path
+          import json,shutil
+          d=json.loads(Path('tv-amesc.json').read_text())
+          server=ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler)
+          Thread(target=server.serve_forever,daemon=True).start()
+          url='http://127.0.0.1:'+str(server.server_port)
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for w in (320,390,1440):
+                  p=b.new_page(viewport={'width':w,'height':900},service_workers='block')
+                  p.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') else r.abort())
+                  errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+                  p.goto(url+'/videos.html#tv-amesc',wait_until='domcontentloaded')
+                  p.wait_for_function("document.querySelectorAll('#tv-playlist .tv-clip').length>0")
+                  assert p.locator('#tv-playlist .tv-clip').count()==len(d['items'])
+                  assert p.locator('.video-card').count()==4
+                  assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  assert p.locator('#tv-playlist .tv-clip[aria-current=true]').count()==1
+                  p.locator('#tv-local').click()
+                  assert p.locator('#tv-playlist .tv-clip').count()==sum(x['city'] in ('Sombrio','Balneário Gaivota') for x in d['items'])
+                  p.locator('#tv-playlist .tv-clip').first.click()
+                  assert p.locator('#tv-amesc .tv-info .source a').get_attribute('href').startswith('https://')
+                  p.locator('#tv-local').click()
+                  assert p.locator('#tv-playlist .tv-clip').count()==len(d['items'])
+                  assert not errors,errors
+                  print('PASS browser',w,'playlist, local filter, original cards and source link')
+                  p.close()
+              b.close()
+          server.shutdown()
+          PY

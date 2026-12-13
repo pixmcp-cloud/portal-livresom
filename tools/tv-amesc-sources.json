@@ -21,6 +21,14 @@
       "kind": "youtube-channel",
       "channel": "UCIhU97YZPLFbLUNxqhlzoqQ",
       "evidence": "https://www.youtube.com/channel/UCIhU97YZPLFbLUNxqhlzoqQ"
+    },
+    {
+      "name": "POST TV",
+      "city": "Região Sul",
+      "kind": "youtube-handle",
+      "handle": "POSTTVOFICIAL",
+      "source_type": "journalism",
+      "evidence": "https://post.tv.br/sobre/"
     }
   ],
   "editorial_watch": [
@@ -29,6 +37,12 @@
       "city": "Balneário Gaivota",
       "url": "https://balneariogaivota.sc.gov.br/m/videos/",
       "reason": "Página municipal sem feed de vídeo datado confirmado; curadoria Muse."
+    },
+    {
+      "name": "POST TV",
+      "city": "Região Sul",
+      "url": "https://post.tv.br/editoria/post-tv/",
+      "reason": "Curadoria jornalística; confirmar cidade e data."
     }
   ]
 }

@@ -43,7 +43,7 @@ def channel(s,fetch):
     return cid
 def feed(raw,s,cid,now):
     root=ET.fromstring(raw)
-    if root.tag!='{'+NS['a']+'}feed' or root.findtext('yt:channelId',namespaces=NS)!=cid: raise ValueError('feed de outro canal')
+    if root.tag!='{'+NS['a']+'}feed' or root.findtext('yt:channelId',namespaces=NS) not in (cid,cid[2:]): raise ValueError('feed de outro canal')
     items=[]
     for e in root.findall('a:entry',NS):
         vid=e.findtext('yt:videoId',namespaces=NS);owner=e.findtext('yt:channelId',namespaces=NS)
@@ -52,7 +52,7 @@ def feed(raw,s,cid,now):
         try: d=date(pub)
         except ValueError: continue
         if not now-dt.timedelta(days=30)<=d<=now or re.fullmatch(r'\s*(teste|test|transmissão de teste)\s*',title,re.I): continue
-        items.append(dict(platform='youtube',id=vid,title=title,source=s['name'],city=s['city'],published=pub,url=link('youtube',vid),origin='official-feed',embed=False,source_evidence=s['evidence'],channel_id=cid))
+        items.append(dict(platform='youtube',id=vid,title=title,source=s['name'],city=s['city'],published=pub,url=link('youtube',vid),origin='official-feed',source_type=s.get('source_type','institutional'),embed=False,source_evidence=s['evidence'],channel_id=cid))
     return items
 def embed(i,fetch):
     try:

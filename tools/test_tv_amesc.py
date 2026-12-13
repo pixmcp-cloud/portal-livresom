@@ -19,6 +19,12 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError):tv.channel(dict(S,channel='wrong'),mock)
     def test_wrong_feed(self):
         with self.assertRaises(ValueError):tv.feed(feed(c='UC'+'X'*22),S,CID,NOW)
+    def test_root_without_uc(self):
+        raw=feed(entry('abcdefghijk')).replace(('<yt:channelId>'+CID+'</yt:channelId>').encode(),('<yt:channelId>'+CID[2:]+'</yt:channelId>').encode(),1)
+        self.assertEqual([x['id'] for x in tv.feed(raw,S,CID,NOW)],['abcdefghijk'])
+    def test_root_without_uc_wrong_owner(self):
+        raw=feed(entry('abcdefghijk',c='UC'+'X'*22)).replace(('<yt:channelId>'+CID+'</yt:channelId>').encode(),('<yt:channelId>'+CID[2:]+'</yt:channelId>').encode(),1)
+        self.assertEqual(tv.feed(raw,S,CID,NOW),[])
     def test_age_and_owner(self):self.assertEqual([x['id'] for x in tv.feed(mock('feeds/videos.xml'),S,CID,NOW)],['abcdefghijk','abcdefghijk'])
     def test_embed(self):self.assertEqual(tv.embed('abcdefghijk',mock),(True,True))
     def test_wrong_embed(self):self.assertEqual(tv.embed('abcdefghijl',mock),(None,None))

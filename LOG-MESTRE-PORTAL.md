@@ -1098,3 +1098,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 ## 13/12/2026 01:32 BRT — GPT — Retomada TV AMESC
 - Checkpoint 48aad2b, QA 49060648114: 13 testes e guard aprovados, consulta real rejeitou os três feeds. Sincronizada main ae5f646 com 54 assets protegidos, rádio premium e Instagram. Preservados acervo, layout, manifesto e trabalho da Muse. Corrigir validação de feed antes de publicar. Sem gastos.
+
+- QA: corrigido prefixo UC opcional apenas no cabeçalho do feed, validação por vídeo preservada, dois testes novos; POST TV como fonte regional de imprensa, byline original preservada. Main recebeu matéria CDL durante QA; não publicar sem incorporar. Testes reais e navegador em três larguras. Sem gastos.

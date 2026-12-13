@@ -14,7 +14,8 @@ function choose(x){
  const iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+x.id;iframe.title=x.title;iframe.allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';player.append(iframe);
  }else{const box=text('div','','tv-external'),a=text('a',x.available===false?'Consultar vídeo na fonte':'Assistir na fonte original ↗');a.href=url(x);a.target='_blank';a.rel='noopener noreferrer';box.append(a);player.append(box)}
  info.replaceChildren(text('h3',x.title,'tv-title'),text('p',[x.source,x.city,day(x)].join(' · '),'tv-meta'));
- if(x.origin==='official-feed')info.append(text('p','Publicação da fonte institucional.','byline'));
+ if(x.origin==='official-feed')info.append(text('p',x.source_type==='journalism'?'Vídeo do veículo de imprensa.':'Publicação da fonte institucional.','byline'));
+ if(x.byline)info.append(text('p',x.byline,'byline'));
  if(x.description)info.append(text('p',x.description,'tv-desc'));
  const link=text('a','Assistir na fonte original');link.href=url(x);link.target='_blank';link.rel='noopener noreferrer';const p=text('p','Fonte: ','source');p.append(link);info.append(p);
  draw();
