@@ -24,8 +24,9 @@ jobs:
                   c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base+'/') else r.abort())
                   p=c.new_page()
                   try:
-                      p.goto(base+'/?globalcheck=1',wait_until='domcontentloaded',timeout=20000)
-                      assert p.locator('html').get_attribute('data-portal-theme')=='light'
+                      res=p.goto(base+'/index.html?globalcheck=3',wait_until='domcontentloaded',timeout=20000)
+                      print('HOME',res.status,p.url,p.title(),p.locator('html').get_attribute('data-portal-theme'),flush=True)
+                      assert res.status==200 and p.locator('html').get_attribute('data-portal-theme')=='light', 'HOME initial mode: '+str(p.locator('html').get_attribute('data-portal-theme'))
                       homeLogo=p.locator('.masthead .logo img').bounding_box()
                       p.locator('#pl-theme-toggle').click()
                       assert p.locator('html').get_attribute('data-portal-theme')=='dark'
@@ -50,7 +51,7 @@ jobs:
                               p.reload(wait_until='domcontentloaded')
                               assert p.locator('html').get_attribute('data-portal-theme')=='diversity'
                           print('LIVE PASS',path,flush=True)
-                      p.goto(base+'/?globalcheck=2',wait_until='domcontentloaded')
+                      p.goto(base+'/index.html?globalcheck=4',wait_until='domcontentloaded')
                       assert p.locator('html').get_attribute('data-portal-theme')=='diversity'
                       p.locator('#pl-theme-toggle').click()
                       p.goto(base+'/tempo.html?globalcheck=2',wait_until='domcontentloaded')
