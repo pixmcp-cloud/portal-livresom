@@ -62,6 +62,7 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item,#inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{min-height:44px;padding:4px 1px;gap:3px;font-size:10px}
 #inicio .masthead .main-nav.pl-nav-ready svg{width:18px;height:18px}
 #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"]{display:flex!important;order:-1}
+#inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[href="/tempo.html"]{order:0}
 #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"].active{border-bottom-color:transparent;background:transparent}
 #inicio .pl-web-radio{margin-inline:12px}
 #inicio .layout{padding:4px 12px 20px}

@@ -535,3 +535,5 @@ Para pauta envolvendo mais de um município, manter um único slug e URL, cidade
 - Correção visual 13/12: CSS oficial mobile promove Esporte (data-filter="esporte") à primeira linha, não Vídeos. Preservar versão portal-layout-oficial.css?v=20261213-nav8 e ordem v7 do JS. Vídeos fica no menu expandido, antes de TV AMESC.
 
 - Ordem visual do titular: no menu móvel da home, quando Esporte está ativo, não mostrar linha vermelha ou fundo ativo na aba Esporte; manter indicação vermelha exclusivamente em Mais. Preservar posição, filtro, acessibilidade e demais estados; CSS nav9.
+
+- Ordem do titular: primeira linha do menu móvel da home = Início, POLÍTICA, Esporte, Tempo, Mais. Manter o destaque vermelho da seleção Esporte somente em Mais. CSS oficial nav10; demais itens intactos.
