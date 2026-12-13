@@ -1148,3 +1148,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 ## 2026-12-13 03:03 BRT — GPT — promoção controlada A03/A05/A06 autorizada
 - Titular autorizou expressamente a promoção do checkpoint 206a873e0b37d33a53568670daf7da4fb0fd10e6. Comparação main 2fb77a74bd33ce5aea5d049f3b61b88a07262a70: 9 commits QA à frente, 0 atrás; zero exclusões, 183 registros na mesma ordem e íntegros, apenas quatro associações municipais adicionais, Alpha e mídias intactas. Aplicação atômica não forçada sobre main conferida; incluir alterações homologadas, ferramentas e testes, excluir os quatro workflows exclusivos de QA. Nenhuma reconstrução, contratação ou gasto. Contrato Muse/Editorial/README passa a obrigatório na próxima edição sincronizada; adoção externa ainda não comprovada. Verificação HTTP/Hostinger após promoção separada; não declarar site atualizado antes de evidência. Preservar 289 asserções, 137 verificações Chromium e 14 novas verificações editoriais.
+
+- 13/12/2026 03:03:42 BRT — TV AMESC automático: 0 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
