@@ -44,3 +44,5 @@ A01 60%, A02 15%, A03–A09 0%; progresso ponderado estimado 9%, restante 91%. O
 
 ## A03.1/A05.1 — candidato QA 2026-12-13 02:48 BRT
 - A03: contrato municipal comum, 12 recuperações verificadas em lógica, quatro associações explícitas; regressão em navegador/data/busca/Alpha/áudio pendente. A05: links Salvetti, 17 arquivos estáticos e sitemap coerentes; relacionadas no gerador, validação HTML/JS e geração incremental pendentes. A06: preparação das páginas sem publicação. Status: candidato QA, não homologado. Pesos originais mantidos; A01 60%, A02 15%; sem nova consulta administrativa.
+
+- 2026-12-13 02:51 BRT — Progresso estimado pelos pesos oficiais: A01 60%, A02 15%, A03 85%, A05 75%, A06 55%, demais 0%. Geral ponderado 33,1%; restante 66,9%. A03.1/A05.1 candidato QA; 289 asserções em dois lotes JS, não são casos únicos; 17 arquivos comparados, 165 links internos, sitemap 214; relacionadas piloto e ferramenta seletiva. Homologação integral e publicação pendentes. Não repetir testes já comprovados sem motivo; executar guard e regressão real em navegador antes de autorizar promoção.

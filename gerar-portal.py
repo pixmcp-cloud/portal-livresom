@@ -877,6 +877,9 @@ def add(args):
     except Exception:
         w, h = 1200, 630
     hoje = date.today().isoformat()
+    extras_invalidas = [v for v in args.cidade_extra if not municipio_key(v)]
+    if extras_invalidas:
+        raise SystemExit("ERRO: município adicional desconhecido: " + ", ".join(extras_invalidas))
     cidade_key = municipio_key(args.cidade) or "regiao"
     if cidade_key not in CIDADES_FILTRO:
         print(f"AVISO: cidade '{args.cidade}' fora do filtro "
