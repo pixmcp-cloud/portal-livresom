@@ -1,0 +1,43 @@
+name: QA diagnóstico app público versionado
+on:
+  push:
+    branches: [qa/crescimento-a03-a05-20261213]
+    paths: ['.github/workflows/qa-crescimento-app-publico.yml']
+permissions:
+  contents: read
+jobs:
+  public-app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6035a18c6bc962e873de37854089ba2850d73ccc
+          persist-credentials: false
+      - name: Compare actual script URL and diagnose cache
+        run: |
+          python3 - <<'PY'
+          import urllib.request, pathlib, hashlib, re, difflib
+          base='https://portal.livresom.com/'
+          expected=pathlib.Path('app.js').read_bytes()
+          def get(path):
+              req=urllib.request.Request(base+path,headers={'User-Agent':'Mozilla/5.0','Cache-Control':'no-cache','Pragma':'no-cache','Accept-Encoding':'identity'})
+              with urllib.request.urlopen(req,timeout=12) as r:
+                  data=r.read(2000000)
+                  print('HTTP',path,r.status,'bytes',len(data),'sha256',hashlib.sha256(data).hexdigest(),'cache',r.headers.get('Cache-Control'),'age',r.headers.get('Age'),flush=True)
+                  return data
+          home=get('').decode('utf-8')
+          path=re.search(r'<script[^>]*src="([^"]*app\.js[^"]*)"',home).group(1)
+          print('ACTUAL_SCRIPT',path,'EXPECTED',len(expected),hashlib.sha256(expected).hexdigest(),flush=True)
+          actual=get(path)
+          for name,data in [('actual',actual),('bare',get('app.js')),('fresh',get('app.js?v=20261213-a03qa1-check'))]:
+              same=data==expected
+              normalized=data.decode('utf-8-sig').replace('\r\n','\n')==expected.decode('utf-8-sig').replace('\r\n','\n')
+              print('RESULT',name,'exact',same,'normalized',normalized,'municipal',b'PortalMunicipios.belongs(rec,city)' in data,flush=True)
+              if not same and not normalized:
+                  lines=list(difflib.unified_diff(expected.decode('utf-8',errors='replace').splitlines(),data.decode('utf-8',errors='replace').splitlines(),n=1))
+                  print('DIFF lines',len(lines),flush=True)
+                  for l in lines[:12]: print(l[:400],flush=True)
+          if actual.decode('utf-8-sig').replace('\r\n','\n')!=expected.decode('utf-8-sig').replace('\r\n','\n'): raise SystemExit('ACTUAL_SCRIPT_DIVERGENT')
+          print('PASS ACTUAL_SCRIPT_EQUIVALENT',flush=True)
+          PY
