@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 19:00:48 -0300</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 20:28:46 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Natal Dunas Encantadas ilumina Balneário Gaivota com Papai Noel, desfile e famílias na beira-mar</title>
+<link>https://portal.livresom.com/noticias/natal-dunas-encantadas-balneario-gaivota-papai-noel.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/natal-dunas-encantadas-balneario-gaivota-papai-noel.html</guid>
+<pubDate>Sun, 13 Dec 2026 20:20:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Balneário Gaivota</category>
+<description>Portal LivreSom acompanhou a festa na Passarela Central; apresentador Jorge Pimentel agradeceu a presença do portal, com imagens e reportagem de Maikon Cristian. O Natal Dunas Encantadas tomou conta da beira-mar de Balneário Gaivota neste domingo (13). Famílias inteiras se reuniram na Passarela Central, na Avenida Beira Mar, para acompanhar a programação natalina do município, que começou no fim da tarde com recreação infantil e apresentações culturais e teve como ponto alto, às 20h, a chegada do Papai Noel e o acendimento das luzes de Natal.</description>
+<enclosure url="https://portal.livresom.com/images/natal-dunas-encantadas-gaivota.webp" length="63386" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/natal-dunas-encantadas-gaivota.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Enfermeiras de Balneário Gaivota participam de curso de aperfeiçoamento em manejo clínico na Atenção Primária, em Florianópolis</title>
 <link>https://portal.livresom.com/noticias/enfermeiras-balneario-gaivota-curso-manejo-clinico-aps-florianopolis.html</link>
@@ -599,18 +611,6 @@
 <description>Criado em dezembro de 2001, o comitê abrange desde 2020 os 22 municípios da AMREC e da AMESC, com planos de recursos hídricos aprovados. O Comitê de Gerenciamento da Bacia Hidrográfica do Rio Araranguá e Afluentes Catarinenses do Rio Mampituba completou 25 anos em 11 de dezembro. Criado oficialmente em dezembro de 2001, o comitê nasceu de uma mobilização iniciada em 1997, com a participação da Unesc, da ONG Sócios da Natureza, da AMESC, da CASAN e da Epagri, entre outras instituições.</description>
 <enclosure url="https://portal.livresom.com/images/comite-ararangua-mampituba-25-anos.jpg" length="68072" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/comite-ararangua-mampituba-25-anos.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Jacinto Machado conquista 46 medalhas e o troféu de maior número de medalhas no 1º Festival Kiai de Karatê, em Turvo</title>
-<link>https://portal.livresom.com/noticias/jacinto-machado-46-medalhas-festival-kiai-karate-turvo.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/jacinto-machado-46-medalhas-festival-kiai-karate-turvo.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Jacinto Machado</category>
-<description>Equipe do SCFV levou 55 atletas de 7 a 14 anos ao festival de 28 de novembro e somou 19 ouros, 10 pratas e 17 bronzes. Jacinto Machado foi o destaque do 1º Festival Kiai da Integração de Karatê, realizado em Turvo no sábado, 28 de novembro, com atletas do município sede, de Jacinto Machado e de Xanxerê. A equipe do Serviço de Convivência e Fortalecimento de Vínculos (SCFV) conquistou o troféu de maior número de medalhas do festival.</description>
-<enclosure url="https://portal.livresom.com/images/jacinto-machado-karate-festival-kiai.webp" length="75230" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/jacinto-machado-karate-festival-kiai.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

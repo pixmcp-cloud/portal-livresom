@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "natal-dunas-encantadas-balneario-gaivota-papai-noel",
+    "titulo": "Natal Dunas Encantadas ilumina Balneário Gaivota com Papai Noel, desfile e famílias na beira-mar",
+    "subtitulo": "Portal LivreSom acompanhou a festa na Passarela Central; apresentador Jorge Pimentel agradeceu a presença do portal, com imagens e reportagem de Maikon Cristian",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "data": "2026-12-13",
+    "hora": "20:20",
+    "resumo": "Portal LivreSom acompanhou a festa na Passarela Central; apresentador Jorge Pimentel agradeceu a presença do portal, com imagens e reportagem de Maikon Cristian",
+    "imagem": "natal-dunas-encantadas-gaivota.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Foto: Maikon Cristian / Portal LivreSom",
+    "imagem_tipo": "real",
+    "corpo": [
+      "O Natal Dunas Encantadas tomou conta da beira-mar de Balneário Gaivota neste domingo (13). Famílias inteiras se reuniram na Passarela Central, na Avenida Beira Mar, para acompanhar a programação natalina do município, que começou no fim da tarde com recreação infantil e apresentações culturais e teve como ponto alto, às 20h, a chegada do Papai Noel e o acendimento das luzes de Natal.",
+      "O portal de entrada da cidade, todo iluminado e com o letreiro de Feliz Natal, virou cenário para as fotos do público. No desfile, personagens e renas animaram as crianças, e o palco montado na orla recebeu as apresentações da noite, com o painel do Natal Dunas Encantadas ao fundo e a criançada bem em frente, acompanhando tudo de perto.",
+      "Do palco, o apresentador do evento, Jorge Pimentel, agradeceu a presença do Portal LivreSom na cobertura da festa, reconhecendo o trabalho de divulgação do Natal de Balneário Gaivota para toda a região. A programação da noite previa ainda, às 20h30, o show da Banda Codinome Zé para fechar a celebração.",
+      "O Portal LivreSom esteve presente registrando tudo: as imagens e a reportagem são de Maikon Cristian, que acompanhou a festa no meio do público, mostrando de perto a iluminação, o desfile, o palco e a emoção das famílias gaivotenses na chegada do Papai Noel.",
+      "Por Maikon Cristian — Portal LivreSom. Imagens e reportagem: Maikon Cristian. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Portal LivreSom — cobertura própria",
+    "fonte_url": "https://portal.livresom.com/noticias/natal-dunas-encantadas-balneario-gaivota-papai-noel.html",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 94,
+    "img_alt": "Palco do Natal Dunas Encantadas em Balneário Gaivota com público e crianças em frente, foto de Maikon Cristian",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "label": "Cidade · Balneário Gaivota · 13/12, 20:20",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "enfermeiras-balneario-gaivota-curso-manejo-clinico-aps-florianopolis",
     "titulo": "Enfermeiras de Balneário Gaivota participam de curso de aperfeiçoamento em manejo clínico na Atenção Primária, em Florianópolis",
     "subtitulo": "Aline Barrim, Daiane Daboit e Lara Just representaram o município de 9 a 12 de dezembro, com foco em hipertensão, diabetes e ciclo gravídico-puerperal",
