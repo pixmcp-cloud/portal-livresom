@@ -28,7 +28,8 @@ try:
             print('BOUNDS '+name+' '+json.dumps(page.evaluate("""()=>Object.fromEntries(['.masthead-top','.logo-row','.main-nav','.pl-filters-compact','.pl-compact-controls','.pl-web-radio','.pl-news-bar','.card-fixado','.pl-ad-feed'].map(sel=>{const r=document.querySelector(sel).getBoundingClientRect();return [sel,{x:r.x,y:r.y,width:r.width,height:r.height}]}))""")),flush=True)
             bottom=page.locator('#news-grid > .pl-ad-feed').bounding_box()
             height=min(1800,max(h,int(bottom['y']+bottom['height']+10)))
-            shot=page.screenshot(type='jpeg',quality=64,clip={'x':0,'y':0,'width':w,'height':height})
+            page.set_viewport_size({'width':w,'height':height})
+            shot=page.screenshot(type='jpeg',quality=64)
             encoded=base64.b64encode(shot).decode()
             for i in range(0,len(encoded),3000):
                 print(f'PLSHOT:{name}:{i//3000}:{encoded[i:i+3000]}',flush=True)
