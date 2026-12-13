@@ -1,0 +1,38 @@
+name: TV AMESC - atualizar a cada edição
+on:
+  push:
+    branches: [main]
+    paths: ['noticias.json','feed.xml','videos.html','tools/tv-amesc-editorial.json','tools/tv-amesc-sources.json','.github/workflows/tv-amesc.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tv-amesc-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Test and refresh current main
+        run: |
+          set -euo pipefail
+          git config user.name "Portal LivreSom TV AMESC"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main --depth=1
+            git checkout -B tv-refresh origin/main
+            python3 tools/test_tv_amesc.py
+            python3 tools/atualizar-tv-amesc.py
+            python3 tools/verify_portal.py
+            git add tv-amesc.json LOG-MESTRE-PORTAL.md
+            git commit -m "TV AMESC: atualizar catálogo da edição"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Edição concorrente: refazer sem force."
+          done
+          exit 1

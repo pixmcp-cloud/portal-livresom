@@ -1,0 +1,18 @@
+name: QA TV AMESC - testes e consulta real
+on:
+  push:
+    branches: [qa/tv-amesc-20261213]
+    paths: ['.github/workflows/qa-tv-amesc.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/test_tv_amesc.py
+      - run: python3 tools/verify_portal.py
+      - run: python3 tools/atualizar-tv-amesc.py --dry-run
