@@ -46,7 +46,15 @@ function clock(){const t=today();if(t!==current){const follow=day===current;curr
 $('ed-prev').addEventListener('click',()=>setDay(shift(day,-1)));$('ed-next').addEventListener('click',()=>setDay(shift(day,1)));$('ed-today').addEventListener('click',()=>setDay(current));$('ed-picker').addEventListener('change',e=>setDay(e.target.value));
 document.querySelector('.main-nav a[href="#escolas"]')?.addEventListener('click',e=>{e.preventDefault();cat='escolas';city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
 function syncCategoryURL(){const u=new URL(location.href);if(cat!=='todas')u.searchParams.set('categoria',cat);else u.searchParams.delete('categoria');history.replaceState(null,'',u)}
-nav.forEach(b=>b.addEventListener('click',()=>{cat=b.dataset.filter;city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})}));select?.addEventListener('change',()=>{city=select.value;if(cat!=='politica')cat='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
+function resetHome(e){
+ e?.preventDefault();cat='todas';city='todas';day=current;
+ const u=new URL(location.href);for(const key of ['categoria','dia','busca'])u.searchParams.delete(key);u.hash='';history.replaceState(null,'',u);
+ const search=$('pl-busca-input'),clear=$('pl-busca-limpar');if(search&&search.value){search.value='';if(clear)clear.click();search.blur()}
+ render();window.scrollTo({top:0,behavior:'auto'});
+}
+nav.forEach(b=>b.addEventListener('click',e=>{if(b.dataset.filter==='todas'){resetHome(e);return}cat=b.dataset.filter;city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})}));
+document.querySelector('.masthead .logo')?.addEventListener('click',resetHome);
+select?.addEventListener('change',()=>{city=select.value;cat='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
 $('home-previous')?.addEventListener('click',()=>setDay(shift(day,-1)));
 const archiveToggle=$('pl-date-toggle'),archiveControls=$('pl-archive-controls');
 archiveToggle?.addEventListener('click',()=>{if(!archiveControls)return;archiveControls.hidden=!archiveControls.hidden;archiveToggle.setAttribute('aria-expanded',String(!archiveControls.hidden));if(!archiveControls.hidden)$('ed-picker')?.focus()});
