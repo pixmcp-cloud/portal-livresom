@@ -1325,3 +1325,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Validação: tools/editorial_municipal.py executado (derivados sitemap.xml e cidades/criciuma.html), tools/verify_portal.py PASS (208 registros, 210 páginas, 18 opções, assets protegidos) e auditoria-portal.py sem aumento de contadores (filtro quebrado 12 e capas repetidas 2, pré-existentes).
 - Instagram: sem carrossel novo nesta hora — limite diário (429) segue com fila pronta do clube de tiro (13h46); matéria das 15h entra na fila para a próxima janela que liberar, sem gerar novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h).
 - Pendências reais: item 158 da coleta (INMET amarelo terça 15/12) para edição mais perto da data; itens antigos sem confirmação em fonte original seguem pendentes.
+
+## 2026-12-13 15:00 (Brasília) — Edição das 15h: publicação e verificação ao vivo (Muse)
+- Publicação: commit d242ba6115ee (11 arquivos, Git Data API, sem force push, sobre 3c0ceacac062 — Modo Diversidade do GPT preservado). Verificação ao vivo após propagação do deploy: noticias.json 208 registros, Alpha fixada em 1º e matéria das 15h em 2º; página HTTP 200 com exatamente uma meta portal:audio; MP3 HTTP 200 audio/mpeg (723.309 bytes) com MD5 igual ao local; imagem WebP HTTP 200 (121.008 bytes); feed.xml ao vivo (64.251 bytes) com primeira entrada = matéria das 15h.
+- IndexNow: ping da URL nova falhou nas duas tentativas (RemoteDisconnected, sem resposta do api.indexnow.org) — registrado, edição mantida; repingar na próxima edição junto das URLs novas.
+- Coleta: item 160 marcado PUBLICADO com o slug; item 158 segue pendente. Instagram segue com fila por limite diário (429), matéria das 15h aguardando a próxima janela, sem gerar carrossel novo.
