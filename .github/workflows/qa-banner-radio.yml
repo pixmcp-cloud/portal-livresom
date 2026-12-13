@@ -1,0 +1,76 @@
+name: QA banner aprovado e cabeçalho AMESC
+on:
+  push:
+    branches: [qa/banner-radio-oficial-20261212]
+    paths: ['.github/workflows/qa-banner-radio.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify_portal.py
+      - run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          python3 -m playwright install chromium
+      - run: python3 tools/test_layout_navfix.py
+      - name: Validate exact approved art and one-line masthead
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from datetime import datetime
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from functools import partial
+          from threading import Thread
+          from playwright.sync_api import sync_playwright
+          import json,hashlib,shutil,base64
+          root=Path('.').resolve()
+          day=max(x['data'] for x in json.loads((root/'noticias.json').read_text()))
+          assert hashlib.sha256((root/'images/banner-web-radio-oficial.webp').read_bytes()).hexdigest()=='1795a76af46a96f24035adde754790c7afcf2a47bf299597452c5043f0eca70d'
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a): pass
+          server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(root)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          url='http://127.0.0.1:'+str(server.server_port)
+          try:
+              with sync_playwright() as pw:
+                  browser=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+                  for w in (320,390,1440):
+                      ctx=browser.new_context(viewport={'width':w,'height':900},timezone_id='America/Sao_Paulo',service_workers='block')
+                      p=ctx.new_page()
+                      p.clock.set_fixed_time(datetime.fromisoformat(day+'T12:00:00-03:00'))
+                      requested=[]
+                      p.on('request',lambda req:requested.append(req.url))
+                      p.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') else r.abort())
+                      p.goto(url+'/',wait_until='domcontentloaded')
+                      p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                      img=p.locator('.pl-radio-banner img')
+                      img.evaluate('(e)=>e.decode()')
+                      assert img.evaluate('(e)=>e.naturalWidth===400&&e.naturalHeight===85')
+                      assert p.locator('.pl-radio-banner button').is_disabled()
+                      assert p.locator('.pl-radio-banner button').inner_text()=='Em breve'
+                      assert p.locator('.masthead-place').inner_text()=='AMESC'
+                      assert p.locator('.masthead-top #mini-temp,.masthead-top #mini-cond').count()==0
+                      assert not any('tempo-api.php' in x for x in requested)
+                      top=p.locator('.masthead-top').bounding_box()
+                      a=p.locator('#pl-date-toggle').bounding_box()
+                      b=p.locator('.masthead-place').bounding_box()
+                      assert top['height']<38,(w,top)
+                      assert abs((a['y']+a['height']/2)-(b['y']+b['height']/2))<3,(a,b)
+                      assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                      assert p.locator('.main-nav a[href="/tempo.html"]').count()==1
+                      assert p.locator('#pl-play-all').is_enabled()
+                      print('PASS banner and single line',w,'px',p.locator('.masthead-top').inner_text(),flush=True)
+                      if w==390:
+                          data=base64.b64encode(p.screenshot(type='jpeg',quality=65)).decode()
+                          for i in range(0,len(data),3000): print('PLSHOT:'+str(i//3000)+':'+data[i:i+3000],flush=True)
+                          print('PLSHOT_END:'+str(len(data)),flush=True)
+                      ctx.close()
+                  browser.close()
+          finally:
+              server.shutdown()
+          PY
