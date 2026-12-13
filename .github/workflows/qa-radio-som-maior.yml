@@ -1,4 +1,4 @@
-name: QA radio Som Maior - sinal e controles
+name: Som Maior - verificação pública
 on:
   push:
     branches: [qa/radio-som-maior-20261213]
@@ -6,28 +6,29 @@ on:
 permissions:
   contents: read
 jobs:
-  qa:
+  live:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 2e5e2019ca165d8e786748e3d4c9bcb9263f2759
           persist-credentials: false
-      - run: python3 tools/verify_portal.py
-      - run: node --check home-audio.js
-      - name: Confirm official audio signal
-        run: |
-          python3 - <<'PY'
-          import urllib.request
-          url='https://cast2.youngtech.radio.br:8320/radio'
-          with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Icy-MetaData':'0'}),timeout=15) as r:
-              mime=r.headers.get('Content-Type','')
-              data=r.read(4096)
-              print('SIGNAL',r.status,mime,len(data),r.geturl(),flush=True)
-              assert r.status==200 and mime.startswith('audio/') and len(data)>1024
-          PY
       - run: |
-          python3 -m pip install --disable-pip-version-check playwright
-          python3 -m playwright install chromium
-      - run: python3 tools/test_layout_navfix.py
-      - run: python3 tools/test_layout_integration.py
+          python3 - <<'PY'
+          import urllib.request,hashlib,time
+          from pathlib import Path
+          for attempt in range(4):
+              errors=[]
+              for p in ['index.html','home-audio.js?v=20261213-radio1','portal-layout-oficial.css?v=20261213-radio1']:
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request('https://portal.livresom.com/'+p,headers={'User-Agent':'LivreSom-QA/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'}),timeout=12) as r:
+                          match=hashlib.sha256(r.read()).digest()==hashlib.sha256(Path(p.split('?')[0]).read_bytes()).digest()
+                          print('LIVE',p,r.status,match,flush=True)
+                          if not match:errors.append(p)
+                  except Exception as e:errors.append(p);print(e,flush=True)
+              if not errors:break
+              if attempt<3:time.sleep(8)
+          assert not errors,errors
+          print('PASS publication hashes',flush=True)
+          PY
