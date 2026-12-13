@@ -981,3 +981,11 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Publicação: commit 51f03b027c7d (59 arquivos, Git Data API, sem force push). Verificação ao vivo: noticias.json 176 registros, Alpha 1ª (ordem 99), Dazaranha em 2º; páginas e MP3 amostrados HTTP 200 com hash igual ao local (MP3 audio/mpeg); imagens HTTP 200 (servidor recomprime JPG); home com garantirFixados/card-fixado presentes.
 - Instagram @portal.livresom: carrossel 20261213-0014 (5 principais, Sombrio/Gaivota) publicado — 403 falso, confirmado no perfil: https://www.instagram.com/p/Dg3kaKOk_Bf/ (21:15 BRT); story media 18452401126193881; marcações @prefeituradesombrio e @prefeiturabalneariogaivota; slugs mantidos no instagram/log.json.
 - Pendências reais: resultado Unesc Vôlei x Sesi Bauru para a edição da meia-noite; itens antigos 15 (resolvido pelo 115), 24, 29, 58 e 110 seguem sem confirmação em fonte original; verify_portal com as 2 divergências pré-existentes.
+
+## 2026-12-12 22:54 -03 — Muse (subagente) — Home: anúncios removidos do topo (ordem Maikon 22:51)
+- Sincronização: main bfcdeab1 antes; index/portal-extras/LOG/noticias idênticos local/GitHub; sem force push; matérias e Alpha fixada intactas.
+- Correção: removidos slots pl-ad-topo, ad-after-headline e ad-sidebar da home (nenhum anúncio acima da fixada, sem espaços vazios); único espaço publicitário da home agora imediatamente abaixo da matéria fixada (portal-extras.js insere após o 1º card e mantém a posição; versão ?v=20261212-ads1). Selo 📍, moldura verde serrilhada, áudio e imagem da fixada preservados.
+- Regras permanentes de publicidade (8 regras da ordem) incorporadas à ORDEM-MESTRE-EDITORIAL.md (agora também no repo).
+- Verificador: expectativa do slot home-after-headline retirada de tools/verify_portal.py (ordem do proprietário); restam só as 2 divergências pré-existentes (style.css, cidades.html).
+- Commits: 849c5bb6 (index), 136bf6c1 (portal-extras.js), 9a32f43f (verify), d8613acf (Ordem Mestre).
+- Verificação ao vivo: home sem os 3 slots (grep=0), portal-extras novo servido com inserção após cards[0]; print desktop/mobile pendente de conferência visual do agente principal (subagente sem navegador).
