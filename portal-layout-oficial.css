@@ -132,3 +132,12 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 
 #inicio .pl-radio-instagram{position:relative;display:block;width:100%;height:100%;cursor:pointer;text-decoration:none}
 #inicio .pl-radio-instagram:focus-visible,#inicio .masthead .logo[data-pl-instagram]:focus-visible{outline:2px solid #ff9da2;outline-offset:-3px}
+
+/* Som Maior: botão independente sobre o banner; arte e link Instagram preservados. */
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play{position:absolute;z-index:2;right:8%;top:11%;width:clamp(44px,13vw,60px);height:clamp(44px,13vw,60px);padding:0;border:2px solid #ffc6c8;border-radius:50%;background:radial-gradient(circle at 36% 20%,#fff1ed 0%,#ff7776 13%,#e72e36 38%,#a00612 67%,#57030a 100%);color:#fff;box-shadow:0 4px 0 #4c080a,0 5px 10px #000b,inset 0 1px 4px #fff9;display:grid;place-items:center;cursor:pointer;font-size:clamp(19px,6vw,28px);line-height:1;text-shadow:0 2px 3px #520008}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play:active{transform:translateY(2px);box-shadow:0 1px 0 #4c080a}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play:focus-visible{outline:2px solid white;outline-offset:2px}
+#inicio .pl-web-radio.pl-radio-banner .pl-radio-status{left:auto;right:1%;top:auto;bottom:1%;width:39%;height:auto;padding:2px 3px;background:#191419;color:#fff;font-size:clamp(8px,2.2vw,12px);line-height:1.15;white-space:nowrap}
+#inicio #pl-radio-feedback,#inicio #pl-radio-fallback{margin:0 auto 6px;text-align:center;font-size:12px;max-width:calc(100% - 24px);color:#eee}
+#inicio #pl-radio-fallback:not([hidden]){display:block;text-decoration:underline}
+#inicio #pl-radio-feedback[hidden],#inicio #pl-radio-fallback[hidden]{display:none!important}

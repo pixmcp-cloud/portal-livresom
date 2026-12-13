@@ -501,3 +501,5 @@ Cabeçalho da home: uma única linha com data, atualização e AMESC, sem temper
 Selos de editoria oficiais: usar a categoria real da matéria, com selo compacto colorido nos cards, sem alterar as categorias editoriais, preservar data/hora e a fixação. Não alterar o padrão visual sem autorização.
 
 - Autorização Maikon 13/12/2026: capa/logomarca da home e banner Web Rádio apontam para https://www.instagram.com/portal.livresom/; preferir aplicativo no celular e manter fallback HTTPS. Início restaura filtros. Rádio permanece Em breve. Preservar os links e a arte; não alterar sem autorização.
+
+- Autorização 13/12/2026: botão Play circular 3D sobre banner Web Rádio, independente do clique Instagram. Transmissão externa identificada Som Maior 100,7 FM, fonte oficial https://www.sommaiorfm.com.br/mobile/ e streaming https://cast2.youngtech.radio.br:8320/radio. Não chamar de rádio própria; preservar arte, Instagram e exclusividade com MP3 das notícias. Não restaurar selo Em breve sobre o controle. Sem autoplay.
