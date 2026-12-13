@@ -41,3 +41,18 @@ Código da home e amostras de artigos sem tag GA4 na auditoria; política de pri
 
 ## Checkpoint e continuidade
 A01 60%, A02 15%, A03–A09 0%; progresso ponderado estimado 9%, restante 91%. Ordem documental concluída. Próximo passo: obter relatórios de indexação Páginas e Sitemaps, inspeção amostral de URLs e inventário GA4; aceitar exportações/capturas, sem criar nova propriedade, sem gastos. Desempenho Web inicial já registrado. Registrar novas evidências antes de recalcular.
+
+## A03.1/A05.1 — candidato QA 2026-12-13 02:48 BRT
+- A03: contrato municipal comum, 12 recuperações verificadas em lógica, quatro associações explícitas; regressão em navegador/data/busca/Alpha/áudio pendente. A05: links Salvetti, 17 arquivos estáticos e sitemap coerentes; relacionadas no gerador, validação HTML/JS e geração incremental pendentes. A06: preparação das páginas sem publicação. Status: candidato QA, não homologado. Pesos originais mantidos; A01 60%, A02 15%; sem nova consulta administrativa.
+
+- 2026-12-13 02:51 BRT — Progresso estimado pelos pesos oficiais: A01 60%, A02 15%, A03 85%, A05 75%, A06 55%, demais 0%. Geral ponderado 33,1%; restante 66,9%. A03.1/A05.1 candidato QA; 289 asserções em dois lotes JS, não são casos únicos; 17 arquivos comparados, 165 links internos, sitemap 214; relacionadas piloto e ferramenta seletiva. Homologação integral e publicação pendentes. Não repetir testes já comprovados sem motivo; executar guard e regressão real em navegador antes de autorizar promoção.
+
+## A03.2/A05.2 — 2026-12-13 02:56 BRT
+Homologação direcionada QA aprovada: 137 verificações reais Chromium em dois runs SUCCESS (49073921734, 49074068181), guard, gerador incremental e pilotos. A03 95%, A05 90%, A06 75%, A01 60%, A02 15%, demais 0%; estimativa ponderada 38,3% / restante 61,7%. Pendências: integrar atualização incremental às rotinas editoriais, resolver/aposentar com segurança gerador legado sem template, reconciliação e validação pública após autorização. Não repetir casos homologados salvo alteração relevante. Sem publicação ou gastos.
+
+## A03.3/A05.3 — 2026-12-13 02:59 BRT
+Candidato de integração editorial: finalização municipal obrigatória pelo guard; comandos legados de mutação aposentados sem recriar template; regras Muse/Editorial e checklist de promoção. Homologação nova pendente, sem publicação.
+
+- 2026-12-13 03:01 BRT — A03.3/A05.3 homologadas no escopo QA: 14 novos checks em dois workflows SUCCESS (49074341677 e 49074460661). Finalização incremental e bloqueios integrados ao contrato editorial e guard; dependência do gerador antigo contornada por aposentadoria segura, sem reconstrução. A01 60%, A02 15%, A03 98%, A05 95%, A06 90%, demais 0%; geral 41,0% / restante 59,0% pelos pesos oficiais. Pendências: confirmar adoção do agente externo, sincronizar main, obter autorização e validar produção; nenhuma promoção nesta etapa. Preservar evidências anteriores.
+
+- 2026-12-13 03:03 BRT — Promoção autorizada pelo titular; main base 2fb77a74bd33ce5aea5d049f3b61b88a07262a70, candidato 206a873e0b37d33a53568670daf7da4fb0fd10e6, sem concorrência. Promoção somente dos arquivos homologados, excluídos workflows exclusivos de QA. Validação pública e adoção efetiva Muse ainda pendentes; manter progresso anterior até evidência.

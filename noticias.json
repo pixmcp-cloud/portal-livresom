@@ -36,6 +36,7 @@
   },
   {
     "slug": "natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo",
+    "cidades_keys": ["sombrio","gaivota"],
     "titulo": "Natal em Sombrio e Balneário Gaivota: CDL divulga horário do comércio e domingo tem Papai Noel nas duas cidades",
     "subtitulo": "Comércio de Sombrio abre neste domingo das 17h às 22h; Operação Noel distribui brinquedos às 19h na Rua Coberta e Gaivota abre o 6º Natal Dunas Encantadas às 17h",
     "cidade": "Sombrio",
@@ -2425,6 +2426,7 @@
   },
   {
     "slug": "proerd-forma-529-alunos-quatro-cidades-regiao",
+    "cidades_keys": ["passo-de-torres","sao-joao-do-sul","praia-grande","morro-grande"],
     "titulo": "Proerd forma 529 alunos em quatro cidades da região em três dias",
     "subtitulo": "Formaturas da Polícia Militar reuniram estudantes de Passo de Torres, São João do Sul, Praia Grande e Morro Grande entre 1º e 3 de dezembro",
     "cidade": "Passo de Torres",
@@ -3445,6 +3447,7 @@
   },
   {
     "slug": "rodovia-timbe-do-sul-morro-grande-alfredo-biava",
+    "cidades_keys": ["timbe-do-sul","morro-grande"],
     "titulo": "Rodovia que liga Timbé do Sul a Morro Grande passa a se chamar Rodovia Intermunicipal Alfredo Biava",
     "subtitulo": "Lei nº 2.324/2026, sancionada em 24 de novembro, dá nome ao trecho da via situado no território timbeense",
     "cidade": "Timbé do Sul",
@@ -4129,6 +4132,7 @@
     "resumo": "Concorrência eletrônica 020/2026, de R$ 578.216,00, contrata projetos da rodovia, da ponte e estudo ambiental.",
     "secao": "lateral",
     "slug": "licitacao-rodovia-acesso-ii-sombrio-gaivota",
+    "cidades_keys": ["sombrio","gaivota"],
     "subtitulo": "",
     "titulo": "Licitação de R$ 578 mil prevê projetos da Rodovia de Acesso II entre Sombrio e Gaivota, com ponte sobre o Rio Caverá",
     "img_alt": "Licitação de R$ 578 mil prevê projetos da Rodovia de Acesso II entre Sombrio e Gaivota, com ponte sobre o Rio Caverá — Sombrio"

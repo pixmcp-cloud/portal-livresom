@@ -137,7 +137,7 @@ Ordem: (1) sincronizar GitHub, (2) consultar Log Mestre, (3) pesquisar notícias
 (4) verificar informações, (5) eliminar duplicidades, (6) produzir textos,
 (7) preparar imagens autorizadas, (8) gerar narrações, (9) criar páginas individuais,
 (10) atualizar noticias.json e blocos editoriais autorizados, (11) atualizar metadados e
-sitemaps, (12) executar validação de integridade, (13) conferir diff do Git,
+sitemaps, (12) executar finalização municipal e validação de integridade, (13) conferir diff do Git,
 (14) publicar pelo fluxo oficial do GitHub, (15) confirmar sincronização com a Hostinger,
 (16) testar no endereço público, (17) registrar no Log Mestre.
 Executar obrigatoriamente: `python tools/verify_portal.py`. Quando pertinente, testes de
@@ -193,3 +193,16 @@ DOCUMENTE TODAS AS AÇÕES.
 6. Não considerar alteração homologada só porque funciona tecnicamente: avaliar estética, usabilidade e experiência do leitor.
 7. Não criar novos espaços publicitários nem alterar posicionamento sem autorização expressa do Maikon.
 8. Na home: nenhum anúncio acima da matéria fixada; apenas um espaço, imediatamente abaixo dela.
+
+
+### Finalização municipal obrigatória (A03.3/A05.3)
+
+Depois de criar as páginas individuais, atualizar noticias.json, metadados, RSS/áudio conforme contratos existentes e os dois sitemaps editoriais, antes de conferir o diff:
+
+```bash
+python3 tools/editorial_municipal.py
+```
+
+Este comando atualiza somente os 17 arquivos de `cidades/` e as entradas municipais de `sitemap.xml`, executa o guard oficial e restaura esses derivados se a validação falhar. `python3 tools/editorial_municipal.py --check` é somente leitura; o guard `python3 tools/verify_portal.py` também bloqueia arquivos municipais desatualizados. Usar Python 3 e Node.js já disponíveis no ambiente; se faltarem, interromper e registrar, sem contratar serviços. Não executar `gerar-portal.py build` ou `add`: comandos legados bloqueados antes de qualquer escrita, pois o template não existe e o build integral ameaçaria o layout. Alias local: `python3 gerar-portal.py finalizar-edicao`.
+
+Para pauta envolvendo mais de um município, manter um único slug e URL, cidade principal e `cidades_keys` como lista de chaves oficiais distintas de cidades.json, com evidência editorial. Não deduzir município por ocorrência no texto. Notícias regionais sem relação municipal comprovada não recebem associação artificial. Nunca duplicar matérias, alterar a Alpha fixada nem regenerar páginas antigas em massa. Relacionadas podem ser atualizadas seletivamente com `node tools/atualizar-relacionadas.cjs SLUG` e `--check`, somente quando pertinente. O gerador municipal não toca RSS, imagens, áudio, home ou artigos. Se houver mudanças de main durante a edição, sincronizar e repetir apenas a finalização sobre a base atual; incluir derivados e Log Mestre no mesmo conjunto editorial autorizado. Contrato editorial promovido por autorização do titular em 13/12/2026; obrigatório na próxima edição sincronizada com a main. A adoção efetiva pelo agente externo deve ser registrada no Log Mestre; este procedimento não aciona o agente nem publica por si só.

@@ -52,7 +52,7 @@ MONITOR_LOG = BASE / "monitor-log.md"
 CIDADES_FILTRO = ["sombrio", "gaivota", "ararangua", "criciuma", "turvo",
                   "meleiro", "jacinto-machado", "praia-grande", "sao-joao-do-sul",
                   "ermo", "santa-rosa-do-sul", "passo-de-torres", "morro-grande",
-                  "timbe-do-sul", "arroio-do-silva", "torres", "regiao"]
+                  "timbe-do-sul", "arroio-do-silva", "torres", "maracaja", "regiao"]
 
 # Identidade visual HOMOLOGADA (Ordem Mestre Definitiva, 10/12/2026 — ChatGPT/
 # Commander restaurou; o gerador deve reproduzir exatamente esta identidade).
@@ -97,6 +97,17 @@ def slugify(texto):
     t = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
     t = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
     return t[:80] or "materia"
+
+
+def municipio_key(valor):
+    chave = slugify(str(valor or ""))
+    chave = {"balneario-gaivota": "gaivota", "balneario-arroio-do-silva": "arroio-do-silva", "torres-rs": "torres"}.get(chave, chave)
+    return chave if chave in CIDADES_FILTRO and chave != "regiao" else ""
+
+
+def municipios(a):
+    extras = a.get("cidades_keys", [])
+    return {k for k in (municipio_key(v) for v in [a.get("cidade_key"), a.get("cidade"), a.get("data_city")] + (extras if isinstance(extras, list) else [])) if k}
 
 
 def data_br(a):
@@ -367,14 +378,10 @@ def relacionadas(a, artigos):
     # elas não aparecem aqui e seus arquivos são feitos à mão
     cands = [x for x in artigos
              if x["slug"] != a["slug"] and not x.get("pagina_raiz")]
-    mesmas_cidade = [x for x in cands if x.get("cidade_key") == a.get("cidade_key")]
-    mesma_cat = [x for x in cands
-                 if x.get("categoria_key") == a.get("categoria_key")
-                 and x not in mesmas_cidade]
-    resto = [x for x in ordenar_recentes(cands)
-             if x not in mesmas_cidade and x not in mesma_cat]
-    escolha = (ordenar_recentes(mesmas_cidade)
-               + ordenar_recentes(mesma_cat) + resto)[:3]
+    propria = municipios(a)
+    def relevancia(x):
+        return 2 * bool(propria & municipios(x)) + bool(a.get("categoria_key") and x.get("categoria_key") == a.get("categoria_key"))
+    escolha = sorted(ordenar_recentes(cands), key=relevancia, reverse=True)[:3]
     cards = []
     for x in escolha:
         resumo = x["corpo"][0] if x.get("corpo") else x.get("resumo", "")
@@ -489,10 +496,11 @@ def render_artigo(a, artigos):
                       "morro-grande", "passo-de-torres", "praia-grande",
                       "santa-rosa-do-sul", "sao-joao-do-sul", "sombrio",
                       "timbe-do-sul", "torres", "turvo"}
-    if a.get("cidade_key") in _slugs_cidades:
+    chave = municipio_key(a.get("cidade")) or municipio_key(a.get("cidade_key"))
+    if chave in _slugs_cidades:
         tpl = tpl.replace(
             f" / {esc(a['cidade'])} / ",
-            f' / <a href="/cidades.html?cidade={a["cidade_key"]}">'
+            f' / <a href="/cidades/{chave}.html">'
             f"{esc(a['cidade'])}</a> / ", 1)
     tpl = tpl.replace(
         '<p class="byline">Por Maikon Cristian — Portal LivreSom</p>',
@@ -550,6 +558,9 @@ def render_sitemap(artigos):
                     "    <changefreq>weekly</changefreq>",
                     "    <priority>0.8</priority>",
                     "  </url>"]
+    for chave in sorted({k for a in artigos for k in municipios(a)}):
+        if (BASE / "cidades" / f"{chave}.html").is_file():
+            linhas += ["  <url>", f"    <loc>{SITE_URL}/cidades/{chave}.html</loc>", "  </url>"]
     linhas.append("</urlset>")
     return "\n".join(linhas) + "\n"
 
@@ -604,7 +615,14 @@ def atualizar_app_js(artigos):
 
 
 # ------------------------------------------------------------------- build
+def bloquear_geracao_legada():
+    raise SystemExit("BLOQUEADO: build/add integral aposentado; template legado ausente e layout protegido. "
+                     "Crie a página individual e atualize o catálogo/sitemaps pelo fluxo Muse; "
+                     "execute python tools/editorial_municipal.py. Sem alterações realizadas.")
+
+
 def build():
+    bloquear_geracao_legada()
     artigos, site = carregar()
     print(f"{len(artigos)} matérias em noticias.json")
     # 1. index.html (só blocos marcados)
@@ -852,6 +870,7 @@ def validar(artigos=None):
 
 # ---------------------------------------------------------------------- add
 def add(args):
+    bloquear_geracao_legada()
     artigos, _ = carregar()
     slug = slugify(args.titulo)
     if slug in PRESERVAR_PAGINAS:
@@ -866,7 +885,10 @@ def add(args):
     except Exception:
         w, h = 1200, 630
     hoje = date.today().isoformat()
-    cidade_key = slugify(args.cidade)
+    extras_invalidas = [v for v in args.cidade_extra if not municipio_key(v)]
+    if extras_invalidas:
+        raise SystemExit("ERRO: município adicional desconhecido: " + ", ".join(extras_invalidas))
+    cidade_key = municipio_key(args.cidade) or "regiao"
     if cidade_key not in CIDADES_FILTRO:
         print(f"AVISO: cidade '{args.cidade}' fora do filtro "
               f"({', '.join(CIDADES_FILTRO)}); usando 'regiao'")
@@ -877,6 +899,7 @@ def add(args):
         "subtitulo": args.subtitulo or "",
         "cidade": args.cidade,
         "cidade_key": cidade_key,
+        "cidades_keys": sorted({municipio_key(v) for v in args.cidade_extra if municipio_key(v)}),
         "categoria": args.categoria,
         "categoria_key": slugify(args.categoria),
         "data": args.data or hoje,
@@ -952,14 +975,16 @@ def add(args):
 def main():
     ap = argparse.ArgumentParser(description="Gerador do Portal LivreSom")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("build", help="regenera index + matérias + sitemaps e valida")
-    sub.add_parser("validar", help="só valida o que está gerado")
-    pa = sub.add_parser("add", help="adiciona uma matéria e regenera tudo")
+    sub.add_parser("build", help="legado bloqueado: use finalizar-edicao")
+    sub.add_parser("validar", help="guard oficial e SEO municipal, somente leitura")
+    sub.add_parser("finalizar-edicao", help="atualização incremental local e guard oficial")
+    pa = sub.add_parser("add", help="legado bloqueado: siga o fluxo Muse")
     pa.add_argument("--titulo", required=True)
     pa.add_argument("--resumo", required=True)
     pa.add_argument("--fonte", required=True)
     pa.add_argument("--fonte-url", required=True)
     pa.add_argument("--cidade", required=True)
+    pa.add_argument("--cidade-extra", action="append", default=[], help="Município adicional confirmado; repetir para cada município")
     pa.add_argument("--categoria", required=True)
     pa.add_argument("--imagem", required=True)
     pa.add_argument("--imagem-credito", default="Imagem ilustrativa")
@@ -983,7 +1008,9 @@ def main():
         ok = validar(artigos)
         sys.exit(0 if ok else 1)
     if args.cmd == "validar":
-        sys.exit(0 if validar() else 1)
+        sys.exit(subprocess.call([sys.executable, str(BASE / "tools" / "editorial_municipal.py"), "--check"], cwd=BASE))
+    if args.cmd == "finalizar-edicao":
+        sys.exit(subprocess.call([sys.executable, str(BASE / "tools" / "editorial_municipal.py")], cwd=BASE))
     if args.cmd == "add":
         add(args)
 

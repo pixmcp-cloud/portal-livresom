@@ -12,11 +12,11 @@
     var d = p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : (r.data || '');
     return r.hora ? d + ' hr' + r.hora : d;
   }
-  function urlMateria(r) { return '/noticias/' + r.slug + '.html'; }
+  function urlMateria(r) { return window.PortalMunicipios.url(r); }
   function urlImagem(r) {
     var img = r.imagem;
     if (typeof img !== 'string' || !/^[a-zA-Z0-9_.-]+\.(?:jpg|jpeg|png|webp)$/i.test(img) || img.indexOf('..') !== -1) return null;
-    return '/images/' + img;
+    return (r.pagina_raiz ? '/' : '/images/') + img;
   }
   function ordenar(records) {
     return records.slice().sort(function (a, b) {
@@ -34,17 +34,7 @@
       return termos.every(function (t) { return alvo.indexOf(t) !== -1; });
     }));
   }
-  var ALIASES = {
-    'arroio-do-silva': ['balneario arroio do silva', 'arroio do silva'],
-    'gaivota': ['balneario gaivota', 'gaivota'],
-    'torres': ['torres', 'torres/rs']
-  };
-  /* cidade_key nem sempre vem preenchido (muita matéria regional): casa também pelo nome. */
-  function pertenceCidade(r, slug, nome) {
-    if (r.cidade_key === slug) return true;
-    var nomes = ALIASES[slug] || [normalizar(String(nome || '').replace(/\/RS$/, ''))];
-    return nomes.indexOf(normalizar(r.cidade)) !== -1;
-  }
+  function pertenceCidade(r, slug, nome) { return window.PortalMunicipios.belongs(r, slug); }
   function criarCard(r) {
     var card = document.createElement('article');
     card.className = 'news-card pl-card';

@@ -79,3 +79,18 @@ Consultar [Estado oficial do Portal LivreSom](docs/ESTADO-OFICIAL-PORTAL.md) ant
 
 ## Ampliação de cobertura — Maracajá (11/12/2026)
 Maracajá integra os 15 municípios da AMESC; cobertura total: 17 municípios (AMESC + Criciúma e Torres), 18 opções no filtro contando Todas. Slug maracaja, código IBGE 4210407. Muse deve incluir a prefeitura, Câmara, comunidade e fontes locais na pesquisa diária, classificar cidade_key/data_city como maracaja quando pertinente, sem inventar matérias ou alterar as antigas. Cobertura comercial municipal disponível nas mesmas condições existentes, sem mudança de preços. Indicadores SIDRA oficiais de 2010, 2022 e estimativa 2026; radar e MET usam ponto municipal aproximado -28.8475, -49.4539. Não atribuir previsão a estação local. Preservar os demais municípios.
+
+
+## Fluxo editorial incremental — oficial
+
+### Finalização municipal obrigatória (A03.3/A05.3)
+
+Depois de criar as páginas individuais, atualizar noticias.json, metadados, RSS/áudio conforme contratos existentes e os dois sitemaps editoriais, antes de conferir o diff:
+
+```bash
+python3 tools/editorial_municipal.py
+```
+
+Este comando atualiza somente os 17 arquivos de `cidades/` e as entradas municipais de `sitemap.xml`, executa o guard oficial e restaura esses derivados se a validação falhar. `python3 tools/editorial_municipal.py --check` é somente leitura; o guard `python3 tools/verify_portal.py` também bloqueia arquivos municipais desatualizados. Usar Python 3 e Node.js já disponíveis no ambiente; se faltarem, interromper e registrar, sem contratar serviços. Não executar `gerar-portal.py build` ou `add`: comandos legados bloqueados antes de qualquer escrita, pois o template não existe e o build integral ameaçaria o layout. Alias local: `python3 gerar-portal.py finalizar-edicao`.
+
+Para pauta envolvendo mais de um município, manter um único slug e URL, cidade principal e `cidades_keys` como lista de chaves oficiais distintas de cidades.json, com evidência editorial. Não deduzir município por ocorrência no texto. Notícias regionais sem relação municipal comprovada não recebem associação artificial. Nunca duplicar matérias, alterar a Alpha fixada nem regenerar páginas antigas em massa. Relacionadas podem ser atualizadas seletivamente com `node tools/atualizar-relacionadas.cjs SLUG` e `--check`, somente quando pertinente. O gerador municipal não toca RSS, imagens, áudio, home ou artigos. Se houver mudanças de main durante a edição, sincronizar e repetir apenas a finalização sobre a base atual; incluir derivados e Log Mestre no mesmo conjunto editorial autorizado. Contrato editorial promovido por autorização do titular em 13/12/2026; obrigatório na próxima edição sincronizada com a main. A adoção efetiva pelo agente externo deve ser registrada no Log Mestre; este procedimento não aciona o agente nem publica por si só.
