@@ -537,3 +537,5 @@ Para pauta envolvendo mais de um município, manter um único slug e URL, cidade
 - Ordem visual do titular: no menu móvel da home, quando Esporte está ativo, não mostrar linha vermelha ou fundo ativo na aba Esporte; manter indicação vermelha exclusivamente em Mais. Preservar posição, filtro, acessibilidade e demais estados; CSS nav9.
 
 - Ordem do titular: primeira linha do menu móvel da home = Início, POLÍTICA, Esporte, Tempo, Mais. Manter o destaque vermelho da seleção Esporte somente em Mais. CSS oficial nav10; demais itens intactos.
+
+- Ordem do titular: tema claro fixo na home (fundo branco, texto escuro, menu claro, detalhes vermelhos). Preservar a arte original do logotipo, rádio, publicidade, moldura Alpha, ordem Início/POLÍTICA/Esporte/Tempo/Mais e destaque em Mais. Versão CSS portal-layout-oficial.css?v=20261213-light1. Não reintroduzir tema escuro na home. Não modificar serviços especializados.

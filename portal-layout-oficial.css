@@ -1,5 +1,5 @@
 /* QA — layout oficial Maikon 12/12/2026. Home only. Original brand bitmap, never redrawn. */
-body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
+body#inicio{background:#fff;color:#222;color-scheme:light}
 #inicio .masthead-top{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;padding:5px 12px;gap:4px 12px;font-size:11px;line-height:1.35;border-bottom:1px solid #444}
 #inicio .masthead-date{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 8px}
 #inicio .masthead-place{margin:0;font-size:inherit}
@@ -153,3 +153,29 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .pl-web-radio.pl-radio-banner .pl-radio-status{z-index:2;left:66.8%;right:10.8%;width:auto;bottom:3%;padding:1px 2px;background:#27090a;color:#ffe66c;font-size:clamp(7px,1.85vw,12px);font-weight:700}
 #inicio .pl-radio-banner .pl-radio-coming{position:absolute;z-index:2;left:30.8%;bottom:5%;width:31%;padding:2px 0;background:#e4ad41;color:white;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);text-align:center;font-size:clamp(10px,3vw,21px);font-weight:900;font-style:italic;line-height:1.05;white-space:nowrap;isolation:isolate}
 #inicio .pl-radio-banner .pl-radio-coming::before{content:"";position:absolute;inset:1px 2px;background:linear-gradient(#c80009,#8e0000);clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);z-index:-1}
+
+/* Tema claro autorizado pelo titular; somente cores, preservando a marca e a geometria. */
+#inicio .masthead,#inicio .masthead-top{background:#fff;color:#333}
+#inicio .masthead-top{border-bottom-color:#dedede}
+#inicio .masthead-place,#inicio .masthead .tagline{color:#333}
+#inicio .masthead .main-nav.pl-nav-ready{background:#fff;border-top-color:#dedede}
+#inicio .masthead .main-nav.pl-nav-ready .pl-nav-item,#inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{color:#222}
+#inicio .masthead .main-nav.pl-nav-ready .active{background:#fff1f1;color:#222;border-bottom-color:#e62430}
+#inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"].active{background:transparent;border-bottom-color:transparent}
+#inicio .city-select,#inicio .pl-busca-input{background:#fff;color:#222;border-color:#b45050}
+#inicio .pl-busca-input::placeholder{color:#666}
+#inicio .pl-compact-controls #ed-prev,#inicio .pl-compact-controls .pl-ed-navigation #ed-prev,#inicio .pl-compact-controls .pl-ed-navigation #ed-next{background:#fff;color:#222}
+#inicio .pl-compact-controls .pl-ed-navigation #ed-next:disabled{background:#f3f4f6;color:#555}
+#inicio #pl-sequence-status,#inicio #pl-radio-feedback,#inicio #pl-radio-fallback{color:#333}
+#inicio .pl-news-bar .breaking{color:#222}
+#inicio .news-card,#inicio .news-card.home-audio-card,#inicio .headline,#inicio .home-empty,#inicio .sidebar .latest,#inicio .sidebar>section,#inicio .sidebar .service-box{background:#fff;color:#222;border-color:#d8dadd}
+#inicio .news-card h3 a,#inicio .headline h1 a,#inicio .news-card .home-actions a,#inicio .sidebar .section-title,#inicio .sidebar .latest-list a,#inicio .sidebar .service-box a{color:#222}
+#inicio .news-card.card-fixado h3 a{color:#087b32}
+#inicio .news-card p,#inicio .news-card .home-summary,#inicio .headline .headline-lead,#inicio .headline .home-summary{color:#333}
+#inicio .news-card .source,#inicio .news-card .byline,#inicio .news-card .news-meta,#inicio .news-card .img-caption,#inicio .section-label,#inicio .sidebar .latest-time,#inicio .sidebar .latest-source,#inicio .sidebar .latest-byline,#inicio .pl-category-meta{color:#555}
+#inicio .sidebar .latest-list li{border-color:#ddd}
+#inicio .pl-ad-feed .pl-ad-box{background:#fff9e9;color:#704d00;border-color:#d6b650}
+#inicio .pl-ad-feed .pl-ad-rotulo,#inicio .pl-ad-feed .pl-ad-titulo{color:#704d00}
+#inicio .pl-ad-feed .pl-ad-sub{color:#333}
+#inicio .footer{background:#f4f4f4;color:#333}
+#inicio .footer-logo{color:#222}

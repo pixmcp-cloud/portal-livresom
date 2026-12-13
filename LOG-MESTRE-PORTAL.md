@@ -1286,3 +1286,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - 2026-12-13 14:26 BRT — GPT — Por nova solicitação, invertidas posições de Esporte e Tempo na primeira linha móvel da home (Início, POLÍTICA, Esporte, Tempo, Mais). Ordem CSS de Tempo=0, após Esporte e antes de Mais; mantido destaque vermelho exclusivamente em Mais quando Esporte ativo. CSS nav10, manifesto atualizado apenas no hash autorizado. Sem gastos; validação visual pública pendente.
 
 - 2026-12-13 14:27 BRT — Verificação visual pública Hostinger run 49140523979 SUCCESS: Chromium 390px, primeira linha Início/POLÍTICA/Esporte/Tempo/Mais, borda Esporte transparente e Mais vermelha na seleção Esporte, Vídeos abaixo no menu aberto. CSS nav10 confirmado. Sem gastos.
+
+## 13/12/2026 14:31 BRT — GPT — Tema claro na home autorizado pelo titular
+- Causa: CSS oficial forçava color-scheme dark e fundos escuros. Tema branco fixo, textos escuros, menu claro e contraste revisado; artes oficiais, logotipo, rádio, publicidade, Alpha, geometria e funções preservados. CSS light1, theme-color branco, hash do único asset autorizado atualizado. Guard e Chromium 390/1440 em preferência de sistema escura aprovados. Sem alteração de serviços especializados, matérias ou mídia. Sem gastos.
+
+- QA 49140943901 SUCCESS; promoção autorizada do tema claro, somente cinco arquivos, verificação pública pendente. Sem gastos.
