@@ -1,4 +1,4 @@
-name: QA correção filtro e navegação
+name: QA correção - conferência pública
 on:
   push:
     branches: [qa/layout-filtros-navegacao-20261212]
@@ -6,15 +6,66 @@ on:
 permissions:
   contents: read
 jobs:
-  qa:
+  live:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 9a98d711d6e271ff7a3c234ee1fc191f11a6e2dc
           persist-credentials: false
-      - run: python3 tools/verify_portal.py
-      - run: |
-          python3 -m pip install --disable-pip-version-check playwright
-          python3 -m playwright install chromium
-      - run: python3 tools/test_layout_navfix.py
+      - name: Conferir arquivos publicados
+        run: |
+          python3 - <<'PY'
+          import pathlib, urllib.request, hashlib, time
+          base='https://portal.livresom.com/'
+          paths=['index.html','app.js?v=20261212-navfix1','portal-layout-oficial.css?v=20261212-navfix1']
+          for attempt in range(4):
+              errors=[]
+              for p in paths:
+                  try:
+                      req=urllib.request.Request(base+p,headers={'Cache-Control':'no-cache','User-Agent':'LivreSom-QA/1.0','Accept-Encoding':'identity'})
+                      with urllib.request.urlopen(req,timeout=12) as res:
+                          match=hashlib.sha256(res.read()).digest()==hashlib.sha256(pathlib.Path(p.split('?')[0]).read_bytes()).digest()
+                          print('LIVE',p,res.status,'MATCH' if match else 'DIFF',flush=True)
+                          if not match or res.status!=200: errors.append(p)
+                  except Exception as e: errors.append(p);print(str(e),flush=True)
+              if not errors: break
+              if attempt<3: time.sleep(10)
+          assert not errors,errors
+          PY
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - name: Navegação real no site público
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime
+          from playwright.sync_api import sync_playwright
+          import shutil,json
+          from pathlib import Path
+          base='https://portal.livresom.com/'
+          records=json.loads(Path('noticias.json').read_text(encoding='utf-8'))
+          day=max(r['data'] for r in records)
+          n=sum(r['data']==day for r in records)
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for w in (390,1440):
+                  ctx=browser.new_context(viewport={'width':w,'height':900},timezone_id='America/Sao_Paulo',service_workers='block')
+                  p=ctx.new_page()
+                  p.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+                  p.clock.set_fixed_time(datetime.fromisoformat(day+'T12:00:00-03:00'))
+                  p.goto(base+'?categoria=politica',wait_until='domcontentloaded')
+                  p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=25000)
+                  p.locator('[data-filter=todas]').click()
+                  assert p.locator('#ed-count').text_content().startswith(str(n)+' notícias')
+                  assert 'categoria=' not in p.url
+                  assert p.locator('#ed-next').is_visible() and p.locator('#ed-next').is_disabled()
+                  p.locator('#ed-prev').click()
+                  assert p.locator('#ed-next').is_enabled()
+                  p.locator('#ed-next').click()
+                  assert p.locator('#ed-count').text_content().startswith(str(n)+' notícias')
+                  assert p.locator('#ed-next').is_disabled()
+                  assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  print('PASS LIVE',w,'px',n,'notícias; Anterior/Próximo e Início',flush=True)
+                  ctx.close()
+              browser.close()
+          PY
