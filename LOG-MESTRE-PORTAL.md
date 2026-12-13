@@ -1224,4 +1224,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ## 2026-12-13 13:13 (Brasília) — Correção de crédito de foto (Muse, ordem do Maikon)
 - Crédito da foto da matéria convite-papai-noel-rua-coberta-sombrio-hoje-17h30 corrigido para "Foto: Instagram da prefeita Gislaine" na página e no noticias.json (antes: "Foto: divulgação / Prefeitura de Sombrio").
 
-- 13/12/2026 13:14:49 BRT — TV AMESC automático: 0 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 13/12/2026 13:44 BRT — Muse — Menu: Vídeos e Esporte invertidos (ordem do Maikon)
+- Ordem do Maikon: inverter os lugares de Vídeos e Esporte no menu do site, ícone acompanhando.
+- Sincronizado com a main antes (index.html local idêntico ao GitHub). Trocadas as posições em index.html (Vídeos na 5ª posição, Esporte na 10ª, antes de TV AMESC) e em portal-nav.js (paths/names/icons índices 4↔9, ativo da página de vídeos preservado), para o menu ficar igual na home e nas demais páginas.
+- Baseline de identidade (tools/portal-baseline.json) atualizada só no bloco nav e no hash do portal-nav.js, por ser mudança autorizada pelo dono; verify_portal.py PASS (206 registros, 208 páginas). Restante do layout/GPT/Alpha preservado. Sem gastos.
