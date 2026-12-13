@@ -1109,3 +1109,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Main 1da6f46 incorporada com a matéria CDL/Natal e respectivas mídias, feeds e sitemaps intactos. Promoção condicionada a comparação e lease sem force. Workflow por edição e entrada editorial Muse, sem API paga; primeira execução produtiva será conferida. Nenhuma mudança em home, layout aprovado, rádio, matérias ou manifesto. Sem gastos.
 
 - 13/12/2026 01:37:50 BRT — TV AMESC automático: 10 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 13/12/2026 01:38:33 BRT — GPT — TV AMESC: confirmação pública definitiva
+- Publicação estrutural bdf5a3f; primeira execução automática 49067524693/job 150933234740 SUCCESS, commit ddf2ee2: 10 novos vídeos, 14 no total, seis de Sombrio/Gaivota, quatro fontes consultadas, zero falhas de coleta. 15/15 testes; guard aprovado com 183 notícias, 185 páginas, 18 opções e 54 assets protegidos.
+- Verificação ao vivo 49067551879/job 150933326933 SUCCESS: videos.html, tv-amesc.js e tv-amesc.css com hashes iguais aos do GitHub. Catálogo público confirmou 14 vídeos, 10 novos, quatro fontes e zero duplicidades às 01:38:33 BRT. Durante sincronização da Hostinger houve resposta antiga de quatro registros e um 404 transitório; reteste confirmou catálogo atualizado. Reprodução de cada vídeo externo não foi individualmente assistida.
+- Etapa TV AMESC concluída nos critérios testados. Curadoria da Muse integrada à Ordem Mestre; manter automação e catálogo incremental, não regredir para player estático. Home, banner da rádio, Instagram, matéria CDL/Natal e manifesto preservados. Sem gastos adicionais. Atualizado número de assets na regra da Muse (54).

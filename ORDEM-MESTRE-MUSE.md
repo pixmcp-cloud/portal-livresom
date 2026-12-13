@@ -343,7 +343,9 @@ Não misture essas editorias novamente com o feed jornalístico principal.
 - Consultar primeiro Sombrio e Balneário Gaivota, depois demais cidades; diversificar jornalismo e utilidade pública. Identificar material institucional.
 - Vídeos revisados pela Muse: adicionar em tools/tv-amesc-editorial.json (items: platform youtube/instagram, id, title, source, city, published ISO com data real, embed false para Instagram, reviewed true, source_evidence URL). Nunca inventar fonte ou data; preservar os anteriores.
 - Workflow TV AMESC consulta canais públicos e atualiza tv-amesc.json automaticamente quando há edição em noticias.json/feed.xml ou entrada editorial. Conferir status e página /videos.html#tv-amesc, reportar falhas; nunca considerar vídeo indisponível como novo. Instagram abre na origem. YouTube só incorpora quando validado. Nenhum download/reenvio de mídia de terceiros.
-- Não mexer no layout da home, nas matérias, nos 53 assets protegidos, nem restaurar versão antiga. Não executar atualização concorrente local do catálogo enquanto o workflow roda. Ler o Log Mestre antes de cada edição.
+- Não mexer no layout da home, nas matérias, nos 54 assets protegidos pelo manifesto atual, nem restaurar versão antiga. Não executar atualização concorrente local do catálogo enquanto o workflow roda. Ler o Log Mestre antes de cada edição.
+
+- Homologação oficial TV AMESC: 13/12/2026, 01:38:33 BRT. Publicação bdf5a3f, atualização automática ddf2ee2, verificação pública 49067551879 aprovada. Preservar catálogo incremental, player, playlist, filtro Sombrio/Gaivota, quatro fontes iniciais e rotina automática por edição. Não substituir o catálogo por versão estática; novas fontes somente com origem e data verificáveis. Conferir o resultado público após a sincronização da hospedagem; registrar falhas sem inventar novidades.
 
 ### Comercial
 
