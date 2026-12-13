@@ -1284,3 +1284,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - 2026-12-13 14:25 BRT — GPT — Titular solicitou retirar destaque vermelho duplicado de Esporte, mantendo-o em Mais. Causa: Esporte ativo possui classe pl-nav-extra e active, que também ativa Mais. Correção CSS móvel restrita à aba Esporte ativa, sem mudar lógica de filtros ou posições. Versionamento nav9 e hash do único asset autorizado. Sem gastos. Validação pública visual ainda pendente.
 
 - 2026-12-13 14:26 BRT — GPT — Por nova solicitação, invertidas posições de Esporte e Tempo na primeira linha móvel da home (Início, POLÍTICA, Esporte, Tempo, Mais). Ordem CSS de Tempo=0, após Esporte e antes de Mais; mantido destaque vermelho exclusivamente em Mais quando Esporte ativo. CSS nav10, manifesto atualizado apenas no hash autorizado. Sem gastos; validação visual pública pendente.
+
+- 2026-12-13 14:27 BRT — Verificação visual pública Hostinger run 49140523979 SUCCESS: Chromium 390px, primeira linha Início/POLÍTICA/Esporte/Tempo/Mais, borda Esporte transparente e Mais vermelha na seleção Esporte, Vídeos abaixo no menu aberto. CSS nav10 confirmado. Sem gastos.
