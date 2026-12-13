@@ -1,0 +1,35 @@
+name: Conferir menu na Hostinger
+on:
+  push:
+    branches: [qa/nav-live-20261213]
+    paths: ['.github/workflows/qa-nav-live.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read public HTML and exact scripts
+        run: |
+          python3 - <<'PY'
+          import urllib.request, re, concurrent.futures, hashlib
+          base='https://portal.livresom.com'
+          paths=['/','/index.html','/index','/index.html?v=7','/index.html?navcheck=202612131408','/portal-nav.js?v=7','/portal-nav.js?v=6','/sw.js']
+          def check(path):
+              try:
+                  r=urllib.request.urlopen(urllib.request.Request(base+path,headers={'User-Agent':'Mozilla/5.0','Cache-Control':'no-cache','Pragma':'no-cache'}),timeout=15)
+                  raw=r.read();s=raw.decode('utf-8',errors='replace')
+                  if 'portal-nav.js' in path:
+                      result=re.search(r'const names=.*?;',s).group(0)
+                  elif path=='/sw.js':
+                      result=s[:250]
+                  else:
+                      nav=re.search(r'<nav\b[^>]*class="main-nav"[\s\S]*?</nav>',s)
+                      result=re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',nav.group(0))) if nav else 'NO NAV'
+                      result+=' '+str(re.findall(r'portal-nav\.js[^"\s]*',s))
+                  return (path,r.status,r.geturl(),r.headers.get('Age'),r.headers.get('Cache-Control'),hashlib.sha256(raw).hexdigest(),result)
+              except Exception as e:return (path,str(e))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+              for x in ex.map(check,paths):print('LIVE',x,flush=True)
+          PY
