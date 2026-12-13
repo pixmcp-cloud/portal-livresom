@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:30:00-03:00</news:publication_date>
+      <news:title>Natal em Sombrio e Balneário Gaivota: CDL divulga horário do comércio e domingo tem Papai Noel nas duas cidades</news:title>
+      <news:keywords>Sombrio, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-cacs-fundeb-mandato-2027-2030-decreto-098.html</loc>
     <news:news>
       <news:publication>
