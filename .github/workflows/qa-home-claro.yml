@@ -1,0 +1,105 @@
+name: Tema claro da home
+on:
+  push:
+    branches: [qa/home-claro-20261213]
+    paths: ['.github/workflows/qa-home-claro.yml']
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply light palette without geometry changes
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('portal-layout-oficial.css')
+          s=p.read_text(encoding='utf-8')
+          old='body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}'
+          assert s.count(old)==1
+          s=s.replace(old,'body#inicio{background:#fff;color:#222;color-scheme:light}')
+          s+='''
+          /* Tema claro autorizado pelo titular; somente cores, preservando a marca e a geometria. */
+          #inicio .masthead,#inicio .masthead-top{background:#fff;color:#333}
+          #inicio .masthead-top{border-bottom-color:#dedede}
+          #inicio .masthead-place,#inicio .masthead .tagline{color:#333}
+          #inicio .masthead .main-nav.pl-nav-ready{background:#fff;border-top-color:#dedede}
+          #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item,#inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{color:#222}
+          #inicio .masthead .main-nav.pl-nav-ready .active{background:#fff1f1;color:#222;border-bottom-color:#e62430}
+          #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"].active{background:transparent;border-bottom-color:transparent}
+          #inicio .city-select,#inicio .pl-busca-input{background:#fff;color:#222;border-color:#b45050}
+          #inicio .pl-busca-input::placeholder{color:#666}
+          #inicio .pl-compact-controls #ed-prev,#inicio .pl-compact-controls .pl-ed-navigation #ed-prev,#inicio .pl-compact-controls .pl-ed-navigation #ed-next{background:#fff;color:#222}
+          #inicio .pl-compact-controls .pl-ed-navigation #ed-next:disabled{background:#f3f4f6;color:#555}
+          #inicio #pl-sequence-status,#inicio #pl-radio-feedback,#inicio #pl-radio-fallback{color:#333}
+          #inicio .pl-news-bar .breaking{color:#222}
+          #inicio .news-card,#inicio .news-card.home-audio-card,#inicio .headline,#inicio .home-empty,#inicio .sidebar .latest,#inicio .sidebar>section,#inicio .sidebar .service-box{background:#fff;color:#222;border-color:#d8dadd}
+          #inicio .news-card h3 a,#inicio .headline h1 a,#inicio .news-card .home-actions a,#inicio .sidebar .section-title,#inicio .sidebar .latest-list a,#inicio .sidebar .service-box a{color:#222}
+          #inicio .news-card.card-fixado h3 a{color:#087b32}
+          #inicio .news-card p,#inicio .news-card .home-summary,#inicio .headline .headline-lead,#inicio .headline .home-summary{color:#333}
+          #inicio .news-card .source,#inicio .news-card .byline,#inicio .news-card .news-meta,#inicio .news-card .img-caption,#inicio .section-label,#inicio .sidebar .latest-time,#inicio .sidebar .latest-source,#inicio .sidebar .latest-byline,#inicio .pl-category-meta{color:#555}
+          #inicio .sidebar .latest-list li{border-color:#ddd}
+          #inicio .pl-ad-feed .pl-ad-box{background:#fff9e9;color:#704d00;border-color:#d6b650}
+          #inicio .pl-ad-feed .pl-ad-rotulo,#inicio .pl-ad-feed .pl-ad-titulo{color:#704d00}
+          #inicio .pl-ad-feed .pl-ad-sub{color:#333}
+          #inicio .footer{background:#f4f4f4;color:#333}
+          #inicio .footer-logo{color:#222}
+          '''
+          p.write_text(s,encoding='utf-8')
+          p=Path('index.html');raw=p.read_bytes()
+          assert raw.count(b'portal-layout-oficial.css?v=20261213-nav10')==1
+          assert raw.count(b'<meta name="theme-color" content="#0a0a0a">')==1
+          p.write_bytes(raw.replace(b'portal-layout-oficial.css?v=20261213-nav10',b'portal-layout-oficial.css?v=20261213-light1').replace(b'<meta name="theme-color" content="#0a0a0a">',b'<meta name="theme-color" content="#ffffff">'))
+          p=Path('tools/portal-baseline.json');m=json.loads(p.read_text());m['assets']['portal-layout-oficial.css']=hashlib.sha256(Path('portal-layout-oficial.css').read_text(encoding='utf-8').encode()).hexdigest();p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          p=Path('ORDEM-MESTRE-MUSE.md')
+          with p.open('a',encoding='utf-8') as f:f.write('\n- Ordem do titular: tema claro fixo na home (fundo branco, texto escuro, menu claro, detalhes vermelhos). Preservar a arte original do logotipo, rádio, publicidade, moldura Alpha, ordem Início/POLÍTICA/Esporte/Tempo/Mais e destaque em Mais. Versão CSS portal-layout-oficial.css?v=20261213-light1. Não reintroduzir tema escuro na home. Não modificar serviços especializados.\n')
+          PY
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_portal.py
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - name: Verify light appearance in dark OS and menu preserved
+        run: |
+          python3 - <<'PY'
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from threading import Thread
+          import shutil
+          from playwright.sync_api import sync_playwright
+          srv=ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler)
+          Thread(target=srv.serve_forever,daemon=True).start()
+          url='http://127.0.0.1:'+str(srv.server_port)
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for w in (390,1440):
+                  c=b.new_context(viewport={'width':w,'height':900},color_scheme='dark',timezone_id='America/Sao_Paulo',service_workers='block')
+                  c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') else r.abort())
+                  p=c.new_page()
+                  p.goto(url+'/?categoria=esporte',wait_until='domcontentloaded')
+                  p.wait_for_selector('.pl-nav-ready')
+                  p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                  for selector in ['body','#inicio .main-nav','.city-select','.pl-busca-input','.card-fixado']:
+                      el=p.locator(selector).first
+                      assert el.evaluate('(e)=>getComputedStyle(e).backgroundColor')=='rgb(255, 255, 255)',selector
+                  assert p.locator('body').evaluate('(e)=>getComputedStyle(e).colorScheme')=='light'
+                  if w==390:
+                      nodes=[p.locator('.main-nav '+s) for s in ['[data-filter=todas]','[data-filter=politica]','[data-filter=esporte]','[href="/tempo.html"]','.pl-nav-more']]
+                      assert [e.bounding_box()['x'] for e in nodes]==sorted(e.bounding_box()['x'] for e in nodes)
+                      assert nodes[2].evaluate('(e)=>getComputedStyle(e).borderBottomColor')=='rgba(0, 0, 0, 0)'
+                      assert nodes[4].evaluate('(e)=>getComputedStyle(e).borderBottomColor')=='rgb(230, 36, 48)'
+                  print('PASS LIGHT',w,flush=True)
+                  c.close()
+              b.close()
+          srv.shutdown()
+          PY
+      - name: Save only approved changes
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from datetime import datetime,timezone,timedelta
+          stamp=datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y %H:%M BRT')
+          with Path('LOG-MESTRE-PORTAL.md').open('a',encoding='utf-8') as f:f.write('\n## '+stamp+' — GPT — Tema claro na home autorizado pelo titular\n- Causa: CSS oficial forçava color-scheme dark e fundos escuros. Tema branco fixo, textos escuros, menu claro e contraste revisado; artes oficiais, logotipo, rádio, publicidade, Alpha, geometria e funções preservados. CSS light1, theme-color branco, hash do único asset autorizado atualizado. Guard e Chromium 390/1440 em preferência de sistema escura aprovados. Sem alteração de serviços especializados, matérias ou mídia. Sem gastos.\n')
+          PY
+          git add portal-layout-oficial.css index.html tools/portal-baseline.json ORDEM-MESTRE-MUSE.md LOG-MESTRE-PORTAL.md
+          git -c user.name='Portal QA' -c user.email='qa@users.noreply.github.com' commit -m 'fix: tema claro na home [skip ci]'
+          git push origin HEAD:refs/heads/qa/home-claro-20261213
