@@ -1,0 +1,47 @@
+name: Confirmar Modo Diversidade ao vivo
+on:
+  push:
+    branches: [qa/home-diversidade-live-20261213]
+    paths: ['.github/workflows/qa-home-diversidade-live.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - run: |
+          python3 - <<'PY'
+          import shutil,time
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for attempt in range(5):
+                  c=b.new_context(viewport={'width':390,'height':844},color_scheme='dark',service_workers='block')
+                  c.route('**/*',lambda r:r.continue_() if r.request.url.startswith('https://portal.livresom.com/') else r.abort())
+                  p=c.new_page()
+                  try:
+                      p.goto('https://portal.livresom.com/index.html?themecheck=3',wait_until='domcontentloaded',timeout=20000)
+                      p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                      assert p.locator('link[href*="portal-layout-oficial.css?v=20261213-theme3"]').count()==1
+                      btn=p.locator('#pl-theme-toggle')
+                      def check(mode):
+                          assert p.locator('html').get_attribute('data-portal-theme')==mode
+                          assert p.locator('body').evaluate('(e)=>getComputedStyle(e).backgroundColor')=={'light':'rgb(255, 255, 255)','dark':'rgb(8, 9, 11)','diversity':'rgb(255, 248, 251)'}[mode]
+                          for icon,m in [('moon','light'),('rainbow','dark'),('sun','diversity')]:
+                              assert btn.locator('.pl-theme-'+icon).is_visible()==(mode==m)
+                          assert p.locator('#ed-next').bounding_box()['x']<btn.bounding_box()['x']<p.locator('#pl-play-all').bounding_box()['x']
+                      check('light')
+                      for mode in ('dark','diversity','light'):
+                          btn.click();check(mode)
+                          p.reload(wait_until='domcontentloaded');check(mode)
+                      print('LIVE PASS THREE THEMES: light dark diversity persistence and controls',flush=True)
+                      break
+                  except Exception as exc:
+                      print('RETRY',attempt+1,str(exc)[:200],flush=True)
+                      if attempt==4:raise
+                      time.sleep(5)
+                  finally:c.close()
+              b.close()
+          PY
