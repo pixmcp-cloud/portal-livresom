@@ -62,3 +62,5 @@ Candidato de integração editorial: finalização municipal obrigatória pelo g
 
 ## A04 — candidato 2026-12-13 03:17 BRT
 Baseline fixado em f0889b2, medição e comparação pendentes. Projeção leve sem corpo, loader comum, Map de cards, geração e guard integrados. Sem alterações de mídia ou produção; imagens responsivas permanecem próxima frente após medir. Não declarar ganho de LCP/INP/CLS antes de evidência.
+
+- 2026-12-13 03:19 BRT — A04.1 QA: catálogo leve 420543→202923 bytes (-51,7%), acervo intacto, 137 regressões em Chromium e checks específicos aprovados. Baseline severo timeout; candidato 6 medições concluídas, mobile LCP lab mediano 1,16s, edição pronta 7,293s, 1 consulta, CLS cumulativo 0,6101 (não oficial de campo). Comparação moderada 49075919199 ainda sem conclusão confirmada. A04 50% estimado, geral 50,26% / restante 49,74%; faltam imagens responsivas, CLS e comparação válida. Sem publicação ou gastos.
