@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "convite-papai-noel-rua-coberta-sombrio-hoje-17h30",
+    "titulo": "Convite para as famílias: Papai Noel chega hoje, às 17h30, à Rua Coberta de Sombrio com distribuição de brinquedos",
+    "subtitulo": "Prefeita Gislaine Cunha chama a população de Sombrio e da região para a chegada do Papai Noel, a entrega de brinquedos e a apresentação de Natal na sequência",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "categoria": "Eventos",
+    "categoria_key": "eventos",
+    "data": "2026-12-13",
+    "hora": "13:06",
+    "resumo": "Prefeita Gislaine Cunha chama a população de Sombrio e da região para a chegada do Papai Noel, a entrega de brinquedos e a apresentação de Natal na sequência",
+    "imagem": "prefeita-gislaine-cunha-convite-noel-sombrio.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Foto: divulgação / Prefeitura de Sombrio",
+    "imagem_tipo": "foto",
+    "corpo": [
+      "⏳ Validade deste convite: hoje, domingo, 13 de dezembro de 2026, a partir das 17h30, na Rua Coberta, em Sombrio. Depois do evento, considere o aviso encerrado.",
+      "Famílias de Sombrio e de toda a região, estão convidadas: hoje, a partir das 17h30, a Rua Coberta recebe a chegada do Papai Noel, com distribuição de brinquedos para as crianças. Traga os pequenos, chame os vizinhos e venha viver esse momento de Natal bem no coração da cidade.",
+      "O convite foi feito pela prefeita Gislaine Cunha, em mensagem enviada neste domingo, às 12h22: “Hoje a partir das 17:30 na Rua coberta chegada do Papai Noel com distribuição de brinquedos. Na sequência uma linda apresentação de Natal. Esperamos vocês lá”.",
+      "Depois da chegada do bom velhinho e da entrega dos brinquedos, a programação segue com uma apresentação de Natal para toda a família. É programa para sair de casa, abraçar quem a gente ama e deixar as crianças guardarem essa lembrança.",
+      "O Portal LivreSom lembra que há alerta de tempestade vigente para a região neste domingo. Antes de sair, confira as condições do tempo e os canais oficiais da Prefeitura de Sombrio para qualquer mudança de última hora. Se o tempo permitir, nos encontramos na Rua Coberta: esperamos vocês lá!",
+      "Por Maikon Cristian — Portal LivreSom, com informações da prefeita Gislaine Cunha. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Prefeita Gislaine Cunha (mensagem enviada ao Portal LivreSom às 12h22) e CDL de Sombrio",
+    "fonte_url": "https://www.instagram.com/p/Dg4ufxqCS6-/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 84,
+    "img_alt": "Prefeita Gislaine Cunha convida as famílias para a chegada do Papai Noel hoje, às 17h30, na Rua Coberta de Sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "label": "Eventos · Sombrio · 13/12, 13:06",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "praia-das-gaivotas-pavimentacao-lajotas-998-mil",
     "titulo": "Praia das Gaivotas recebe pavimentação com lajotas em 1.427,50 metros de vias, com investimento de R$ 998 mil",
     "subtitulo": "Ruas Porto Alegre, Espírito Santo, Francisco Ferreira Sobrinho e Vereador Ângelo Isoppo estão em obras; Borges de Medeiros está em fase final",
@@ -845,14 +882,14 @@
       "gaivota"
     ],
     "titulo": "Natal em Sombrio e Balneário Gaivota: CDL divulga horário do comércio e domingo tem Papai Noel nas duas cidades",
-    "subtitulo": "Comércio de Sombrio abre neste domingo das 17h às 22h; Operação Noel distribui brinquedos às 19h na Rua Coberta e Gaivota abre o 6º Natal Dunas Encantadas às 17h",
+    "subtitulo": "Comércio de Sombrio abre neste domingo das 17h às 22h; Papai Noel chega às 17h30 com distribuição de brinquedos na Rua Coberta e Gaivota abre o 6º Natal Dunas Encantadas às 17h",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "categoria": "Eventos",
     "categoria_key": "eventos",
     "data": "2026-12-13",
     "hora": "01:30",
-    "resumo": "Comércio de Sombrio abre neste domingo das 17h às 22h; Operação Noel distribui brinquedos às 19h na Rua Coberta e Gaivota abre o 6º Natal Dunas Encantadas às 17",
+    "resumo": "Comércio de Sombrio abre neste domingo das 17h às 22h; Papai Noel chega às 17h30 com distribuição de brinquedos na Rua Coberta e Gaivota abre o 6º Natal Dunas E",
     "imagem": "natal-cdl-sombrio-gaivota-programacao-2026.webp",
     "img_w": 1024,
     "img_h": 768,
@@ -860,12 +897,14 @@
     "imagem_tipo": "foto",
     "corpo": [
       "⏳ Validade deste aviso: programação de Natal de dezembro de 2026 em Sombrio e Balneário Gaivota. Horários e atrações podem mudar; confira nos canais oficiais da CDL de Sombrio e das prefeituras antes de sair de casa.",
+      "Atualização — 13/12/2026 hr13:06: a prefeita Gislaine Cunha convidou a população para hoje, a partir das 17h30, na Rua Coberta, com a chegada do Papai Noel, distribuição de brinquedos e apresentação de Natal na sequência. O horário divulgado anteriormente para a Operação Noel era 19h; vale o convite mais recente, das 17h30.",
       "O comércio de Sombrio já está em horário especial de Natal, divulgado pela Câmara de Dirigentes Lojistas (CDL) no Instagram oficial @cdlsombrio. Neste domingo, 13 de dezembro, as lojas abrem das 17h às 22h. De segunda a quinta-feira, dias 14 a 17, o atendimento vai até as 20h. Na sexta e no sábado, dias 18 e 19, até as 22h. No domingo, dia 20, novamente das 17h às 22h. De 21 a 23 de dezembro, até as 22h, e na véspera de Natal, dia 24, até as 17h.",
-      "Também neste domingo, a partir das 19h, a Rua Coberta de Sombrio recebe a 2ª edição da Operação Noel – Missão Presentear, promovida pela CDL, com distribuição de brinquedos e presença do Papai Noel para as crianças. Na quinta-feira, dia 17, a partir das 19h, o centro da cidade recebe a tradicional Caravana de Natal, com desfile de carros antigos, participação do CEAC, caravana de fogo, Papai Noel e o mascote CDLinho, conforme a divulgação da entidade.",
+      "Também neste domingo, a partir das 17h30, a Rua Coberta de Sombrio recebe a chegada do Papai Noel, com distribuição de brinquedos para as crianças e, na sequência, uma apresentação de Natal, conforme convite da prefeita Gislaine Cunha divulgado às 12h22. A ação integra a 2ª edição da Operação Noel – Missão Presentear, promovida pela CDL. Na quinta-feira, dia 17, a partir das 19h, o centro da cidade recebe a tradicional Caravana de Natal, com desfile de carros antigos, participação do CEAC, caravana de fogo, Papai Noel e o mascote CDLinho, conforme a divulgação da entidade.",
       "A programação do Natal Encantado de Sombrio, realizada pela Prefeitura, Casa da Cultura e CDL, inclui ainda a campanha Caminhão de Prêmios, com mais de 25 ganhadores, raspadinhas e vales-compra de R$ 1.000 nas lojas participantes. O sorteio final está marcado para 29 de dezembro.",
       "Em Balneário Gaivota, a abertura oficial do 6º Natal Dunas Encantadas acontece neste domingo, 13 de dezembro, a partir das 17h, na Passarela Central, na Praça Central. A programação prevê recreação infantil e apresentações artísticas de escolas e Centros de Educação Infantil (CEIs) do município. Às 20h, o ponto alto da noite: a chegada do Papai Noel e o acendimento oficial das luzes de Natal, segundo a Prefeitura de Balneário Gaivota.",
       "O cartaz de divulgação do Natal em Balneário Gaivota, publicado no Instagram @e.em.gaivota e conferido pelo Portal LivreSom, reforça o convite para as famílias a partir das 17h deste domingo, com atrações, luzes e apresentações culturais. Até o fechamento desta matéria, não foi localizado horário especial de comércio divulgado por CDL de Balneário Gaivota; o Portal LivreSom atualiza a informação se a entidade publicar a tabela.",
-      "Fontes: CDL de Sombrio (@cdlsombrio, cartaz de horário de Natal e posts da Operação Noel e da Caravana), Prefeitura de Sombrio (@prefeituradesombrio, Natal Encantado e Caminhão de Prêmios), Prefeitura de Balneário Gaivota (6º Natal Dunas Encantadas) e @e.em.gaivota (cartaz do Natal em Balneário Gaivota)."
+      "Fontes: CDL de Sombrio (@cdlsombrio, cartaz de horário de Natal e posts da Operação Noel e da Caravana), Prefeitura de Sombrio (@prefeituradesombrio, Natal Encantado e Caminhão de Prêmios), Prefeitura de Balneário Gaivota (6º Natal Dunas Encantadas) e @e.em.gaivota (cartaz do Natal em Balneário Gaivota).",
+      "Por Maikon Cristian — Portal LivreSom. Narração: repórter do Portal LivreSom."
     ],
     "fonte_nome": "CDL de Sombrio, Prefeitura de Sombrio e Prefeitura de Balneário Gaivota",
     "fonte_url": "https://www.instagram.com/p/DgQWPtWlnx4/",

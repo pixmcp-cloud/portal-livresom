@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/convite-papai-noel-rua-coberta-sombrio-hoje-17h30.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:06:00-03:00</news:publication_date>
+      <news:title>Convite para as famílias: Papai Noel chega hoje, às 17h30, à Rua Coberta de Sombrio com distribuição de brinquedos</news:title>
+      <news:keywords>Sombrio, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/praia-das-gaivotas-pavimentacao-lajotas-998-mil.html</loc>
     <news:news>
       <news:publication>

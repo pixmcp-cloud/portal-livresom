@@ -712,8 +712,8 @@
     "src": "/audios/site-criciuma-ataque-cibernetico-resgate-clube-recuperacao.mp3"
   },
   "natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo": {
-    "seconds": 203.68,
-    "src": "/audios/natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo.mp3"
+    "seconds": 214.19,
+    "src": "/audios/natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo-v2.mp3"
   },
   "bom-dia-amesc-2026-12-13": {
     "seconds": 228.16,
@@ -802,5 +802,9 @@
   "ararangua-aldir-blanc-resultado-preliminar-1-fase": {
     "seconds": 74.7,
     "src": "/audios/ararangua-aldir-blanc-resultado-preliminar-1-fase.mp3"
+  },
+  "convite-papai-noel-rua-coberta-sombrio-hoje-17h30": {
+    "seconds": 104.09,
+    "src": "/audios/convite-papai-noel-rua-coberta-sombrio-hoje-17h30.mp3"
   }
 }
