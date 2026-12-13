@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/cidade-fantasma-altamira-1444-casas-abandonadas-arapuja.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:51:00-03:00</news:publication_date>
+      <news:title>Cidade fantasma no Pará: voo de paramotor mostra 1.444 casas abandonadas em Altamira</news:title>
+      <news:keywords>Altamira (PA), Curiosidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/pm-apreende-drogas-apartamento-quarta-linha-criciuma.html</loc>
     <news:news>
       <news:publication>
@@ -1678,18 +1690,6 @@
       <news:publication_date>2026-12-11T16:39:00-03:00</news:publication_date>
       <news:title>Santa Catarina registra maior temperatura da primavera, com 37,17°C; Criciúma chega a 36,4°C</news:title>
       <news:keywords>Região, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/proerd-certifica-228-estudantes-arroio-do-silva.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:20:00-03:00</news:publication_date>
-      <news:title>Proerd certifica 228 estudantes em Balneário Arroio do Silva</news:title>
-      <news:keywords>Balneário Arroio do Silva, Educação</news:keywords>
     </news:news>
   </url>
 </urlset>

@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 15:00:52 -0300</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 15:52:57 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Cidade fantasma no Pará: voo de paramotor mostra 1.444 casas abandonadas em Altamira</title>
+<link>https://portal.livresom.com/noticias/cidade-fantasma-altamira-1444-casas-abandonadas-arapuja.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/cidade-fantasma-altamira-1444-casas-abandonadas-arapuja.html</guid>
+<pubDate>Sun, 13 Dec 2026 15:51:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Curiosidades</category>
+<category>Altamira (PA)</category>
+<description>Residencial Ilha do Arapujá, do Minha Casa Minha Vida, está parado desde 2015; contrato era de R$ 86 milhões e a Justiça já mandou retomar a obra. Um voo de paramotor sobre Altamira, no Pará, revelou uma cena difícil de acreditar: centenas de casinhas iguais, enfileiradas até onde a vista alcança, muitas sem telhado, outras só com as paredes de pé e mato crescendo dentro. No meio do nada, uma caixa d'água solitária vigia o que deveria ter sido um bairro inteiro. O vídeo, publicado pelo piloto Leo, do perfil @noarparamotor, viralizou neste fim de semana e levantou a pergunta: de quem é essa cidade fantasma?</description>
+<enclosure url="https://portal.livresom.com/images/casas-abandonadas-altamira-ilha-arapuja.webp" length="116064" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/casas-abandonadas-altamira-ilha-arapuja.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>PM apreende 2,4 kg de maconha, cocaína e 35 frascos de lança-perfume em apartamento na Quarta Linha, em Criciúma</title>
 <link>https://portal.livresom.com/noticias/pm-apreende-drogas-apartamento-quarta-linha-criciuma.html</link>
@@ -599,18 +611,6 @@
 <description>Projeto foi apresentado à Prefeitura em outubro, na confluência da Estrada do Mar com a Avenida Castelo Branco, e aguarda licenciamento. A Havan confirmou a instalação de uma megaloja em Torres, com investimento previsto de aproximadamente R$ 100 milhões e geração de cerca de 200 empregos diretos. O projeto foi apresentado oficialmente à Prefeitura em 22 de outubro de 2026, em reunião do prefeito Delci Dimer com o diretor de expansão da rede, Nilton Hang.</description>
 <enclosure url="https://portal.livresom.com/images/havan-megaloja-torres-projeto.jpg" length="60805" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/havan-megaloja-torres-projeto.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>São João do Sul nomeia comissão organizadora do concurso de soberanas da XIV Festa do Colono</title>
-<link>https://portal.livresom.com/noticias/sao-joao-do-sul-comissao-soberanas-festa-colono-2027.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sao-joao-do-sul-comissao-soberanas-festa-colono-2027.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>São João do Sul</category>
-<description>Decreto nº 140, de 27 de novembro, constitui a comissão do concurso que escolherá Rainha e Princesas da festa prevista para 2027. São João do Sul já começou a organizar a escolha das soberanas da XIV Festa do Colono e III Feira Agropecuária, prevista para 2027. O Decreto nº 140, de 27 de novembro de 2026, publicado no Diário Oficial dos Municípios, constitui e nomeia a Comissão Organizadora do concurso.</description>
-<enclosure url="https://portal.livresom.com/images/festa-colono-sao-joao-do-sul-soberanas.jpg" length="59609" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/festa-colono-sao-joao-do-sul-soberanas.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
