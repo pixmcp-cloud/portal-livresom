@@ -1,5 +1,5 @@
 /* QA — layout oficial Maikon 12/12/2026. Home only. Original brand bitmap, never redrawn. */
-body#inicio{background:#fff;color:#222;color-scheme:light}
+body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .masthead-top{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;padding:5px 12px;gap:4px 12px;font-size:11px;line-height:1.35;border-bottom:1px solid #444}
 #inicio .masthead-date{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 8px}
 #inicio .masthead-place{margin:0;font-size:inherit}
@@ -155,27 +155,39 @@ body#inicio{background:#fff;color:#222;color-scheme:light}
 #inicio .pl-radio-banner .pl-radio-coming::before{content:"";position:absolute;inset:1px 2px;background:linear-gradient(#c80009,#8e0000);clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);z-index:-1}
 
 /* Tema claro autorizado pelo titular; somente cores, preservando a marca e a geometria. */
-#inicio .masthead,#inicio .masthead-top{background:#fff;color:#333}
-#inicio .masthead-top{border-bottom-color:#dedede}
-#inicio .masthead-place,#inicio .masthead .tagline{color:#333}
-#inicio .masthead .main-nav.pl-nav-ready{background:#fff;border-top-color:#dedede}
-#inicio .masthead .main-nav.pl-nav-ready .pl-nav-item,#inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{color:#222}
-#inicio .masthead .main-nav.pl-nav-ready .active{background:#fff1f1;color:#222;border-bottom-color:#e62430}
-#inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"].active{background:transparent;border-bottom-color:transparent}
-#inicio .city-select,#inicio .pl-busca-input{background:#fff;color:#222;border-color:#b45050}
-#inicio .pl-busca-input::placeholder{color:#666}
-#inicio .pl-compact-controls #ed-prev,#inicio .pl-compact-controls .pl-ed-navigation #ed-prev,#inicio .pl-compact-controls .pl-ed-navigation #ed-next{background:#fff;color:#222}
-#inicio .pl-compact-controls .pl-ed-navigation #ed-next:disabled{background:#f3f4f6;color:#555}
-#inicio #pl-sequence-status,#inicio #pl-radio-feedback,#inicio #pl-radio-fallback{color:#333}
-#inicio .pl-news-bar .breaking{color:#222}
-#inicio .news-card,#inicio .news-card.home-audio-card,#inicio .headline,#inicio .home-empty,#inicio .sidebar .latest,#inicio .sidebar>section,#inicio .sidebar .service-box{background:#fff;color:#222;border-color:#d8dadd}
-#inicio .news-card h3 a,#inicio .headline h1 a,#inicio .news-card .home-actions a,#inicio .sidebar .section-title,#inicio .sidebar .latest-list a,#inicio .sidebar .service-box a{color:#222}
-#inicio .news-card.card-fixado h3 a{color:#087b32}
-#inicio .news-card p,#inicio .news-card .home-summary,#inicio .headline .headline-lead,#inicio .headline .home-summary{color:#333}
-#inicio .news-card .source,#inicio .news-card .byline,#inicio .news-card .news-meta,#inicio .news-card .img-caption,#inicio .section-label,#inicio .sidebar .latest-time,#inicio .sidebar .latest-source,#inicio .sidebar .latest-byline,#inicio .pl-category-meta{color:#555}
-#inicio .sidebar .latest-list li{border-color:#ddd}
-#inicio .pl-ad-feed .pl-ad-box{background:#fff9e9;color:#704d00;border-color:#d6b650}
-#inicio .pl-ad-feed .pl-ad-rotulo,#inicio .pl-ad-feed .pl-ad-titulo{color:#704d00}
-#inicio .pl-ad-feed .pl-ad-sub{color:#333}
-#inicio .footer{background:#f4f4f4;color:#333}
-#inicio .footer-logo{color:#222}
+html:not([data-portal-theme="dark"]) body#inicio{background:#fff;color:#222;color-scheme:light}
+
+html:not([data-portal-theme="dark"]) #inicio .masthead,html:not([data-portal-theme="dark"]) #inicio .masthead-top{background:#fff;color:#333}
+html:not([data-portal-theme="dark"]) #inicio .masthead-top{border-bottom-color:#dedede}
+html:not([data-portal-theme="dark"]) #inicio .masthead-place,html:not([data-portal-theme="dark"]) #inicio .masthead .tagline{color:#333}
+html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready{background:#fff;border-top-color:#dedede}
+html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item,html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{color:#222}
+html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready .active{background:#fff1f1;color:#222;border-bottom-color:#e62430}
+html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"].active{background:transparent;border-bottom-color:transparent}
+html:not([data-portal-theme="dark"]) #inicio .city-select,html:not([data-portal-theme="dark"]) #inicio .pl-busca-input{background:#fff;color:#222;border-color:#b45050}
+html:not([data-portal-theme="dark"]) #inicio .pl-busca-input::placeholder{color:#666}
+html:not([data-portal-theme="dark"]) #inicio .pl-compact-controls #ed-prev,html:not([data-portal-theme="dark"]) #inicio .pl-compact-controls .pl-ed-navigation #ed-prev,html:not([data-portal-theme="dark"]) #inicio .pl-compact-controls .pl-ed-navigation #ed-next{background:#fff;color:#222}
+html:not([data-portal-theme="dark"]) #inicio .pl-compact-controls .pl-ed-navigation #ed-next:disabled{background:#f3f4f6;color:#555}
+html:not([data-portal-theme="dark"]) #inicio #pl-sequence-status,html:not([data-portal-theme="dark"]) #inicio #pl-radio-feedback,html:not([data-portal-theme="dark"]) #inicio #pl-radio-fallback{color:#333}
+html:not([data-portal-theme="dark"]) #inicio .pl-news-bar .breaking{color:#222}
+html:not([data-portal-theme="dark"]) #inicio .news-card,html:not([data-portal-theme="dark"]) #inicio .news-card.home-audio-card,html:not([data-portal-theme="dark"]) #inicio .headline,html:not([data-portal-theme="dark"]) #inicio .home-empty,html:not([data-portal-theme="dark"]) #inicio .sidebar .latest,html:not([data-portal-theme="dark"]) #inicio .sidebar>section,html:not([data-portal-theme="dark"]) #inicio .sidebar .service-box{background:#fff;color:#222;border-color:#d8dadd}
+html:not([data-portal-theme="dark"]) #inicio .news-card h3 a,html:not([data-portal-theme="dark"]) #inicio .headline h1 a,html:not([data-portal-theme="dark"]) #inicio .news-card .home-actions a,html:not([data-portal-theme="dark"]) #inicio .sidebar .section-title,html:not([data-portal-theme="dark"]) #inicio .sidebar .latest-list a,html:not([data-portal-theme="dark"]) #inicio .sidebar .service-box a{color:#222}
+html:not([data-portal-theme="dark"]) #inicio .news-card.card-fixado h3 a{color:#087b32}
+html:not([data-portal-theme="dark"]) #inicio .news-card p,html:not([data-portal-theme="dark"]) #inicio .news-card .home-summary,html:not([data-portal-theme="dark"]) #inicio .headline .headline-lead,html:not([data-portal-theme="dark"]) #inicio .headline .home-summary{color:#333}
+html:not([data-portal-theme="dark"]) #inicio .news-card .source,html:not([data-portal-theme="dark"]) #inicio .news-card .byline,html:not([data-portal-theme="dark"]) #inicio .news-card .news-meta,html:not([data-portal-theme="dark"]) #inicio .news-card .img-caption,html:not([data-portal-theme="dark"]) #inicio .section-label,html:not([data-portal-theme="dark"]) #inicio .sidebar .latest-time,html:not([data-portal-theme="dark"]) #inicio .sidebar .latest-source,html:not([data-portal-theme="dark"]) #inicio .sidebar .latest-byline,html:not([data-portal-theme="dark"]) #inicio .pl-category-meta{color:#555}
+html:not([data-portal-theme="dark"]) #inicio .sidebar .latest-list li{border-color:#ddd}
+html:not([data-portal-theme="dark"]) #inicio .pl-ad-feed .pl-ad-box{background:#fff9e9;color:#704d00;border-color:#d6b650}
+html:not([data-portal-theme="dark"]) #inicio .pl-ad-feed .pl-ad-rotulo,html:not([data-portal-theme="dark"]) #inicio .pl-ad-feed .pl-ad-titulo{color:#704d00}
+html:not([data-portal-theme="dark"]) #inicio .pl-ad-feed .pl-ad-sub{color:#333}
+html:not([data-portal-theme="dark"]) #inicio .footer{background:#f4f4f4;color:#333}
+html:not([data-portal-theme="dark"]) #inicio .footer-logo{color:#222}
+
+/* Seletor de tema da home: entre Próximo e Play, sem mudar os demais controles. */
+#inicio .pl-compact-controls>.pl-ed-navigation{grid-template-columns:minmax(0,21%) minmax(0,21%) 44px minmax(0,1fr)}
+#inicio .pl-compact-controls .pl-ed-navigation #pl-theme-toggle{display:grid;place-items:center;width:44px;min-width:44px;min-height:44px;padding:0;border:1px solid #eb6666;border-radius:8px;background:#111215;color:#fff;cursor:pointer}
+#inicio #pl-theme-toggle svg{display:block;width:22px;height:22px}
+#inicio #pl-theme-toggle .pl-theme-sun{display:none}
+html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-moon{display:none}
+html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-sun{display:block}
+html:not([data-portal-theme="dark"]) #inicio .pl-compact-controls .pl-ed-navigation #pl-theme-toggle{background:#fff;color:#222}
+#inicio .pl-compact-controls .pl-ed-navigation #pl-play-all{white-space:normal;line-height:1.15;overflow-wrap:normal}
