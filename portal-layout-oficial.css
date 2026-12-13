@@ -191,3 +191,37 @@ html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-moon{display:n
 html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-sun{display:block}
 html:not([data-portal-theme="dark"]) #inicio .pl-compact-controls .pl-ed-navigation #pl-theme-toggle{background:#fff;color:#222}
 #inicio .pl-compact-controls .pl-ed-navigation #pl-play-all{white-space:normal;line-height:1.15;overflow-wrap:normal}
+
+/* Modo Diversidade: paleta opcional; mantém as geometrias, arte, Alpha e controles oficiais. */
+#inicio #pl-theme-toggle .pl-theme-rainbow{display:none}
+html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-sun{display:none}
+html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-rainbow{display:block}
+html[data-portal-theme="diversity"] #inicio #pl-theme-toggle .pl-theme-moon{display:none}
+html[data-portal-theme="diversity"] #inicio #pl-theme-toggle .pl-theme-sun{display:block;color:#7850a8}
+html[data-portal-theme="diversity"] body#inicio{background:#fff8fb;color:#242136;color-scheme:light}
+html[data-portal-theme="diversity"] #inicio .masthead{background:linear-gradient(90deg,#e44853,#ef9738,#f3cf45,#2baf69,#3987df,#a04ac5) top/100% 5px no-repeat,#fff8fb}
+html[data-portal-theme="diversity"] #inicio .masthead-top{background:#f4eaff;color:#382655;border-bottom-color:#d9bee8}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready{background:#fff8fb;border-top-color:#d9bee8}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+1){color:#a32645}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+2){color:#995300}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+3){color:#176b43}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+4){color:#245ba6}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+5),html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{color:#7434a1}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+6){color:#126c75}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .active{background:#f2e8ff}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"].active{background:transparent;border-bottom-color:transparent}
+html[data-portal-theme="diversity"] #inicio .city-select,html[data-portal-theme="diversity"] #inicio .pl-busca-input{background:#fff;border-color:#9870be}
+html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #ed-prev{background:#ffe8ee;border-color:#c46780;color:#78233d}
+html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #ed-next:not(:disabled){background:#e1f5e8;border-color:#64a783;color:#155936}
+html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #pl-theme-toggle{background:#f0e4ff;border-color:#9870be;color:#693994}
+html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #pl-play-all{background:#7542b6;color:#fff;border-color:#7542b6}
+html[data-portal-theme="diversity"] #inicio .pl-news-bar{border-bottom-color:#ad8ac5}
+html[data-portal-theme="diversity"] #inicio .pl-news-bar .section-title{color:#7434a1}
+html[data-portal-theme="diversity"] #inicio .pl-news-bar .section-title span{border-bottom-color:#a04ac5}
+html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado),html[data-portal-theme="diversity"] #inicio .headline:not(.card-fixado){background:#f3e9ff;border-color:#cbb6e9}
+html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado):nth-child(3n+1){background:#ffe9ed;border-color:#e9b4c4}
+html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado):nth-child(3n+2){background:#e3f5e9;border-color:#acd4b8}
+html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado):nth-child(3n){background:#e4eeff;border-color:#b4cbed}
+html[data-portal-theme="diversity"] #inicio .sidebar>section,html[data-portal-theme="diversity"] #inicio .sidebar .latest,html[data-portal-theme="diversity"] #inicio .sidebar .service-box{background:#f3e9ff;border-color:#cbb6e9}
+html[data-portal-theme="diversity"] #inicio .footer{background:linear-gradient(110deg,#ffe8ed,#fff1cd,#e1f5e8,#e4eeff,#f3e9ff);color:#242136}
+html[data-portal-theme="diversity"] #inicio button:focus-visible,html[data-portal-theme="diversity"] #inicio input:focus-visible,html[data-portal-theme="diversity"] #inicio select:focus-visible{outline-color:#6e3bab}
