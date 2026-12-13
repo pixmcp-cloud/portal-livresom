@@ -116,4 +116,56 @@
       })
       .catch(function () { /* sem medição: bloco continua oculto */ });
   }
+
+  /* ---------- 4) Banner fixo no rodapé (ordem do Maikon 13/12/2026) ----------
+     "Sua marca aqui para toda a região" -> /anuncie.html. Discreto,
+     mobile-first, fecha no X (some na sessão), não cobre conteúdo
+     (reserva espaço no fim da página) nem botões de áudio. */
+  try {
+    if (!sessionStorage.getItem('pl-banner-rodape-fechado') &&
+        location.pathname !== '/anuncie.html') {
+      var estilo = document.createElement('style');
+      estilo.textContent =
+        '.pl-banner-rodape{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));' +
+        'z-index:900;max-width:728px;margin:0 auto;display:flex;align-items:center;gap:10px;' +
+        'padding:10px 38px 10px 14px;border-radius:14px;text-decoration:none;color:#fff;' +
+        'background:linear-gradient(100deg,#8f0d1d 0%,#c8102e 55%,#e8a13a 130%);' +
+        'box-shadow:0 8px 24px rgba(0,0,0,.35);font-family:inherit}' +
+        '.pl-banner-rodape .pl-br-txt{flex:1;min-width:0}' +
+        '.pl-banner-rodape .pl-br-rotulo{display:block;font-size:9px;font-weight:700;' +
+        'letter-spacing:.14em;text-transform:uppercase;opacity:.85}' +
+        '.pl-banner-rodape .pl-br-titulo{display:block;font-size:16px;font-weight:900;line-height:1.2}' +
+        '.pl-banner-rodape .pl-br-sub{display:block;font-size:12px;opacity:.92;line-height:1.3}' +
+        '.pl-banner-rodape .pl-br-btn{flex:none;background:#fff;color:#b30d27;font-weight:900;' +
+        'font-size:13px;padding:8px 14px;border-radius:999px}' +
+        '.pl-banner-rodape .pl-br-x{position:absolute;top:2px;right:4px;width:28px;height:28px;' +
+        'border:0;background:transparent;color:#fff;font-size:16px;line-height:1;cursor:pointer;opacity:.9}' +
+        '@media(max-width:480px){.pl-banner-rodape .pl-br-titulo{font-size:14px}' +
+        '.pl-banner-rodape .pl-br-sub{display:none}.pl-banner-rodape{padding:9px 34px 9px 12px}}';
+      document.head.appendChild(estilo);
+      var banner = document.createElement('a');
+      banner.className = 'pl-banner-rodape';
+      banner.href = '/anuncie.html';
+      banner.setAttribute('aria-label', 'Publicidade: sua marca aqui para toda a região — anuncie no Portal LivreSom');
+      banner.innerHTML =
+        '<span class="pl-br-txt"><span class="pl-br-rotulo">Publicidade</span>' +
+        '<span class="pl-br-titulo">Sua marca aqui para toda a região</span>' +
+        '<span class="pl-br-sub">Anuncie no Portal LivreSom e apareça nas notícias do Sul de SC</span></span>' +
+        '<span class="pl-br-btn">Anuncie</span>';
+      var fechar = document.createElement('button');
+      fechar.className = 'pl-br-x';
+      fechar.type = 'button';
+      fechar.textContent = '✕';
+      fechar.setAttribute('aria-label', 'Fechar banner');
+      fechar.addEventListener('click', function (ev) {
+        ev.preventDefault(); ev.stopPropagation();
+        banner.remove();
+        document.body.style.paddingBottom = '';
+        try { sessionStorage.setItem('pl-banner-rodape-fechado', '1'); } catch (e) {}
+      });
+      banner.appendChild(fechar);
+      document.body.appendChild(banner);
+      document.body.style.paddingBottom = (banner.offsetHeight + 20) + 'px';
+    }
+  } catch (e) { /* banner é melhoria progressiva */ }
 })();
