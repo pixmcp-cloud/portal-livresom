@@ -1,4 +1,4 @@
-name: QA portal - leitura da hospedagem
+name: QA portal - diagnostico app.js publicado
 on:
   push:
     branches: [qa/layout-oficial-20261212]
@@ -14,25 +14,27 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - name: Compare public site with current main
+      - name: Compare exact script loaded by production home
         run: |
           python3 - <<'PY'
-          import urllib.request, hashlib, pathlib, subprocess
+          import urllib.request, hashlib, pathlib, subprocess, re, difflib, time
           root=pathlib.Path('.')
           print('MAIN_SHA',subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
-          errors=[]
-          for path in ('index.html','app.js','home-audio.js','noticias.json','feed.xml'):
-              url='https://portal.livresom.com/'+path
-              try:
-                  req=urllib.request.Request(url,headers={'User-Agent':'LivreSom-QA/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'})
-                  with urllib.request.urlopen(req,timeout=15) as response:
-                      body=response.read()
-                      equal=hashlib.sha256(body).digest()==hashlib.sha256((root/path).read_bytes()).digest()
-                      print(path,response.status,'MATCH' if equal else 'DIFF',flush=True)
-                      if response.status!=200 or not equal: errors.append(path)
-              except Exception as e:
-                  print(path,type(e).__name__,str(e),flush=True)
-                  errors.append(path)
-          if errors: raise SystemExit('Production verification blocked: '+', '.join(errors))
-          print('PASS live main match',flush=True)
+          def get(path):
+              req=urllib.request.Request('https://portal.livresom.com/'+path,headers={'User-Agent':'LivreSom-QA/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'})
+              with urllib.request.urlopen(req,timeout=15) as response:
+                  return response.read(),dict(response.headers),response.status
+          expected=(root/'app.js').read_bytes()
+          home,_,_=get('index.html')
+          ref=re.search(r'<script src="([^"]*app\.js[^"]*)"',home.decode('utf-8')).group(1).lstrip('/')
+          print('HOME_SCRIPT',ref)
+          print('EXPECTED_SHA256',hashlib.sha256(expected).hexdigest())
+          for path in dict.fromkeys(('app.js',ref,'app.js?qa_preflight='+str(int(time.time())))):
+              body,headers,status=get(path)
+              a=expected.decode('utf-8-sig').replace('\r\n','\n').replace('\r','\n')
+              b=body.decode('utf-8-sig').replace('\r\n','\n').replace('\r','\n')
+              print('RESULT',path,status,'sha256',hashlib.sha256(body).hexdigest(),'bytes',len(body),'normalized_equal',a==b,'cache',headers.get('x-hcdn-cache-status','?'),'modified',headers.get('Last-Modified','?'),flush=True)
+              if a!=b:
+                  diff=list(difflib.unified_diff(a.splitlines(),b.splitlines(),fromfile='main',tofile='live',n=0))
+                  for line in diff[:14]: print('DELTA',line[:700],flush=True)
           PY
