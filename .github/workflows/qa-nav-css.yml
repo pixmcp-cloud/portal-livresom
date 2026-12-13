@@ -1,0 +1,86 @@
+name: QA correção visual Esporte no topo
+on:
+  push:
+    branches: [qa/nav-css-20261213]
+    paths: ['.github/workflows/qa-nav-css.yml']
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, hashlib
+          p=Path('portal-layout-oficial.css')
+          s=p.read_text(encoding='utf-8')
+          old='#inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[href="/videos.html#videos"]{display:flex!important;order:-1}'
+          new='#inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"]{display:flex!important;order:-1}'
+          assert s.count(old)==1
+          p.write_text(s.replace(old,new),encoding='utf-8')
+          p=Path('index.html')
+          s=p.read_bytes()
+          old=b'/portal-layout-oficial.css?v=20261213-radio-premium1'
+          assert s.count(old)==1
+          p.write_bytes(s.replace(old,b'/portal-layout-oficial.css?v=20261213-nav8'))
+          p=Path('tools/portal-baseline.json')
+          m=json.loads(p.read_text())
+          m['assets']['portal-layout-oficial.css']=hashlib.sha256(Path('portal-layout-oficial.css').read_text(encoding='utf-8').encode()).hexdigest()
+          p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          p=Path('ORDEM-MESTRE-MUSE.md')
+          with p.open('a',encoding='utf-8') as f:f.write('\n- Correção visual 13/12: CSS oficial mobile promove Esporte (data-filter="esporte") à primeira linha, não Vídeos. Preservar versão portal-layout-oficial.css?v=20261213-nav8 e ordem v7 do JS. Vídeos fica no menu expandido, antes de TV AMESC.\n')
+          PY
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_portal.py
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - name: Verify rendered coordinates and actual destinations
+        run: |
+          python3 - <<'PY'
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from threading import Thread
+          import shutil
+          from playwright.sync_api import sync_playwright
+          srv=ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler)
+          Thread(target=srv.serve_forever,daemon=True).start()
+          url='http://127.0.0.1:'+str(srv.server_port)
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for w in (320,390,430):
+                  ctx=b.new_context(viewport={'width':w,'height':900},timezone_id='America/Sao_Paulo',service_workers='block')
+                  ctx.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') else r.abort())
+                  p=ctx.new_page()
+                  p.goto(url+'/',wait_until='domcontentloaded')
+                  p.wait_for_selector('.pl-nav-ready')
+                  e=p.locator('.main-nav [data-filter=esporte]')
+                  v=p.locator('.main-nav [href="/videos.html#videos"]')
+                  assert e.is_visible() and not v.is_visible(), 'collapsed '+str(w)
+                  assert abs(e.bounding_box()['y']-p.locator('.main-nav [data-filter=todas]').bounding_box()['y'])<2
+                  p.locator('.pl-nav-more').click()
+                  assert v.is_visible() and e.bounding_box()['y']<v.bounding_box()['y']
+                  assert abs(v.bounding_box()['y']-p.locator('.main-nav [href="/videos.html#tv-amesc"]').bounding_box()['y'])<2
+                  assert e.locator('svg path').get_attribute('d').startswith('M12 3a9') and v.locator('svg path').get_attribute('d').startswith('M3 5h18')
+                  print('PASS VISUAL',w,'Esporte',e.bounding_box(),'Videos',v.bounding_box(),flush=True)
+                  p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                  e.click()
+                  assert 'categoria=esporte' in p.url
+                  p.locator('.pl-nav-more').click() if not v.is_visible() else None
+                  v.click()
+                  p.wait_for_url('**/videos.html#videos')
+                  print('PASS LINKS',w,flush=True)
+                  ctx.close()
+              b.close()
+          srv.shutdown()
+          PY
+      - name: Save approved correction in QA only
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime,timezone,timedelta
+          from pathlib import Path
+          stamp=datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y %H:%M BRT')
+          with Path('LOG-MESTRE-PORTAL.md').open('a',encoding='utf-8') as f:f.write('\n## '+stamp+' — GPT — Causa real da posição Esporte/Vídeos\n- Relato do titular confirmado: portal-layout-oficial.css mantinha seletor href="/videos.html#videos" com display:flex!important;order:-1, anulando a intenção do HTML/JS. Trocado exclusivamente para data-filter="esporte", cache CSS nav8. Teste Chromium 320/390/430px aprovou coordenadas das abas, visibilidade com menu fechado/aberto, ícones e destinos. Guard oficial aprovado. Sem alterações em matérias, áudio, catálogo ou outras regras. Sem gastos.\n')
+          PY
+          git add portal-layout-oficial.css index.html tools/portal-baseline.json ORDEM-MESTRE-MUSE.md LOG-MESTRE-PORTAL.md
+          git -c user.name='Portal QA' -c user.email='qa@users.noreply.github.com' commit -m 'fix: CSS mobile Esporte no topo e Videos abaixo [skip ci]'
+          git push origin HEAD:refs/heads/qa/nav-css-20261213
