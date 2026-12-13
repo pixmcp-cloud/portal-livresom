@@ -1,4 +1,4 @@
-name: QA fonte Som Maior
+name: QA localizar áudio Som Maior
 on:
   push:
     branches: [qa/radio-som-maior-20261213]
@@ -10,21 +10,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Discover published player source
-        run: |
+      - run: |
           python3 - <<'PY'
-          import urllib.request,re,html
-          from urllib.parse import urljoin
-          for url in ['https://www.sommaiorfm.com.br/mobile/','https://www.4oito.com.br/sommaior','https://www.radios.com.br/aovivo/radio-som-maior-1007-fm/14646','https://brazil.obiradio.com/en/radio/radio-som-maior-fm']:
+          import urllib.request,re,html,json
+          urls=['https://www.sommaiorfm.com.br/mobile/','https://brazil.obiradio.com/embed/radio-som-maior-fm','https://brazil.obiradio.com/en/radio/radio-som-maior-fm','https://amoradios.com.br/radio/som-maior-fm-100-7-criciuma']
+          for url in urls:
               try:
-                  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
-                  with urllib.request.urlopen(req,timeout=8) as r:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=8) as r:
                       s=html.unescape(r.read(1500000).decode('utf-8','replace')).replace('\\/','/')
-                  print('SOURCE',url,flush=True)
-                  for line in s.splitlines():
-                      if re.search(r'<audio|<source|<iframe|streamUrl|stream_url|streaming|\.m3u8|\.aac|\.mp3|player\.js|shoutcast|icecast',line,re.I):
-                          for m in re.finditer(r'https?://[^\s"\x27<>\\]+|<(?:audio|source|iframe)[^>]*>',line):
-                              v=m.group(0)
-                              if re.search(r'audio|stream|player|\.m3u8|\.aac|\.mp3|radios|sommaior|<iframe|<source',v,re.I): print('CANDIDATE',v[:350],flush=True)
+                      print('SOURCE',url,'frame',r.headers.get('X-Frame-Options'),'csp',r.headers.get('Content-Security-Policy'),flush=True)
+                  if 'sommaiorfm.com.br/mobile' in url: print('OFFICIAL_HTML',s[:8000],flush=True)
+                  for m in re.finditer(r'.{0,90}(?:<audio|<source|streamUrl|stream_url|stream-url|audioUrl|audio_url|data-stream|\.m3u8|\.aac|\.mp3|/stream|icecast|shoutcast).{0,140}',s,re.I):
+                      print('MATCH',m.group(0)[:350],flush=True)
               except Exception as e:print('SOURCE_ERROR',url,str(e),flush=True)
           PY
