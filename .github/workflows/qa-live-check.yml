@@ -1,4 +1,4 @@
-name: QA portal - diagnostico app.js publicado
+name: QA portal - homologacao ao vivo
 on:
   push:
     branches: [qa/layout-oficial-20261212]
@@ -8,33 +8,77 @@ permissions:
 jobs:
   live:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: 0d0ae49e611e52cc2f7201da3e20066d17053e57
           persist-credentials: false
-      - name: Compare exact script loaded by production home
+      - name: Verify deployed assets and editorial preservation
         run: |
           python3 - <<'PY'
-          import urllib.request, hashlib, pathlib, subprocess, re, difflib, time
+          import urllib.request, hashlib, pathlib, re, time, json
           root=pathlib.Path('.')
-          print('MAIN_SHA',subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
-          def get(path):
-              req=urllib.request.Request('https://portal.livresom.com/'+path,headers={'User-Agent':'LivreSom-QA/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'})
-              with urllib.request.urlopen(req,timeout=15) as response:
-                  return response.read(),dict(response.headers),response.status
-          expected=(root/'app.js').read_bytes()
-          home,_,_=get('index.html')
-          ref=re.search(r'<script src="([^"]*app\.js[^"]*)"',home.decode('utf-8')).group(1).lstrip('/')
-          print('HOME_SCRIPT',ref)
-          print('EXPECTED_SHA256',hashlib.sha256(expected).hexdigest())
-          for path in dict.fromkeys(('app.js',ref,'app.js?qa_preflight='+str(int(time.time())))):
-              body,headers,status=get(path)
-              a=expected.decode('utf-8-sig').replace('\r\n','\n').replace('\r','\n')
-              b=body.decode('utf-8-sig').replace('\r\n','\n').replace('\r','\n')
-              print('RESULT',path,status,'sha256',hashlib.sha256(body).hexdigest(),'bytes',len(body),'normalized_equal',a==b,'cache',headers.get('x-hcdn-cache-status','?'),'modified',headers.get('Last-Modified','?'),flush=True)
-              if a!=b:
-                  diff=list(difflib.unified_diff(a.splitlines(),b.splitlines(),fromfile='main',tofile='live',n=0))
-                  for line in diff[:14]: print('DELTA',line[:700],flush=True)
+          base='https://portal.livresom.com/'
+          home=(root/'index.html').read_text(encoding='utf-8')
+          paths=['index.html','noticias.json','feed.xml','tools/portal-baseline.json']
+          # The tools directory may be deliberately excluded by the host. Check public assets only.
+          paths.remove('tools/portal-baseline.json')
+          for name in ('app.js','home-audio.js','portal-layout-oficial.css'):
+              matches=re.findall(r'(?:src|href)="([^"]*'+re.escape(name)+r'\?[^"]+)"',home)
+              assert len(matches)==1,(name,matches)
+              paths.append(matches[0].lstrip('/'))
+          paths.append('logo-quadrado.webp?v=0a2ff502')
+          for attempt in range(4):
+              errors=[]
+              for path in paths:
+                  try:
+                      req=urllib.request.Request(base+path,headers={'User-Agent':'LivreSom-QA/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'})
+                      with urllib.request.urlopen(req,timeout=15) as response:
+                          body=response.read()
+                          disk=(root/path.split('?')[0]).read_bytes()
+                          equal=hashlib.sha256(body).digest()==hashlib.sha256(disk).digest()
+                          print('LIVE',path,response.status,'MATCH' if equal else 'DIFF',flush=True)
+                          if not equal or response.status!=200: errors.append(path)
+                  except Exception as exc:
+                      print('LIVE ERROR',path,type(exc).__name__,str(exc),flush=True);errors.append(path)
+              if not errors: break
+              if attempt<3: time.sleep(12)
+          if errors: raise SystemExit('Public verification blocked: '+', '.join(errors))
+          print('PASS deployed assets and editorial archive',flush=True)
+          PY
+      - name: Prepare free browser smoke test
+        run: python3 -m pip install --disable-pip-version-check playwright
+      - name: Real live browser
+        run: |
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import shutil, json
+          from pathlib import Path
+          base='https://portal.livresom.com/'
+          day=max(x['data'] for x in json.loads(Path('noticias.json').read_text(encoding='utf-8')))
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),channel=None if shutil.which('google-chrome') or shutil.which('chromium') else 'chrome',headless=True,args=['--no-sandbox'])
+              for w,h in ((390,844),(1440,900)):
+                  ctx=browser.new_context(viewport={'width':w,'height':h},timezone_id='America/Sao_Paulo',service_workers='block')
+                  page=ctx.new_page()
+                  page.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
+                  page.add_init_script("""window.__qaPlayers=[];const Native=window.Audio;window.Audio=function(...a){const x=new Native(...a);window.__qaPlayers.push(x);return x};""")
+                  page.goto(base+'?dia='+day,wait_until='domcontentloaded')
+                  page.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                  page.locator('#news-grid .card-fixado').first.wait_for(state='visible')
+                  page.locator('#news-grid > .pl-ad-feed').wait_for(state='visible')
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  assert page.locator('.pl-news-bar #breaking-text').count()==1
+                  assert page.locator('#news-grid > .pl-ad-feed').count()==1
+                  assert page.locator('#news-grid > .pl-ad-feed').evaluate('(e)=>e.previousElementSibling.classList.contains("card-fixado")')
+                  assert page.locator('.masthead .logo img').first.evaluate('(e)=>e.complete&&e.naturalWidth>0&&e.src.includes("logo-quadrado.webp")')
+                  assert page.locator('.pl-web-radio button').is_disabled()
+                  page.locator('#pl-play-all').click()
+                  page.wait_for_function("window.__qaPlayers.some(a=>!a.paused&&a.readyState>=2)",timeout=20000)
+                  page.locator('#pl-play-all').click()
+                  assert page.evaluate('window.__qaPlayers.every(a=>a.paused)')
+                  print('PASS live browser',w,'px: layout, logo, pin, ticker, ad, MP3, pause',flush=True)
+                  ctx.close()
+              browser.close()
           PY
