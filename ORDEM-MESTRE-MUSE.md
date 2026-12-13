@@ -503,3 +503,5 @@ Selos de editoria oficiais: usar a categoria real da matéria, com selo compacto
 - Autorização Maikon 13/12/2026: capa/logomarca da home e banner Web Rádio apontam para https://www.instagram.com/portal.livresom/; preferir aplicativo no celular e manter fallback HTTPS. Início restaura filtros. Rádio permanece Em breve. Preservar os links e a arte; não alterar sem autorização.
 
 - Autorização 13/12/2026: botão Play circular 3D sobre banner Web Rádio, independente do clique Instagram. Transmissão externa identificada Som Maior 100,7 FM, fonte oficial https://www.sommaiorfm.com.br/mobile/ e streaming https://cast2.youngtech.radio.br:8320/radio. Não chamar de rádio própria; preservar arte, Instagram e exclusividade com MP3 das notícias. Não restaurar selo Em breve sobre o controle. Sem autoplay.
+
+- Atualização visual autorizada em 13/12/2026: preservar a faixa Em Breve da Web Rádio LivreSom e o botão azul/laranja da Som Maior (images/som-maior-play.webp), sem sobreposição duplicada de símbolos. Manter link Instagram no restante do banner, áudio externo identificado e controles independentes.

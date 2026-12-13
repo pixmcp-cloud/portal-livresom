@@ -141,3 +141,13 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio #pl-radio-feedback,#inicio #pl-radio-fallback{margin:0 auto 6px;text-align:center;font-size:12px;max-width:calc(100% - 24px);color:#eee}
 #inicio #pl-radio-fallback:not([hidden]){display:block;text-decoration:underline}
 #inicio #pl-radio-feedback[hidden],#inicio #pl-radio-fallback[hidden]{display:none!important}
+
+/* 13/12: arte do botão fornecida pelo titular; suprimir o play impresso na arte antiga. */
+#inicio .pl-radio-banner .pl-radio-instagram::after{content:"";position:absolute;left:67.2%;right:12.7%;top:2%;bottom:2%;background:linear-gradient(120deg,#49090a 0%,#620909 60%,#922009 100%);mask-image:linear-gradient(to right,transparent,#000 10%,#000 91%,transparent);pointer-events:none;z-index:1}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play{left:77.6%;right:auto;top:42%;transform:translate(-50%,-50%);height:77%;width:auto;min-width:0;max-width:none;aspect-ratio:1;padding:0;opacity:1;border:0;border-radius:50%;background:transparent url('/images/som-maior-play.webp?v=39662ef') center/cover no-repeat;box-shadow:0 2px 5px #0009;display:grid;place-items:center}
+#inicio .pl-web-radio.pl-radio-banner #pl-radio-play:active{transform:translate(-50%,-48%);box-shadow:0 1px 2px #0009}
+#inicio .pl-radio-banner #pl-radio-play span{display:none}
+#inicio .pl-radio-banner #pl-radio-play[data-state="playing"] span,#inicio .pl-radio-banner #pl-radio-play[data-state="loading"] span{display:grid;place-items:center;width:43%;height:43%;border-radius:35%;background:linear-gradient(#315273,#10253f);font-size:clamp(13px,4.1vw,29px);color:#fff;text-shadow:0 1px 2px #000;box-shadow:0 0 3px #9bc7e8}
+#inicio .pl-web-radio.pl-radio-banner .pl-radio-status{z-index:2;left:66.8%;right:10.8%;width:auto;bottom:3%;padding:1px 2px;background:#27090a;color:#ffe66c;font-size:clamp(7px,1.85vw,12px);font-weight:700}
+#inicio .pl-radio-banner .pl-radio-coming{position:absolute;z-index:2;left:30.8%;bottom:5%;width:31%;padding:2px 0;background:#e4ad41;color:white;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);text-align:center;font-size:clamp(10px,3vw,21px);font-weight:900;font-style:italic;line-height:1.05;white-space:nowrap;isolation:isolate}
+#inicio .pl-radio-banner .pl-radio-coming::before{content:"";position:absolute;inset:1px 2px;background:linear-gradient(#c80009,#8e0000);clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);z-index:-1}
