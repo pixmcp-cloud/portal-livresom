@@ -1045,3 +1045,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Anterior e Próximo lado a lado, compactos, Próximo sempre visível e desabilitado na data atual; player preservado. Commits 77cfa5c, 458fe04 e a7b51ba. Cinco blocos editoriais idênticos; IDs únicos. Manifesto de 52 assets reconciliado apenas em app.js e CSS (03f79f8). Teste regressivo 3814b4d. Sem alterar matérias, Muse ou gastos. Publicação condicionada à validação.
 
 - 12/12/2026 23:49 BRT: execução 49058285721/job 150903579304 aprovada. Guard original PASS, 27/27 cenários em 320, 390 e 1440 px; filtro explícito Política preservado, Início/logo/cidade restauram as 70 notícias, Anterior/Próximo funcional, sem overflow, Alpha e anúncio único preservados. Candidato liberado para fast-forward sem force, condicionado à main intacta e verificação pública.
+
+- 12/12/2026 23:51 BRT: publicação 9a98d711 confirmada na Hostinger, execução 49058412204/job 150903987119 PASS, três arquivos públicos idênticos e navegador real 390/1440 px confirmou Início com 70 notícias, Anterior/Próximo e ausência de overflow. Sem alteração editorial e sem gastos.
