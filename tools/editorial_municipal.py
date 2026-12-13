@@ -3,7 +3,7 @@ Não cria matéria, não chama o build legado, não altera mídia nem acervo.
 """
 from pathlib import Path
 from datetime import date
-import argparse, json, re, shutil, subprocess, sys
+import argparse, json, re, shutil, subprocess, sys, os, tempfile
 import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 SITE='https://portal.livresom.com'
@@ -60,15 +60,38 @@ def node(root,*args):
         raise RuntimeError('Node.js indisponível: bloquear publicação, sem contratar serviços')
     subprocess.run([exe,'tools/gerar-seo-municipal.cjs',*args],cwd=root,check=True)
 
+def feed_projection(records):
+    return [{k:v for k,v in r.items() if k!='corpo'} for r in records]
+
+def write_feed(root,records):
+    target=root/'noticias-feed.json'
+    projected=feed_projection(records)
+    try:
+        if read_json(root,'noticias-feed.json')==projected:
+            return
+    except (OSError,ValueError):
+        pass
+    fd,tmp=tempfile.mkstemp(prefix='.noticias-feed-',dir=root)
+    try:
+        with os.fdopen(fd,'w',encoding='utf-8') as out:
+            json.dump(projected,out,ensure_ascii=False,separators=(',',':'))
+            out.write('\n')
+        os.chmod(tmp,0o644)
+        os.replace(tmp,target)
+    finally:
+        if os.path.exists(tmp): os.unlink(tmp)
+
 def check_municipal(root):
-    preflight(root)
+    records=preflight(root)
     node(root,'--check')
+    if read_json(root,'noticias-feed.json')!=feed_projection(records):
+        raise ValueError('Catálogo leve desatualizado: noticias-feed.json')
 
 def derived_paths(root):
-    return [root/'sitemap.xml']+[root/'cidades'/f'{k}.html' for k in sorted(CITIES)]
+    return [root/'sitemap.xml',root/'noticias-feed.json']+[root/'cidades'/f'{k}.html' for k in sorted(CITIES)]
 
 def finalize(root=ROOT,check_only=False):
-    preflight(root)
+    records=preflight(root)
     if check_only:
         subprocess.run([sys.executable,'tools/verify_portal.py'],cwd=root,check=True)
         print('PASS edição pronta para conferência de diff; nenhuma publicação',flush=True)
@@ -77,6 +100,7 @@ def finalize(root=ROOT,check_only=False):
     snapshot={p:p.read_bytes() if p.exists() else None for p in outputs}
     try:
         node(root)
+        write_feed(root,records)
         # Existing guard now also requires municipal freshness; never bypass it.
         subprocess.run([sys.executable,'tools/verify_portal.py'],cwd=root,check=True)
     except BaseException:

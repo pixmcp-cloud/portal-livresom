@@ -859,7 +859,8 @@
 
 <script src="/home-audio.js?v=20261213-radio1"></script>
 <script src="/portal-municipios.js?v=20261213-a03qa1"></script>
-<script src="app.js?v=20261213-a03qa1"></script>
+<script src="/portal-news-catalog.js?v=20261213-a04qa1"></script>
+<script src="app.js?v=20261213-a04qa1"></script>
 <script src="/portal-nav.js?v=3" defer></script>
 
 <style>
@@ -884,7 +885,7 @@
   var tentativas=0;
   var timer=setInterval(function(){
     tentativas++;
-    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+    window.PortalNewsCatalog.load().then(function(d){
       var records=Array.isArray(d)?d:(d.noticias||[]);
       marcarUrgentes(records);
     }).catch(function(){});
@@ -931,7 +932,7 @@
     }finally{aplicando=false;}
   }
   function carregar(){
-    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+    window.PortalNewsCatalog.load().then(function(d){
       var records=Array.isArray(d)?d:(d.noticias||[]);
       fixados=records.filter(function(r){return r.fixado;});
       garantirFixados();
@@ -975,7 +976,7 @@
     });
   }
   function carregar(){
-    fetch('/noticias.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+    window.PortalNewsCatalog.load().then(function(d){
       var records=Array.isArray(d)?d:(d.noticias||[]);
       horas={};
       records.forEach(function(r){if(r.hora)horas[r.slug]=r.hora;});
@@ -995,7 +996,7 @@
   }
 })();
 </script>
-<script src="/portal-cards.js?v=20261213-a03qa1" defer></script>
+<script src="/portal-cards.js?v=20261213-a04qa1" defer></script>
 <script src="/portal-busca.js?v=20261212-busca1" defer></script>
 <script src="/portal-extras.js?v=20261212-ads1" defer></script>
 </body>

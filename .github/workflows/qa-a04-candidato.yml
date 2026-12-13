@@ -1,0 +1,28 @@
+name: A04 candidato desempenho e regressão
+on:
+  push:
+    branches: [qa/crescimento-a04-20261213]
+    paths: ['.github/workflows/qa-a04-candidato.yml']
+permissions:
+  contents: read
+jobs:
+  perf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - run: python3 tools/test_a04_performance.py
+  regressao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - run: python3 tools/test_a04_catalog.py
+      - run: python3 tools/test_crescimento_browser.py
+      - run: python3 tools/test_crescimento_historico.py

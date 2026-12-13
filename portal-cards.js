@@ -69,6 +69,7 @@
   }
   var cache = null;
   function carregarNoticias() {
+    if (window.PortalNewsCatalog) return window.PortalNewsCatalog.load();
     if (!cache) {
       cache = fetch('/noticias.json', { cache: 'no-cache' })
         .then(function (resp) { if (!resp.ok) throw new Error(resp.status); return resp.json(); })

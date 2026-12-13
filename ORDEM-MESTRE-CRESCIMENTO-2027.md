@@ -59,3 +59,6 @@ Candidato de integração editorial: finalização municipal obrigatória pelo g
 
 ## Promoção e aceite técnico público — 2026-12-13 03:06 BRT
 - Publicado commit 6035a18; 30/31 arquivos exatos no primeiro teste público, divergência isolada ao app.js sem versão (cache antigo); script efetivo versionado idêntico à main no diagnóstico SUCCESS. 17 páginas municipais, home, catálogo, Alpha, sitemaps e RSS comprovados. A03 100%, A05 98%, A06 100% no escopo técnico; adoção externa Muse ainda pendente de Log Mestre de uma edição real. Referências antigas sem versão e relacionadas históricas não auditadas integralmente. Não repetir suites homologadas. A01 60%, A02 15%, demais 0%; geral ponderado 42,76% / restante 57,24%. Sem gastos.
+
+## A04 — candidato 2026-12-13 03:17 BRT
+Baseline fixado em f0889b2, medição e comparação pendentes. Projeção leve sem corpo, loader comum, Map de cards, geração e guard integrados. Sem alterações de mídia ou produção; imagens responsivas permanecem próxima frente após medir. Não declarar ganho de LCP/INP/CLS antes de evidência.
