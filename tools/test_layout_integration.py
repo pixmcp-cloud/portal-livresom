@@ -62,7 +62,7 @@ try:
             check(name+' pin first',page.locator('#news-grid > .news-card').first.locator('a[href*="'+ALPHA+'"]').count()>0)
             check(name+' pin visible',page.locator('.card-fixado').first.is_visible())
             check(name+' one ad below pin',page.locator('#news-grid > .pl-ad-feed').count()==1 and page.locator('#news-grid > .pl-ad-feed').evaluate('(e)=>e.previousElementSibling?.classList.contains("card-fixado")'))
-            check(name+' no fake radio stream',page.locator('.pl-web-radio button').is_disabled())
+            check(name+' no fake radio stream, official Instagram',page.locator('.pl-radio-status').inner_text()=='Em breve' and page.locator('.pl-radio-instagram').get_attribute('href')=='https://www.instagram.com/portal.livresom/')
             check(name+' archive accessible',page.locator('#pl-date-toggle').is_visible())
             if name in ('mobile','desktop'):
                 page.screenshot(path=f'/tmp/pl-{name}.jpg',type='jpeg',quality=65)

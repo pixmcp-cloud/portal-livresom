@@ -53,6 +53,14 @@ try:
             p.locator('.card-fixado').first.wait_for(state='visible')
             p.wait_for_function("document.querySelector('.pl-ad-feed')?.previousElementSibling?.classList.contains('card-fixado')")
             check(str(w)+' pin and one ad preserved',p.locator('#news-grid > .pl-ad-feed').count()==1)
+            # Test actual click navigation without accessing Instagram externally.
+            p.route('https://www.instagram.com/portal.livresom/',lambda r:r.fulfill(status=200,content_type='text/html',body='<title>Instagram test fixture</title>'))
+            for target in ('.masthead .logo','.pl-radio-instagram'):
+                p.locator(target).click()
+                p.wait_for_url('https://www.instagram.com/portal.livresom/')
+                check(str(w)+' click reaches official profile '+target,p.title()=='Instagram test fixture')
+                p.goto(url+'/',wait_until='domcontentloaded')
+                p.wait_for_function("document.documentElement.dataset.edReady==='1'")
             ctx.close()
         browser.close()
 finally:
