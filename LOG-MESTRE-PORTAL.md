@@ -1020,3 +1020,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Execução 49056774907/job 150898647607, commit 153b6ed8: 48/48 verificações integradas repetidas após correção CSS, 70 MP3 reais com cabeçalho válido; guard original PASS (176 notícias, 178 páginas, 18 opções, assets/navegação). Capturas reais revisadas e legíveis em 390/1440 px, sem anúncios acima da Alpha; microfone vetorial e rádio em breve (sem stream). Tempo externo indisponível no runner intencionalmente isolado, não implica falha produtiva.
 - 03b8568d: cópia permanente exata do manifesto original. 7e8444cb: manifesto de 52 assets promovido em QA, mesmo blob do candidato validado (43fc7555b6f007c9350f7220b05ea9c15e4be67c), sem redução das regras do verificador.
 - 189b5680: rotina temporária QA de conferência HTTP da Hostinger em leitura (main e 5 arquivos), runner padrão público, sem artefatos e sem deploy. A publicação está condicionada a esse acesso, à main reconferida e à verificação pós-publicação. Main segue 6678ca89. Muse preservada. Sem gastos.
+
+## 2026-12-12 23:34 -03 — GPT — Barreira de publicação
+- Execução 49056951724/job 150899239658: main 6678ca8911eb1b89b0d99d22e82a08fb4b3e5170; index.html, home-audio.js, noticias.json e feed.xml HTTP 200 e hashes iguais; app.js HTTP 200 com hash divergente.
+- e7aa02a4: diagnóstico somente leitura do script público, incluindo URL versionada usada pela home, cache bust e normalização textual. Execução 49057022259 iniciada. Não presumir cache nem sobrescrever hotfix de terceiro. Main conferida: 6678ca8911eb1b89b0d99d22e82a08fb4b3e5170.
+- Publicação bloqueada preventivamente até reconciliação da divergência e acesso pós-publicação. Layout e manifesto QA aprovados; produção intacta, Muse preservada, sem gastos.
