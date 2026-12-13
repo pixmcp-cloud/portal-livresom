@@ -1,0 +1,61 @@
+name: QA troca de posições Esporte Vídeos
+on:
+  push:
+    branches: [qa/nav-positions-20261213-1406]
+    paths: ['.github/workflows/qa-nav-positions.yml']
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swap full tabs, preserve destinations and cache version
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,re,hashlib
+          from datetime import datetime,timezone,timedelta
+          p=Path('portal-nav.js'); s=p.read_text(encoding='utf-8')
+          for key in ('paths','names','icons'):
+              m=re.search(r'const '+key+r'=\[(.*?)\];',s,re.S)
+              items=re.findall(r"'([^']*)'",m[1])
+              assert len(items)==11
+              items[4],items[9]=items[9],items[4]
+              s=s[:m.start(1)]+','.join("'"+x+"'" for x in items)+s[m.end(1):]
+          assert '(j===4||j>=6)' in s
+          s=s.replace('(j===4||j>=6)','(j>=6)')
+          p.write_text(s,encoding='utf-8')
+          p=Path('index.html'); raw=p.read_bytes()
+          v=b'<a class="nav-link" href="/videos.html#videos">V\xc3\xaddeos</a>'
+          e=b'<button class="nav-link" data-filter="esporte">Esporte</button>'
+          assert raw.count(v)==raw.count(e)==1
+          p.write_bytes(raw.replace(v,b'__NAV_SWAP_TEMP__').replace(e,v).replace(b'__NAV_SWAP_TEMP__',e))
+          changed=['portal-nav.js','index.html']
+          for p in sorted(Path('.').rglob('*.html'))+[Path('tools/gerar-seo-municipal.cjs')]:
+              raw=p.read_bytes()
+              new=re.sub(rb'(/portal-nav\.js)(?:\?v=[a-zA-Z0-9_.-]+)?(?=["\'])',rb'\g<1>?v=7',raw)
+              if raw!=new:
+                  p.write_bytes(new)
+                  if p.as_posix() not in changed:changed.append(p.as_posix())
+          mp=Path('tools/portal-baseline.json'); m=json.loads(mp.read_text())
+          nav=re.search(r'<nav\b[^>]*class="main-nav"[\s\S]*?</nav>',Path('index.html').read_text(encoding='utf-8')).group(0)
+          m['nav']=re.sub(r'\s+',' ',nav).strip()
+          for name in changed:
+              if name in m['assets']:m['assets'][name]=hashlib.sha256(Path(name).read_text(encoding='utf-8').encode()).hexdigest()
+          mp.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          for name in ['ORDEM-MESTRE-MUSE.md','ORDEM-MESTRE-EDITORIAL.md','README.md']:
+              p=Path(name); raw=p.read_bytes()
+              new=re.sub(rb'/portal-nav\.js\?v=[3456](?![0-9])',b'/portal-nav.js?v=7',raw)
+              if raw!=new:p.write_bytes(new)
+          p=Path('ORDEM-MESTRE-MUSE.md')
+          with p.open('a',encoding='utf-8') as f:f.write('\n- Ordem do titular de 13/12: Esporte (bola) ocupa a antiga posição de Vídeos na parte superior do menu expandido; Vídeos (play) ocupa a antiga posição de Esporte, antes de TV AMESC. Preservar posições, rótulos, destinos e portal-nav.js?v=7.\n')
+          stamp=datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y %H:%M BRT')
+          with Path('LOG-MESTRE-PORTAL.md').open('a',encoding='utf-8') as f:f.write('\n## '+stamp+' — GPT — Troca das abas completas Esporte/Vídeos\n- Titular esclareceu: Esporte em cima, Vídeos embaixo. Trocados nós originais home e arrays paths/names/icons do menu compartilhado, corrigido índice ativo Vídeos, versão v7 para evitar cache. Demais abas, CSS, mídia, notícias e filtros preservados. Guard atualizado somente para alterações autorizadas. Sem gastos.\n')
+          PY
+          node --check portal-nav.js
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_portal.py
+          git add -A
+          git -c user.name='Portal QA' -c user.email='qa@users.noreply.github.com' commit -m 'fix: Esporte acima e Videos abaixo, com icones e destinos [skip ci]'
+          git push origin HEAD:refs/heads/qa/nav-positions-20261213-1406
