@@ -64,11 +64,25 @@ jobs:
                       assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
                       assert p.locator('.main-nav a[href="/tempo.html"]').count()==1
                       assert p.locator('#pl-play-all').is_enabled()
+                      p.wait_for_function("document.querySelectorAll('#news-grid .pl-category-badge').length>0")
+                      expected={r['slug']:r['categoria'] for r in json.loads((root/'noticias.json').read_text())}
+                      checked=p.evaluate("""(expected)=>[...document.querySelectorAll('#news-grid .news-card:not(.hidden)')].map(card=>{const link=card.querySelector('a[href*=".html"]');const slug=link?.getAttribute('href')?.match(/([a-z0-9-]+)[.]html/)?.[1];return {slug,label:card.querySelector('.pl-category-badge')?.textContent,expected:expected[slug],count:card.querySelectorAll('.pl-category-badge').length}}).filter(x=>x.expected)""",expected)
+                      assert len(checked)>0 and all(x['label']==x['expected'] and x['count']==1 for x in checked),checked[:3]
+                      for name in ['saude','educacao','politica']:
+                          el=p.locator('#news-grid .pl-category-badge[data-theme="'+name+'"]').first
+                          assert el.count()==1,name
+                      assert p.locator('.card-fixado .pl-category-badge').count()==1
+                      assert p.locator('.card-fixado .news-meta').inner_text().find('11/12/2026')>=0
+                      print('PASS editorial badges',w,len(checked),'cards',flush=True)
                       print('PASS banner and single line',w,'px',p.locator('.masthead-top').inner_text(),flush=True)
                       if w==390:
                           data=base64.b64encode(p.screenshot(type='jpeg',quality=65)).decode()
                           for i in range(0,len(data),3000): print('PLSHOT:'+str(i//3000)+':'+data[i:i+3000],flush=True)
                           print('PLSHOT_END:'+str(len(data)),flush=True)
+                      p.locator('#pl-busca-input').fill('saúde')
+                      p.wait_for_function("document.querySelectorAll('#pl-busca-grade .pl-category-badge').length>0",timeout=15000)
+                      assert p.locator('#pl-busca-grade .pl-category-badge').count()>0
+                      print('PASS search badges',w,flush=True)
                       ctx.close()
                   browser.close()
           finally:
