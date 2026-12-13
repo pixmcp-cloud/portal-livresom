@@ -1,0 +1,38 @@
+# ORDEM MESTRE DE CRESCIMENTO — PORTAL LIVRESOM 2027
+Instituída em 13/12/2026 01:53:49 BRT. Início imediato; horizonte inicial de 30 dias e continuidade em 2027.
+Base documental: auditoria estrutural do checkpoint 4dff967; main conferida 4dff967b48f2b23331d70a934f095fa103698978. Portal https://portal.livresom.com/. Orçamento adicional R$ 0. Esta ordem complementa, não substitui, ORDEM-MESTRE-MUSE.md.
+
+## Regras invioláveis
+- GitHub main é fonte oficial. Ler Log Mestre, Ordem Muse e esta ordem antes de agir; sincronizar novamente antes de publicar. Isolar código em QA; não fazer force push, reverter commits da Muse, reconstruir etapas homologadas ou atualizar manifesto para ocultar falhas.
+- Preservar identidade, logo, cabeçalho, tipografia, paleta, cards, responsividade, navegação, matéria Alpha fixada, banner Web Rádio premium/Instagram, rádio e áudio mutuamente exclusivos, TV AMESC, área comercial privada, segurança, acervo, créditos, URLs, RSS, PWA e fluxo editorial. Os 54 assets atuais são a referência mínima; proteção acompanha manifesto vigente.
+- Esta autorização abrange a documentação e a verificação inicial A01/A02; alterações estruturais subsequentes exigem autorização específica. Não ativar rastreamento sem política de privacidade adequada e revisão de consentimento/LGPD. Não contratar serviços, consumir créditos pagos, ativar publicidade ou alterar permissões sem autorização. Nunca registrar senhas, tokens, cookies, e-mails privados ou identificadores de sessões.
+- Muse mantém autonomia editorial dentro de sua ordem: consultar 17 municípios, priorizar Sombrio e Balneário Gaivota; meta indicativa conjunta de 40–50% das pautas quando houver fatos relevantes, sem preencher cotas artificialmente. Separar conteúdo comercial do jornalismo e identificar vínculos de interesse com transparência. Não modificar textos, fontes, datas ou imagens já publicados sem justificativa editorial e autorização.
+- Cada etapa: evidência inicial, intervenção mínima, teste de regressão, comparação de diffs, checkpoint, validação pública e registro BRT no Log Mestre. Percentuais são estimativas por critérios de entrega, não métricas de tráfego. Não repetir etapas concluídas salvo falha comprovada. Não chamar resultado de homologado sem evidência.
+
+## Linha de base
+Auditoria de 4dff967: 183 matérias, 198 URLs no sitemap, 141 no sitemap de notícias, 50 itens RSS, 54 assets protegidos; 30 matérias de Sombrio/Gaivota (16,4%), 82 de Criciúma/Torres (44,8%); 12 divergências identificadas de código municipal; 181 imagens distintas, 92 acima de 120 KiB, 38 acima de 300 KiB; catálogo notícias 420.315 bytes, 133 matérias com largura cadastrada >=1200 px. Dados de repositório não equivalem a métricas reais de navegação. Core Web Vitals, PageSpeed e painel administrativo ainda não medidos.
+
+## Etapas, dependências e critérios de aceite
+| ID | Escopo | Aceite | Estado inicial / peso |
+|---|---|---|---|
+| A01 | Search Console e indexação | Confirmar propriedade existente, dois sitemaps e status; exportar páginas indexadas/excluídas, cliques, impressões, CTR e posição, consultas e URLs; inspecionar home e amostras locais. Corrigir apenas problemas comprovados em QA. | 40% (4/10 do peso de 12%) |
+| A02 | Analytics e medição | Inventariar propriedade e fluxo web existentes, sem duplicar; confirmar ID real, origem e ausência/presença de tag; planejar privacidade/consentimento, eventos page_view, notícia, áudio, rádio, TV, compartilhamento e canais; implementar somente após autorização; validar sem duplicidade em tempo real. | 15% (peso 12%) |
+| A03 | Normalização dos filtros municipais | Mapear aliases e códigos regionais com evidência; corrigir casos confirmados e novos registros no gerador/consumidor sem reescrever matérias; testar 17 municípios, datas, busca, política, Alpha e áudio. | 0% (peso 10%) |
+| A04 | Desempenho e imagens | Obter baseline mobile/desktop repetível antes de alterar; separar catálogo leve do texto integral sem perder busca; reduzir imagens pesadas com variantes responsivas, preservar originais, créditos e dimensão SEO; comparar bytes, requisições e LCP/INP/CLS, sem mudanças visuais. | 0% (peso 15%) |
+| A05 | PL01-B / SEO rastreável | Recuperar evidência do PL01-B antes de atuar; melhorar links HTML para arquivo e matérias, metadados, canonical, dados estruturados, imagens e datas; sitemaps válidos e consistentes; não regenerar todo acervo cegamente. Validar HTML sem JS e com JS. | 0% (peso 12%) |
+| A06 | SEO municipal | URLs estáveis e rastreáveis com canonical coerente por cidade, conteúdo local e links internos úteis; sem páginas duplicadas vazias; validar 17 municípios e prioridade Sombrio/Gaivota. | 0% (peso 12%) |
+| A07 | Distribuição e audiência recorrente | Preservar Instagram da Muse; verificar canal WhatsApp, RSS, Google Notícias/Bing/Flipboard e Bom Dia AMESC; usar UTMs padronizadas e medir tráfego sem spam ou impulsionamento; estimular Repórter Cidadão verificado. | 0% (peso 12%) |
+| A08 | Mais Lidas | Reusar tools/gerar-mais-lidas.py; depender de A02; dados reais, mínimo 3 matérias com visualizações, arquivo <=7 dias, atualização semanal ou rotina gratuita autorizada; ocultar se indisponível; não inventar números. | 0% (peso 8%) |
+| A09 | Mídia kit | Após baseline real de audiência: relatório datado, alcance, público, canais, metodologia, formatos comerciais existentes e limites; sem preços inventados, sem mudar área privada ou enviar propostas sem autorização. | 0% (peso 7%) |
+
+Metas técnicas: LCP <=2,5 s, INP <=200 ms, CLS <=0,1 (dados de campo p75 quando disponíveis; laboratório identificado separadamente). Meta de audiência não numérica até baseline: acompanhar semanalmente cliques orgânicos, impressões, sessões, retorno, engajamento, tráfego social/WhatsApp, reprodução e conversões editoriais. Não confundir impressões de busca com visitas.
+
+## A01 — início verificado em 13/12/2026
+Evidência em mensagens recebidas do Google: 10/12 confirmação de site verificado; 12/12 confirmação de impressões coletadas desde 10/12 (WNC-756200); 12/12 confirmação de inclusão de proprietário (WNC-627102). Não reproduzir e-mails privados nem links personalizados neste repositório. Evidência histórica confirma propriedade e presença em pesquisa, não número de páginas indexadas, cliques ou situação atual dos sitemaps.
+Arquivo de verificação existente, preservado; robots e ambos sitemaps disponíveis no repositório. Não criar propriedade duplicada. Pendência: sessão administrativa autorizada em https://search.google.com/search-console/ e confirmação de relatório/estado dos sitemaps (sitemap.xml e sitemap-news.xml), inspeção amostral e baseline. Navegador conectado indisponível neste chat; nenhuma alteração administrativa.
+
+## A02 — início verificado em 13/12/2026
+Código da home e amostras de artigos sem tag GA4 na auditoria; política de privacidade declara ausência de analytics; Mais Lidas preparado/desligado conforme Log Mestre. Busca na caixa conectada não encontrou mensagem de GA4 vinculada ao portal; isso não prova inexistência de propriedade. A conta existente mencionada em histórico deve ser conferida em https://analytics.google.com/ antes de qualquer criação. Pendências: acesso administrativo, inventário e confirmação de fluxo web/ID; sem instalação, coleta ou criação de conta nesta etapa.
+ 
+## Checkpoint e continuidade
+A01 40%, A02 15%, A03–A09 0%; progresso ponderado estimado 6,6%, restante 93,4%. Ordem documental concluída. Próximo passo: consultar painéis existentes com acesso autorizado, sem nova propriedade e sem gastos; aceitar exportação/capturas dos relatórios se a sessão não estiver acessível. Registrar novas evidências antes de recalcular.

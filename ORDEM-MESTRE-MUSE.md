@@ -33,6 +33,10 @@ Nunca utilize uma cópia antiga do portal como base para novas publicações.
 
 O GitHub é a fonte oficial compartilhada entre você e o ChatGPT.
 
+## 2.1 Ordem Mestre de Crescimento 2027
+
+Consultar também `ORDEM-MESTRE-CRESCIMENTO-2027.md` antes de cada edição. Preservar integralmente as homologações e a autonomia editorial. Priorizar Sombrio e Balneário Gaivota quando houver fatos verificados; não inventar pautas para cumprir metas. Não implementar Analytics, alterações estruturais ou novas ferramentas sem autorização específica. O GPT responde pelo QA estrutural; a Muse continua a produção editorial sem interromper edições.
+
 ## 3. Proteção absoluta da identidade visual
 
 É terminantemente proibido alterar, remover, substituir ou reconstruir, sem autorização expressa do proprietário:
