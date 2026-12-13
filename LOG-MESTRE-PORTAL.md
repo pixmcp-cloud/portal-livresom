@@ -1223,3 +1223,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 ## 2026-12-13 13:13 (Brasília) — Correção de crédito de foto (Muse, ordem do Maikon)
 - Crédito da foto da matéria convite-papai-noel-rua-coberta-sombrio-hoje-17h30 corrigido para "Foto: Instagram da prefeita Gislaine" na página e no noticias.json (antes: "Foto: divulgação / Prefeitura de Sombrio").
+
+- 13/12/2026 13:14:49 BRT — TV AMESC automático: 0 novos vídeos; 14 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
