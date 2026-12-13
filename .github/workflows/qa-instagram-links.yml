@@ -1,4 +1,4 @@
-name: QA Instagram capa e rádio
+name: QA Instagram capa e rádio - edição atual
 on:
   push:
     branches: [qa/instagram-capa-radio-20261213]

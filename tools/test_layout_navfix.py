@@ -29,7 +29,9 @@ try:
             p.clock.set_fixed_time(datetime.fromisoformat(day+'T12:00:00-03:00'))
             p.goto(url+'/?categoria=politica',wait_until='domcontentloaded')
             p.wait_for_function("document.documentElement.dataset.edReady==='1'")
-            def count(n): return p.locator('#ed-count').text_content().startswith(str(n)+' notícias')
+            def count(n):
+                msg=p.locator('#ed-count').text_content()
+                return msg.startswith(str(n)+' notícias') if n else msg.startswith('Nenhuma notícia nesta edição')
             check(str(w)+' explicit politics filter',count(len(pol)))
             p.locator('[data-filter=todas]').click()
             check(str(w)+' home resets category and shows all '+str(len(edition)),count(len(edition)) and 'categoria=' not in p.url)

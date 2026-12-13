@@ -1081,3 +1081,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Base main 90aa2303; intervenção autorizada restrita a links da capa e banner, preservando imagens e matérias. Android Chrome com intent do app e fallback HTTPS; demais navegadores via link HTTPS. Início mantém reset de filtros. Radio Em breve. 53 assets mantidos; manifesto reconciliado apenas em app, CSS e bloco logo; teste anterior adaptado à nova função da capa. Homologação pendente. Sem gastos.
 
 - QA c9da48a: links do perfil oficial gravados. Ajustar verificação de rádio sem sinal fictício para novo link Em breve e acrescentar teste de clique real com destino interceptado, sem acessar serviço externo. Não confundir com teste de aplicativo físico. Manter navegação, player e acervo. Sem publicação até aprovação.
+
+- QA 49062257085: manifesto e sintaxe aprovados; teste de Política falhou por expectativa antiga de contagem numérica quando a edição 13/12 não possui Política. Corrigida somente a asserção de contagem zero, sem alterar comportamento produtivo. Nova execução obrigatória antes de publicar.
