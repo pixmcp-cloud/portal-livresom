@@ -73,6 +73,7 @@ def check():
   h=text(p)
   expect('/logo-portal.webp' in h and '/favicon.png' in h,'Brand missing '+p.name)
   if p.name!='index.html':
+   expect('/portal-identidade.js' in h and '/portal-identidade.css' in h and '/portal-nav.js' in h and '/portal-nav.css' in h,'Public identity missing '+p.name)
    expect('wa.me/' in h or 'api.whatsapp.com/' in h,'WhatsApp missing '+p.name)
    expect('/leitor-noticias.js' in h and '/leitor-noticias.css' in h,'Audio accessibility missing '+p.name)
    expect(validate_audio(p,h),'Invalid editorial audio '+p.name)
