@@ -71,3 +71,31 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .pl-news-bar .breaking-label{font-size:9px;padding:4px}
 #inicio .pl-news-bar .breaking-toggle{min-width:28px;flex-basis:28px}
 }
+
+/* Visual review 12/12/2026: accessible dark contrast and compact masthead. */
+#inicio .news-card p,#inicio .news-card .home-summary,#inicio .headline .headline-lead,#inicio .headline .home-summary{color:#e2e2e2}
+#inicio .news-card .source,#inicio .news-card .byline,#inicio .news-card .news-meta,#inicio .news-card .img-caption{color:#c4c4c4}
+#inicio .section-label,#inicio .sidebar .latest-time,#inicio .sidebar .latest-source,#inicio .sidebar .latest-byline{color:#c9c9c9}
+#inicio .sidebar>section,#inicio .sidebar .service-box{background:#111215;color:#eee;border-color:#454545}
+#inicio .sidebar .section-title,#inicio .sidebar .latest-list a,#inicio .sidebar .service-box a{color:#f0f0f0}
+#inicio .sidebar .latest-list li{border-color:#3b3b3b}
+#inicio .pl-ad-feed .pl-ad-rotulo{color:#d9c27b}
+#inicio .pl-ad-feed .pl-ad-titulo{color:#ffe05c}
+#inicio .pl-ad-feed .pl-ad-sub{color:#ededed}
+#inicio .pl-ad-feed .pl-ad-box{min-height:58px;gap:2px}
+#inicio .pl-web-radio{position:relative;overflow:hidden;min-height:74px;background:linear-gradient(105deg,#101e36 0%,#381019 42%,#790c12 100%)}
+#inicio .pl-radio-mark{flex:0 0 42px;width:42px;height:50px;font-size:0;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 56'%3E%3Cg transform='rotate(18 24 28)'%3E%3Crect x='14' y='3' width='20' height='30' rx='10' fill='%23a9b3c3' stroke='%23fff' stroke-width='1.4'/%3E%3Cpath d='M17 10h14M16 15h16M16 20h16M17 25h14' stroke='%23414f64' stroke-width='1.5'/%3E%3Cpath d='M10 23v4a14 14 0 0028 0v-4M24 41v10M15 51h18' fill='none' stroke='%23f44a55' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E")}
+#inicio .pl-web-radio strong{display:block;font-size:clamp(14px,3.5vw,20px);line-height:1.04}
+#inicio .pl-web-radio strong span{display:block;font-size:1.25em;color:#ff4d54;letter-spacing:.015em}
+#inicio .pl-web-radio small{font-size:10px}
+#inicio .pl-web-radio button:disabled{opacity:.82;cursor:default}
+@media(max-width:768px){
+#inicio .masthead .logo-row .logo img{height:clamp(108px,31.5vw,230px)!important}
+#inicio .masthead .tagline{padding:3px 8px 6px}
+#inicio .pl-news-bar .breaking-text{display:-webkit-box;-webkit-line-clamp:2;max-height:29px}
+#inicio .news-card .home-summary{-webkit-line-clamp:3}
+}
+@media(min-width:769px){
+#inicio .masthead .logo-row .logo{max-width:600px}
+#inicio .masthead .logo-row .logo img{height:184px!important}
+}
