@@ -1,0 +1,35 @@
+name: A04.2 diagnóstico e derivados
+on:
+  push:
+    branches: [qa/crescimento-a04-20261213]
+    paths: ['.github/workflows/qa-a04-2-diagnostico.yml']
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - run: python3 tools/test_a04_shifts.py
+  variants:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --disable-pip-version-check pillow
+      - name: Generate QA derivatives only
+        run: |
+          test "$GITHUB_REF" = "refs/heads/qa/crescimento-a04-20261213"
+          python3 tools/gerar-variantes-a04.py
+          git add images/responsive/ images/responsive-manifest.json
+          git diff --cached --name-only | grep -vE '^images/(responsive/[^/]+\.webp|responsive-manifest\.json)$' > /tmp/outside || true
+          test ! -s /tmp/outside
+          test -n "$(git diff --cached --name-only)"
+          git -c user.name='Portal QA' -c user.email='qa@users.noreply.github.com' commit -m 'QA A04.2: responsive image derivatives only [skip ci]'
+          git push origin HEAD:refs/heads/qa/crescimento-a04-20261213
