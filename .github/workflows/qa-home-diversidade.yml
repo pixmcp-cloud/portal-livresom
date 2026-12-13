@@ -1,0 +1,144 @@
+name: QA Modo Diversidade
+on:
+  push:
+    branches: [qa/home-diversidade-20261213]
+    paths: ['.github/workflows/qa-home-diversidade.yml']
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply authorized theme
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('index.html');s=p.read_text(encoding='utf-8')
+          def replace(old,new):
+              global s
+              assert s.count(old)==1,old
+              s=s.replace(old,new,1)
+          replace("function saved(){try{return localStorage.getItem(key)==='dark'?'dark':'light'}catch(e){return 'light'}}","function saved(){try{var mode=localStorage.getItem(key);return mode==='dark'||mode==='diversity'?mode:'light'}catch(e){return 'light'}}")
+          replace("if(meta)meta.content=mode==='dark'?'#08090b':'#ffffff';","if(meta)meta.content=mode==='dark'?'#08090b':mode==='diversity'?'#fff8fb':'#ffffff';")
+          replace("var label=mode==='dark'?'Ativar tema claro':'Ativar tema escuro';","var label=mode==='dark'?'Ativar Modo Diversidade':mode==='diversity'?'Ativar tema claro':'Ativar tema escuro';")
+          replace("var mode=root.dataset.portalTheme==='dark'?'light':'dark';","var mode=root.dataset.portalTheme==='light'?'dark':root.dataset.portalTheme==='dark'?'diversity':'light';")
+          replace('portal-layout-oficial.css?v=20261213-theme2','portal-layout-oficial.css?v=20261213-theme3')
+          anchor='</svg></button><button type="button" id="pl-play-all"'
+          rainbow='<svg class="pl-theme-rainbow" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#e44853" d="M2 18a10 10 0 0 1 20 0"/><path stroke="#e88a24" d="M5 18a7 7 0 0 1 14 0"/><path stroke="#c69b00" d="M8 18a4 4 0 0 1 8 0"/><path stroke="#238649" d="M11 18a1 1 0 0 1 2 0"/><path stroke="#3975cc" d="M3 21h8"/><path stroke="#8d42bd" d="M13 21h8"/></svg>'
+          replace(anchor,'</svg>'+rainbow+'</button><button type="button" id="pl-play-all"')
+          p.write_text(s,encoding='utf-8')
+          p=Path('portal-layout-oficial.css');s=p.read_text(encoding='utf-8')
+          assert 'Modo Diversidade' not in s
+          s+='''
+          /* Modo Diversidade: paleta opcional; mantém as geometrias, arte, Alpha e controles oficiais. */
+          #inicio #pl-theme-toggle .pl-theme-rainbow{display:none}
+          html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-sun{display:none}
+          html[data-portal-theme="dark"] #inicio #pl-theme-toggle .pl-theme-rainbow{display:block}
+          html[data-portal-theme="diversity"] #inicio #pl-theme-toggle .pl-theme-moon{display:none}
+          html[data-portal-theme="diversity"] #inicio #pl-theme-toggle .pl-theme-sun{display:block;color:#7850a8}
+          html[data-portal-theme="diversity"] body#inicio{background:#fff8fb;color:#242136;color-scheme:light}
+          html[data-portal-theme="diversity"] #inicio .masthead{background:linear-gradient(90deg,#e44853,#ef9738,#f3cf45,#2baf69,#3987df,#a04ac5) top/100% 5px no-repeat,#fff8fb}
+          html[data-portal-theme="diversity"] #inicio .masthead-top{background:#f4eaff;color:#382655;border-bottom-color:#d9bee8}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready{background:#fff8fb;border-top-color:#d9bee8}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+1){color:#a32645}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+2){color:#995300}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+3){color:#176b43}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+4){color:#245ba6}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+5),html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{color:#7434a1}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item:nth-child(6n+6){color:#126c75}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .active{background:#f2e8ff}
+          html[data-portal-theme="diversity"] #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item[data-filter="esporte"].active{background:transparent;border-bottom-color:transparent}
+          html[data-portal-theme="diversity"] #inicio .city-select,html[data-portal-theme="diversity"] #inicio .pl-busca-input{background:#fff;border-color:#9870be}
+          html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #ed-prev{background:#ffe8ee;border-color:#c46780;color:#78233d}
+          html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #ed-next:not(:disabled){background:#e1f5e8;border-color:#64a783;color:#155936}
+          html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #pl-theme-toggle{background:#f0e4ff;border-color:#9870be;color:#693994}
+          html[data-portal-theme="diversity"] #inicio .pl-compact-controls .pl-ed-navigation #pl-play-all{background:#7542b6;color:#fff;border-color:#7542b6}
+          html[data-portal-theme="diversity"] #inicio .pl-news-bar{border-bottom-color:#ad8ac5}
+          html[data-portal-theme="diversity"] #inicio .pl-news-bar .section-title{color:#7434a1}
+          html[data-portal-theme="diversity"] #inicio .pl-news-bar .section-title span{border-bottom-color:#a04ac5}
+          html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado),html[data-portal-theme="diversity"] #inicio .headline:not(.card-fixado){background:#f3e9ff;border-color:#cbb6e9}
+          html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado):nth-child(3n+1){background:#ffe9ed;border-color:#e9b4c4}
+          html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado):nth-child(3n+2){background:#e3f5e9;border-color:#acd4b8}
+          html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado):nth-child(3n){background:#e4eeff;border-color:#b4cbed}
+          html[data-portal-theme="diversity"] #inicio .sidebar>section,html[data-portal-theme="diversity"] #inicio .sidebar .latest,html[data-portal-theme="diversity"] #inicio .sidebar .service-box{background:#f3e9ff;border-color:#cbb6e9}
+          html[data-portal-theme="diversity"] #inicio .footer{background:linear-gradient(110deg,#ffe8ed,#fff1cd,#e1f5e8,#e4eeff,#f3e9ff);color:#242136}
+          html[data-portal-theme="diversity"] #inicio button:focus-visible,html[data-portal-theme="diversity"] #inicio input:focus-visible,html[data-portal-theme="diversity"] #inicio select:focus-visible{outline-color:#6e3bab}
+          '''
+          p.write_text(s,encoding='utf-8')
+          p=Path('tools/portal-baseline.json');s=p.read_text(encoding='utf-8');m=json.loads(s)
+          old=m['assets']['portal-layout-oficial.css'];new=hashlib.sha256(Path('portal-layout-oficial.css').read_text(encoding='utf-8').encode()).hexdigest()
+          assert s.count(old)==1
+          p.write_text(s.replace(old,new,1),encoding='utf-8')
+          with Path('ORDEM-MESTRE-MUSE.md').open('a',encoding='utf-8') as f:f.write('\n- Ordem do titular: Modo Diversidade (terceiro tema opcional da home), seletor único lua → arco-íris → sol, ciclo claro → escuro → diversidade → claro, padrão claro e preferência local persistida. CSS theme3; manter paletas anteriores, identidade, Alpha, menus, notícias, rádio e publicidade. Não substituir nem forçar preferências; serviços especializados inalterados.\n')
+          PY
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_portal.py
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - name: Validate three themes and protected controls
+        run: |
+          python3 - <<'PY'
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from threading import Thread
+          import shutil
+          from playwright.sync_api import sync_playwright
+          srv=ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler)
+          Thread(target=srv.serve_forever,daemon=True).start()
+          url='http://127.0.0.1:'+str(srv.server_port)
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for w in (320,390,1440):
+                  c=b.new_context(viewport={'width':w,'height':900},color_scheme='dark',timezone_id='America/Sao_Paulo',service_workers='block')
+                  c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') else r.abort())
+                  p=c.new_page()
+                  p.goto(url+'/?categoria=esporte',wait_until='domcontentloaded')
+                  p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                  btn=p.locator('#pl-theme-toggle')
+                  def check(mode):
+                      assert p.locator('html').get_attribute('data-portal-theme')==mode
+                      assert p.locator('body').evaluate('(e)=>getComputedStyle(e).colorScheme')==('dark' if mode=='dark' else 'light')
+                      assert p.locator('body').evaluate('(e)=>getComputedStyle(e).backgroundColor')=={'light':'rgb(255, 255, 255)','dark':'rgb(8, 9, 11)','diversity':'rgb(255, 248, 251)'}[mode]
+                      for icon,m in [('moon','light'),('rainbow','dark'),('sun','diversity')]:
+                          assert btn.locator('.pl-theme-'+icon).is_visible()==(mode==m)
+                      assert p.locator('meta[name=theme-color]').get_attribute('content')=={'light':'#ffffff','dark':'#08090b','diversity':'#fff8fb'}[mode]
+                      boxes=[p.locator(x).bounding_box() for x in ['#ed-prev','#ed-next','#pl-theme-toggle','#pl-play-all']]
+                      assert all(boxes) and [x['x'] for x in boxes]==sorted(x['x'] for x in boxes)
+                      assert all(abs(x['y']-boxes[0]['y'])<2 for x in boxes) and boxes[-1]['x']+boxes[-1]['width']<=w+1
+                      assert p.locator('#pl-play-all').is_enabled()
+                      if w<769:
+                          es=p.locator('.main-nav [data-filter=esporte]');tempo=p.locator('.main-nav [href="/tempo.html"]');more=p.locator('.pl-nav-more')
+                          assert es.bounding_box()['x']<tempo.bounding_box()['x']
+                          assert es.evaluate('(e)=>getComputedStyle(e).borderBottomColor')=='rgba(0, 0, 0, 0)'
+                          assert more.evaluate('(e)=>getComputedStyle(e).borderBottomColor')=='rgb(230, 36, 48)'
+                  check('light')
+                  for mode in ('dark','diversity','light'):
+                      btn.click();check(mode)
+                      p.reload(wait_until='domcontentloaded')
+                      p.wait_for_function("document.documentElement.dataset.edReady==='1'",timeout=20000)
+                      check(mode)
+                  print('PASS THREE THEMES',w,flush=True)
+                  c.close()
+              b.close()
+          srv.shutdown()
+          PY
+      - name: Prepare candidate without QA workflow
+        run: |
+          git diff --binary HEAD -- index.html portal-layout-oficial.css tools/portal-baseline.json ORDEM-MESTRE-MUSE.md > /tmp/diversidade.patch
+          git fetch origin main
+          git checkout -f -B diversidade-candidate origin/main
+          git apply --check /tmp/diversidade.patch
+          git apply /tmp/diversidade.patch
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_portal.py
+          python3 - <<'PY'
+          from pathlib import Path
+          from datetime import datetime,timezone,timedelta
+          stamp=datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y %H:%M BRT')
+          with Path('LOG-MESTRE-PORTAL.md').open('a',encoding='utf-8') as f:f.write('\n## '+stamp+' — GPT — Modo Diversidade autorizado pelo titular\n- Implementado terceiro tema opcional na home conforme demonstração: claro (padrão), escuro e diversidade, ciclo com lua/arco-íris/sol no mesmo botão, persistência individual. Paleta pastel, menu multicolorido, controles e cartões coloridos sem modificar fotos, rádio, marca, Alpha ou publicidade. CSS theme3, hash protegido atualizado exclusivamente para o asset autorizado, contrato Muse atualizado. Guard oficial e ciclo/persistência/controles em Chromium 320/390/1440 aprovados. Candidato preparado sobre main atual, sem sobrescrever registros anteriores; validação pública pendente. Sem contratação ou gastos adicionais.\n')
+          PY
+          git add index.html portal-layout-oficial.css tools/portal-baseline.json ORDEM-MESTRE-MUSE.md LOG-MESTRE-PORTAL.md
+          git -c user.name='Portal QA' -c user.email='qa@users.noreply.github.com' commit -m 'feat: modo diversidade opcional na home [skip ci]'
+          git push origin HEAD:refs/heads/qa/home-diversidade-ready-20261213
+          git rev-parse HEAD HEAD^
