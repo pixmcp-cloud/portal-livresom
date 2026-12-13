@@ -1,0 +1,67 @@
+name: Confirmar identidade global na Hostinger
+on:
+  push:
+    branches: [qa/global-identity-live-20261213]
+    paths: ['.github/workflows/qa-global-identity-live.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: python3 -m pip install --disable-pip-version-check playwright
+      - run: |
+          python3 - <<'PY'
+          import shutil,time
+          from playwright.sync_api import sync_playwright
+          base='https://portal.livresom.com'
+          paths=['/tempo.html','/videos.html','/horoscopo.html','/cidades.html','/cidades/sombrio.html','/sobre.html','/salvetti-gaivota.html','/noticias/clube-tiro-ararangua-arrombado-armas-furtadas.html']
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),headless=True,args=['--no-sandbox'])
+              for attempt in range(5):
+                  c=b.new_context(viewport={'width':390,'height':844},color_scheme='dark',service_workers='block')
+                  c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base+'/') else r.abort())
+                  p=c.new_page()
+                  try:
+                      p.goto(base+'/?globalcheck=1',wait_until='domcontentloaded',timeout=20000)
+                      assert p.locator('html').get_attribute('data-portal-theme')=='light'
+                      homeLogo=p.locator('.masthead .logo img').bounding_box()
+                      p.locator('#pl-theme-toggle').click()
+                      assert p.locator('html').get_attribute('data-portal-theme')=='dark'
+                      for i,path in enumerate(paths):
+                          res=p.goto(base+path+'?globalcheck=1',wait_until='domcontentloaded',timeout=20000)
+                          assert res.status==200,path
+                          assert p.locator('script[src*="portal-identidade.js?v=20261213-global1"]').count()==1,path
+                          mode='dark' if i==0 else 'diversity'
+                          assert p.locator('html').get_attribute('data-portal-theme')==mode,path
+                          assert p.locator('body').evaluate('(e)=>getComputedStyle(e).backgroundColor')=={'dark':'rgb(8, 9, 11)','diversity':'rgb(255, 248, 251)'}[mode],path
+                          nav=p.locator('.main-nav.pl-nav-ready')
+                          controls=[nav.locator(x) for x in ['[href="/"]','[href="/?categoria=politica"]','[href="/?categoria=esporte"]','[href="/tempo.html"]','.pl-nav-more']]
+                          boxes=[x.bounding_box() for x in controls]
+                          assert all(boxes) and [x['x'] for x in boxes]==sorted(x['x'] for x in boxes),path
+                          assert all(abs(x['y']-boxes[0]['y'])<2 for x in boxes),path
+                          logo=p.locator('.masthead .logo img').bounding_box()
+                          assert abs(logo['width']-homeLogo['width'])<3 and abs(logo['height']-homeLogo['height'])<3,path
+                          if i==0:
+                              assert p.locator('#wx-city option').count()==17
+                              p.locator('#pl-theme-toggle').click()
+                              assert p.locator('html').get_attribute('data-portal-theme')=='diversity'
+                              p.reload(wait_until='domcontentloaded')
+                              assert p.locator('html').get_attribute('data-portal-theme')=='diversity'
+                          print('LIVE PASS',path,flush=True)
+                      p.goto(base+'/?globalcheck=2',wait_until='domcontentloaded')
+                      assert p.locator('html').get_attribute('data-portal-theme')=='diversity'
+                      p.locator('#pl-theme-toggle').click()
+                      p.goto(base+'/tempo.html?globalcheck=2',wait_until='domcontentloaded')
+                      assert p.locator('html').get_attribute('data-portal-theme')=='light'
+                      assert p.locator('body').evaluate('(e)=>getComputedStyle(e).backgroundColor')=='rgb(255, 255, 255)'
+                      print('LIVE PASS GLOBAL IDENTITY AND CROSS PAGE PERSISTENCE',flush=True)
+                      break
+                  except Exception as exc:
+                      print('RETRY',attempt+1,str(exc)[:250],flush=True)
+                      if attempt==4:raise
+                      time.sleep(5)
+                  finally:c.close()
+              b.close()
+          PY
