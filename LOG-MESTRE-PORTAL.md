@@ -1296,3 +1296,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Home com tema claro padrão e alternância lua/sol entre Próximo e Play; escolha persistida localmente, sem conta, rede ou gasto; botão acessível, player reduzido sem alterar lógica. Paletas aprovadas, navegação Esporte/Tempo, destaque Mais, Alpha e mídias preservados. CSS theme2, hash autorizado atualizado. Guard e alternância/persistência/responsividade em Chromium 320/390/1440 aprovados. Sem alteração de serviços especializados. Sem gastos.
 
 - QA 49141567354 SUCCESS; promoção autorizada do seletor claro/escuro, cinco arquivos, validação pública pendente. Sem gastos.
+
+- 2026-12-13 14:39 BRT — Hostinger confirmada ao vivo: run 49141735721 SUCCESS, Chromium 390px em preferência escura; tema inicial claro, lua ativa escuro e mostra sol, persistência após recarregar, sol retorna ao claro; botão entre Próximo e Play. Sem gastos.
