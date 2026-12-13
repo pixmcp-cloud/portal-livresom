@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:00:49 -0300</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 15:00:52 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>PM apreende 2,4 kg de maconha, cocaína e 35 frascos de lança-perfume em apartamento na Quarta Linha, em Criciúma</title>
+<link>https://portal.livresom.com/noticias/pm-apreende-drogas-apartamento-quarta-linha-criciuma.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/pm-apreende-drogas-apartamento-quarta-linha-criciuma.html</guid>
+<pubDate>Sun, 13 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Criciúma</category>
+<description>Apreensão foi na tarde de sábado, com apoio de cão farejador, em condomínio residencial do bairro; documentos de um homem de 28 anos foram encontrados no imóvel, mas ele não foi localizado. A Polícia Militar apreendeu drogas na tarde de sábado, 12 de dezembro, em um apartamento de um condomínio residencial do bairro Quarta Linha, em Criciúma. A ocorrência foi atendida por volta das 16h10, com apoio de um cão farejador nas buscas dentro do imóvel.</description>
+<enclosure url="https://portal.livresom.com/images/pm-apreensao-drogas-apartamento-quarta-linha-criciuma.webp" length="121008" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/pm-apreensao-drogas-apartamento-quarta-linha-criciuma.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Clube de tiro é arrombado em Araranguá e cerca de dez armas são levadas</title>
 <link>https://portal.livresom.com/noticias/clube-tiro-ararangua-arrombado-armas-furtadas.html</link>
@@ -599,18 +611,6 @@
 <description>Decreto nº 140, de 27 de novembro, constitui a comissão do concurso que escolherá Rainha e Princesas da festa prevista para 2027. São João do Sul já começou a organizar a escolha das soberanas da XIV Festa do Colono e III Feira Agropecuária, prevista para 2027. O Decreto nº 140, de 27 de novembro de 2026, publicado no Diário Oficial dos Municípios, constitui e nomeia a Comissão Organizadora do concurso.</description>
 <enclosure url="https://portal.livresom.com/images/festa-colono-sao-joao-do-sul-soberanas.jpg" length="59609" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/festa-colono-sao-joao-do-sul-soberanas.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Morre Edmilson Paulo da Silva, mestre do Alalunga V resgatado após 36 horas à deriva; 15 seguem desaparecidos</title>
-<link>https://portal.livresom.com/noticias/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.html</guid>
-<pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Região</category>
-<description>Pescador de 53 anos, natural de Itajaí, morreu neste sábado (12) na UTI do Hospital de Tramandaí; balanço do naufrágio passa a 1 morto, 9 sobreviventes e 15 desaparecidos. Edmilson Paulo da Silva, de 53 anos, mestre do pesqueiro Alalunga V, morreu neste sábado, 12 de dezembro, na Unidade de Terapia Intensiva do Hospital de Tramandaí, no Litoral Norte do Rio Grande do Sul. Segundo nota do hospital, ele apresentava rabdomiólise de grande intensidade, insuficiência renal aguda, infarto tipo 2 e síndrome compartimental nos membros inferiores. Foi necessária uma cirurgia de emergência, além de suporte intensivo, ventilação mecânica e sessões de hemodiálise.</description>
-<enclosure url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" length="125258" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

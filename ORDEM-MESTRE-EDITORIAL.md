@@ -218,3 +218,12 @@ NUNCA ilustração de desenho/vetor/cartoon nas matérias — mata a credibilida
 
 ## Edições de hora em hora (ordem Maikon 13/12/2026 12:06)
 Portal publica de hora em hora (00h-23h, sem 03h se ele não mandar): cada hora publica o que a coleta verificou (1-3 matérias); sem fato novo, atualização de serviço (tempo/BR-101/agenda) ou silêncio — nunca inventar pra preencher. Instagram acompanha sem estourar limite diário (429 = guardar fila).
+
+## Story/carrossel sem corte (ordem Maikon 13/12/2026 12:11)
+Stories estavam cortando imagem e manchete nas laterais. Padrão novo do gerar-post.py: foto ENCAIXADA INTEIRA (contain, fundo desfocado nas sobras, nunca center-crop), story com safe area (nada importante nos 280px do topo nem 300px de baixo, margem lateral 90px), carrossel margem 72px, fonte da manchete encolhe até caber sem truncar nem sobrepor a chamada. Conferir visualmente antes de publicar.
+
+## Reel resumo a cada 4h (ordem Maikon 13/12/2026 12:13)
+Reel de resumo das notícias no feed do @portal.livresom a cada 4h: 06h, 10h, 14h, 18h, 22h. Capa inédita foto-realista, narração sino 3s+2s silêncio+1.15x, texto com safe area sem corte. Respeitar limite diário Instagram (429 = fila).
+
+## Layout homologado GPT (Maikon 13/12/2026 14:43–14:46)
+Referência oficial protegida, commit documental cb3b3f9768efbc15c78caabcc193dbfc649f4b3b: Esporte acima de Vídeos; menu móvel Início/POLÍTICA/Esporte/Tempo/Mais, Vídeos no menu expandido; destaque vermelho só em Mais quando Esporte selecionado; tema claro padrão; seletor lua/sol entre Próximo e Play todas as notícias (lua = escuro, sol = claro), preferência salva; Play reduzido. Não modificar seletor de tema, player ou menu sem autorização expressa do Maikon; não restaurar versões antigas nem sobrescrever o ChatGPT; sincronizar main antes de qualquer intervenção.

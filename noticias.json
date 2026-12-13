@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "pm-apreende-drogas-apartamento-quarta-linha-criciuma",
+    "titulo": "PM apreende 2,4 kg de maconha, cocaína e 35 frascos de lança-perfume em apartamento na Quarta Linha, em Criciúma",
+    "subtitulo": "Apreensão foi na tarde de sábado, com apoio de cão farejador, em condomínio residencial do bairro; documentos de um homem de 28 anos foram encontrados no imóvel, mas ele não foi localizado",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "data": "2026-12-13",
+    "hora": "15:00",
+    "resumo": "Apreensão foi na tarde de sábado, com apoio de cão farejador, em condomínio residencial do bairro; documentos de um homem de 28 anos foram encontrados no imóvel",
+    "imagem": "pm-apreensao-drogas-apartamento-quarta-linha-criciuma.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "A Polícia Militar apreendeu drogas na tarde de sábado, 12 de dezembro, em um apartamento de um condomínio residencial do bairro Quarta Linha, em Criciúma. A ocorrência foi atendida por volta das 16h10, com apoio de um cão farejador nas buscas dentro do imóvel.",
+      "Segundo o balanço divulgado, foram recolhidos cerca de 2,4 quilos de maconha, 102 gramas de cocaína e 35 frascos de lança-perfume, além de três celulares e uma balança de precisão. Todo o material foi retirado do apartamento pela guarnição.",
+      "Durante a vistoria, os policiais encontraram documentos de um homem de 28 anos, apontado como suspeito de envolvimento com o tráfico e já conhecido no meio policial. Ele não foi localizado no momento da abordagem e, até o encerramento do atendimento inicial, não havia confirmação de prisão ligada à ocorrência. O homem é tratado como suspeito, e a responsabilidade pelo material apreendido ainda será apurada pelas autoridades.",
+      "Quem tiver informações que possam ajudar o trabalho da polícia pode ligar para a Polícia Militar pelo 190 ou para a Polícia Civil pelo 197. A denúncia pode ser feita de forma sigilosa.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Portal Engeplus, via Brasileirao.com.br. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Portal Engeplus, via Brasileirao.com.br",
+    "fonte_url": "https://www.brasileirao.com.br/pm-apreende-drogas-apartamento-criciuma",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 86,
+    "img_alt": "Viatura e cão farejador policial em frente a condomínio residencial, imagem ilustrativa da apreensão em Criciúma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "label": "Polícia · Criciúma · 13/12, 15:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "clube-tiro-ararangua-arrombado-armas-furtadas",
     "titulo": "Clube de tiro é arrombado em Araranguá e cerca de dez armas são levadas",
     "subtitulo": "Caso foi divulgado neste domingo e acende o alerta na região; até a publicação desta matéria, não havia informação oficial sobre suspeitos ou recuperação do armamento",

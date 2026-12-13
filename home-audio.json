@@ -810,5 +810,9 @@
   "clube-tiro-ararangua-arrombado-armas-furtadas": {
     "seconds": 79.31,
     "src": "/audios/clube-tiro-ararangua-arrombado-armas-furtadas.mp3"
+  },
+  "pm-apreende-drogas-apartamento-quarta-linha-criciuma": {
+    "seconds": 90.33,
+    "src": "/audios/pm-apreende-drogas-apartamento-quarta-linha-criciuma.mp3"
   }
 }
