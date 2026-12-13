@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 13:09:25 -0300</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 13:48:21 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Clube de tiro é arrombado em Araranguá e cerca de dez armas são levadas</title>
+<link>https://portal.livresom.com/noticias/clube-tiro-ararangua-arrombado-armas-furtadas.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/clube-tiro-ararangua-arrombado-armas-furtadas.html</guid>
+<pubDate>Sun, 13 Dec 2026 13:46:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Araranguá</category>
+<description>Caso foi divulgado neste domingo e acende o alerta na região; até a publicação desta matéria, não havia informação oficial sobre suspeitos ou recuperação do armamento. Um clube de tiro de Araranguá foi alvo de arrombamento e teve cerca de dez armas de fogo furtadas. A ocorrência foi divulgada neste domingo, 13 de dezembro, e rapidamente repercutiu entre moradores da cidade e de toda a região sul catarinense.</description>
+<enclosure url="https://portal.livresom.com/images/clube-tiro-ararangua-armas-furtadas.webp" length="118768" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/clube-tiro-ararangua-armas-furtadas.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Convite para as famílias: Papai Noel chega hoje, às 17h30, à Rua Coberta de Sombrio com distribuição de brinquedos</title>
 <link>https://portal.livresom.com/noticias/convite-papai-noel-rua-coberta-sombrio-hoje-17h30.html</link>
@@ -599,18 +611,6 @@
 <description>Pescador de 53 anos, natural de Itajaí, morreu neste sábado (12) na UTI do Hospital de Tramandaí; balanço do naufrágio passa a 1 morto, 9 sobreviventes e 15 desaparecidos. Edmilson Paulo da Silva, de 53 anos, mestre do pesqueiro Alalunga V, morreu neste sábado, 12 de dezembro, na Unidade de Terapia Intensiva do Hospital de Tramandaí, no Litoral Norte do Rio Grande do Sul. Segundo nota do hospital, ele apresentava rabdomiólise de grande intensidade, insuficiência renal aguda, infarto tipo 2 e síndrome compartimental nos membros inferiores. Foi necessária uma cirurgia de emergência, além de suporte intensivo, ventilação mecânica e sessões de hemodiálise.</description>
 <enclosure url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" length="125258" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/pesqueiro-alalunga-v-embarcacao.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Estação Verão dos Bombeiros entra na alta temporada em 17 de dezembro, com guarda-vidas nas praias do sul</title>
-<link>https://portal.livresom.com/noticias/estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul.html</guid>
-<pubDate>Sat, 12 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Araranguá</category>
-<description>Operação 2026/2027 do CBMSC terá cerca de 2.300 guarda-vidas civis voluntários em aproximadamente 500 postos até 14 de fevereiro; postos ativos podem ser consultados no aplicativo CBMSC Cidadão. A Estação Verão 2026/2027 do Corpo de Bombeiros Militar de Santa Catarina entra na alta temporada na quinta-feira, 17 de dezembro, e segue até 14 de fevereiro de 2027, período de maior fluxo de pessoas nas praias catarinenses, incluindo as do litoral sul, como Balneário Gaivota, Balneário Arroio do Silva, Araranguá e Passo de Torres. Nesta etapa, a corporação atuará com estrutura reforçada: aproximadamente 2.300 guarda-vidas civis voluntários distribuídos em cerca de 500 postos pelo estado.</description>
-<enclosure url="https://portal.livresom.com/images/estacao-verao-bombeiros-alta-temporada-17-dezembro.jpg" length="75307" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/estacao-verao-bombeiros-alta-temporada-17-dezembro.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "clube-tiro-ararangua-arrombado-armas-furtadas",
+    "titulo": "Clube de tiro é arrombado em Araranguá e cerca de dez armas são levadas",
+    "subtitulo": "Caso foi divulgado neste domingo e acende o alerta na região; até a publicação desta matéria, não havia informação oficial sobre suspeitos ou recuperação do armamento",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "data": "2026-12-13",
+    "hora": "13:46",
+    "resumo": "Caso foi divulgado neste domingo e acende o alerta na região; até a publicação desta matéria, não havia informação oficial sobre suspeitos ou recuperação do arm",
+    "imagem": "clube-tiro-ararangua-armas-furtadas.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "Um clube de tiro de Araranguá foi alvo de arrombamento e teve cerca de dez armas de fogo furtadas. A ocorrência foi divulgada neste domingo, 13 de dezembro, e rapidamente repercutiu entre moradores da cidade e de toda a região sul catarinense.",
+      "O número de armas levadas é o que mais preocupa. Armamento retirado de um local de prática esportiva e colocado em circulação ilegal representa risco direto para a segurança pública, e é por isso que casos assim costumam mobilizar as forças de segurança em busca de recuperação rápida do material.",
+      "Até o fechamento desta matéria, não havia informação oficial divulgada sobre como os criminosos entraram no local, se há suspeitos identificados ou se alguma das armas já foi localizada. O Portal LivreSom segue acompanhando o caso e atualizará esta reportagem assim que houver posicionamento oficial das autoridades.",
+      "Quem tiver qualquer informação que possa ajudar na localização das armas ou na identificação dos envolvidos pode procurar a Polícia Militar pelo 190 ou a Polícia Civil pelo 197. A denúncia pode ser feita de forma sigilosa.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do portal Agora Sul. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Agora Sul",
+    "fonte_url": "https://agorasul.com.br/armas-de-fogo-sao-furtadas-de-clube-de-tiro-em-ararangua/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 85,
+    "img_alt": "Estande de tiro esportivo vazio, imagem ilustrativa do caso em Araranguá",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "label": "Polícia · Araranguá · 13/12, 13:46",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "convite-papai-noel-rua-coberta-sombrio-hoje-17h30",
     "titulo": "Convite para as famílias: Papai Noel chega hoje, às 17h30, à Rua Coberta de Sombrio com distribuição de brinquedos",
     "subtitulo": "Prefeita Gislaine Cunha chama a população de Sombrio e da região para a chegada do Papai Noel, a entrega de brinquedos e a apresentação de Natal na sequência",
