@@ -114,7 +114,7 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .masthead-place::before{content:"·";margin-right:5px}
 #inicio .pl-web-radio.pl-radio-banner{position:relative;display:block;width:calc(100% - 24px);max-width:700px;min-height:0;height:auto;padding:0;margin:0 auto 7px;background:transparent;border:0;border-radius:8px;overflow:hidden;aspect-ratio:400/85}
 #inicio .pl-web-radio.pl-radio-banner img{display:block;width:100%;height:auto;margin:0;aspect-ratio:400/85}
-#inicio .pl-web-radio.pl-radio-banner button:disabled{position:absolute;left:67%;top:56%;width:20%;height:23%;min-height:0;padding:0;border:0;border-radius:3px;background:#790f0a;color:#fff;font-size:clamp(10px,2.6vw,16px);font-weight:700;line-height:1;white-space:nowrap;opacity:1;cursor:default}
+#inicio .pl-web-radio.pl-radio-banner .pl-radio-status{position:absolute;left:67%;top:56%;width:20%;height:23%;min-height:0;padding:0;border:0;border-radius:3px;background:#790f0a;color:#fff;font-size:clamp(10px,2.6vw,16px);font-weight:700;line-height:1;white-space:nowrap;opacity:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
 
 /* Selos compactos de editoria: texto explícito, alto contraste e cor por tema. */
 #inicio .pl-category-meta{letter-spacing:0;text-transform:none;line-height:1.5;color:#d4d4d4}
@@ -129,3 +129,6 @@ body#inicio{background:#08090b;color:#f4f4f4;color-scheme:dark}
 #inicio .pl-category-badge[data-theme="cultura"],#inicio .pl-category-badge[data-theme="eventos"]{--theme-bg:#542c48;--theme-line:#b471a0;--theme-ink:#f9cce9}
 #inicio .pl-category-badge[data-theme="clima"],#inicio .pl-category-badge[data-theme="defesa-civil"]{--theme-bg:#153f49;--theme-line:#4898a6;--theme-ink:#b9f5ff}
 #inicio .pl-category-badge[data-theme="curiosidades"],#inicio .pl-category-badge[data-theme="comunidade"]{--theme-bg:#3c404d;--theme-line:#858ca0;--theme-ink:#e1e6f6}
+
+#inicio .pl-radio-instagram{position:relative;display:block;width:100%;height:100%;cursor:pointer;text-decoration:none}
+#inicio .pl-radio-instagram:focus-visible,#inicio .masthead .logo[data-pl-instagram]:focus-visible{outline:2px solid #ff9da2;outline-offset:-3px}

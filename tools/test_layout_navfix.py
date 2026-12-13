@@ -39,8 +39,11 @@ try:
             p.locator('#ed-next').click()
             check(str(w)+' next returns to current edition',count(len(edition)) and p.locator('#ed-next').is_disabled())
             p.locator('[data-filter=politica]').click()
-            p.locator('.masthead .logo').click()
-            check(str(w)+' logo resets politics',count(len(edition)) and 'categoria=' not in p.url)
+            for target in ('.masthead .logo','.pl-radio-instagram'):
+                a=p.locator(target)
+                check(str(w)+' Instagram link '+target,a.get_attribute('href')=='https://www.instagram.com/portal.livresom/' and a.is_visible())
+            p.locator('[data-filter=todas]').click()
+            check(str(w)+' Início still resets politics',count(len(edition)) and 'categoria=' not in p.url)
             p.locator('[data-filter=politica]').click()
             p.locator('#city-select').select_option('todas')
             # Force change even if the selection is already Todas.

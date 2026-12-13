@@ -499,3 +499,5 @@ Preservar a logomarca original fornecida pelo titular (PORTAL branco, LIVRESOM v
 Cabeçalho da home: uma única linha com data, atualização e AMESC, sem temperatura e sem nome de cidade; seção Tempo preservada. Card da Web Rádio utiliza a arte recortada da prévia aprovada (images/banner-web-radio-oficial.webp), sem redesenho; indicação Em breve enquanto não houver sinal. Muse não deve substituir a imagem, restaurar temperatura ou mudar posição sem autorização do Maikon.
 
 Selos de editoria oficiais: usar a categoria real da matéria, com selo compacto colorido nos cards, sem alterar as categorias editoriais, preservar data/hora e a fixação. Não alterar o padrão visual sem autorização.
+
+- Autorização Maikon 13/12/2026: capa/logomarca da home e banner Web Rádio apontam para https://www.instagram.com/portal.livresom/; preferir aplicativo no celular e manter fallback HTTPS. Início restaura filtros. Rádio permanece Em breve. Preservar os links e a arte; não alterar sem autorização.
