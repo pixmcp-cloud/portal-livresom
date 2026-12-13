@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 18:02:48 -0300</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 18:51:51 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Natal de Sombrio lota a Rua Coberta com chegada do Papai Noel, música e famílias reunidas</title>
+<link>https://portal.livresom.com/noticias/natal-sombrio-rua-coberta-papai-noel-familias.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/natal-sombrio-rua-coberta-papai-noel-familias.html</guid>
+<pubDate>Sun, 13 Dec 2026 18:45:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Sombrio</category>
+<description>Prefeita Gislaine Cunha e vice Jeriel Isoppo falaram ao público; Portal LivreSom acompanhou de perto, com imagens e reportagem de Maikon Cristian. O clima de Natal tomou conta do calçadão e da Rua Coberta de Sombrio neste domingo (13). Famílias inteiras ocuparam as cadeiras em frente ao palco para acompanhar a programação natalina, que teve a chegada do Papai Noel, apresentação musical com banda ao vivo e distribuição de brinquedos para as crianças, em uma tarde de festa no centro da cidade.</description>
+<enclosure url="https://portal.livresom.com/images/natal-sombrio-rua-coberta-papai-noel.webp" length="53432" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/natal-sombrio-rua-coberta-papai-noel.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Capitão Sanhudo assume comando da 3ª Companhia de Bombeiro Militar que atende Torres, Terra de Areia e Arroio do Sal</title>
 <link>https://portal.livresom.com/noticias/capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal.html</link>
@@ -599,18 +611,6 @@
 <description>Repasse do estacionamento rotativo foi entregue na terça-feira (8), com a presença do prefeito Delci Dimer. A APAE Torres e a ONG Gigantes do Ringue receberam, na manhã de terça-feira, 8 de dezembro, um cheque simbólico de R$ 4.735,00 para cada instituição. Os recursos foram arrecadados no Rizzo Day, ação da Rizzo Parking and Mobility, operadora do estacionamento rotativo de Torres, realizada na cidade em 13 de outubro.</description>
 <enclosure url="https://portal.livresom.com/images/apae-torres-rizzo-day-repasse.jpg" length="56061" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/apae-torres-rizzo-day-repasse.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Praiano de Torres será no fim de janeiro e cidade terá classificatórias do Circuito Verão Sesc</title>
-<link>https://portal.livresom.com/noticias/praiano-torres-fim-janeiro-circuito-verao-sesc.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/praiano-torres-fim-janeiro-circuito-verao-sesc.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Torres</category>
-<description>Secretário Gilberto Thumé Beier anunciou ainda a final estadual do circuito em março, na Praia Grande, com cerca de 2,5 mil atletas. ⏳ Validade deste aviso: Praiano previsto para o fim de janeiro de 2027, sem data definida; final estadual do Circuito Verão Sesc prevista para março de 2027 (Jornal do Mar, com a Rádio Maristela). Datas ainda dependem de confirmação oficial.</description>
-<enclosure url="https://portal.livresom.com/images/praiano-torres-circuito-verao-sesc.jpg" length="55096" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/praiano-torres-circuito-verao-sesc.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
