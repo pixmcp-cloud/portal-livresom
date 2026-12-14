@@ -1741,6 +1741,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: limite diário (429) vigente, com carrossel 20261214-1306 e Reel das 10h em fila pronta; matéria das 13h e atualizações entram na fila sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
-- 14/12/2026 13:03:02 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
-
-- 14/12/2026 13:04:07 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 13:00 (Brasília) — Edição das 13h: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub (Contents API, sem force push): imagem e MP3s primeiro, depois páginas, home-audio.json, feed.xml, sitemaps, cidades/passo-de-torres.html, instagram/rotina-log.md, publicar-13h-2026-12-14.py, Log Mestre e noticias.json (commit final ecce338a7602). Verificação ao vivo no navegador após propagação do deploy (404 transitório nas primeiras tentativas, home ainda em "atualizado às 12:00"): página do abono de Passo de Torres abre com manchete, selo Política · 14/12/2026 hr13:00 e capa carregando ("Imagem ilustrativa"); página do INMET de segunda com título e validade até as 23h59 de 14/12/2026; página do Alalunga V com bloco de atualização das 13h (destroços localizados); feed.xml ao vivo com primeira entrada = matéria das 13h (pubDate 13:00 -0300); home com Alpha fixada como primeiro card (selo 📍 Fixado) e "atualizado às 13:00".
+- IndexNow das 13h: ping das 3 URLs (nova + atualizações INMET e Alalunga V) aceito (HTTP 200).
+- Instagram: limite diário (429) vigente; matéria das 13h e atualizações em fila pronta atrás do carrossel 20261214-1306 e do Reel das 10h, sem gerar novo. Detalhes em instagram/rotina-log.md.
