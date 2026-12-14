@@ -1668,4 +1668,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: fila do limite diário zerada às 08:00 com a publicação do carrossel 20261214-0312; nesta edição, gerar carrossel + story uma vez (gerar-post.py --n 5) com as matérias mais recentes ainda não postadas, limpar metadados e publicar "-limpo"; resultado registrado em instagram/rotina-log.md. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
-- 14/12/2026 09:03:37 BRT — TV AMESC automático: 0 novos vídeos; 15 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 09:00 (Brasília) — Edição das 09h: publicação e verificação ao vivo (Muse)
+- Publicação: commit 837bee21e8ca sobre f3615813f771 (17 arquivos, Git Data API, sem force push; inclui privacidade.html da correção das 08:40). Verificação ao vivo após propagação do deploy: noticias.json 227 registros idêntico ao local, Alpha fixada em 1º (fixado/destaque) e matéria das 09h (Arroio do Silva) em 2º; feed.xml ao vivo idêntico, primeira entrada = matéria das 09h; páginas das 2 matérias HTTP 200 idênticas; imagens WebP HTTP 200 (90.376 e 71.120 bytes); MP3s HTTP 200 audio/mpeg com tamanhos iguais aos locais (1.240.173 e 658.605 bytes).
+- IndexNow das 09h: ping das 2 URLs novas registrado abaixo.
+- Instagram: carrossel 20261214-1207 (5 slides -limpo) publicado no @portal.livresom, media_fbid 18151811278569123, https://www.instagram.com/p/Dg7avroE5jd/ (confirmado no perfil); story barrado por limite diário (429), fila pronta guardada sem regerar. Detalhes em instagram/rotina-log.md.
+- IndexNow das 09h: ping aceito (HTTP 200, 2 URLs).
