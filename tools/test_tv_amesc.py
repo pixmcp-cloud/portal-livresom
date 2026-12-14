@@ -12,7 +12,7 @@ def feed(*items,c=CID):
 def mock(u):
     if 'feeds/videos.xml' in u:return feed(entry('abcdefghijk'),entry('abcdefghijk'),entry('abcdefghijl','2026-09-01T00:00:00Z'),entry('abcdefghijm','2027-01-01T00:00:00Z'),entry('abcdefghijn',c='UC'+'X'*22))
     return json.dumps({'type':'video','html':'<iframe src="https://www.youtube.com/embed/abcdefghijk?feature=oembed"></iframe>'}).encode()
-OLD=dict(platform='instagram',id='Dg266XXTIcS',title='Acervo',source='Portal LivreSom',city='Sombrio',published='2026-12-11',origin='editorial',embed=False)
+OLD=dict(platform='instagram',id='Dg266XXTIcS',title='Acervo',source='Portal LivreSom',city='Sombrio',published='2026-12-11',origin='editorial',embed=False,thumbnail='/images/capa-video-giassi-sombrio.webp')
 class Tests(unittest.TestCase):
     def test_channel(self):self.assertEqual(tv.channel(S,mock),CID)
     def test_wrong_channel(self):
@@ -49,6 +49,12 @@ class Tests(unittest.TestCase):
         item=dict(OLD,platform='youtube',id='abcdefghijk',embed=True)
         x=tv.collect({'items':[item]},{'sources':[]},{'items':[]},NOW,gone)
         self.assertFalse(x['items'][0]['available']);self.assertFalse(x['items'][0]['embed'])
+    def test_capa_sempre(self):
+        self.assertEqual(tv.thumbnail(dict(OLD,platform='youtube',id='abcdefghijk')),'/images/capa-video-yt-abcdefghijk.jpg')
+        sem=dict(OLD);sem.pop('thumbnail')
+        with self.assertRaises(ValueError):tv.thumbnail(sem)
+        x=tv.collect({'items':[dict(OLD,platform='youtube',id='abcdefghijk',embed=True)]},{'sources':[]},{'items':[]},NOW,mock)
+        self.assertTrue(all(i.get('thumbnail') for i in x['items']))
     def test_priority(self):
         x=tv.collect({'items':[dict(OLD,city='Araranguá',id='another'),OLD]},{'sources':[]},{'items':[]},NOW,mock)
         self.assertEqual(x['items'][0]['city'],'Sombrio')

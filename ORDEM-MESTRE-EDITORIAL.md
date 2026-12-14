@@ -128,6 +128,7 @@ imagem. Sem imagens inexistentes ou links quebrados.
 - Horóscopo: só na página dedicada; atualizar só o conteúdo autorizado nos marcadores,
   preservar os 12 signos, informar a data correta; identificar como entretenimento.
 - Vídeos e TV AMESC: preservar página dedicada e conteúdos; não misturar com o feed.
+- CAPA DE VÍDEO SEMPRE (ordem Maikon 14/12/2026 20:47): todo card de vídeo (Vídeos e TV AMESC) com capa — thumbnail real do YouTube ou capa foto-realista do assunto hospedada no portal para Instagram — e play sobre a capa; nunca card vazio só com botão. Trava no gerador tools/atualizar-tv-amesc.py (vídeo sem capa não entra) e no tv-amesc.js (fallback visual).
 - Comercial: área privada; não alterar planos, preços, criptografia, links, condições ou
   proteção; sem atalhos públicos; sem anúncios sem autorização.
 

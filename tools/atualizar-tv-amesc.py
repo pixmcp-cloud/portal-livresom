@@ -16,6 +16,13 @@ def link(p,i):
     if p=='youtube' and re.fullmatch(r'[A-Za-z0-9_-]{11}',i): return 'https://www.youtube.com/watch?v='+i
     if p=='instagram' and re.fullmatch(r'[A-Za-z0-9_-]{5,32}',i): return 'https://www.instagram.com/reel/'+i+'/'
     raise ValueError('identificador inválido')
+def thumbnail(x):
+    # Capa sempre (ordem Maikon 14/12/2026): YouTube usa a thumbnail real do vídeo;
+    # Instagram exige capa foto-realista do assunto já hospedada no portal.
+    if x['platform']=='youtube': return '/images/capa-video-yt-'+x['id']+'.jpg'
+    t=x.get('thumbnail')
+    if isinstance(t,str) and re.fullmatch(r'/images/[A-Za-z0-9._-]+',t): return t
+    raise ValueError('vídeo sem capa: '+x['platform']+'/'+x['id'])
 def validate(x,now):
     for k in ('platform','id','title','city','source','published'):
         if not isinstance(x.get(k),str) or not x[k].strip(): raise ValueError('campo inválido '+k)
@@ -25,7 +32,7 @@ def validate(x,now):
 def get(url):
     req=urllib.request.Request(url,headers={'User-Agent':'PortalLivreSom-TV/1.0'})
     with urllib.request.urlopen(req,timeout=8) as r:
-        if urllib.parse.urlsplit(r.geturl()).hostname not in {'www.youtube.com','youtube.com'}: raise ValueError('origem inesperada')
+        if urllib.parse.urlsplit(r.geturl()).hostname not in {'www.youtube.com','youtube.com','i.ytimg.com'}: raise ValueError('origem inesperada')
         data=r.read(4*1024*1024+1)
         if len(data)>4*1024*1024: raise ValueError('resposta excessiva')
         return data
@@ -52,7 +59,7 @@ def feed(raw,s,cid,now):
         try: d=date(pub)
         except ValueError: continue
         if not now-dt.timedelta(days=30)<=d<=now or re.fullmatch(r'\s*(teste|test|transmissão de teste)\s*',title,re.I): continue
-        items.append(dict(platform='youtube',id=vid,title=title,source=s['name'],city=s['city'],published=pub,url=link('youtube',vid),origin='official-feed',source_type=s.get('source_type','institutional'),embed=False,source_evidence=s['evidence'],channel_id=cid))
+        items.append(dict(platform='youtube',id=vid,title=title,source=s['name'],city=s['city'],published=pub,url=link('youtube',vid),origin='official-feed',source_type=s.get('source_type','institutional'),embed=False,source_evidence=s['evidence'],channel_id=cid,thumbnail='/images/capa-video-yt-'+vid+'.jpg'))
     return items
 def embed(i,fetch):
     try:
@@ -98,6 +105,14 @@ def collect(old,sources,editorial,now,fetch=get):
         em,av=check(x['id'])
         if em is not None:x['embed']=em
         if av is not None:x['available']=av
+    for x in items.values():
+        x['thumbnail']=thumbnail(x)
+        if x['platform']=='youtube' and fetch is get:
+            destino=ROOT/x['thumbnail'].lstrip('/')
+            if not destino.is_file():
+                data=get('https://i.ytimg.com/vi/'+x['id']+'/hqdefault.jpg')
+                if data[:2]!=b'\xff\xd8' or len(data)<3000: raise ValueError('capa inválida '+x['id'])
+                destino.write_bytes(data)
     result=sorted(items.values(),key=lambda x:(date(x['published']),x['city'] in LOCAL,x['id']),reverse=True)
     return dict(version=1,items=result,checked_at=now.isoformat(),source_errors=errors,sources_checked=ok,new_count=new)
 def main():
