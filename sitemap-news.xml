@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T10:00:00-03:00</news:publication_date>
+      <news:title>Motoristas de ambulância de Sombrio passam a ter adicional de alimentação previsto em lei</news:title>
+      <news:keywords>Sombrio, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-chamada-publica-agricultura-familiar-merenda-escolar-005.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T10:00:00-03:00</news:publication_date>
+      <news:title>Sombrio abre chamada pública para comprar alimentos da agricultura familiar para a merenda escolar</news:title>
+      <news:keywords>Sombrio, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.html</loc>
     <news:news>
       <news:publication>
