@@ -86,3 +86,18 @@ Critério editorial é regra interna (este arquivo e a rotina), nunca
 texto para o leitor. Vale para todo o Portal: linguagem jornalística
 humana, sem comentário de IA/método em matéria, página, legenda,
 áudio ou canal.
+
+## Banner, Ouvir tudo e Anterior/Próximo (ordens do Maikon, 14/12/2026 19:48–19:49)
+Banner das matérias da sessão diz só: "BRASIL E MUNDO — Só o que é
+relevante." Nada além disso. Na página da área, ao lado da aba
+ECONOMIA: ⏮ Anterior, ▶ Ouvir tudo (playlist dos áudios da sessão
+respeitando o filtro ativo, pausar/continuar, sem autoplay) e
+Próximo ⏭. Nas matérias, navegação Anterior/Próximo com título no
+fim do texto. Toda matéria nova da sessão já nasce com banner e
+Anterior/Próximo atualizados (vizinhos na ordem do brasil-mundo.json).
+Correção (Maikon, 14/12/2026 19:50): Anterior/Próximo é navegação
+por DIA na página da área (‹ Anterior / data / Próximo › junto das
+abas e do Ouvir tudo; Próximo desabilitado em hoje; Anterior volta
+aos dias com matérias; filtro de categoria e playlist respeitam o
+dia selecionado). NÃO é navegação entre matérias — matéria não tem
+botão anterior/próxima.

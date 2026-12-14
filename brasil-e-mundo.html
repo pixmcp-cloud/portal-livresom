@@ -31,6 +31,9 @@
 .bm-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
 .bm-tab{border:1px solid #5b7db3;background:transparent;color:inherit;font-weight:800;font-size:13px;padding:8px 16px;border-radius:99px;cursor:pointer}
 .bm-tab.ativa{background:#f5c542;color:#071426;border-color:#f5c542}
+.bm-play{background:#f5c542;color:#071426;border-color:#f5c542}
+.bm-ouvir-status{color:#c9d6ee;font-size:14px;margin:10px 0 0;min-height:1.2em}
+.bm-card.tocando{outline:2px solid #f5c542;outline-offset:6px;border-radius:14px}
 .bm-card{border-top:3px solid #f5c542;padding:16px 0}
 .bm-card img{width:100%;height:auto;border-radius:14px;display:block}
 .bm-selo{font-size:11px;letter-spacing:1px;font-weight:800;color:#b8860b;text-transform:uppercase}
@@ -107,11 +110,12 @@ main.layout.bm-layout{padding:0 12px 32px}
       <button type="button" class="bm-tab ativa" data-filtro="todas">TODAS</button>
       <button type="button" class="bm-tab" data-filtro="brasil">BRASIL</button>
       <button type="button" class="bm-tab" data-filtro="mundo">MUNDO</button>
-      <button type="button" class="bm-tab" data-filtro="economia">ECONOMIA</button>
+      <button type="button" class="bm-tab" data-filtro="economia">ECONOMIA</button><button type="button" class="bm-tab" id="bm-dia-ant">‹ Anterior</button><span class="bm-dia-label" id="bm-dia-label" style="align-self:center;font-weight:800;color:#f5c542;padding:0 4px"></span><button type="button" class="bm-tab" id="bm-dia-prox">Próximo ›</button><button type="button" class="bm-tab bm-play" id="bm-ouvir-tudo">▶ Ouvir tudo</button>
     </div>
+    <p class="bm-ouvir-status" id="bm-ouvir-status" aria-live="polite"></p>
   </div>
   <section class="bm-lista" aria-label="Notícias de Brasil e Mundo">
-      <article class="bm-card" data-cat="mundo">
+      <article class="bm-card" data-cat="mundo" data-dia="2026-12-14" data-slug="russia-anuncia-tres-treguas-ucrania-natal-ano-novo">
         <a href="/brasil-e-mundo/russia-anuncia-tres-treguas-ucrania-natal-ano-novo.html"><img src="/images/brasil-mundo-russia-tregua-ucrania-20261214-1935.webp" alt="Soldado de costas em trincheira nevada no leste europeu ao entardecer de inverno, sob neve caindo" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Mundo · 14/12, 19:35</span>
@@ -119,7 +123,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Moscou diz que vai suspender artilharia, mísseis, aviões e drones de 24 a 26 de dezembro, de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro; troca de 3.404 prisioneiros também está prevista</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="economia">
+      <article class="bm-card" data-cat="economia" data-dia="2026-12-14" data-slug="focus-inflacao-520-2026-quarta-alta-seguida">
         <a href="/brasil-e-mundo/focus-inflacao-520-2026-quarta-alta-seguida.html"><img src="/images/brasil-mundo-focus-inflacao-20261214-1935.webp" alt="Carrinho de supermercado com alimentos básicos e calculadora diante de prateleiras desfocadas" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Economia · 14/12, 19:35</span>
@@ -127,7 +131,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Projeção do IPCA segue acima do teto da meta, de 4,5%; expectativa para o PIB de 2027 caiu para 0,70% e a Selic, hoje em 13,75%, só deve chegar a 13% no fim do ano que vem</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="economia">
+      <article class="bm-card" data-cat="economia" data-dia="2026-12-14" data-slug="dolar-fecha-alta-577-bolsa-cai-menor-nivel-janeiro">
         <a href="/brasil-e-mundo/dolar-fecha-alta-577-bolsa-cai-menor-nivel-janeiro.html"><img src="/images/brasil-mundo-dolar-bolsa-20261214-1935.webp" alt="Pregão de bolsa de valores com operadores de terno e telões vermelhos desfocados ao fundo" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Economia · 14/12, 19:35</span>
@@ -135,7 +139,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Ibovespa recuou 0,98%, aos 163.550 pontos, puxado pela queda de 4,33% da Vale com o minério de ferro na China; dúvidas sobre as contas públicas pressionaram o real</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="economia">
+      <article class="bm-card" data-cat="economia" data-dia="2026-12-14" data-slug="caixa-nao-vai-comprar-brb-durigan-descarta-federalizacao">
         <a href="/brasil-e-mundo/caixa-nao-vai-comprar-brb-durigan-descarta-federalizacao.html"><img src="/images/brasil-mundo-brb-caixa-20261214-1935.webp" alt="Fachada de prédio bancário moderno de vidro em Brasília ao entardecer, com pessoas na calçada" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Economia · 14/12, 19:35</span>
@@ -143,7 +147,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Ministro da Fazenda disse que a estatal concluiu os estudos e que não faz sentido transferir o problema do banco de Brasília para a Caixa; crise nasceu das operações com o Banco Master</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="brasil">
+      <article class="bm-card" data-cat="brasil" data-dia="2026-12-14" data-slug="congresso-vota-ldo-2027-34-vetos-terca-feira">
         <a href="/brasil-e-mundo/congresso-vota-ldo-2027-34-vetos-terca-feira.html"><img src="/images/brasil-mundo-congresso-orcamento-20261214-1935.webp" alt="Plenário do Congresso Nacional em sessão, com parlamentares e mesa diretora ao fundo" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Brasil · 14/12, 19:35</span>
@@ -151,7 +155,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Sessão conjunta às 10h define as regras do Orçamento do ano que vem, com meta de superávit de R$ 73,22 bilhões; votação do Orçamento está prevista para quinta-feira (17)</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="mundo">
+      <article class="bm-card" data-cat="mundo" data-dia="2026-12-14" data-slug="petroleo-sobe-tensao-oriente-medio-ataques-ira-houthis">
         <a href="/brasil-e-mundo/petroleo-sobe-tensao-oriente-medio-ataques-ira-houthis.html"><img src="/images/brasil-mundo-petroleo-oriente-medio-20261214-1935.webp" alt="Plataforma de petróleo e navio petroleiro no mar ao pôr do sol, com céu laranja" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Mundo · 14/12, 19:35</span>
@@ -159,7 +163,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Brent avançou 0,7%, a US$ 85,39 o barril, após Irã atacar centro de drones em base no Kuwait e houthis reivindicarem cinco operações contra alvos na Arábia Saudita</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="mundo">
+      <article class="bm-card" data-cat="mundo" data-dia="2026-12-14" data-slug="operacao-global-desmantela-ransomware-akira-12-mil-empresas">
         <a href="/brasil-e-mundo/operacao-global-desmantela-ransomware-akira-12-mil-empresas.html"><img src="/images/brasil-mundo-ransomware-akira-20261214-1935.webp" alt="Sala escura de operações cibernéticas com fileiras de servidores e monitores desfocados em luz azul" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Mundo · 14/12, 19:35</span>
@@ -167,7 +171,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Polícias de vários países apreenderam cerca de 300 servidores e 3 milhões de euros em dinheiro e criptomoedas; grupo é acusado de extorquir até 355 milhões de euros desde 2023</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="brasil">
+      <article class="bm-card" data-cat="brasil" data-dia="2026-12-14" data-slug="stf-escala-5x2-tres-votos-transicao-quarta-feira">
         <a href="/brasil-e-mundo/stf-escala-5x2-tres-votos-transicao-quarta-feira.html"><img src="/images/brasil-mundo-stf-escala-5x2-20261214.webp" alt="Fachada do Supremo Tribunal Federal em Brasília ao entardecer, com a bandeira do Brasil e trabalhadores caminhando em primeiro plano" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Brasil · 14/12, 18:40</span>
@@ -175,7 +179,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Dino, Moraes e Cármen Lúcia votaram por manter o cronograma: jornada cai de 44 para 42 horas semanais já nesta quarta (16), sem redução de salário, e chega a 40 horas em dezembro de 2027</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="mundo">
+      <article class="bm-card" data-cat="mundo" data-dia="2026-12-14" data-slug="lula-g20-miami-critica-tarifas-discurso-cupula">
         <a href="/brasil-e-mundo/lula-g20-miami-critica-tarifas-discurso-cupula.html"><img src="/images/brasil-mundo-g20-miami-20261214.webp" alt="Mesa longa de cúpula internacional com líderes de terno e bandeiras de vários países em salão de resort na Flórida" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Mundo · 14/12, 18:40</span>
@@ -183,7 +187,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Presidente discursou na abertura da cúpula das maiores economias do planeta, em Doral, na Flórida, e tem reuniões previstas com os líderes de China, México e Canadá</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-      <article class="bm-card" data-cat="mundo">
+      <article class="bm-card" data-cat="mundo" data-dia="2026-12-14" data-slug="terremoto-china-62-mortos-resgate-neve-gansu">
         <a href="/brasil-e-mundo/terremoto-china-62-mortos-resgate-neve-gansu.html"><img src="/images/brasil-mundo-terremoto-china-20261214.webp" alt="Equipe de resgate com capacetes laranja e cão farejador entre escombros de casas de pedra cobertos de neve em aldeia montanhosa da China" loading="lazy"></a>
         <p class="img-caption">Imagem ilustrativa</p>
         <span class="bm-selo">🌎 Mundo · 14/12, 18:40</span>
@@ -191,7 +195,7 @@ main.layout.bm-layout{padding:0 12px 32px}
         <p>Tremor de magnitude 5,8 atingiu o condado de Huining, em Gansu, na madrugada desta segunda (14); mais de 120 pessoas ficaram feridas e milhares de casas foram danificadas</p>
         <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
       </article>
-    <p class="bm-vazio" hidden>Nenhuma notícia nesta categoria nesta edição.</p>
+    <p class="bm-vazio" hidden>Nenhuma notícia aqui ainda.</p>
   </section>
   <a class="bm-voltar" href="/index.html">← Voltar às notícias da AMESC</a>
 </main>
@@ -204,16 +208,47 @@ main.layout.bm-layout{padding:0 12px 32px}
   </div>
 </footer>
 <script>
-document.querySelectorAll('.bm-tab').forEach(function(b){b.addEventListener('click',function(){
-  document.querySelectorAll('.bm-tab').forEach(function(x){x.classList.remove('ativa')});
-  b.classList.add('ativa');
-  var f=b.getAttribute('data-filtro'),vis=0;
-  document.querySelectorAll('.bm-card').forEach(function(c){
-    var ok=(f==='todas'||c.getAttribute('data-cat')===f||(f==='economia'&&c.getAttribute('data-cat')==='mundo'));
-    c.hidden=!ok; if(ok)vis++;
-  });
-  document.querySelector('.bm-vazio').hidden=vis>0;
-})});
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.bm-card'));
+  var dias=[];cards.forEach(function(c){var d=c.getAttribute('data-dia');if(d&&dias.indexOf(d)<0)dias.push(d);});
+  dias.sort().reverse();
+  var diaSel=dias[0]||null;
+  var audio=new Audio(),lista=[],idx=-1,btn=document.getElementById('bm-ouvir-tudo'),
+      status=document.getElementById('bm-ouvir-status'),
+      bAnt=document.getElementById('bm-dia-ant'),bProx=document.getElementById('bm-dia-prox'),
+      label=document.getElementById('bm-dia-label');
+  function filtro(){var a=document.querySelector('.bm-tab.ativa');return a?a.getAttribute('data-filtro'):'todas';}
+  function fmt(d){var p=d.split('-');return p[2]+'/'+p[1]+'/'+p[0];}
+  function aplicar(){
+    var f=filtro(),vis=0;
+    cards.forEach(function(c){
+      var ok=c.getAttribute('data-dia')===diaSel&&(f==='todas'||c.getAttribute('data-cat')===f||(f==='economia'&&c.getAttribute('data-cat')==='mundo'));
+      c.hidden=!ok;if(ok)vis++;
+    });
+    document.querySelector('.bm-vazio').hidden=vis>0;
+    var i=dias.indexOf(diaSel);
+    label.textContent=diaSel?fmt(diaSel)+(i===0?' · hoje':''):'';
+    bAnt.disabled=i<0||i>=dias.length-1;bProx.disabled=i<=0;
+    bAnt.style.opacity=bAnt.disabled?.45:1;bProx.style.opacity=bProx.disabled?.45:1;
+  }
+  document.querySelectorAll('.bm-tab[data-filtro]').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.bm-tab[data-filtro]').forEach(function(x){x.classList.remove('ativa');});
+    b.classList.add('ativa');parar();aplicar();});});
+  bAnt.addEventListener('click',function(){var i=dias.indexOf(diaSel);if(i<dias.length-1){diaSel=dias[i+1];parar();aplicar();}});
+  bProx.addEventListener('click',function(){var i=dias.indexOf(diaSel);if(i>0){diaSel=dias[i-1];parar();aplicar();}});
+  function montar(){var f=filtro();return fetch('/brasil-mundo.json').then(function(r){return r.json();}).then(function(d){
+    lista=d.filter(function(x){return x.audio&&x.data.slice(0,10)===diaSel&&(f==='todas'||x.categoria===f||(f==='economia'&&x.categoria==='mundo'));});});}
+  function destacar(){cards.forEach(function(c){c.classList.toggle('tocando',!!(lista[idx]&&c.getAttribute('data-slug')===lista[idx].slug));});}
+  function tocar(i){if(i<0||i>=lista.length){parar();return;}idx=i;audio.src=lista[i].audio;audio.play();
+    btn.textContent='⏸ Pausar';status.textContent='▶ '+(i+1)+' de '+lista.length+' — '+lista[i].titulo;destacar();}
+  function parar(){audio.pause();idx=-1;btn.textContent='▶ Ouvir tudo';status.textContent='';destacar();}
+  btn.addEventListener('click',function(){
+    if(idx>-1&&!audio.paused){audio.pause();btn.textContent='▶ Continuar';return;}
+    if(idx>-1&&audio.paused){audio.play();btn.textContent='⏸ Pausar';return;}
+    montar().then(function(){if(lista.length)tocar(0);});});
+  audio.addEventListener('ended',function(){tocar(idx+1);});
+  aplicar();
+})();
 </script>
 <script src="/app.js"></script>
 <script src="/leitor-noticias.js?v=3" defer></script><script src="/portal-extras.js?v=20261213-logo1" defer></script>
