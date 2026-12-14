@@ -35,10 +35,8 @@
 .bm-ouvir-status{color:#c9d6ee;font-size:14px;margin:10px 0 0;min-height:1.2em}
 .bm-card.tocando{outline:2px solid #f5c542;outline-offset:6px;border-radius:14px}
 .bm-ferramentas{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 4px}
-.bm-busca{flex:1 1 240px;min-height:44px;border-radius:99px;border:1px solid #5b7db3;background:transparent;color:#fff;padding:10px 18px;font-size:15px;box-sizing:border-box}
+.bm-busca{flex:0 1 420px;width:100%;max-width:420px;min-height:44px;border-radius:99px;border:1px solid #5b7db3;background:transparent;color:#fff;padding:10px 18px;font-size:15px;box-sizing:border-box}
 .bm-busca::placeholder{color:#9db4d8}
-.bm-contagem{color:#c9d6ee;font-weight:700;font-size:14px}
-.bm-compartilhar{display:flex;gap:8px}.bm-compartilhar a.bm-tab{color:#fff!important}
 .bm-card.destaque{grid-column:1/-1}
 .bm-card.destaque h3{font-size:clamp(24px,4vw,36px)}
 .bm-selo-destaque{display:inline-block;background:#f5c542;color:#071426;font-size:11px;font-weight:900;letter-spacing:1px;border-radius:99px;padding:3px 10px;margin:8px 0 2px}
@@ -91,9 +89,6 @@ main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
 .bm-dia-label{display:flex;align-items:center;justify-content:center;text-align:center;font-size:12.5px;min-width:0}
 .bm-ferramentas{display:flex;flex-direction:column;align-items:stretch;gap:10px;margin:0}
 .bm-busca{flex:none;width:100%;min-width:0}
-.bm-contagem{text-align:center}
-.bm-compartilhar{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
-.bm-compartilhar .bm-tab{display:flex;align-items:center;justify-content:center}
 .bm-ouvir-status{text-align:center}
 .bm-lista{grid-template-columns:minmax(0,1fr)}
 .bm-card h3{font-size:20px}
@@ -132,7 +127,7 @@ main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
       <button type="button" class="bm-tab" data-filtro="mundo" aria-pressed="false">MUNDO</button>
       <button type="button" class="bm-tab" data-filtro="economia" aria-pressed="false">ECONOMIA</button><button type="button" class="bm-tab" id="bm-dia-ant">‹ Anterior</button><span class="bm-dia-label" id="bm-dia-label" style="align-self:center;font-weight:800;color:#f5c542;padding:0 4px"></span><button type="button" class="bm-tab" id="bm-dia-prox">Próximo ›</button><button type="button" class="bm-tab bm-play" id="bm-ouvir-tudo">▶ Ouvir tudo</button>
     </div>
-    <div class="bm-ferramentas"><input class="bm-busca" id="bm-busca" type="search" placeholder="Buscar nesta sessão…" aria-label="Buscar nesta sessão" autocomplete="off"><span class="bm-contagem" id="bm-contagem" aria-live="polite"></span><span class="bm-compartilhar"><a class="bm-tab" style="text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=Brasil%20e%20Mundo%20%E2%80%94%20Portal%20LivreSom%20https%3A//portal.livresom.com/brasil-e-mundo.html">WhatsApp</a><button type="button" class="bm-tab" id="bm-copiar">Copiar link</button></span></div><p class="bm-ouvir-status" id="bm-ouvir-status" aria-live="polite"></p>
+    <div class="bm-ferramentas"><input class="bm-busca" id="bm-busca" type="search" placeholder="Buscar nesta sessão…" aria-label="Buscar nesta sessão" autocomplete="off"></div><p class="bm-ouvir-status" id="bm-ouvir-status" aria-live="polite"></p>
   </div>
   <section class="bm-lista" aria-label="Notícias de Brasil e Mundo">
       <article class="bm-card" data-cat="mundo" data-dia="2026-12-14" data-slug="russia-anuncia-tres-treguas-ucrania-natal-ano-novo">
@@ -240,7 +235,7 @@ main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
       label=document.getElementById('bm-dia-label');
   function filtro(){var a=document.querySelector('.bm-tab.ativa');return a?a.getAttribute('data-filtro'):'todas';}
   function fmt(d){var p=d.split('-');return p[2]+'/'+p[1]+'/'+p[0];}
-  var busca=document.getElementById('bm-busca'),contagem=document.getElementById('bm-contagem');
+  var busca=document.getElementById('bm-busca');
   function aplicar(){
     var f=filtro(),vis=0,q=(busca.value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
     cards.forEach(function(c){
@@ -252,7 +247,6 @@ main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
         var sp=document.createElement('span');sp.className='bm-selo-destaque';sp.textContent='★ PRINCIPAL DO DIA';
         c.insertBefore(sp,c.children[2]||null);}}
     });
-    contagem.textContent=vis+(vis===1?' notícia':' notícias');
     document.querySelector('.bm-vazio').hidden=vis>0;
     var i=dias.indexOf(diaSel);
     label.textContent=diaSel?fmt(diaSel)+(i===0?' · hoje':''):'';
@@ -276,9 +270,6 @@ main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
     montar().then(function(){if(lista.length)tocar(0);});});
   audio.addEventListener('ended',function(){tocar(idx+1);});
   busca.addEventListener('input',function(){parar();aplicar();});
-  document.getElementById('bm-copiar').addEventListener('click',function(){
-    var b=this;navigator.clipboard&&navigator.clipboard.writeText('https://portal.livresom.com/brasil-e-mundo.html').then(function(){
-      b.textContent='Link copiado ✓';setTimeout(function(){b.textContent='Copiar link';},2000);});});
   var topo=document.getElementById('bm-topo');
   window.addEventListener('scroll',function(){topo.hidden=window.scrollY<600;},{passive:true});
   topo.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
