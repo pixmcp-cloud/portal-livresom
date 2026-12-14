@@ -1863,3 +1863,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Botão 🌎 BRASIL E MUNDO da home: hexágono da capa como ícone (icone-brasil-e-mundo-20261214.webp, 160×160, 6.868 bytes, recorte conferido visualmente sem letras do título), pílula premium e menu intactos.
 - Sincronização prévia: main em 572ced75e250, arquivos locais idênticos aos da main antes da edição; sem force push; identidade intacta (menu, temas, logos topo/rodapé, player, Alpha fixada, publicidade); zero vazamento no feed regional (noticias.json/feed.xml não tocados).
 - Validações: portal_identity --check PASS (283 páginas), editorial_municipal PASS (246 registros). Publicação/verificação ao vivo e IndexNow na entrada seguinte.
+
+## 2026-12-14 18:45 (Brasília) — Capa Brasil e Mundo: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub Git API (sem force push, commit 6a238dbf2376): capa, ícone, brasil-e-mundo.html, index.html, BRASIL-E-MUNDO.md, Log Mestre e scripts.
+- Verificação ao vivo após propagação do deploy: /brasil-e-mundo.html HTTP 200 com a capa oficial full-bleed no topo e og:image apontando para capa-brasil-e-mundo-20261214.webp; imagem servida HTTP 200 com 74.776 bytes (igual à local); ícone do botão presente no HTML da home servida; noticias.json ao vivo 246 registros, Alpha fixada em 1º, zero vazamento Brasil/Mundo. IndexNow: ping da área aceito (HTTP 200).
