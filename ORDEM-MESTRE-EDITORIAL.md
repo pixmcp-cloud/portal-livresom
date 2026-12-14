@@ -245,3 +245,25 @@ Acompanhar também Ronaldo Coutinho (Climaterra) como fonte de previsão do temp
 
 ## Vídeos do Maikon sem logo de editor (ordem Maikon 13/12/2026 20:34)
 Vídeos enviados pelo Maikon podem vir com a tela final do CapCut (ou logo de outro editor) no fim de cada arquivo-fonte. Antes de publicar qualquer vídeo, conferir o final de CADA vídeo-fonte (frames + silêncio) e cortar qualquer logo/tela de editor (CapCut etc.); varrer o vídeo editado inteiro (frames a cada ~2s) para garantir que não restou nenhum. No lugar do trecho cortado em transição entre vídeos, entra a vinheta do Portal LivreSom (`video/vinheta-final-portal-v3.mp4`, 5,33s) dentro da mesma moldura do restante do vídeo, com o áudio da vinheta ajustado só para não estourar o volume. Correção de vídeo já publicado sai com nome de arquivo novo (-v2) por causa do cache de 7 dias do servidor.
+
+## TRAVA DE CAPAS — reforço (reclamação do Maikon 13/12/2026 22:38: capa repetida no Instagram e capa de desenho no Reel Bom dia AMESC)
+Vale para matéria, carrossel, story, Reel de resumo, Bom dia AMESC e edição da madrugada — sem exceção, mesmo após conversa anterior sobre o tema:
+(a) CAPA SEMPRE INÉDITA: antes de publicar matéria/carrossel/story/Reel, conferir a imagem contra as últimas capas publicadas no site (`noticias.json`) E no Instagram @portal.livresom (`instagram/rotina-log.md` e `instagram/log.json`) — nunca repetir a mesma foto, mesmo com crop, texto ou nome de arquivo diferente; foto genérica de cidade (ex.: portal de entrada/monumento da Gaivota) não pode virar capa padrão repetida, só entra quando for o assunto e ainda assim inédita na conferência cruzada.
+(b) DESENHO PROIBIDO: nunca ilustração de desenho/vetor/cartoon/ícone (ex.: sol desenhado) em capa de matéria, carrossel, story, Reel de resumo, Bom dia AMESC ou edição da madrugada — só foto real com crédito ou imagem foto-realista inédita do assunto, conferida visualmente antes de publicar. Layout/moldura/faixa de manchete desenhados por código são permitidos; a imagem de capa/fundo/slide, nunca desenho.
+(c) Se não houver foto inédita adequada, gerar foto-realista inédita do assunto ou segurar/trocar a pauta — nunca repetir nem desenhar.
+
+## PADRÃO PREMIUM DE CAPA DE PROGRAMA (ordem Maikon 13/12/2026 22:43: "eu espero de vc capas desse nível")
+Referência oficial: `instagram/capas-referencia/bom-dia-amesc-nivel-premium.jpg` (capa "BOM DIA AMESC" nível telejornal premium: fundo azul profundo com amanhecer dourado no horizonte, mapa de SC/AMESC em linhas luminosas, tipografia 3D branca e dourada, vidro/luz, selo "06:00 AO VIVO", "TELEJORNAL NOTÍCIAS DA MANHÃ"). Ver a referência antes de gerar capa de programa.
+- Capa de PROGRAMA/edição/resumo (Bom dia AMESC, Resumo da Manhã/Tarde/Noite, Edição da Madrugada/Noite) = arte gráfica PREMIUM nível telejornal como a referência: tipografia 3D, mapa da região em linhas luminosas, luz/amanhecer ou identidade visual equivalente por horário (manhã dourada, tarde clara, noite azul profundo), composição profissional, selo de horário/edição legível.
+- NUNCA desenho simples, vetor pobre, círculo de sol, ícone ou card chapado/só texto em capa de programa — isso foi o erro do Bom dia de 13/12 (sol vetor) e está proibido.
+- A identidade do programa pode se manter entre os dias, mas variar data/edição/manchetes — nunca a mesma imagem idêntica todo dia (vale a trava de capa inédita).
+- Isso NÃO muda a regra das matérias: foto de matéria continua foto real com crédito ou foto-realista inédita, nunca desenho. Arte premium é só para capa de programa/edição/resumo.
+
+### Complemento — segunda referência premium: Edição da Madrugada (Maikon 13/12/2026 22:46)
+Segunda referência oficial: `instagram/capas-referencia/edicao-da-madrugada-nivel-premium.jpg` (capa "EDIÇÃO DA MADRUGADA — NOTÍCIAS AMESC": logo PORTAL LIVRESOM no topo, selo AO VIVO, mapa de SC luminoso com pontos de luz nas cidades, tipografia 3D branca/vermelha, fundo azul-noite com vidro e linhas de luz). Família visual premium única, identidade por programa/horário:
+- Bom dia AMESC = azul profundo/dourado amanhecer (referência `instagram/capas-referencia/bom-dia-amesc-nivel-premium.jpg`).
+- Edição da Madrugada = azul-noite/vermelho (referência `instagram/capas-referencia/edicao-da-madrugada-nivel-premium.jpg`).
+- Resumo da Manhã/Tarde/Noite e Edição da Noite = mesma família premium (tipografia 3D, mapa luminoso, vidro/luz), com luz/identidade por horário.
+- SEMPRE logo PORTAL LIVRESOM no topo da capa de programa, selo AO VIVO e data/edição legíveis.
+- HORÁRIO REAL: o horário exibido na capa tem que ser o real da edição, nunca inventado — a arte de referência da Madrugada marca 03:00, mas NÃO há edição às 03h; madrugada = 00h/0h. Ao usar referência com horário errado, corrigir o selo (mesmo acabamento de vidro) ou remover o horário, deixando AO VIVO + data.
+- Regra das matérias inalterada: foto real com crédito ou foto-realista inédita, nunca desenho; arte premium é só capa de programa/edição/resumo.
