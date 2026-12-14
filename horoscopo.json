@@ -9,6 +9,10 @@
       "simbolo": "♈",
       "topicos": [
         {
+          "rotulo": "Trabalho",
+          "texto": "negociação pede calma e palavra clara; quem ouve antes de responder sai na frente."
+        },
+        {
           "rotulo": "Amizades",
           "texto": "você tem tudo pra ser aquela pessoa que agita o grupo do zap e os rolês da turma. Trocas de ideias, batepapos com amigos de longe e até planos de viagem com a galera estão previstos e prometem ser superpositivos."
         },
@@ -19,8 +23,15 @@
         {
           "rotulo": "Amor",
           "texto": "paixonite pode pintar onde menos espera, inclusive no meio da roda de amigos ou num rolezinho diferente. Se já tem um mozão, a Lua aquariana te incentiva a sair da programação de sempre e inventar um passeio divertido."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "um encontro casual pode trazer oportunidade; fique de olho nas coincidências do dia."
         }
-      ]
+      ],
+      "cor": "turquesa",
+      "numero_sorte": 90,
+      "bicho": "camelo"
     },
     {
       "slug": "touro",
@@ -40,8 +51,15 @@
         {
           "rotulo": "Amor",
           "texto": "bora colocar sua lábia, bom humor e poder de atração em campo, pois tem tudo pra despertar o interesse de alguém que admira seu jeito e marcar um golaço. Se já tem um xodozinho, pode sair da mesmice e surpreender."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
         }
-      ]
+      ],
+      "cor": "prata",
+      "numero_sorte": 96,
+      "bicho": "águia"
     },
     {
       "slug": "gemeos",
@@ -50,6 +68,10 @@
       "elemento": "Ar",
       "simbolo": "♊",
       "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "bom momento para arrumar papéis, contas e prazos; organização hoje evita dor de cabeça amanhã."
+        },
         {
           "rotulo": "Relacionamentos",
           "texto": "Mercúrio em Sagitário e em sintonia com a Lua aquariana abre espaço pra trocar ideias, conhecer outras opiniões e aprender com quem pensa diferente, inclusive de longe. Bom dia pra ampliar seu círculo, bebê."
@@ -61,8 +83,15 @@
         {
           "rotulo": "Amor",
           "texto": "seu espírito aventureiro tá on e pode render experiências gostosinhas! Prepara o coração, pois um love tende a chegar fazendo aquele barulho bom, inclusive de longe. O romance promete ganhar novos ares, ideias e emoções."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "aposte na sua intuição nas escolhas rápidas; o acaso trabalha a seu favor hoje."
         }
-      ]
+      ],
+      "cor": "lilás",
+      "numero_sorte": 87,
+      "bicho": "águia"
     },
     {
       "slug": "cancer",
@@ -82,8 +111,15 @@
         {
           "rotulo": "Amor",
           "texto": "tende a falar sem rodeios sobre o que pensa, deseja e gosta, até entre quatro paredes. Com o love, pode caprichar nas surpresas e sair do marasmo! Se tá na pista, enviar uma mensagem provocante promete dar bom."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "aposte na sua intuição nas escolhas rápidas; o acaso trabalha a seu favor hoje."
         }
-      ]
+      ],
+      "cor": "roxo",
+      "numero_sorte": 21,
+      "bicho": "cobra"
     },
     {
       "slug": "leao",
@@ -92,6 +128,10 @@
       "elemento": "Fogo",
       "simbolo": "♌",
       "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "organize as prioridades logo cedo e avance uma tarefa de cada vez; conversa boa com colega pode abrir caminho."
+        },
         {
           "rotulo": "Sorte",
           "texto": "além de turbinar sua criatividade, Mercúrio no paraíso astral deixa sua intuição afiada. Jogos, apostas moderadas e programas divertidos estão beneficiados! Uma pessoa pode te dar aquela mãozinha na hora certa também."
@@ -104,7 +144,10 @@
           "rotulo": "Amor",
           "texto": "com seu lado conquistador ativado, troca de mensagens pode virar date e evoluir rapidinho pra uns pega gostosinho. Se já tem um momozin, boas chances de se entenderem, sacudirem a poeira e curtirem muito o domingão."
         }
-      ]
+      ],
+      "cor": "laranja",
+      "numero_sorte": 89,
+      "bicho": "cobra"
     },
     {
       "slug": "virgem",
@@ -113,6 +156,10 @@
       "elemento": "Terra",
       "simbolo": "♍",
       "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "organize as prioridades logo cedo e avance uma tarefa de cada vez; conversa boa com colega pode abrir caminho."
+        },
         {
           "rotulo": "Família",
           "texto": "boas notícias podem chegar já de manhã e alegrar o seu domingão, virginiangel. Também deve ser um bom dia pra conversar e desenrolar assuntos que estavam empacados. Só cuidado com a sinceridade sem freio, hein?!"
@@ -124,8 +171,15 @@
         {
           "rotulo": "Amor",
           "texto": "pode querer menos cobrança e mais diversão, e aí tem tudo pra deixar a segurança de lado e dar chance pra crush inesperado. Se já encontrou seu lovezinho, sair da monotonia tende a ser um bom negócio para o romance."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "aposte na sua intuição nas escolhas rápidas; o acaso trabalha a seu favor hoje."
         }
-      ]
+      ],
+      "cor": "amarelo",
+      "numero_sorte": 42,
+      "bicho": "cavalo"
     },
     {
       "slug": "libra",
@@ -134,6 +188,10 @@
       "elemento": "Ar",
       "simbolo": "♎",
       "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "negociação pede calma e palavra clara; quem ouve antes de responder sai na frente."
+        },
         {
           "rotulo": "Relacionamentos",
           "texto": "com seu lado conversante e simpático no modo on, tudo indica que não vai faltar assunto nem gente querendo a sua companhia. Encontros e reencontros, rolês divertidos e até uma viagem rápida estão favorecidos."
@@ -146,7 +204,10 @@
           "rotulo": "Amor",
           "texto": "a vontade de paquerar fala alto e você pode arranjar um flerte, mas tudo indica que sem amarras. Se já tem um contatinho ou ficante, o lance promete deslanchar. Já o romance tem tudo pra ficar diferente, no bom sentido."
         }
-      ]
+      ],
+      "cor": "amarelo",
+      "numero_sorte": 86,
+      "bicho": "vaca"
     },
     {
       "slug": "escorpiao",
@@ -166,8 +227,15 @@
         {
           "rotulo": "Amor",
           "texto": "com seu bem, os momentos a dois ganham um gostinho especial no aconchego do lar. Tá free? Alguém do passado tende a reaparecer. Cautela, pois ex é igual comida requentada: mata a fome, mas pode dar dor de barriga!"
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "dia de virada leve: o que parecia travado começa a andar com um empurrão seu."
         }
-      ]
+      ],
+      "cor": "laranja",
+      "numero_sorte": 37,
+      "bicho": "águia"
     },
     {
       "slug": "sagitario",
@@ -176,6 +244,10 @@
       "elemento": "Fogo",
       "simbolo": "♐",
       "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "evite assumir compromisso novo antes de fechar o que já está em andamento; foco rende mais que pressa."
+        },
         {
           "rotulo": "Relacionamentos",
           "texto": "seu papo inteligente e carisma tá em alta e promete fazer sucesso aonde você for. De quebra, pode expressar opiniões com confiança, muitos argumentos e aquele entusiasmo contagiante, conseguindo o que quer."
@@ -187,8 +259,15 @@
         {
           "rotulo": "Amor",
           "texto": "pode soltar esse seu charme, pois seus xavecos tendem a render mais do que imagina! Se tá na gandaia, seu papo envolvente tem tudo pra despertar interesse e render uns pega. Se já tem um amor, passeio ou viagem promete!"
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "boas vibrações em jogos, sorteios e apostas simbólicas; jogue com moderação e alegria."
         }
-      ]
+      ],
+      "cor": "turquesa",
+      "numero_sorte": 26,
+      "bicho": "leão"
     },
     {
       "slug": "capricornio",
@@ -208,8 +287,15 @@
         {
           "rotulo": "Amor",
           "texto": "a vontade de experimentar um lovezinho diferente vem que vem com tudo, e aí pode dar match com alguém que você não daria like normalmente. Se já se amarrou, tende a cobrar menos e dar mais liberdade para o parzinho."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
         }
-      ]
+      ],
+      "cor": "verde",
+      "numero_sorte": 23,
+      "bicho": "leão"
     },
     {
       "slug": "aquario",
@@ -218,6 +304,10 @@
       "elemento": "Ar",
       "simbolo": "♒",
       "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "negociação pede calma e palavra clara; quem ouve antes de responder sai na frente."
+        },
         {
           "rotulo": "Amizades",
           "texto": "seu domingão promete ser movimentado e podem pintar convites pra sair a rodo. Afinal, com seu carisma, bom humor e papo bombando, você tende a virar a pessoa mais requisitada da turma e tem tudo pra marcar presença."
@@ -229,8 +319,15 @@
         {
           "rotulo": "Amor",
           "texto": "tudo indica que não vai seguir manual de instruções! E não esconda seu jeitinho original, pois alguém que pode cair de amores justamente por isso. Se tem um mô, tende a mostrar que o romance ainda tem lenha pra queimar."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "um encontro casual pode trazer oportunidade; fique de olho nas coincidências do dia."
         }
-      ]
+      ],
+      "cor": "rosa",
+      "numero_sorte": 34,
+      "bicho": "cachorro"
     },
     {
       "slug": "peixes",
@@ -239,6 +336,10 @@
       "elemento": "Água",
       "simbolo": "♓",
       "topicos": [
+        {
+          "rotulo": "Trabalho",
+          "texto": "negociação pede calma e palavra clara; quem ouve antes de responder sai na frente."
+        },
         {
           "rotulo": "Planos e objetivos",
           "texto": "tudo indica que vai enxergar melhor aonde quer chegar e vai fazer altos planos, mas também tende a dar seus pulos pra conseguir o que quer. E os astros mostram que pode ter êxito. Aleluia, arrepiei!"
@@ -250,8 +351,15 @@
         {
           "rotulo": "Amor",
           "texto": "pode ser que enxergue o paquera, ficante ou mozão por um outro ângulo e deixe algumas idealizações de lado. Se não tem nem um conversante, alguém tende a despertar sua curiosidade e você tem tudo pra se aproximar."
+        },
+        {
+          "rotulo": "Sorte",
+          "texto": "um encontro casual pode trazer oportunidade; fique de olho nas coincidências do dia."
         }
-      ]
+      ],
+      "cor": "amarelo",
+      "numero_sorte": 10,
+      "bicho": "pavão"
     }
   ]
 }
