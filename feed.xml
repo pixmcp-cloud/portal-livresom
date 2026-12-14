@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 23:00:25 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:05:04 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sobreviventes do Alalunga V relatam que não houve tempo de pegar coletes; buscas pelos 15 continuam</title>
+<link>https://portal.livresom.com/noticias/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15.html</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Sul de SC</category>
+<description>Reportagem do Fantástico ouviu pescadores, familiares e equipes de resgate neste domingo (13); grupo se salvou em jangada improvisada com cilindros de gás e madeira. Os sobreviventes do naufrágio do pesqueiro Alalunga V contaram, em reportagem do Fantástico exibida neste domingo (13), como conseguiram se manter vivos no mar até o resgate. Segundo os pescadores, ondas fortes viraram a embarcação a cerca de 74 quilômetros da costa gaúcha, na altura de Tramandaí, e a água invadiu tudo em menos de um minuto — sem tempo de pegar os coletes salva-vidas.</description>
+<enclosure url="https://portal.livresom.com/images/alalunga-v-sobreviventes-jangada-improvisada-buscas.webp" length="116674" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/alalunga-v-sobreviventes-jangada-improvisada-buscas.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Polícia Civil de Araranguá alerta para golpe com voz clonada por inteligência artificial</title>
 <link>https://portal.livresom.com/noticias/policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial.html</link>
@@ -599,18 +611,6 @@
 <description>Entregas ocorreram na sexta-feira (11), no Iparque, durante os 23 anos do comando, que atende 27 municípios do sul catarinense. A Unesc entregou, na tarde de sexta-feira, 11 de dezembro, o projeto da nova sede do 6º Comando Regional de Polícia Militar e protótipos de uma tecnologia patenteada de proteção balística. A entrega foi feita no Iparque, em Criciúma, durante a solenidade dos 23 anos do comando, responsável por 27 municípios da região.</description>
 <enclosure url="https://portal.livresom.com/images/unesc-nova-sede-6-crpm-entrega.webp" length="100784" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/unesc-nova-sede-6-crpm-entrega.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Unesc levou ação gratuita de saúde e bem-estar ao Parque da Prefeitura neste sábado</title>
-<link>https://portal.livresom.com/noticias/unesc-acao-comavh-parque-prefeitura-criciuma-sabado.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/unesc-acao-comavh-parque-prefeitura-criciuma-sabado.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Criciúma</category>
-<description>Ação Comavh no Parque ocupou o Parque Municipal Prefeito Altair Guidi das 15h às 18h, com yoga, meditação e práticas integrativas. O Parque Municipal Prefeito Altair Guidi, o Parque da Prefeitura, em Criciúma, recebeu neste sábado, 12 de dezembro, das 15h às 18h, a Ação Comavh no Parque – Cuidar e Conviver: Encontro Unesc de Bem-Viver. A atividade, gratuita e já encerrada, foi promovida pela Comissão de Meio Ambiente e Valores Humanos (Comavh) da Unesc, com a Diretoria de Extensão, Cultura e Ações Comunitárias.</description>
-<enclosure url="https://portal.livresom.com/images/unesc-acao-comavh-parque-prefeitura-criciuma-sabado-v2.webp" length="121826" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/unesc-acao-comavh-parque-prefeitura-criciuma-sabado-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
