@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial",
+    "titulo": "Polícia Civil de Araranguá alerta para golpe com voz clonada por inteligência artificial",
+    "subtitulo": "Criminosos imitam a voz de familiares em áudios que simulam acidentes e emergências para pedir dinheiro com urgência; orientação é confirmar por outro canal",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "data": "2026-12-13",
+    "hora": "23:00",
+    "resumo": "Criminosos imitam a voz de familiares em áudios que simulam acidentes e emergências para pedir dinheiro com urgência; orientação é confirmar por outro canal",
+    "imagem": "golpe-voz-clonada-ia-policia-civil-ararangua.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "A Polícia Civil de Araranguá emitiu um alerta sobre um golpe que usa inteligência artificial para imitar vozes conhecidas. Criminosos enviam áudios a familiares e amigos das vítimas simulando acidentes ou outras emergências, com pedidos de dinheiro feitos com urgência. O contato inicial, segundo a polícia, pode vir de ligações de números desconhecidos.",
+      "A orientação é desconfiar de qualquer pedido de dinheiro ou de segredo recebido por áudio ou mensagem, mesmo quando a voz parece ser de um parente próximo. Antes de pagar qualquer valor, a recomendação é confirmar a situação por outro meio de contato — ligando para o número já conhecido da pessoa ou falando com outro familiar.",
+      "A Polícia Civil também recomenda não compartilhar dados pessoais, códigos de verificação ou senhas, e manter ativada a verificação em duas etapas do WhatsApp, que dificulta o sequestro da conta usada para aplicar o golpe.",
+      "Quem já fez um pagamento ou transferência deve avisar o banco imediatamente, guardar os registros das ligações, mensagens e comprovantes e registrar boletim de ocorrência em uma delegacia ou pela Delegacia Virtual de Santa Catarina. O alerta foi divulgado pela Polícia Civil de Araranguá e vale para toda a região da AMESC: na dúvida, pare, confirme por outro canal e só depois tome qualquer decisão.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Civil de Araranguá, via Vitrine do Sul. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Vitrine do Sul (alerta da Polícia Civil de Araranguá)",
+    "fonte_url": "https://www.vitrinedosul.com.br/noticia/5661/policia-civil-de-ararangua-alerta-para-golpe-com-clonagem-de-voz-por-ia-cn-48995",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 96,
+    "img_alt": "Homem idoso preocupado segurando celular junto ao ouvido em casa",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "label": "Polícia · Araranguá · 13/12, 23:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026",
     "titulo": "IMA recolhe 5.801 pneus inservíveis na AMESC em 2026; Araranguá lidera com 3.190 unidades",
     "subtitulo": "Balanço do Programa Penso, Logo Destino: Santa Rosa do Sul somou 2.611 pneus e, nas regiões AMREC e AMESC, foram 17.455 unidades retiradas de circulação",

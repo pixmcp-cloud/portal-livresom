@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00-03:00</news:publication_date>
+      <news:title>Polícia Civil de Araranguá alerta para golpe com voz clonada por inteligência artificial</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026.html</loc>
     <news:news>
       <news:publication>
@@ -1318,18 +1330,6 @@
       <news:publication_date>2026-12-12T00:00:00-03:00</news:publication_date>
       <news:title>Proerd forma 529 alunos em quatro cidades da região em três dias</news:title>
       <news:keywords>Passo de Torres, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/camara-criciuma-sessao-solene-titulos-honorificos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:47:00-03:00</news:publication_date>
-      <news:title>Câmara de Criciúma realiza sessão solene e entrega Títulos Honoríficos</news:title>
-      <news:keywords>Criciúma, Política</news:keywords>
     </news:news>
   </url>
 </urlset>
