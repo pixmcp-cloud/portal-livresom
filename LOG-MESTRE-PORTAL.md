@@ -1725,3 +1725,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - RSS regenerado (tools/gerar-feed.py --limite 50, primeira entrada = matéria das 12h), sitemaps regenerados, home-audio.json atualizado, tools/portal_identity.py --check PASS (266 páginas), tools/editorial_municipal.py PASS (derivados sitemap.xml, cidades/ararangua, arroio-do-silva, gaivota, sombrio), tools/verify_portal.py PASS (233 registros, 235 páginas). Auditoria pós-edição: capas repetidas 0; últimas 20 Sombrio+Gaivota 50% / Criciúma 0% / demais 50%.
 - Instagram: limite diário (429) vigente, com carrossel 20261214-1306 e Reel das 10h em fila pronta; matéria das 12h e atualização do tempo entram na fila sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
+
+- 14/12/2026 12:02:47 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
