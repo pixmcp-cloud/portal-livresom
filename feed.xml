@@ -5,13 +5,37 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:07:51 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:02:05 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Energia do Natal da CERSUL reúne famílias em Ermo com caravana, brinquedos e presente para as crianças</title>
+<link>https://portal.livresom.com/noticias/ermo-energia-do-natal-cersul-familias-sabado.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ermo-energia-do-natal-cersul-familias-sabado.html</guid>
+<pubDate>Mon, 14 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Eventos</category>
+<category>Ermo</category>
+<description>Quarta das cinco edições de 2026 foi realizada na tarde de sábado (12) e reuniu mais famílias do que no ano passado; encerramento será em Morro Grande, no dia 19. Ermo recebeu na tarde de sábado (12) mais uma edição do CERSUL e a Energia do Natal. A ação foi a quarta das cinco programadas pela cooperativa para 2026 e reuniu mais famílias do que a edição de 2025, em uma tarde de confraternização com a comunidade.</description>
+<enclosure url="https://portal.livresom.com/images/ermo-energia-do-natal-cersul-2026.webp" length="114218" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ermo-energia-do-natal-cersul-2026.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Formatura do Projeto Bombeiro Mirim reúne alunos de duas escolas municipais de Torres</title>
+<link>https://portal.livresom.com/noticias/torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro.html</guid>
+<pubDate>Mon, 14 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Torres</category>
+<description>Cerimônia na sede da 3ª Companhia do 9º Batalhão de Bombeiro Militar contou com o prefeito Delci Dimer, o vice André Pozzi e o novo comandante da companhia, Capitão Sanhudo. A formatura de mais uma turma do Projeto Bombeiro Mirim reuniu estudantes das escolas municipais Santa Rita e Manoel Oliveira Carneiro, em Torres. A solenidade foi realizada na sede da 3ª Companhia do 9º Batalhão de Bombeiro Militar e contou com a presença do prefeito Delci Dimer, do vice-prefeito André Pozzi e do vereador Gimi.</description>
+<enclosure url="https://portal.livresom.com/images/torres-bombeiro-mirim-formatura-2026.webp" length="89658" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-bombeiro-mirim-formatura-2026.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Núcleo de Mulheres da CERSUL encerra as atividades de 2026 e segue como voluntário na programação de Natal</title>
 <link>https://portal.livresom.com/noticias/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.html</link>
@@ -587,30 +611,6 @@
 <description>Tempo instável, agenda de Natal das cidades da casa e as manchetes da madrugada, com fontes. Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para este domingo, 13 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota. TEMPO: o boletim nº 347/2026 da Defesa Civil de Santa Catarina, elaborado às 5h deste domingo pela meteorologista Jéssica Silva, prevê tempo instável em todo o estado. Os temporais começam no Grande Oeste pela manhã e avançam às demais regiões ao longo do dia, com raios, chuva pontualmente intensa, rajadas de vento e eventual granizo. O risco é moderado a alto para destelhamentos, danos na rede elétrica, queda de galhos e árvores e alagamentos. No mar, entre Florianópolis e o Litoral Sul, o vento nordeste tem rajadas de 60 a 75 quilômetros por hora e as ondas ficam entre 2,0 e 2,5 metros. Para o litoral sul catarinense vale neste domingo o aviso amarelo de perigo potencial do INMET; o alerta laranja de tempestade cobre todo o Rio Grande do Sul, incluindo Torres. Na segunda-feira, uma frente fria com ciclone extratropical reforça os temporais.</description>
 <enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-13-v2.webp" length="78124" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-13-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Defesa Civil alerta para temporais neste domingo e mar agitado no Litoral Sul</title>
-<link>https://portal.livresom.com/noticias/temporais-domingo-13-dezembro-litoral-sul-defesa-civil.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/temporais-domingo-13-dezembro-litoral-sul-defesa-civil.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Clima</category>
-<category>Sul de SC</category>
-<description>Defesa Civil atualiza às 11h35: temporais isolados na tarde e no início da noite de hoje e intensificação na manhã de segunda, até o início de terça. ⏳ Validade deste alerta: de domingo, 13/12/2026, ao início de terça-feira, 15/12/2026 (Defesa Civil SC, atualização das 11h35, e INMET). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/temporais-domingo-13-dezembro-litoral-sul-v2.webp" length="115070" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/temporais-domingo-13-dezembro-litoral-sul-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Corrida feminina Girls Run larga às 7h deste domingo na Praça Central de Balneário Arroio do Silva</title>
-<link>https://portal.livresom.com/noticias/girls-run-arroio-do-silva-largada-7h-domingo.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/girls-run-arroio-do-silva-largada-7h-domingo.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Balneário Arroio do Silva</category>
-<description>Prova Mar de Mulheres tem corrida de 5 km e de 3 km e caminhada de 3 km na orla. ⏳ Validade: evento neste domingo, 13/12/2026, com largada às 7h e encerramento previsto para as 8h30 (organização do evento). Balneário Arroio do Silva recebe na manhã deste domingo, 13 de dezembro, a Girls Run — Mar de Mulheres, corrida e caminhada de rua feita para mulheres, na orla do município. A concentração é às 6h e a largada às 7h, na Praça Central, em frente ao palco de shows.</description>
-<enclosure url="https://portal.livresom.com/images/girls-run-arroio-do-silva-domingo-v2.webp" length="96478" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/girls-run-arroio-do-silva-domingo-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
