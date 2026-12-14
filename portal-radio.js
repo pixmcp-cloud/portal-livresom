@@ -36,7 +36,10 @@ style.textContent = `
 #pl-radio-mini{position:fixed;left:12px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:9998;
  display:none;align-items:center;gap:10px;max-width:calc(100vw - 24px);padding:8px 10px 8px 8px;
  border-radius:999px;color:#fff;background:linear-gradient(100deg,#0a1f3d,#123a6e 60%,#8f0d1d 135%);
- box-shadow:0 10px 28px rgba(0,0,0,.45);font-family:inherit}
+ box-shadow:0 10px 28px rgba(0,0,0,.45);font-family:inherit;cursor:grab;touch-action:none;
+ -webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-tap-highlight-color:transparent}
+#pl-radio-mini.pl-dragging{cursor:grabbing;opacity:.94;box-shadow:0 16px 38px rgba(0,0,0,.55)}
+#pl-radio-mini .pl-rm-grip{flex:none;font-size:15px;line-height:1;opacity:.65;letter-spacing:-2px;padding-left:2px}
 #pl-radio-mini.pl-on{display:flex}
 #pl-radio-mini .pl-rm-btn{flex:none;width:44px;height:44px;border:0;border-radius:50%;cursor:pointer;
  background:radial-gradient(circle at 38% 30%,#2e7cc4,#155a9e 55%,#0a3568);color:#fff;
@@ -66,7 +69,9 @@ const mini = document.createElement('div');
 mini.id = 'pl-radio-mini';
 mini.setAttribute('role', 'region');
 mini.setAttribute('aria-label', 'Rádio Som Maior 100,7 FM');
+mini.title = 'Arraste para mover';
 mini.innerHTML =
+  '<span class="pl-rm-grip" aria-hidden="true">⠿</span>' +
   '<button type="button" class="pl-rm-btn" aria-label="Pausar Som Maior 100,7 FM">' +
   '<span class="pl-rm-play" aria-hidden="true">▶</span>' +
   '<span class="pl-rm-bars" aria-hidden="true"><i></i><i></i></span></button>' +
@@ -78,6 +83,80 @@ const miniBtn = mini.querySelector('.pl-rm-btn');
 const miniStatus = mini.querySelector('.pl-rm-status');
 miniBtn.addEventListener('click', () => toggle());
 mini.querySelector('.pl-rm-x').addEventListener('click', () => stop());
+
+/* ---------- arrastar o mini-player (ordem do Maikon, 14/12/2026 20:50) ----------
+   Mouse e dedo; posição lembrada entre páginas e visitas (localStorage,
+   em proporção da tela); sempre dentro da tela; clique nos controles só
+   vale sem arrastar (limiar de movimento suprime o clique após arrasto). */
+const POS_KEY = 'pl-radio-pos';
+function clampPos(x, y) {
+  const r = mini.getBoundingClientRect();
+  const m = 8;
+  return {
+    x: Math.min(Math.max(x, m), Math.max(m, innerWidth - r.width - m)),
+    y: Math.min(Math.max(y, m), Math.max(m, innerHeight - r.height - m))
+  };
+}
+function placeAt(x, y) {
+  const p = clampPos(x, y);
+  mini.style.left = p.x + 'px';
+  mini.style.top = p.y + 'px';
+  mini.style.bottom = 'auto';
+  return p;
+}
+function savePos() {
+  const r = mini.getBoundingClientRect();
+  try {
+    localStorage.setItem(POS_KEY, JSON.stringify({
+      x: r.left, y: r.top, w: innerWidth, h: innerHeight
+    }));
+  } catch {}
+}
+function restorePos() {
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(POS_KEY) || 'null'); } catch {}
+  if (!saved || typeof saved.x !== 'number' || typeof saved.y !== 'number') return;
+  placeAt(saved.x * innerWidth / (saved.w || innerWidth),
+          saved.y * innerHeight / (saved.h || innerHeight));
+}
+let drag = null, suppressClick = false;
+mini.addEventListener('dragstart', e => e.preventDefault());
+mini.addEventListener('pointerdown', e => {
+  if (e.button !== undefined && e.button !== 0) return;
+  if (!e.target.closest('button')) e.preventDefault(); // sem seleção/arrasto nativo
+  const r = mini.getBoundingClientRect();
+  drag = { id: e.pointerId, startX: e.clientX, startY: e.clientY,
+           origX: r.left, origY: r.top, moved: false };
+});
+document.addEventListener('pointermove', e => {
+  if (!drag || e.pointerId !== drag.id) return;
+  const dx = e.clientX - drag.startX, dy = e.clientY - drag.startY;
+  if (!drag.moved && Math.hypot(dx, dy) < 7) return; // clique normal nos controles
+  if (!drag.moved) {
+    drag.moved = true;
+    mini.classList.add('pl-dragging');
+  }
+  e.preventDefault();
+  placeAt(drag.origX + dx, drag.origY + dy);
+});
+function endDrag(e) {
+  if (!drag || e.pointerId !== drag.id) return;
+  if (drag.moved) {
+    suppressClick = true;
+    setTimeout(() => { suppressClick = false; }, 350);
+    savePos();
+  }
+  mini.classList.remove('pl-dragging');
+  drag = null;
+}
+document.addEventListener('pointerup', endDrag);
+document.addEventListener('pointercancel', endDrag);
+mini.addEventListener('click', e => {
+  if (suppressClick) { e.preventDefault(); e.stopPropagation(); suppressClick = false; }
+}, true);
+window.addEventListener('resize', () => {
+  if (mini.style.top) { const r = mini.getBoundingClientRect(); placeAt(r.left, r.top); }
+});
 
 const progress = document.createElement('div');
 progress.id = 'pl-radio-progress';
@@ -101,6 +180,7 @@ function syncUI(message) {
 
   mini.dataset.state = state;
   mini.classList.toggle('pl-on', state !== 'idle');
+  if (state !== 'idle' && !mini.style.top) restorePos(); // posição lembrada
   miniBtn.setAttribute('aria-label',
     state === 'playing' || state === 'loading' ? 'Pausar Som Maior 100,7 FM' : 'Ouvir Som Maior 100,7 FM');
   miniStatus.textContent =

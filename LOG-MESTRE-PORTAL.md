@@ -2073,3 +2073,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Auditoria visual real com screenshots renderizados e olhados (videos-capas-20261214/): PC 1920, tablet 834 e mobile 390 — 4/4 cards e 22/22 clips com capa carregada, sem overflow. Testes TV 16/16, portal_identity --check PASS (290 páginas), editorial_municipal PASS, verify_portal PASS (249 registros). Publicação/verificação ao vivo na execução.
 
 - Nota capas de vídeo (14/12 20:47): o token de publicação não tem permissão para alterar .github/workflows/tv-amesc.yml (403) — pendente incluir images/capa-video-yt-*.jpg no git add do workflow; enquanto isso, tv-amesc.js usa a thumbnail do YouTube como fallback se a capa local de um vídeo novo ainda não estiver commitada. Nunca card vazio.
+
+## 2026-12-14 20:50 (Brasília) — Mini-player da rádio arrastável (ordem do Maikon)
+- Maikon: "vc criou o botão flutuante da rádio más ele deve permitir mover de lugar, é mais adequado".
+- portal-radio.js (v20261214-radio2): mini-player arrastável com mouse e dedo (pointer events, alça ⠿, cursor grab), posição lembrada entre páginas e visitas (localStorage, proporcional à tela), sempre dentro da tela (clamp com margem), clique nos controles sem arrastar sem querer (limiar de 7px suprime o clique após arrasto; arrastar a partir do botão não pausa). Posição padrão inalterada para quem nunca moveu.
+- portal-nav.js v9→v10 nas páginas (cache de 7 dias), contrato/baseline/geradores atualizados.
+- Auditoria real com navegador headless (radio-arrastavel-20261214/): 13/13 checks — arrasto mouse e toque (PC 1440/tablet 834/mobile 390), posição salva e restaurada após reload, limite dentro da tela, clique limpo pausa, arrasto pelo botão não pausa; screenshots olhados nos 3 tamanhos. Validações portal_identity --check PASS (290 páginas), editorial_municipal PASS, verify_portal PASS (249 registros). Publicação/verificação ao vivo na execução.

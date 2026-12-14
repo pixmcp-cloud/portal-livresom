@@ -21,4 +21,4 @@ if(isHome)new MutationObserver(active).observe(nav,{subtree:true,attributes:true
 })();/* Rádio 100,7 persistente (ordem do Maikon 14/12/2026 20:31): o motor da rádio
    carrega em todas as páginas para ela continuar tocando ao trocar de página,
    em segundo plano, e pausar se outro áudio tocar. */
-(()=>{if(window.PortalRadio||document.querySelector('script[src*="portal-radio.js"]'))return;const s=document.createElement('script');s.src='/portal-radio.js?v=20261214-radio1';s.defer=true;document.body.appendChild(s)})();
+(()=>{if(window.PortalRadio||document.querySelector('script[src*="portal-radio.js"]'))return;const s=document.createElement('script');s.src='/portal-radio.js?v=20261214-radio2';s.defer=true;document.body.appendChild(s)})();
