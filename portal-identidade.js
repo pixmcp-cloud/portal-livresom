@@ -37,9 +37,33 @@ function setup(){
  if(logoRow&&!logoRow.querySelector('.tagline')){const p=document.createElement('p');p.className='tagline';p.textContent='O jornal do sul de Santa Catarina — região da AMESC';logoRow.append(p);}
  let top=h.querySelector('.masthead-top');
  if(!top){top=document.createElement('div');top.className='masthead-top';h.prepend(top);}
- const date=document.createElement('span');date.className='pl-global-date';const partes=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const pv={};for(const x of partes)pv[x.type]=+x.value;const linha=plLinhaData(pv.year,pv.month,pv.day);const track=document.createElement('span');track.className='pl-date-track';const copia=document.createElement('span');copia.textContent=linha;track.append(copia);date.append(track);
+ const date=document.createElement('span');date.className='pl-global-date';const partes=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const pv={};for(const x of partes)pv[x.type]=+x.value;let linha=plLinhaData(pv.year,pv.month,pv.day);const track=document.createElement('span');track.className='pl-date-track';const copia=document.createElement('span');copia.textContent=linha;track.append(copia);date.append(track);
  const letreiro=()=>{track.querySelector('.pl-date-clone')?.remove();date.classList.remove('pl-marquee');if(innerWidth>768||matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(track.scrollWidth<=date.clientWidth)return;const clone=document.createElement('span');clone.className='pl-date-clone';clone.setAttribute('aria-hidden','true');clone.textContent=linha;track.append(clone);date.classList.add('pl-marquee')};
  addEventListener('resize',letreiro);requestAnimationFrame(letreiro);
+// Temperatura atual ao lado do AMESC (ordem Maikon 14/12/2026 20:25):
+// "🌡 XX°C · AMESC · dia da semana, data · data comemorativa". Fonte MET Norway
+// via /tempo-api.php (Sombrio, cache do servidor); valor da hora corrente,
+// cache local de 1h, atualização a cada virada de hora. Se a fonte falhar,
+// omite — nunca inventar temperatura.
+function plTemperaturaAtual(cb){
+ const H=3600000,hora=Math.floor(Date.now()/H);
+ try{const c=JSON.parse(localStorage.getItem('pl-temp-sombrio')||'null');if(c&&c.h===hora&&Number.isFinite(c.v)){cb(c.v);return}}catch(e){}
+ fetch('/tempo-api.php?city=sombrio',{signal:AbortSignal.timeout?AbortSignal.timeout(12000):undefined}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
+  const ts=data&&data.properties&&data.properties.timeseries;if(!Array.isArray(ts))throw 0;
+  const agora=Date.now();let melhor=null;
+  for(const row of ts){const t=Date.parse(row.time),v=row.data&&row.data.instant&&row.data.instant.details&&row.data.instant.details.air_temperature;
+   if(Number.isFinite(t)&&Number.isFinite(v)&&t<=agora+30*60000&&(!melhor||t>melhor.t))melhor={t,v};}
+  if(!melhor||agora-melhor.t>3*H)throw 0;
+  const v=Math.round(melhor.v);
+  try{localStorage.setItem('pl-temp-sombrio',JSON.stringify({h:hora,v}))}catch(e){}
+  cb(v);
+ }).catch(()=>{});
+}
+function plTemperaturaHora(cb){plTemperaturaAtual(cb);let ultima=Math.floor(Date.now()/3600000);setInterval(()=>{const h=Math.floor(Date.now()/3600000);if(h!==ultima){ultima=h;plTemperaturaAtual(cb)}},60000);}
+
+// Temperatura no INÍCIO da linha, antes do AMESC (decisão final Maikon 14/12/2026 20:26).
+plTemperaturaHora(v=>{linha='🌡 '+v+'°C · '+plLinhaData(pv.year,pv.month,pv.day);copia.textContent=linha;date.title='Temperatura atual em Sombrio (MET Norway)';letreiro();});
+
  top.append(date);
  const b=document.createElement('button');b.type='button';b.id='pl-theme-toggle';b.className='pl-global-theme-toggle';
  const icons={dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg>',diversity:'<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#e44853" d="M2 18a10 10 0 0 1 20 0"/><path stroke="#e88a24" d="M5 18a7 7 0 0 1 14 0"/><path stroke="#c69b00" d="M8 18a4 4 0 0 1 8 0"/><path stroke="#238649" d="M11 18a1 1 0 0 1 2 0"/><path stroke="#3975cc" d="M3 21h8"/><path stroke="#8d42bd" d="M13 21h8"/></svg>',light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>'};
