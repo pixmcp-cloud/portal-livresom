@@ -1904,6 +1904,6 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: limite diário (429) vigente, carrossel 20261214-1803 e stories/reels em fila pronta; matéria das 19h entra na fila sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
-- 14/12/2026 19:05:16 BRT — TV AMESC automático: 0 novos vídeos; 21 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
-
-- 14/12/2026 19:05:49 BRT — TV AMESC automático: 0 novos vídeos; 21 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 19:00 (Brasília) — Edição das 19h: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub (Contents API, sem force push, commit final 76f65f9080c9): imagem e MP3s primeiro, depois páginas, home-audio.json, feed.xml, sitemaps, cidades/timbe-do-sul.html, publicar-19h-2026-12-14.py, instagram/rotina-log.md, Log Mestre e noticias.json. Verificação ao vivo após propagação do deploy (404 transitório nas primeiras tentativas): página nova HTTP 200 com exatamente uma meta portal:audio; imagem WebP 200; MP3s 200 audio/mpeg; noticias.json ao vivo 247 registros, Alpha fixada em 1º e matéria de Timbé do Sul em 2º; feed.xml ao vivo com primeira entrada = matéria das 19h; página do Alalunga V com bloco hr19:00. IndexNow: ping das 2 URLs (1 nova + 1 atualização) registrado na execução.
+- Instagram: limite diário (429) vigente; matéria das 19h em fila pronta atrás do carrossel 20261214-1803, sem gerar novo. Sem Reel nesta rotina.
