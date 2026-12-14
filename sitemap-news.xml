@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-furgao-adaptado-transporte-animais-contrato-23-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota adapta furgão da frota para o transporte de animais, com dois compartimentos climatizados</news:title>
+      <news:keywords>Balneário Gaivota, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-03:00</news:publication_date>
+      <news:title>Gaivota abre pregão para vigilantes dos eventos do município, com sessão pública na quinta-feira (18)</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833.html</loc>
     <news:news>
       <news:publication>
