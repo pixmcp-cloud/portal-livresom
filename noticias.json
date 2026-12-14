@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal",
+    "titulo": "Núcleo de Mulheres da CERSUL encerra as atividades de 2026 e segue como voluntário na programação de Natal",
+    "subtitulo": "Confraternização na noite de 9 de dezembro teve dinâmica de amigo-elogio e homenagem às integrantes; grupo realizou o 1º Workshop Feminino ao longo do ano",
+    "cidade": "Morro Grande",
+    "cidade_key": "morro-grande",
+    "categoria": "Cidades",
+    "categoria_key": "cidades",
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "resumo": "Confraternização na noite de 9 de dezembro teve dinâmica de amigo-elogio e homenagem às integrantes; grupo realizou o 1º Workshop Feminino ao longo do ano",
+    "imagem": "cersul-nucleo-mulheres-encerramento-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "O Núcleo de Mulheres da CERSUL realizou na noite de 9 de dezembro o encontro de encerramento das atividades de 2026, em clima de confraternização, integração e valorização dos vínculos construídos ao longo do ano. A noite contou com uma dinâmica de amigo-elogio, em que cada participante reconheceu qualidades das colegas, e terminou com uma homenagem da cooperativa a cada integrante.",
+      "A coordenadora do Programa Mulheres Cooperativistas, Elisangela Manenti, destacou o espírito de união do grupo: mais do que participar de atividades, a proposta é construir relações e fortalecer amizades, para que cada mulher se sinta valorizada. O gerente da CERSUL, Alexandre Manenti, também participou do encontro e acompanhou a confraternização.",
+      "Ao longo de 2026, o núcleo desenvolveu atividades de integração, aprendizado e fortalecimento do cooperativismo, além de iniciativas junto à comunidade. Um dos destaques foi a realização do 1º Workshop Feminino, que registrou expressiva participação e se consolidou como um espaço de troca de conhecimentos e aproximação entre as mulheres da região.",
+      "Mesmo com o calendário regular encerrado, as integrantes seguem mobilizadas até o próximo fim de semana como voluntárias da programação CERSUL e a Energia do Natal, colaborando na organização e no atendimento às famílias nos municípios atendidos pela cooperativa.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Portal Litoral Sul. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Portal Litoral Sul (14/12/2026)",
+    "fonte_url": "https://portallitoralsul.com.br/noticia/59964/nucleo-de-mulheres-encerra-atividades-2026-com-fortalecimento-dos-lacos",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 120,
+    "img_alt": "Mulheres de idades variadas abraçadas e sorrindo em salão comunitário com decoração de Natal",
+    "cidades_keys": [
+      "morro-grande"
+    ],
+    "label": "Cidades · Morro Grande · 14/12, 17:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "balneario-gaivota-saude-horarios-especiais-fim-de-ano",
     "titulo": "Saúde de Balneário Gaivota divulga horários de fim de ano: dia 24 até as 17h, 29 feriado e 30 e 31 ponto facultativo",
     "subtitulo": "Cronograma vale para as Estratégias Saúde da Família, o Tratamento Fora do Domicílio e as Farmácias Municipais; dia 28 o atendimento é em horário normal",
@@ -828,9 +864,10 @@
       "A Defesa Civil de Santa Catarina também atualizou, nesta segunda-feira (14) às 10h10, a Atenção Meteorológica nº 221/2026, elaborada pelos meteorologistas Fernando Rafael e Pedro Souza. Entre esta segunda e a madrugada de terça, o tempo segue instável no estado, com temporais acompanhados de raios, chuva pontualmente intensa, fortes rajadas de vento e eventual queda de granizo, avançando ao Litoral ao longo do dia. Nas áreas em laranja do mapa oficial, o risco é alto para destelhamentos, danos na rede elétrica, queda de galhos e árvores, alagamentos e enxurradas pontuais; nas áreas em amarelo, o risco é moderado.",
       "A recomendação oficial em caso de rajadas de vento é não se abrigar debaixo de árvores, por causa do risco de queda e de descargas elétricas, e não estacionar veículos perto de torres de transmissão e placas de propaganda. Durante os temporais, busque um local abrigado, longe de janelas e de objetos que possam ser arremessados, e nunca atravesse ruas alagadas. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 14/12/2026 hr16:00: a Epagri/Ciram prevê que a terça-feira (15) segue instável, com nuvens e chuva em Santa Catarina, e risco de temporais isolados especialmente no oeste e nas áreas próximas ao Paraná, na madrugada e no início da manhã. No decorrer da tarde, o tempo melhora gradativamente, começando pelo oeste e pelo sul do estado, região de Sombrio e Balneário Gaivota. A temperatura diminui no oeste e no sul, ficando em torno de 23 graus, e à noite cai em todo o estado. O vento sopra de noroeste a sudoeste, fraco a moderado, com rajadas de 40 a 50 quilômetros por hora no Litoral, pelo deslocamento da frente fria por Santa Catarina e pelo Paraná.",
+      "Atualização — 14/12/2026 hr17:00: na Nota Meteorológica elaborada nesta segunda-feira (14) pela meteorologista Nicolle Reis, a Defesa Civil de Santa Catarina prevê que os temporais seguem até a madrugada de terça-feira (15), pela formação de um ciclone extratropical no mar entre o Rio Grande do Sul e o Uruguai, e que ainda na terça o sistema se afasta e o tempo volta a ficar firme em boa parte do estado. Na quarta-feira (16), uma frente fria pelo litoral mantém o tempo instável no leste catarinense, principalmente na Grande Florianópolis, no Vale do Itajaí, no Planalto Norte e no Litoral Norte. Entre quinta-feira (17) e sexta-feira (18), uma massa de ar seco deixa o tempo estável, com apenas variação de nebulosidade e chance de chuva fraca no Litoral no amanhecer e no fim do dia; as máximas ficam entre 23 e 27 graus no Litoral na quinta e passam dos 32 graus no Litoral na sexta. Previsão válida de 14 a 18 de dezembro de 2026.",
       "Por Maikon Cristian — Portal LivreSom, com informações do INMET e da Defesa Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
     ],
-    "fonte_nome": "INMET (aviso laranja de 15/12/2026, via RadarAlerta), Defesa Civil de Santa Catarina (Atenção Meteorológica nº 221/2026, 14/12/2026 às 10h10) e Epagri/Ciram (previsão para terça-feira, 15/12/2026, via Notícias SC)",
+    "fonte_nome": "INMET (aviso de 15/12/2026, via RadarAlerta), Defesa Civil de Santa Catarina (Atenção Meteorológica nº 221/2026 e Nota Meteorológica de 14/12/2026, meteorologista Nicolle Reis) e Epagri/Ciram (previsão para terça-feira, 15/12/2026, via Notícias SC)",
     "fonte_url": "https://www.defesacivil.sc.gov.br/2026/12/14/atualizacao-atencao-meteorologica-sdc-sc-14-12-1020-temporais-e-chuva-pontualmente-intensa-entre-a-segunda-14-e-a-madrugada-de-terca-feira-15/",
     "destaque": false,
     "secao": "grid",
@@ -904,9 +941,10 @@
       "As buscas pelos 15 desaparecidos continuam sem previsão de encerramento, com cerca de 70 militares da Marinha e da Força Aérea Brasileira mobilizados em uma área de aproximadamente 6 mil quilômetros quadrados no litoral do Rio Grande do Sul. Destroços avistados no mar são fotografados e filmados para orientar as buscas e a investigação, sem retirada de material até o momento da reportagem. As causas do naufrágio ainda são desconhecidas e seguem sob apuração.",
       "Atualização — 14/12/2026 hr08:00: as buscas pelos 15 pescadores desaparecidos do Alalunga V chegaram ao quarto dia nesta segunda-feira (14), seguindo sem interrupção durante a madrugada, com navio de socorro e aeronaves da Marinha e da Força Aérea Brasileira, segundo o Comando do 5º Distrito Naval. No domingo (13), o rebocador Tritão recolheu um bote e uma roupa de pesca durante as buscas — a Marinha não informou a quem pertencem os objetos. O balanço segue inalterado: 25 pessoas a bordo, 10 resgatadas com vida na quinta-feira (10), um dos resgatados morreu no hospital e 15 continuam desaparecidos. (Fonte: Jornal Razão, 13/12/2026, 22h28.)",
       "Atualização — 14/12/2026 hr13:00: a Marinha localizou destroços do Alalunga V no mar, na altura de Tramandaí (RS), a cerca de 74 quilômetros da costa. Neste domingo (13), um bote e uma roupa de pesca foram recolhidos pelo Navio Rebocador de Alto-Mar Tritão; no fim de semana, as equipes já haviam encontrado um colete salva-vidas, uma caixa de madeira, um tapete e destroços de madeira, identificados durante sobrevoos de aeronaves da Força Aérea Brasileira. As buscas pelos 15 tripulantes desaparecidos chegaram ao quarto dia nesta segunda-feira (14), sem interrupção, com cerca de 70 militares, embarcações e aeronaves em uma área de aproximadamente 6 mil quilômetros quadrados. Dos 10 resgatados, cinco já retornaram para Santa Catarina e quatro seguem internados em Tramandaí, com melhora no estado de saúde, incluindo o paciente que está na Unidade de Terapia Intensiva. Dois dos sobreviventes devem ser transferidos para um hospital de Itajaí, cidade de origem do grupo, e a transferência aguarda uma posição do governo de Santa Catarina. O balanço segue inalterado: 25 pessoas a bordo, 10 resgatadas, um morto e 15 desaparecidas. As circunstâncias do naufrágio são investigadas pela Polícia Federal e pela Marinha, segundo o g1 RS.",
+      "Atualização — 14/12/2026 hr17:00: os quatro pescadores sobreviventes do Alalunga V que seguem internados em Tramandaí, no Rio Grande do Sul, serão transferidos para o Hospital e Maternidade Marieta Konder Bornhausen, em Itajaí, segundo informou nesta segunda-feira (14) a Secretaria de Estado da Saúde de Santa Catarina. As vagas já foram disponibilizadas pelo hospital catarinense e os deslocamentos serão feitos conforme as condições clínicas de cada paciente e a segurança do transporte, ainda sem data definida. Os quatro apresentam melhora, incluindo um que está na Unidade de Terapia Intensiva, e nenhum corre risco de morte, segundo o último boletim médico. O balanço segue o mesmo: 25 tripulantes a bordo, 10 resgatados com vida, 1 morto, 5 já de volta a Santa Catarina, 4 hospitalizados e 15 desaparecidos, com as buscas ininterruptas de cerca de 70 militares no quarto dia de operação. Além do bote e da roupa de pesca recolhidos no domingo pelo Navio Rebocador de Alto-Mar Tritão, também foram encontrados um colete salva-vidas, uma caixa de madeira, um tapete e destroços de madeira.",
       "Por Maikon Cristian — Portal LivreSom, com informações do Fantástico/g1. Narração: repórter do Portal LivreSom."
     ],
-    "fonte_nome": "Fantástico/g1 (13/12/2026) e g1 RS (14/12/2026), com informações da Marinha do Brasil",
+    "fonte_nome": "Fantástico/g1 (13/12/2026) e g1 RS (14/12/2026), com informações da Marinha do Brasil; atualização: Secretaria de Estado da Saúde de SC, via Jornal de Canoas (14/12/2026)",
     "fonte_url": "https://webradioclip.orplay.com.br/news/viewAuto/sem-coletes-e-a-deriva-por-36-horas-em-jangada-improvisada-como-pescadores-sobreviveram-a-naufragio-no-rs-15-seguem-desaparecidos",
     "destaque": false,
     "secao": "grid",
@@ -3336,7 +3374,7 @@
     "data": "2026-12-12",
     "hora": "12:00",
     "resumo": "Aviso de perigo prevê chuva de até 100 milímetros no dia, ventos de 60 a 100 km/h e granizo; na terça-feira (15) o aviso laranja continua",
-    "imagem": "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul-v2.webp",
+    "imagem": "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul-v3.webp",
     "img_w": 1200,
     "img_h": 800,
     "imagem_credito": "Imagem ilustrativa",
@@ -3348,6 +3386,7 @@
       "A Defesa Civil de Santa Catarina, na Atenção Meteorológica nº 221/2026 atualizada às 10h10 desta segunda-feira, mantém o tempo instável no estado entre hoje e a madrugada de terça-feira (15), com temporais acompanhados de raios, chuva pontualmente intensa, fortes rajadas de vento e eventual queda de granizo. Para a terça-feira, segue valendo o aviso laranja do INMET até as 23h59, já divulgado pelo Portal LivreSom.",
       "Em caso de rajadas de vento, a recomendação oficial é não se abrigar debaixo de árvores, por causa do risco de queda e de descargas elétricas, e não estacionar veículos perto de torres de transmissão e placas de propaganda. Durante os temporais, busque um local abrigado, longe de janelas, e nunca atravesse ruas alagadas. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 14/12/2026 hr14:00: a Defesa Civil de Santa Catarina emitiu, às 13h11 desta segunda-feira (14), uma observação de temporais isolados com rajadas de vento, granizo, raios, alagamentos pontuais e risco de enxurradas para áreas do Planalto Sul, do Litoral Sul — região de Sombrio e Balneário Gaivota —, da Grande Florianópolis e do Alto Vale do Itajaí, válida pelas próximas 6 horas, até cerca das 19h11. A secretaria segue monitorando as condições meteorológicas e orienta acionar a Defesa Civil pelo 199 ou o Corpo de Bombeiros pelo 193 em caso de emergência.",
+      "Atualização — 14/12/2026 hr17:00: o alerta laranja segue valendo nesta segunda-feira (14) até as 23h59 e continua na terça-feira (15), com rajadas de vento de 60 a 100 quilômetros por hora, chuva forte e queda de granizo em Sombrio, Balneário Gaivota, Criciúma e todo o Sul catarinense. A Defesa Civil mantém risco moderado a alto de destelhamentos, queda de árvores, danos na rede elétrica e alagamentos até a madrugada de terça. No Oeste do estado, Chapecó acumulou 144,4 milímetros de chuva em 24 horas, e em São Carlos o temporal de domingo destruiu completamente uma casa. A instabilidade segue até quarta-feira (16), e o tempo firma na quinta-feira (17). Em emergência, acione a Defesa Civil pelo 199 ou o Corpo de Bombeiros pelo 193.",
       "Por Maikon Cristian — Portal LivreSom, com informações do INMET e da Defesa Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
     ],
     "fonte_nome": "INMET (aviso laranja de 14/12/2026) e Defesa Civil de Santa Catarina (Atenção Meteorológica nº 221/2026 e observação de 14/12/2026 às 13h11)",
@@ -3355,10 +3394,11 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 42,
-    "img_alt": "Chuva forte em rua urbana com enxurrada na sarjeta e carros de farol aceso",
+    "img_alt": "Capa do alerta laranja: rua sob tempestade com palmeiras dobrando ao vento e enxurrada, chamada de ventos de até 100 km/h no Sul de SC",
     "label": "Clima · Sul de SC · 12/12, 12:00",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "urgente": true
   },
   {
     "slug": "alalunga-v-sobrevivente-hemodialise-uti-buscas-15",
