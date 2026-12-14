@@ -35,6 +35,41 @@
     "fixado": true
   },
   {
+    "slug": "moradores-turistas-decoracao-natal-balneario-gaivota",
+    "titulo": "Moradores e turistas lotam a beira-mar para apreciar a decoração de Natal de Balneário Gaivota",
+    "subtitulo": "Portal de entrada iluminado com “Feliz Natal”, laços de luz e a orla cheia de famílias passeando e fotografando viraram o retrato das noites do Natal Dunas Encantadas",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "data": "2026-12-14",
+    "hora": "18:20",
+    "resumo": "Portal de entrada iluminado com “Feliz Natal”, laços de luz e a orla cheia de famílias passeando e fotografando viraram o retrato das noites do Natal Dunas Enca",
+    "imagem": "natal-gaivota-decoracao-moradores-turistas-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Foto: frame do vídeo de @specknews / Instagram",
+    "imagem_tipo": "real",
+    "corpo": [
+      "A decoração de Natal de Balneário Gaivota virou programa de fim de tarde para moradores e turistas. Na beira-mar, o portal de entrada iluminado, com o letreiro “Feliz Natal” aceso e laços vermelhos de luz ao longo da passarela, reúne famílias inteiras passeando, fotografando e registrando o momento com o celular.",
+      "As imagens aéreas mostram a dimensão da festa: a multidão se espalha pela praça e pelas ruas do entorno, com a orla iluminada de ponta a ponta e o movimento seguindo noite adentro. É o clima do Natal Dunas Encantadas, que acendeu as luzes da cidade com a chegada do Papai Noel e segue atraindo visitantes de toda a região.",
+      "Para quem ainda não foi, vale o passeio: a decoração fica na área central da beira-mar, com espaço para caminhar com as crianças, tirar fotos e aproveitar o comércio do entorno. Balneário Gaivota mostra, mais uma vez, por que o Natal virou um dos cartões-postais do verão no sul de Santa Catarina.",
+      "Por Maikon Cristian — Portal LivreSom. Vídeo: @specknews (Rodrigo Speck), no Instagram. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "@specknews (Rodrigo Speck) — Instagram",
+    "fonte_url": "https://www.instagram.com/reel/Dg6LP3ise4z/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 123,
+    "img_alt": "Multidão diante do portal de entrada de Balneário Gaivota iluminado com letreiro Feliz Natal e laços vermelhos de luz à noite",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "label": "Cidade · Balneário Gaivota · 14/12, 18:20",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "ermo-energia-do-natal-cersul-familias-sabado",
     "titulo": "Energia do Natal da CERSUL reúne famílias em Ermo com caravana, brinquedos e presente para as crianças",
     "subtitulo": "Quarta das cinco edições de 2026 foi realizada na tarde de sábado (12) e reuniu mais famílias do que no ano passado; encerramento será em Morro Grande, no dia 19",
