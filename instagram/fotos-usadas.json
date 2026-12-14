@@ -1,0 +1,1485 @@
+{
+  "versao": 1,
+  "usadas": [
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/salvetti-inauguracao.webp",
+      "sha256": "2b6d45e79683b0148f30baa2d5de53e597eb3b0b3fe68d8aeb7ac2202ea2648d",
+      "dhash": "0d49b1a4c4e66e2c",
+      "slug": "salvetti-gaivota",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/everton-criciuma.jpg",
+      "sha256": "b7a5eba0c14de9fdb2da8908b87e7ff7e09497e899451fae6ab3638833aac83e",
+      "dhash": "2d7712b1e9697333",
+      "slug": "everton-criciuma-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/instagram/fotos-reais/reveillon-praia-fogos.jpg",
+      "sha256": "f08ea7d384c3d5aea7109462abfc4c89848c6ffceea068f27553d39dd1e9d671",
+      "dhash": "293333396b594b4b",
+      "slug": "passo-torres-reveillon-industria-nacional",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/papai-noel-shopping-ararangua.jpg",
+      "sha256": "f497a3eb1e1115605750f14f2ae5f5b5ddb011d17698d0b7e717e286d08a0383",
+      "dhash": "27175353cbc3f3d3",
+      "slug": "papai-noel-afastado-shopping-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/mapeamento-riscos-sul-otim.webp",
+      "sha256": "f6e1ff1458e9f2a2552b676440bcaab1dcc0ad85e038cae00b75a5570a83dfb1",
+      "dhash": "9d07164dcf5f0703",
+      "slug": "mapeamento-riscos-sul",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/praca-santa-luzia-criciuma.jpg",
+      "sha256": "d4dbf46963a0f1c208a9d37a9e65907c2ab64f91f72a52305a3b23eb7a6c46d2",
+      "dhash": "0684c049498cdc9d",
+      "slug": "praca-santa-luzia-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/selo-empresa-solidaria.jpg",
+      "sha256": "81b9c1a2b16ea5b816a38bb6560709f0e82bc49b69811b6ea3e90b86f90768f1",
+      "dhash": "16170f67574e1327",
+      "slug": "selo-empresa-solidaria-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camara-torres-plenario.jpg",
+      "sha256": "705e63326a5a73ad1b91fa0f4f0357cd28242a627e947f2de7293bd9012c93dd",
+      "dhash": "2dcd4ded571f3146",
+      "slug": "rafael-silveira-presidente-camara-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/operacao-verao-br101.jpg",
+      "sha256": "14b9cd8731788e8786bfeadc1361a13e3f8f52509b8b95e8521ff277fb5dcbfe",
+      "dhash": "010006393026771d",
+      "slug": "operacao-verao-br101-9-milhoes",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/agricultura-sombrio-tratores.jpg",
+      "sha256": "21e8012d97c2b69989af07f342c836967267a6f1075de20ef65967ef231716e5",
+      "dhash": "332ecececec6c66f",
+      "slug": "agricultura-sombrio-5-mil-horas",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/cras-festa-familia-ararangua.jpg",
+      "sha256": "a83e7487bfcd3d589eeb2c01bf684b14004c6fa519ca7ec2d8513a75ef8365ae",
+      "dhash": "f93bb36331b2161f",
+      "slug": "festa-familia-cras-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/cabos-inativos-criciuma.jpg",
+      "sha256": "11caee716d8871297af940b42b3d8cc4d18d02740b18bd587aa8d255817038bd",
+      "dhash": "97c5e8b838a8a8d8",
+      "slug": "prefeitura-de-criciuma-remove-mais-de-9-4-toneladas-de-cabos-inativos-das-ruas",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-feminino-campea-v2-otim.webp",
+      "sha256": "a22e47b1a2c919d0d8b7e5f827042c39ad5306b2ac7ae121f414323c19692e23",
+      "dhash": "13132616337165c4",
+      "slug": "criciuma-campea-inedito-catarinense-feminino",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/proerd-arroio-do-silva.jpeg",
+      "sha256": "5911569e7ee5e1fcbdfba34f73f4960c33b330de5d1c9ae43422d316d3a5a71c",
+      "dhash": "70580260461616de",
+      "slug": "proerd-certifica-228-estudantes-arroio-do-silva",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ambulancia-meleiro-otim.webp",
+      "sha256": "b29fd0b0dd7b0687a11792fc7d55bf26c69a6505364691075cfc244227125f43",
+      "dhash": "00511f0d1d43f031",
+      "slug": "meleiro-recebe-nova-ambulancia-saude",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/viva-o-natal-otim.webp",
+      "sha256": "d97168fcc7b3fcd62f31b9d0bbda04d42f9283394b0bd383f604178086339fd6",
+      "dhash": "a0a525434b0d1616",
+      "slug": "viva-o-natal-ararangua-sombrio-fim-de-semana",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/samae-eta-ararangua-otim.webp",
+      "sha256": "4e50aeb94e2f3a4de01878ee638251822c0d90f3b6328d1464b03c7e72320621",
+      "dhash": "3d07034e7cccc3e1",
+      "slug": "samae-ararangua-balanco-2026-obras-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/calor-primavera-sc-otim.webp",
+      "sha256": "c76119a6f00b0c7e500346f61237475b45684a2af415178a6806631f3a0b3bfd",
+      "dhash": "a121013125612127",
+      "slug": "sc-maior-temperatura-primavera-37-graus-criciuma-36",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/br-101-interdicao-criciuma-otim.webp",
+      "sha256": "20aaccd007980926262756b7ed621536d09df8cdee34179fa151620a862187b2",
+      "dhash": "0f031e1e161baf0d",
+      "slug": "br-101-interdicao-parcial-criciuma-11-a-13-dezembro",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camara-sombrio-donisete-otim.webp",
+      "sha256": "749ecec1f26b162ce93ebb5d4aec88d5d2e362f9a124ac3b47f68b17307ecf2c",
+      "dhash": "2d2d9dbd9d57278d",
+      "slug": "camara-sombrio-donisete-lanca-candidatura-presidencia-joelmo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camara-criciuma-titulos-honorificos.jpg",
+      "sha256": "90955bc06907815f86bf6760b8cbcbeae4e055ee33cbe5e50192f2d65f69f302",
+      "dhash": "0f0f868fa3931c39",
+      "slug": "camara-criciuma-sessao-solene-titulos-honorificos",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camara-ararangua-contas-2025.png",
+      "sha256": "0fe1e3ba9f6a3f6a6865a29dfc7cbecbd7150810abc5ea503fae9b2e8f3cede6",
+      "dhash": "8f8c082a2aeccfc8",
+      "slug": "camara-ararangua-aprova-contas-2025-refis-social-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/gta-6-santa-catarina-otim.webp",
+      "sha256": "67a99a3595b4232fe684208f50871b65403b6fceed3936e2e76c146cb88d9a7b",
+      "dhash": "4317295351d1d1dc",
+      "slug": "gta-6-vendas-santa-catarina",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-torres-praia-paraiso.jpg",
+      "sha256": "47bf84c32a6bdffa483923b5ae2ca08229847cc63e7a5781822690a08937b9d5",
+      "dhash": "2139c1131d171b1d",
+      "slug": "papai-noel-nos-bairros-leva-musica-e-magia-natalina-a-praia-paraiso-em-torres-ne",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/temporal-sul-sc.jpg",
+      "sha256": "fcfe232f27d254bb23d27cf5e8d9d1d2d146c53f9a5eececc8331ed57958a2b8",
+      "dhash": "03617a0203383f37",
+      "slug": "temporal-sul-sc",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-serie-a.jpg",
+      "sha256": "2e3c88835be8913a5a2fcd3ddfc94d4c155a1feeeec30cffe99c5c294e43b016",
+      "dhash": "174c6d0f070f0e52",
+      "slug": "criciuma-perde-acesso-serie-a",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/rodovida-prf.jpg",
+      "sha256": "912a81510764c3211137d189e9b8ae02297055b5040c7bb89f3e3972de9e00e0",
+      "dhash": "071f0d1f267e7097",
+      "slug": "rodovida-prf-sc",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/maracaja-leilao-prefeitura-otim.webp",
+      "sha256": "cf360dacebd0ff8cd44974c29eece821e3998bd510ed6ee844900f3bff8fc4c3",
+      "dhash": "33534b0fb6680303",
+      "slug": "maracaja-leilao-prefeitura",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/homem-embriagado-criciuma.jpg",
+      "sha256": "aef16f59faa77bb4913de61d7b363752a24a6c5a2120a0099e413a25a7230bbe",
+      "dhash": "06c607270fc10387",
+      "slug": "homem-embriagado-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jovem-detido-criciuma.jpg",
+      "sha256": "f4e89d31cef07378fc947709b616974a675825d7f6b0dd8d91cd62ecf835c0b2",
+      "dhash": "4654532383432331",
+      "slug": "jovem-detido-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/licitacao-rodovia.jpg",
+      "sha256": "bfb3838750bed52baac143754357ea63ed7922b078d7478ff0e3da45953674a2",
+      "dhash": "3ffd0d064864a287",
+      "slug": "licitacao-rodovia-acesso-ii-sombrio-gaivota",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/mpf-pedagio-br101.jpg",
+      "sha256": "6ad56cf95bc486104fc67f1e8de007939721817f05e7e40796dbed202b300355",
+      "dhash": "7f0340313b1e8e9e",
+      "slug": "mpf-pedagio-br101-transparencia",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/chuva-temporais-sexta-sul-sc-otim.webp",
+      "sha256": "f3b91282c7b95462fcb1a4bf4ff3bce01ad44fde3c94280b83ec5bee410f9841",
+      "dhash": "13e7713f1a9a9f33",
+      "slug": "chuva-temporais-sexta-feira-sul-sc-defesa-civil",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/homem-preso-violencia-domestica-ararangua-otim.webp",
+      "sha256": "63ca72f26ef91746e3a28cbed57625518e4490b1d077ae772ac5072e94103d25",
+      "dhash": "1c2d1b4a19266437",
+      "slug": "homem-preso-arrastar-ex-companheira-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-da-gente-criciuma.jpg",
+      "sha256": "6b649ac30dc03f83345519c596055306f8185f28b956191bfe3c230036d9079d",
+      "dhash": "3cbcbeade2a2a382",
+      "slug": "natal-da-gente-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/fecomercio-economia.jpg",
+      "sha256": "c0eed0a593e55dfc17ed0c384b2021382b13393ec2ce0f65aeb2a819f1e0d61b",
+      "dhash": "0dc5314545514149",
+      "slug": "fecomercio-rs-desaceleracao-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/gabriel-meyer-mocao.jpg",
+      "sha256": "07bcea3d8c3df3d8b585e999d7a7a47321e6283a7f3aca5e0bbde0f019f2d5eb",
+      "dhash": "aec693838fbdac8f",
+      "slug": "gabriel-meyer-mocao-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/patrulha-sombrio-noite.jpg",
+      "sha256": "d7b31bb028f7c0141bad093e06d49188e6ff97542ee21a347b26782047cb2d99",
+      "dhash": "6b634589253e1e1f",
+      "slug": "trafico-januaria-sombrio",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/presidio-ararangua.jpg",
+      "sha256": "677523d990eda86f5906a778179cc188e8b659b6c5c1fcfbe1cd9d6eab28e357",
+      "dhash": "2f3f3f7454723f07",
+      "slug": "policial-penal-afastado-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/pista-skate-torres.jpg",
+      "sha256": "9ba695f4d82d930c4a0f891ca346f71726f07845463b597beef3342c2b43f1a0",
+      "dhash": "9d050e13241c9f89",
+      "slug": "torres-nova-pista-skate",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/maconha-apreendida-torres.jpg",
+      "sha256": "64ff590886de6017fd0ad5120f4431094ba697dd56e2764dda62c4de48866b42",
+      "dhash": "8f0606860fab2b02",
+      "slug": "prf-apreende-80-kg-maconha-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/instagram/fotos-reais/monumento-gaivota.jpg",
+      "sha256": "fe279ae10f9fe286f06780b7d5d448d50d34890febdb73bdcb3fedb297bb2a05",
+      "dhash": "0703070d1d2d8303",
+      "slug": "festa-do-peixe-gaivota-esclarecimento",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/fototeca-criciuma-arquivo-fotografico.jpg",
+      "sha256": "623cee95492c1fa471f0fdfed5113132032313ccf1fa2f83ceb5a8cde719bfae",
+      "dhash": "977e377362683c3f",
+      "slug": "criciuma-lanca-fototeca-arquivo-fotografico-faustino-zappellini",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/unidade-saude-bom-pastor.jpg",
+      "sha256": "f1de2eed433e8db20d65d7805deeed844317f5c9ba6e870f46b6c8633dfd6e74",
+      "dhash": "335f1e3c3c3cec6b",
+      "slug": "bom-pastor-ararangua-reabre",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/arvore-croche-passo-torres-otim.webp",
+      "sha256": "15d7eeca1f6d975a0b69d4352654adb0f4683c5ff167a5037c51162a3cb08807",
+      "dhash": "ccc41595959b5119",
+      "slug": "arvore-croche-passo-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/fiscalizacao-alimentos-torres.jpg",
+      "sha256": "88cfde4b966125fc97436655e59190cded870da1d34ae9595a67c3612e4583dc",
+      "dhash": "094e2b3b33291989",
+      "slug": "fiscalizacao-320-kg-alimentos-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-torres-bairros-otim.webp",
+      "sha256": "58d5b7f681640ecca4e214d87ca5002dfcb12de19131ca05cf649c7e44081f50",
+      "dhash": "222c293971321b0b",
+      "slug": "natal-torres-bairros",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jovem-jazida-ararangua.jpg",
+      "sha256": "7da9dae6047ed421ba10e6b66ddd63ec93a35f7c77ecf8ccac554c693381af70",
+      "dhash": "3733073637454363",
+      "slug": "jovem-afogado-jazida-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/telemensagem-alpha-infantil.jpg",
+      "sha256": "8b591e46ec53425d4d5e2de167b71b01c0f8d123a11acb6ded9557ce15a1be28",
+      "dhash": "4030b7c3485f4e4e",
+      "slug": "telemensagem-alpha-homenagem-ao-vivo-criancas-amesc",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/pesqueiro-alalunga-v-embarcacao.jpg",
+      "sha256": "bb3092e0fbf050d436769ea36ffe9e778b2b7bc4b6231aa38e4b3df680335943",
+      "dhash": "ffffb333d8fcf2f3",
+      "slug": "pesqueiro-alalunga-v-10-resgatados-15-desaparecidos",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-dunas-encantadas-gaivota-otim.webp",
+      "sha256": "831755d344744e7c4de953a2ba22331f6cb1523a13ff366f62c0a12963de7ca6",
+      "dhash": "0703070d1d2d8303",
+      "slug": "natal-dunas-encantadas-gaivota-abertura-domingo-13",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/reveillon-torres-fogos-sem-estampido.jpg",
+      "sha256": "caecc808efd0c9b01a60116ad5b8daa22885dbd054b932eaa8ef9143c5effe21",
+      "dhash": "37c7eee6af870711",
+      "slug": "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/crise-banana-extremo-sul.jpg",
+      "sha256": "e2fb25f9c639b06dcbd27cc5d83f72b1237bf9da77e5c7714d4646573040e281",
+      "dhash": "326cb1b78eb47875",
+      "slug": "crise-banana-preco-50-centavos-emergencia-extremo-sul",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/centro-comunitario-boa-vista-criciuma.jpg",
+      "sha256": "fbc0874370889528c50a2e57b8f4af5dc4790e533c6bfe5b87d163351fbfed90",
+      "dhash": "e10d87939b8f3c98",
+      "slug": "centro-comunitario-boa-vista-criciuma-reformado-585-mil",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/robalo-master-torres.jpg",
+      "sha256": "5d0a7c3f5b23fcb2f2128c91be2ab2b865b169fb903e46f5a8df186284430fe9",
+      "dhash": "c4449c98a8c95773",
+      "slug": "robalo-master-torres-igor-dal-pont-52-atletas-mampituba",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/castracoes-sombrio-2026.jpg",
+      "sha256": "655bc33df6bd2657715d30a5d3bf5c4279ebdb601aafe42ff9c3f9c4675b2a22",
+      "dhash": "3904242c0c4c0c9c",
+      "slug": "meio-ambiente-sombrio-mil-castracoes-gratuitas-2026",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/casa-cultura-sombrio-2026.jpg",
+      "sha256": "75f9e295c6158e5d3161ea393748ef21560188bf42a718cea71cba757a2c5f03",
+      "dhash": "4c2c2b2c2f2b2b6b",
+      "slug": "casa-cultura-sombrio-850-alunos-21-oficinas-2026",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/defesa-civil-escola-turvo.jpg",
+      "sha256": "ad87c34a3f721b1ec4b8399d09c37f1a02c1fc8c68c6816ccb1537673c2051c8",
+      "dhash": "dfffbbf3e6a6ef7e",
+      "slug": "turvo-forma-112-alunos-defesa-civil-na-escola",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sao-joao-sul-horario-especial.jpg",
+      "sha256": "426c7464c2a0112942e4b90cdb2c937adae31501b174a0ee208c2214df09eeaa",
+      "dhash": "329290542a161303",
+      "slug": "sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/rodovia-alfredo-biava-timbe-otim.webp",
+      "sha256": "314ff2a744429f27cc8f581b570bdc03a814bd448f2b593d266f49bdf63b70bd",
+      "dhash": "3ffd0d064864a287",
+      "slug": "rodovia-timbe-do-sul-morro-grande-alfredo-biava",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneabilidade-ima-sul-sc.jpg",
+      "sha256": "dd35ffce1e185e03c03e77e1c84747c20ec3bd6bc2d237816b466cc831a06b0f",
+      "dhash": "06878b8a1aba2a2a",
+      "slug": "balneabilidade-ima-200-pontos-proprios-sul-sc",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/hospital-torres-comissao-saude.jpg",
+      "sha256": "3e907da7649c12318fb6ececd75514cf5c857b8cd443a35d7ef661e2afbf6a9e",
+      "dhash": "f67315330f9389cf",
+      "slug": "hospital-torres-comissao-saude-assembleia-transicao",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-reforcos-2027.jpg",
+      "sha256": "15c91825e0cedd6560012528e6c3cca70738314fbb7bb2a2296561f10943c225",
+      "dhash": "4b4f8c2ca49a4b4b",
+      "slug": "criciuma-reforcos-2027-orcamento-30-milhoes",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/amrec-pec-ajuste-fiscal.jpg",
+      "sha256": "c0ac078d114b47908c884329ce7db38a6a6739b6e251cefe1dcf0762897711e2",
+      "dhash": "333333396969695d",
+      "slug": "amrec-alerta-pec-ajuste-fiscal-fundeb-fpm",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/nascimentos-torres-divisa-ibge.jpg",
+      "sha256": "774c041a9e3f8dd2da896c2bb66340d4bb1b683fef02ca1379994088dfee15da",
+      "dhash": "4d8d878daddcf858",
+      "slug": "nascimentos-superam-mortes-torres-divisa-ibge",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/mpsc-loteamentos-extremo-sul.jpg",
+      "sha256": "c44968cc9b25db2c3b9c479d3324f7dc7a72e3020bd34d71756abb8eaaebeb54",
+      "dhash": "4046d4c46dad608b",
+      "slug": "mpsc-regularizacao-loteamentos-extremo-sul",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/handebol-criciuma-semifinal-liga-nacional.jpg",
+      "sha256": "47f57396d913e4d0a751cedcfde785d9c229efd2e8b3053cf0cd23d77f7357e0",
+      "dhash": "dbc3cb8b3335a5a3",
+      "slug": "handebol-feminino-criciuma-semifinal-liga-nacional-pinheiros",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-limpa-fios-2026.jpg",
+      "sha256": "6dd3f241150be1b10026d8462f9165f6b8ce848d43134db81a01577e95090ba3",
+      "dhash": "97c5e8b838a8a858",
+      "slug": "criciuma-limpa-fios-9-toneladas-cabos-2026",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/projeto-golfinho-meleiro.jpg",
+      "sha256": "24693f0d99cd0302e600d7df156d1224a007b3372fbecc5432b9a5adb78bdd55",
+      "dhash": "3b7cac897c3e9e9c",
+      "slug": "projeto-golfinho-meleiro-80-criancas",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/comarca-santa-rosa-do-sul-23-anos.jpg",
+      "sha256": "bf221f69bdd8b3c6e1129285f866ec388db67c8f0c17407a9fb684d2cb4fa671",
+      "dhash": "b2f979d9796b5d03",
+      "slug": "comarca-santa-rosa-do-sul-23-anos-forum-reforma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-futsal-vice-copa-sc.jpg",
+      "sha256": "d41d1c357a3b37dc343f1356d4674960d7048858334e232e9dc120073b56a983",
+      "dhash": "b53eafc69eaea8ce",
+      "slug": "criciuma-futsal-vice-copa-santa-catarina-publico-recorde",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/surf-eficiente-cartaz.jpg",
+      "sha256": "21ea00868cf245d5f986c06764e06819de9e16b6b4dd20214ed240db95b1dd1b",
+      "dhash": "759898daa35a63a6",
+      "slug": "surf-eficiente-dia-nacional-surf-pessoa-deficiencia-balneario-gaivota",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/proerd-formatura.jpg",
+      "sha256": "3ef84265efe80bcab36296911daa456d5c4435b9212401a861431376e5cb6af0",
+      "dhash": "440fce4e72f24283",
+      "slug": "proerd-passo-torres-251-alunos",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/novos-caminhos-jovens.jpg",
+      "sha256": "e96c88d6604b798cb259f111f5e2589e46f399856c8505be086f1da09c4a78fb",
+      "dhash": "1e1dad2d67266666",
+      "slug": "novos-caminhos-60-jovens",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sabado-mais-ararangua.jpg",
+      "sha256": "bed34c16be4b9fb9722558a6d0c0b75960751c2dbc4e4fe6fb4ba25a8466613b",
+      "dhash": "0f0b0f2f0f15134f",
+      "slug": "sabado-mais-comercio-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/goleiro-criciuma-negociacao-otim.webp",
+      "sha256": "eae72f721e0406980bf708f1b0eb30c2d4d79d0e4866cfd3df216e19f0456a43",
+      "dhash": "6747750d596de585",
+      "slug": "criciuma-negocia-goleiro-gabriel-vasconcelos-ex-milan-napoli",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/operacao-alem-da-divisa-passo-torres.jpg",
+      "sha256": "a2f499df2a44751d476c302bf98f5dda6d381bb5c5650d2552b4e2d4eb47fb67",
+      "dhash": "24f8496d4d4d5959",
+      "slug": "operacao-alem-da-divisa-passo-de-torres-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/limpeza-rios-criciuma-otim.webp",
+      "sha256": "8f85827d38d9cf05259ae469f26dd52d3e5d157b5cdab4ab11a718b18d0109d9",
+      "dhash": "571b2b233d3e7ba7",
+      "slug": "criciuma-30-quilometros-limpeza-rios-2026",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/alalunga-v-cinco-alta-buscas.jpg",
+      "sha256": "99433633a575a34ce2325879262b3835b53f2f44eb6b8bebca62300eba3a793d",
+      "dhash": "1b3333d3db4b177b",
+      "slug": "alalunga-v-cinco-pescadores-alta-buscas-15",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/rogerio-feller-coopera-cidadao-honorario.jpg",
+      "sha256": "c5fc7f415c28c76b0d0d1d79e941043f5f2ca1a35a0cde84b95a9a34a276e057",
+      "dhash": "7a4f4c446a0e9696",
+      "slug": "rogerio-feller-coopera-cidadao-honorario-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/comercio-criciuma-horario-natal-2026.jpg",
+      "sha256": "d1fc11c2d7fbf127c1e21067c0b698fe1403b539f7b7032f743f481693b73f6d",
+      "dhash": "233f2f031b3b1316",
+      "slug": "comercio-criciuma-horario-natal-sabado-domingo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/novos-gestores-criciuma-educacao-cultura.jpg",
+      "sha256": "ea2e411f6e10267b621b23cb5e8b886988a9c81f29e5dfcd69c0a623bda13e62",
+      "dhash": "87478f86c6868f87",
+      "slug": "criciuma-novos-gestores-educacao-cultura-comunicacao",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-solidario-criciuma-500-criancas.jpg",
+      "sha256": "89a219b727ea6be4c843b60ed94d49d1d16a50b38cf9ee1d216c6af818ed5b62",
+      "dhash": "ccf073e098b8c0b0",
+      "slug": "natal-solidario-criciuma-500-criancas-cras",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/clima-sabado-12-domingo-13-litoral-sul.jpg",
+      "sha256": "6bad80cc09f113ecdb47844e782bc766615a60c39151d2bfb2eae61a783e991a",
+      "dhash": "03617a0203383f37",
+      "slug": "clima-sabado-12-domingo-13-litoral-sul-temporais",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/alalunga-v-53-anos-buscas-15-desaparecidos.jpg",
+      "sha256": "82cca1016ac904a1da232c5be327833f4e8511a5067e9e37d0079039a47cc313",
+      "dhash": "ffffb333d8fcf2f3",
+      "slug": "alalunga-v-53-anos-27-dias-buscas-15",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/papai-noel-ararangua-defesa-instagram.jpg",
+      "sha256": "fbe4843f36359984943267b74140ac6d86983b1eba69a48e21ac4b1a31cb7225",
+      "dhash": "27175353cbc3f3d3",
+      "slug": "papai-noel-ararangua-defesa-imagem-instagram",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/pet-levado-serio-gaivota-1100-castracoes.jpg",
+      "sha256": "5d44c439c22da07e230e5eaf7f0f2ace512ec997fd90a0de60c063b54b15410c",
+      "dhash": "43068298d4d2c7c3",
+      "slug": "pet-levado-serio-gaivota-1100-castracoes-2026",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/proerd-forma-437-alunos-maracaja-turvo-santa-rosa.jpg",
+      "sha256": "367a770cf88d85f472b093ac2d0adc3aa97f8da020b32fe558ec153446134cf8",
+      "dhash": "c569692d9e337362",
+      "slug": "proerd-forma-437-alunos-maracaja-turvo-santa-rosa",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-permanencias-2027-waguininho-jonatha.jpg",
+      "sha256": "c5de58869312e325fe501a476c50897580f6e8ce7a41fbf2952ee7dbb24ed8a8",
+      "dhash": "8b6c2e9bd595ce6a",
+      "slug": "criciuma-permanencias-2027-waguininho-jonatha-robert",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/conferencia-regional-amesc-crianca-adolescente.jpg",
+      "sha256": "6e01a65464705d10fe2adc43f2d6bec321b026f2a87bd9671480032a37cc2c88",
+      "dhash": "d44cd4d424adf925",
+      "slug": "conferencia-regional-amesc-direitos-crianca-adolescente",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/morro-dos-conventos-melhorias-verao-ararangua.jpg",
+      "sha256": "b0c56b42e9b88e8ed8b711e9c773dcd77e354ba37d00cc2517bbecfbc47dc5df",
+      "dhash": "bb49c7e3a6e37c7c",
+      "slug": "morro-dos-conventos-melhorias-temporada-verao",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-premiado-torres-2026-moto-eletrica.jpg",
+      "sha256": "8a3ac755d7e689bcd1b4a6224513988361b74301555a25afdd10d5282b90f2ab",
+      "dhash": "251731939290118b",
+      "slug": "natal-premiado-torres-2026-moto-eletrica-vales",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/mpsc-santa-rosa-segunda-promotoria.jpg",
+      "sha256": "e7abbf2bcc643effb5380fa3af9d40061903e4800fc82d2cab73250953fdf4c5",
+      "dhash": "3eb5c7cfc9edc686",
+      "slug": "mpsc-segunda-promotoria-santa-rosa-do-sul",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/unesc-volei-superliga-b-sesi-bauru.jpg",
+      "sha256": "5ed9780cb9039a51216ea93dec147c1dfbd1663be71d3a14fb5d1631648356e8",
+      "dhash": "939797839b9d5d06",
+      "slug": "unesc-volei-primeiro-jogo-casa-superliga-b-sesi-bauru",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-criciuma-desfiles-bairros.jpg",
+      "sha256": "6a0687f4e79711d9512bdde6c332c6cf6f24e79e63494d92d4bf30f5e7d95f24",
+      "dhash": "5d2929291d172353",
+      "slug": "natal-criciuma-desfiles-rio-maina-sao-luiz-pinheirinho",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/simers-hospital-torres-medicos.jpg",
+      "sha256": "4fe03de6d6a5218983585b0cee7c70b5806a6da60f7f442a2b51ba1cb98034c1",
+      "dhash": "136871f4f0110637",
+      "slug": "simers-mediacao-trt-pagamentos-medicos-hospital-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/stjd-criciuma-multa-10-mil.jpg",
+      "sha256": "85f36a4c973a79c09e2ab094a5d50f7988fee9ab53b6124fe2506970e2f9597e",
+      "dhash": "cbcb00f7952e667f",
+      "slug": "stjd-multa-criciuma-10-mil-suspende-tres-profissionais",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/unesc-selo-ods-educacao-2026.jpg",
+      "sha256": "42bbdce7c17db26bcaa105da68874be6ceca670a984e1f75748d493f982d70a2",
+      "dhash": "0030e4c8d183aeb8",
+      "slug": "unesc-selo-ods-educacao-2026-17-projetos",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/dsc-rede-radios-sete-emissoras.jpg",
+      "sha256": "b02b64c2cd19c162e673efd5fb2479a453e6c425a3f6f23c766c6a25a04dfd0e",
+      "dhash": "07231f0763737326",
+      "slug": "dsc-rede-radios-sete-emissoras-criciuma-ararangua",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/acidente-sc290-sao-joao-do-sul-mulher-ferida.jpg",
+      "sha256": "268e946541cabf765d1d6ad4b800fd9cdc12dfc43950edaeec2460804fc0e52e",
+      "dhash": "5a591fedefcfed6b",
+      "slug": "acidente-sc290-sao-joao-do-sul-mulher-ferida",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/arroio-silva-proibe-vape-playgrounds.jpg",
+      "sha256": "ebbe97c63cccccabcf3d90346a18bd8d3c7aaf52d1671d76520f68e1f6004242",
+      "dhash": "0684c049498cdc9d",
+      "slug": "arroio-do-silva-proibe-cigarro-vape-playgrounds",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/prefeitura-torres-simto-pautas-servidores.jpg",
+      "sha256": "6406fd2bd4d09f7efa2bc9652ee1d2a9c3514a93cf7a1d2ff8e467e87c8a2815",
+      "dhash": "2dcd4ded571f3146",
+      "slug": "prefeitura-torres-simto-revisao-salarial-concurso",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/incendio-predio-progresso-criciuma.jpg",
+      "sha256": "a921c321aa34a26946ace7b339e0dda123064e1939995abe6968aa16ef50a75c",
+      "dhash": "4f4f7e7e7f6e6f7f",
+      "slug": "incendio-predio-construcao-progresso-criciuma-bombeiros",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/dengue-gaivota-cronograma-dezembro.jpg",
+      "sha256": "8a3c938e054e268e35dfe8f3ee81db5f0954eddd78b5c09495907bf3a56aea04",
+      "dhash": "bf99be3637373731",
+      "slug": "dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/grande-encontro-gaucho-torres-janeiro-2027.jpg",
+      "sha256": "f81698619252acdd97874ecdca973d7cfae3be09128fce3c8cdaf2a189523194",
+      "dhash": "e6a6e2cb8c941617",
+      "slug": "grande-encontro-gaucho-torres-janeiro-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/rua-balonismo-torres-limpeza-cameras.jpg",
+      "sha256": "03c67f74e36e4cdb2386b4dcded7a357203e0f2ae9f0e303e355a7ec96de2b38",
+      "dhash": "0f47c3960791930b",
+      "slug": "rua-do-balonismo-torres-limpeza-cameras-descarte",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/plantio-arvores-praca-escoteiros-torres.jpg",
+      "sha256": "959179c34faaf486cdb72d09be8c4fea6f28ef4d7dedb6458fb98c0047deb60b",
+      "dhash": "3b252752626a4943",
+      "slug": "plantio-arvores-praca-escoteiros-torres-rotary",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/associacao-praia-meta-utilidade-publica-arroio.jpg",
+      "sha256": "dab3b66552cfb613ce8a8b710dbd69d4032b6e68f3b5ec4d8d44161e01b058d8",
+      "dhash": "06878b9a1aba2a2a",
+      "slug": "associacao-moradores-praia-meta-utilidade-publica",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jayme-zanatta-farben-92-anos.jpg",
+      "sha256": "fbac2d967ef8de6f3a3f0df72c13380c755f880721440d1a41ed8c9ec7435c3b",
+      "dhash": "cccecec6c4c48d88",
+      "slug": "morre-jayme-zanatta-fundador-farben-tintas-92-anos",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-quatro-reforcos-encaminhados-2027.jpg",
+      "sha256": "383c15d6d263f0579adf623c11bdcfb58cef7522558c06b6a518cbb9be8deaae",
+      "dhash": "fdfe06f2c97c18a5",
+      "slug": "criciuma-quatro-reforcos-encaminhados-2027-orcamento-2-4-milhoes",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jet-waves-torres-praia-molhes.jpg",
+      "sha256": "002baa96315b6de6b0e90cdd89e265a6ca3cc3d72e822153697c42a5b92f26b3",
+      "dhash": "1b1b191213172726",
+      "slug": "torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/refis-criciuma-adesao-23-dezembro-otim.webp",
+      "sha256": "bf4217cee25988849cfe40c374a9e66488c0beb8a2afb762c2eb9ff879c5684e",
+      "dhash": "70fd9b9cc6169399",
+      "slug": "refis-criciuma-adesao-ate-23-dezembro",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/nota-fiscal-aluguel-2027-criciuma.jpg",
+      "sha256": "8daaff47971d5f12c368af81daf309a25a4bf3d08985ef775c32220ded43cfa8",
+      "dhash": "a70f0fa2322b5b5b",
+      "slug": "nota-fiscal-aluguel-2027-criciuma-orientacao",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sensores-glicose-diabetes-criciuma.jpg",
+      "sha256": "e940ae73a68465d7420ca255df4984df545391832bd46a620ef9be9e9dd0f9d0",
+      "dhash": "f4747c6868e8e4e2",
+      "slug": "sensores-glicose-diabetes-adolescentes-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camara-criciuma-vereador-viagem-desconto.jpg",
+      "sha256": "4e445ce6f790d5ca2808ab09203d96413be60910e028cddf62c140f906480fd7",
+      "dhash": "7373c5b53bb3f333",
+      "slug": "vereador-criciuma-viagem-internacional-desconto-salario",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/estacao-verao-bombeiros-alta-temporada-17-dezembro.jpg",
+      "sha256": "0816276702b18d3e3fef769655e3639d92e757c424671617a6a795ee7e14a03b",
+      "dhash": "0f0f0f47cf9e470f",
+      "slug": "estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/fgts-saque-calamidade-sete-cidades-regiao.jpg",
+      "sha256": "a1405c3d55fddeffb23ddcd4f58eede11119104230bcacb6dbbd8d2233822fcc",
+      "dhash": "c03070565e5c2c6c",
+      "slug": "fgts-saque-calamidade-sete-cidades-regiao-prazos",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/livro-infancia-nao-espera-ana-paula-mattos-unesc.jpg",
+      "sha256": "e87c745d042979eff92824e2a059634f9182f559babdeb3844ed2c5df46eddf9",
+      "dhash": "252b13e4c6a7260e",
+      "slug": "livro-infancia-nao-espera-ana-paula-mattos-unesc",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/obras-patio-giassi-sombrio.jpg",
+      "sha256": "b1cc1e1ed006695eee608108d0051afb39f55d8ae9e9d78edce5a30c442fff9c",
+      "dhash": "e7765f1fff1b190c",
+      "slug": "obras-patio-giassi-sombrio-o-que-sera",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ponte-anita-garibaldi-duas-faixas.jpg",
+      "sha256": "44bafff0f4f15bfa7501f5facb33c2f093adfcf29ff10c5c8903a8178dbf3f87",
+      "dhash": "fcfefee0e02eb72c",
+      "slug": "ponte-anita-garibaldi-duas-faixas-domingo-13",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-encantado-sombrio-dazaranha-20-dezembro.jpg",
+      "sha256": "241d4a1499322dfacb3fff09d62c9f24f7ae6ce73aa0a994b340b20f5e2e3679",
+      "dhash": "904367262c802666",
+      "slug": "natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/prefeitura-sombrio-turno-unico-2027.webp",
+      "sha256": "9cf5692a2885888b0f07e944416c95704a450b7428b85e2a35551179dc8c1952",
+      "dhash": "f9db99d9fb99c9cb",
+      "slug": "prefeitura-sombrio-turno-unico-ate-31-janeiro-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/agricultura-familiar-sombrio-merenda.webp",
+      "sha256": "e9b50f67e1b2aab9bee91fe432a81fb38b2ce5ad8ebd6bb90e0f337b7bd4449d",
+      "dhash": "332ecececec6c66f",
+      "slug": "sombrio-chamada-publica-agricultura-familiar-merenda-escolar",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/unesc-volei-vitoria-sesi-bauru-3x0.webp",
+      "sha256": "562fc770c93d9dd9dd2dbc5978eb20c6d765e5bccd913deae831c27894e46517",
+      "dhash": "fbfb3f59993179e3",
+      "slug": "unesc-volei-vence-sesi-bauru-3x0-primeira-vitoria-superliga-b",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/alalunga-v-pf-protesto-buscas-6-mil-km2.webp",
+      "sha256": "112e767f0f6ab87f398b748eeb286567e3d3a5f74298ec4ed34afe01c09de1bd",
+      "dhash": "ffffb333d8fcf2f3",
+      "slug": "alalunga-v-policia-federal-apuracao-protesto-familias-buscas",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/voo-forquilhinha-sao-paulo-mobilizacao.webp",
+      "sha256": "3776659af40668d64bf10ace076739aa17b8aa8679a155db9b21ecbbd16170bd",
+      "dhash": "1919490e09547373",
+      "slug": "prefeitos-sul-sc-voo-direto-forquilhinha-sao-paulo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-sub9-copa-litoral-terceiro-lugar.webp",
+      "sha256": "ff480e62f2f80a6d89cba11e40eb2d4b88bff4143c471cf2eefe8a8f65c83a99",
+      "dhash": "5c6596847cb88000",
+      "slug": "turvo-sub9-terceiro-lugar-copa-litoral-melhor-ataque-defesa",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-cdl-sombrio-gaivota-programacao-2026.webp",
+      "sha256": "9cd8105e191dda2f1c129b67c73a61ed960ff733b35db79b43b040fa7205ef76",
+      "dhash": "0680c1b89494ccd8",
+      "slug": "natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/bom-dia-amesc-2026-12-13-v2.webp",
+      "sha256": "b3c717be27999e64aa940ec93919b6447451fba601cb8d14b0522ed3fcd3b814",
+      "dhash": "63e7cb0b0b477f3b",
+      "slug": "bom-dia-amesc-2026-12-13",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/temporais-domingo-13-dezembro-litoral-sul-v2.webp",
+      "sha256": "78dd199384b2ca5b71201a7e3b1c20bbc0b8f78be0f0e397be5845dd724ccde7",
+      "dhash": "662e475b1c3c0307",
+      "slug": "temporais-domingo-13-dezembro-litoral-sul-defesa-civil",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/girls-run-arroio-do-silva-domingo-v2.webp",
+      "sha256": "6c47689e20fe5962e0712a5c7e632f19688de212cdfc445ae9217acfa8e1b5dd",
+      "dhash": "4f373e3066f2eeec",
+      "slug": "girls-run-arroio-do-silva-largada-7h-domingo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/conselho-tutelar-criciuma-eleicao-domingo-v2.webp",
+      "sha256": "0ffcad2fcbce733a462b6ffe312a4ee01fa72a279c2b85cdf73391d652eb82d4",
+      "dhash": "9d9593a6a8f8ac93",
+      "slug": "criciuma-conselho-tutelar-eleicao-suplementar-domingo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/workshop-ufsc-ararangua-clima-v2.webp",
+      "sha256": "a7a5034c616e4d72728a2bb624588558f07e947eae80ed154b109831cec7ebf2",
+      "dhash": "f161716179d9ae97",
+      "slug": "workshop-ufsc-ararangua-agua-clima-termina-domingo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/volei-praia-sub17-ararangua-saquarema-v2.webp",
+      "sha256": "e744bceac30c5fc163930b129f3961fdf854371f9552380f04fca59c29a2037f",
+      "dhash": "890860c0909090b0",
+      "slug": "volei-praia-sub17-dupla-ararangua-brasileiro-saquarema",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camerata-florianopolis-criciuma-natal-v2.webp",
+      "sha256": "92bdd85c2ebc098a91ac4ea7b353692310eb1c2421a36a3b042b23e575155d54",
+      "dhash": "968ccdc4c6478b0a",
+      "slug": "camerata-florianopolis-concerto-natal-criciuma-17-dezembro",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ciass-orcamento-2027-seis-municipios-v2.webp",
+      "sha256": "1cc3a3533c572f824e3dbbdad4439c77d9c9d98e3057f4e2feba014345519ac9",
+      "dhash": "ef74644d9ecafb9e",
+      "slug": "ciass-orcamento-2027-2-5-milhoes-seis-municipios",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/vaquinha-patricia-passo-de-torres-v2.webp",
+      "sha256": "61805380464e57ccaf9090fd09e830848d706de85ad4e195c0b6fb8c249364e4",
+      "dhash": "3a3231333131aabd",
+      "slug": "vaquinha-patricia-porto-passo-de-torres-cirurgia",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sao-joao-do-sul-tributos-2027-v2.webp",
+      "sha256": "db12f4e3577e6ff66928546f081688460ef219dbc3e6592e7d53c9ef97660d85",
+      "dhash": "370b8752523737f3",
+      "slug": "sao-joao-do-sul-decretos-tributos-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/inmet-alerta-laranja-domingo-sombrio-gaivota-v2.webp",
+      "sha256": "98f159cd1596bb04d4945d2b45c828745d8f38547493c45fb87b91c4c00a93d7",
+      "dhash": "0303637313030363",
+      "slug": "inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/prova-pm-sc-domingo-criciuma-v2.webp",
+      "sha256": "5cd67cd7938f329f93fc7b503c58256c4936fc6476a99166dd5a2ab3352e1a27",
+      "dhash": "c9d92b8ea3cc9607",
+      "slug": "prova-concurso-pm-sc-soldado-domingo-criciuma-portoes",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-bairros-torres-sao-bras-v2.webp",
+      "sha256": "d423d874af1d44b3fcdffe8e14be22fd0766d29db7a7a7e0de8324167fa2e86b",
+      "dhash": "78bab7ba4d7672f6",
+      "slug": "natal-descentralizado-torres-bairro-sao-bras-domingo",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/dezembro-vermelho-laranja-criciuma-v2.webp",
+      "sha256": "baf807b793e1de74981483f593f4f3083d44730c0bfcd7a08044c72abcf3e5c3",
+      "dhash": "cccdc434929a0f05",
+      "slug": "criciuma-dezembro-vermelho-laranja-testes-rapidos-ubs",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/abertura-verao-torres-parque-guarita-v2.webp",
+      "sha256": "9b44974fda0c1b7b2d4660fdc9afc5d3db1891c4cd095deba44d42b2640e116d",
+      "dhash": "f8f8f8f0e1740c0e",
+      "slug": "abertura-verao-torres-parque-guarita-19-dezembro",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-rondinelli-saida-executivo-futebol.webp",
+      "sha256": "04d2d978e094cb62a51af760706d1a63a348b8c2713567074adeb3c8e28ac164",
+      "dhash": "c8d9f0c0c1470f3b",
+      "slug": "criciuma-confirma-saida-rondinelli-executivo-futebol",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/arroio-do-silva-tarifa-agua-26-17-dezembro.webp",
+      "sha256": "b4b4846c0d2155cc86bb4ea0552c55ba03962b6f4b85c35f93c7fd4c5ca01552",
+      "dhash": "0db61bf3981f1306",
+      "slug": "arroio-do-silva-tarifa-agua-pode-subir-26-17",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-aldir-blanc-resultado-preliminar-2026.webp",
+      "sha256": "e47641a491eaa64cfc2705c915d675e74bf639c5f5a9fc43932a32b08743701d",
+      "dhash": "171212430b0b1f4b",
+      "slug": "ararangua-aldir-blanc-resultado-preliminar-1-fase",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/formaturas-jacinto-machado-dezembro-v2.webp",
+      "sha256": "430f34ff6d7775f033ed0a00d98fcfd16d14edf3594282c72ab10371df4d87e8",
+      "dhash": "a1303e3548a86478",
+      "slug": "jacinto-machado-formaturas-9o-ano-maos-que-criam",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/prefeita-gislaine-cunha-convite-noel-sombrio.webp",
+      "sha256": "6d39fecf25d253ba14a2f64bb1f944be7620d3f547effb8df7b98345936dc53f",
+      "dhash": "b43a6968686ccccc",
+      "slug": "convite-papai-noel-rua-coberta-sombrio-hoje-17h30",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/eja-criciuma-157-formados-v2.webp",
+      "sha256": "ab80eeacd62cd710b4b81ef47aeaffa6d6b40326a1671fa12f414c27299cfd9c",
+      "dhash": "15faae850a72fe3f",
+      "slug": "criciuma-eja-157-estudantes-formados",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/livro-associacao-coral-criciuma-60-anos-v2.webp",
+      "sha256": "e62255d5e67558fb0083503c806ac8fc85c05cc650bee9ef946082fd9106a9d2",
+      "dhash": "1c5e4e9a16171c9a",
+      "slug": "livro-associacao-coral-criciuma-60-anos-joice-quadros",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/site-criciuma-ataque-cibernetico.webp",
+      "sha256": "24cba4b60beb23e99e9c40e56ca91605ce9d0e11f95bdfe29ff809c92f25a4d2",
+      "dhash": "6a6a6accd4486a6a",
+      "slug": "site-criciuma-ataque-cibernetico-resgate-clube-recuperacao",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/creditos-suplementares-sombrio-dezembro.jpg",
+      "sha256": "d0f42300fd1caaac8a1b51926eea6492d27996a086f2781a686f77a8854a7efc",
+      "dhash": "80383e4723806666",
+      "slug": "sombrio-creditos-suplementares-1-711-milhao-saude-125-mil",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/incendio-camara-fria-padaria-dembosk-criciuma.webp",
+      "sha256": "5315fcfc94139a61d08151c0b749a0577e1a0b2ebf0b6089c892031b9d8c566d",
+      "dhash": "838fafa727531303",
+      "slug": "funcionario-apaga-incendio-camara-fria-padaria-dembosk-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/pm-apreensao-drogas-apartamento-quarta-linha-criciuma.webp",
+      "sha256": "0f4b6cd1c5148f9c759d08d0039a82db2db99ad5dd082836b21f925e7d20c6c0",
+      "dhash": "ba73b31e3515c63f",
+      "slug": "pm-apreende-drogas-apartamento-quarta-linha-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/clube-tiro-ararangua-armas-furtadas.webp",
+      "sha256": "031bd711a245e175eea33b726cf48be509125e386f48fc9395648873a9b2880c",
+      "dhash": "132eac63a3af6d0d",
+      "slug": "clube-tiro-ararangua-arrombado-armas-furtadas",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/unesc-nova-sede-6-crpm-entrega.webp",
+      "sha256": "e6b2ee0dc060af00f571e5efcfede536bf9d341f98adafe102826d584ffe83f8",
+      "dhash": "c1755555170f4d64",
+      "slug": "unesc-projeto-nova-sede-6-comando-regional-pm-blindagem",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/tendencia-natal-temporais-litoral-sul-sc.webp",
+      "sha256": "5c2c4e24c216a81063c66e6d1309da5f5a4751f8d07853b609c11e46b93a2f1c",
+      "dhash": "7f7107df17bfb7a7",
+      "slug": "epagri-ciram-tendencia-natal-temporais-20-22-24-25-dezembro-sc",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-sombrio-rua-coberta-papai-noel.webp",
+      "sha256": "b6e96bed6a625868fdace28443d6eb76293ca5571b52c7834f800cf0f332281d",
+      "dhash": "8b230e0ca6270777",
+      "slug": "natal-sombrio-rua-coberta-papai-noel-familias",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/capitao-sanhudo-comando-bombeiros-torres.webp",
+      "sha256": "a6e43a93454445675c56893fd45758b8adaefab0e6da43818d51c7cc5836ef78",
+      "dhash": "b3b9ba3bf3a7871e",
+      "slug": "capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/afogamento-piscina-imigrantes-criciuma.webp",
+      "sha256": "fab88ecc16fb12c4840d2af8ff45882cca95a763c03360c900cadadf0f9a5d6c",
+      "dhash": "0e8e1a6666ebb124",
+      "slug": "mulher-67-anos-afogamento-piscina-imigrantes-criciuma",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/acusado-atirar-arbitros-criciuma-juri-popular-v2.webp",
+      "sha256": "58e0d4d4258f9f8bb3fe05792966cdc97df1ef657971bfc3439d5ab64f834219",
+      "dhash": "3137717155555533",
+      "slug": "acusado-atirar-arbitros-criciuma-juri-popular",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/clima-fim-de-semana-sul-sc-sol-pancadas-vento-mar-agitado-v2.webp",
+      "sha256": "29c9c2f46c19a900c8aa5a18737be5e849cbfbd74a8d0f4f88f55b3729640d90",
+      "dhash": "090f0f0f2f033617",
+      "slug": "clima-fim-de-semana-sul-sc-sol-pancadas-vento-mar-agitado",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/escola-skrabski-criciuma-reforma-ampliacao-2-7-milhoes-v2.webp",
+      "sha256": "bd698daf0ea982675a940d275e8787e5252160b82360cbc3d2583d876ff5adde",
+      "dhash": "c9636329a76e0107",
+      "slug": "escola-skrabski-criciuma-reforma-ampliacao-2-7-milhoes",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-case-sucesso-seguranca-tecnologia-dgt-v2.webp",
+      "sha256": "347d41d392a9681f6eace2f64a389c023b7567fe4e39179815965063db4436ce",
+      "dhash": "070b051737139296",
+      "slug": "torres-case-sucesso-seguranca-tecnologia-dgt",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/samera-elias-gil-secretaria-interina-trabalho-torres-v2.webp",
+      "sha256": "6ea7d6773ed578f0acaf756f0a9e4e68a921ebae48850a26e82928c8ee73293c",
+      "dhash": "c0c0e84f0707a486",
+      "slug": "samera-elias-gil-secretaria-interina-trabalho-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/prova-vida-rpps-torres-prorrogada-15-dezembro-v2.webp",
+      "sha256": "9be96da02a1bf447245ef7141293bc5436cf6363174124d12110ef4f7aac4994",
+      "dhash": "192e2627774f0e3e",
+      "slug": "prova-vida-rpps-torres-prorrogada-15-dezembro",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/equipamentos-agricolas-113-municipios-sul-sc-sc-rural-v2.webp",
+      "sha256": "5ab532abbb755f3975de0be8d53f4e9a1e5747587cd16763efda62cb97802c19",
+      "dhash": "db333741411a9c85",
+      "slug": "equipamentos-agricolas-113-municipios-sul-sc-sc-rural",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/amesc-orcamento-2027-2-93-milhoes-rateio-municipios-v2.webp",
+      "sha256": "ebabddeb6adae2d369973bb4c7b2aa9ab3dcdafb802422c8ff8a891a352fa8e7",
+      "dhash": "262e202616929286",
+      "slug": "amesc-orcamento-2027-2-93-milhoes-rateio-municipios",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/operacao-verao-bombeiros-rs-18-dezembro-torres-v2.webp",
+      "sha256": "c9f02d69428c85811219335284356411e03381224990a42b284aff2a0924e4a8",
+      "dhash": "120c0c0c0c59dd37",
+      "slug": "operacao-verao-bombeiros-rs-18-dezembro-torres",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul-v2.webp",
+      "sha256": "2c3e3469a6fb54cbce21118df74fd7eb7bb41b2c70d0a502c20fa35970b3706f",
+      "dhash": "27072303130f0f07",
+      "slug": "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/alalunga-v-sobrevivente-hemodialise-uti-buscas-15-v2.webp",
+      "sha256": "26eb4ca368da4a6f4e95b6351e1866d72081f66965f9effc3d3410daf011729a",
+      "dhash": "efef6a67273c3de9",
+      "slug": "alalunga-v-sobrevivente-hemodialise-uti-buscas-15",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca-v2.webp",
+      "sha256": "3d3fd122041a49d0a8102b8a0adb3f9dba2bc425505fb286351f725ef5ddff1a",
+      "dhash": "03473f0b0b6b0b0b",
+      "slug": "defesa-civil-atencao-meteorologica-221-temporais-domingo-terca",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/alalunga-v-destrocos-avistados-buscas-15-sabado-v2.webp",
+      "sha256": "d9b1ffd0306f103b19a2bb55d95a773c20f05f596d56d2f57ec9607da6d90c72",
+      "dhash": "0f0d09134f0557a3",
+      "slug": "alalunga-v-destrocos-avistados-buscas-15-sabado",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-folha-salarial-1-8-milhao-2027-v2.webp",
+      "sha256": "e6f5db77c5dbb2e28ab1b48be56a18cff9b1bb674af83ed11131395108f926fb",
+      "dhash": "c653432307070306",
+      "slug": "criciuma-folha-salarial-1-8-milhao-2027",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos-v2.webp",
+      "sha256": "5c544f038f2bee44c37e3ea52369ec8fe905aea013bc975b8c1027855b4729d3",
+      "dhash": "87171f2f8da3234b",
+      "slug": "morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/unesc-volei-sesi-bauru-18h30-sabado-entrada-gratuita-v2.webp",
+      "sha256": "a2f1844bbfe417a9476b5e4f72d5cf7d6a6691a1510687fb1cb0388dce14a890",
+      "dhash": "4e1e1c3ba3c74707",
+      "slug": "unesc-volei-sesi-bauru-18h30-sabado-entrada-gratuita",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/proerd-forma-529-alunos-quatro-cidades-regiao-v2.webp",
+      "sha256": "32d9c44814e82f44beb84ad6329fa28465fdadaec898a9e93f2b25b2d1eef703",
+      "dhash": "18a127158859562e",
+      "slug": "proerd-forma-529-alunos-quatro-cidades-regiao",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/defesa-civil-temporais-isolados-domingo-13-sul-sc-v2.webp",
+      "sha256": "6b6d73f1610ded7c9769bf40467bb0c7a15ecf7612c5e36bf7f4704c0ceab704",
+      "dhash": "19d3ef7d1a1a1a1f",
+      "slug": "defesa-civil-temporais-isolados-domingo-13-sul-sc",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/policia-civil-roubos-residencias-criciuma-suspeito-preso-v2.webp",
+      "sha256": "4a84d6f1d9324796886d77ae2eaadda9797aeec5ec8e0ca92a21feb3273085b9",
+      "dhash": "e6c747495dd6e67e",
+      "slug": "policia-civil-roubos-residencias-criciuma-suspeito-preso",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/lei-sombrio-nomes-placas-inauguracao-obras-publicas-v2.webp",
+      "sha256": "f7ed3520a1d40d4a0fc32ee64b85c04a7e221092cd2331ed096b6ecee38645bb",
+      "dhash": "061a1b135bc34746",
+      "slug": "lei-sombrio-nomes-placas-inauguracao-obras-publicas",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/alalunga-v-sobreviventes-jangada-improvisada-buscas.webp",
+      "sha256": "449785989131330b05a1eec0cc8b154a93ac7c75fb232e963c5d6e4e450a8d6f",
+      "dhash": "83173f3d0f732306",
+      "slug": "alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15",
+      "origem": "propria",
+      "usado_em": "2026-12-14T03:12:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/golpe-voz-clonada-ia-policia-civil-ararangua.webp",
+      "sha256": "51de15bb8f9208cfcec67e0e2a8e759c5caee41cb2416dd0c5fe4e8f7ab829cf",
+      "dhash": "d3e1f1e4c6564955",
+      "slug": "policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial",
+      "origem": "propria",
+      "usado_em": "2026-12-14T03:12:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ima-pneus-inserviveis-amesc-ararangua-santa-rosa.webp",
+      "sha256": "8febb8fdfeb43fa9cba1c0a45282ef5fbffe1589a9be8c6f75d81f2ecf4138ea",
+      "dhash": "7ab49e98b8ff97b4",
+      "slug": "ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026",
+      "origem": "propria",
+      "usado_em": "2026-12-14T03:12:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-dunas-encantadas-gaivota.webp",
+      "sha256": "ddb3e5d0275213babae45c0f460af4142fa6deb6858b01e8561c5a7c12dc5366",
+      "dhash": "1d1d0f1d092fe526",
+      "slug": "natal-dunas-encantadas-balneario-gaivota-papai-noel",
+      "origem": "propria",
+      "usado_em": "2026-12-14T03:12:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/unesc-acao-comavh-parque-prefeitura-criciuma-sabado-v2.webp",
+      "sha256": "b466933f12218c842ec6ff48ede80372a604217fd07b7e32492724824197e0fd",
+      "dhash": "0f2727012fafa907",
+      "slug": "unesc-acao-comavh-parque-prefeitura-criciuma-sabado",
+      "origem": "propria",
+      "usado_em": "2026-12-14T03:12:29"
+    }
+  ]
+}
