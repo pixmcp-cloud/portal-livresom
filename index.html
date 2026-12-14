@@ -136,6 +136,21 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
 }
 #inicio .news-card .home-summary{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 </style>
+<style>/* Grade única alinhada PC/tablet/mobile (ordem Maikon 14/12/2026 19:52): menu, busca, controles, banner, cards e sidebar na mesma largura/margens */
+@media(min-width:1025px){
+#inicio .pl-filters-compact,#inicio .pl-compact-controls,#inicio .layout{max-width:1240px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+#inicio .pl-filters-compact{padding:12px 20px 6px}
+#inicio .pl-compact-controls{padding:6px 20px 10px}
+#inicio .pl-compact-controls>.pl-ed-navigation{grid-template-columns:180px 180px 44px minmax(0,1fr)}
+#inicio .pl-web-radio.pl-radio-banner{width:calc(100% - 40px);max-width:1200px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+#inicio .layout{padding:16px 20px 36px}
+#inicio .pl-filters-compact select,#inicio .pl-filters-compact input,#inicio .pl-filters-compact button{min-height:48px;box-sizing:border-box}
+}
+@media(min-width:769px) and (max-width:1024px){
+#inicio .pl-filters-compact,#inicio .pl-compact-controls,#inicio .layout{max-width:1024px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+#inicio .pl-web-radio.pl-radio-banner{width:calc(100% - 32px);max-width:992px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+}
+</style>
 </head>
 <body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
