@@ -3,6 +3,21 @@
   "items": [
     {
       "platform": "youtube",
+      "id": "AJWm-znffI8",
+      "title": "TudohPod - Nova Temporada - EP 25",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-14T22:17:49+00:00",
+      "url": "https://www.youtube.com/watch?v=AJWm-znffI8",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "available": true
+    },
+    {
+      "platform": "youtube",
       "id": "A2j1pZ9zX5s",
       "title": "Sessão Ordinária 14/12/2026",
       "source": "Câmara Municipal de Sombrio / SC",
@@ -301,7 +316,7 @@
       "available": true
     }
   ],
-  "checked_at": "2026-12-14T22:05:49.520422+00:00",
+  "checked_at": "2026-12-14T22:41:15.715635+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -309,5 +324,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 1
 }
