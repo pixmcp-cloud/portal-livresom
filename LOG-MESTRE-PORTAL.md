@@ -1882,3 +1882,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Removida a pílula grande azul/dourada abaixo do menu da home; home volta ao visual anterior, sem botão chamativo.
 - Acesso agora é ícone "Brasil e Mundo" dentro da grade do menu Mais (após TV AMESC, junto de Polícia/Escolas/AMESC/Cidades/Horóscopo/Vídeos), hexágono em linha no padrão dos demais ícones, clicável para /brasil-e-mundo.html — vale para home e páginas internas (portal-nav.js com 12 itens).
 - Área, capa oficial, voz exclusiva e isolamento do feed regional intactos. Regra registrada em BRASIL-E-MUNDO.md. Validações e verificação ao vivo na entrada seguinte.
+
+- 14/12/2026 19:01:15 BRT — TV AMESC automático: 6 novos vídeos; 21 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.

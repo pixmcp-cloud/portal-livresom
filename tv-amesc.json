@@ -3,6 +3,96 @@
   "items": [
     {
       "platform": "youtube",
+      "id": "A2j1pZ9zX5s",
+      "title": "Sessão Ordinária 14/12/2026",
+      "source": "Câmara Municipal de Sombrio / SC",
+      "city": "Sombrio",
+      "published": "2026-12-14T21:53:14+00:00",
+      "url": "https://www.youtube.com/watch?v=A2j1pZ9zX5s",
+      "origin": "official-feed",
+      "source_type": "institutional",
+      "embed": true,
+      "source_evidence": "https://www.youtube.com/channel/UCpnE8J84-4_uw-2MnhG4B4Q",
+      "channel_id": "UCpnE8J84-4_uw-2MnhG4B4Q",
+      "available": true
+    },
+    {
+      "platform": "youtube",
+      "id": "6k-kFOqC3vQ",
+      "title": "Sessão Extrardinária 14/12/2026",
+      "source": "Câmara Municipal de Sombrio / SC",
+      "city": "Sombrio",
+      "published": "2026-12-14T20:48:51+00:00",
+      "url": "https://www.youtube.com/watch?v=6k-kFOqC3vQ",
+      "origin": "official-feed",
+      "source_type": "institutional",
+      "embed": true,
+      "source_evidence": "https://www.youtube.com/channel/UCpnE8J84-4_uw-2MnhG4B4Q",
+      "channel_id": "UCpnE8J84-4_uw-2MnhG4B4Q",
+      "available": true
+    },
+    {
+      "platform": "youtube",
+      "id": "wpzpLzzySfo",
+      "title": "Sessão Extrardinária 14/12/2026",
+      "source": "Câmara Municipal de Sombrio / SC",
+      "city": "Sombrio",
+      "published": "2026-12-14T20:48:42+00:00",
+      "url": "https://www.youtube.com/watch?v=wpzpLzzySfo",
+      "origin": "official-feed",
+      "source_type": "institutional",
+      "embed": true,
+      "source_evidence": "https://www.youtube.com/channel/UCpnE8J84-4_uw-2MnhG4B4Q",
+      "channel_id": "UCpnE8J84-4_uw-2MnhG4B4Q",
+      "available": true
+    },
+    {
+      "platform": "youtube",
+      "id": "Uz0YvY-DqQI",
+      "title": "TudohPod - Nova Temporada - EP 25",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-14T20:18:33+00:00",
+      "url": "https://www.youtube.com/watch?v=Uz0YvY-DqQI",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "available": true
+    },
+    {
+      "platform": "youtube",
+      "id": "k9NuRgjwBQ4",
+      "title": "Post Tv Esportes | Apresentação de Joel Elias Júnior - EP 14",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-14T19:04:40+00:00",
+      "url": "https://www.youtube.com/watch?v=k9NuRgjwBQ4",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "available": true
+    },
+    {
+      "platform": "youtube",
+      "id": "N8_dG3wqtI8",
+      "title": "Post Notícias | DIA 14 DE DEZEMBRO DE 2026",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-14T12:32:45+00:00",
+      "url": "https://www.youtube.com/watch?v=N8_dG3wqtI8",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "available": true
+    },
+    {
+      "platform": "youtube",
       "id": "lqGziwrpdOY",
       "title": "Post Notícias | DIA 11 DE DEZEMBRO DE 2026",
       "source": "POST TV",
@@ -211,7 +301,7 @@
       "available": true
     }
   ],
-  "checked_at": "2026-12-14T09:06:42.586553+00:00",
+  "checked_at": "2026-12-14T22:01:15.144786+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -219,5 +309,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 6
 }
