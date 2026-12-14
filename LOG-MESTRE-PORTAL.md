@@ -1698,3 +1698,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - RSS regenerado (tools/gerar-feed.py --limite 50), sitemaps regenerados, home-audio.json atualizado, tools/portal_identity.py --check PASS (263 páginas), tools/editorial_municipal.py PASS (derivados sitemap.xml, cidades/sombrio.html), tools/verify_portal.py PASS (230 registros, 232 páginas). Auditoria pós-edição: últimas 20 Sombrio+Gaivota 45% / Criciúma 0% / demais 55%.
 - Instagram: story das 09h segue em fila do limite diário (429); nesta edição, tentar primeiro a fila pronta sem regerar; se barrar de novo, matérias das 10h entram na fila sem gerar carrossel novo. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h). Resultado em instagram/rotina-log.md.
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
+
+- 14/12/2026 10:03:29 BRT — TV AMESC automático: 1 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.

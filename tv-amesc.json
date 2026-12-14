@@ -3,6 +3,21 @@
   "items": [
     {
       "platform": "youtube",
+      "id": "N8_dG3wqtI8",
+      "title": "Post Notícias | DIA 14 DE DEZEMBRO DE 2026",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-14T12:32:45+00:00",
+      "url": "https://www.youtube.com/watch?v=N8_dG3wqtI8",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "available": true
+    },
+    {
+      "platform": "youtube",
       "id": "lqGziwrpdOY",
       "title": "Post Notícias | DIA 11 DE DEZEMBRO DE 2026",
       "source": "POST TV",
@@ -211,7 +226,7 @@
       "available": true
     }
   ],
-  "checked_at": "2026-12-14T12:10:21.906015+00:00",
+  "checked_at": "2026-12-14T13:03:29.137308+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -219,5 +234,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 1
 }
