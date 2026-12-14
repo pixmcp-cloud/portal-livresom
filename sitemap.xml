@@ -91,6 +91,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-14.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/contador-balneario-gaivota-premio-destaques-contabilidade-crcsc-2026.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>

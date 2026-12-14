@@ -5,13 +5,37 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:59:20 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 06:04:16 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: segunda de temporais, prêmio para contador da Gaivota e buscas no mar — segunda-feira, 14/12</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-14.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-14.html</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Alertas do INMET vigentes, BR-101 sem interdição nova no trecho sul, agenda do dia e as manchetes da madrugada, com fontes. Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta segunda-feira, 14 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota. TEMPO: a segunda-feira começa sob alerta de tempestade no Sul catarinense. O INMET mantém aviso laranja, de perigo, válido até o meio-dia de hoje, com previsão de chuva de 30 a 60 milímetros por hora ou de 50 a 100 milímetros no dia, ventos de 60 a 100 quilômetros por hora e queda de granizo; e aviso amarelo, de perigo potencial, até as 23h59 de hoje para todo o estado, com chuva de 20 a 30 milímetros por hora ou até 50 milímetros no dia e ventos de 40 a 60 quilômetros por hora. No monitoramento das 23h25 de domingo, a meteorologista Francine Sacco, da Defesa Civil de Santa Catarina, informou que a frente fria esperada para o fim da madrugada e a manhã de hoje está um pouco adiantada e já deve influenciar o tempo na divisa entre o Rio Grande do Sul e Santa Catarina, com temporais, chuva intensa, muitos raios e rajadas fortes de vento. Para Sombrio, a previsão desta segunda indica mínima de 22 graus, máxima de 28 graus e trovoadas ao longo do dia. Para terça-feira (15), o INMET já mantém novo aviso amarelo de tempestade, das 0h01 às 23h59, incluindo Sombrio e Balneário Gaivota — os detalhes estão na matéria do Portal sobre o alerta de terça.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-14.webp" length="39810" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-14.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>INMET mantém aviso amarelo de tempestade para terça-feira (15) em Sombrio, Balneário Gaivota e toda Santa Catarina</title>
+<link>https://portal.livresom.com/noticias/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota.html</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Clima</category>
+<category>Sombrio</category>
+<description>Aviso de perigo potencial vale das 0h01 às 23h59 de terça, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e granizo. ⏳ Validade deste alerta: terça-feira, 15/12/2026, das 0h01 às 23h59 (INMET). Depois disso, considere encerrado e confira a atualização mais recente. O Instituto Nacional de Meteorologia (INMET) mantém aviso amarelo de tempestade, o grau de perigo potencial, para esta terça-feira (15) em Sombrio, Balneário Gaivota, todos os demais municípios da área de cobertura do Portal LivreSom e os 295 municípios de Santa Catarina. O aviso, publicado na noite de sábado (12) e conferido nesta segunda-feira (14), vale das 0h01 às 23h59 de terça e cobre 2.204 municípios de dez estados.</description>
+<enclosure url="https://portal.livresom.com/images/inmet-amarelo-terca-15-dezembro-sombrio-gaivota.webp" length="107410" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/inmet-amarelo-terca-15-dezembro-sombrio-gaivota.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Contador morador de Balneário Gaivota recebe nesta segunda o Prêmio Destaques da Contabilidade 2026 do CRCSC</title>
 <link>https://portal.livresom.com/noticias/contador-balneario-gaivota-premio-destaques-contabilidade-crcsc-2026.html</link>
@@ -587,30 +611,6 @@
 <description>Chamada Pública nº 005/2026, publicada em 11 de dezembro, é voltada a agricultores familiares e suas organizações, pelo PNAE. A Prefeitura de Sombrio publicou, em 11 de dezembro, no Diário Oficial dos Municípios, a Chamada Pública nº 005/2026 (Processo Licitatório nº 131/2026) para a compra de alimentos da agricultura familiar destinados à merenda escolar da rede municipal.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-chamada-publica-agricultura-familiar-merenda-escolar-v2.webp" length="118072" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-chamada-publica-agricultura-familiar-merenda-escolar-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Prefeitura de Sombrio abre créditos suplementares de R$ 1,711 milhão e de R$ 125 mil para a Saúde</title>
-<link>https://portal.livresom.com/noticias/sombrio-creditos-suplementares-1-711-milhao-saude-125-mil.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-creditos-suplementares-1-711-milhao-saude-125-mil.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Política</category>
-<category>Sombrio</category>
-<description>Decretos nº 144 e nº 145, de 10 de dezembro, foram publicados no Diário Oficial dos Municípios no dia 11. A Prefeitura de Sombrio abriu dois créditos suplementares no orçamento vigente: um de R$ 1.711.000,00 e outro de R$ 125.000,00, este último para o Fundo Municipal de Saúde. Os atos são os Decretos nº 144 e nº 145, de 10 de dezembro de 2026, publicados no Diário Oficial dos Municípios na manhã de 11 de dezembro.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-creditos-suplementares-1-711-milhao-saude-125-mil-v2.webp" length="119894" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-creditos-suplementares-1-711-milhao-saude-125-mil-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Lei de Sombrio obriga nomes do Executivo e do Legislativo nas placas de inauguração de obras públicas</title>
-<link>https://portal.livresom.com/noticias/lei-sombrio-nomes-placas-inauguracao-obras-publicas.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/lei-sombrio-nomes-placas-inauguracao-obras-publicas.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Política</category>
-<category>Sombrio</category>
-<description>Lei nº 2.828, de 13 de outubro, foi publicada no Diário Oficial dos Municípios em 26 de novembro e veda nome de agentes não eletivos. Sombrio tem uma lei que obriga a inserção dos nomes dos membros do Poder Executivo e do Poder Legislativo nas placas de inauguração de obras públicas do município. É a Lei nº 2.828, de 13 de outubro de 2026, publicada no Diário Oficial dos Municípios em 26 de novembro.</description>
-<enclosure url="https://portal.livresom.com/images/lei-sombrio-nomes-placas-inauguracao-obras-publicas-v2.webp" length="58614" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/lei-sombrio-nomes-placas-inauguracao-obras-publicas-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
