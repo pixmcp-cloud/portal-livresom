@@ -101,6 +101,33 @@ function plLetreiroData(){
  track.append(clone);box.classList.add('pl-marquee');
 }
 addEventListener('resize',plLetreiroData);
+// Temperatura atual ao lado do AMESC (ordem Maikon 14/12/2026 20:25):
+// "🌡 XX°C · AMESC · dia da semana, data · data comemorativa". Fonte MET Norway
+// via /tempo-api.php (Sombrio, cache do servidor); valor da hora corrente,
+// cache local de 1h, atualização a cada virada de hora. Se a fonte falhar,
+// omite — nunca inventar temperatura.
+function plTemperaturaAtual(cb){
+ const H=3600000,hora=Math.floor(Date.now()/H);
+ try{const c=JSON.parse(localStorage.getItem('pl-temp-sombrio')||'null');if(c&&c.h===hora&&Number.isFinite(c.v)){cb(c.v);return}}catch(e){}
+ fetch('/tempo-api.php?city=sombrio',{signal:AbortSignal.timeout?AbortSignal.timeout(12000):undefined}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
+  const ts=data&&data.properties&&data.properties.timeseries;if(!Array.isArray(ts))throw 0;
+  const agora=Date.now();let melhor=null;
+  for(const row of ts){const t=Date.parse(row.time),v=row.data&&row.data.instant&&row.data.instant.details&&row.data.instant.details.air_temperature;
+   if(Number.isFinite(t)&&Number.isFinite(v)&&t<=agora+30*60000&&(!melhor||t>melhor.t))melhor={t,v};}
+  if(!melhor||agora-melhor.t>3*H)throw 0;
+  const v=Math.round(melhor.v);
+  try{localStorage.setItem('pl-temp-sombrio',JSON.stringify({h:hora,v}))}catch(e){}
+  cb(v);
+ }).catch(()=>{});
+}
+function plTemperaturaHora(cb){plTemperaturaAtual(cb);let ultima=Math.floor(Date.now()/3600000);setInterval(()=>{const h=Math.floor(Date.now()/3600000);if(h!==ultima){ultima=h;plTemperaturaAtual(cb)}},60000);}
+
+// Temperatura no INÍCIO da linha, antes do AMESC (decisão final Maikon 14/12/2026 20:26).
+(function(){const track=document.querySelector('#inicio .masthead-date .pl-date-track');if(!track)return;
+let el=track.querySelector('.pl-temp');
+plTemperaturaHora(v=>{if(!el){el=document.createElement('span');el.className='pl-temp';el.style.whiteSpace='nowrap';track.insertBefore(el,track.firstChild)}
+ el.textContent='🌡 '+v+'°C · ';el.title='Temperatura atual em Sombrio (MET Norway)';plLetreiroData();});})();
+
 function render(){const dateEl=$('data-hoje');if(dateEl){dateEl.textContent=plLinhaData(+day.slice(0,4),+day.slice(5,7),+day.slice(8,10)).replace('AMESC · ','');dateEl.title=label(day);}$('ed-date').textContent=(day===current?'Hoje · ':'Arquivo · ')+label(day);$('ed-picker').max=current;$('ed-picker').value=day;$('ed-next').disabled=day>=current;$('ed-today').disabled=day===current;
 syncLed();if(!loaded)return;const main=[...document.querySelectorAll('.headline,#news-grid .news-card,#escolas .news-card')];for(const el of main)hide(el,!matches(bySlug.get(slug(el)),el));if(schools)hide(schools,!schools.querySelector('.news-card:not(.hidden)'));if(latest){for(const item of latest.querySelectorAll('.latest-list li'))hide(item,!matches(bySlug.get(slug(item)),item));hide(latest,!latest.querySelector('.latest-list li:not(.hidden)'))}
 decorate(main);const count=records.filter(r=>matches(r,main.find(el=>slug(el)===r.slug)));window.PortalHomeAudio?.setSelection?.([day,cat,city].join('|'),count.map(r=>r.slug));window.PortalHomeAudio?.reconcile();const stamp=$('pl-last-update');if(stamp){const latestHour=records.filter(r=>r.data===day&&typeof r.hora==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(r.hora)).map(r=>r.hora).sort().pop();stamp.textContent=latestHour?'atualizado às '+latestHour:''}$('ed-count').textContent=count.length?count.length+' notícias nesta edição.':'Nenhuma notícia nesta edição com os filtros selecionados. Veja o dia anterior ou altere a data.';if(latest){const t=latest.querySelector('.section-title span');if(t)t.textContent=day===current?'Últimas notícias':'Notícias do arquivo'}if(note){note.textContent=(cat==='politica'?'POLÍTICA · Santa Catarina, Governo Federal e decisões relevantes para a região. ':'')+(count.length?'':'Nenhuma notícia para esta seleção.');note.hidden=!note.textContent.trim()}
