@@ -87,7 +87,7 @@ Pt-BR, dicção clara, entonação jornalística, ritmo natural, pronúncia corr
 municípios, pausas adequadas, volume uniforme, naturalidade emocional proporcional ao
 assunto. Sem voz excessivamente dramática, artificial ou acelerada. Narração fiel ao texto
 final. Sem fatos inexistentes e sem música de fundo que prejudique a compreensão.
-**Fechamento padrão: "Narração: repórter do Portal LivreSom." Nunca mencionar IA na narração (ordem do Maikon 13/12/2026 11:22). Sino cristalino 3s + locução imediata, sem silêncio (ordem Maikon 14/12/2026 20:14; antes 2s de silêncio) + narração em 1.15x, via `~/workspace/scripts/prefixar-sinal-portal.py`.**
+**Fechamento padrão: "Narração: repórter do Portal LivreSom." Nunca mencionar IA na narração (ordem do Maikon 13/12/2026 11:22). Sino cristalino 3s + locução imediata, sem silêncio (ordem Maikon 14/12/2026 20:14; antes 2s de silêncio) + narração em 1.15x, via `~/workspace/scripts/prefixar-sinal-portal.py`. Fechamento do horóscopo: "Narração: taróloga do Portal LivreSom." (ordem Maikon 14/12/2026 20:36-20:39; matérias seguem "repórter"). Todo signo traz trabalho, amor, sorte, cor do dia, número da sorte e bicho do dia no texto e no áudio; fonte João Bidu + complemento consistente por data+signo (scripts/buscar-horoscopo.py).**
 
 ## 10. Integração técnica dos MP3
 
