@@ -1,0 +1,16 @@
+name: Identidade pública - proteção editorial
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/portal_identity.py --check
+      - run: python3 tools/test_portal_identity.py

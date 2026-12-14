@@ -562,7 +562,9 @@ def render_artigo(a, artigos):
             "o.observe(document.body,{childList:true,subtree:true});"
             "setTimeout(function(){o.disconnect();},10000);}})();</script>\n"
             "</body>", 1)
-    return tpl
+    # Contrato compartilhado: nenhuma matéria nova sai sem tema/menu oficiais.
+    from tools.portal_identity import ensure_identity
+    return ensure_identity(tpl)
 
 
 # ------------------------------------------------------------ sitemaps / app.js

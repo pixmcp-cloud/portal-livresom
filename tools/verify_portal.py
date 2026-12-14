@@ -79,6 +79,12 @@ def check():
    expect(validate_audio(p,h),'Invalid editorial audio '+p.name)
   if p.name=='salvetti-gaivota.html':
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))
+ try:
+  from portal_identity import audit
+  _, identity_errors=audit(ROOT)
+  errors.extend(identity_errors)
+ except Exception as exc:
+  errors.append('Public identity gate: '+str(exc))
  if not errors:
   try:
    from editorial_municipal import check_municipal
