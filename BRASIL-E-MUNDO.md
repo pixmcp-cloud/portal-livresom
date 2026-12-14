@@ -23,15 +23,21 @@ Não entra: fofoca, crime comum de outra cidade, política miúda,
 polêmica de rede social, notícia regional (essa é do feed AMESC).
 
 ## Ritmo e isolamento
-- Entra quando o fato merece; sem obrigação de hora em hora.
-  Dia sem fato ultra relevante = área quieta.
+- **7 matérias por hora** (ordem do Maikon, 14/12/2026 18:33):
+  rodada horária com as 7 mais importantes do Brasil e do mundo,
+  mistura Brasil + Mundo + Economia, mantida a curadoria dura acima.
+  Mesmo fato já publicado = atualizar a matéria original com bloco
+  datado e completar as 7 com fatos novos; nunca inventar para
+  bater a meta — se não houver 7 fatos novos verificados, publicar
+  os que houver e registrar no Log Mestre.
 - **Nunca** entra no feed/home da AMESC, no `noticias.json`,
   no RSS regional (`feed.xml`), no carrossel/Reel de resumo regional
   nem na meta editorial 50/10/40.
 - Divulgação própria (Instagram/Facebook/canal) só quando for realmente grande.
 - Cada matéria: página própria, capa inédita foto-real/foto-realista
   (nunca desenho), áudio no padrão do Portal (sino 3s + 2s + 1,15x,
-  voz da categoria, fechamento "Narração: repórter do Portal LivreSom."),
+  voz exclusiva da sessão — ver abaixo —, fechamento
+  "Narração: repórter do Portal LivreSom."),
   fonte creditada com link, assinatura "Por Maikon Cristian — Portal LivreSom",
   linguagem jornalística humana, fato confirmado em fonte confiável
   (2 fontes ou fonte oficial/grande veículo; número só se confirmado).
@@ -46,3 +52,13 @@ full-bleed de `/brasil-e-mundo.html` e OG image da área, em
 `/capa-brasil-e-mundo-20261214.webp`; o hexágono em `/icone-brasil-e-mundo-20261214.webp` é o ícone do botão na home.
 Não trocar, recortar nem substituir sem ordem expressa dele.
 Ao regenerar a página da área, manter capa, abas e OG image.
+
+## Voz exclusiva da sessão (ordem do Maikon, 14/12/2026 18:45)
+Voz oficial e EXCLUSIVA do Brasil e Mundo: **Astonished Cello**
+(`avocado_v2:vd2_suave_cello`), masculina muito grave e suave,
+amostra 20 das 20 amostras estilo telejornal que o Maikon ouviu
+("use a 20"). Toda matéria da sessão é narrada só com ela, no
+padrão sino 3s + 2s de silêncio + 1,15x + fechamento
+"Narração: repórter do Portal LivreSom.". Nunca usar esta voz fora
+da sessão (feed regional segue com as vozes-âncora por categoria)
+nem outra voz dentro da sessão, sem ordem expressa dele.
