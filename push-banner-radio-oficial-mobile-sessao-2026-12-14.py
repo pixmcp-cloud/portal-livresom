@@ -13,8 +13,8 @@ def call(method,path,payload=None):
     add_surrogate_to_request(req,"custom.github",allowed_hosts=["api.github.com"])
     with urllib.request.build_opener().open(req,timeout=120) as r: return read_json_response(r)
 head=call("GET","/git/ref/heads/main")["object"]["sha"]; print("main atual:",head[:12])
-# trava: arquivos editados precisam partir da main conhecida (9cef233374b3) ou ja conter nosso conteudo
-if not head.startswith("9cef233374b3"):
+# trava: arquivos editados precisam partir da main conhecida (56efc16d9c56) ou ja conter nosso conteudo
+if not head.startswith("56efc16d9c56"):
     for rel in ['index.html','brasil-e-mundo.html','LOG-MESTRE-PORTAL.md']:
         remote=call(f"/contents/{rel}?ref=main")["sha"]; data=(BASE/rel).read_bytes()
         local=hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
