@@ -1876,3 +1876,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ## 2026-12-14 18:52 (Brasília) — Voz Brasil e Mundo: publicação e verificação ao vivo (Muse)
 - Publicação via GitHub Git API (sem force push, commit 9fdc652f9828): 3 MP3s -v2 na voz exclusiva, 3 páginas, brasil-mundo.json, BRASIL-E-MUNDO.md, Log Mestre e script.
 - Verificação ao vivo após propagação do deploy: 3 páginas apontando para os áudios -v2; 3 MP3s HTTP 200 com tamanhos e SHA-256 iguais aos locais (840.429, 780.909 e 754.989 bytes); brasil-mundo.json ao vivo com os 3 áudios -v2; noticias.json ao vivo 246 registros, Alpha fixada em 1º, zero vazamento Brasil/Mundo. Validações pré-publicação: portal_identity --check PASS (283 páginas), editorial_municipal PASS (246 registros). IndexNow: ping das 3 matérias + área aceito.
+
+## 2026-12-14 18:56 (Brasília) — Brasil e Mundo: acesso vira ícone dentro do Mais (correção do Maikon)
+- Maikon apontou no celular que o botão BRASIL E MUNDO só aparecia ao abrir o "Mais" e corrigiu a interpretação: NÃO é para ficar sempre visível na home. A ideia original é área especial secreta, disponível nos ícones do site.
+- Removida a pílula grande azul/dourada abaixo do menu da home; home volta ao visual anterior, sem botão chamativo.
+- Acesso agora é ícone "Brasil e Mundo" dentro da grade do menu Mais (após TV AMESC, junto de Polícia/Escolas/AMESC/Cidades/Horóscopo/Vídeos), hexágono em linha no padrão dos demais ícones, clicável para /brasil-e-mundo.html — vale para home e páginas internas (portal-nav.js com 12 itens).
+- Área, capa oficial, voz exclusiva e isolamento do feed regional intactos. Regra registrada em BRASIL-E-MUNDO.md. Validações e verificação ao vivo na entrada seguinte.

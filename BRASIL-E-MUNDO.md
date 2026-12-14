@@ -6,8 +6,11 @@ Criada por ordem do Maikon em 14/12/2026, com prévia visual aprovada por ele
 ## O que é
 Área especial do Portal LivreSom para notícias do Brasil e do mundo
 **ultra importantes e muito relevantes**, fora do feed principal da AMESC.
-Acesso pelo botão/ícone 🌎 **BRASIL E MUNDO** no topo da home,
-levando para `/brasil-e-mundo.html`. Matérias em `/brasil-e-mundo/<slug>.html`,
+Acesso discreto, como área especial secreta (correção do Maikon,
+14/12/2026 18:54): ícone **Brasil e Mundo** dentro da grade do
+menu "Mais" (junto de Polícia, Escolas, AMESC, Cidades, Horóscopo,
+Vídeos e TV AMESC), no padrão visual dos demais ícones, levando
+para `/brasil-e-mundo.html`. Sem botão/pílula chamativa na home. Matérias em `/brasil-e-mundo/<slug>.html`,
 dados próprios em `brasil-mundo.json` (separado do `noticias.json`).
 
 ## Critério de entrada (curadoria dura)
@@ -49,7 +52,7 @@ A arte premium enviada pelo Maikon (hexágono com mapa do Brasil,
 "PORTAL LIVRESOM / BRASIL E MUNDO / BY: MAIKON CRISTIAN /
 NOTÍCIAS • INFORMAÇÃO") é a capa oficial da sessão: cabeçalho
 full-bleed de `/brasil-e-mundo.html` e OG image da área, em
-`/capa-brasil-e-mundo-20261214.webp`; o hexágono em `/icone-brasil-e-mundo-20261214.webp` é o ícone do botão na home.
+`/capa-brasil-e-mundo-20261214.webp`; o hexágono em `/icone-brasil-e-mundo-20261214.webp` é a referência do ícone da sessão.
 Não trocar, recortar nem substituir sem ordem expressa dele.
 Ao regenerar a página da área, manter capa, abas e OG image.
 
