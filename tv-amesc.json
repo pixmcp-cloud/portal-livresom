@@ -3,6 +3,21 @@
   "items": [
     {
       "platform": "youtube",
+      "id": "k9NuRgjwBQ4",
+      "title": "Post Tv Esportes | Apresentação de Joel Elias Júnior - EP 14",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-14T19:04:40+00:00",
+      "url": "https://www.youtube.com/watch?v=k9NuRgjwBQ4",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "available": true
+    },
+    {
+      "platform": "youtube",
       "id": "A2j1pZ9zX5s",
       "title": "Sessão Ordinária 14/12/2026",
       "source": "Câmara Municipal de Sombrio / SC",
@@ -241,7 +256,7 @@
       "available": true
     }
   ],
-  "checked_at": "2026-12-14T19:10:56.736606+00:00",
+  "checked_at": "2026-12-14T20:07:21.156379+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -249,5 +264,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 1
 }
