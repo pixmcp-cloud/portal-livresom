@@ -1818,3 +1818,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Áudios sino 3s + silêncio 2s + 1,15x, voz Stalwart Gong, fechamento "Narração: repórter do Portal LivreSom.": Ermo 93,91s, Torres 86,47s. RSS regenerado (tools/gerar-feed.py --limite 50, primeira entrada = Ermo), sitemaps regenerados, home-audio.json atualizado, tools/portal_identity.py --check PASS (277 páginas), tools/editorial_municipal.py PASS (derivados sitemap.xml, cidades/ermo, cidades/torres) e tools/verify_portal.py PASS (244 registros, 246 páginas). Auditoria pós-edição: capas repetidas 0, Ermo 1.
 - Instagram: limite diário (429) vigente desde as 15h, carrossel 20261214-1803 em fila pronta e story do alerta laranja em fila; matérias das 18h entram na fila sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
+
+- 14/12/2026 18:04:19 BRT — TV AMESC automático: 3 novos vídeos; 21 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
