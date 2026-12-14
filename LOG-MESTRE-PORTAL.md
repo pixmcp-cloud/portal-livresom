@@ -1779,6 +1779,6 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: limite diário (429) vigente, carrossel 20261214-1803 em fila pronta; matérias das 16h entram na fila sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
-- 14/12/2026 16:09:54 BRT — TV AMESC automático: 0 novos vídeos; 17 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
-
-- 14/12/2026 16:10:56 BRT — TV AMESC automático: 0 novos vídeos; 17 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 16:00 (Brasília) — Edição das 16h: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub (Contents API, sem force push): imagens e MP3s primeiro, depois páginas, home-audio.json, feed.xml, sitemaps, cidades/ararangua, gaivota e torres, instagram/rotina-log.md, publicar-16h-2026-12-14.py, Log Mestre e noticias.json (commit final 0d8091739b7c). Verificação ao vivo após propagação do deploy (404 transitório nas primeiras tentativas): as 3 páginas novas abrem com manchete, selo 14/12/2026 hr16:00, capa carregando ("Imagem ilustrativa") e fonte com link; feed.xml regenerado localmente com primeira entrada = matéria das 16h (Gaivota) e enviado no mesmo lote, antes das páginas já conferidas ao vivo — a cópia servida ao crawler na conferência ainda era a anterior (15h), cache de leitura. IndexNow das 16h: ping das 4 URLs (3 novas + atualização do tempo) aceito (HTTP 200).
+- Instagram: limite diário (429) vigente; matérias das 16h em fila pronta atrás do carrossel 20261214-1803, sem gerar novo. Sem Reel nesta rotina.
