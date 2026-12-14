@@ -37,3 +37,12 @@ polêmica de rede social, notícia regional (essa é do feed AMESC).
   (2 fontes ou fonte oficial/grande veículo; número só se confirmado).
 - Atualizar `brasil-mundo.json`, a página da área e o sitemap a cada entrada;
   registrar no Log Mestre; validações de identidade antes de publicar.
+
+## Capa oficial da sessão (ordem do Maikon, 14/12/2026 18:36)
+A arte premium enviada pelo Maikon (hexágono com mapa do Brasil,
+"PORTAL LIVRESOM / BRASIL E MUNDO / BY: MAIKON CRISTIAN /
+NOTÍCIAS • INFORMAÇÃO") é a capa oficial da sessão: cabeçalho
+full-bleed de `/brasil-e-mundo.html` e OG image da área, em
+`/capa-brasil-e-mundo-20261214.webp`; o hexágono em `/icone-brasil-e-mundo-20261214.webp` é o ícone do botão na home.
+Não trocar, recortar nem substituir sem ordem expressa dele.
+Ao regenerar a página da área, manter capa, abas e OG image.
