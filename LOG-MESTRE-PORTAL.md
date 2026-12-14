@@ -1960,3 +1960,15 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 ## 2026-12-14 19:53 (Brasília) — Banner Web Rádio refeito em alta qualidade (correção do Maikon)
 - Maikon: "a qualidade desse banner pra pc da web radio tá péssima" — causa: arte antiga de 400×85px esticada para 1200px no PC. Arte nova premium gerada em 3024×720 (microfone, WEB RÁDIO LIVRESOM, faixa Em Breve, fones, círculo de play, Som Maior 100,7 FM — textos conferidos visualmente), publicada em 3 tamanhos otimizados WebP (2400×571/106KB, 1200×286/44KB, 800×190/26KB) com srcset PC/tablet/mobile e nome novo (cache). Botão play da rádio reposicionado sobre o círculo da arte, funcionando; selos HTML antigos (Em Breve/status) ocultos porque já estão na arte. Auditoria PC/tablet/mobile: proporção 2400/571 preservada, grade única alinhada mantida.
+
+## 2026-12-14 19:57 (Brasília) — Banner Web Rádio: arte oficial do Maikon instalada (ordem do Maikon)
+- Maikon enviou a arte oficial do banner Web Rádio (premium, microfone, WEB RÁDIO LIVRESOM, faixa Em Breve, círculo RÁDIO 100.7 FM SOM MAIOR com play, fone) e ela substitui a arte refeita das 19:53. REGRA: esta é a arte oficial do banner Web Rádio — não trocar sem ordem expressa dele.
+- Publicada em alta qualidade via srcset WebP com nome novo (cache): banner-web-radio-oficial-maikon-20261214.webp (1752×544, 151.838 bytes), -1200 (1200×373, 84.704) e -800 (800×248, 46.496); proporção 1752/544 preservada, sem borrão nem corte, alinhado à grade única da home.
+- Botão play da rádio transparente e clicável sobre o círculo da arte (centro 82,5% × 47%, 74% da altura), foco visível, estado tocando/carregando com selo de pausa sobre o círculo; selos HTML antigos ocultos porque já estão na arte.
+- Sincronização prévia: index.html e Log Mestre locais idênticos à main (9cef233374b3) antes da edição; sem force push; identidade, menu, temas, Alpha fixada e publicidade intactos.
+- Auditoria visual com screenshots locais (banner-radio-oficial-20261214/): home em 1920/1366/834/390 — banner inteiro, nítido, alinhado à busca/controles/cards, sem overflow nem sobreposição. Validações e verificação ao vivo na entrada seguinte.
+
+## 2026-12-14 19:58 (Brasília) — Mobile da sessão Brasil e Mundo refeito (correção urgente do Maikon)
+- Maikon, com screenshot mobile: "refaça A versão mobili está errada .. fica fora da visão" — abas TODAS/BRASIL/MUNDO/ECONOMIA + Anterior/data/Próximo + Ouvir tudo estouravam a largura com rolagem horizontal escondida; busca/contagem/botões desalinhados.
+- Mobile refeito (≤768px): abas em grade tocável 4×2 totalmente visível (linha 1: TODAS/BRASIL/MUNDO/ECONOMIA; linha 2: ‹ Anterior / data / Próximo › / ▶ Ouvir tudo), sem rolagem horizontal; busca em largura total; contagem centralizada; WhatsApp/Copiar link proporcionais em 2 colunas; alvos de 44px; ajuste extra ≤380px. PC e tablet intactos.
+- Auditoria visual com screenshots locais (banner-radio-oficial-20261214/): sessão em 390/360/834/1366 — tudo dentro da tela, sem overflow. Validações e verificação ao vivo na entrada seguinte, junto com a arte oficial do banner Web Rádio.

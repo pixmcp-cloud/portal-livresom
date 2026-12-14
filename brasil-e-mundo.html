@@ -38,7 +38,7 @@
 .bm-busca{flex:1 1 240px;min-height:44px;border-radius:99px;border:1px solid #5b7db3;background:transparent;color:#fff;padding:10px 18px;font-size:15px;box-sizing:border-box}
 .bm-busca::placeholder{color:#9db4d8}
 .bm-contagem{color:#c9d6ee;font-weight:700;font-size:14px}
-.bm-compartilhar{display:flex;gap:8px}
+.bm-compartilhar{display:flex;gap:8px}.bm-compartilhar a.bm-tab{color:#fff!important}
 .bm-card.destaque{grid-column:1/-1}
 .bm-card.destaque h3{font-size:clamp(24px,4vw,36px)}
 .bm-selo-destaque{display:inline-block;background:#f5c542;color:#071426;font-size:11px;font-weight:900;letter-spacing:1px;border-radius:99px;padding:3px 10px;margin:8px 0 2px}
@@ -81,17 +81,24 @@ html body .masthead .main-nav.pl-nav-ready svg{width:14px;height:14px}
 }
 /* TABLET */
 @media(max-width:1024px){.bm-lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* MOBILE: capa empilhada inteira, abas roláveis tocáveis, lista 1 coluna */
+/* MOBILE refeito (correcao Maikon 14/12/2026 19:58): tudo dentro da tela, sem rolagem horizontal escondida */
 @media(max-width:768px){
-main.layout.bm-layout{padding:0 12px 32px}
+main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
 .bm-capa{margin-top:12px;border-radius:14px 14px 0 0}
-.bm-hero{padding:18px 16px;border-radius:0 0 14px 14px}
-.bm-tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
-.bm-tabs::-webkit-scrollbar{display:none}
-.bm-tab{flex:0 0 auto;min-height:44px;padding:10px 13px;font-size:12px}
+.bm-hero{padding:16px 14px;border-radius:0 0 14px 14px;box-sizing:border-box;max-width:100%}
+.bm-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:4px 0 12px;overflow:visible}
+.bm-tab{min-height:44px;padding:9px 4px;font-size:11.5px;text-align:center;white-space:nowrap;box-sizing:border-box;min-width:0}
+.bm-dia-label{display:flex;align-items:center;justify-content:center;text-align:center;font-size:12.5px;min-width:0}
+.bm-ferramentas{display:flex;flex-direction:column;align-items:stretch;gap:10px;margin:0}
+.bm-busca{flex:none;width:100%;min-width:0}
+.bm-contagem{text-align:center}
+.bm-compartilhar{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.bm-compartilhar .bm-tab{display:flex;align-items:center;justify-content:center}
+.bm-ouvir-status{text-align:center}
 .bm-lista{grid-template-columns:minmax(0,1fr)}
 .bm-card h3{font-size:20px}
-}</style>
+}
+@media(max-width:380px){.bm-tab{font-size:10.5px;padding:9px 2px}.bm-dia-label{font-size:11.5px}}</style>
 <link rel="stylesheet" href="/portal-nav.css?v=1"><link rel="stylesheet" href="/portal-identidade.css?v=20261213-global1"><script src="/portal-identidade.js?v=20261213-global1"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Brasil e Mundo — Portal LivreSom", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://portal.livresom.com/brasil-e-mundo/russia-anuncia-tres-treguas-ucrania-natal-ano-novo.html", "name": "Rússia anuncia três tréguas de 48 horas na Ucrânia para o Natal e o Ano Novo"}, {"@type": "ListItem", "position": 2, "url": "https://portal.livresom.com/brasil-e-mundo/focus-inflacao-520-2026-quarta-alta-seguida.html", "name": "Mercado eleva inflação de 2026 para 5,20% pela quarta semana seguida, aponta Focus"}, {"@type": "ListItem", "position": 3, "url": "https://portal.livresom.com/brasil-e-mundo/dolar-fecha-alta-577-bolsa-cai-menor-nivel-janeiro.html", "name": "Dólar fecha em alta, a R$ 5,77, e Bolsa cai quase 1% ao menor nível desde janeiro"}, {"@type": "ListItem", "position": 4, "url": "https://portal.livresom.com/brasil-e-mundo/caixa-nao-vai-comprar-brb-durigan-descarta-federalizacao.html", "name": "Caixa não vai comprar o BRB: Durigan descarta federalização e DF terá de buscar outra saída"}, {"@type": "ListItem", "position": 5, "url": "https://portal.livresom.com/brasil-e-mundo/congresso-vota-ldo-2027-34-vetos-terca-feira.html", "name": "Congresso vota nesta terça a LDO de 2027 e analisa 34 vetos presidenciais"}, {"@type": "ListItem", "position": 6, "url": "https://portal.livresom.com/brasil-e-mundo/petroleo-sobe-tensao-oriente-medio-ataques-ira-houthis.html", "name": "Petróleo sobe com novos ataques no Oriente Médio e volta a pressionar combustíveis"}, {"@type": "ListItem", "position": 7, "url": "https://portal.livresom.com/brasil-e-mundo/operacao-global-desmantela-ransomware-akira-12-mil-empresas.html", "name": "Operação global desmantela rede do ransomware Akira, que mirou 12 mil empresas"}, {"@type": "ListItem", "position": 8, "url": "https://portal.livresom.com/brasil-e-mundo/stf-escala-5x2-tres-votos-transicao-quarta-feira.html", "name": "STF forma 3 a 0 para a escala 5x2 começar na quarta-feira e mudar a jornada de milhões de trabalhadores"}, {"@type": "ListItem", "position": 9, "url": "https://portal.livresom.com/brasil-e-mundo/lula-g20-miami-critica-tarifas-discurso-cupula.html", "name": "No G20 em Miami, Lula critica tarifas discriminatórias e defende comércio sem disputa geopolítica"}, {"@type": "ListItem", "position": 10, "url": "https://portal.livresom.com/brasil-e-mundo/terremoto-china-62-mortos-resgate-neve-gansu.html", "name": "Terremoto na China deixa 62 mortos e equipes de resgate trabalham sob neve no noroeste do país"}]}</script>
 </head>
