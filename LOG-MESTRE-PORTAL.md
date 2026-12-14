@@ -1889,3 +1889,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Card fixado mostrava "hr10:38": portal-cards.js formatava data + " hr" + hora. Corrigido para "11/12/2026 · 10:38" + versão nova do JS.
 - Regra permanente reafirmada: Brasil e Mundo é área secreta, acesso somente pelo ícone dentro do Mais; nenhum botão/pílula visível na entrada da home.
 - Validações e verificação ao vivo na entrada seguinte.
+
+## 2026-12-14 19:05 (Brasília) — Verificação ao vivo: menu restaurado + Brasil e Mundo no Mais
+- Ordem do Maikon (19:01): "corrija os ícones como antes .. não mude eles apenas adicione o Botão BRASIL MUNDO". Ícones existentes intactos (nenhum redesenho); só foi adicionado o ícone Brasil e Mundo na grade do Mais.
+- Commit 478d82743722 publicado; conferido ao vivo após deploy: home sem pílula/botão na entrada (pl-brasil-mundo-btn ausente), link "Brasil e Mundo" presente na grade do menu, portal-nav.js?v=8 servido com o item novo, CSS de contraste e JS da hora novos servidos, /brasil-e-mundo.html HTTP 200.
+- Validações: portal_identity --check PASS, editorial_municipal PASS (247 registros, Alpha fixada), verify_portal PASS. IndexNow home + área HTTP 200.
