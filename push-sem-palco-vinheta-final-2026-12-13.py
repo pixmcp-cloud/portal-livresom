@@ -7,8 +7,6 @@ BASE = Path(__file__).resolve().parent
 API = "https://api.github.com/repos/pixmcp-cloud/portal-livresom"
 arquivos = [
     "LOG-MESTRE-PORTAL.md",
-    "noticias/natal-dunas-encantadas-balneario-gaivota-papai-noel.html",
-    "video/natal-dunas-encantadas-gaivota-2026-12-13-v3.mp4",
     "push-sem-palco-vinheta-final-2026-12-13.py",
 ]
 def call(m, p, payload=None):
@@ -23,7 +21,7 @@ def call(m, p, payload=None):
         return read_json_response(r)
 head = call("GET", "/git/ref/heads/main")["object"]["sha"]
 print("main", head[:12])
-assert head.startswith("19ab8e7f202f"), "main divergiu, reconciliar"
+assert head.startswith("969fe4197788"), "main divergiu, reconciliar"
 base_tree = call("GET", f"/git/commits/{head}")["tree"]["sha"]
 tree = []
 for rel in arquivos:
@@ -34,7 +32,7 @@ for rel in arquivos:
     print("blob", rel, len(data), flush=True)
 nova = call("POST", "/git/trees", {"base_tree": base_tree, "tree": tree})
 commit = call("POST", "/git/commits", {
-    "message": "Video Natal Dunas Encantadas sem trecho do palco, termina na vinheta do portal (-v3)",
+    "message": "Log Mestre: verificacao ao vivo do video sem palco terminando na vinheta (-v3)",
     "tree": nova["sha"], "parents": [head]})
 print("commit", commit["sha"])
 upd = call("PATCH", "/git/refs/heads/main", {"sha": commit["sha"], "force": False})
