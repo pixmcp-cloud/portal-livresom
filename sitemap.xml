@@ -91,6 +91,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/homem-morto-tiros-arroio-do-silva-outro-ferido-segunda.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -1570,72 +1582,6 @@
     <loc>https://portal.livresom.com/noticias/proerd-passo-torres-251-alunos.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/russia-anuncia-tres-treguas-ucrania-natal-ano-novo.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/focus-inflacao-520-2026-quarta-alta-seguida.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/dolar-fecha-alta-577-bolsa-cai-menor-nivel-janeiro.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/caixa-nao-vai-comprar-brb-durigan-descarta-federalizacao.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/congresso-vota-ldo-2027-34-vetos-terca-feira.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/petroleo-sobe-tensao-oriente-medio-ataques-ira-houthis.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/operacao-global-desmantela-ransomware-akira-12-mil-empresas.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/stf-escala-5x2-tres-votos-transicao-quarta-feira.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/lula-g20-miami-critica-tarifas-discurso-cupula.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/terremoto-china-62-mortos-resgate-neve-gansu.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
