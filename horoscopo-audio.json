@@ -2,52 +2,52 @@
   "edition": "2026-12-14",
   "signs": {
     "aries": {
-      "src": "/audios/horoscopo/2026-12-14/aries-v2.mp3",
-      "seconds": 49
+      "src": "/audios/horoscopo/2026-12-14/aries-v3.mp3",
+      "seconds": 80
     },
     "touro": {
-      "src": "/audios/horoscopo/2026-12-14/touro-v2.mp3",
-      "seconds": 60
+      "src": "/audios/horoscopo/2026-12-14/touro-v3.mp3",
+      "seconds": 77
     },
     "gemeos": {
-      "src": "/audios/horoscopo/2026-12-14/gemeos-v2.mp3",
-      "seconds": 49
+      "src": "/audios/horoscopo/2026-12-14/gemeos-v3.mp3",
+      "seconds": 81
     },
     "cancer": {
-      "src": "/audios/horoscopo/2026-12-14/cancer-v2.mp3",
-      "seconds": 59
+      "src": "/audios/horoscopo/2026-12-14/cancer-v3.mp3",
+      "seconds": 73
     },
     "leao": {
-      "src": "/audios/horoscopo/2026-12-14/leao-v2.mp3",
-      "seconds": 63
+      "src": "/audios/horoscopo/2026-12-14/leao-v3.mp3",
+      "seconds": 73
     },
     "virgem": {
-      "src": "/audios/horoscopo/2026-12-14/virgem-v2.mp3",
-      "seconds": 51
+      "src": "/audios/horoscopo/2026-12-14/virgem-v3.mp3",
+      "seconds": 81
     },
     "libra": {
-      "src": "/audios/horoscopo/2026-12-14/libra-v2.mp3",
-      "seconds": 60
+      "src": "/audios/horoscopo/2026-12-14/libra-v3.mp3",
+      "seconds": 74
     },
     "escorpiao": {
-      "src": "/audios/horoscopo/2026-12-14/escorpiao-v2.mp3",
-      "seconds": 58
+      "src": "/audios/horoscopo/2026-12-14/escorpiao-v3.mp3",
+      "seconds": 76
     },
     "sagitario": {
-      "src": "/audios/horoscopo/2026-12-14/sagitario-v2.mp3",
-      "seconds": 51
+      "src": "/audios/horoscopo/2026-12-14/sagitario-v3.mp3",
+      "seconds": 82
     },
     "capricornio": {
-      "src": "/audios/horoscopo/2026-12-14/capricornio-v2.mp3",
-      "seconds": 56
+      "src": "/audios/horoscopo/2026-12-14/capricornio-v3.mp3",
+      "seconds": 74
     },
     "aquario": {
-      "src": "/audios/horoscopo/2026-12-14/aquario-v2.mp3",
-      "seconds": 47
+      "src": "/audios/horoscopo/2026-12-14/aquario-v3.mp3",
+      "seconds": 79
     },
     "peixes": {
-      "src": "/audios/horoscopo/2026-12-14/peixes-v2.mp3",
-      "seconds": 48
+      "src": "/audios/horoscopo/2026-12-14/peixes-v3.mp3",
+      "seconds": 80
     }
   }
 }
