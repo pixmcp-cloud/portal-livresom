@@ -7,13 +7,6 @@ BASE = Path(__file__).resolve().parent
 API = "https://api.github.com/repos/pixmcp-cloud/portal-livresom"
 arquivos = [
     "LOG-MESTRE-PORTAL.md",
-    "noticias.json",
-    "home-audio.json",
-    "feed.xml",
-    "sitemap.xml",
-    "noticias/natal-dunas-encantadas-balneario-gaivota-papai-noel.html",
-    "audios/natal-dunas-encantadas-balneario-gaivota-papai-noel-v2.mp3",
-    "video/natal-dunas-encantadas-gaivota-2026-12-13-v4.mp4",
     "push-natal-gaivota-v4-2026-12-13.py",
 ]
 def call(m, p, payload=None):
@@ -28,7 +21,7 @@ def call(m, p, payload=None):
         return read_json_response(r)
 head = call("GET", "/git/ref/heads/main")["object"]["sha"]
 print("main", head[:12])
-assert head.startswith("60891aa3419e"), "main divergiu, reconciliar"
+assert head.startswith("d074bec16834"), "main divergiu, reconciliar"
 base_tree = call("GET", f"/git/commits/{head}")["tree"]["sha"]
 tree = []
 for rel in arquivos:
@@ -39,7 +32,7 @@ for rel in arquivos:
     print("blob", rel, len(data), flush=True)
 nova = call("POST", "/git/trees", {"base_tree": base_tree, "tree": tree})
 commit = call("POST", "/git/commits", {
-    "message": "Natal Dunas Encantadas: cobertura completa em video unico -v4 com moldura de Natal de luxo, vinheta na abertura e materia atualizada",
+    "message": "Log Mestre: verificacao ao vivo do video unico -v4 Natal Dunas Encantadas",
     "tree": nova["sha"], "parents": [head]})
 print("commit", commit["sha"])
 upd = call("PATCH", "/git/refs/heads/main", {"sha": commit["sha"], "force": False})
