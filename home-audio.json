@@ -36,8 +36,8 @@
     "src": "/audios/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.mp3"
   },
   "alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15": {
-    "seconds": 242.65,
-    "src": "/audios/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15-v3.mp3"
+    "seconds": 308.52,
+    "src": "/audios/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15-v4.mp3"
   },
   "amesc-orcamento-2027-2-93-milhoes-rateio-municipios": {
     "seconds": 111.04,
@@ -412,8 +412,8 @@
     "src": "/audios/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo-v2.mp3"
   },
   "inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota": {
-    "seconds": 209.0,
-    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v3.mp3"
+    "seconds": 281.03,
+    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v4.mp3"
   },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
     "seconds": 187.54,
@@ -962,5 +962,9 @@
   "torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes": {
     "seconds": 137.25,
     "src": "/audios/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.mp3"
+  },
+  "cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal": {
+    "seconds": 96.06,
+    "src": "/audios/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.mp3"
   }
 }
