@@ -117,7 +117,7 @@ HEAD_EXTRA = """<link rel="stylesheet" href="/style.css?v=20261213-logo-largura"
 .bm-card h3 a{color:inherit;text-decoration:none}
 .bm-card p{opacity:.85}
 .bm-voltar{display:inline-block;margin:14px 0;font-weight:800}</style>
-<link rel="stylesheet" href="/portal-nav.css?v=1"><link rel="stylesheet" href="/portal-identidade.css?v=20261213-global1"><script src="/portal-identidade.js?v=20261213-global1"></script>"""
+<link rel="stylesheet" href="/portal-nav.css?v=1"><link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script>"""
 
 SCRIPTS = """<script src="/app.js"></script>
 <script src="/leitor-noticias.js?v=3" defer></script><script src="/portal-extras.js?v=20261213-logo1" defer></script>

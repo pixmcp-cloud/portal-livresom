@@ -31,7 +31,7 @@ function plLinhaData(y,m,d){
  return 'AMESC · '+semana+', '+data+(comem?' · '+comem:'');
 }
 function setup(){
- const h=document.querySelector('header.masthead');if(!h)return;
+ const h=document.querySelector('header.masthead')||document.querySelector('header');if(!h)return; // cabeçalho igual em todas as páginas (ordem Maikon 14/12/2026 20:30)
  const img=h.querySelector('.logo img');if(img){img.src='/logo-quadrado.webp?v=0a2ff502';}
  const logoRow=h.querySelector('.logo-row');
  if(logoRow&&!logoRow.querySelector('.tagline')){const p=document.createElement('p');p.className='tagline';p.textContent='O jornal do sul de Santa Catarina — região da AMESC';logoRow.append(p);}

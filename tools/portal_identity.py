@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'portal.livresom.com'
 ASSETS = {
     'portal-nav.css': ('head', 'link', '/portal-nav.css?v=1'),
-    'portal-identidade.css': ('head', 'link', '/portal-identidade.css?v=20261213-global1'),
-    'portal-identidade.js': ('head', 'script', '/portal-identidade.js?v=20261213-global1'),
+    'portal-identidade.css': ('head', 'link', '/portal-identidade.css?v=20261214-cabecalho1'),
+    'portal-identidade.js': ('head', 'script', '/portal-identidade.js?v=20261214-cabecalho1'),
     'portal-nav.js': ('body', 'script', '/portal-nav.js?v=8'),
 }
 PUBLIC_ROOTS = set('sobre contato anuncie agenda utilidade expediente autor-maikon-cristian correcoes privacidade transparencia-ia cidades horoscopo videos tempo salvetti-gaivota'.split())

@@ -28,10 +28,10 @@ class IdentityTests(unittest.TestCase):
                     ensure_identity(broken)
     def test_wrong_loading_mode(self):
         fixed=ensure_identity(SAMPLE)
-        self.assertTrue(problems(fixed.replace('portal-identidade.js?v=20261213-global1"','portal-identidade.js?v=20261213-global1" defer')))
+        self.assertTrue(problems(fixed.replace('portal-identidade.js?v=20261214-cabecalho1"','portal-identidade.js?v=20261214-cabecalho1" defer')))
         self.assertTrue(problems(fixed.replace('portal-nav.js?v=7" defer','portal-nav.js?v=7" async')))
     def test_fake_reference_in_comment(self):
-        self.assertTrue(problems(SAMPLE.replace('</head>','<!-- <script src="/portal-identidade.js?v=20261213-global1"></script> --></head>')))
+        self.assertTrue(problems(SAMPLE.replace('</head>','<!-- <script src="/portal-identidade.js?v=20261214-cabecalho1"></script> --></head>')))
     def test_legacy_version(self):
         fixed=ensure_identity(SAMPLE)
         self.assertEqual(ensure_identity(fixed.replace('/portal-nav.js?v=8','/portal-nav.js?v=5')),fixed)
