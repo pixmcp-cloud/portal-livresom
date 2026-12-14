@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:05:04 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:59:20 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Contador morador de Balneário Gaivota recebe nesta segunda o Prêmio Destaques da Contabilidade 2026 do CRCSC</title>
+<link>https://portal.livresom.com/noticias/contador-balneario-gaivota-premio-destaques-contabilidade-crcsc-2026.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/contador-balneario-gaivota-premio-destaques-contabilidade-crcsc-2026.html</guid>
+<pubDate>Mon, 14 Dec 2026 01:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Comunidade</category>
+<category>Balneário Gaivota</category>
+<description>Jandir Pereira do Nascimento, com trajetória ligada a Sombrio e ao Sul catarinense, foi escolhido pelos próprios colegas de profissão, com 57 pontos. O contador Jandir Pereira do Nascimento, morador de Balneário Gaivota e com trajetória profissional ligada a Sombrio e a todo o Sul catarinense, é um dos homenageados do Prêmio Destaques da Contabilidade – edição 2026, entregue pelo Conselho Regional de Contabilidade de Santa Catarina (CRCSC) nesta segunda-feira (14). Jandir foi escolhido pelos próprios colegas de profissão, por indicação on-line no site do Conselho, e ficou em segundo lugar na avaliação por pontuação, com 57 pontos.</description>
+<enclosure url="https://portal.livresom.com/images/crcsc-premio-destaques-contabilidade-jandir-nascimento-gaivota.webp" length="67540" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/crcsc-premio-destaques-contabilidade-jandir-nascimento-gaivota.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sobreviventes do Alalunga V relatam que não houve tempo de pegar coletes; buscas pelos 15 continuam</title>
 <link>https://portal.livresom.com/noticias/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15.html</link>
@@ -599,18 +611,6 @@
 <description>Lei nº 2.828, de 13 de outubro, foi publicada no Diário Oficial dos Municípios em 26 de novembro e veda nome de agentes não eletivos. Sombrio tem uma lei que obriga a inserção dos nomes dos membros do Poder Executivo e do Poder Legislativo nas placas de inauguração de obras públicas do município. É a Lei nº 2.828, de 13 de outubro de 2026, publicada no Diário Oficial dos Municípios em 26 de novembro.</description>
 <enclosure url="https://portal.livresom.com/images/lei-sombrio-nomes-placas-inauguracao-obras-publicas-v2.webp" length="58614" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/lei-sombrio-nomes-placas-inauguracao-obras-publicas-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Unesc entrega projeto da nova sede do 6º Comando Regional da PM e tecnologia de proteção balística patenteada</title>
-<link>https://portal.livresom.com/noticias/unesc-projeto-nova-sede-6-comando-regional-pm-blindagem.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/unesc-projeto-nova-sede-6-comando-regional-pm-blindagem.html</guid>
-<pubDate>Sat, 12 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Criciúma</category>
-<description>Entregas ocorreram na sexta-feira (11), no Iparque, durante os 23 anos do comando, que atende 27 municípios do sul catarinense. A Unesc entregou, na tarde de sexta-feira, 11 de dezembro, o projeto da nova sede do 6º Comando Regional de Polícia Militar e protótipos de uma tecnologia patenteada de proteção balística. A entrega foi feita no Iparque, em Criciúma, durante a solenidade dos 23 anos do comando, responsável por 27 municípios da região.</description>
-<enclosure url="https://portal.livresom.com/images/unesc-nova-sede-6-crpm-entrega.webp" length="100784" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/unesc-nova-sede-6-crpm-entrega.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

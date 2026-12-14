@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "contador-balneario-gaivota-premio-destaques-contabilidade-crcsc-2026",
+    "titulo": "Contador morador de Balneário Gaivota recebe nesta segunda o Prêmio Destaques da Contabilidade 2026 do CRCSC",
+    "subtitulo": "Jandir Pereira do Nascimento, com trajetória ligada a Sombrio e ao Sul catarinense, foi escolhido pelos próprios colegas de profissão, com 57 pontos",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "balneario-gaivota",
+    "categoria": "Comunidade",
+    "categoria_key": "comunidade",
+    "data": "2026-12-14",
+    "hora": "01:00",
+    "resumo": "Jandir Pereira do Nascimento, com trajetória ligada a Sombrio e ao Sul catarinense, foi escolhido pelos próprios colegas de profissão, com 57 pontos",
+    "imagem": "crcsc-premio-destaques-contabilidade-jandir-nascimento-gaivota.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "O contador Jandir Pereira do Nascimento, morador de Balneário Gaivota e com trajetória profissional ligada a Sombrio e a todo o Sul catarinense, é um dos homenageados do Prêmio Destaques da Contabilidade – edição 2026, entregue pelo Conselho Regional de Contabilidade de Santa Catarina (CRCSC) nesta segunda-feira (14). Jandir foi escolhido pelos próprios colegas de profissão, por indicação on-line no site do Conselho, e ficou em segundo lugar na avaliação por pontuação, com 57 pontos.",
+      "Natural de Cachoeirinha, no Rio Grande do Sul, Jandir começou a vida profissional aos 14 anos e se mudou para Santa Catarina em 1990, depois de aprovado em concurso do Banco do Brasil, passando a trabalhar na agência de Sombrio. Formou-se em Ciências Contábeis pela UNESC em 1992 e fez pós-graduação em Qualidade em Serviços Contábeis pela UNISUL. Em 1994, abriu o próprio escritório e, quatro anos depois, formalizou a empresa em sociedade, dando origem à Análise Contabilidade, que hoje tem 14 colaboradores e oito sócios.",
+      "Ao longo da carreira, Jandir foi professor de Ciências Contábeis da UNISUL, em Araranguá, entre 1999 e 2006, presidiu o Sindicont Araranguá na gestão 2021/2022 e atuou como diretor regional do SESCON/SC e diretor do SESCON Sul. Na comunidade, presidiu o Rotary Clube de Sombrio e foi tesoureiro do Lar Beneficente do Idoso São José, também em Sombrio. Atualmente, mora em Balneário Gaivota.",
+      "A cerimônia desta segunda também homenageia o contador Ricardo Luiz Tomaz, de Blumenau, primeiro colocado com 59 pontos, e a Contaki Contabilidade e Serviços, de Braço do Norte, como organização contábil destaque. Dois Pioneiros da Contabilidade e os primeiros colocados nas edições do Exame de Suficiência realizadas em 2026 também serão reconhecidos. A entrega acontece no ano em que o CRCSC completa 80 anos; segundo o Conselho, Santa Catarina tem mais de 24 mil profissionais da contabilidade e mais de 6 mil organizações contábeis.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do CRCSC. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "CRCSC (pauta de 10/12/2026), via De Olho na Ilha",
+    "fonte_url": "https://www.deolhonailha.com.br/florianopolis/noticias/crcsc-premio-destaques-da-contabilidade-2026-homenageados-14-dezembro/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 98,
+    "img_alt": "Cerimônia de premiação com entrega de troféu de vidro e certificado a contador em auditório",
+    "cidades_keys": [
+      "gaivota",
+      "sombrio"
+    ],
+    "label": "Comunidade · Balneário Gaivota · 14/12, 01:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15",
     "titulo": "Sobreviventes do Alalunga V relatam que não houve tempo de pegar coletes; buscas pelos 15 continuam",
     "subtitulo": "Reportagem do Fantástico ouviu pescadores, familiares e equipes de resgate neste domingo (13); grupo se salvou em jangada improvisada com cilindros de gás e madeira",
