@@ -106,6 +106,36 @@
 @media(min-width:1025px){html body .masthead .main-nav.pl-nav-ready{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}html body .masthead .main-nav.pl-nav-ready::-webkit-scrollbar{display:none}html body .masthead .main-nav.pl-nav-ready .pl-nav-item{padding:8px 8px!important;font-size:12.5px!important;gap:5px!important}html body .masthead .main-nav.pl-nav-ready svg{width:17px;height:17px}}
 @media(min-width:769px) and (max-width:1024px){html body .masthead .main-nav.pl-nav-ready{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}html body .masthead .main-nav.pl-nav-ready::-webkit-scrollbar{display:none}html body .masthead .main-nav.pl-nav-ready .pl-nav-item{padding:8px 4px!important;font-size:10.5px!important;gap:3px!important}html body .masthead .main-nav.pl-nav-ready svg{width:14px;height:14px}}
 </style>
+<style>/* Feed/home PC+tablet+mobile (ordem Maikon 14/12/2026 19:39: "arrume o feed q tá horrível"; auditoria nos três tamanhos; ícones sem mudar desenho) */
+@media(min-width:1025px){
+html body .masthead .main-nav.pl-nav-ready{flex-wrap:nowrap!important;overflow:hidden;justify-content:center}
+html body .masthead .main-nav.pl-nav-ready .pl-nav-item{padding:8px 7px!important;font-size:12px!important;gap:5px!important}
+html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
+#inicio .pl-filters-compact{max-width:1240px;padding:12px 20px 6px;grid-template-columns:300px minmax(0,1fr);gap:12px}
+#inicio .pl-compact-controls{max-width:1240px;padding:6px 20px 10px}
+#inicio .pl-compact-controls>.pl-ed-navigation{grid-template-columns:150px 150px 44px 300px;gap:8px;justify-content:start}
+#inicio .pl-web-radio.pl-radio-banner{width:calc(100% - 40px);max-width:980px;margin-bottom:10px}
+#inicio .layout{padding:16px 20px 36px;gap:28px;grid-template-columns:minmax(0,1fr) 300px}
+#inicio .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+#inicio .news-grid>.card-fixado,#inicio .news-grid>.pl-ad-feed{grid-column:1/-1}
+#inicio .news-card.home-audio-card{padding:14px}
+#inicio .news-card h3{font-size:18px}
+#inicio .sidebar .service-box,#inicio .sidebar>section{border-radius:10px;padding:16px;font-size:14px;line-height:1.5}
+#inicio .sidebar .section-title{font-size:18px}
+}
+@media(min-width:769px) and (max-width:1024px){
+#inicio .pl-filters-compact{padding:10px 16px 6px;grid-template-columns:240px minmax(0,1fr);gap:10px}
+#inicio .pl-compact-controls{padding:6px 16px 10px}
+#inicio .pl-compact-controls>.pl-ed-navigation{grid-template-columns:130px 130px 44px minmax(0,1fr);gap:8px}
+#inicio .pl-web-radio.pl-radio-banner{width:calc(100% - 32px);max-width:860px}
+#inicio .layout{grid-template-columns:minmax(0,1fr);gap:22px;padding:14px 16px 32px}
+#inicio .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+#inicio .news-grid>.card-fixado,#inicio .news-grid>.pl-ad-feed{grid-column:1/-1}
+#inicio .sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+#inicio .sidebar .service-box,#inicio .sidebar>section{border-radius:10px;padding:16px;font-size:14px;line-height:1.5}
+}
+#inicio .news-card .home-summary{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+</style>
 </head>
 <body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
@@ -986,7 +1016,7 @@
 (function(){
   /* Hora da publicação ao lado da data nos cards (ordem do Maikon 2026-12-12:
      "Clima · Sul de SC · 12/12/2026 hr12:00"). Os cards criados pelo app.js
-     trazem .news-meta só com a data; aqui acrescentamos " hrHH:MM" do campo
+     trazem .news-meta só com a data; aqui acrescentamos " · HH:MM" do campo
      hora do noticias.json. Registro sem hora fica só com a data. */
   var horas=null;
   function aplicar(){
@@ -1000,8 +1030,8 @@
       if(!m)return;
       var hora=horas[m[1]];
       meta.dataset.hrOk='1';
-      if(hora&&meta.textContent.indexOf('hr'+hora)===-1)
-        meta.textContent=meta.textContent.trim()+' hr'+hora;
+      if(hora&&meta.textContent.indexOf(hora)===-1)
+        meta.textContent=meta.textContent.trim().replace(/\s*hr(?=\d)/,' · ')+' · '+hora;
     });
   }
   function carregar(){
