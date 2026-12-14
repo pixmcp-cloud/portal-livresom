@@ -23,7 +23,7 @@
 
 
 
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261213-logo-largura">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
@@ -70,8 +70,13 @@
 <link rel="stylesheet" href="/leitor-noticias.css?v=3"><meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="manifest" href="/manifest.json">
-<link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
-<link rel="stylesheet" href="/portal-nav.css?v=1"><link rel="stylesheet" href="/portal-identidade.css?v=20261213-global1"><script src="/portal-identidade.js?v=20261213-global1"></script></head>
+<link rel="stylesheet" href="/portal-extras.css?v=20261213-logo1">
+<style>/* Logo do Portal em toda a largura do topo (ordem do Maikon 2026-12-11/13): ponta a ponta, sem margem lateral, teto de altura no desktop. */
+.masthead .logo-row{max-width:none;padding:0;}
+.masthead .logo{display:block;}
+.masthead .logo img{width:100% !important;max-width:none;height:auto;max-height:340px;object-fit:cover;object-position:center;display:block;margin:0;}
+.masthead .tagline{text-align:center;padding:10px 16px 14px;margin:0;}</style>
+</head>
 <body id="inicio">
 
 <!-- ============ TOPO / MASTHEAD (igual ao da página inicial) ============ -->
@@ -187,6 +192,7 @@
 </footer>
 
 <script src="../app.js"></script>
-<script src="/leitor-noticias.js?v=3" defer></script><script src="/portal-extras.js?v=20261213-banner1" defer></script>
-<script src="/portal-nav.js?v=7" defer></script></body>
+<script src="/leitor-noticias.js?v=3" defer></script><script src="/portal-extras.js?v=20261213-logo1" defer></script>
+<script>/* pl-narracao-reporter: texto do player sem mencionar IA (regra do Maikon) */(function(){function f(){var p=document.querySelector('.pl-recorded-heading p');if(p&&/voz de IA/i.test(p.textContent))p.textContent='Narração: repórter do Portal LivreSom.';}f();if(window.MutationObserver){var o=new MutationObserver(f);o.observe(document.body,{childList:true,subtree:true});setTimeout(function(){o.disconnect();},10000);}})();</script>
+</body>
 </html>

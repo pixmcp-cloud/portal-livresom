@@ -23,7 +23,7 @@
 
 
 
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261213-logo-largura">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
@@ -275,5 +275,6 @@ html,body{overflow-x:hidden;}
   setInterval(formatarTopo, 30000);
 })();
 </script>
+<script>/* pl-narracao-reporter: texto do player sem mencionar IA (regra do Maikon) */(function(){function f(){var p=document.querySelector('.pl-recorded-heading p');if(p&&/voz de IA/i.test(p.textContent))p.textContent='Narração: repórter do Portal LivreSom.';}f();if(window.MutationObserver){var o=new MutationObserver(f);o.observe(document.body,{childList:true,subtree:true});setTimeout(function(){o.disconnect();},10000);}})();</script>
 </body>
 </html>

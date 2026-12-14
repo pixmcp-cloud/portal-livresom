@@ -31,3 +31,12 @@
   .pl-ad-titulo{font-size:15px}
   .pl-ad-sub{font-size:12px}
 }
+
+/* Logo do topo em toda a largura nas páginas de matéria (ordem do
+   Maikon 2026-12-11/13): ponta a ponta, sem margem lateral, teto de
+   altura no desktop. Escopado à página de matéria (.artigo-layout);
+   home segue o layout oficial homologado. */
+body:has(.artigo-layout) .masthead .logo-row{max-width:none;padding:0}
+body:has(.artigo-layout) .masthead .logo{display:block}
+body:has(.artigo-layout) .masthead .logo img{width:100% !important;max-width:none;height:auto;max-height:340px;object-fit:cover;object-position:center;display:block;margin:0}
+body:has(.artigo-layout) .masthead .tagline{text-align:center;padding:10px 16px 14px;margin:0}

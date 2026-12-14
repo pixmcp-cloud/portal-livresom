@@ -168,4 +168,23 @@
       document.body.style.paddingBottom = (banner.offsetHeight + 20) + 'px';
     }
   } catch (e) { /* banner é melhoria progressiva */ }
+
+  /* ---------- 5) Texto do player sem mencionar IA (regra do Maikon) ----------
+     O leitor-noticias.js (asset protegido) escreve "voz de IA do Portal
+     LivreSom" no cabeçalho do player gravado; troca só o texto exibido,
+     sem tocar no funcionamento do player. */
+  try {
+    var trocarTextoPlayer = function () {
+      var el = document.querySelector('.pl-recorded-heading p');
+      if (el && /voz de IA/i.test(el.textContent)) {
+        el.textContent = 'Narração: repórter do Portal LivreSom.';
+      }
+    };
+    trocarTextoPlayer();
+    if (window.MutationObserver) {
+      var obsPlayer = new MutationObserver(trocarTextoPlayer);
+      obsPlayer.observe(document.body, { childList: true, subtree: true });
+      setTimeout(function () { obsPlayer.disconnect(); }, 10000);
+    }
+  } catch (e) { /* texto é melhoria progressiva */ }
 })();

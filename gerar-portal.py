@@ -512,7 +512,7 @@ def render_artigo(a, artigos):
             '<meta name="robots" content="max-image-preview:large">\n'
             '<meta name="theme-color" content="#0a0a0a">\n'
             '<link rel="manifest" href="/manifest.json">\n'
-            '<link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">\n'
+            '<link rel="stylesheet" href="/portal-extras.css?v=20261213-logo1">\n'
             "</head>", 1)
         tpl = tpl.replace(
             "<!-- ============ NOTÍCIAS RELACIONADAS ============ -->",
@@ -520,7 +520,47 @@ def render_artigo(a, artigos):
             "  <!-- ============ NOTÍCIAS RELACIONADAS ============ -->", 1)
         tpl = tpl.replace(
             "</body>",
-            '<script src="/portal-extras.js?v=20261212-extras1" defer></script>\n'
+            '<script src="/portal-extras.js?v=20261213-logo1" defer></script>\n'
+            "</body>", 1)
+    # Logo do topo em TODA a largura nas páginas de matéria (ordem do
+    # Maikon 2026-12-11, cobrada de novo em 13/12 23:09 com print no
+    # celular: logo pequena com margens = "figurinha colada"). Causa:
+    # a regra existe no fim do style.css e inline na home, mas a página
+    # de matéria carregava ../style.css SEM versão (cache antigo no
+    # aparelho) e sem a regra inline — valia o style inline da imagem
+    # (min(440px,85vw)). Correção escopada, template protegido intacto:
+    # versionar o style.css e injetar a mesma regra da home no head.
+    tpl = tpl.replace('href="../style.css"',
+                      'href="../style.css?v=20261213-logo-largura"', 1)
+    tpl = tpl.replace('href="/style.css"',
+                      'href="/style.css?v=20261213-logo-largura"', 1)
+    if ".masthead .logo img{width:100%" not in tpl:
+        tpl = tpl.replace(
+            "</head>",
+            "<style>/* Logo do Portal em toda a largura do topo "
+            "(ordem do Maikon 2026-12-11/13): ponta a ponta, sem "
+            "margem lateral, teto de altura no desktop. */\n"
+            ".masthead .logo-row{max-width:none;padding:0;}\n"
+            ".masthead .logo{display:block;}\n"
+            ".masthead .logo img{width:100% !important;max-width:none;"
+            "height:auto;max-height:340px;object-fit:cover;"
+            "object-position:center;display:block;margin:0;}\n"
+            ".masthead .tagline{text-align:center;padding:10px 16px 14px;"
+            "margin:0;}</style>\n</head>", 1)
+    # Player: nunca mencionar IA (regra do Maikon). O texto "voz de IA"
+    # vem do leitor-noticias.js (asset protegido do GPT, não alterar);
+    # troca só o texto exibido, sem tocar no funcionamento do player.
+    if "pl-narracao-reporter" not in tpl:
+        tpl = tpl.replace(
+            "</body>",
+            "<script>/* pl-narracao-reporter: texto do player sem "
+            "mencionar IA (regra do Maikon) */(function(){function f(){"
+            "var p=document.querySelector('.pl-recorded-heading p');"
+            "if(p&&/voz de IA/i.test(p.textContent))"
+            "p.textContent='Narração: repórter do Portal LivreSom.';}"
+            "f();if(window.MutationObserver){var o=new MutationObserver(f);"
+            "o.observe(document.body,{childList:true,subtree:true});"
+            "setTimeout(function(){o.disconnect();},10000);}})();</script>\n"
             "</body>", 1)
     return tpl
 
