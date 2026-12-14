@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 18:22:56 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:02:23 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Timbé do Sul terá novo parque infantil no centro, com investimento de R$ 497 mil</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico.html</guid>
+<pubDate>Mon, 14 Dec 2026 19:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Timbé do Sul</category>
+<description>Ordem de serviço foi assinada nesta segunda-feira (14); espaço de 609 m² na Rua Zelindo Savi terá três playgrounds, área coberta e cercamento total. Timbé do Sul vai ganhar um novo parque infantil no centro da cidade. A ordem de serviço para a construção do espaço foi assinada na manhã desta segunda-feira (14), na Prefeitura Municipal, e a obra deve começar nos próximos dias.</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-ordem-servico-2026.webp" length="80850" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-ordem-servico-2026.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Carros por debaixo dos navios: o túnel submerso que vai ligar Itajaí a Navegantes</title>
 <link>https://portal.livresom.com/noticias/tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios.html</link>
@@ -599,18 +611,6 @@
 <description>Campanha Dezembro Vermelho e Laranja, do programa Saúde em Cores, segue durante todo o mês; Conecta PrEP atende por WhatsApp. ⏳ Validade: campanha durante todo o mês de dezembro de 2026, nas Unidades Básicas de Saúde de Criciúma (Prefeitura de Criciúma). O mutirão dermatológico do Dezembro Laranja foi no dia 5 de dezembro e já se encerrou.</description>
 <enclosure url="https://portal.livresom.com/images/dezembro-vermelho-laranja-criciuma-v2.webp" length="27522" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/dezembro-vermelho-laranja-criciuma-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Abertura do Verão de Torres será no sábado (19), às 10h, no Parque da Guarita, com programação musical</title>
-<link>https://portal.livresom.com/noticias/abertura-verao-torres-parque-guarita-19-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/abertura-verao-torres-parque-guarita-19-dezembro.html</guid>
-<pubDate>Sun, 13 Dec 2026 09:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Eventos</category>
-<category>Torres</category>
-<description>Evento da Secretaria de Turismo é aberto ao público e marca a chegada da temporada; credenciamento de expositores encerrou no dia 12. ⏳ Validade: evento no sábado, 19/12/2026, a partir das 10h, no Parque da Guarita, em Torres (Prefeitura de Torres). Depois dessa data, considere o aviso encerrado. A Secretaria de Turismo de Torres realiza no sábado (19) o lançamento da Abertura do Verão, no Parque da Guarita. O evento é aberto ao público, com início às 10h, e contará com programação musical e atividades para marcar a chegada da temporada de verão no município, um dos destinos mais procurados do litoral gaúcho e vizinho do Extremo Sul catarinense.</description>
-<enclosure url="https://portal.livresom.com/images/abertura-verao-torres-parque-guarita-v2.webp" length="88518" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/abertura-verao-torres-parque-guarita-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
