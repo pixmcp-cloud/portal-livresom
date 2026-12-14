@@ -213,6 +213,9 @@ Nunca falar/escrever "narração produzida por inteligência artificial" — que
 ## Velocidade das narrações (Maikon 13/12/2026 11:30)
 1.15x aprovado por ele ouvindo amostra (1.25x e 1.5x rejeitados, rápido demais). Narrações novas em 1.15x. Fechamento: "Narração: repórter do Portal LivreSom." — nunca "narração produzida por inteligência artificial".
 
+## Linguagem jornalística humana — proibida linguagem meta de IA (ordem Maikon 14/12/2026 08:25)
+O texto do Portal LivreSom tem que soar como redação humana de jornal. É PROIBIDO em matéria, legenda, áudio narrado e texto do canal qualquer linguagem meta sobre o próprio processo de apuração/escrita: "sem inventar detalhes que a fonte não traz", "sem inventar horário", "a fonte não traz", "a fonte não informa" como justificativa, "não foi possível confirmar na fonte" como explicação do método, e qualquer menção a IA ou ao método de produção. Jornalista humano não escreve assim — não inventar é o mínimo que o leitor espera e não se anuncia. Quando um dado ainda não estiver confirmado, escrever naturalmente, como redação de jornal: omitir o dado ou dizer que o Portal LivreSom atualizará a matéria assim que o órgão responsável confirmar/divulgar a informação (ex.: "O Portal LivreSom atualizará esta matéria assim que a prefeitura confirmar o endereço exato e as informações sobre a entrada."). Sem explicar o método, sem se justificar.
+
 ## Imagens foto-realistas (ordem Maikon 13/12/2026 11:54)
 NUNCA ilustração de desenho/vetor/cartoon nas matérias — mata a credibilidade. Só foto real com crédito ou imagem gerada FOTO-REALISTA (parece foto de verdade), sempre inédita, legenda "Imagem ilustrativa" quando gerada. Desenho proibido.
 
