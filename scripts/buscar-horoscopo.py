@@ -13,6 +13,7 @@ texto e no áudio. A fonte não traz cor/número/bicho (e nem sempre traz
 trabalho/sorte): esses itens saem de regra fixa por data+signo — mesmo
 dia e mesmo signo dão sempre o mesmo valor. Fechamento da narração:
 "Narração: taróloga do Portal LivreSom." (matérias seguem "repórter").
+VOZ OFICIAL DO HORÓSCOPO — TRAVA PERMANENTE (correção do Maikon 14/12/2026 20:44: "vc tirou a voz oficial do horoscopo arrume agora"): Homespun Basket (avocado_v2:myrtle), sempre, em todos os 12 signos, todos os dias. Nunca trocar por outra voz nem aceitar substituição silenciosa do TTS — conferir o campo voice retornado; se não for avocado_v2:myrtle, não publicar.
 """
 import hashlib
 import html
