@@ -1480,6 +1480,126 @@
       "slug": "unesc-acao-comavh-parque-prefeitura-criciuma-sabado",
       "origem": "propria",
       "usado_em": "2026-12-14T03:12:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/arroio-do-silva-calendario-verao-2026-2027-ira-31-anos.webp",
+      "sha256": "96b5ea7ab9f6f2f41b3f2d43eb24f61de4554b402fd7161e946ce2339729fddd",
+      "dhash": "3f716d6d33238f9f",
+      "slug": "arroio-do-silva-calendario-verao-2026-2027-ira-31-anos",
+      "origem": "propria",
+      "usado_em": "2026-12-14T12:07:02"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jacinto-machado-orcamento-2027-92-milhoes.webp",
+      "sha256": "4c5c2144aa9e4ec73ad8001096812f076f5a729252e889f40af04d8c5f7f14f7",
+      "dhash": "8480a2a42e2f5409",
+      "slug": "jacinto-machado-orcamento-2027-92-milhoes-lei-1055",
+      "origem": "propria",
+      "usado_em": "2026-12-14T12:07:02"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camerata-di-venezia-passo-de-torres-sabado-19-dezembro.webp",
+      "sha256": "8f99aa94af332a92ef129d7b1898f58c7b3ffdfebe580a90ba0ac0ce5fd7d637",
+      "dhash": "373717160a139793",
+      "slug": "camerata-di-venezia-passo-de-torres-sabado-19-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-14T12:07:02"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/livro-65-anos-sao-joao-do-sul-2-mil-exemplares.webp",
+      "sha256": "5cf6029eaa9db0add3566a6f55ead2a0cabc6dff3b1def0bfee24e4eaa399696",
+      "dhash": "eff7794b2b292905",
+      "slug": "livro-65-anos-sao-joao-do-sul-2-mil-exemplares",
+      "origem": "propria",
+      "usado_em": "2026-12-14T12:07:02"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/defesa-civil-temporais-segunda-frente-fria-sombrio-gaivota.webp",
+      "sha256": "ccc2b0f58f21da45196fc288fed0485516816f7c456a690e4f519e30b5872561",
+      "dhash": "c7761d3929393929",
+      "slug": "defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota",
+      "origem": "propria",
+      "usado_em": "2026-12-14T12:07:02"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-lei-adicional-alimentacao-motoristas-ambulancia.webp",
+      "sha256": "4c3bb0374c50749a077817c7224cd60eb753903cad629ec5eab1cd3498751b0c",
+      "dhash": "072b50500c04363e",
+      "slug": "sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833",
+      "origem": "propria",
+      "usado_em": "2026-12-14T13:06:41"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-chamada-agricultura-familiar-merenda-escolar.webp",
+      "sha256": "0e58391b774d5375d64d454d815c37eec8a0d127166c24ccbefaf6070ad7a761",
+      "dhash": "3e4e6c2e6e6bcbc3",
+      "slug": "sombrio-chamada-publica-agricultura-familiar-merenda-escolar-005",
+      "origem": "propria",
+      "usado_em": "2026-12-14T13:06:41"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.webp",
+      "sha256": "5bfab7838e2bf7641019a09538bbe95076670a0d0b804f405c99e23462a66437",
+      "dhash": "0c148d1d4d4795b8",
+      "slug": "operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados",
+      "origem": "propria",
+      "usado_em": "2026-12-14T13:06:41"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-natal-cersul-morro-grande-19-dezembro.webp",
+      "sha256": "85462557ffe1aaf1e2ce515f7beac1a5e4988c35ef340c7cadcdffdb925453f8",
+      "dhash": "6d2dbdb53535b58f",
+      "slug": "energia-natal-cersul-morro-grande-sabado-19-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-14T13:06:41"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/bom-dia-amesc-2026-12-14.webp",
+      "sha256": "9194605c55acfa25f1923a9477fa180b5f525f7077c272a755928a7edc23fce4",
+      "dhash": "1656070f06060606",
+      "slug": "bom-dia-amesc-2026-12-14",
+      "origem": "propria",
+      "usado_em": "2026-12-14T13:06:41"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jacinto-machado-processo-seletivo-94-vagas.webp",
+      "sha256": "ff79587523d4f4404ec1159fb8c59cd6727c61012b603e48cf96897c48a7eb7f",
+      "dhash": "08019591b6672e39",
+      "slug": "jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-14T18:03:19"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-sindicancia-ciass-acolhimento.webp",
+      "sha256": "b09838dcb11cdfc1455138f6a9156805b5c3b66eaf2dd8717ee870e0c9af55b7",
+      "dhash": "0b07340c2d6c5808",
+      "slug": "turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519",
+      "origem": "propria",
+      "usado_em": "2026-12-14T18:03:19"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/passo-de-torres-projeto-orla-avenida-beira-mar.webp",
+      "sha256": "5600b6d1bf680757f7cd7bd874ba6beffd7654c31e177ca5a0275f17c504dc86",
+      "dhash": "23c3094703294cab",
+      "slug": "passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045",
+      "origem": "propria",
+      "usado_em": "2026-12-14T18:03:19"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/passo-de-torres-pista-skate-bellatorres-reforma.webp",
+      "sha256": "0106c1d83b2a2f712ca052c165a6bd674a7384c6545b6c2789c67598db791d7c",
+      "dhash": "272138b7987c670f",
+      "slug": "passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-14T18:03:19"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/camara-passo-de-torres-abono-servidores-5500.webp",
+      "sha256": "f40caf90db5612a5f012393fbd959b86a131ad333f01537a798014e79b850ee0",
+      "dhash": "10828ac2320f4363",
+      "slug": "camara-passo-de-torres-abono-5500-servidores-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-14T18:03:19"
     }
   ]
 }
