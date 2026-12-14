@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 18:16:56 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:22:56 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Carros por debaixo dos navios: o túnel submerso que vai ligar Itajaí a Navegantes</title>
+<link>https://portal.livresom.com/noticias/tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios.html</guid>
+<pubDate>Mon, 14 Dec 2026 18:25:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Curiosidades</category>
+<category>Santa Catarina</category>
+<description>Sem ponte possível entre o porto e o aeroporto, a travessia do rio Itajaí-Açu será por dentro da água: 548 metros de túnel imerso, a quase 30 metros de profundidade, com financiamento do Banco Mundial já assinado. Santa Catarina se prepara para uma das obras mais curiosas do país: carros passando por debaixo dos navios. Entre Itajaí e Navegantes, onde hoje a travessia do rio Itajaí-Açu depende do ferry boat, o projeto é construir um túnel submerso — uma ligação por dentro da água, sem interromper a passagem dos navios gigantes de um dos maiores complexos portuários do Brasil.</description>
+<enclosure url="https://portal.livresom.com/images/tunel-submerso-itajai-navegantes-projeto-2026.webp" length="112140" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/tunel-submerso-itajai-navegantes-projeto-2026.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Moradores e turistas lotam a beira-mar para apreciar a decoração de Natal de Balneário Gaivota</title>
 <link>https://portal.livresom.com/noticias/moradores-turistas-decoracao-natal-balneario-gaivota.html</link>
@@ -599,18 +611,6 @@
 <description>Evento da Secretaria de Turismo é aberto ao público e marca a chegada da temporada; credenciamento de expositores encerrou no dia 12. ⏳ Validade: evento no sábado, 19/12/2026, a partir das 10h, no Parque da Guarita, em Torres (Prefeitura de Torres). Depois dessa data, considere o aviso encerrado. A Secretaria de Turismo de Torres realiza no sábado (19) o lançamento da Abertura do Verão, no Parque da Guarita. O evento é aberto ao público, com início às 10h, e contará com programação musical e atividades para marcar a chegada da temporada de verão no município, um dos destinos mais procurados do litoral gaúcho e vizinho do Extremo Sul catarinense.</description>
 <enclosure url="https://portal.livresom.com/images/abertura-verao-torres-parque-guarita-v2.webp" length="88518" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/abertura-verao-torres-parque-guarita-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Jacinto Machado tem formatura do 9º ano de três escolas municipais na segunda (14) e do Projeto Mãos que Criam na quinta (17)</title>
-<link>https://portal.livresom.com/noticias/jacinto-machado-formaturas-9o-ano-maos-que-criam.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/jacinto-machado-formaturas-9o-ano-maos-que-criam.html</guid>
-<pubDate>Sun, 13 Dec 2026 09:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Educação</category>
-<category>Jacinto Machado</category>
-<description>Atos oficiais registram as duas cerimônias desta semana; horários e número de formandos não constam nas publicações. ⏳ Validade: formaturas na segunda-feira, 14/12/2026, e na quinta-feira, 17/12/2026, em Jacinto Machado (Diário Oficial dos Municípios de Santa Catarina). Depois dessas datas, considere o aviso encerrado.</description>
-<enclosure url="https://portal.livresom.com/images/formaturas-jacinto-machado-dezembro-v2.webp" length="119062" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/formaturas-jacinto-machado-dezembro-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
