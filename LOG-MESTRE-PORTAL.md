@@ -1726,6 +1726,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: limite diário (429) vigente, com carrossel 20261214-1306 e Reel das 10h em fila pronta; matéria das 12h e atualização do tempo entram na fila sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
-- 14/12/2026 12:02:47 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
-
-- 14/12/2026 12:03:44 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 12:00 (Brasília) — Edição das 12h: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub (Contents API, sem force push): imagem e MP3s primeiro, depois páginas, home-audio.json, feed.xml, sitemaps, cidades/ararangua, arroio-do-silva, gaivota e sombrio, instagram/rotina-log.md, publicar-12h-2026-12-14.py, Log Mestre e noticias.json (commit final e87fcdc5319f). Verificação ao vivo após propagação do deploy (404 transitório nas primeiras tentativas): página da SC-447 HTTP 200 com tamanho igual ao local (16.506 bytes) e exatamente uma meta portal:audio; página do INMET atualizada HTTP 200 com meta apontando para o -v2.mp3 e bloco de atualização das 12h; imagem WebP HTTP 200 (118.382 bytes); MP3s HTTP 200 audio/mpeg com tamanhos iguais aos locais (808.941 e 1.360.173 bytes); noticias.json ao vivo 233 registros, Alpha fixada em 1º (fixado/destaque) e matéria das 12h (SC-447) em 2º; feed.xml ao vivo com primeira entrada = matéria das 12h.
+- IndexNow das 12h: ping das 2 URLs (nova + atualização INMET) aceito (HTTP 200).
+- Instagram: limite diário (429) vigente; matéria das 12h e atualização do tempo em fila pronta atrás do carrossel 20261214-1306 e do Reel das 10h, sem gerar novo. Detalhes em instagram/rotina-log.md.
