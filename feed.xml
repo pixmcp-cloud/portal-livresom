@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 14:00:33 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:59:31 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Jacinto Machado abre quatro processos seletivos com 94 vagas temporárias; inscrições vão até 27 de dezembro</title>
+<link>https://portal.livresom.com/noticias/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro.html</guid>
+<pubDate>Mon, 14 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Jacinto Machado</category>
+<description>Editais nº 01 a 04/2026 abrangem Educação, Saúde, Administração, SAMAE, Obras e Agricultura, com vencimentos de R$ 1.818,41 a R$ 16.707,51 e provas previstas para 9 de janeiro. ⏳ Validade deste aviso: inscrições de segunda-feira, 14/12/2026, até as 18h de domingo, 27/12/2026 (editais nº 01, 02, 03 e 04/2026 do Município de Jacinto Machado). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/jacinto-machado-processo-seletivo-94-vagas.webp" length="112206" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/jacinto-machado-processo-seletivo-94-vagas.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Turvo instaura sindicância para apurar possível irregularidade em recursos da instituição de acolhimento do CIASS</title>
 <link>https://portal.livresom.com/noticias/turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519.html</link>
@@ -599,18 +611,6 @@
 <description>Apresentação do dia 17, às 19h30, integra maratona de nove concertos gratuitos da orquestra. ⏳ Validade: concerto na quinta-feira, 17/12/2026, às 19h30, na Praça do Congresso, em Criciúma (assessoria da Camerata Florianópolis). A Camerata Florianópolis, sob regência do maestro Jeferson Della Rocca, apresenta o Concerto de Natal na Praça do Congresso, em Criciúma, na quinta-feira, 17 de dezembro, às 19h30, com entrada gratuita. A apresentação é uma contratação da Unesc.</description>
 <enclosure url="https://portal.livresom.com/images/camerata-florianopolis-criciuma-natal-v2.webp" length="89546" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/camerata-florianopolis-criciuma-natal-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>CIASS aprova orçamento de R$ 2,5 milhões para 2027, com rateio entre seis municípios do Extremo Sul</title>
-<link>https://portal.livresom.com/noticias/ciass-orcamento-2027-2-5-milhoes-seis-municipios.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ciass-orcamento-2027-2-5-milhoes-seis-municipios.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Política</category>
-<category>Turvo</category>
-<description>Turvo, Jacinto Machado, Meleiro, Timbé do Sul, Morro Grande e Ermo dividem os custos do consórcio. O Consórcio Intermunicipal de Assistência Social e Saúde de Turvo e Municípios Limítrofes, o CIASS, aprovou o orçamento de 2027 no valor de R$ 2,5 milhões. A Resolução nº 07/2026, de 23 de novembro de 2026, estima a receita e fixa a despesa do consórcio para o próximo exercício.</description>
-<enclosure url="https://portal.livresom.com/images/ciass-orcamento-2027-seis-municipios-v2.webp" length="118754" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ciass-orcamento-2027-seis-municipios-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
