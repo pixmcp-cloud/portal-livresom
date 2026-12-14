@@ -36,8 +36,8 @@
     "src": "/audios/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.mp3"
   },
   "alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15": {
-    "seconds": 124.927,
-    "src": "/audios/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15.mp3"
+    "seconds": 183.806,
+    "src": "/audios/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15-v2.mp3"
   },
   "amesc-orcamento-2027-2-93-milhoes-rateio-municipios": {
     "seconds": 111.04,
@@ -114,6 +114,10 @@
   "camaras-passo-torres-sao-joao-sul-mesa-diretora-2027": {
     "seconds": 70.72,
     "src": "/audios/camaras-passo-torres-sao-joao-sul-mesa-diretora-2027.mp3"
+  },
+  "camerata-di-venezia-passo-de-torres-sabado-19-dezembro": {
+    "seconds": 99.632,
+    "src": "/audios/camerata-di-venezia-passo-de-torres-sabado-19-dezembro.mp3"
   },
   "camerata-florianopolis-concerto-natal-criciuma-17-dezembro": {
     "seconds": 78.04,
@@ -263,6 +267,10 @@
     "seconds": 120.2,
     "src": "/audios/defesa-civil-temporais-isolados-domingo-13-sul-sc.mp3"
   },
+  "defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota": {
+    "seconds": 222.404,
+    "src": "/audios/defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota.mp3"
+  },
   "dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro": {
     "seconds": 75.2,
     "src": "/audios/dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro.mp3"
@@ -274,6 +282,10 @@
   "dsc-rede-radios-sete-emissoras-criciuma-ararangua": {
     "seconds": 62.84,
     "src": "/audios/dsc-rede-radios-sete-emissoras-criciuma-ararangua.mp3"
+  },
+  "energia-natal-cersul-morro-grande-sabado-19-dezembro": {
+    "seconds": 119.572,
+    "src": "/audios/energia-natal-cersul-morro-grande-sabado-19-dezembro.mp3"
   },
   "enfermeiras-balneario-gaivota-curso-manejo-clinico-aps-florianopolis": {
     "seconds": 97.102,
@@ -426,6 +438,10 @@
   "licitacao-rodovia-acesso-ii-sombrio-gaivota": {
     "seconds": 53.52,
     "src": "/audios/licitacao-rodovia-acesso-ii-sombrio-gaivota.mp3"
+  },
+  "livro-65-anos-sao-joao-do-sul-2-mil-exemplares": {
+    "seconds": 102.416,
+    "src": "/audios/livro-65-anos-sao-joao-do-sul-2-mil-exemplares.mp3"
   },
   "livro-associacao-coral-criciuma-60-anos-joice-quadros": {
     "seconds": 69.52,
@@ -882,13 +898,5 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
-  },
-  "defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota": {
-    "seconds": 222.4,
-    "src": "/audios/defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota.mp3"
-  },
-  "energia-natal-cersul-morro-grande-sabado-19-dezembro": {
-    "seconds": 119.57,
-    "src": "/audios/energia-natal-cersul-morro-grande-sabado-19-dezembro.mp3"
   }
 }
