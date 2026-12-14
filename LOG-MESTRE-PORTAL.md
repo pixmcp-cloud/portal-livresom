@@ -1996,3 +1996,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Sincronização: brasil-e-mundo.html local idêntico ao servido ao vivo antes da edição; sem force push, identidade/feed regional intactos.
 - Auditoria visual real com screenshots renderizados e olhados (sessao-limpa-20261214/): PC 1920, tablet 834 e mobile 390 — sem contagem/botões removidos, tudo dentro da tela, sem overflow. Validações portal_identity --check PASS e editorial_municipal PASS. Publicação/verificação ao vivo na entrada seguinte.
 - Publicação/verificação ao vivo: commit 3b8dd4a0541d; sessão servida idêntica ao local (md5 igual), sem "Copiar link"/contagem, Ouvir tudo presente. IndexNow da sessão na execução.
+
+## 2026-12-14 20:13 (Brasília) — Padrão sonoro: silêncio após o sino de 2s para 1s (ordem do Maikon)
+- Maikon: "nos áudios q tem o sino e 3 segundos mude para 1 segundo após o sino". Novo padrão das matérias individuais, horóscopo e sessão Brasil e Mundo: sino cristalino 3s + 1s de silêncio + narração 1.15x. Reel de resumo segue sem sino. Áudios já publicados não regenerados — vale daqui pra frente.
+- Atualizados: script ~/workspace/scripts/prefixar-sinal-portal.py (atrim do silêncio 2→1, docstring e print), ORDEM-MESTRE-EDITORIAL.md, ORDEM-MESTRE-MUSE.md, BRASIL-E-MUNDO.md, docs/MUSE-AUDIO.md e corpos dos crons (edição horária, Brasil e Mundo e Reel resumo). Teste do script com amostra: saída 5,74s (sino 3s + 1s + narração de 2s a 1.15x), narração entrando aos 4,0s no silencedetect.
