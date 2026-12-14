@@ -1924,4 +1924,6 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - "hr10:38" corrigido de vez: a causa era o JS inline da home acrescentando " hr"+hora (o portal-cards.js já estava corrigido); agora formata "11/12/2026 · 10:38" e limpa qualquer "hr" herdado. Resumo/subtítulo da matéria fixada da Alpha completados (estavam cortados em "Balneário Gaivo").
 - Auditoria visual com screenshots locais (feed-responsivo-20261214/): home em 1920/1366/834/390 — menu em uma linha no PC/tablet, sem overflow nem sobreposição, Alpha fixada primeiro card, hora limpa. Validações: portal_identity --check PASS (281 páginas), editorial_municipal PASS, verify_portal PASS (247 registros). Publicação e verificação ao vivo na entrada seguinte.
 
-- 14/12/2026 19:41:15 BRT — TV AMESC automático: 1 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 19:39 (Brasília) — Feed/home: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub Git API (sem force push, commit 1ccda0ada252 sobre a main 97ab3036bc65): index.html, noticias.json, Log Mestre e script.
+- Verificação ao vivo após deploy: home servida com o CSS novo do feed, nenhum "' hr'+hora" no HTML servido, noticias.json 247 registros com Alpha fixada em 1º e resumo completado. IndexNow home HTTP 200.
