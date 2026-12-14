@@ -55,6 +55,10 @@
     "seconds": 74.697,
     "src": "/audios/ararangua-aldir-blanc-resultado-preliminar-1-fase.mp3"
   },
+  "arroio-do-silva-calendario-verao-2026-2027-ira-31-anos": {
+    "seconds": 154.939,
+    "src": "/audios/arroio-do-silva-calendario-verao-2026-2027-ira-31-anos.mp3"
+  },
   "arroio-do-silva-proibe-cigarro-vape-playgrounds": {
     "seconds": 45.32,
     "src": "/audios/arroio-do-silva-proibe-cigarro-vape-playgrounds.mp3"
@@ -82,6 +86,14 @@
   "balneario-gaivota-cacs-fundeb-mandato-2027-2030-decreto-098": {
     "seconds": 53.64,
     "src": "/audios/balneario-gaivota-cacs-fundeb-mandato-2027-2030-decreto-098.mp3"
+  },
+  "balneario-gaivota-furgao-adaptado-transporte-animais-contrato-23-2026": {
+    "seconds": 114.02,
+    "src": "/audios/balneario-gaivota-furgao-adaptado-transporte-animais-contrato-23-2026.mp3"
+  },
+  "balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro": {
+    "seconds": 103.967,
+    "src": "/audios/balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro.mp3"
   },
   "bom-dia-amesc-2026-12-13": {
     "seconds": 228.16,
@@ -415,6 +427,10 @@
     "seconds": 70.488,
     "src": "/audios/jacinto-machado-formaturas-9o-ano-maos-que-criam-v2.mp3"
   },
+  "jacinto-machado-orcamento-2027-92-milhoes-lei-1055": {
+    "seconds": 82.244,
+    "src": "/audios/jacinto-machado-orcamento-2027-92-milhoes-lei-1055.mp3"
+  },
   "jerva-gaivota-quarto-lugar-72-pontos-2026": {
     "seconds": 80.48,
     "src": "/audios/jerva-gaivota-quarto-lugar-72-pontos-2026.mp3"
@@ -562,6 +578,10 @@
   "operacao-alem-da-divisa-passo-de-torres-torres": {
     "seconds": 118.52,
     "src": "/audios/operacao-alem-da-divisa-passo-de-torres-torres.mp3"
+  },
+  "operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados": {
+    "seconds": 168.247,
+    "src": "/audios/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.mp3"
   },
   "operacao-verao-bombeiros-rs-18-dezembro-torres": {
     "seconds": 128.76,
@@ -791,9 +811,17 @@
     "seconds": 62.6,
     "src": "/audios/sombrio-chamada-publica-agricultura-familiar-merenda-escolar.mp3"
   },
+  "sombrio-chamada-publica-agricultura-familiar-merenda-escolar-005": {
+    "seconds": 85.231,
+    "src": "/audios/sombrio-chamada-publica-agricultura-familiar-merenda-escolar-005.mp3"
+  },
   "sombrio-creditos-suplementares-1-711-milhao-saude-125-mil": {
     "seconds": 68.48,
     "src": "/audios/sombrio-creditos-suplementares-1-711-milhao-saude-125-mil.mp3"
+  },
+  "sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833": {
+    "seconds": 73.687,
+    "src": "/audios/sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833.mp3"
   },
   "stjd-multa-criciuma-10-mil-suspende-tres-profissionais": {
     "seconds": 76.48,
@@ -898,25 +926,5 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
-  },
-  "arroio-do-silva-calendario-verao-2026-2027-ira-31-anos": {
-    "seconds": 154.94,
-    "src": "/audios/arroio-do-silva-calendario-verao-2026-2027-ira-31-anos.mp3"
-  },
-  "jacinto-machado-orcamento-2027-92-milhoes-lei-1055": {
-    "seconds": 82.24,
-    "src": "/audios/jacinto-machado-orcamento-2027-92-milhoes-lei-1055.mp3"
-  },
-  "operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados": {
-    "seconds": 168.25,
-    "src": "/audios/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.mp3"
-  },
-  "sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833": {
-    "seconds": 73.69,
-    "src": "/audios/sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833.mp3"
-  },
-  "sombrio-chamada-publica-agricultura-familiar-merenda-escolar-005": {
-    "seconds": 85.23,
-    "src": "/audios/sombrio-chamada-publica-agricultura-familiar-merenda-escolar-005.mp3"
   }
 }
