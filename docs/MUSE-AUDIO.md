@@ -2,6 +2,7 @@
 
 1. Antes de editar, sincronize a branch main oficial e leia LOG-MESTRE-PORTAL.md. Preserve o layout, páginas anteriores e recursos homologados.
 2. Produza uma narração fiel ao texto final da reportagem, em português brasileiro, com a identidade sonora aprovada. Não acrescente fatos nem vozes de terceiros sem direitos. O áudio é conteúdo editorial produzido pelo Muse, não uma chamada de TTS do portal.
+2b. Identidade sonora das matérias individuais, horóscopo e sessão Brasil e Mundo: sino cristalino de 3 segundos + 1 segundo de silêncio (ordem do Maikon 14/12/2026 20:13; era 2s) + narração em 1.15x, via `~/workspace/scripts/prefixar-sinal-portal.py`. Reel de resumo segue sem sino. Áudios já publicados não são regenerados por essa mudança.
 3. Exporte um MP3 válido, recomendado mono, 44,1 ou 24 kHz, 48–96 kb/s, volume uniforme, sem música que prejudique a compreensão. Limite de publicação: 20 MiB por arquivo. Confira duração e decodificação (por exemplo ffprobe e ffmpeg), escute nomes, números e localidades.
 4. Para uma matéria noticias/exemplo.html, grave audios/exemplo.mp3 no mesmo repositório. Adicione no head da página exatamente uma declaração:
    ```html
