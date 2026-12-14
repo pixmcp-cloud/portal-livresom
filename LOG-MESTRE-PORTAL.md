@@ -1851,3 +1851,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Publicação via GitHub Contents API (sem force push; commit final do botão fd7a4a8a81bf): capas, MP3s, 3 páginas de matéria, brasil-e-mundo.html, brasil-mundo.json, BRASIL-E-MUNDO.md, script, sitemap.xml, index.html e Log Mestre.
 - Verificação ao vivo: botão 🌎 BRASIL E MUNDO presente no HTML da home servida (pl-brasil-mundo-btn, logo abaixo do menu, menu Início/Política/Esporte/Tempo/Mais intacto, Alpha fixada); /brasil-e-mundo.html HTTP 200 com cabeçalho premium e abas; 3 matérias HTTP 200; 3 MP3s HTTP 200 audio/mpeg com tamanhos iguais aos locais (772.461, 757.293 e 696.237 bytes); noticias.json ao vivo 246 registros, Alpha em 1º, zero vazamento Brasil/Mundo; feed.xml regional sem Brasil/Mundo.
 - IndexNow: ping das 4 URLs novas aceito (HTTP 200).
+
+## 2026-12-14 18:30 (Brasília) — Túnel submerso: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub Contents API (sem force push, commit final 7b429310bb2b): capa, MP3, página, home-audio.json, feed.xml, sitemaps, script, Log Mestre, noticias.json. Verificação ao vivo após propagação: página HTTP 200 com efeitos escopados, noticias.json 246 registros com a matéria em 2º (Alpha fixada em 1º). IndexNow: ping da URL aceito (HTTP 200).
+- Instagram @portal.livresom: Reel e story prontos barrados por limite diário (429) — em fila pronta registrada no rotina-log, sem insistir/duplicar.
+- Facebook: vídeo publicado na página Portal LivreSom https://facebook.com/reel/1477317163904846/ e compartilhado na Telemensagem Alpha (sem preços) https://facebook.com/100079150925190/posts/pfbid0wecsE7Nxj6nPqAVpBNYa4CrndQZV29UDkeFGnPgPSanmR4Y75hg4Tv7fWtfMgwbJl/
