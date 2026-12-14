@@ -36,8 +36,8 @@
     "src": "/audios/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.mp3"
   },
   "alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15": {
-    "seconds": 183.806,
-    "src": "/audios/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15-v2.mp3"
+    "seconds": 242.65,
+    "src": "/audios/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15-v3.mp3"
   },
   "amesc-orcamento-2027-2-93-milhoes-rateio-municipios": {
     "seconds": 111.04,
@@ -416,8 +416,8 @@
     "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v2.mp3"
   },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
-    "seconds": 126.84,
-    "src": "/audios/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul.mp3"
+    "seconds": 147.37,
+    "src": "/audios/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul-v2.mp3"
   },
   "jacinto-machado-46-medalhas-festival-kiai-karate-turvo": {
     "seconds": 62.4,
@@ -930,5 +930,9 @@
   "sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro": {
     "seconds": 101.03,
     "src": "/audios/sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro.mp3"
+  },
+  "camara-passo-de-torres-abono-5500-servidores-dezembro": {
+    "seconds": 80.67,
+    "src": "/audios/camara-passo-de-torres-abono-5500-servidores-dezembro.mp3"
   }
 }
