@@ -91,6 +91,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -1564,30 +1570,6 @@
     <loc>https://portal.livresom.com/noticias/proerd-passo-torres-251-alunos.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/stf-escala-5x2-tres-votos-transicao-quarta-feira.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/lula-g20-miami-critica-tarifas-discurso-cupula.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/terremoto-china-62-mortos-resgate-neve-gansu.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
