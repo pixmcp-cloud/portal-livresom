@@ -882,5 +882,13 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
+  },
+  "defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota": {
+    "seconds": 222.4,
+    "src": "/audios/defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota.mp3"
+  },
+  "energia-natal-cersul-morro-grande-sabado-19-dezembro": {
+    "seconds": 119.57,
+    "src": "/audios/energia-natal-cersul-morro-grande-sabado-19-dezembro.mp3"
   }
 }
