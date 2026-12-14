@@ -412,8 +412,8 @@
     "src": "/audios/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo-v2.mp3"
   },
   "inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota": {
-    "seconds": 158.011,
-    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota.mp3"
+    "seconds": 169.94,
+    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v2.mp3"
   },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
     "seconds": 126.84,
@@ -926,5 +926,9 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
+  },
+  "sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro": {
+    "seconds": 101.03,
+    "src": "/audios/sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro.mp3"
   }
 }
