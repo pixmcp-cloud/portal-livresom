@@ -26,7 +26,7 @@ def call(method, path, payload=None):
         return read_json_response(r)
 head = call("GET", "/git/ref/heads/main")["object"]["sha"]
 print("main atual:", head[:12])
-assert head.startswith("9b0d20a0f376"), f"main mudou: {head} — re-sincronizar antes de publicar"
+assert head.startswith("9fdc652f9828"), f"main mudou: {head} — re-sincronizar antes de publicar"
 base_tree = call("GET", f"/git/commits/{head}")["tree"]["sha"]
 tree = []
 for rel in arquivos:
