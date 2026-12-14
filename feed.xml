@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:01:45 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 09:08:40 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Operação Sala Vazia: escola de fachada teria vendido quase 5 mil diplomas falsos, apura o Ministério Público</title>
+<link>https://portal.livresom.com/noticias/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.html</guid>
+<pubDate>Mon, 14 Dec 2026 09:10:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Região</category>
+<description>GAECO cumpriu 18 mandados em Sul Brasil e Ribeirão Preto, prendeu o principal investigado e afastou nove servidores; Justiça bloqueou até R$ 18 milhões em bens dos investigados. Quase 5 mil certificados de conclusão dos ensinos fundamental e médio teriam sido vendidos sem que os compradores frequentassem uma única aula. É o que apura o Ministério Público de Santa Catarina na Operação Sala Vazia, deflagrada na quarta-feira, 9 de dezembro, pelo Grupo de Atuação Especial de Combate às Organizações Criminosas, o GAECO, em apoio à Promotoria de Justiça da Comarca de Modelo.</description>
+<enclosure url="https://portal.livresom.com/images/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.webp" length="79878" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Verão 2026/2027 do Arroio do Silva tem IRA! nos 31 anos do município, em 29 de dezembro, e programação até o Carnarroio</title>
 <link>https://portal.livresom.com/noticias/arroio-do-silva-calendario-verao-2026-2027-ira-31-anos.html</link>
@@ -599,18 +611,6 @@
 <description>Mobilização da Amrec, da Amesc e da Acic foi apresentada em vídeo divulgado na sexta-feira. Prefeitos dos 12 municípios da Associação dos Municípios da Região Carbonífera, a Amrec, representantes do Extremo Sul catarinense e lideranças empresariais se uniram para defender a criação de uma rota aérea direta entre Forquilhinha e São Paulo. A mobilização foi apresentada em um vídeo divulgado na sexta-feira, dia 11 de dezembro, com argumentos ligados ao desenvolvimento econômico, à atração de investimentos e ao turismo.</description>
 <enclosure url="https://portal.livresom.com/images/prefeitos-sul-sc-voo-direto-forquilhinha-sao-paulo-v2.webp" length="102640" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/prefeitos-sul-sc-voo-direto-forquilhinha-sao-paulo-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Turvo fica em 3º lugar no Sub-9 da Copa Litoral, com melhor ataque e melhor defesa</title>
-<link>https://portal.livresom.com/noticias/turvo-sub9-terceiro-lugar-copa-litoral-melhor-ataque-defesa.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/turvo-sub9-terceiro-lugar-copa-litoral-melhor-ataque-defesa.html</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Turvo</category>
-<description>Na primeira participação na competição, em Guaratuba, equipe fez 22 gols e sofreu apenas um. A equipe Sub-9 de Turvo conquistou o terceiro lugar na 11ª Copa Litoral, disputada entre os dias 4 e 6 de dezembro em Guaratuba, no litoral paranaense. Foi a primeira participação do município na competição.</description>
-<enclosure url="https://portal.livresom.com/images/turvo-sub9-copa-litoral-terceiro-lugar.webp" length="120678" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/turvo-sub9-copa-litoral-terceiro-lugar.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

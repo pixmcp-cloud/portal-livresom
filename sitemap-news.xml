@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:10:00-03:00</news:publication_date>
+      <news:title>Operação Sala Vazia: escola de fachada teria vendido quase 5 mil diplomas falsos, apura o Ministério Público</news:title>
+      <news:keywords>Região, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/arroio-do-silva-calendario-verao-2026-2027-ira-31-anos.html</loc>
     <news:news>
       <news:publication>
