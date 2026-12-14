@@ -412,8 +412,8 @@
     "src": "/audios/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo-v2.mp3"
   },
   "inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota": {
-    "seconds": 169.94,
-    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v2.mp3"
+    "seconds": 209.0,
+    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v3.mp3"
   },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
     "seconds": 187.54,
@@ -950,5 +950,17 @@
   "jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro": {
     "seconds": 224.21,
     "src": "/audios/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro.mp3"
+  },
+  "balneario-gaivota-saude-horarios-especiais-fim-de-ano": {
+    "seconds": 108.16,
+    "src": "/audios/balneario-gaivota-saude-horarios-especiais-fim-de-ano.mp3"
+  },
+  "ararangua-operacao-quinta-roda-prf-carretas-adulteradas": {
+    "seconds": 84.37,
+    "src": "/audios/ararangua-operacao-quinta-roda-prf-carretas-adulteradas.mp3"
+  },
+  "torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes": {
+    "seconds": 137.25,
+    "src": "/audios/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.mp3"
   }
 }
