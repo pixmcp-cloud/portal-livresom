@@ -2,19 +2,6 @@
   "version": 1,
   "items": [
     {
-      "platform": "instagram",
-      "id": "Dg3cy_Axzh8",
-      "title": "Curiosidade: voo de paramotor mostra centenas de casas abandonadas em Altamira (PA) — vídeo de Leo No Ar (@noarparamotor)",
-      "source": "Leo No Ar (@noarparamotor)",
-      "city": "Curiosidade",
-      "published": "2026-12-12",
-      "url": "https://www.instagram.com/reel/Dg3cy_Axzh8/",
-      "origin": "editorial",
-      "embed": false,
-      "reviewed": true,
-      "source_evidence": "https://www.instagram.com/reel/Dg3cy_Axzh8/"
-    },
-    {
       "platform": "youtube",
       "id": "lqGziwrpdOY",
       "title": "Post Notícias | DIA 11 DE DEZEMBRO DE 2026",
@@ -39,6 +26,19 @@
       "url": "https://www.instagram.com/reel/Dg266XXTIcS/",
       "origin": "editorial",
       "embed": false
+    },
+    {
+      "platform": "instagram",
+      "id": "Dg3cy_Axzh8",
+      "title": "Curiosidade: voo de paramotor mostra centenas de casas abandonadas em Altamira (PA) — vídeo de Leo No Ar (@noarparamotor)",
+      "source": "Leo No Ar (@noarparamotor)",
+      "city": "Curiosidade",
+      "published": "2026-12-12",
+      "url": "https://www.instagram.com/reel/Dg3cy_Axzh8/",
+      "origin": "editorial",
+      "embed": false,
+      "reviewed": true,
+      "source_evidence": "https://www.instagram.com/reel/Dg3cy_Axzh8/"
     },
     {
       "platform": "youtube",
@@ -211,7 +211,7 @@
       "available": true
     }
   ],
-  "checked_at": "2026-12-13T17:02:04.058613+00:00",
+  "checked_at": "2026-12-14T03:11:09.026054+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
