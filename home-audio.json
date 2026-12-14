@@ -416,8 +416,8 @@
     "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v2.mp3"
   },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
-    "seconds": 147.37,
-    "src": "/audios/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul-v2.mp3"
+    "seconds": 187.54,
+    "src": "/audios/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul-v3.mp3"
   },
   "jacinto-machado-46-medalhas-festival-kiai-karate-turvo": {
     "seconds": 62.4,
@@ -934,5 +934,17 @@
   "camara-passo-de-torres-abono-5500-servidores-dezembro": {
     "seconds": 80.67,
     "src": "/audios/camara-passo-de-torres-abono-5500-servidores-dezembro.mp3"
+  },
+  "turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519": {
+    "seconds": 82.08,
+    "src": "/audios/turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519.mp3"
+  },
+  "passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045": {
+    "seconds": 73.38,
+    "src": "/audios/passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045.mp3"
+  },
+  "passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro": {
+    "seconds": 90.61,
+    "src": "/audios/passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro.mp3"
   }
 }
