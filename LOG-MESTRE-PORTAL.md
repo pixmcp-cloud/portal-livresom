@@ -1699,6 +1699,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: story das 09h segue em fila do limite diário (429); nesta edição, tentar primeiro a fila pronta sem regerar; se barrar de novo, matérias das 10h entram na fila sem gerar carrossel novo. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h). Resultado em instagram/rotina-log.md.
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
-- 14/12/2026 10:03:29 BRT — TV AMESC automático: 1 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
-
-- 14/12/2026 10:04:30 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 10:00 (Brasília) — Edição das 10h: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub (Contents API, sem force push): imagens e MP3s primeiro, depois páginas, home-audio.json, feed.xml, sitemaps, cidades/sombrio.html, Log Mestre e noticias.json (commit final d0c36725067b). Verificação ao vivo após propagação do deploy: páginas das 2 matérias HTTP 200 com tamanhos iguais aos locais (15.625 e 15.729 bytes); imagens WebP HTTP 200 (117.382 e 99.418 bytes); MP3s HTTP 200 audio/mpeg com tamanhos iguais (590.253 e 682.605 bytes); noticias.json ao vivo 230 registros, Alpha fixada em 1º (fixado/destaque) e matéria das 10h (motoristas de ambulância de Sombrio) em 2º; feed.xml ao vivo idêntico ao local, primeira entrada = matéria das 10h.
+- IndexNow das 10h: duas tentativas de ping das 2 URLs novas falharam com conexão encerrada pelo servidor (RemoteDisconnected) — registrado; falha do ping não desfaz a edição.
+- Instagram: story da fila das 09h publicado (media_fbid 18117157397206199); carrossel 20261214-1306 gerado uma vez, limpo e conferido, mas barrado por limite diário (429) — fila pronta guardada sem regerar. Detalhes em instagram/rotina-log.md.
