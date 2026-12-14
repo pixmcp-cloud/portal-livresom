@@ -48,6 +48,9 @@ if blob_sha(local_log) != remote['LOG-MESTRE-PORTAL.md'] and not local_log.start
             ini = local_log.rfind(b"\n## ", 0, local_log.index(titulo))
             fim = local_log.find(b"\n## ", local_log.index(titulo))
             extra += local_log[ini:fim if fim != -1 else len(local_log)]
+    nota = b"- Nota capas de v\xc3\xaddeo"
+    if nota not in rem_log and nota in local_log:
+        extra += b"\n" + local_log[local_log.rfind(b"\n", 0, local_log.index(nota))+1:]
     staging['LOG-MESTRE-PORTAL.md'] = rem_log + extra
     print("LOG reconciliado sobre a main (+%d bytes)" % len(extra))
 # tv-amesc.json: main vigente + thumbnail em todos
