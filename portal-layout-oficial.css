@@ -225,3 +225,9 @@ html[data-portal-theme="diversity"] #inicio .news-card:not(.card-fixado):nth-chi
 html[data-portal-theme="diversity"] #inicio .sidebar>section,html[data-portal-theme="diversity"] #inicio .sidebar .latest,html[data-portal-theme="diversity"] #inicio .sidebar .service-box{background:#f3e9ff;border-color:#cbb6e9}
 html[data-portal-theme="diversity"] #inicio .footer{background:linear-gradient(110deg,#ffe8ed,#fff1cd,#e1f5e8,#e4eeff,#f3e9ff);color:#242136}
 html[data-portal-theme="diversity"] #inicio button:focus-visible,html[data-portal-theme="diversity"] #inicio input:focus-visible,html[data-portal-theme="diversity"] #inicio select:focus-visible{outline-color:#6e3bab}
+
+/* Contraste do menu mesmo sem .pl-nav-ready (JS em cache/atrasado): nunca branco sobre claro. */
+html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav{background:#fff}
+html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav .nav-link{color:#222}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav{background:#fff8fb}
+html[data-portal-theme="diversity"] #inicio .masthead .main-nav .nav-link{color:#4a2a6b}

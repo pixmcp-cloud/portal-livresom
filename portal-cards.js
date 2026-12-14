@@ -10,7 +10,7 @@
   function formatarDataHora(r) {
     var p = String(r.data || '').split('-');
     var d = p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : (r.data || '');
-    return r.hora ? d + ' hr' + r.hora : d;
+    return r.hora ? d + ' \u00b7 ' + r.hora : d;
   }
   function urlMateria(r) { return window.PortalMunicipios.url(r); }
   function urlImagem(r) {

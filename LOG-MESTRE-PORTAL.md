@@ -1883,4 +1883,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Acesso agora é ícone "Brasil e Mundo" dentro da grade do menu Mais (após TV AMESC, junto de Polícia/Escolas/AMESC/Cidades/Horóscopo/Vídeos), hexágono em linha no padrão dos demais ícones, clicável para /brasil-e-mundo.html — vale para home e páginas internas (portal-nav.js com 12 itens).
 - Área, capa oficial, voz exclusiva e isolamento do feed regional intactos. Regra registrada em BRASIL-E-MUNDO.md. Validações e verificação ao vivo na entrada seguinte.
 
-- 14/12/2026 19:01:15 BRT — TV AMESC automático: 6 novos vídeos; 21 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 19:02 (Brasília) — Brasil e Mundo no Mais + contraste do menu + hora do card (correções do Maikon)
+- Publicação da correção das 18:56: commits 901a789b2eb9 (ícone no Mais, sem pílula) e d7643b95580a (portal-nav.js v8 nas 283 páginas — o CDN mantém cache de 7 dias do v7, cujo JS antigo exigia 11 itens e quebraria o menu com 12; contrato de identidade atualizado para v8 com migração v5/v6/v7).
+- Regressão do screenshot das 18:57 (Modo Diversidade): ícones/rótulos do menu brancos sobre fundo claro — causa: cores do tema dependiam de .pl-nav-ready, ausente enquanto o JS antigo estava em cache. Correção: fallback de contraste em portal-layout-oficial.css (menu claro/diversidade com texto escuro mesmo sem .pl-nav-ready) + versão nova do CSS; temas claro, escuro e Diversidade conferidos no código.
+- Card fixado mostrava "hr10:38": portal-cards.js formatava data + " hr" + hora. Corrigido para "11/12/2026 · 10:38" + versão nova do JS.
+- Regra permanente reafirmada: Brasil e Mundo é área secreta, acesso somente pelo ícone dentro do Mais; nenhum botão/pílula visível na entrada da home.
+- Validações e verificação ao vivo na entrada seguinte.
