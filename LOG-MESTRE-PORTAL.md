@@ -1766,3 +1766,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
 - 14/12/2026 15:01:40 BRT — TV AMESC automático: 0 novos vídeos; 17 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 14/12/2026 15:03:07 BRT — TV AMESC automático: 0 novos vídeos; 17 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
