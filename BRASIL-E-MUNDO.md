@@ -65,3 +65,14 @@ padrão sino 3s + 2s de silêncio + 1,15x + fechamento
 "Narração: repórter do Portal LivreSom.". Nunca usar esta voz fora
 da sessão (feed regional segue com as vozes-âncora por categoria)
 nem outra voz dentro da sessão, sem ordem expressa dele.
+
+## Responsivo da sessão — PC, tablet e mobile (ordem do Maikon, 14/12/2026 19:33–19:34)
+A página da área e as matérias da sessão são desenhadas para os três
+tamanhos, por breakpoint: PC capa larga inteira com respiro, abas em
+linha e grade de matérias em 3 colunas; tablet grade em 2 colunas e
+menu compacto em uma linha; mobile capa empilhada inteira, abas
+tocáveis, lista em 1 coluna e acesso pelo ícone no menu Mais.
+Texto/abas nunca sobre a capa oficial. Toda matéria nova da sessão
+inclui o CSS de menu PC/tablet em uma linha (mesmo bloco das matérias
+da estreia) e passa por auditoria visual PC + tablet + mobile antes
+de publicar (regra geral na ORDEM-MESTRE-MUSE.md).
