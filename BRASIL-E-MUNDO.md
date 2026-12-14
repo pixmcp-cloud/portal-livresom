@@ -76,3 +76,13 @@ Texto/abas nunca sobre a capa oficial. Toda matéria nova da sessão
 inclui o CSS de menu PC/tablet em uma linha (mesmo bloco das matérias
 da estreia) e passa por auditoria visual PC + tablet + mobile antes
 de publicar (regra geral na ORDEM-MESTRE-MUSE.md).
+
+## Sem meta-linguagem na página pública (correção do Maikon, 14/12/2026 19:44)
+Nenhum texto público da sessão explica método ou critério ("só o que é
+ultra importante", "fora do feed", "sem fofoca/crime comum/política
+miúda", "curadoria"): a página mostra capa oficial, abas e matérias,
+e pronto. Matéria da sessão nasce sem bloco hero de apresentação.
+Critério editorial é regra interna (este arquivo e a rotina), nunca
+texto para o leitor. Vale para todo o Portal: linguagem jornalística
+humana, sem comentário de IA/método em matéria, página, legenda,
+áudio ou canal.
