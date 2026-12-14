@@ -1,4 +1,4 @@
-/* Single home player; recordings are never generated here. */
+/* Single home player; recordings are never generated here. A Rádio 100,7 é do portal-radio.js (persistente entre páginas); tocar notícia aqui pausa a rádio e vice-versa. */
 (()=>{
 'use strict';
 const audio=new Audio();audio.preload='none';
@@ -9,26 +9,6 @@ const elements=new Map();
 // Queue shares the existing audio element. No second player or generated audio.
 let selection={key:"",slugs:[]},queue=null;
 const queueButton=document.getElementById('pl-play-all'),queueStatus=document.getElementById('pl-sequence-status');
-const radioButton=document.getElementById('pl-radio-play'),radioFeedback=document.getElementById('pl-radio-feedback'),radioFallback=document.getElementById('pl-radio-fallback');
-const radioURL='https://cast2.youngtech.radio.br:8320/radio';
-let radio=false,radioTimer=null;
-function radioUI(state,message=''){
- if(radioButton){radioButton.dataset.state=state;radioButton.setAttribute('aria-pressed',String(state==='playing'));radioButton.setAttribute('aria-label',state==='playing'||state==='loading'?'Parar Som Maior 100,7 FM':'Ouvir Som Maior 100,7 FM');radioButton.querySelector('span').textContent=state==='playing'?'Ⅱ':state==='loading'?'…':'▶'}
- if(radioFeedback){radioFeedback.textContent=message;radioFeedback.hidden=!message}
- if(radioFallback)radioFallback.hidden=state!=='error';
-}
-function radioError(token){if(token!==serial||!radio)return;stop();radioUI('error','Sinal indisponível. Tente novamente ou acesse a emissora.')}
-function radioToggle(){
- if(radio){stop();return}
- stop();radio=true;const token=serial;radioUI('loading','Conectando à Som Maior 100,7 FM…');
- radioTimer=setTimeout(()=>radioError(token),15000);
- audio.src=radioURL;audio.play().catch(()=>radioError(token));
-}
-radioButton?.addEventListener('click',radioToggle);
-audio.addEventListener('playing',()=>{if(radio){clearTimeout(radioTimer);radioTimer=null;radioUI('playing','Você está ouvindo Som Maior 100,7 FM · Criciúma')}});
-audio.addEventListener('waiting',()=>{if(radio){radioUI('loading','Reconectando à Som Maior…');clearTimeout(radioTimer);const token=serial;radioTimer=setTimeout(()=>radioError(token),15000)}});
-audio.addEventListener('pause',()=>{if(radio)stop()});
-
 function queueUI(message){
  if(queueButton){queueButton.disabled=!selection.slugs.length;queueButton.setAttribute('aria-pressed',String(!!queue&&!audio.paused));queueButton.textContent=queue?(current?(audio.paused?'▶ Continuar notícias':'Ⅱ Pausar notícias'):'Cancelar sequência'):'▶ Play todas as notícias'}
  if(queueStatus){if(message!==undefined)queueStatus.textContent=message;queueStatus.hidden=!queueStatus.textContent}
@@ -85,7 +65,7 @@ function update(slug){
  item.button.setAttribute('aria-pressed',String(playing));
  if(active&&Number.isFinite(audio.duration)&&audio.duration>0)item.button.style.setProperty('--played',(100*audio.currentTime/audio.duration)+'%');else item.button.style.setProperty('--played','0%');
 }
-function stop(keepQueue=false){serial++;if(!keepQueue)queue=null;const old=current;current=null;radio=false;clearTimeout(radioTimer);radioTimer=null;radioUI('idle');audio.pause();audio.removeAttribute('src');audio.load();if(old)update(old.slug);queueUI('')}
+function stop(keepQueue=false){serial++;if(!keepQueue)queue=null;const old=current;current=null;audio.pause();audio.removeAttribute('src');audio.load();if(old)update(old.slug);queueUI('')}
 async function refresh(){
  if(catalogPromise)return catalogPromise;
  catalogPromise=fetch('/home-audio.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{catalog=Object.fromEntries(Object.entries(d).filter(([slug,x])=>/^[a-z0-9-]+$/.test(slug)&&valid(slug,x)&&Number.isFinite(x.seconds)&&x.seconds>0));for(const slug of elements.keys())update(slug)}).catch(()=>{}).finally(()=>{catalogPromise=null});
@@ -107,7 +87,7 @@ async function toggle(slug,item){
 }
 function fail(){const item=current?.item;if(!item)return;stop();item.label.textContent='TENTAR NO ARTIGO';item.button.dataset.failed='1';item.duration.textContent='';item.button.setAttribute('aria-label','Abrir leitor da notícia: '+item.title)}
 for(const e of ['play','pause','ended','loadedmetadata','durationchange','timeupdate'])audio.addEventListener(e,()=>{if(current){if(Number.isFinite(audio.duration)&&audio.duration>0)catalog[current.slug]={src:new URL(audio.src).pathname,seconds:audio.duration};update(current.slug)}});
-audio.addEventListener('ended',()=>{if(radio)radioError(serial);else if(queue&&current)advanceQueue()});audio.addEventListener('error',()=>{if(radio)radioError(serial);else if(current){if(queue)skipQueue(serial);else fail()}});for(const e of ['play','pause','ended'])audio.addEventListener(e,()=>queueUI());window.addEventListener('pagehide',()=>stop());
+audio.addEventListener('ended',()=>{if(queue&&current)advanceQueue()});audio.addEventListener('error',()=>{if(current){if(queue)skipQueue(serial);else fail()}});for(const e of ['play','pause','ended'])audio.addEventListener(e,()=>queueUI());window.addEventListener('pagehide',()=>stop());
 function decorate(card,rec,body,actions){
  if(card.querySelector('.home-audio-button'))return;
  const link=body.querySelector('h1 a,h3 a');if(!link)return;

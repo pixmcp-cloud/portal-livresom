@@ -18,4 +18,7 @@ more.addEventListener('click',()=>expanded(!nav.classList.contains('pl-nav-open'
 nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('pl-nav-open')){expanded(false);more.focus()}});
 function active(){if(!isHome){let i=paths.findIndex((p,j)=>(j>=6)&&new URL(p,location.origin).pathname===location.pathname&&(!new URL(p,location.origin).hash||new URL(p,location.origin).hash===(location.hash||'#videos')));links.forEach((a,j)=>{a.classList.toggle('active',i===j);if(i===j)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}more.classList.toggle('active',links.some(a=>a.classList.contains('pl-nav-extra')&&a.classList.contains('active')))}
 if(isHome)new MutationObserver(active).observe(nav,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});window.addEventListener('hashchange',active);active();
-})();
+})();/* Rádio 100,7 persistente (ordem do Maikon 14/12/2026 20:31): o motor da rádio
+   carrega em todas as páginas para ela continuar tocando ao trocar de página,
+   em segundo plano, e pausar se outro áudio tocar. */
+(()=>{if(window.PortalRadio||document.querySelector('script[src*="portal-radio.js"]'))return;const s=document.createElement('script');s.src='/portal-radio.js?v=20261214-radio1';s.defer=true;document.body.appendChild(s)})();
