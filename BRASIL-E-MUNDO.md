@@ -61,7 +61,7 @@ Voz oficial e EXCLUSIVA do Brasil e Mundo: **Astonished Cello**
 (`avocado_v2:vd2_suave_cello`), masculina muito grave e suave,
 amostra 20 das 20 amostras estilo telejornal que o Maikon ouviu
 ("use a 20"). Toda matéria da sessão é narrada só com ela, no
-padrão sino 3s + 1s de silêncio (ordem 14/12/2026 20:13; era 2s) + 1,15x + fechamento
+padrão sino 3s + locução imediata sem silêncio (ordem 14/12/2026 20:14) + 1,15x + fechamento
 "Narração: repórter do Portal LivreSom.". Nunca usar esta voz fora
 da sessão (feed regional segue com as vozes-âncora por categoria)
 nem outra voz dentro da sessão, sem ordem expressa dele.
