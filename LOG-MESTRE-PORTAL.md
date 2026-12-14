@@ -2000,3 +2000,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ## 2026-12-14 20:13 (Brasília) — Padrão sonoro: silêncio após o sino de 2s para 1s (ordem do Maikon)
 - Maikon: "nos áudios q tem o sino e 3 segundos mude para 1 segundo após o sino". Novo padrão das matérias individuais, horóscopo e sessão Brasil e Mundo: sino cristalino 3s + 1s de silêncio + narração 1.15x. Reel de resumo segue sem sino. Áudios já publicados não regenerados — vale daqui pra frente.
 - Atualizados: script ~/workspace/scripts/prefixar-sinal-portal.py (atrim do silêncio 2→1, docstring e print), ORDEM-MESTRE-EDITORIAL.md, ORDEM-MESTRE-MUSE.md, BRASIL-E-MUNDO.md, docs/MUSE-AUDIO.md e corpos dos crons (edição horária, Brasil e Mundo e Reel resumo). Teste do script com amostra: saída 5,74s (sino 3s + 1s + narração de 2s a 1.15x), narração entrando aos 4,0s no silencedetect.
+
+## 2026-12-14 20:14 (Brasília) — Correção do padrão sonoro: locução imediata após o sino, sem silêncio (ordem do Maikon)
+- Maikon corrigiu a ordem anterior: "ou melhor .. após o sino começa imediatamente a locução". Padrão final das matérias individuais, horóscopo e sessão Brasil e Mundo: sino cristalino 3s + locução imediata a 1.15x, ZERO silêncio (não 1s, não 2s). Reel de resumo segue sem sino. Áudios já publicados não regenerados.
+- Script prefixar-sinal-portal.py sem segmento de silêncio (concat sino+narração), ordens/docs/crons atualizados. Teste com amostra de 2s: saída 4,74s (3s sino + 2s/1.15), voz entrando logo ao fim do sino, sem pausa detectada entre sino e locução.
