@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:06:49 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:04:36 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Núcleo de Mulheres da CERSUL encerra as atividades de 2026 e segue como voluntário na programação de Natal</title>
+<link>https://portal.livresom.com/noticias/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.html</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidades</category>
+<category>Morro Grande</category>
+<description>Confraternização na noite de 9 de dezembro teve dinâmica de amigo-elogio e homenagem às integrantes; grupo realizou o 1º Workshop Feminino ao longo do ano. O Núcleo de Mulheres da CERSUL realizou na noite de 9 de dezembro o encontro de encerramento das atividades de 2026, em clima de confraternização, integração e valorização dos vínculos construídos ao longo do ano. A noite contou com uma dinâmica de amigo-elogio, em que cada participante reconheceu qualidades das colegas, e terminou com uma homenagem da cooperativa a cada integrante.</description>
+<enclosure url="https://portal.livresom.com/images/cersul-nucleo-mulheres-encerramento-2026.webp" length="104278" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/cersul-nucleo-mulheres-encerramento-2026.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Saúde de Balneário Gaivota divulga horários de fim de ano: dia 24 até as 17h, 29 feriado e 30 e 31 ponto facultativo</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-saude-horarios-especiais-fim-de-ano.html</link>
@@ -599,18 +611,6 @@
 <description>Prova Mar de Mulheres tem corrida de 5 km e de 3 km e caminhada de 3 km na orla. ⏳ Validade: evento neste domingo, 13/12/2026, com largada às 7h e encerramento previsto para as 8h30 (organização do evento). Balneário Arroio do Silva recebe na manhã deste domingo, 13 de dezembro, a Girls Run — Mar de Mulheres, corrida e caminhada de rua feita para mulheres, na orla do município. A concentração é às 6h e a largada às 7h, na Praça Central, em frente ao palco de shows.</description>
 <enclosure url="https://portal.livresom.com/images/girls-run-arroio-do-silva-domingo-v2.webp" length="96478" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/girls-run-arroio-do-silva-domingo-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Criciúma escolhe hoje novo conselheiro tutelar titular em eleição suplementar</title>
-<link>https://portal.livresom.com/noticias/criciuma-conselho-tutelar-eleicao-suplementar-domingo.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-conselho-tutelar-eleicao-suplementar-domingo.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidades</category>
-<category>Criciúma</category>
-<description>Votação das 8h às 17h, em local único: EMEB Marechal Rondon, no bairro Santa Catarina. ⏳ Validade: votação neste domingo, 13/12/2026, das 8h às 17h (CMDCA de Criciúma). Os eleitores de Criciúma escolhem neste domingo, 13 de dezembro, um novo membro titular do Conselho Tutelar, em eleição suplementar para o restante do mandato 2024–2028, válido até 9 de janeiro de 2028. A votação é das 8h às 17h, em local único: a EMEB Marechal Rondon, na Rua Anita Garibaldi, número 778, no bairro Santa Catarina.</description>
-<enclosure url="https://portal.livresom.com/images/conselho-tutelar-criciuma-eleicao-domingo-v2.webp" length="57648" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/conselho-tutelar-criciuma-eleicao-domingo-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
