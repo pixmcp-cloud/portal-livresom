@@ -1680,3 +1680,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Sincronização: noticias.json ao vivo idêntico ao local (227 registros) antes da edição; sem build/add legado, sem force push, identidade preservada. RSS regenerado (primeira entrada = matéria nova), sitemaps regenerados, home-audio.json atualizado. Auditoria: capas repetidas 0; últimas 20 Sombrio+Gaivota 35% / Criciúma 10% / demais 55%. tools/portal_identity.py --check PASS (261 páginas), tools/editorial_municipal.py PASS, tools/verify_portal.py PASS (228 registros, 230 páginas).
 - Instagram: fila do limite diário zerada às 08:00 e matérias das edições 06h/07h/08h/09h aguardam a próxima rodada; esta matéria entra na fila da próxima janela, sem gerar carrossel fora da rotina e sem duplicar.
 - Publicação, verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
+
+- 14/12/2026 09:10:21 BRT — TV AMESC automático: 0 novos vídeos; 15 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
