@@ -3,6 +3,21 @@
   "items": [
     {
       "platform": "youtube",
+      "id": "A2j1pZ9zX5s",
+      "title": "Sessão Ordinária 14/12/2026",
+      "source": "Câmara Municipal de Sombrio / SC",
+      "city": "Sombrio",
+      "published": "2026-12-14T16:22:54+00:00",
+      "url": "https://www.youtube.com/watch?v=A2j1pZ9zX5s",
+      "origin": "official-feed",
+      "source_type": "institutional",
+      "embed": true,
+      "source_evidence": "https://www.youtube.com/channel/UCpnE8J84-4_uw-2MnhG4B4Q",
+      "channel_id": "UCpnE8J84-4_uw-2MnhG4B4Q",
+      "available": true
+    },
+    {
+      "platform": "youtube",
       "id": "N8_dG3wqtI8",
       "title": "Post Notícias | DIA 14 DE DEZEMBRO DE 2026",
       "source": "POST TV",
@@ -226,7 +241,7 @@
       "available": true
     }
   ],
-  "checked_at": "2026-12-14T16:04:07.001059+00:00",
+  "checked_at": "2026-12-14T17:02:39.917469+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -234,5 +249,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 1
 }
