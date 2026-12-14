@@ -35,6 +35,76 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-lei-adicional-alimentacao-motoristas-ambulancia-2833",
+    "titulo": "Motoristas de ambulância de Sombrio passam a ter adicional de alimentação previsto em lei",
+    "subtitulo": "Lei nº 2.833, de 9 de dezembro, sancionada pela prefeita Gislane Dias da Cunha após aprovação da Câmara, alcança também quem dirige veículo de transporte de pacientes equiparado a ambulância",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-14",
+    "hora": "10:00",
+    "resumo": "Lei nº 2.833, de 9 de dezembro, sancionada pela prefeita Gislane Dias da Cunha após aprovação da Câmara, alcança também quem dirige veículo de transporte de pac",
+    "imagem": "sombrio-lei-adicional-alimentacao-motoristas-ambulancia.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "Os motoristas de ambulância de Sombrio passam a contar com adicional de alimentação garantido em lei. A Lei nº 2.833, de 9 de dezembro de 2026, foi sancionada pela prefeita Gislane Dias da Cunha depois de aprovada pela Câmara de Vereadores e publicada no Diário Oficial dos Municípios de Santa Catarina.",
+      "A lei trata do adicional de alimentação aos motoristas de ambulância e também aos motoristas de veículo utilizado no transporte de pessoas equiparado a ambulância — ou seja, alcança quem faz o transporte de pacientes do município nas viagens para atendimentos e tratamentos fora de Sombrio.",
+      "São profissionais que passam longas jornadas na estrada, muitas vezes longe de casa nos horários de refeição, levando pacientes para hospitais e clínicas da região. Com a sanção, o adicional passa a ter previsão legal própria para a categoria no município.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Diário Oficial dos Municípios de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Diário Oficial dos Municípios de Santa Catarina (Lei nº 2.833, de 09/12/2026, Prefeitura de Sombrio)",
+    "fonte_url": "https://edicao.dom.sc.gov.br/?r=site/portal&codigoEntidade=265&q=%2A%3A%2A&AtoASolrDocument_page=2",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 108,
+    "img_alt": "Motorista uniformizado ao lado de van branca de transporte de pacientes, em frente a unidade de saúde de cidade pequena",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "label": "Saúde · Sombrio · 14/12, 10:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
+    "slug": "sombrio-chamada-publica-agricultura-familiar-merenda-escolar-005",
+    "titulo": "Sombrio abre chamada pública para comprar alimentos da agricultura familiar para a merenda escolar",
+    "subtitulo": "Chamada Pública nº 005/2026 busca produtores e organizações da agricultura familiar para fornecer gêneros alimentícios à rede municipal de ensino",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "categoria": "Educação",
+    "categoria_key": "educacao",
+    "data": "2026-12-14",
+    "hora": "10:00",
+    "resumo": "Chamada Pública nº 005/2026 busca produtores e organizações da agricultura familiar para fornecer gêneros alimentícios à rede municipal de ensino",
+    "imagem": "sombrio-chamada-agricultura-familiar-merenda-escolar.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "A Prefeitura de Sombrio abriu chamada pública para comprar alimentos da agricultura familiar destinados à merenda escolar da rede municipal. O aviso da Chamada Pública nº 005/2026, do Processo Licitatório nº 131/2026, foi publicado no Diário Oficial dos Municípios de Santa Catarina no dia 11 de dezembro.",
+      "O chamamento é voltado ao fornecimento de gêneros alimentícios pela agricultura familiar e pelo empreendedor familiar rural, incluindo suas organizações, para a produção da merenda dos alunos das escolas municipais. A base legal é a Lei Federal nº 11.947, de 2009, alterada pela Lei nº 15.226, de 2025, junto com as Resoluções CD/FNDE nº 4/2026 e nº 17/2026, do Programa Nacional de Alimentação Escolar.",
+      "Na prática, a compra direta de quem produz no campo coloca alimento fresco no prato dos estudantes e mantém a renda circulando entre as famílias produtoras do município e da região. Os produtores interessados devem conferir as condições completas no edital da chamada pública, disponível junto à prefeitura.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Diário Oficial dos Municípios de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Diário Oficial dos Municípios de Santa Catarina (Chamada Pública nº 005/2026, Prefeitura de Sombrio, 11/12/2026)",
+    "fonte_url": "https://staticdom.consorciociga.gov.br/?r=pesquisa/entidade&id=265&data=2026-12-11",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 107,
+    "img_alt": "Merendeira carrega caixa de madeira com bananas e verduras na porta da cozinha de escola municipal",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "label": "Educação · Sombrio · 14/12, 10:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados",
     "titulo": "Operação Sala Vazia: escola de fachada teria vendido quase 5 mil diplomas falsos, apura o Ministério Público",
     "subtitulo": "GAECO cumpriu 18 mandados em Sul Brasil e Ribeirão Preto, prendeu o principal investigado e afastou nove servidores; Justiça bloqueou até R$ 18 milhões em bens dos investigados",
