@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 11:01:32 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:00:53 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>SC-447 terá bloqueio total na terça-feira (15) na ponte sobre o Rio Sangradouro, entre Arroio do Silva e Araranguá</title>
+<link>https://portal.livresom.com/noticias/sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro.html</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Balneário Arroio do Silva</category>
+<description>Interdição nos dois sentidos das 9h30 às 10h30 e das 14h30 às 15h30 para a instalação da passarela metálica; fora desses horários, trânsito em Pare e Siga. ⏳ Validade deste aviso: terça-feira, 15/12/2026, com bloqueios das 9h30 às 10h30 e das 14h30 às 15h30 (empresa responsável pelos serviços, via Santa Catarina em Pauta). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sc-447-bloqueio-ponte-rio-sangradouro-passarela.webp" length="118382" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sc-447-bloqueio-ponte-rio-sangradouro-passarela.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota adapta furgão da frota para o transporte de animais, com dois compartimentos climatizados</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-furgao-adaptado-transporte-animais-contrato-23-2026.html</link>
@@ -157,14 +169,14 @@
 <media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-14.webp" medium="image" type="image/webp"/>
 </item>
 <item>
-<title>INMET mantém aviso amarelo de tempestade para terça-feira (15) em Sombrio, Balneário Gaivota e toda Santa Catarina</title>
+<title>INMET eleva para laranja o aviso de tempestade de terça-feira (15) em Sombrio, Balneário Gaivota e toda Santa Catarina</title>
 <link>https://portal.livresom.com/noticias/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 -0300</pubDate>
 <dc:creator>Maikon Cristian</dc:creator>
 <category>Clima</category>
 <category>Sombrio</category>
-<description>Aviso de perigo potencial vale das 0h01 às 23h59 de terça, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e granizo. ⏳ Validade deste alerta: terça-feira, 15/12/2026, das 0h01 às 23h59 (INMET). Depois disso, considere encerrado e confira a atualização mais recente. O Instituto Nacional de Meteorologia (INMET) mantém aviso amarelo de tempestade, o grau de perigo potencial, para esta terça-feira (15) em Sombrio, Balneário Gaivota, todos os demais municípios da área de cobertura do Portal LivreSom e os 295 municípios de Santa Catarina. O aviso, publicado na noite de sábado (12) e conferido nesta segunda-feira (14), vale das 0h01 às 23h59 de terça e cobre 2.204 municípios de dez estados.</description>
+<description>Aviso de perigo vale até as 23h59 de terça, com chuva de até 100 mm no dia, ventos de 60 a 100 km/h e granizo; Defesa Civil mantém temporais até a madrugada de terça. ⏳ Validade deste alerta: terça-feira, 15/12/2026, até as 23h59 (INMET). Depois disso, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/inmet-amarelo-terca-15-dezembro-sombrio-gaivota.webp" length="107410" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/inmet-amarelo-terca-15-dezembro-sombrio-gaivota.webp" medium="image" type="image/webp"/>
 </item>
@@ -599,18 +611,6 @@
 <description>Obra lançada pela Fundação Cultural resgata a trajetória da entidade ligada à memória musical do município. A Fundação Cultural de Criciúma lançou, em 8 de dezembro, um livro dedicado à trajetória da Associação Coral de Criciúma. A obra, escrita pela jornalista Joice Quadros, registra os sessenta anos de atuação da entidade ligada à produção cultural e à memória musical do município.</description>
 <enclosure url="https://portal.livresom.com/images/livro-associacao-coral-criciuma-60-anos-v2.webp" length="72358" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/livro-associacao-coral-criciuma-60-anos-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Natal em Sombrio e Balneário Gaivota: CDL divulga horário do comércio e domingo tem Papai Noel nas duas cidades</title>
-<link>https://portal.livresom.com/noticias/natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo.html</guid>
-<pubDate>Sun, 13 Dec 2026 01:30:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Eventos</category>
-<category>Sombrio</category>
-<description>Comércio de Sombrio abre neste domingo das 17h às 22h; Papai Noel chega às 17h30 com distribuição de brinquedos na Rua Coberta e Gaivota abre o 6º Natal Dunas Encantadas às 17h. ⏳ Validade deste aviso: programação de Natal de dezembro de 2026 em Sombrio e Balneário Gaivota. Horários e atrações podem mudar; confira nos canais oficiais da CDL de Sombrio e das prefeituras antes de sair de casa.</description>
-<enclosure url="https://portal.livresom.com/images/natal-cdl-sombrio-gaivota-programacao-2026.webp" length="91166" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/natal-cdl-sombrio-gaivota-programacao-2026.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
