@@ -141,7 +141,7 @@ def audit(root=ROOT):
         source = p.read_bytes().decode('utf-8')
         if p == root/'index.html':
             scan = Scan(source)
-            if scan.mastheads != 1 or scan.navs != 1 or 'id="pl-theme-toggle"' not in source or '20261214-contraste1' not in source or 'portal-livresom-theme' not in source:
+            if scan.mastheads != 1 or scan.navs != 1 or 'id="pl-theme-toggle"' not in source or '20261214-data1' not in source or 'portal-livresom-theme' not in source:
                 errors.append(rel+': protected home theme missing')
             for name in ('portal-nav.css','portal-nav.js'):
                 if len(scan.refs[name]) != 1 or not valid_ref(name, scan.refs[name][0]):
