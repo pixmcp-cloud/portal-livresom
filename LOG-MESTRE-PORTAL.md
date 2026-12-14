@@ -1712,6 +1712,7 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: limite diário (429) vigente desde as 10h, com carrossel 20261214-1306 e Reel das 10h em fila pronta; matérias das 11h entram na fila sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h na rotina de 4h).
 - Publicação e verificação ao vivo e IndexNow registrados na entrada seguinte, após o push.
 
-- 14/12/2026 11:03:59 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
-
-- 14/12/2026 11:05:12 BRT — TV AMESC automático: 0 novos vídeos; 16 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 11:00 (Brasília) — Edição das 11h: publicação e verificação ao vivo (Muse)
+- Publicação via GitHub (Contents API, sem force push): imagens e MP3s primeiro, depois páginas, home-audio.json, feed.xml, sitemaps, cidades/gaivota.html, instagram/rotina-log.md, Log Mestre e noticias.json (commit final 7b430b04a436). Verificação ao vivo após propagação do deploy (404 transitório nas primeiras tentativas): páginas das 2 matérias HTTP 200 com tamanhos iguais aos locais (16.185 e 16.454 bytes) e exatamente uma meta portal:audio cada; imagens WebP HTTP 200 (121.096 e 97.708 bytes); MP3s HTTP 200 audio/mpeg com tamanhos iguais (912.813 e 832.365 bytes); noticias.json ao vivo 232 registros, Alpha fixada em 1º (fixado/destaque) e matéria das 11h (furgão da Gaivota) em 2º; feed.xml ao vivo idêntico ao local, primeira entrada = matéria das 11h.
+- IndexNow das 11h: ping das 2 URLs novas falhou com conexão encerrada pelo servidor (RemoteDisconnected, erro recorrente) — registrado; falha do ping não desfaz a edição.
+- Instagram: limite diário (429) confirmado na tentativa da fila das 10h às 11:00 (rodada instagram-3h); matérias das 11h em fila pronta atrás do carrossel 20261214-1306 e do Reel das 10h, sem gerar novo. Detalhes em instagram/rotina-log.md.
