@@ -71,7 +71,7 @@ def check():
  for p in pages:
   if not p.is_file():errors.append('Missing '+str(p));continue
   h=text(p)
-  expect('/logo-portal.webp' in h and '/favicon.png' in h,'Brand missing '+p.name)
+  expect(('/logo-portal.webp' in h or '/logo-rodape-portal-20261214.webp' in h) and '/favicon.png' in h,'Brand missing '+p.name)
   if p.name!='index.html':
    expect('/portal-identidade.js' in h and '/portal-identidade.css' in h and '/portal-nav.js' in h and '/portal-nav.css' in h,'Public identity missing '+p.name)
    expect('wa.me/' in h or 'api.whatsapp.com/' in h,'WhatsApp missing '+p.name)
