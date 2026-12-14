@@ -1841,3 +1841,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - RSS regenerado (primeira entrada = matéria nova), sitemaps regenerados, home-audio.json atualizado, portal_identity --check PASS (279 páginas), editorial_municipal PASS, verify_portal PASS (246 registros, 248 páginas). Publicação/verificação ao vivo, Instagram/Facebook e IndexNow na entrada seguinte.
 
 - 14/12/2026 18:23:47 BRT — TV AMESC automático: 0 novos vídeos; 21 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 14/12/2026 18:24:15 BRT — TV AMESC automático: 0 novos vídeos; 21 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
