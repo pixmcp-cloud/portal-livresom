@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{PAGE_TITLE}}</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<link rel="canonical" href="{{CANONICAL}}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Portal LivreSom">
+<meta property="og:title" content="{{OG_TITLE}}">
+<meta property="og:description" content="{{OG_DESCRIPTION}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="{{OG_IMAGE_W}}">
+<meta property="og:image:height" content="{{OG_IMAGE_H}}">
+<meta property="og:url" content="{{OG_URL}}">
+<meta property="article:published_time" content="{{DATA_ISO}}">
+<meta property="article:section" content="{{CATEGORIA}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{OG_TITLE}}">
+<meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+
+
+
+<link rel="stylesheet" href="../style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{{JSON_LD}}
+</script>
+<link rel="icon" type="image/png" href="/favicon.png?v=20261210-identidade-final2"><link rel="apple-touch-icon" href="/logo-quadrado.webp?v=20261210-identidade-final2">
+{{AUDIO_META}}
+<link rel="stylesheet" href="/leitor-noticias.css?v=3"></head>
+<body id="inicio">
+
+<!-- ============ TOPO / MASTHEAD (igual ao da página inicial) ============ -->
+<header class="masthead">
+  <div class="masthead-top">
+    <div class="masthead-date">
+      <span id="data-hoje"></span>
+      <span class="masthead-place">Sombrio — SC</span>
+    </div>
+    <div class="masthead-weather-mini">
+      <span class="mini-temp">28°C</span>
+      <span class="mini-cond">Parcialmente nublado · Sombrio</span>
+    </div>
+  </div>
+
+  <div class="logo-row">
+    <a href="../index.html" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a>
+    <p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p>
+  </div>
+
+  <nav class="main-nav" aria-label="Seções">
+    <a class="nav-link" href="../index.html">Início</a>
+    <a class="nav-link" href="../index.html#escolas">Escolas</a>
+    <a class="nav-link" href="../index.html#tempo">Tempo</a>
+    <a class="nav-link" href="../index.html#videos">Vídeos</a>
+    <a class="nav-link" href="../index.html#tv-amesc">TV AMESC</a>
+  </nav>
+</header>
+
+<main class="layout artigo-layout">
+
+  <!-- ============ MATÉRIA ============ -->
+  <article class="artigo">
+    <nav class="breadcrumb" aria-label="Você está aqui">
+      <a href="../index.html">Início</a> / {{CIDADE}} / {{CATEGORIA}}
+    </nav>
+    <span class="section-label">{{LABEL}}</span>
+    <h1>{{TITULO}}</h1>{{SUBTITULO_HTML}}
+    <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+    <p class="artigo-data">{{DATA_BR}} · {{CIDADE}}</p>
+    <figure class="artigo-cover">
+      <img src="{{IMG_SRC}}" alt="{{IMG_ALT}}">
+      <figcaption>{{IMG_CREDITO}}</figcaption>
+    </figure>
+    <div class="artigo-corpo">{{CORPO_HTML}}
+    </div>
+    <p class="source fonte-box">{{FONTE_HTML}}</p>
+    <div class="share-row">
+      <a class="whatsapp-share" href="{{WHATSAPP_URL}}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg> Compartilhar no WhatsApp</a>
+      <a class="voltar-portal" href="../index.html">← Voltar ao portal</a>
+    </div>
+  </article>
+
+  <!-- ============ NOTÍCIAS RELACIONADAS ============ -->
+  <section class="relacionadas">
+    <h2 class="section-title"><span>Notícias relacionadas</span></h2>
+    <div class="news-grid">
+{{RELACIONADAS_HTML}}
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p>
+    <p>Portal LivreSom — Sombrio/SC · As principais notícias do sul de Santa Catarina, região da AMESC.</p>
+    <p>Contato: (48) 99995-1729 · Todas as matérias citam a fonte original. Publicado em {{DATA_BR}}.</p>
+    <p class="footer-note">© {{ANO}} Portal LivreSom. As notícias são de responsabilidade dos veículos citados.</p>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+<script src="/leitor-noticias.js?v=3" defer></script></body>
+</html>
