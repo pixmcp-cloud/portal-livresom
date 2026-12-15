@@ -2275,3 +2275,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Horóscopo: fonte João Bidu ainda na previsão de segunda-feira à meia-noite (trava de dia rejeitou "segundou" numa terça, nada gravado) — renovação dos 12 signos fica para a edição das 06h, com a voz oficial Homespun Basket (avocado_v2:myrtle).
 - RSS regenerado (tools/gerar-feed.py --limite 50, primeira entrada = matéria de Torres), sitemaps regenerados preservando 38 entradas brasil-e-mundo, home-audio.json atualizado, páginas municipais de Torres e Criciúma finalizadas. Validações: portal_identity --check PASS (328 páginas), editorial_municipal PASS, verify_portal PASS (255 registros).
 - Instagram: matérias entram na fila do limite diário (429) atrás das edições anteriores ainda não postadas; sem gerar carrossel novo e sem Reel nesta rotina (só 06h/10h/14h/18h/22h). Publicação/verificação ao vivo e IndexNow na execução.
+
+- 15/12/2026 00:04:55 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
