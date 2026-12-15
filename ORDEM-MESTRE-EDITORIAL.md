@@ -194,6 +194,7 @@ DOCUMENTE TODAS AS AÇÕES.
 6. Não considerar alteração homologada só porque funciona tecnicamente: avaliar estética, usabilidade e experiência do leitor.
 7. Não criar novos espaços publicitários nem alterar posicionamento sem autorização expressa do Maikon.
 8. Na home: nenhum anúncio acima da matéria fixada; apenas um espaço, imediatamente abaixo dela.
+9. Matéria fixada (regra do Maikon, 14/12/2026 21:17): fica SÓ no feed principal (home inicial, sem filtro) — nunca em editoria, cidade, busca, arquivo ou página interna/municipal. Vale para todas as fixadas, não só a Alpha.
 
 
 ### Finalização municipal obrigatória (A03.3/A05.3)
