@@ -1,0 +1,248 @@
+{
+ "atualizado_em": "2026-12-14T22:35:00-03:00",
+ "competicoes": [
+  {
+   "jogos": [
+    {
+     "canal": "Globo (Nordeste), Globoplay, TV FPF, Canal GOAT e Canal GOL Brasil",
+     "detalhe": "Grupo A · 1ª rodada",
+     "estadio": "Ilha do Retiro · Recife (PE)",
+     "horario": "15:30",
+     "mandante": "Sport",
+     "placar_mandante": 6,
+     "placar_visitante": 0,
+     "status": "encerrado",
+     "visitante": "CRB"
+    }
+   ],
+   "nome": "Copa Maria Bonita · Futebol Feminino"
+  }
+ ],
+ "data": "2026-12-14",
+ "fonte": "Papo de Bola, Sport Club do Recife, CBF e Rádio Comunitária Tupancy",
+ "fonte_url": "https://www.papodebola.com.br/futebol/internacional/jogos-de-hoje-14-de-dezembro-de-2026",
+ "pausa": [
+  {
+   "nome": "Brasileirão Série A",
+   "nota": "Temporada encerrada · Flamengo campeão (82 pts) · volta em 27/01/2027"
+  },
+  {
+   "nome": "Brasileirão Série B",
+   "nota": "Temporada encerrada · Novorizontino campeão · volta em 20/03/2027"
+  },
+  {
+   "nome": "Brasileirão Série C",
+   "nota": "Temporada encerrada · Maringá campeão · volta em 04/04/2027"
+  },
+  {
+   "nome": "Copa do Brasil",
+   "nota": "Temporada encerrada · Palmeiras campeão · volta em 06/01/2027"
+  },
+  {
+   "nome": "Libertadores",
+   "nota": "Temporada encerrada · Palmeiras campeão · volta em 03/02/2027"
+  },
+  {
+   "nome": "Sul-Americana",
+   "nota": "Temporada encerrada · volta em 03/03/2027"
+  },
+  {
+   "nome": "Estaduais",
+   "nota": "Começam em 10/01/2027"
+  },
+  {
+   "nome": "Supercopa do Brasil",
+   "nota": "Flamengo x Palmeiras · 24/01/2027"
+  }
+ ],
+ "proximos": [
+  {
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "15/12",
+   "mandante": "ABC/União-RN",
+   "visitante": "Juventude-SE",
+   "horario": "15:00",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "canal": "Canal GOAT e Canal GOL Brasil",
+   "detalhe": "Grupo C"
+  },
+  {
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "15/12",
+   "mandante": "Sampaio Corrêa-MA",
+   "visitante": "Piripiri-PI",
+   "horario": "20:00",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "canal": "Canal GOAT e Canal GOL Brasil",
+   "detalhe": "Grupo B"
+  },
+  {
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "16/12",
+   "mandante": "CRB-AL",
+   "visitante": "Mixto-PB",
+   "horario": "15:00",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "canal": "Canal GOAT e Canal GOL Brasil",
+   "detalhe": "Grupo A"
+  },
+  {
+   "competicao": "Supercopa do Brasil 2027",
+   "data": "24/01/2027",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "horario": "",
+   "estadio": "Mané Garrincha · Brasília (aguardando oficialização da CBF)",
+   "canal": "",
+   "detalhe": "Final · jogo único"
+  }
+ ],
+ "resultados": [
+  {
+   "competicao": "Copa do Brasil · Final",
+   "data": "06/12",
+   "mandante": "Grêmio",
+   "visitante": "Palmeiras",
+   "placar_mandante": 1,
+   "placar_visitante": 2,
+   "detalhe": "Palmeiras campeão"
+  },
+  {
+   "competicao": "Brasileirão Série A · Rodada 38",
+   "data": "02/12",
+   "mandante": "Flamengo",
+   "visitante": "Chapecoense",
+   "placar_mandante": 0,
+   "placar_visitante": 0,
+   "detalhe": "Maracanã · Flamengo campeão"
+  },
+  {
+   "competicao": "Libertadores · Final",
+   "data": "28/11",
+   "mandante": "Palmeiras",
+   "visitante": "Estudiantes (ARG)",
+   "placar_mandante": 1,
+   "placar_visitante": 0,
+   "detalhe": "Centenário · Montevidéu · Palmeiras campeão"
+  },
+  {
+   "competicao": "Brasileirão Série B · Playoff do acesso",
+   "data": "28/11",
+   "mandante": "Fortaleza",
+   "visitante": "Criciúma",
+   "placar_mandante": 2,
+   "placar_visitante": 0,
+   "detalhe": "Castelão · jogo de volta"
+  },
+  {
+   "competicao": "Brasileirão Série C · Final",
+   "data": "24/10",
+   "mandante": "Ferroviária",
+   "visitante": "Maringá",
+   "placar_mandante": 1,
+   "placar_visitante": 2,
+   "detalhe": "Fonte Luminosa · Maringá campeão"
+  },
+  {
+   "competicao": "Liga Serramar · Amador regional · Final",
+   "data": "15/11",
+   "mandante": "Central (Caraá/RS)",
+   "visitante": "Minuano (Capivari do Sul/RS)",
+   "placar_mandante": 3,
+   "placar_visitante": 1,
+   "detalhe": "Estádio dos Eucaliptos · Central octacampeão (4 a 1 no agregado)"
+  }
+ ],
+ "tabelas": [
+  {
+   "nome": "Brasileirão Série A 2026 · classificação final (top 5)",
+   "linhas": [
+    [
+     "1",
+     "Flamengo",
+     "82"
+    ],
+    [
+     "2",
+     "Palmeiras",
+     "75"
+    ],
+    [
+     "3",
+     "Cruzeiro",
+     "72"
+    ],
+    [
+     "4",
+     "Fluminense",
+     "63"
+    ],
+    [
+     "5",
+     "Bahia",
+     "60"
+    ]
+   ],
+   "nota": "Rebaixados: Botafogo, Internacional, Remo e Chapecoense"
+  },
+  {
+   "nome": "Brasileirão Série B 2026 · acesso",
+   "linhas": [
+    [
+     "1",
+     "Novorizontino",
+     "73"
+    ],
+    [
+     "2",
+     "Juventude",
+     "71"
+    ]
+   ],
+   "nota": "Novorizontino campeão e Juventude vice sobem direto; playoffs definiram as outras vagas"
+  },
+  {
+   "nome": "Brasileirão Série C 2026 · acesso",
+   "linhas": [
+    [
+     "🏆",
+     "Maringá",
+     ""
+    ],
+    [
+     "2",
+     "Ferroviária",
+     ""
+    ]
+   ],
+   "nota": "Sobem também Santa Cruz e Inter de Limeira"
+  }
+ ],
+ "destaques": [
+  {
+   "time": "Criciúma",
+   "cor": "#f7c948",
+   "texto": "Tigre bateu na trave do acesso: perdeu o playoff da Série B para o Fortaleza e segue na Série B em 2027."
+  },
+  {
+   "time": "Flamengo",
+   "cor": "#e11d2e",
+   "texto": "Campeão brasileiro de 2026 com 82 pontos. Abre 2027 na Supercopa contra o Palmeiras, dia 24/01."
+  },
+  {
+   "time": "Internacional",
+   "cor": "#d90429",
+   "texto": "Colorado entre os rebaixados da Série A 2026, ao lado de Botafogo, Remo e Chapecoense."
+  },
+  {
+   "time": "Grêmio",
+   "cor": "#2f7fd0",
+   "texto": "Vice da Copa do Brasil 2026: perdeu a final para o Palmeiras por 2 a 1, dia 06/12."
+  },
+  {
+   "time": "Amador regional",
+   "cor": "#22c55e",
+   "texto": "Central de Caraá octacampeão da Liga Serramar: 3 a 1 no Minuano na volta da final, 4 a 1 no agregado."
+  }
+ ]
+}
