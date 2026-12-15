@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/pm-prende-homem-21-anos-revolver-numero-suprimido-jardim-ultramar-gaivota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:00:00-03:00</news:publication_date>
+      <news:title>Polícia Militar prende homem de 21 anos com revólver de numeração suprimida no Jardim Ultramar, em Balneário Gaivota</news:title>
+      <news:keywords>Balneário Gaivota, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/assistencia-social-passo-de-torres-celebra-natal-encerra-atividades-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:00:00-03:00</news:publication_date>
+      <news:title>Assistência Social de Passo de Torres celebra o Natal e encerra as atividades de 2026 com famílias atendidas</news:title>
+      <news:keywords>Passo de Torres, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026.html</loc>
     <news:news>
       <news:publication>
@@ -694,18 +718,6 @@
       <news:publication_date>2026-12-13T18:00:00-03:00</news:publication_date>
       <news:title>Capitão Sanhudo assume comando da 3ª Companhia de Bombeiro Militar que atende Torres, Terra de Areia e Arroio do Sal</news:title>
       <news:keywords>Torres, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/mulher-67-anos-afogamento-piscina-imigrantes-criciuma.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:00:00-03:00</news:publication_date>
-      <news:title>Mulher de 67 anos é reanimada após afogamento em piscina no bairro Imigrantes, em Criciúma</news:title>
-      <news:keywords>Criciúma, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>
