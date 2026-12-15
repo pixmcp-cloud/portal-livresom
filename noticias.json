@@ -35,6 +35,78 @@
     "fixado": true
   },
   {
+    "slug": "ermo-contrata-uniformes-tenis-escolares-23275-contrato-36",
+    "titulo": "Ermo contrata fornecimento de uniformes e tênis escolares por R$ 23.275",
+    "subtitulo": "Extrato do Contrato nº 36/2026 com a empresa Sofia Amaral Indústria e Comércio Ltda. foi publicado no Diário Oficial dos Municípios nesta segunda-feira (14)",
+    "cidade": "Ermo",
+    "cidade_key": "ermo",
+    "categoria": "Educação",
+    "categoria_key": "educacao",
+    "data": "2026-12-15",
+    "hora": "05:00",
+    "resumo": "Contrato nº 36/2026, de R$ 23.275, garante uniformes e tênis para alunos da Escola Municipal João Moro, em Ermo",
+    "imagem": "ermo-uniformes-tenis-escolares-contrato-36-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "A Prefeitura de Ermo contratou o fornecimento de uniformes e calçados escolares para os alunos da rede municipal de ensino. O extrato do Contrato nº 36/2026, no valor de R$ 23.275,00, foi publicado no Diário Oficial dos Municípios de Santa Catarina nesta segunda-feira (14), às 8h37.",
+      "A empresa contratada é a Sofia Amaral Indústria e Comércio Ltda., selecionada no Pregão Eletrônico nº 33/2026, na modalidade de registro de preços para aquisição parcelada de uniformes e calçados escolares personalizados.",
+      "Pelo edital do pregão, as peças são destinadas aos alunos da Escola Municipal João Moro e incluem camisetas de manga curta e longa, calças, bermudas, jaquetas e calçados do tipo tênis escolar.",
+      "O Portal LivreSom atualizará esta matéria assim que a Prefeitura de Ermo divulgar o cronograma de entrega dos uniformes às famílias.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Diário Oficial dos Municípios de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Diário Oficial dos Municípios de Santa Catarina (Contrato nº 36/2026, Prefeitura de Ermo)",
+    "fonte_url": "https://diariomunicipal.sc.gov.br/atos/9089168",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 137,
+    "img_alt": "Pilhas de uniformes escolares dobrados e pares de tênis sobre mesa de sala de aula",
+    "cidades_keys": [
+      "ermo"
+    ],
+    "label": "Educação · Ermo · 15/12, 05:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
+    "slug": "torres-repasse-escolinha-do-mimi-emenda-bancada-86",
+    "titulo": "Torres abre contratação para repasse à Associação Desportiva e Escolinha do Mimi",
+    "subtitulo": "Aviso de dispensa nº 504/2026 prevê subvenção social com recursos da Emenda de Bancada nº 86/2025, por termo de fomento",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "data": "2026-12-15",
+    "hora": "05:00",
+    "resumo": "Prefeitura de Torres publicou aviso de dispensa para repasse à Escolinha do Mimi, com emenda de bancada, via termo de fomento",
+    "imagem": "torres-escolinha-do-mimi-repasse-emenda-bancada-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "A Prefeitura de Torres tornou pública a contratação, por dispensa, para o repasse financeiro à Associação Desportiva e Escolinha do Mimi, a ADEM/RS. O Aviso de Contratação de Dispensa nº 504/2026 foi assinado pelo prefeito Delci Behenck Dimer nesta segunda-feira (14).",
+      "O repasse será feito por subvenção social, com recursos da Emenda de Bancada nº 86/2025, formalizado por termo de fomento com base no artigo 29 da Lei nº 13.019, de 2014, que regula as parcerias entre o poder público e as organizações da sociedade civil.",
+      "Quem quiser mais informações sobre o processo pode procurar a Diretoria de Compras e Licitações da Secretaria Municipal da Fazenda, pelo telefone (51) 3626-9150, ramal 217, nos horários de atendimento da prefeitura.",
+      "O Portal LivreSom atualizará esta matéria assim que o termo de fomento for assinado e o valor do repasse for divulgado oficialmente.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Prefeitura de Torres/RS (Aviso de Contratação de Dispensa nº 504/2026)",
+    "fonte_url": "https://torres.rs.gov.br/licitacao/aviso-de-contratacao-de-dispensa-no-504-2026/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 136,
+    "img_alt": "Crianças de coletes de treino correndo em campo de futebol de escolinha, com o mar ao fundo",
+    "cidades_keys": [
+      "torres"
+    ],
+    "label": "Esporte · Torres · 15/12, 05:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva",
     "titulo": "Kiria Finger Garcia é nomeada secretária de Desenvolvimento Social de Balneário Arroio do Silva",
     "subtitulo": "Nomeação foi feita pelo Decreto nº 212, de 14 de dezembro de 2026, assinado pelo prefeito Jorge Luiz Freitas e publicado no Diário Oficial dos Municípios",
