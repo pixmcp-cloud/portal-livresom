@@ -21,7 +21,13 @@ import json
 import re
 import sys
 import urllib.request
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
+
+def hoje_brasilia():
+    """Data em America/Sao_Paulo (o servidor roda em UTC e vira o dia antes)."""
+    return datetime.now(ZoneInfo("America/Sao_Paulo")).date()
 
 SIGNS = [
     ("aries", "Áries", "21/03 a 20/04", "Fogo", "♈"),
@@ -72,7 +78,7 @@ def _hash_int(*partes):
 
 def complemento(slug, dia=None):
     """Cor, número, bicho, trabalho e sorte consistentes por data+signo."""
-    dia = (dia or date.today()).isoformat()
+    dia = (dia or hoje_brasilia()).isoformat()
     n = _hash_int(dia, slug)
     return {
         "cor": CORES[n % len(CORES)],
@@ -81,6 +87,72 @@ def complemento(slug, dia=None):
         "trabalho": TRABALHO[(n // 10000) % len(TRABALHO)],
         "sorte": SORTE[(n // 1000000) % len(SORTE)],
     }
+
+
+# Trava de dia certo (correção do Maikon 14/12/2026 21:23: Leão falava
+# "curtirem muito o domingão" numa segunda-feira — previsão de domingo
+# reaproveitada). Se qualquer texto trouxer marcador forte de outro dia
+# da semana, a previsão é de outro dia: rejeitar tudo, sem gravar JSON.
+MARCADORES_DIA = {
+    0: [r"segundou", r"nesta segunda", r"segunda-feira"],
+    1: [r"terçou", r"nesta terça", r"terça-feira"],
+    2: [r"quartou", r"nesta quarta", r"quarta-feira"],
+    3: [r"quintou", r"nesta quinta", r"quinta-feira"],
+    4: [r"sextou", r"nesta sexta", r"sexta-feira"],
+    5: [r"sabadão", r"sabadou", r"neste sábado"],
+    6: [r"domingão", r"domingou", r"neste domingo"],
+}
+
+
+def validar_dia(topicos, nome, hoje=None):
+    """Rejeita previsão de outro dia da semana (marcador forte divergente)."""
+    hoje = hoje or hoje_brasilia()
+    for t in topicos:
+        texto = t["texto"].lower()
+        for dia, padroes in MARCADORES_DIA.items():
+            if dia == hoje.weekday():
+                continue
+            for p in padroes:
+                if re.search(p, texto):
+                    raise ValueError(
+                        f"{nome}: previsão de outro dia ('{p}') numa "
+                        f"{['segunda','terça','quarta','quinta','sexta','sábado','domingo'][hoje.weekday()]}-feira"
+                        if hoje.weekday() < 5 else
+                        f"{nome}: previsão de outro dia ('{p}')")
+        if hoje.weekday() < 5 and "fim de semana" in texto and "chegar" not in texto:
+            raise ValueError(f"{nome}: 'fim de semana' em dia útil")
+
+
+def capitalizar(texto):
+    """Primeira letra de cada frase em maiúscula."""
+    texto = texto.strip()
+    return re.sub(r"(^|[.!?]\s+)([a-zà-ÿ])",
+                  lambda m: m.group(1) + m.group(2).upper(), texto)
+
+
+def normalizar_topicos(topicos, comp):
+    """Padrão do Maikon: só Trabalho, Amor e Sorte (cor/número/bicho à parte).
+
+    Rótulos extras da fonte (Relacionamentos, Amizades, Planos, Família,
+    Saúde etc.) ficam fora; Dinheiro vira Trabalho. Sem trabalho/sorte na
+    fonte, entra o complemento consistente por data+signo.
+    """
+    escolhidos = {}
+    for t in topicos:
+        r = t["rotulo"].lower()
+        if any(k in r for k in ("trabalho", "dinheiro", "dindin", "carreira")):
+            chave = "Trabalho"
+        elif "amor" in r:
+            chave = "Amor"
+        elif "sorte" in r:
+            chave = "Sorte"
+        else:
+            continue
+        escolhidos.setdefault(chave, capitalizar(t["texto"]))
+    escolhidos.setdefault("Trabalho", capitalizar(comp["trabalho"]))
+    escolhidos.setdefault("Sorte", capitalizar(comp["sorte"]))
+    return [{"rotulo": k, "texto": escolhidos[k]}
+            for k in ("Trabalho", "Amor", "Sorte") if k in escolhidos]
 
 
 def fetch_sign(slug):
@@ -117,11 +189,13 @@ def main():
         if not data:
             missing.append(name)
         comp = complemento(slug)
-        rotulos = {t["rotulo"].lower() for t in data}
-        if not any("trabalho" in r or "dinheiro" in r or "dindin" in r for r in rotulos):
-            data.insert(0, {"rotulo": "Trabalho", "texto": comp["trabalho"]})
-        if not any("sorte" in r for r in rotulos):
-            data.append({"rotulo": "Sorte", "texto": comp["sorte"]})
+        try:
+            validar_dia(data, name)
+        except ValueError as e:
+            print(f"REJEITADO: {e} — previsão de outro dia, nada gravado.",
+                  file=sys.stderr)
+            sys.exit(2)
+        data = normalizar_topicos(data, comp)
         result["signos"].append({
             "slug": slug, "nome": name, "datas": dates,
             "elemento": element, "simbolo": symbol, "topicos": data,
