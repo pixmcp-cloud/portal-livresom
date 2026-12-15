@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """OG 1200x630 (WhatsApp) das páginas de patrocinador — ordem Maikon
 15/12/2026 01:16: preview cortado porque og:image era o banner largo
-1493x300. Gera og-patrocinador-<id>-20261215.jpg com arte inteira em
-área segura, título e subtítulo legíveis."""
+1493x300. Gera og-patrocinador-<id>-20261215-v2.jpg (cache-bust 01:20, Maikon: cortado de novo) com conteúdo
+na área central segura (margens laterais largas, sobrevive a crop 4:3 do WhatsApp), título e subtítulo legíveis."""
 import json, os, textwrap
 from PIL import Image, ImageDraw, ImageFont
 
@@ -35,24 +35,24 @@ def gerar(ad):
         t = y / H
         d.line([(0, y), (W, y)], fill=(int(7+10*t), int(22+22*t), int(51+55*t)))
     d.rounded_rectangle([22, 22, W-23, H-23], radius=26, outline=(201, 162, 39), width=5)
-    y = 56
+    y = 72
     if ad.get("imagem"):
         src = os.path.join(BASE, ad["imagem"].lstrip("/").replace("-1200.webp", ".webp"))
         if not os.path.exists(src): src = os.path.join(BASE, ad["imagem"].lstrip("/"))
         b = Image.open(src).convert("RGB")
-        bw = 1040; bh = round(b.height * bw / b.width)
+        bw = 820; bh = round(b.height * bw / b.width)
         b = b.resize((bw, bh), Image.LANCZOS)
         img.paste(b, ((W-bw)//2, y)); y += bh + 34
     else:
         y = 150
-    tf = font(BOLD, 58 if ad.get("imagem") else 72)
-    y = center(d, wrap(d, ad["titulo"], tf, 1040), tf, y, (255, 255, 255), 68 if ad.get("imagem") else 84)
+    tf = font(BOLD, 52 if ad.get("imagem") else 64)
+    y = center(d, wrap(d, ad["titulo"], tf, 800), tf, y, (255, 255, 255), 62 if ad.get("imagem") else 76)
     sf = font(REG, 34)
-    y = center(d, wrap(d, ad.get("sub", ""), sf, 1000)[:2], sf, y + 10, (245, 197, 66), 44)
+    y = center(d, wrap(d, ad.get("sub", ""), sf, 780)[:2], sf, y + 10, (245, 197, 66), 44)
     ff = font(BOLD, 30)
     txt = "PORTAL LIVRESOM  •  portal.livresom.com"
     d.text(((W - d.textlength(txt, font=ff)) / 2, H - 78), txt, font=ff, fill=(219, 231, 255))
-    out = os.path.join(BASE, f"og-patrocinador-{ad['id']}-20261215.jpg")
+    out = os.path.join(BASE, f"og-patrocinador-{ad['id']}-20261215-v2.jpg")
     img.save(out, quality=88)
     print(out, os.path.getsize(out))
 
