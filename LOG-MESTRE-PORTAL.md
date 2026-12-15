@@ -2277,3 +2277,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instagram: matérias entram na fila do limite diário (429) atrás das edições anteriores ainda não postadas; sem gerar carrossel novo e sem Reel nesta rotina (só 06h/10h/14h/18h/22h). Publicação/verificação ao vivo e IndexNow na execução.
 
 - 15/12/2026 00:04:55 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 15/12/2026 00:05:26 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
