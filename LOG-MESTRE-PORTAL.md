@@ -2085,3 +2085,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Instaladas no topo de cada página, largura total alinhada ao conteúdo, srcset WebP 800/1200/1752 (nomes novos capa-horoscopo-oficial-maikon-20261214*.webp e capa-tempo-clima-oficial-maikon-20261214*.webp, anti-cache) + OG/Twitter image JPG 1200×373 de cada uma (tempo.html não tinha OG; ganhou og completo).
 - Horóscopo: banner fora dos marcadores HOROSCOPO-INICIO/FIM, então a renovação diária preserva a capa. Publicação também restaurou o conteúdo completo do dia (trabalho/amor/sorte/cor/número/bicho) que estava regredido na versão ao vivo das 23:56 UTC.
 - Baseline de assets protegidos atualizada só no hash do tempo.html (mudança autorizada). Auditoria visual real com screenshots renderizados e olhados (horoscopo-capa-oficial-20261214/ e tempo-capa-oficial-20261214/): PC 1920, tablet 834 e mobile 390 — arte inteira, nítida, sem corte nem overflow nas duas páginas. Validações portal_identity --check PASS (290 páginas), editorial_municipal PASS, verify_portal PASS (249 registros). Publicação/verificação ao vivo na execução.
+
+## 2026-12-14 21:00 — Horóscopo: vozes de volta (bug do player)
+- Causa: `horoscopo-audio.js` só aceitava MP3 sem versão (`aries.mp3`); catálogo apontava `-v3.mp3` (voz oficial Homespun Basket) e era rejeitado — caía pra voz do aparelho/desabilitado. Maikon: "cadê as vozes do horóscopo".
+- Correção: player aceita `-vN`, status "Narração da taróloga", `horoscopo-audio.js?v=2` na página (cache 7 dias). Commits 7ceaa44/416abf0/240db75.
+- Conferido ao vivo: página v2, 12 MP3 -v3 HTTP 200 audio/mpeg, catálogo edition 2026-12-14.
