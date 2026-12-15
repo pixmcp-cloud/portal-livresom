@@ -2218,3 +2218,9 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 ## 2026-12-14 23:22 (Brasília) — Arte oficial COLUNISTAS instalada (Maikon)
 - Maikon enviou a arte oficial da área Colunistas (mesa de debate, "PORTAL LIVRESOM COLUNISTAS — opiniões, análises e especialistas da região"). Instalada como capa oficial no topo de /colunistas.html: srcset WebP 800/1200/1752 (capa-colunistas-oficial-maikon-20261214*.webp) + OG JPG 1200×373. Arte oficial: não trocar sem ordem do Maikon.
 - Auditoria visual PC/tablet/mobile e validações na execução; publicação/verificação ao vivo na execução.
+
+## 2026-12-14 23:27 (Brasília) — Banner oficial Patrocínio Área do Colunista + modelo de patrocínio por colunista (Maikon)
+- Maikon enviou a arte "PATROCÍNIO — ÁREA DO COLUNISTA" e ordenou: "coloque no rodapé do colunista .. cada colunista vai poder vender seu patrocínio".
+- Banner oficial instalado no rodapé da área /colunistas.html (antes do Repórter Cidadão/links/rodapé do site): srcset WebP 800/1200/1493 (banner-patrocinio-colunista-oficial-maikon-20261214*.webp, proporção original 1493×300 sem corte), texto do modelo e CTA WhatsApp "Patrocinar uma coluna". Arte oficial: não trocar sem ordem do Maikon.
+- MODELO registrado na ORDEM-MESTRE-EDITORIAL.md: cada colunista vende o patrocínio da própria coluna; espaço no rodapé da coluna, sempre sinalizado como patrocínio, separado do texto de opinião, sem propaganda disfarçada.
+- Auditoria visual PC/tablet/mobile e validações na execução; publicação/verificação ao vivo na execução.
