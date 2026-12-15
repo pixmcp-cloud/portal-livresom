@@ -10,8 +10,10 @@ let links=[...nav.querySelectorAll('.nav-link')];
 if(!isHome){links=names.map((name,i)=>{const a=document.createElement('a');a.className='nav-link';a.href=paths[i];a.textContent=name;return a});nav.replaceChildren(...links)}
 if(links.length!==10)return;
 links.forEach((a,i)=>{a.prepend(svg(icons[i]));a.classList.add('pl-nav-item');if(i!==0&&i!==1&&i!==3&&i!==4)a.classList.add('pl-nav-extra')});
-const more=document.createElement('button');more.type='button';more.className='pl-nav-more';more.setAttribute('aria-expanded','false');more.append(svg('M4 6h16M4 12h16M4 18h16'));const label=document.createElement('span');label.textContent='Mais';more.append(label);nav.append(more);nav.classList.add('pl-nav-ready');
-function expanded(open){nav.classList.toggle('pl-nav-open',open);more.setAttribute('aria-expanded',String(open));label.textContent=open?'Fechar':'Mais'}
+const more=document.createElement('button');more.type='button';more.className='pl-nav-more';more.setAttribute('aria-expanded','false');more.setAttribute('aria-label','Mais opções do menu');const moreIcon=svg('M4 6h16M4 12h16M4 18h16');more.append(moreIcon);const label=document.createElement('span');label.textContent='Mais';more.append(label);nav.append(more);nav.classList.add('pl-nav-ready');
+/* Ordem Maikon 14/12/2026 22:26: ao tocar, o proprio botao Mais vira Fechar
+   (icone X + rotulo) no mesmo lugar, imediatamente; tocar Fechar volta a Mais. */
+function expanded(open){nav.classList.toggle('pl-nav-open',open);more.setAttribute('aria-expanded',String(open));more.setAttribute('aria-label',open?'Fechar menu':'Mais opções do menu');moreIcon.firstChild.setAttribute('d',open?'M6 6l12 12M18 6L6 18':'M4 6h16M4 12h16M4 18h16');label.textContent=open?'Fechar':'Mais'}
 more.addEventListener('click',()=>expanded(!nav.classList.contains('pl-nav-open')));
 nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('pl-nav-open')){expanded(false);more.focus()}});
 function active(){if(!isHome){let i=paths.findIndex((p,j)=>(j>=4)&&new URL(p,location.origin).pathname===location.pathname&&(!new URL(p,location.origin).hash||new URL(p,location.origin).hash===(location.hash||'#videos')));links.forEach((a,j)=>{a.classList.toggle('active',i===j);if(i===j)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}more.classList.toggle('active',links.some(a=>a.classList.contains('pl-nav-extra')&&a.classList.contains('active')))}

@@ -101,7 +101,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
-<link rel="stylesheet" href="/portal-layout-oficial.css?v=20261214-data1">
+<link rel="stylesheet" href="/portal-layout-oficial.css?v=20261214-maisfechar1">
 <style>/* Menu PC/tablet em uma linha (ordem Maikon 14/12/2026 19:33: desenhar perfeito pros dois, PC e mobile; ícones sem mudar desenho) */
 @media(min-width:1025px){html body .masthead .main-nav.pl-nav-ready{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}html body .masthead .main-nav.pl-nav-ready::-webkit-scrollbar{display:none}html body .masthead .main-nav.pl-nav-ready .pl-nav-item{padding:8px 8px!important;font-size:12.5px!important;gap:5px!important}html body .masthead .main-nav.pl-nav-ready svg{width:17px;height:17px}}
 @media(min-width:769px) and (max-width:1024px){html body .masthead .main-nav.pl-nav-ready{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}html body .masthead .main-nav.pl-nav-ready::-webkit-scrollbar{display:none}html body .masthead .main-nav.pl-nav-ready .pl-nav-item{padding:8px 4px!important;font-size:10.5px!important;gap:3px!important}html body .masthead .main-nav.pl-nav-ready svg{width:14px;height:14px}}
@@ -156,6 +156,46 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
 #inicio .pl-editoria-capa img{display:block;width:100%;height:auto;border-radius:14px}
 @media(max-width:1024px){#inicio .pl-editoria-capa{width:calc(100% - 32px);max-width:992px}}
 @media(max-width:768px){#inicio .pl-editoria-capa{width:calc(100% - 32px)}#inicio .pl-editoria-capa img{border-radius:10px}}
+</style>
+<style>/* Jogos do dia — editoria Esporte (Maikon 14/12/2026 22:27): cards por competição, PC/tablet/mobile */
+#inicio .pl-jogos{width:calc(100% - 40px);max-width:1200px;margin:0 auto 18px;box-sizing:border-box;background:linear-gradient(160deg,#071a33,#0b2a52 55%,#071a33);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:18px 20px 14px;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#inicio .pl-jogos-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:2px solid rgba(212,175,55,.6);padding-bottom:8px;margin-bottom:6px}
+#inicio .pl-jogos-head h2{margin:0;font-size:26px;letter-spacing:.4px;text-transform:uppercase}
+#inicio .pl-jogos-data{color:#f3d27a;font-weight:800;white-space:nowrap}
+#inicio .pl-jogos-comp{margin:16px 0 10px;font-size:16px;text-transform:uppercase;letter-spacing:1px;color:#f3d27a}
+#inicio .pl-jogos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#inicio .pl-jogo-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 14px;box-sizing:border-box}
+#inicio .pl-jogo-topo{display:flex;justify-content:space-between;align-items:center;min-height:20px}
+#inicio .pl-jogo-status{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;color:#bcd3f2}
+#inicio .pl-jogo-ao-vivo{color:#ff5a5a}
+#inicio .pl-jogo-hora{color:#f3d27a;font-size:15px}
+#inicio .pl-jogo-quando{font-size:12px;color:#8fb0d8;font-weight:700}
+#inicio .pl-jogo-times{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 6px}
+#inicio .pl-jogo-time{font-size:19px;font-weight:800;line-height:1.15;flex:1}
+#inicio .pl-jogo-visitante{text-align:right}
+#inicio .pl-jogo-placar{font-size:26px;font-weight:900;color:#f3d27a;white-space:nowrap}
+#inicio .pl-jogo-placar small{font-size:15px;color:#bcd3f2}
+#inicio .pl-jogo-x{font-size:18px;font-weight:800;color:#8fb0d8}
+#inicio .pl-jogo-meta{margin:4px 0 0;font-size:13px;line-height:1.45;color:#cfe0f5}
+#inicio .pl-jogos-vazio{margin:12px 0 4px;color:#cfe0f5}
+#inicio .pl-jogos-pausa{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#inicio .pl-jogos-pausa-item{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px 12px}
+#inicio .pl-jogos-pausa-item strong{display:block;font-size:14px;margin-bottom:3px}
+#inicio .pl-jogos-pausa-item span{font-size:12.5px;line-height:1.4;color:#bcd3f2}
+#inicio .pl-jogos-fonte{margin:14px 0 2px;font-size:12.5px;color:#8fb0d8}
+#inicio .pl-jogos-fonte a{color:#f3d27a}
+@media(max-width:1024px){#inicio .pl-jogos{width:calc(100% - 32px);max-width:992px}#inicio .pl-jogos-grid{grid-template-columns:repeat(2,1fr)}#inicio .pl-jogos-pausa{grid-template-columns:repeat(2,1fr)}}
+#inicio .pl-jogos-tools{display:flex;gap:10px;margin:10px 0 2px}
+#inicio .pl-jogos-busca{flex:1;min-height:44px;border-radius:999px;border:1px solid rgba(212,175,55,.55);background:rgba(255,255,255,.08);color:#fff;padding:0 16px;font-size:15px;box-sizing:border-box}
+#inicio .pl-jogos-busca::placeholder{color:#bcd3f2}
+#inicio .pl-jogos-ouvir{min-height:44px;border:0;border-radius:999px;background:linear-gradient(180deg,#f3d27a,#d4af37);color:#231a00;font-weight:900;padding:0 18px;cursor:pointer;white-space:nowrap}
+#inicio .pl-destaque-time{display:block;font-size:17px;margin-bottom:4px}
+#inicio .pl-tabela-linha{display:flex;align-items:center;gap:10px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+#inicio .pl-tabela-linha:last-of-type{border-bottom:0}
+#inicio .pl-tabela-pos{min-width:26px;text-align:center;font-weight:900;color:#f3d27a}
+#inicio .pl-tabela-time{flex:1}
+@media(max-width:768px){#inicio .pl-jogos-tools{flex-direction:column}#inicio .pl-jogos-ouvir{width:100%}}
+@media(max-width:768px){#inicio .pl-jogos{width:calc(100% - 32px);padding:14px 14px 10px;border-radius:12px}#inicio .pl-jogos-head h2{font-size:20px}#inicio .pl-jogos-grid{grid-template-columns:1fr}#inicio .pl-jogo-time{font-size:17px}#inicio .pl-jogo-placar{font-size:23px}#inicio .pl-jogos-pausa{grid-template-columns:1fr}}
 </style>
 <style>/* banner Web Radio arte oficial do Maikon (14/12/2026 19:57): nao trocar sem ordem dele; play clicavel sobre o circulo da arte */
 #inicio .pl-web-radio.pl-radio-banner{aspect-ratio:1752/544!important}
@@ -271,6 +311,7 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
 </section>
 <section class="pl-web-radio pl-radio-banner" aria-label="Web Rádio LivreSom — estreia em breve"><a class="pl-radio-instagram" href="https://www.instagram.com/portal.livresom/" data-pl-instagram aria-label="Web Rádio em breve — abrir Instagram do Portal LivreSom"><img src="/images/banner-web-radio-oficial-maikon-20261214.webp" srcset="/images/banner-web-radio-oficial-maikon-20261214-800.webp 800w, /images/banner-web-radio-oficial-maikon-20261214-1200.webp 1200w, /images/banner-web-radio-oficial-maikon-20261214.webp 1752w" sizes="(max-width:768px) 100vw, (max-width:1024px) 992px, 1200px" width="1752" height="544" alt="Web Rádio LivreSom — Em Breve. Rádio 100,7 FM Som Maior"><span class="pl-radio-coming">Em Breve</span><span class="pl-radio-status" aria-hidden="true">Som Maior 100,7 FM</span></a><button type="button" id="pl-radio-play" aria-label="Ouvir Som Maior 100,7 FM" aria-pressed="false"><span aria-hidden="true">▶</span></button></section><p id="pl-radio-feedback" role="status" hidden></p><a id="pl-radio-fallback" href="https://www.sommaiorfm.com.br/aovivo/" target="_blank" rel="noopener noreferrer" hidden>Ouvir no site oficial da Som Maior ↗</a>
 <figure class="pl-editoria-capa" id="pl-editoria-capa" hidden><img id="pl-editoria-capa-img" src="" alt="" width="1752" height="544" fetchpriority="high"></figure>
+<section class="pl-jogos" id="pl-jogos-dia" aria-label="Jogos do dia — todas as competições com times brasileiros" hidden></section>
 <main class="layout" id="home-content">
 
   <!-- ============ COLUNA PRINCIPAL ============ -->
@@ -954,9 +995,10 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
 
 <script src="/home-audio.js?v=20261214-radio2"></script>
 <script src="/portal-municipios.js?v=20261213-a03qa1"></script>
-<script src="app.js?v=20261214-capa-esporte3"></script>
+<script src="app.js?v=20261214-jogos-dia1"></script>
+<script src="/jogos-esporte.js?v=20261214-jogos-dia1" defer></script>
 <script src="/portal-radio.js?v=20261214-radio2" defer></script>
-<script src="/portal-nav.js?v=11" defer></script>
+<script src="/portal-nav.js?v=12" defer></script>
 
 <style>
 /* Selo de notícia urgente (ordem do Maikon 2026-12-11): pequeno, só no feed, canto superior esquerdo da foto */
