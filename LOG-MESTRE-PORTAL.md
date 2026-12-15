@@ -2312,3 +2312,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Cada matéria: página própria em /brasil-e-mundo/<slug>.html, capa foto-realista inédita conferida visualmente, áudio MP3 padrão (sino 3s + locução imediata + 1,15x) na voz exclusiva Astonished Cello (avocado_v2:vd2_suave_cello), assinatura, OG/JSON-LD, WhatsApp, fonte creditada com link. brasil-mundo.json 38 -> 45, cards no topo da área com data-dia 2026-12-15, sitemap com as URLs da área.
 - Isolamento conferido: zero vazamento em noticias.json e feed.xml; fora de carrossel/Reel regional e da meta 50/10/40. Sem texto de canal do WhatsApp nesta rotina.
 - Validações: portal_identity --check e editorial_municipal na execução. Publicação sobre a main vigente com merge de brasil-e-mundo.html/brasil-mundo.json/sitemap.xml/Log Mestre se a main andar; verificação ao vivo e IndexNow na execução.
+
+## 2026-12-15 00:42 (Brasília) — Rodapé: nome da empresa em verde escuro (Maikon)
+- Maikon: rodapé melhorou; nome da empresa em verde escuro pra contrastar com a descrição.
+- Título/nome do anúncio no rodapé em verde escuro (#0b5d34); fundo branco, descrição preta e destaques vermelhos mantidos, nos três temas. portal-extras.js?v=20261215-verde1 nas páginas + geradores (cidades.html protegido mantém versão anterior, mesmo arquivo novo).
+- Auditoria visual mobile 390 + tablet 834 + PC 1920 nos três temas (fundo rgb(255,255,255), título rgb(11,93,52), rótulo/botão rgb(200,16,46), overflow 0, zero erros JS; virada de placa conferida no meio da queda), validações e verificação ao vivo na execução.
