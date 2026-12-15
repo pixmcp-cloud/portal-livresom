@@ -2540,3 +2540,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - noticias.json 263 -> 264, Alpha fixada primeiro; feed.xml regenerado (50 matérias, primeira entrada = Natal do Arroio do Silva da edição); sitemaps atualizados com 122 entradas Brasil e Mundo preservadas; derivados municipais: cidades/arroio-do-silva.html + sitemap.xml.
 - Instagram: limite diário ativo (429); matéria nova e atualização entram na fila atrás das edições anteriores, sem gerar carrossel novo, sem duplicar. Marcação quando sair: @prefeituradoarroio. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h, rotina separada). Texto do canal do WhatsApp incluído no reporte. IndexNow após conferência ao vivo.
 - Validações: auditoria capas repetidas 0, portal_identity --check PASS (421 páginas), editorial_municipal PASS (264 registros), verify_portal PASS — todos exit 0 antes do push.
+
+- 15/12/2026 14:05:18 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
