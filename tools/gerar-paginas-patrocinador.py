@@ -31,12 +31,21 @@ CSS = """
 .pl-beneficio{border:1px solid #8886;border-top:4px solid #cc0000;border-radius:12px;padding:16px;font-weight:600}
 .pl-arte{margin:18px auto;max-width:560px}.pl-arte img{display:block;width:100%;height:auto;border-radius:14px}.pl-foto{margin:18px 0}.pl-foto img{display:block;width:100%;height:auto;border-radius:14px}
 .pl-voltar{text-align:center;margin:22px 0 4px;font-weight:700}
-.pl-jingles{margin:26px 0}.pl-jingles h2{text-align:center;font-size:clamp(22px,4vw,30px);margin:0 0 6px}.pl-jingles .sub{text-align:center;margin:0 0 16px}
-.pl-jingle{display:flex;align-items:center;gap:14px;border:1px solid #8886;border-left:5px solid #c9a227;border-radius:14px;padding:14px 16px;margin:10px 0}
-.pl-jingle .nota{flex:none;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#0a1f44,#123a7a);color:#f5c542;display:flex;align-items:center;justify-content:center;font-size:22px}
-.pl-jingle .info{flex:1;min-width:0}.pl-jingle .nome{font-weight:800;font-size:17px;line-height:1.25}.pl-jingle .seg{font-size:13px;opacity:.75}
-.pl-jingle audio{width:100%;max-width:340px;height:38px}
-@media(max-width:560px){.pl-jingle{flex-wrap:wrap}.pl-jingle audio{max-width:100%}}
+.pl-jingles{margin:30px 0}.pl-jingles h2{text-align:center;font-size:clamp(24px,4.5vw,34px);margin:0 0 6px;background:linear-gradient(90deg,#0a1f44,#123a7a 45%,#c9a227);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pl-jingles .sub{text-align:center;margin:0 0 18px;font-size:16px}
+.pl-jingle{position:relative;display:flex;align-items:center;gap:16px;border-radius:18px;padding:18px;margin:14px 0;color:#fff;background:linear-gradient(115deg,#071633,#0a1f44 45%,#123a7a 80%,#1d4e9e);border:2px solid #c9a227;box-shadow:0 10px 26px rgba(10,31,68,.35),inset 0 1px 0 rgba(255,255,255,.25),inset 0 0 0 1px rgba(245,197,66,.35);overflow:hidden}
+.pl-jingle::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% -20%,rgba(245,197,66,.35),transparent 45%);pointer-events:none}
+.pl-jingle.tocando{border-color:#f5c542;box-shadow:0 12px 32px rgba(201,162,39,.5),inset 0 0 0 1px rgba(245,197,66,.6)}
+.pl-play{position:relative;flex:none;width:68px;height:68px;border-radius:50%;border:3px solid #f5c542;background:radial-gradient(circle at 35% 30%,#ffe9a8,#f5c542 55%,#c9a227);color:#0a1f44;font-size:28px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .15s}
+.pl-play:hover{transform:scale(1.07)}.pl-play:active{transform:scale(.96)}
+.pl-jingle .info{position:relative;flex:1;min-width:0}
+.pl-jingle .nome{display:block;font-weight:900;font-size:19px;line-height:1.2;color:#fff}
+.pl-jingle .seg{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f5c542;margin:3px 0 10px}
+.pl-barra{display:block;height:8px;border-radius:99px;background:rgba(255,255,255,.22);cursor:pointer;overflow:hidden}
+.pl-barra i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#f5c542,#ffe9a8)}
+.pl-tempo{display:block;font-size:12px;font-weight:700;color:#dbe7ff;margin-top:5px}
+.pl-jingle audio{display:none}
+@media(max-width:560px){.pl-jingle{gap:12px;padding:14px}.pl-play{width:58px;height:58px;font-size:24px}.pl-jingle .nome{font-size:17px}}
 @media(max-width:560px){.pl-beneficios{grid-template-columns:1fr}}
 """
 
@@ -63,17 +72,30 @@ def pagina(ad):
     jingles = ""
     if modelos:
         itens = "".join(
-            f'<div class="pl-jingle"><span class="nota" aria-hidden="true">♪</span>'
-            f'<span class="info"><span class="nome">{html.escape(m["nome"])}</span><br>'
-            f'<span class="seg">{html.escape(m.get("segmento",""))}</span></span>'
-            f'<audio controls preload="none" src="{m["audio"]}" aria-label="Ouvir jingle {html.escape(m["nome"])}"></audio></div>'
+            f'<div class="pl-jingle"><button class="pl-play" type="button" aria-label="Ouvir jingle {html.escape(m["nome"])}">▶</button>'
+            f'<span class="info"><span class="nome">♪ {html.escape(m["nome"])}</span>'
+            f'<span class="seg">{html.escape(m.get("segmento",""))}</span>'
+            f'<span class="pl-barra"><i></i></span><span class="pl-tempo">0:00 / 0:00</span></span>'
+            f'<audio preload="metadata" src="{m["audio"]}"></audio></div>'
             for m in modelos)
         jingles = ('<section class="pl-jingles"><h2>Modelos de jingle</h2>'
                    '<p class="sub">Ouça jingles que a LivreSom já gravou — o seu pode ser o próximo.</p>'
                    + itens + '</section>'
-                   '<script>document.querySelectorAll(".pl-jingle audio").forEach(function(a){'
-                   'a.addEventListener("play",function(){'
-                   'document.querySelectorAll("audio").forEach(function(o){if(o!==a&&!o.paused)o.pause()})})})</script>')
+                   '<script>document.querySelectorAll(".pl-jingle").forEach(function(card){'
+                   'var a=card.querySelector("audio"),b=card.querySelector(".pl-play"),'
+                   'barra=card.querySelector(".pl-barra"),fill=barra.querySelector("i"),t=card.querySelector(".pl-tempo");'
+                   'function fmt(s){if(!isFinite(s))return"0:00";s=Math.floor(s);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}'
+                   'function upd(){t.textContent=fmt(a.currentTime)+" / "+fmt(a.duration);'
+                   'fill.style.width=(a.duration?a.currentTime/a.duration*100:0)+"%"}'
+                   'a.addEventListener("loadedmetadata",upd);a.addEventListener("timeupdate",upd);'
+                   'a.addEventListener("ended",function(){b.textContent="▶";card.classList.remove("tocando");upd()});'
+                   'b.addEventListener("click",function(){if(a.paused){'
+                   'document.querySelectorAll("audio").forEach(function(o){if(o!==a&&!o.paused)o.pause()});'
+                   'document.querySelectorAll(".pl-jingle").forEach(function(c){c.classList.remove("tocando");'
+                   'c.querySelector(".pl-play").textContent="▶"});a.play();b.textContent="❚❚";card.classList.add("tocando")}'
+                   'else{a.pause();b.textContent="▶";card.classList.remove("tocando")}});'
+                   'barra.addEventListener("click",function(e){var r=barra.getBoundingClientRect();'
+                   'if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration})})</script>')
     arte = (f'<figure class="pl-arte"><img src="{p["arte"]}" loading="lazy" alt="{html.escape(p.get("arte_alt") or titulo)}"></figure>') if p.get("arte") else ""
     foto = (f'<figure class="pl-foto"><img src="{p["foto"]}" loading="lazy" alt="{html.escape(p.get("foto_alt") or titulo)}"></figure>') if p.get("foto") else ""
     wpp = "https://wa.me/5548999951729?text=" + urllib.parse.quote(p["wpp"])
