@@ -2542,3 +2542,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Validações: auditoria capas repetidas 0, portal_identity --check PASS (421 páginas), editorial_municipal PASS (264 registros), verify_portal PASS — todos exit 0 antes do push.
 
 - 15/12/2026 14:05:18 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Conferência ao vivo da edição das 14h: página 200 (15.930 bytes), capa 200 (119.854 bytes, igual à local, após o deploy completar), MP3 novo 200 audio/mpeg (685.485 bytes, igual ao local), MP3 do tempo -v6 200 audio/mpeg (3.139.821 bytes, igual ao local), página do alerta atualizada com o monitoramento das 12h10, noticias.json com 264 registros e Alpha fixada primeiro, feed.xml com o Natal do Arroio do Silva como primeira entrada. IndexNow HTTP 200 (1 URL). Commit da edição: 2538fda146af.
