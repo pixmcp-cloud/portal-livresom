@@ -10,7 +10,7 @@ ASSETS = {
     'portal-nav.css': ('head', 'link', '/portal-nav.css?v=1'),
     'portal-identidade.css': ('head', 'link', '/portal-identidade.css?v=20261214-cabecalho1'),
     'portal-identidade.js': ('head', 'script', '/portal-identidade.js?v=20261214-cabecalho1'),
-    'portal-nav.js': ('body', 'script', '/portal-nav.js?v=12'),
+    'portal-nav.js': ('body', 'script', '/portal-nav.js?v=13'),
 }
 PUBLIC_ROOTS = set('sobre contato anuncie agenda utilidade expediente autor-maikon-cristian correcoes privacidade transparencia-ia cidades horoscopo videos tempo salvetti-gaivota'.split())
 PRIVATE = re.compile(r'(^|[-_])(admin|login|comercial|teste|test|preview|backup|rascunho|private)([-_.]|$)', re.I)
@@ -92,7 +92,7 @@ def ensure_identity(source):
             if not valid_ref(name, entries[0]):
                 area0, tag0, url0, attrs0 = entries[0]
                 # Migrate only a known old, local version with otherwise correct semantics.
-                if (name == 'portal-nav.js' and url0 in ('/portal-nav.js?v=5','/portal-nav.js?v=6','/portal-nav.js?v=7','/portal-nav.js?v=8','/portal-nav.js?v=9','/portal-nav.js?v=10','/portal-nav.js?v=11')
+                if (name == 'portal-nav.js' and url0 in ('/portal-nav.js?v=5','/portal-nav.js?v=6','/portal-nav.js?v=7','/portal-nav.js?v=8','/portal-nav.js?v=9','/portal-nav.js?v=10','/portal-nav.js?v=11','/portal-nav.js?v=12')
                         and valid_ref(name,(area0,tag0,url,attrs0))):
                     raw = scan.raws[name][0]
                     if source.count(raw) != 1:
