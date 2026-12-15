@@ -2293,3 +2293,15 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Banner fixo do rodapé: fundo branco sólido (#fff), título/sub pretos (#050505/#222), destaques em vermelho Portal (#c8102e): rótulo PUBLICIDADE, ponto ativo do carrossel, borda superior e botão Anuncie (pílula vermelha, letra branca). Igual nos três temas (claro/escuro/diversidade). Tempos e virada de placa mantidos (rodapé 4s, banner geral 5s).
 - portal-extras.js?v=20261215-rodapebranco1 em 166 páginas (cidades.html é ativo protegido e mantém a versão anterior, mas carrega o mesmo portal-extras.js novo) + geradores (gerar-portal.py, tools/gerar-paginas-patrocinador.py).
 - Auditoria visual mobile 390 primeiro + tablet 834 + PC 1920 nos três temas (fundo rgb(255,255,255), título rgb(5,5,5), rótulo/botão rgb(200,16,46), overflow 0, zero erros JS; capturas em rodape-branco-20261215/), validações e verificação ao vivo na execução.
+
+## 2026-12-15 00:39 (Brasília) — Banner e página completa Jingle LivreSom (Maikon)
+- Maikon enviou arte "Jingle Profissional Grátis Este Mês" + foto do Duster carro de som e ordenou: "faça um banner e coloque essa propaganda completa".
+- Banner premium 1493×300 azul/dourado (banner-jingle-livresom-20261215*.webp 800/1200/1493) com foto do carro de som, no carrossel de publicidade (feed, rodapé e matéria; publicidade.json com 10 anúncios).
+- Página exclusiva completa /patrocinador/jingle-livresom.html: oferta jingle grátis pagando só a divulgação no carro de som ("consulte regras", sem preço/regra inventados), arte completa da propaganda, foto do carro, benefícios e botão WhatsApp só ícone centralizado. Gerador tools/gerar-paginas-patrocinador.py ganhou suporte a arte/foto completas da página.
+- Auditoria visual PC 1920/tablet 834/mobile 390 (overflow 0, zero erros JS; capturas em jingle-livresom-20261215/), validações PASS (identidade 328 páginas, municipal, verify 255 registros), publicação/verificação ao vivo na execução.
+
+## 2026-12-15 00:36 (Brasília) — Virada de placa de cima pra baixo, sem deslize lateral (Maikon)
+- Maikon: não viu a placa virar, continuava deslizando direita→esquerda; pediu virar de cima pra baixo como placa antiga de relógio/placar (split-flap) ou caixa girando no eixo horizontal.
+- Carrossel de publicidade refeito: deslize lateral removido (sem translateX); placas empilhadas, a antiga fica embaixo e a nova CAI por cima girando no eixo horizontal com dobradiça no topo (rotateX 94° → balanço -16°/7°/-3° → 0, 1,1s, sombra na queda). Vale pra todos os espaços (rodapé 4s, banner geral 5s); reduced-motion sem animação; anúncio único segue visível sem controles.
+- portal-extras.js?v=20261215-placa1 em 166 páginas + geradores (cidades.html protegido mantém versão anterior, mesmo arquivo novo).
+- Auditoria visual mobile 390 primeiro + tablet 834 + PC 1920: captura no meio da queda mostra a placa virando por cima (transform matrix3d rotateX, origem no topo, trilho sem transform), feed e rodapé, overflow 0, zero erros JS (capturas em rodape-branco-20261215/placa-*). Validações e verificação ao vivo na execução.
