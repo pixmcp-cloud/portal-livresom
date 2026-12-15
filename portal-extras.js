@@ -25,17 +25,18 @@
      23:43): vários anúncios alternando no mesmo espaço, SEM LIMITE de
      quantidade. A lista vive em /publicidade.json — para anunciar,
      basta acrescentar um item lá (ativo, espaços, título/imagem, link).
-     Rotação suave automática, indicadores e setas, deslize no toque,
+     Rotação automática a cada 3 segundos (ordem 14/12/2026 23:48),
+     indicadores e setas, deslize no toque,
      pausa ao passar o mouse/tocar/focar, respeito a reduced-motion. */
   var PL_ADS_PADRAO = [
     { id:'sua-marca-aqui', ativo:true, espacos:['rodape','feed','materia'],
       rotulo:'Publicidade', titulo:'Sua marca aqui para toda a região',
       sub:'Anuncie no Portal LivreSom e apareça nas notícias do Sul de SC',
-      cta:'Anuncie', href:'/anuncie.html', tema:'vermelho', duracao:6 },
+      cta:'Anuncie', href:'/anuncie.html', tema:'vermelho', duracao:3 },
     { id:'anuncie-portal', ativo:true, espacos:['feed','materia','rodape'],
       rotulo:'Publicidade', titulo:'Anuncie no Portal LivreSom',
       sub:'Sua marca nas notícias do Sul de Santa Catarina — saiba como anunciar',
-      cta:'Saiba como', href:'/anuncie.html', tema:'claro', duracao:6 }
+      cta:'Saiba como', href:'/anuncie.html', tema:'claro', duracao:3 }
   ];
   var plAdsPromise = null;
   function plAds() {
@@ -203,7 +204,7 @@
       function agendar() {
         clearTimeout(timer);
         if (pausado || semMovimento || document.hidden) return;
-        var seg = Number(ads[atual].duracao) || 6;
+        var seg = 3; /* troca a cada 3s (ordem do Maikon 14/12/2026 23:48) */
         timer = setTimeout(function () { ir(atual + 1); agendar(); }, seg * 1000);
       }
       function reiniciar() { agendar(); }
