@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/verao-balneario-gaivota-2026-2027-programacao-completa-reveillon-carnagaiva.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:44:00-03:00</news:publication_date>
+      <news:title>Verão Balneário Gaivota 2026/2027: Réveillon com fogos, Arena Verão, Arrancada de Motos e Carnagaiva na programação completa</news:title>
+      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/pm-prende-homem-21-anos-revolver-numero-suprimido-jardim-ultramar-gaivota.html</loc>
     <news:news>
       <news:publication>
@@ -694,30 +706,6 @@
       <news:publication_date>2026-12-13T19:00:00-03:00</news:publication_date>
       <news:title>Tendência para o Natal: Epagri/Ciram prevê temporais isolados nos dias 20 a 22 e novamente na véspera e no Natal em Santa Catarina</news:title>
       <news:keywords>Sul de SC, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/natal-sombrio-rua-coberta-papai-noel-familias.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:45:00-03:00</news:publication_date>
-      <news:title>Natal de Sombrio lota a Rua Coberta com chegada do Papai Noel, música e famílias reunidas</news:title>
-      <news:keywords>Sombrio, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:00:00-03:00</news:publication_date>
-      <news:title>Capitão Sanhudo assume comando da 3ª Companhia de Bombeiro Militar que atende Torres, Terra de Areia e Arroio do Sal</news:title>
-      <news:keywords>Torres, Cidade</news:keywords>
     </news:news>
   </url>
 </urlset>
