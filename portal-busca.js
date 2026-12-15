@@ -31,7 +31,7 @@
     if (status) status.textContent = 'Buscando…';
     window.PortalCards.carregarNoticias().then(function (records) {
       if (input.value.trim() !== consulta.trim()) return;
-      var achados = window.PortalCards.buscar(records, consulta);
+      var achados = window.PortalCards.buscar(records, consulta).filter(function (r) { return !r.fixado; }); // fixada só no feed principal (Maikon 14/12/2026 21:17)
       grade.replaceChildren.apply(grade, achados.map(window.PortalCards.criarCard));
       if (status) {
         status.textContent = achados.length
