@@ -2643,3 +2643,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - 15/12/2026 18:50:33 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
 
 - 15/12/2026 18:51:19 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 2026-12-15 18:50 (Brasília) — /franco "quebrado" no celular do Maikon: reproduzido e conferido
+- Maikon reportou às 18:50 que https://portal.livresom.com/franco/ estava quebrado. Reprodução imediata: /franco responde 301 para /franco/, /franco/ e /franco.html respondem 200 (9.235 bytes, idênticos à main), todos os assets (CSS/JS/foto/OG/logo) 200, caminhos absolutos. O arquivo ao vivo tem last-modified 18:50:28 — ele abriu o link na janela do deploy, antes de a página terminar de subir, e pegou a versão quebrada/404 daquele instante.
+- Auditoria visual real da página ao vivo espelhada (HTML e assets servidos) em mobile 390, tablet 834 e PC 1366, screenshots conferidos um a um: logo do topo, menu, foto do Franco, biografia integral, livro, artigos, botões e publicidade íntegros, sem overflow. Biografia completa, sem citar "primeiro colunista".
+- Validações: portal_identity --check PASS (465 páginas) e editorial_municipal PASS (271 registros), exit 0. URL pública /franco mantida, nenhum arquivo da página alterado. Se o celular dele ainda mostrar a versão quebrada, é cache local do aparelho: fechar e reabrir o link resolve.
