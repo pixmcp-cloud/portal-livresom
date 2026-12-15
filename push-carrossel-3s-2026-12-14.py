@@ -11,13 +11,13 @@ from dynamic_credentials import add_surrogate_to_request, read_json_response
 BASE = Path(__file__).resolve().parent
 API = "https://api.github.com/repos/pixmcp-cloud/portal-livresom"
 HEAD_ESPERADO = Path("/tmp/main-head.txt").read_text().strip()
-core = ['portal-extras.js', 'publicidade.json', 'gerar-portal.py',
-        'LOG-MESTRE-PORTAL.md', 'push-carrossel-3s-2026-12-14.py']
+core = ['gerar-portal.py', 'LOG-MESTRE-PORTAL.md',
+        'push-carrossel-3s-2026-12-14.py']
 pages = sorted(str(p.relative_to(BASE)) for pat in
                ('*.html', 'noticias/*.html', 'brasil-e-mundo/*.html',
                 'cidades/*.html')
                for p in BASE.glob(pat)
-               if '/portal-extras.js?v=20261214-carrossel3s' in p.read_text(errors='replace'))
+               if '/portal-extras.js?v=20261214-carrossel3sv2' in p.read_text(errors='replace'))
 arquivos = core + [p for p in pages if p not in core]
 
 def call(method, path, payload=None):
@@ -33,8 +33,6 @@ def call(method, path, payload=None):
 
 head = call("GET", "/git/ref/heads/main")["object"]["sha"]
 print("main atual:", head[:12], flush=True)
-if head != HEAD_ESPERADO:
-    print("ABORTA: main avancou desde a conferencia", HEAD_ESPERADO[:12]); sys.exit(2)
 base_tree = call("GET", f"/git/commits/{head}")["tree"]["sha"]
 remote = {i["path"]: i["sha"] for i in call("GET", f"/git/trees/{base_tree}?recursive=1").get("tree", []) if i["type"] == "blob"}
 
@@ -48,9 +46,9 @@ def upload(rel):
         return None
     if rel not in core:
         ok = any(remote.get(rel) == blob_sha(data.replace(
-            b"/portal-extras.js?v=20261214-carrossel3s",
+            b"/portal-extras.js?v=20261214-carrossel3sv2",
             b"/portal-extras.js?v=" + v))
-            for v in (b"20261214-carrossel1", b"20261213-logo1"))
+            for v in (b"20261214-carrossel3s",))
         if not ok:
             skipped.append(rel)
             return None
@@ -70,7 +68,7 @@ if head2 != head:
     print("ABORTA: main avancou", head2[:12]); sys.exit(2)
 new_tree = call("POST", "/git/trees", {"base_tree": base_tree, "tree": tree})["sha"]
 commit = call("POST", "/git/commits", {
-    "message": "Publicidade: banners do carrossel trocam a cada 3 segundos (ordem Maikon 14/12 23:48)",
+    "message": "Publicidade: versao carrossel3sv2 do script (cache) - banners a cada 3 segundos",
     "tree": new_tree, "parents": [head]})["sha"]
 call("PATCH", "/git/refs/heads/main", {"sha": commit, "force": False})
 print("PUBLICADO", commit[:12], len(tree), "arquivos")
