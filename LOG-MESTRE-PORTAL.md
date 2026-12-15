@@ -2104,5 +2104,4 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Criciúma (itens 204/206 da coleta) segurada pela meta 50/10/40 (Criciúma 24,8% do acervo; últimas 20 sem Criciúma). Varredura complementar sem fato novo verificado nas demais cidades nesta hora.
 - RSS regenerado com tools/gerar-feed.py --limite 50 (primeira entrada = matéria de Sombrio), sitemaps regenerados preservando as 7 entradas brasil-e-mundo, home-audio.json atualizado. Auditoria: capas repetidas 0, distribuição Sombrio+Gaivota 19,2% / Criciúma 24,8% / demais 56,0% (últimas 20: 25%/0%/75%).
 - Validações: portal_identity --check PASS (291 páginas), editorial_municipal PASS, verify_portal PASS (250 registros). Publicação/verificação ao vivo, Instagram (fila 429, sem gerar carrossel novo) e IndexNow na execução.
-
-- 14/12/2026 21:10:50 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Verificação ao vivo 21h: página de Sombrio HTTP 200 com capa e texto, feed.xml com primeira entrada = matéria de Sombrio e segunda = Arroio do Silva atualizada, commit 0bea546a. IndexNow: ping das 2 URLs aceito (HTTP 200). Instagram segue em fila por limite diário (429), sem gerar carrossel novo; sem Reel nesta rotina.
