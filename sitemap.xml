@@ -91,6 +91,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -1793,9 +1805,6 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/colunistas.html</loc>
   </url>
   <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/lula-anuncia-ministros-quarta-gleisi-bolsa-familia-pimenta-previdencia.html</loc>
