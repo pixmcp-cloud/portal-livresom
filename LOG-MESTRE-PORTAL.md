@@ -2279,3 +2279,4 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - 15/12/2026 00:04:55 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
 
 - 15/12/2026 00:05:26 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Verificação ao vivo 00h: página de Torres e feed.xml conferidos no ar (primeira entrada do RSS = matéria de Torres, segunda = simulado BR-101), Alpha fixada em 1º no noticias.json. IndexNow: ping das 2 URLs aceito (HTTP 200). Instagram segue em fila por limite diário (429), sem gerar carrossel novo; sem Reel nesta rotina.
