@@ -9,13 +9,14 @@ import html as htmlmod
 import json
 import sys
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 JSON_PATH = "horoscopo.json"
 INDEX_PATH = "index.html"
 
 
 def build_section(data):
-    hoje = datetime.now()
+    hoje = datetime.now(ZoneInfo('America/Sao_Paulo'))
     data_txt = hoje.strftime("%d/%m/%Y")
     data_longa = hoje.strftime("%d/%m/%Y")  # DD/MM/YYYY: o horoscopo-audio.js só reconhece este formato
     parts = []
