@@ -91,6 +91,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -1648,12 +1654,6 @@
     <loc>https://portal.livresom.com/brasil-e-mundo/india-inflacao-617-alimentos-904-acima-teto-banco-central.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
-<url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/morre-cacique-raoni-94-anos-luto-oficial-tres-dias.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
   <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/brasil-reconhece-responsabilidade-chacina-candelaria-33-anos.html</loc>
     <lastmod>2026-12-14</lastmod>
@@ -1969,4 +1969,10 @@
   <url>
     <loc>https://portal.livresom.com/cidades/turvo.html</loc>
   </url>
+  <url>
+      <loc>https://portal.livresom.com/brasil-e-mundo/morre-cacique-raoni-94-anos-luto-oficial-tres-dias.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <changefreq>daily</changefreq>
+      <priority>0.8</priority>
+    </url>
 </urlset>

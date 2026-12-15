@@ -35,6 +35,41 @@
     "fixado": true
   },
   {
+    "slug": "joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4",
+    "titulo": "Joelmo Silveira é eleito presidente da Câmara de Sombrio por 6 votos a 4",
+    "subtitulo": "Vereador venceu Donisete Gubert, que concorreu em candidatura avulsa, e comandará a Casa no próximo biênio; Mesa terá Matheus Rocha, Adriano Magrão e Chico do Maracujá",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "data": "2026-12-15",
+    "hora": "01:45",
+    "resumo": "Joelmo Silveira vence Donisete Gubert por 6 a 4 e é o novo presidente da Câmara de Sombrio para o próximo biênio",
+    "imagem": "joelmo-silveira-presidente-camara-sombrio-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Câmara Municipal de Sombrio",
+    "imagem_tipo": "foto",
+    "corpo": [
+      "O vereador Joelmo Silveira foi eleito presidente da Câmara Municipal de Sombrio para o próximo biênio. Ele venceu a disputa contra Donisete Gubert, que concorreu em candidatura avulsa, por 6 votos a 4.",
+      "A Mesa Diretora terá ainda Matheus Rocha como vice-presidente, Adriano Magrão como primeiro secretário e Chico do Maracujá como segundo secretário.",
+      "Joelmo se emocionou após o resultado, agradeceu a Deus e afirmou que presidir a Casa é a realização de um sonho, reforçando que ninguém deve desistir dos seus sonhos. Familiares acompanharam a sessão no plenário, assim como o ex-presidente Dimi Cardoso e o vice-prefeito Jeriel Isoppo.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Câmara Municipal de Sombrio. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Câmara Municipal de Sombrio (@camaradesombrio)",
+    "fonte_url": "https://www.instagram.com/p/Dg8cgzUD1Hg/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 134,
+    "img_alt": "Vereador Joelmo Silveira discursando na tribuna da Câmara Municipal de Sombrio, com bandeiras ao fundo",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "label": "Política · Sombrio · 15/12, 01:45",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao",
     "titulo": "Natal de Torres leva Papai Noel e shows locais a três bairros no fim de semana",
     "subtitulo": "Programação itinerante passou pela Praia Paraíso, pela Praia Itapeva e pela Vila São João entre sexta (11) e domingo (13); roteiro continua por Pirataba, São Braz, São Jorge e José Bonifácio",
