@@ -29,6 +29,17 @@ def center(draw, lines, f, y, fill, lh):
     return y
 
 def gerar(ad):
+    hero = (ad.get("pagina") or {}).get("hero")
+    if hero:  # arte oficial inteira em 1200x630, sem corte (Maikon 15/12 01:28)
+        img = Image.new("RGB", (W, H), (7, 22, 51))
+        src = os.path.join(BASE, hero.lstrip("/").replace("-1200.webp", ".webp"))
+        b = Image.open(src).convert("RGB")
+        bw = round(W * 0.933); bh = round(b.height * bw / b.width)
+        if bh > H: bh = H; bw = round(b.width * bh / b.height)
+        img.paste(b.resize((bw, bh), Image.LANCZOS), ((W-bw)//2, (H-bh)//2))
+        ImageDraw.Draw(img).rectangle([3, 3, W-4, H-4], outline=(201, 162, 39), width=6)
+        out = os.path.join(BASE, f"og-patrocinador-{ad['id']}-20261215-v3.jpg")
+        img.save(out, quality=88); print(out, os.path.getsize(out)); return
     img = Image.new("RGB", (W, H), (7, 22, 51))
     d = ImageDraw.Draw(img)
     for y in range(H):  # gradiente azul profundo
