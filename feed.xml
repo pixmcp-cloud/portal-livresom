@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 14 Dec 2026 22:02:03 -0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:00:24 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Prefeitos da AMESC se reúnem na quinta-feira (17), em Araranguá, para eleger os conselhos do CISAMESC</title>
+<link>https://portal.livresom.com/noticias/cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua.html</guid>
+<pubDate>Mon, 14 Dec 2026 23:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Araranguá</category>
+<description>Assembleia geral extraordinária do consórcio de saúde foi convocada pelo presidente Alex Sandro Pereira Bianchin, prefeito de São João do Sul; primeira chamada às 10h30, na sede do consórcio, no Centro Cívico. ⏳ Validade deste aviso: assembleia na quinta-feira, 17/12/2026, com primeira convocação às 10h30 (edital de convocação do CISAMESC, publicado no Diário Oficial dos Municípios de Santa Catarina em 11/12/2026). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/cisamesc-assembleia-prefeitos-eleicao-conselhos-ararangua-2026.webp" length="86648" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/cisamesc-assembleia-prefeitos-eleicao-conselhos-ararangua-2026.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Jovem de 19 anos é preso por dupla tentativa de homicídio na Vila Samaria, em Araranguá</title>
 <link>https://portal.livresom.com/noticias/jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua.html</link>
@@ -599,18 +611,6 @@
 <description>Dirigente encerrou a passagem pelo clube após o pagamento da multa rescisória e deve assumir cargo no Internacional, ainda sem anúncio oficial do Colorado. O Criciúma Esporte Clube confirmou na manhã deste domingo (13) a saída do executivo de futebol Júlio Rondinelli, após o pagamento da multa rescisória prevista em contrato. O dirigente havia sido apresentado oficialmente pelo clube catarinense no dia 2 de dezembro, para comandar o departamento de futebol na temporada de 2027, e permaneceu menos de duas semanas na função.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-rondinelli-saida-executivo-futebol.webp" length="112526" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-rondinelli-saida-executivo-futebol.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Tarifa fixa de água de Balneário Arroio do Silva pode subir 26,17% a partir de quarta-feira (16)</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-tarifa-agua-pode-subir-26-17.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-tarifa-agua-pode-subir-26-17.html</guid>
-<pubDate>Sun, 13 Dec 2026 12:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Arroio do Silva</category>
-<description>Revisão extraordinária autorizada pela ARESC considera diferenças de 2015 a 2021; concessionária pode adiar o reajuste, sem compensação pelo período não aplicado. ⏳ Validade deste aviso: a revisão tarifária pode começar a ser cobrada a partir de quarta-feira, 16/12/2026, se a concessionária não adiar o reajuste (ARESC). Confira a atualização mais recente antes de considerar o novo valor vigente.</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-tarifa-agua-26-17-dezembro.webp" length="114118" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/arroio-do-silva-tarifa-agua-26-17-dezembro.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
