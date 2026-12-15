@@ -1,26 +1,71 @@
 {
- "atualizado_em": "2026-12-14T22:35:00-03:00",
+ "atualizado_em": "2026-12-15T07:52:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
-     "canal": "Globo (Nordeste), Globoplay, TV FPF, Canal GOAT e Canal GOL Brasil",
-     "detalhe": "Grupo A · 1ª rodada",
+     "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+     "detalhe": "Grupo C · 1ª rodada",
      "estadio": "Ilha do Retiro · Recife (PE)",
-     "horario": "15:30",
-     "mandante": "Sport",
-     "placar_mandante": 6,
-     "placar_visitante": 0,
-     "status": "encerrado",
-     "visitante": "CRB"
+     "horario": "15:00",
+     "mandante": "ABC/União-RN",
+     "visitante": "Juventude-SE"
+    },
+    {
+     "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+     "detalhe": "Grupo B · 1ª rodada",
+     "estadio": "Ilha do Retiro · Recife (PE)",
+     "horario": "20:00",
+     "mandante": "Sampaio Corrêa-MA",
+     "visitante": "Piripiri-PI"
     }
    ],
    "nome": "Copa Maria Bonita · Futebol Feminino"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "sportv",
+     "detalhe": "Final · jogo único · campeão brasileiro x campeão da Copa do Brasil da categoria",
+     "estadio": "Neo Química Arena · São Paulo (SP)",
+     "horario": "20:00",
+     "mandante": "Corinthians",
+     "visitante": "Athletico-PR"
+    }
+   ],
+   "nome": "Supercopa do Brasil Sub-17"
   }
  ],
- "data": "2026-12-14",
- "fonte": "Papo de Bola, Sport Club do Recife, CBF e Rádio Comunitária Tupancy",
- "fonte_url": "https://www.papodebola.com.br/futebol/internacional/jogos-de-hoje-14-de-dezembro-de-2026",
+ "data": "2026-12-15",
+ "destaques": [
+  {
+   "cor": "#f7c948",
+   "texto": "Tigre bateu na trave do acesso: perdeu o playoff da Série B para o Fortaleza e segue na Série B em 2027.",
+   "time": "Criciúma"
+  },
+  {
+   "cor": "#e11d2e",
+   "texto": "Campeão brasileiro de 2026 com 82 pontos. Abre 2027 na Supercopa contra o Palmeiras, dia 24/01.",
+   "time": "Flamengo"
+  },
+  {
+   "cor": "#d90429",
+   "texto": "Colorado entre os rebaixados da Série A 2026, ao lado de Botafogo, Remo e Chapecoense.",
+   "time": "Internacional"
+  },
+  {
+   "cor": "#2f7fd0",
+   "texto": "Vice da Copa do Brasil 2026: perdeu a final para o Palmeiras por 2 a 1, dia 06/12.",
+   "time": "Grêmio"
+  },
+  {
+   "cor": "#22c55e",
+   "texto": "Central de Caraá octacampeão da Liga Serramar: 3 a 1 no Minuano na volta da final, 4 a 1 no agregado.",
+   "time": "Amador regional"
+  }
+ ],
+ "fonte": "CBF, UOL Esporte e tabela oficial da Copa Maria Bonita Petrobras",
+ "fonte_url": "https://www.cbf.com.br/a-cbf/noticias/informes-arbitragem/a/comissao-de-arbitragem-define-as-escalas-das-partidas-da-supercopa-sub-17-e-sub-20",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -57,105 +102,123 @@
  ],
  "proximos": [
   {
-   "competicao": "Copa Maria Bonita · Feminino",
-   "data": "15/12",
-   "mandante": "ABC/União-RN",
-   "visitante": "Juventude-SE",
-   "horario": "15:00",
-   "estadio": "Ilha do Retiro · Recife (PE)",
-   "canal": "Canal GOAT e Canal GOL Brasil",
-   "detalhe": "Grupo C"
-  },
-  {
-   "competicao": "Copa Maria Bonita · Feminino",
-   "data": "15/12",
-   "mandante": "Sampaio Corrêa-MA",
-   "visitante": "Piripiri-PI",
-   "horario": "20:00",
-   "estadio": "Ilha do Retiro · Recife (PE)",
-   "canal": "Canal GOAT e Canal GOL Brasil",
-   "detalhe": "Grupo B"
-  },
-  {
+   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
    "competicao": "Copa Maria Bonita · Feminino",
    "data": "16/12",
-   "mandante": "CRB-AL",
-   "visitante": "Mixto-PB",
-   "horario": "15:00",
+   "detalhe": "Grupo A",
    "estadio": "Ilha do Retiro · Recife (PE)",
-   "canal": "Canal GOAT e Canal GOL Brasil",
-   "detalhe": "Grupo A"
+   "horario": "15:00",
+   "mandante": "CRB-AL",
+   "visitante": "Mixto-PB"
   },
   {
+   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "17/12",
+   "detalhe": "Grupo B",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "15:00",
+   "mandante": "Piripiri-PI",
+   "visitante": "Vitória-BA"
+  },
+  {
+   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "17/12",
+   "detalhe": "Grupo C",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "20:00",
+   "mandante": "Ceará-CE",
+   "visitante": "ABC/União-RN"
+  },
+  {
+   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "18/12",
+   "detalhe": "Grupo A",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "15:00",
+   "mandante": "Mixto-PB",
+   "visitante": "Sport-PE"
+  },
+  {
+   "canal": "",
    "competicao": "Supercopa do Brasil 2027",
    "data": "24/01/2027",
-   "mandante": "Flamengo",
-   "visitante": "Palmeiras",
-   "horario": "",
+   "detalhe": "Final · jogo único",
    "estadio": "Mané Garrincha · Brasília (aguardando oficialização da CBF)",
-   "canal": "",
-   "detalhe": "Final · jogo único"
+   "horario": "",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras"
   }
  ],
  "resultados": [
   {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo A",
+   "data": "14/12",
+   "detalhe": "Ilha do Retiro · abertura da competição",
+   "mandante": "Sport",
+   "placar_mandante": 6,
+   "placar_visitante": 0,
+   "visitante": "CRB"
+  },
+  {
    "competicao": "Copa do Brasil · Final",
    "data": "06/12",
+   "detalhe": "Palmeiras campeão",
    "mandante": "Grêmio",
-   "visitante": "Palmeiras",
    "placar_mandante": 1,
    "placar_visitante": 2,
-   "detalhe": "Palmeiras campeão"
+   "visitante": "Palmeiras"
   },
   {
    "competicao": "Brasileirão Série A · Rodada 38",
    "data": "02/12",
+   "detalhe": "Maracanã · Flamengo campeão",
    "mandante": "Flamengo",
-   "visitante": "Chapecoense",
    "placar_mandante": 0,
    "placar_visitante": 0,
-   "detalhe": "Maracanã · Flamengo campeão"
+   "visitante": "Chapecoense"
   },
   {
    "competicao": "Libertadores · Final",
    "data": "28/11",
+   "detalhe": "Centenário · Montevidéu · Palmeiras campeão",
    "mandante": "Palmeiras",
-   "visitante": "Estudiantes (ARG)",
    "placar_mandante": 1,
    "placar_visitante": 0,
-   "detalhe": "Centenário · Montevidéu · Palmeiras campeão"
+   "visitante": "Estudiantes (ARG)"
   },
   {
    "competicao": "Brasileirão Série B · Playoff do acesso",
    "data": "28/11",
+   "detalhe": "Castelão · jogo de volta",
    "mandante": "Fortaleza",
-   "visitante": "Criciúma",
    "placar_mandante": 2,
    "placar_visitante": 0,
-   "detalhe": "Castelão · jogo de volta"
+   "visitante": "Criciúma"
   },
   {
    "competicao": "Brasileirão Série C · Final",
    "data": "24/10",
+   "detalhe": "Fonte Luminosa · Maringá campeão",
    "mandante": "Ferroviária",
-   "visitante": "Maringá",
    "placar_mandante": 1,
    "placar_visitante": 2,
-   "detalhe": "Fonte Luminosa · Maringá campeão"
+   "visitante": "Maringá"
   },
   {
    "competicao": "Liga Serramar · Amador regional · Final",
    "data": "15/11",
+   "detalhe": "Estádio dos Eucaliptos · Central octacampeão (4 a 1 no agregado)",
    "mandante": "Central (Caraá/RS)",
-   "visitante": "Minuano (Capivari do Sul/RS)",
    "placar_mandante": 3,
    "placar_visitante": 1,
-   "detalhe": "Estádio dos Eucaliptos · Central octacampeão (4 a 1 no agregado)"
+   "visitante": "Minuano (Capivari do Sul/RS)"
   }
  ],
  "tabelas": [
   {
-   "nome": "Brasileirão Série A 2026 · classificação final (top 5)",
    "linhas": [
     [
      "1",
@@ -183,10 +246,10 @@
      "60"
     ]
    ],
+   "nome": "Brasileirão Série A 2026 · classificação final (top 5)",
    "nota": "Rebaixados: Botafogo, Internacional, Remo e Chapecoense"
   },
   {
-   "nome": "Brasileirão Série B 2026 · acesso",
    "linhas": [
     [
      "1",
@@ -199,10 +262,10 @@
      "71"
     ]
    ],
+   "nome": "Brasileirão Série B 2026 · acesso",
    "nota": "Novorizontino campeão e Juventude vice sobem direto; playoffs definiram as outras vagas"
   },
   {
-   "nome": "Brasileirão Série C 2026 · acesso",
    "linhas": [
     [
      "🏆",
@@ -215,34 +278,8 @@
      ""
     ]
    ],
+   "nome": "Brasileirão Série C 2026 · acesso",
    "nota": "Sobem também Santa Cruz e Inter de Limeira"
-  }
- ],
- "destaques": [
-  {
-   "time": "Criciúma",
-   "cor": "#f7c948",
-   "texto": "Tigre bateu na trave do acesso: perdeu o playoff da Série B para o Fortaleza e segue na Série B em 2027."
-  },
-  {
-   "time": "Flamengo",
-   "cor": "#e11d2e",
-   "texto": "Campeão brasileiro de 2026 com 82 pontos. Abre 2027 na Supercopa contra o Palmeiras, dia 24/01."
-  },
-  {
-   "time": "Internacional",
-   "cor": "#d90429",
-   "texto": "Colorado entre os rebaixados da Série A 2026, ao lado de Botafogo, Remo e Chapecoense."
-  },
-  {
-   "time": "Grêmio",
-   "cor": "#2f7fd0",
-   "texto": "Vice da Copa do Brasil 2026: perdeu a final para o Palmeiras por 2 a 1, dia 06/12."
-  },
-  {
-   "time": "Amador regional",
-   "cor": "#22c55e",
-   "texto": "Central de Caraá octacampeão da Liga Serramar: 3 a 1 no Minuano na volta da final, 4 a 1 no agregado."
   }
  ]
 }
