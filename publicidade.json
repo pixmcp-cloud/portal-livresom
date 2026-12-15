@@ -9,8 +9,19 @@
     "feed",
     "materia"
    ],
-   "href": "/anuncie.html",
+   "href": "/patrocinador/sua-marca-aqui.html",
    "id": "sua-marca-aqui",
+   "pagina": {
+    "beneficios": [
+     "Presença diária nas notícias que a região lê",
+     "Carrossel de publicidade em todos os espaços do portal",
+     "Página exclusiva do seu negócio dentro do Portal",
+     "Divulgação também no Instagram e no Facebook do Portal"
+    ],
+    "chamada": "Sua marca aqui para toda a região",
+    "texto": "O Portal LivreSom é o jornal do Sul de Santa Catarina: notícias de Sombrio, Balneário Gaivota, Araranguá e dos 17 municípios da AMESC, atualizadas de hora em hora. Quem mora aqui lê aqui — e é aqui que a sua marca aparece, todo dia, ao lado das notícias da cidade.",
+    "wpp": "Olá, Portal LivreSom! Quero anunciar e ter a página exclusiva do meu negócio."
+   },
    "rotulo": "Publicidade",
    "sub": "Anuncie no Portal LivreSom e apareça nas notícias do Sul de SC",
    "tema": "vermelho",
@@ -25,8 +36,19 @@
     "materia",
     "rodape"
    ],
-   "href": "/anuncie.html",
+   "href": "/patrocinador/anuncie-portal.html",
    "id": "anuncie-portal",
+   "pagina": {
+    "beneficios": [
+     "Formatos para todo tamanho de negócio",
+     "Página exclusiva do patrocinador, com botão direto pro seu WhatsApp",
+     "Presença em Sombrio, Gaivota e toda a AMESC",
+     "Atendimento direto com a redação, sem burocracia"
+    ],
+    "chamada": "Anuncie no Portal LivreSom",
+    "texto": "Banner, patrocínio de seção, coluna patrocinada e página exclusiva: o seu negócio aparece onde o cliente da região está — lendo a notícia da cidade, ouvindo a rádio e acompanhando as redes do Portal.",
+    "wpp": "Olá, Portal LivreSom! Quero saber como anunciar."
+   },
    "rotulo": "Publicidade",
    "sub": "Sua marca nas notícias do Sul de Santa Catarina — saiba como anunciar",
    "tema": "claro",
@@ -42,9 +64,20 @@
     "rodape",
     "feed"
    ],
-   "href": "https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20saber%20sobre%20patrocinar%20uma%20coluna.",
+   "href": "/patrocinador/patrocine-uma-coluna.html",
    "id": "patrocine-uma-coluna",
    "imagem": "/banner-patrocinio-colunista-oficial-maikon-20261214-1200.webp",
+   "pagina": {
+    "beneficios": [
+     "Sua marca toda semana junto ao colunista",
+     "Página exclusiva do seu negócio dentro do Portal",
+     "Botão direto pro seu WhatsApp",
+     "Presença onde o leitor confia e volta"
+    ],
+    "chamada": "Patrocine uma coluna",
+    "texto": "Sua marca ao lado de quem a região lê e respeita. Patrocine a coluna e apareça toda semana para Sombrio, Balneário Gaivota e toda a AMESC, bem no rodapé de cada artigo — junto de um nome de confiança.",
+    "wpp": "Olá, Portal LivreSom! Quero saber sobre patrocinar uma coluna."
+   },
    "rotulo": "Patrocínio",
    "srcset": "/banner-patrocinio-colunista-oficial-maikon-20261214-800.webp 800w, /banner-patrocinio-colunista-oficial-maikon-20261214-1200.webp 1200w, /banner-patrocinio-colunista-oficial-maikon-20261214.webp 1493w",
    "sub": "Sua marca ao lado de quem a região lê e respeita, toda semana na AMESC",
@@ -59,8 +92,20 @@
     "feed",
     "rodape"
    ],
-   "href": "https://telemensagem.livresom.com",
+   "href": "/patrocinador/telemensagem-alpha.html",
    "id": "telemensagem-alpha",
+   "pagina": {
+    "beneficios": [
+     "Música personalizada com o nome do homenageado",
+     "Carro decorado com balões, laser e luzes",
+     "Aniversários, pedidos, datas especiais e crianças",
+     "Atendimento em toda a AMESC"
+    ],
+    "chamada": "Telemensagem Alpha",
+    "site": "https://telemensagem.livresom.com",
+    "texto": "Homenagem ao vivo no carro, com música exclusiva que canta o nome e a história de quem você ama. Balões, luzes e emoção na porta de casa, em Sombrio, Balneário Gaivota e toda a região — desde 2004, com Maikon e Marilda.",
+    "wpp": "Olá, Telemensagem Alpha! Quero fazer uma homenagem."
+   },
    "rotulo": "Publicidade",
    "sub": "Homenagem ao vivo no carro, com música que canta o nome de quem você ama",
    "tema": "verde",
@@ -75,9 +120,20 @@
     "colunista",
     "feed"
    ],
-   "href": "https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20ser%20colunista.",
+   "href": "/patrocinador/seja-colunista-exemplo.html",
    "id": "seja-colunista-exemplo",
    "imagem": "/banner-seja-colunista-exemplo-20261214-1200.webp",
+   "pagina": {
+    "beneficios": [
+     "Um artigo por semana, assinado por você",
+     "Sua autoridade aparecendo para toda a região",
+     "Você pode vender o patrocínio da sua coluna",
+     "Destaque no portal e nas redes sociais"
+    ],
+    "chamada": "Seja colunista do Portal LivreSom",
+    "texto": "Sua opinião toda semana para Sombrio, Balneário Gaivota e toda a AMESC. Profissionais e lideranças da região escrevem no Portal com nome, foto e assinatura — e podem vender o patrocínio da própria coluna.",
+    "wpp": "Olá! Quero ser colunista do Portal LivreSom. Minha área é: "
+   },
    "rotulo": "Colunistas",
    "srcset": "/banner-seja-colunista-exemplo-20261214-800.webp 800w, /banner-seja-colunista-exemplo-20261214-1200.webp 1200w, /banner-seja-colunista-exemplo-20261214.webp 1493w",
    "sub": "Sua opinião toda semana para Sombrio, Balneário Gaivota e toda a AMESC",
@@ -93,14 +149,118 @@
     "colunista",
     "feed"
    ],
-   "href": "https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20saber%20sobre%20patrocinar%20uma%20coluna.",
+   "href": "/patrocinador/patrocine-coluna-exemplo.html",
    "id": "patrocine-coluna-exemplo",
    "imagem": "/banner-patrocine-coluna-exemplo-20261214-1200.webp",
+   "pagina": {
+    "beneficios": [
+     "Presença semanal junto a um nome de confiança",
+     "Página exclusiva com botão pro seu WhatsApp",
+     "Leitor que confia, lê e chama",
+     "Toda a AMESC vendo a sua marca"
+    ],
+    "chamada": "Patrocine uma coluna",
+    "texto": "Sua marca ao lado de quem a região respeita: patrocine uma coluna do Portal LivreSom e apareça toda semana para Sombrio, Balneário Gaivota e toda a AMESC, com página exclusiva do seu negócio dentro do Portal.",
+    "wpp": "Olá, Portal LivreSom! Quero saber sobre patrocinar uma coluna."
+   },
    "rotulo": "Patrocínio",
    "srcset": "/banner-patrocine-coluna-exemplo-20261214-800.webp 800w, /banner-patrocine-coluna-exemplo-20261214-1200.webp 1200w, /banner-patrocine-coluna-exemplo-20261214.webp 1493w",
    "sub": "Sua marca ao lado de quem a região respeita",
    "tema": "azul",
    "titulo": "Patrocine uma coluna"
+  },
+  {
+   "alt": "Fulano Materiais de Construção — patrocinador de exemplo do Portal LivreSom",
+   "ativo": true,
+   "cta": "Conhecer",
+   "duracao": 3,
+   "espacos": [
+    "feed",
+    "rodape",
+    "materia",
+    "colunista"
+   ],
+   "href": "/patrocinador/fulano-exemplo.html",
+   "id": "fulano-exemplo",
+   "imagem": "/banner-fulano-exemplo-20261214-1200.webp",
+   "pagina": {
+    "beneficios": [
+     "Tudo pra sua obra, do alicerce ao acabamento",
+     "Entrega rápida em Sombrio e região",
+     "Orçamento pelo WhatsApp, sem sair de casa",
+     "Preço justo pra quem constrói aqui"
+    ],
+    "chamada": "Fulano Materiais de Construção",
+    "texto": "Exemplo de como fica o seu negócio no Portal LivreSom: banner girando no carrossel de publicidade e página exclusiva com a sua oferta e botão direto pro seu WhatsApp. A Fulano Materiais de Construção é fictícia — o próximo nome aqui pode ser o seu.",
+    "wpp": "Olá, Portal LivreSom! Vi o exemplo Fulano e quero anunciar meu negócio assim."
+   },
+   "rotulo": "Patrocinador · Exemplo",
+   "srcset": "/banner-fulano-exemplo-20261214-800.webp 800w, /banner-fulano-exemplo-20261214-1200.webp 1200w, /banner-fulano-exemplo-20261214.webp 1493w",
+   "sub": "Exemplo de patrocinador do Portal LivreSom — materiais de construção",
+   "tema": "azul",
+   "titulo": "Fulano Materiais de Construção"
+  },
+  {
+   "alt": "Ciclano Pizzaria & Delivery — patrocinador de exemplo do Portal LivreSom",
+   "ativo": true,
+   "cta": "Conhecer",
+   "duracao": 3,
+   "espacos": [
+    "feed",
+    "rodape",
+    "materia",
+    "colunista"
+   ],
+   "href": "/patrocinador/ciclano-exemplo.html",
+   "id": "ciclano-exemplo",
+   "imagem": "/banner-ciclano-exemplo-20261214-1200.webp",
+   "pagina": {
+    "beneficios": [
+     "Pizza quentinha na sua casa, toda noite",
+     "Pedido direto pelo WhatsApp",
+     "Sabores pra família toda",
+     "Entrega em Sombrio e Balneário Gaivota"
+    ],
+    "chamada": "Ciclano Pizzaria & Delivery",
+    "texto": "Exemplo de como fica o seu negócio no Portal LivreSom: banner girando no carrossel de publicidade e página exclusiva com a sua oferta e botão direto pro seu WhatsApp. A Ciclano Pizzaria é fictícia — o próximo nome aqui pode ser o seu.",
+    "wpp": "Olá, Portal LivreSom! Vi o exemplo Ciclano e quero anunciar meu negócio assim."
+   },
+   "rotulo": "Patrocinador · Exemplo",
+   "srcset": "/banner-ciclano-exemplo-20261214-800.webp 800w, /banner-ciclano-exemplo-20261214-1200.webp 1200w, /banner-ciclano-exemplo-20261214.webp 1493w",
+   "sub": "Exemplo de patrocinador do Portal LivreSom — pizzaria e delivery",
+   "tema": "azul",
+   "titulo": "Ciclano Pizzaria & Delivery"
+  },
+  {
+   "alt": "Beltrano Auto Center — patrocinador de exemplo do Portal LivreSom",
+   "ativo": true,
+   "cta": "Conhecer",
+   "duracao": 3,
+   "espacos": [
+    "feed",
+    "rodape",
+    "materia",
+    "colunista"
+   ],
+   "href": "/patrocinador/beltrano-exemplo.html",
+   "id": "beltrano-exemplo",
+   "imagem": "/banner-beltrano-exemplo-20261214-1200.webp",
+   "pagina": {
+    "beneficios": [
+     "Revisão completa com preço justo",
+     "Freio, suspensão, óleo e pneus",
+     "Agende pelo WhatsApp",
+     "Seu carro pronto sem dor de cabeça"
+    ],
+    "chamada": "Beltrano Auto Center",
+    "texto": "Exemplo de como fica o seu negócio no Portal LivreSom: banner girando no carrossel de publicidade e página exclusiva com a sua oferta e botão direto pro seu WhatsApp. O Beltrano Auto Center é fictício — o próximo nome aqui pode ser o seu.",
+    "wpp": "Olá, Portal LivreSom! Vi o exemplo Beltrano e quero anunciar meu negócio assim."
+   },
+   "rotulo": "Patrocinador · Exemplo",
+   "srcset": "/banner-beltrano-exemplo-20261214-800.webp 800w, /banner-beltrano-exemplo-20261214-1200.webp 1200w, /banner-beltrano-exemplo-20261214.webp 1493w",
+   "sub": "Exemplo de patrocinador do Portal LivreSom — auto center",
+   "tema": "azul",
+   "titulo": "Beltrano Auto Center"
   }
  ],
  "descricao": "Publicidade do Portal LivreSom em carrossel (ordem do Maikon, 14/12/2026 23:43): varios anuncios alternando no mesmo espaco, SEM LIMITE de quantidade. Para adicionar um anuncio, acrescente um item em \"anuncios\" com ativo=true e os espacos onde ele aparece: \"rodape\" (banner fixo), \"feed\" (abaixo da materia fixada), \"materia\" (dentro da materia) e \"colunista\" (rodape da area Colunistas). Anuncio com imagem: preencher imagem/srcset/alt. Sem imagem: titulo/sub/cta viram o cartao. duracao = segundos na tela (3 para todos, ordem do Maikon 14/12/2026 23:48; pausa ao interagir)."
