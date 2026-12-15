@@ -412,8 +412,8 @@
     "src": "/audios/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo-v2.mp3"
   },
   "inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota": {
-    "seconds": 340.03,
-    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v5.mp3"
+    "seconds": 392.39,
+    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v6.mp3"
   },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
     "seconds": 246.77,
@@ -1050,5 +1050,9 @@
   "epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas": {
     "seconds": 130.66,
     "src": "/audios/epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas.mp3"
+  },
+  "natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana": {
+    "seconds": 85.59,
+    "src": "/audios/natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana.mp3"
   }
 }

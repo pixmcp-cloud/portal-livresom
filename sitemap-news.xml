@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva terá Papai Noel na Praia da Caçamba no sábado (19) e na Praça Central no domingo (20)</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota.html</loc>
     <news:news>
       <news:publication>
@@ -670,30 +682,6 @@
       <news:publication_date>2026-12-13T15:00:00-03:00</news:publication_date>
       <news:title>PM apreende 2,4 kg de maconha, cocaína e 35 frascos de lança-perfume em apartamento na Quarta Linha, em Criciúma</news:title>
       <news:keywords>Criciúma, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/clube-tiro-ararangua-arrombado-armas-furtadas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:46:00-03:00</news:publication_date>
-      <news:title>Clube de tiro é arrombado em Araranguá e cerca de dez armas são levadas</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/convite-papai-noel-rua-coberta-sombrio-hoje-17h30.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:06:00-03:00</news:publication_date>
-      <news:title>Convite para as famílias: Papai Noel chega hoje, às 17h30, à Rua Coberta de Sombrio com distribuição de brinquedos</news:title>
-      <news:keywords>Sombrio, Eventos</news:keywords>
     </news:news>
   </url>
 </urlset>

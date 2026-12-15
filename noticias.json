@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana",
+    "titulo": "Balneário Arroio do Silva terá Papai Noel na Praia da Caçamba no sábado (19) e na Praça Central no domingo (20)",
+    "subtitulo": "Natal na Caçamba acontece das 13h às 17h, com balas e brinquedos infláveis; no domingo, João Cechinel se apresenta a partir das 17h, com o Papai e a Mamãe Noel",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "categoria": "Cidades",
+    "categoria_key": "cidades",
+    "data": "2026-12-15",
+    "hora": "14:00",
+    "resumo": "Balneário Arroio do Silva terá Papai Noel na Praia da Caçamba no sábado (19) e na Praça Central no domingo (20)",
+    "imagem": "natal-arroio-do-silva-papai-noel-cacamba-praca-central-20261215.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "⏳ Validade deste aviso: sábado, 19/12/2026, das 13h às 17h, na Praia da Caçamba, e domingo, 20/12/2026, a partir das 17h, na Praça Central (Prefeitura de Balneário Arroio do Silva). Depois disso, considere encerrado e confira a atualização mais recente.",
+      "A programação de Natal de Balneário Arroio do Silva terá dois encontros com o Papai Noel neste fim de semana, voltados especialmente às crianças e às famílias da comunidade.",
+      "No sábado (19), o Natal na Caçamba acontece das 13h às 17h, na Praia da Caçamba, em frente ao Bar do Joelson. A tarde terá a presença do Papai Noel, distribuição de balas e brinquedos infláveis para a criançada. A ação é uma realização da Prefeitura, em parceria com a Associação de Moradores da Praia da Caçamba.",
+      "Já no domingo (20), a Praça Central recebe uma noite de celebração natalina a partir das 17h, com apresentação musical de João Cechinel e a presença do Papai e da Mamãe Noel. A ação é realizada pela Prefeitura em parceria com a CDL e o comércio local.",
+      "A programação é um convite para reunir a família e celebrar o espírito natalino, com momentos de alegria e confraternização nos dois pontos da cidade.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Portal Litoral Sul. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Portal Litoral Sul",
+    "fonte_url": "https://portallitoralsul.com.br/noticia/59973/balneario-arroio-do-silva-tera-programacao-com-papai-noel-na-praia-da-cacamba-e",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 142,
+    "img_alt": "Papai Noel entregando balas para crianças na areia de praia do litoral sul, com brinquedo inflável colorido, famílias e mar ao fundo no fim da tarde",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "label": "Cidades · Balneário Arroio do Silva · 15/12, 14:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota",
     "titulo": "INMET emite aviso amarelo de tempestade para sábado (19), com Sombrio e Balneário Gaivota na área",
     "subtitulo": "Aviso de perigo potencial prevê chuva de até 50 milímetros no dia, ventos de 40 a 60 km/h e granizo; instabilidade volta entre a noite de sexta (18) e o sábado",
@@ -1643,10 +1680,11 @@
       "Atualização — 14/12/2026 hr16:00: a Epagri/Ciram prevê que a terça-feira (15) segue instável, com nuvens e chuva em Santa Catarina, e risco de temporais isolados especialmente no oeste e nas áreas próximas ao Paraná, na madrugada e no início da manhã. No decorrer da tarde, o tempo melhora gradativamente, começando pelo oeste e pelo sul do estado, região de Sombrio e Balneário Gaivota. A temperatura diminui no oeste e no sul, ficando em torno de 23 graus, e à noite cai em todo o estado. O vento sopra de noroeste a sudoeste, fraco a moderado, com rajadas de 40 a 50 quilômetros por hora no Litoral, pelo deslocamento da frente fria por Santa Catarina e pelo Paraná.",
       "Atualização — 14/12/2026 hr17:00: na Nota Meteorológica elaborada nesta segunda-feira (14) pela meteorologista Nicolle Reis, a Defesa Civil de Santa Catarina prevê que os temporais seguem até a madrugada de terça-feira (15), pela formação de um ciclone extratropical no mar entre o Rio Grande do Sul e o Uruguai, e que ainda na terça o sistema se afasta e o tempo volta a ficar firme em boa parte do estado. Na quarta-feira (16), uma frente fria pelo litoral mantém o tempo instável no leste catarinense, principalmente na Grande Florianópolis, no Vale do Itajaí, no Planalto Norte e no Litoral Norte. Entre quinta-feira (17) e sexta-feira (18), uma massa de ar seco deixa o tempo estável, com apenas variação de nebulosidade e chance de chuva fraca no Litoral no amanhecer e no fim do dia; as máximas ficam entre 23 e 27 graus no Litoral na quinta e passam dos 32 graus no Litoral na sexta. Previsão válida de 14 a 18 de dezembro de 2026.",
       "Atualização — 15/12/2026 hr06:00: na previsão para os próximos cinco dias número 349 de 2026, elaborada às 5h desta terça-feira (15) pela meteorologista Jéssica Silva, a Defesa Civil de Santa Catarina mantém o tempo instável no estado, com chuva intermitente e temporais bastante isolados, especialmente na metade leste. O risco moderado de tempestades severas localizadas é para o Litoral Norte; nas demais regiões, incluindo o Litoral Sul de Sombrio e Balneário Gaivota, o risco é baixo. Na quarta-feira (16) seguem temporais isolados no leste, com risco baixo; na quinta-feira (17), uma massa de ar seco deixa o tempo firme em grande parte de Santa Catarina, com chuva fraca isolada no litoral e sem risco associado. Na sexta-feira (18) o tempo segue firme na maior parte do dia, com a instabilidade voltando entre a noite de sexta e o sábado (19). O aviso laranja do INMET para esta terça segue valendo até as 23h59.",
+      "Atualização — 15/12/2026 hr14:00: no Monitoramento Meteorológico das 12h10 desta terça-feira (15), a meteorologista Francine Sacco, da Defesa Civil de Santa Catarina, informa que a manhã começou com chuva fraca e isolada entre a Grande Florianópolis e o Litoral Norte, que cessou no decorrer da manhã, com sol entre nuvens se mantendo até o meio-dia. As temperaturas variavam entre 25 e 32 graus no Vale do Itajaí e no Litoral. A partir do meio da tarde, não se descarta a ocorrência de pancadas de chuva e temporais bem isolados no estado, por causa do calor e da umidade disponível, mas o risco é baixo para ocorrências associadas aos temporais. A validade é para a tarde desta terça-feira, 15 de dezembro de 2026.",
       "Por Maikon Cristian — Portal LivreSom, com informações do INMET e da Defesa Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
     ],
-    "fonte_nome": "INMET (aviso de 15/12/2026, via RadarAlerta), Defesa Civil de Santa Catarina (Atenção Meteorológica nº 221/2026 e Nota Meteorológica de 14/12/2026, meteorologista Nicolle Reis) e Epagri/Ciram (previsão para terça-feira, 15/12/2026, via Notícias SC)",
-    "fonte_url": "https://www.defesacivil.sc.gov.br/2026/12/14/atualizacao-atencao-meteorologica-sdc-sc-14-12-1020-temporais-e-chuva-pontualmente-intensa-entre-a-segunda-14-e-a-madrugada-de-terca-feira-15/",
+    "fonte_nome": "INMET (aviso de 15/12/2026, via RadarAlerta), Defesa Civil de Santa Catarina (Atenção Meteorológica nº 221/2026, Nota Meteorológica de 14/12/2026 e Monitoramento Meteorológico de 15/12/2026 às 12h10, meteorologista Francine Sacco) e Epagri/Ciram (previsão para terça-feira, 15/12/2026, via Notícias SC)",
+    "fonte_url": "https://www.defesacivil.sc.gov.br/2026/12/15/monitoramento-meteorologico-dc-sc-15-12-1210/",
     "destaque": false,
     "secao": "grid",
     "ordem": 99,

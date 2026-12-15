@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 15 Dec 2026 13:01:53 -0300</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 14:03:00 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Arroio do Silva terá Papai Noel na Praia da Caçamba no sábado (19) e na Praça Central no domingo (20)</title>
+<link>https://portal.livresom.com/noticias/natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana.html</guid>
+<pubDate>Tue, 15 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidades</category>
+<category>Balneário Arroio do Silva</category>
+<description>Natal na Caçamba acontece das 13h às 17h, com balas e brinquedos infláveis; no domingo, João Cechinel se apresenta a partir das 17h, com o Papai e a Mamãe Noel. ⏳ Validade deste aviso: sábado, 19/12/2026, das 13h às 17h, na Praia da Caçamba, e domingo, 20/12/2026, a partir das 17h, na Praça Central (Prefeitura de Balneário Arroio do Silva). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/natal-arroio-do-silva-papai-noel-cacamba-praca-central-20261215.webp" length="119854" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/natal-arroio-do-silva-papai-noel-cacamba-praca-central-20261215.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>INMET emite aviso amarelo de tempestade para sábado (19), com Sombrio e Balneário Gaivota na área</title>
 <link>https://portal.livresom.com/noticias/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota.html</link>
@@ -599,18 +611,6 @@
 <description>Contagem regressiva, acendimento das luzes e túnel iluminado na Passarela Central; Jorge Pimentel agradeceu a presença do Portal LivreSom, com imagens e reportagem de Maikon Cristian. O Natal Dunas Encantadas tomou conta da beira-mar de Balneário Gaivota neste domingo (13). Famílias inteiras se reuniram na Passarela Central, na Avenida Beira Mar, para acompanhar a programação natalina do município, que começou no fim da tarde com recreação infantil e apresentações culturais e teve como ponto alto, às 20h, a chegada do Papai Noel e o acendimento das luzes de Natal.</description>
 <enclosure url="https://portal.livresom.com/images/natal-dunas-encantadas-gaivota.webp" length="63386" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/natal-dunas-encantadas-gaivota.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Enfermeiras de Balneário Gaivota participam de curso de aperfeiçoamento em manejo clínico na Atenção Primária, em Florianópolis</title>
-<link>https://portal.livresom.com/noticias/enfermeiras-balneario-gaivota-curso-manejo-clinico-aps-florianopolis.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/enfermeiras-balneario-gaivota-curso-manejo-clinico-aps-florianopolis.html</guid>
-<pubDate>Sun, 13 Dec 2026 19:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Balneário Gaivota</category>
-<description>Aline Barrim, Daiane Daboit e Lara Just representaram o município de 9 a 12 de dezembro, com foco em hipertensão, diabetes e ciclo gravídico-puerperal. Três enfermeiras de Balneário Gaivota representaram o município, de 9 a 12 de dezembro, em Florianópolis, no curso de Aperfeiçoamento no Manejo Clínico na Atenção Primária à Saúde (APS). Aline Barrim, Daiane Daboit e Lara Just participaram da formação, divulgada pela Prefeitura de Balneário Gaivota.</description>
-<enclosure url="https://portal.livresom.com/images/enfermeiras-gaivota-curso-aps-florianopolis.webp" length="120534" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/enfermeiras-gaivota-curso-aps-florianopolis.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
