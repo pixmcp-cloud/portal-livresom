@@ -91,6 +91,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/prefeitura-torres-brigada-militar-fiscalizacao-seguranca-verao-2026-2027.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/prefeito-torres-recebe-novos-proprietarios-area-antiga-rodoviaria.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/verao-balneario-gaivota-2026-2027-programacao-completa-reveillon-carnagaiva.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -2609,18 +2621,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portal.livresom.com/franco.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/colunistas.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/stf-maioria-6-a-0-escala-5x2-comeca-quarta-jornada-42-horas.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
@@ -2661,6 +2661,18 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/franco.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/colunistas.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/cidades/ararangua.html</loc>
