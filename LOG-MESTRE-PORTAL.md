@@ -2280,3 +2280,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 
 - 15/12/2026 00:05:26 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
 - Verificação ao vivo 00h: página de Torres e feed.xml conferidos no ar (primeira entrada do RSS = matéria de Torres, segunda = simulado BR-101), Alpha fixada em 1º no noticias.json. IndexNow: ping das 2 URLs aceito (HTTP 200). Instagram segue em fila por limite diário (429), sem gerar carrossel novo; sem Reel nesta rotina.
+
+## 2026-12-15 00:13 (Brasília) — Publicidade do rodapé: 5s, sem fundo, letra black piano (Maikon)
+- Maikon: "No rodapé deixe a publicidade com tempo diferente e sem fundo só a letra preta black piano e no tempo de troca de 5 segundos".
+- Carrossel do rodapé troca a cada 5 segundos; feed/matéria/colunista seguem 3s. Pausa ao interagir e reduced-motion mantidos.
+- Banner fixo do rodapé sem fundo e sem sombra: só letra preta black piano (#050505) no tema claro e no Modo Diversidade; no tema escuro a letra inverte pra branco piano (#f7f7f7) pra continuar legível, com halo suave de leitura sobre o conteúdo. Botão Anuncie e X também só letra, sem fundo.
+- portal-extras.js?v=20261215-rodape5s em todas as páginas. Auditoria visual PC 1920/tablet 834/mobile 390 nos três temas (fundo transparente, cor conferida, overflow 0, zero erros JS; troca do rodapé medida ~5s), validações e verificação ao vivo na execução.
+- Ajustes 00:18–00:20 (Maikon): efeito de troca VIRADA DE PLACA (flip 3D rotateX com leve balanço) em todos os banners do carrossel; tempos finais banner geral 5 segundos e rodapé 4 segundos; rodapé com fundo vermelho transparente (vidro vermelho com blur) atrás das fontes black piano nos três temas. Reduced-motion sem flip.
