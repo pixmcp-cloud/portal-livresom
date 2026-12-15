@@ -60,11 +60,15 @@ def pagina(ad):
     desc = html.escape(ad.get("sub") or p["texto"][:150])
     url = f"https://portal.livresom.com/patrocinador/{ad['id']}.html"
     if ad.get("imagem"):
-        hero = (f'<figure class="pl-hero"><img src="{ad["imagem"]}"'
-                + (f' srcset="{ad["srcset"]}"' if ad.get("srcset") else "")
-                + f' sizes="(max-width:900px) 100vw, 860px" width="1493" height="300" '
+        hero_src = p.get("hero") or ad["imagem"]  # arte oficial no topo (Maikon 15/12 01:28)
+        hero_set = p.get("hero_srcset") or ad.get("srcset")
+        hero_dim = 'width="1344" height="756"' if p.get("hero") else 'width="1493" height="300"'
+        hero = (f'<figure class="pl-hero"><img src="{hero_src}"'
+                + (f' srcset="{hero_set}"' if hero_set else "")
+                + f' sizes="(max-width:900px) 100vw, 860px" {hero_dim} '
                   f'fetchpriority="high" alt="{html.escape(ad.get("alt") or ad["titulo"])}"></figure>')
-        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215-v2.jpg"  # OG 1200x630 WhatsApp v2 área segura (Maikon 15/12 01:20)
+        og_ver = "v3" if p.get("hero") else "v2"  # OG arte oficial nome novo (Maikon 15/12 01:28)
+        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215-{og_ver}.jpg"
     else:
         hero = (f'<div class="pl-hero pl-hero-txt tema-{ad.get("tema","claro")}">'
                 f'<span class="rot">{html.escape(ad.get("rotulo","Publicidade"))}</span>'
