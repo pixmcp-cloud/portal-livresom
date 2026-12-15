@@ -2641,3 +2641,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Validações: portal_identity --check PASS (465 páginas) e editorial_municipal PASS (271 registros), exit 0. Sincronização com a main conferida antes do push (270 registros ao vivo, Alpha em 1º), sem restaurar local velho e sem force push. IndexNow e conferência ao vivo na execução.
 
 - 15/12/2026 18:50:33 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 15/12/2026 18:51:19 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
