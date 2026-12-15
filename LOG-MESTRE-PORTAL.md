@@ -2348,3 +2348,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Maikon aprovou rodapé a cada 6 segundos e banner grande a cada 7 segundos (leitura do nome + descrição sem pressa).
 - portal-extras.js: seg rodapé 6 / geral 7; versão portal-extras.js?v=20261215-tempos6e7 nas páginas + geradores (cidades.html protegido mantém versão anterior, mesmo arquivo novo).
 - Validações e verificação ao vivo na execução.
+
+## 2026-12-15 01:16 (Brasília) — OG WhatsApp 1200×630 nas páginas de patrocinador (Maikon)
+- Maikon: preview do link do jingle cortado no WhatsApp (og:image era o banner largo 1493×300).
+- Criado tools/gerar-og-patrocinador.py: OG próprio 1200×630 JPG por patrocinador (og-patrocinador-<id>-20261215.jpg), arte inteira em área segura + título/subtítulo legíveis + Portal LivreSom; gerador de páginas passa a usar esse OG com og:image:width/height/type e twitter:card. Vale pras 10 páginas de patrocinador.
+- Artigos conferidos: capas 1200×800 padrão, WhatsApp corta laterais levemente — mantido (não refazer 255 capas).
+- Validações PASS (identidade 335 páginas, municipal), publicação/verificação ao vivo na execução. WhatsApp pode cachear preview antigo do link já enviado; link novo/atualizado pega a arte nova.
