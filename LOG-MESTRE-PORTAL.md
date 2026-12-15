@@ -2215,4 +2215,6 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - RÁDIO: player contínuo/mini-player arrastável já existia e foi conferido no código (portal-radio.js); banner segue "Em Breve" até conectar a fonte (passo do Maikon no Acer/Start Server) — sem prometer programação que não está no ar.
 - Auditoria visual real (plano-crescimento-20261214/): home, colunistas, anuncie e cidade Sombrio em PC 1920/tablet 834/mobile 390 + menu mobile aberto — COLUNISTAS na posição certa, overflow 0, zero erros JS. Validações portal_identity --check PASS (319 páginas), editorial_municipal PASS, verify_portal PASS (253 registros). Publicação/verificação ao vivo na execução.
 
-- 14/12/2026 23:21:34 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+## 2026-12-14 23:22 (Brasília) — Arte oficial COLUNISTAS instalada (Maikon)
+- Maikon enviou a arte oficial da área Colunistas (mesa de debate, "PORTAL LIVRESOM COLUNISTAS — opiniões, análises e especialistas da região"). Instalada como capa oficial no topo de /colunistas.html: srcset WebP 800/1200/1752 (capa-colunistas-oficial-maikon-20261214*.webp) + OG JPG 1200×373. Arte oficial: não trocar sem ordem do Maikon.
+- Auditoria visual PC/tablet/mobile e validações na execução; publicação/verificação ao vivo na execução.
