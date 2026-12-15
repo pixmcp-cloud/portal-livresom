@@ -2252,3 +2252,11 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Maikon ordenou: "os banners tem q trocar sozinhos a cada 3 segundos". Rotação automática do carrossel de publicidade ajustada de 6–7s para 3s em todos os espaços (rodapé fixo, feed abaixo da fixada, dentro da matéria e área Colunistas): portal-extras.js com troca fixa de 3s (vale para anúncio novo também), publicidade.json com duracao=3 nos 6 anúncios, versão do script 20261214-carrossel3s em 153 páginas + gerador (cache-bust; cidades.html é ativo protegido e mantém a versão anterior, mas lê duracao=3 do publicidade.json, então gira em 3s do mesmo jeito).
 - Pausa ao interagir mantida: passar o mouse, tocar ou focar pausa a rotação; ao sair, retoma. Respeito a reduced-motion mantido.
 - Validações e verificação ao vivo na execução.
+
+## 2026-12-14 23:50 (Brasília) — Página exclusiva do patrocinador (Maikon)
+- Maikon aprovou: clicar na propaganda do carrossel abre página exclusiva estática do patrocinador dentro do Portal.
+- Modelo premium em /patrocinador/<id>.html: arte do anúncio (ou hero no tema), chamada, texto de venda humano, benefícios, botão WhatsApp só com ícone centralizado, site do patrocinador quando houver e voltar para as notícias. Cabeçalho/menu/rodapé do Portal, OG/canônica próprios.
+- Os 6 anúncios atuais ligados às suas páginas (sua-marca-aqui, anuncie-portal, patrocine-uma-coluna, telemensagem-alpha com link pro site, seja-colunista-exemplo, patrocine-coluna-exemplo); href do publicidade.json aponta pra página do patrocinador em todos os espaços do carrossel.
+- Novo patrocinador: acrescentar anúncio em publicidade.json com bloco "pagina" (chamada, texto, beneficios, wpp, site opcional) + href /patrocinador/<id>.html e rodar tools/gerar-paginas-patrocinador.py.
+- Auditoria visual PC 1920/tablet 834/mobile 390 (overflow 0, zero erros, links do carrossel conferidos), validações PASS (identidade 326 páginas, municipal), publicação/verificação ao vivo na execução.
+- Complemento 23:51 (Maikon): modelo completo com 3 patrocinadores fictícios de demonstração, claramente exemplo — FULANO Materiais de Construção, CICLANO Pizzaria & Delivery e BELTRANO Auto Center, cada um com banner premium 1493×300 no carrossel (todos os espaços, rotação 3s) + página exclusiva completa, pra mostrar como fica vendido. publicidade.json com 9 anúncios.
