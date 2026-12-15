@@ -17,6 +17,7 @@ CSS = """
 .pl-wrap h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 14px;text-align:center}
 .pl-wrap p{margin:10px 0}
 .pl-btn{display:flex;width:fit-content;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,#128c4b,#1faa55);color:#fff!important;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;padding:12px 22px;border-radius:999px;margin:14px auto;white-space:nowrap;max-width:100%;box-shadow:0 6px 18px rgba(18,140,75,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.pl-btn-share{background:linear-gradient(135deg,#0b5ed7,#1e88e5);box-shadow:0 6px 18px rgba(11,94,215,.35);border:0;cursor:pointer;font-family:inherit}
 .pl-btn-site{background:linear-gradient(135deg,#0a1f44,#123a7a);box-shadow:0 6px 18px rgba(10,31,68,.35)}
 .pl-hero{margin:0 0 18px}.pl-hero img{display:block;width:100%;height:auto;border-radius:14px}
 .pl-hero-txt{border-radius:14px;padding:34px 22px;text-align:center;color:#fff}
@@ -114,15 +115,29 @@ def pagina(ad):
     wpp = "https://wa.me/5548999951729?text=" + urllib.parse.quote(p["wpp"])
     site = (f'<p><a class="pl-btn pl-btn-site" href="{p["site"]}" target="_blank" '
             f'rel="noopener sponsored">Conhecer o site</a></p>') if p.get("site") else ""
+    compartilhar = ""
+    if p.get("compartilhar"):
+        share_icon = ('<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" '
+                      'aria-hidden="true" style="flex:none"><path d="M18 16.1c-.8 0-1.5.3-2 .8L8.9 12.7a3.3 3.3 0 0 0 0-1.4l7-4.1a2.9 2.9 0 1 0-.9-1.6l-7 4.1a3.2 3.2 0 1 0 0 4.6l7.1 4.2a2.9 2.9 0 1 0 2.9-2.4Z"/></svg>')
+        compartilhar = ('<p><button class="pl-btn pl-btn-share" type="button" id="pl-compartilhar">'
+                        + share_icon + 'Compartilhar página</button></p>'
+                        '<script>document.getElementById("pl-compartilhar").addEventListener("click",function(){'
+                        'var b=this,url=location.href,titulo=document.title;'
+                        'if(navigator.share){navigator.share({title:titulo,url:url}).catch(function(){})}'
+                        'else if(navigator.clipboard&&navigator.clipboard.writeText){'
+                        'navigator.clipboard.writeText(url).then(function(){var t=b.innerHTML;'
+                        'b.textContent="Link copiado!";setTimeout(function(){b.innerHTML=t},2200)})'
+                        '.catch(function(){window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")})}'
+                        'else{window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")}})</script>')
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap">{hero}<p class="ed-kicker" style="text-align:center">{html.escape((ad.get("rotulo") or "Publicidade").upper())} · PORTAL LIVRESOM</p><h1>{titulo}</h1>
 <p>{html.escape(p["texto"])}</p>
 <div class="pl-beneficios">{beneficios}</div>{jingles}{arte}{foto}
-<p><a class="pl-btn" href="{wpp}" target="_blank" rel="noopener">{WPP_ICON}Falar agora</a></p>{site}
+<p><a class="pl-btn" href="{wpp}" target="_blank" rel="noopener">{WPP_ICON}Falar agora</a></p>{compartilhar}{site}
 <p class="pl-voltar"><a href="/">← Voltar para as notícias</a></p>
-</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-verde1" defer></script>
+</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-rodapepush1" defer></script>
 </body></html>"""
 
 def main():
