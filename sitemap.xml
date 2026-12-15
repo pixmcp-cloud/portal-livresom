@@ -91,6 +91,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>

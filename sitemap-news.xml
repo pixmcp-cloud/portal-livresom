@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:00:00-03:00</news:publication_date>
+      <news:title>Saúde de Sombrio registra mais de 92 mil consultas e 171 mil exames laboratoriais em 2026</news:title>
+      <news:keywords>Sombrio, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:00:00-03:00</news:publication_date>
+      <news:title>Detrasom revitaliza 4,8 mil metros quadrados de faixas de pedestres e moderniza a gestão do trânsito em Sombrio</news:title>
+      <news:keywords>Sombrio, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:00:00-03:00</news:publication_date>
+      <news:title>Esporte de Sombrio soma mais de 3,3 mil participações em eventos e 18 modalidades em 2026</news:title>
+      <news:keywords>Sombrio, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota.html</loc>
     <news:news>
       <news:publication>
@@ -670,30 +706,6 @@
       <news:publication_date>2026-12-13T17:00:00-03:00</news:publication_date>
       <news:title>Mulher de 67 anos é reanimada após afogamento em piscina no bairro Imigrantes, em Criciúma</news:title>
       <news:keywords>Criciúma, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/funcionario-apaga-incendio-camara-fria-padaria-dembosk-criciuma.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T16:00:00-03:00</news:publication_date>
-      <news:title>Funcionário usa extintor e apaga princípio de incêndio em câmara fria de padaria no bairro Dembosk, em Criciúma</news:title>
-      <news:keywords>Criciúma, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/pm-apreende-drogas-apartamento-quarta-linha-criciuma.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:00:00-03:00</news:publication_date>
-      <news:title>PM apreende 2,4 kg de maconha, cocaína e 35 frascos de lança-perfume em apartamento na Quarta Linha, em Criciúma</news:title>
-      <news:keywords>Criciúma, Polícia</news:keywords>
     </news:news>
   </url>
 </urlset>

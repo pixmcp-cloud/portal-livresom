@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 15 Dec 2026 14:18:41 -0300</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:01:46 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Saúde de Sombrio registra mais de 92 mil consultas e 171 mil exames laboratoriais em 2026</title>
+<link>https://portal.livresom.com/noticias/saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026.html</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Sombrio</category>
+<description>Balanço da Secretaria Municipal de Saúde, com indicadores até 8 de dezembro, traz ainda 1.561 teleconsultas desde outubro e 100.396 dispensações na Farmácia Municipal. A Secretaria Municipal de Saúde de Sombrio apresentou nesta terça-feira (15) o balanço dos serviços prestados à população em 2026. Até 8 de dezembro, foram contabilizadas 92.115 consultas médicas, odontológicas e multiprofissionais, 120.947 procedimentos e 169.513 registros de visitas e assistência domiciliar.</description>
+<enclosure url="https://portal.livresom.com/images/saude-sombrio-balanco-2026-consultas-exames-20261215.webp" length="82340" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/saude-sombrio-balanco-2026-consultas-exames-20261215.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Detrasom revitaliza 4,8 mil metros quadrados de faixas de pedestres e moderniza a gestão do trânsito em Sombrio</title>
+<link>https://portal.livresom.com/noticias/detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026.html</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Sombrio</category>
+<description>Balanço de 2026 do departamento traz ainda cerca de 400 placas implantadas ou substituídas e sistema informatizado de ordens de serviço desde setembro. O Departamento Municipal de Trânsito de Sombrio, o Detrasom, apresentou nesta terça-feira (15) o balanço das ações de segurança viária e mobilidade urbana realizadas ao longo de 2026. Entre os principais resultados estão aproximadamente 4,8 mil metros quadrados de pintura e revitalização de faixas de pedestres e a implantação e substituição de cerca de 400 placas de sinalização em diferentes regiões do município.</description>
+<enclosure url="https://portal.livresom.com/images/detrasom-sombrio-faixas-pedestres-placas-20261215.webp" length="113870" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/detrasom-sombrio-faixas-pedestres-placas-20261215.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Esporte de Sombrio soma mais de 3,3 mil participações em eventos e 18 modalidades em 2026</title>
+<link>https://portal.livresom.com/noticias/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.html</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Esporte</category>
+<category>Sombrio</category>
+<description>Balanço do Departamento Municipal de Esportes traz os grandes eventos do ano, o Campeonato Municipal de Futebol Amador com 32 equipes e as competições educacionais. Com mais de 3,3 mil participações em eventos esportivos, 18 modalidades ofertadas pelo Projeto Futuro do Esporte e mais de 20 competições educacionais realizadas, o Departamento Municipal de Esportes de Sombrio, o DME, vinculado à Secretaria Municipal de Educação, Cultura e Esportes, apresentou nesta terça-feira (15) o balanço de 2026, com ações voltadas à formação de atletas, ao incentivo à atividade física e à integração da comunidade.</description>
+<enclosure url="https://portal.livresom.com/images/esporte-sombrio-balanco-2026-modalidades-20261215.webp" length="109340" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/esporte-sombrio-balanco-2026-modalidades-20261215.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Força-tarefa combate a dengue e a chikungunya e alerta para a esporotricose na Lagoa de Fora</title>
 <link>https://portal.livresom.com/noticias/forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota.html</link>
@@ -575,42 +611,6 @@
 <description>Jandir Pereira do Nascimento, com trajetória ligada a Sombrio e ao Sul catarinense, foi escolhido pelos próprios colegas de profissão, com 57 pontos. O contador Jandir Pereira do Nascimento, morador de Balneário Gaivota e com trajetória profissional ligada a Sombrio e a todo o Sul catarinense, é um dos homenageados do Prêmio Destaques da Contabilidade – edição 2026, entregue pelo Conselho Regional de Contabilidade de Santa Catarina (CRCSC) nesta segunda-feira (14). Jandir foi escolhido pelos próprios colegas de profissão, por indicação on-line no site do Conselho, e ficou em segundo lugar na avaliação por pontuação, com 57 pontos.</description>
 <enclosure url="https://portal.livresom.com/images/crcsc-premio-destaques-contabilidade-jandir-nascimento-gaivota.webp" length="67540" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/crcsc-premio-destaques-contabilidade-jandir-nascimento-gaivota.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sobreviventes do Alalunga V relatam que não houve tempo de pegar coletes; buscas pelos 15 continuam</title>
-<link>https://portal.livresom.com/noticias/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15.html</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Sul de SC</category>
-<description>Reportagem do Fantástico ouviu pescadores, familiares e equipes de resgate neste domingo (13); grupo se salvou em jangada improvisada com cilindros de gás e madeira. Os sobreviventes do naufrágio do pesqueiro Alalunga V contaram, em reportagem do Fantástico exibida neste domingo (13), como conseguiram se manter vivos no mar até o resgate. Segundo os pescadores, ondas fortes viraram a embarcação a cerca de 74 quilômetros da costa gaúcha, na altura de Tramandaí, e a água invadiu tudo em menos de um minuto — sem tempo de pegar os coletes salva-vidas.</description>
-<enclosure url="https://portal.livresom.com/images/alalunga-v-sobreviventes-jangada-improvisada-buscas.webp" length="116674" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/alalunga-v-sobreviventes-jangada-improvisada-buscas.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Polícia Civil de Araranguá alerta para golpe com voz clonada por inteligência artificial</title>
-<link>https://portal.livresom.com/noticias/policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial.html</guid>
-<pubDate>Sun, 13 Dec 2026 23:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Araranguá</category>
-<description>Criminosos imitam a voz de familiares em áudios que simulam acidentes e emergências para pedir dinheiro com urgência; orientação é confirmar por outro canal. A Polícia Civil de Araranguá emitiu um alerta sobre um golpe que usa inteligência artificial para imitar vozes conhecidas. Criminosos enviam áudios a familiares e amigos das vítimas simulando acidentes ou outras emergências, com pedidos de dinheiro feitos com urgência. O contato inicial, segundo a polícia, pode vir de ligações de números desconhecidos.</description>
-<enclosure url="https://portal.livresom.com/images/golpe-voz-clonada-ia-policia-civil-ararangua.webp" length="81750" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/golpe-voz-clonada-ia-policia-civil-ararangua.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>IMA recolhe 5.801 pneus inservíveis na AMESC em 2026; Araranguá lidera com 3.190 unidades</title>
-<link>https://portal.livresom.com/noticias/ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026.html</guid>
-<pubDate>Sun, 13 Dec 2026 22:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Araranguá</category>
-<description>Balanço do Programa Penso, Logo Destino: Santa Rosa do Sul somou 2.611 pneus e, nas regiões AMREC e AMESC, foram 17.455 unidades retiradas de circulação. O Instituto do Meio Ambiente de Santa Catarina (IMA) recolheu 5.801 pneus inservíveis em 2026 nos municípios da AMESC atendidos pela Regional Araranguá, segundo balanço divulgado pelo órgão. Foram 118.620 quilos de material retirado de circulação: Araranguá lidera, com 3.190 pneus (81.920 quilos) em quatro coletas, seguida por Santa Rosa do Sul, com 2.611 unidades (36.700 quilos) em três coletas.</description>
-<enclosure url="https://portal.livresom.com/images/ima-pneus-inserviveis-amesc-ararangua-santa-rosa.webp" length="122476" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ima-pneus-inserviveis-amesc-ararangua-santa-rosa.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
