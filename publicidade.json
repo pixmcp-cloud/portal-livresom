@@ -285,6 +285,33 @@
     "chamada": "Jingle profissional grátis este mês!",
     "foto": "/jingle-livresom-carro-de-som-20261215.webp",
     "foto_alt": "Carro de som LivreSom, desde 2004",
+    "modelos_jingle": [
+     {
+      "audio": "/audios/jingles/farmacia-super-popular.mp3",
+      "nome": "Farmácia Super Popular",
+      "segmento": "Farmácia · Sombrio"
+     },
+     {
+      "audio": "/audios/jingles/grupo-ritmi.mp3",
+      "nome": "Grupo Ritmi",
+      "segmento": "Institucional"
+     },
+     {
+      "audio": "/audios/jingles/gelice.mp3",
+      "nome": "Gelice",
+      "segmento": "Picolés e açaí"
+     },
+     {
+      "audio": "/audios/jingles/pote-batata-recheada.mp3",
+      "nome": "Potê Batata Recheada",
+      "segmento": "Alimentação"
+     },
+     {
+      "audio": "/audios/jingles/globo-on-natal.mp3",
+      "nome": "Globo On — Natal",
+      "segmento": "Campanha de Natal"
+     }
+    ],
     "texto": "Atenção, comerciantes: vocês foram pegos no pulo! A LivreSom grava o jingle profissional do seu negócio de presente este mês — você só paga a divulgação no nosso carro de som, rodando pelas ruas de Sombrio, Balneário Gaivota e toda a região. Exclusividade LivreSom para o seu negócio, com respeito ao cliente e impacto real de marketing (consulte regras).",
     "wpp": "Olá, LivreSom! Quero o jingle profissional grátis e divulgar meu negócio no carro de som."
    },
