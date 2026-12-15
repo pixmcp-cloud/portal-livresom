@@ -2359,3 +2359,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Maikon: banner do preview WhatsApp cortado de novo (provável cache do WhatsApp por URL + crop). URL da página intacta, regra mantida.
 - Novo arquivo og-patrocinador-<id>-20261215-v2.jpg (cache-bust) nas 10 páginas de patrocinador; conteúdo concentrado na área central (banner 820px, título até 800px em 1200×630), margens laterais largas — sobrevive a crop central 4:3. Geradores tools/gerar-og-patrocinador.py e gerar-paginas-patrocinador.py atualizados.
 - Simulação de preview conferida visualmente (og-whatsapp-20261215/). Validações PASS (identidade 335 páginas, municipal). Publicação/verificação ao vivo na execução.
+
+## 2026-12-15 01:28 (Brasília) — Arte oficial nova Jingle Grátis (Maikon)
+- Maikon enviou arte premium nova (Duster carro de som, Portal LivreSom, "JINGLE GRÁTIS ESTE MÊS!") e mandou instalar como arte oficial; 01:29: trocar a foto do carro da página por essa arte e colocar de imagem do WhatsApp.
+- Banner carrossel novo banner-jingle-livresom-20261215-v2 (1493×300, srcset 800/1200/1493) recortado da arte; topo da página /patrocinador/jingle-livresom.html com a arte inteira jingle-livresom-arte-oficial-20261215-v2 (1344×756, srcset); foto do carro da página trocada pela arte nova; OG WhatsApp og-patrocinador-jingle-livresom-20261215-v3.jpg 1200×630 arte inteira em área segura, nome novo (cache-bust). URL da página intacta.
+- Geradores atualizados (pagina.hero/hero_srcset em publicidade.json; gerar-paginas-patrocinador.py e gerar-og-patrocinador.py) pra arte oficial não sumir em regeneração. Não trocar sem ordem do Maikon.
+- Auditoria visual PC 1920/tablet 834/mobile 390 (capturas arte-jingle-20261215/, overflow 0, zero erros JS, banner novo no carrossel da home), validações PASS (identidade 335 páginas, municipal 255 registros), publicação/verificação ao vivo na execução.
