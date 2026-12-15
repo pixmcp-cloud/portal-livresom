@@ -94,17 +94,18 @@
       'background:rgba(127,127,127,.55);transition:all .3s}' +
       '.pl-ad-ponto[aria-current="true"]{background:#c8102e;width:20px;border-radius:99px}' +
       '.pl-banner-rodape .pl-ad-carrossel{flex:1;min-width:0;border-radius:0;overflow:hidden;padding-bottom:12px}' +
+      /* Rodapé (Maikon 15/12/2026 00:34): fundo BRANCO, fontes PRETAS,
+         destaques em VERMELHO — igual nos três temas. */
       '.pl-banner-rodape .pl-ad-slide .pl-ad-box{background:transparent!important;border:0;min-height:0;' +
       'padding:0;align-items:flex-start;text-align:left;color:#050505!important}' +
       '.pl-banner-rodape .pl-ad-titulo{font-size:19px;font-weight:900;color:#050505!important}' +
-      '.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700;color:#050505!important}' +
-      '.pl-banner-rodape .pl-ad-rotulo{color:#050505!important}' +
+      '.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700;color:#222!important}' +
+      '.pl-banner-rodape .pl-ad-rotulo{color:#c8102e!important}' +
       '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
-      '.pl-banner-rodape .pl-ad-ponto{background:rgba(5,5,5,.35)}' +
-      '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#050505}' +
+      '.pl-banner-rodape .pl-ad-ponto{background:rgba(5,5,5,.28)}' +
+      '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#c8102e}' +
       '.pl-banner-rodape .pl-ad-nav{display:none}' +
-      '.pl-banner-rodape{text-shadow:0 1px 0 rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.95),0 0 14px rgba(255,255,255,.9)}' +
-      '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:14px}.pl-banner-rodape .pl-ad-sub{display:none}' +
+      '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:15px;line-height:1.25}' +
       '.pl-banner-rodape .pl-ad-sub{display:none}}' +
       '@media(prefers-reduced-motion:reduce){.pl-ad-trilho{transition:none}.pl-ad-slide.pl-ad-virando .pl-ad-box{animation:none}}';
     document.head.appendChild(st);
@@ -355,17 +356,16 @@
       estilo.textContent =
         '.pl-banner-rodape{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));' +
         'z-index:900;max-width:728px;margin:0 auto;display:flex;align-items:center;gap:10px;' +
-        'padding:10px 38px 10px 14px;border-radius:14px;text-decoration:none;color:#050505;' +
-        'background:linear-gradient(100deg,rgba(230,30,60,.42),rgba(200,16,46,.30) 60%,rgba(255,90,90,.36));' +
-        '-webkit-backdrop-filter:blur(9px) saturate(1.3);backdrop-filter:blur(9px) saturate(1.3);' +
-        'border:1px solid rgba(255,255,255,.35);box-shadow:0 8px 24px rgba(120,0,20,.28);font-family:inherit}' +
+        'padding:10px 38px 10px 14px;border-radius:14px;text-decoration:none;color:#050505!important;' +
+        'background:#fff!important;border:1px solid rgba(200,16,46,.45);border-top:3px solid #c8102e;' +
+        'box-shadow:0 8px 24px rgba(0,0,0,.22);font-family:inherit}' +
         '.pl-banner-rodape .pl-br-txt{flex:1;min-width:0}' +
         '.pl-banner-rodape .pl-br-rotulo{display:block;font-size:9px;font-weight:700;' +
         'letter-spacing:.14em;text-transform:uppercase;opacity:.85}' +
         '.pl-banner-rodape .pl-br-titulo{display:block;font-size:16px;font-weight:900;line-height:1.2}' +
         '.pl-banner-rodape .pl-br-sub{display:block;font-size:12px;opacity:.92;line-height:1.3}' +
-        '.pl-banner-rodape .pl-br-btn{flex:none;background:transparent;color:#050505;font-weight:900;' +
-        'text-decoration:underline;text-underline-offset:3px;font-size:13px;padding:8px 14px}' +
+        '.pl-banner-rodape .pl-br-btn{flex:none;background:#c8102e;color:#fff;font-weight:900;' +
+        'border-radius:999px;font-size:13px;padding:8px 16px}' +
         '.pl-banner-rodape .pl-br-x{position:absolute;top:2px;right:4px;width:28px;height:28px;' +
         'border:0;background:transparent;color:#050505;font-size:16px;line-height:1;cursor:pointer;opacity:.9}' +
         '@media(max-width:480px){.pl-banner-rodape .pl-br-titulo{font-size:14px}' +
