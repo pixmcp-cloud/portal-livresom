@@ -2,6 +2,14 @@
 (function(){
 'use strict';
 const $=id=>document.getElementById(id),zone='America/Sao_Paulo';
+// Mais Lidas com medição própria (plano estratégico Maikon 14/12/2026 23:17):
+// cada abertura de matéria conta 1 leitura no servidor (dedupe por leitor/dia
+// no mais-lidas-api.php); ranking só aparece com dados reais, nunca inventado.
+(function(){const m=location.pathname.match(/^\/noticias\/([a-z0-9-]+)\.html$/);if(!m)return;
+try{if(sessionStorage.getItem('pl-lida-'+m[1]))return;sessionStorage.setItem('pl-lida-'+m[1],'1')}catch(e){}
+const body=JSON.stringify({slug:m[1]});
+if(navigator.sendBeacon)navigator.sendBeacon('/mais-lidas-api.php',new Blob([body],{type:'application/json'}));
+else fetch('/mais-lidas-api.php',{method:'POST',headers:{'Content-Type':'application/json'},body,keepalive:true}).catch(()=>{});})();
 if(!$('ed-picker'))return;
 const today=()=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());return ['year','month','day'].map(k=>p.find(x=>x.type===k).value).join('-')};
 const shift=(date,delta)=>{const d=new Date(date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+delta);return d.toISOString().slice(0,10)};
@@ -140,7 +148,18 @@ const empty=$('home-empty');if(empty){empty.hidden=!!count.length;$('home-empty-
  if(grid)hide(grid,!grid.querySelector('.news-card:not(.hidden)'));ticker=count.map(r=>r.titulo);idx=0;if(breaking)breaking.textContent=ticker[0]||'Nenhuma notícia nesta edição';document.documentElement.dataset.edReady='1';nav.forEach(b=>{const a=b.dataset.filter===cat;b.classList.toggle('active',a);b.setAttribute('aria-pressed',String(a))});document.querySelector('.main-nav a[href="#escolas"]')?.classList.toggle('active',cat==='escolas');if(select)select.value=city;plLetreiroData();
 }
 function setDay(d){if(!validDate(d)||d>current)return;day=d;const u=new URL(location.href);if(d===current)u.searchParams.delete('dia');else u.searchParams.set('dia',d);history.replaceState(null,'',u);render()}
-async function fetchNews(){if(loading)return;loading=true;try{const r=await fetch('/noticias.json',{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();const d=await r.json();if(!Array.isArray(d)||!d.length||d.some(x=>!validDate(x.data)||!/^[a-z0-9-]+$/.test(x.slug)||typeof x.titulo!=='string')||new Set(d.map(x=>x.slug)).size!==d.length)throw Error();window.PortalHomeAudio?.refresh();records=d;bySlug=new Map(d.map(x=>[x.slug,x]));document.querySelectorAll('.ed-extra').forEach(e=>e.remove());addMissing();loaded=true;render();document.querySelectorAll('#pl-busca-grade .news-card').forEach(refreshTheme)}catch(e){if(!loaded){$('ed-count').textContent='Não foi possível carregar o arquivo. Atualize a página para tentar novamente.';if(breaking)breaking.textContent='Arquivo temporariamente indisponível'}}finally{loading=false}}
+let plMaisLidasFeito=false;
+function plMaisLidas(){if(plMaisLidasFeito)return;const bloco=$('pl-mais-lidas'),lista=$('pl-mais-lidas-lista');if(!bloco||!lista)return;plMaisLidasFeito=true;
+fetch('/mais-lidas-api.php',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
+ const itens=(d&&Array.isArray(d.itens)?d.itens:[]).filter(i=>bySlug.has(i.slug)&&i.leituras>0).slice(0,5);
+ if(itens.length<3)return; // sem medição suficiente, bloco continua oculto
+ lista.replaceChildren(...itens.map(i=>{const li=create('li'),a=create('a',bySlug.get(i.slug).titulo);a.href='/noticias/'+i.slug+'.html';li.append(a,create('span',' · '+i.leituras+(i.leituras===1?' leitura':' leituras'),'pl-mais-lidas-n'));return li}));
+ bloco.hidden=false;
+}).catch(()=>{})}
+async function fetchNews(){if(loading)return;loading=true;try{const r=await fetch('/noticias.json',{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();const d=await r.json();if(!Array.isArray(d)||!d.length||d.some(x=>!validDate(x.data)||!/^[a-z0-9-]+$/.test(x.slug)||typeof x.titulo!=='string')||new Set(d.map(x=>x.slug)).size!==d.length)throw Error();window.PortalHomeAudio?.refresh();records=d;bySlug=new Map(d.map(x=>[x.slug,x]));
+// Nunca tela vazia (plano 14/12/2026 23:17): se hoje ainda não tem edição
+// (madrugada/virada), abre na última edição com notícias.
+if(!new URLSearchParams(location.search).get('dia')&&day===current&&!records.some(r=>r.data===current&&!r.fixado)){const ultima=records.filter(r=>!r.fixado).map(r=>r.data).sort().pop();if(ultima&&ultima<current)day=ultima}document.querySelectorAll('.ed-extra').forEach(e=>e.remove());addMissing();loaded=true;render();plMaisLidas();document.querySelectorAll('#pl-busca-grade .news-card').forEach(refreshTheme)}catch(e){if(!loaded){$('ed-count').textContent='Não foi possível carregar o arquivo. Atualize a página para tentar novamente.';if(breaking)breaking.textContent='Arquivo temporariamente indisponível'}}finally{loading=false}}
 function clock(){const t=today();if(t!==current){const follow=day===current;current=t;if(follow)setDay(t);else render();fetchNews()}}
 $('ed-prev').addEventListener('click',()=>setDay(shift(day,-1)));$('ed-next').addEventListener('click',()=>setDay(shift(day,1)));$('ed-today').addEventListener('click',()=>setDay(current));$('ed-picker').addEventListener('change',e=>setDay(e.target.value));
 document.querySelector('.main-nav a[href="#escolas"]')?.addEventListener('click',e=>{e.preventDefault();cat='escolas';city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
@@ -165,6 +184,7 @@ for(const a of document.querySelectorAll('[data-pl-instagram]'))a.addEventListen
 });
 select?.addEventListener('change',()=>{city=select.value;cat='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
 $('home-previous')?.addEventListener('click',()=>setDay(shift(day,-1)));
+$('home-latest')?.addEventListener('click',()=>{cat='todas';city='todas';syncCategoryURL();const ultima=records.filter(r=>!r.fixado).map(r=>r.data).sort().pop();if(ultima)day=ultima<=current?ultima:current;render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
 const archiveToggle=$('pl-date-toggle'),archiveControls=$('pl-archive-controls');
 archiveToggle?.addEventListener('click',()=>{if(!archiveControls)return;archiveControls.hidden=!archiveControls.hidden;archiveToggle.setAttribute('aria-expanded',String(!archiveControls.hidden));if(!archiveControls.hidden)$('ed-picker')?.focus()});
  let tickerPaused=matchMedia('(prefers-reduced-motion: reduce)').matches;

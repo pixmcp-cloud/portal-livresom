@@ -237,6 +237,7 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
     <a class="nav-link" href="/tempo.html">Tempo</a>
     <a class="nav-link" href="/cidades.html">Cidades</a>
     <a class="nav-link" href="/horoscopo.html">Horóscopo</a>
+    <a class="nav-link" href="/colunistas.html">COLUNISTAS</a>
     <a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a>
     <a class="nav-link" href="/brasil-e-mundo.html">Brasil e Mundo</a>
   </nav>
@@ -340,7 +341,7 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
       </div>
     </article>
 <!-- GERADOR:FIM:MANCHETE -->
-    <div class="home-empty" id="home-empty" hidden><h2 id="home-empty-title">Edição sem notícias</h2><p id="home-empty-text">Consulte a edição anterior.</p><button type="button" id="home-previous">Ver dia anterior</button></div>
+    <div class="home-empty" id="home-empty" hidden><h2 id="home-empty-title">Nenhuma notícia nesta seleção</h2><p id="home-empty-text">Veja as últimas notícias do portal.</p><button type="button" id="home-latest">Ver últimas notícias</button> <button type="button" id="home-previous">Ver dia anterior</button></div>
 
     <!-- GRADE DE NOTÍCIAS -->
     <section id="noticias" class="news-section">
@@ -958,8 +959,7 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
 <!-- GERADOR:FIM:ULTIMAS --></ul>
     </section>
 
-    <!-- Mais lidas (2026-12-12): OCULTO até existir medição real (/mais-lidas.json
-     gerado do GA4 por tools/gerar-mais-lidas.py). Nunca ranking inventado. -->
+    <!-- Mais lidas: medição própria do portal (mais-lidas-api.php, 14/12/2026); aparece só com leituras reais. -->
     <section class="pl-mais-lidas" id="pl-mais-lidas" aria-label="Mais lidas" hidden>
       <h2 class="section-title"><span>Mais lidas</span></h2>
       <ol class="pl-mais-lidas-lista" id="pl-mais-lidas-lista"></ol>
@@ -987,17 +987,17 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
       <p>Viu algo na sua cidade? Manda foto ou vídeo no WhatsApp <a href="https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20Vi%20algo%20na%20minha%20cidade%20e%20quero%20mandar%20foto/v%C3%ADdeo%20para%20a%20reda%C3%A7%C3%A3o." target="_blank" rel="noopener"><strong>(48) 99995-1729</strong></a> — sua notícia pode sair no Portal LivreSom.</p>
       <p><a class="pl-btn-home" href="https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20Vi%20algo%20na%20minha%20cidade%20e%20quero%20mandar%20foto/v%C3%ADdeo%20para%20a%20reda%C3%A7%C3%A3o." target="_blank" rel="noopener">Enviar pelo WhatsApp</a></p>
     </section>
-    <nav class="pl-links-home" aria-label="Páginas do portal"><a href="/sobre.html">Sobre</a> · <a href="/contato.html">Contato</a> · <a href="/anuncie.html">Anuncie</a> · <a href="/agenda.html">Agenda e Serviços</a> · <a href="/expediente.html">Expediente</a> · <a href="/correcoes.html">Correções</a> · <a href="/privacidade.html">Privacidade</a> · <a href="/transparencia-ia.html">Transparência de IA</a></nav>
+    <nav class="pl-links-home" aria-label="Páginas do portal"><a href="/sobre.html">Sobre</a> · <a href="/contato.html">Contato</a> · <a href="/anuncie.html">Anuncie</a> · <a href="/colunistas.html">Colunistas</a> · <a href="/agenda.html">Agenda e Serviços</a> · <a href="/expediente.html">Expediente</a> · <a href="/correcoes.html">Correções</a> · <a href="/privacidade.html">Privacidade</a> · <a href="/transparencia-ia.html">Transparência de IA</a></nav>
     <p class="footer-note">© 2026 Portal LivreSom. As notícias são de responsabilidade dos veículos citados.</p>
   </div>
 </footer>
 
 <script src="/home-audio.js?v=20261214-radio2"></script>
 <script src="/portal-municipios.js?v=20261213-a03qa1"></script>
-<script src="app.js?v=20261214-jogos-dia1"></script>
+<script src="app.js?v=20261214-mais-lidas1"></script>
 <script src="/jogos-esporte.js?v=20261214-jogos-dia1" defer></script>
 <script src="/portal-radio.js?v=20261214-radio2" defer></script>
-<script src="/portal-nav.js?v=13" defer></script>
+<script src="/portal-nav.js?v=14" defer></script>
 
 <style>
 /* Selo de notícia urgente (ordem do Maikon 2026-12-11): pequeno, só no feed, canto superior esquerdo da foto */

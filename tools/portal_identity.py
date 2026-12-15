@@ -10,9 +10,9 @@ ASSETS = {
     'portal-nav.css': ('head', 'link', '/portal-nav.css?v=1'),
     'portal-identidade.css': ('head', 'link', '/portal-identidade.css?v=20261214-cabecalho1'),
     'portal-identidade.js': ('head', 'script', '/portal-identidade.js?v=20261214-cabecalho1'),
-    'portal-nav.js': ('body', 'script', '/portal-nav.js?v=13'),
+    'portal-nav.js': ('body', 'script', '/portal-nav.js?v=14'),
 }
-PUBLIC_ROOTS = set('sobre contato anuncie agenda utilidade expediente autor-maikon-cristian correcoes privacidade transparencia-ia cidades horoscopo videos tempo salvetti-gaivota'.split())
+PUBLIC_ROOTS = set('sobre contato anuncie colunistas agenda utilidade expediente autor-maikon-cristian correcoes privacidade transparencia-ia cidades horoscopo videos tempo salvetti-gaivota'.split())
 PRIVATE = re.compile(r'(^|[-_])(admin|login|comercial|teste|test|preview|backup|rascunho|private)([-_.]|$)', re.I)
 
 class Scan(HTMLParser):

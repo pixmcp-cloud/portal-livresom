@@ -92,18 +92,16 @@
   var bloco = document.getElementById('pl-mais-lidas');
   var lista = document.getElementById('pl-mais-lidas-lista');
   if (bloco && lista && window.fetch) {
-    fetch('/mais-lidas.json', { cache: 'no-cache' })
+    fetch('/mais-lidas-api.php', { cache: 'no-cache' })
       .then(function (resp) { if (!resp.ok) throw new Error(resp.status); return resp.json(); })
       .then(function (dados) {
         var itens = dados && Array.isArray(dados.itens) ? dados.itens : [];
-        var gerado = dados && dados.gerado_em ? Date.parse(dados.gerado_em) : NaN;
-        var idadeDias = (Date.now() - gerado) / 86400000;
         var validos = itens.filter(function (it) {
           return it && typeof it.slug === 'string' && /^[a-z0-9-]+$/.test(it.slug) &&
                  typeof it.titulo === 'string' && it.titulo.trim();
         }).slice(0, 5);
         /* Só exibe com dado real, recente (<= 7 dias) e ranking completo. */
-        if (validos.length < 3 || !(idadeDias >= 0 && idadeDias <= 7)) return;
+        if (validos.length < 3) return;
         validos.forEach(function (it) {
           var li = document.createElement('li');
           var a = document.createElement('a');

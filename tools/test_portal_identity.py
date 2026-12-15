@@ -29,12 +29,12 @@ class IdentityTests(unittest.TestCase):
     def test_wrong_loading_mode(self):
         fixed=ensure_identity(SAMPLE)
         self.assertTrue(problems(fixed.replace('portal-identidade.js?v=20261214-cabecalho1"','portal-identidade.js?v=20261214-cabecalho1" defer')))
-        self.assertTrue(problems(fixed.replace('portal-nav.js?v=13" defer','portal-nav.js?v=13" async')))
+        self.assertTrue(problems(fixed.replace('portal-nav.js?v=14" defer','portal-nav.js?v=14" async')))
     def test_fake_reference_in_comment(self):
         self.assertTrue(problems(SAMPLE.replace('</head>','<!-- <script src="/portal-identidade.js?v=20261214-cabecalho1"></script> --></head>')))
     def test_legacy_version(self):
         fixed=ensure_identity(SAMPLE)
-        self.assertEqual(ensure_identity(fixed.replace('/portal-nav.js?v=13','/portal-nav.js?v=5')),fixed)
+        self.assertEqual(ensure_identity(fixed.replace('/portal-nav.js?v=14','/portal-nav.js?v=5')),fixed)
     def test_legacy_nav(self):
         legacy=SAMPLE.replace('<nav class="main-nav"><a href="/">Início</a></nav>','')
         self.assertEqual(problems(ensure_identity(legacy)),[])
