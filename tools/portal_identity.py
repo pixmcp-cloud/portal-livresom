@@ -10,7 +10,7 @@ ASSETS = {
     'portal-nav.css': ('head', 'link', '/portal-nav.css?v=1'),
     'portal-identidade.css': ('head', 'link', '/portal-identidade.css?v=20261214-cabecalho1'),
     'portal-identidade.js': ('head', 'script', '/portal-identidade.js?v=20261214-cabecalho1'),
-    'portal-nav.js': ('body', 'script', '/portal-nav.js?v=14'),
+    'portal-nav.js': ('body', 'script', '/portal-nav.js?v=15'),
 }
 PUBLIC_ROOTS = set('sobre contato anuncie colunistas agenda utilidade expediente autor-maikon-cristian correcoes privacidade transparencia-ia cidades horoscopo videos tempo salvetti-gaivota'.split())
 PRIVATE = re.compile(r'(^|[-_])(admin|login|comercial|teste|test|preview|backup|rascunho|private)([-_.]|$)', re.I)
@@ -141,7 +141,7 @@ def audit(root=ROOT):
         source = p.read_bytes().decode('utf-8')
         if p == root/'index.html':
             scan = Scan(source)
-            if scan.mastheads != 1 or scan.navs != 1 or 'id="pl-theme-toggle"' not in source or '20261214-maisfechar1' not in source or 'portal-livresom-theme' not in source:
+            if scan.mastheads != 1 or scan.navs != 1 or 'id="pl-theme-toggle"' not in source or '20261214-colunistas1' not in source or 'portal-livresom-theme' not in source:
                 errors.append(rel+': protected home theme missing')
             for name in ('portal-nav.css','portal-nav.js'):
                 if len(scan.refs[name]) != 1 or not valid_ref(name, scan.refs[name][0]):

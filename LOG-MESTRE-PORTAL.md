@@ -2233,3 +2233,8 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Auditoria visual e validações na execução; publicação/verificação ao vivo na execução.
 - Botões WhatsApp (Maikon 23:35, "esse botão feio de wpp"): CTAs de Colunistas e Anuncie redesenhados premium — proporcionais, ícone WhatsApp, gradiente verde profundo, sombra, texto em uma linha sem quebrar o número.
 - Botões WhatsApp só com ícone (Maikon 23:36): sem a palavra WhatsApp e sem número aparecendo no botão — [ícone] Quero ser colunista, [ícone] Patrocinar uma coluna, [ícone] Pedir orçamento, [ícone] Enviar foto ou vídeo; clique leva ao WhatsApp.
+
+## 2026-12-14 23:38–23:39 (Brasília) — COLUNISTAS e Tempo trocam de lugar no menu; botões centralizados (Maikon)
+- Maikon aprovou trocar Colunistas e Tempo de lugar: COLUNISTAS na 1ª linha mobile (posição do Tempo), Tempo nos extras (posição do Colunistas); PC/tablet mesma ordem. portal-nav.js v14→v15 (319 páginas + contrato/testes), index.html e baseline atualizados. Sem rearranjar ao abrir Mais: 1ª linha imóvel, Mais vira Fechar no mesmo lugar.
+- Botões WhatsApp de Colunistas/Anuncie centralizados no centro da página, como os demais.
+- Auditoria visual e validações na execução; publicação/verificação ao vivo na execução.
