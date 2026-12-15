@@ -289,42 +289,50 @@
      {
       "audio": "/audios/jingles/farmacia-super-popular.mp3",
       "nome": "Farmácia Super Popular",
-      "segmento": "Farmácia · Sombrio"
+      "segmento": "Farmácia · Sombrio",
+      "tipo": "jingle"
      },
      {
       "audio": "/audios/jingles/grupo-ritmi.mp3",
       "nome": "Grupo Ritmi",
-      "segmento": "Institucional"
+      "segmento": "Institucional",
+      "tipo": "jingle"
      },
      {
       "audio": "/audios/jingles/gelice.mp3",
       "nome": "Gelice",
-      "segmento": "Picolés e açaí"
+      "segmento": "Picolés e açaí",
+      "tipo": "jingle"
      },
      {
       "audio": "/audios/jingles/pote-batata-recheada.mp3",
       "nome": "Potê Batata Recheada",
-      "segmento": "Alimentação"
+      "segmento": "Alimentação",
+      "tipo": "jingle"
      },
      {
       "audio": "/audios/jingles/globo-on-natal.mp3",
       "nome": "Globo On — Natal",
-      "segmento": "Campanha de Natal"
+      "segmento": "Campanha de Natal",
+      "tipo": "jingle"
      },
      {
       "audio": "/audios/jingles/spot-iptu-sombrio.mp3",
       "nome": "Spot IPTU Sombrio",
-      "segmento": "Amostra de spot · Locução masculina"
+      "segmento": "Amostra de spot · Locução masculina",
+      "tipo": "spot"
      },
      {
       "audio": "/audios/jingles/spot-auto-marcas.mp3",
       "nome": "Spot Auto Marcas Veículos",
-      "segmento": "Amostra de spot"
+      "segmento": "Amostra de spot",
+      "tipo": "spot"
      },
      {
       "audio": "/audios/jingles/spot-jeep-gambato.mp3",
       "nome": "Spot Jeep Gambato",
-      "segmento": "Amostra de spot"
+      "segmento": "Amostra de spot",
+      "tipo": "spot"
      }
     ],
     "texto": "Atenção, comerciantes: vocês foram pegos no pulo! A LivreSom grava o jingle profissional do seu negócio de presente este mês — você só paga a divulgação no nosso carro de som, rodando pelas ruas de Sombrio, Balneário Gaivota e toda a região. Exclusividade LivreSom para o seu negócio, com respeito ao cliente e impacto real de marketing (consulte regras).",
