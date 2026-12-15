@@ -62,11 +62,19 @@
     if (plAdEstiloPronto) return; plAdEstiloPronto = true;
     var st = document.createElement('style');
     st.textContent =
-      '.pl-ad-carrossel{position:relative;overflow:hidden;border-radius:12px;perspective:900px}' +
-      '@keyframes plViradaPlaca{0%{transform:rotateX(88deg) scale(.97);opacity:.25}55%{transform:rotateX(-10deg) scale(1.005);opacity:1}100%{transform:rotateX(0) scale(1);opacity:1}}' +
-      '.pl-ad-slide.pl-ad-virando .pl-ad-box{animation:plViradaPlaca .7s cubic-bezier(.22,.61,.36,1);transform-origin:50% 50%;backface-visibility:hidden}' +
-      '.pl-ad-trilho{display:flex;transition:transform .65s cubic-bezier(.22,.61,.36,1)}' +
-      '.pl-ad-slide{flex:0 0 100%;min-width:0;box-sizing:border-box}' +
+      '.pl-ad-carrossel{position:relative;overflow:hidden;border-radius:12px;perspective:700px}' +
+      /* Virada de placa de CIMA pra BAIXO (Maikon 15/12/2026 00:36):
+         placa antiga de relógio/placar — a nova cai por cima, girando
+         no eixo horizontal com a dobradiça no topo. Sem deslize lateral. */
+      '@keyframes plPlacaCai{0%{transform:rotateX(94deg);opacity:.35}' +
+      '38%{transform:rotateX(-16deg);opacity:1}58%{transform:rotateX(7deg)}' +
+      '76%{transform:rotateX(-3deg)}100%{transform:rotateX(0)}}' +
+      '.pl-ad-slide.pl-ad-entrando .pl-ad-box{animation:plPlacaCai 1.1s linear;' +
+      'transform-origin:50% 0;backface-visibility:hidden;box-shadow:0 14px 22px rgba(0,0,0,.28)}' +
+      '.pl-ad-trilho{position:relative;transition:height .45s ease}' +
+      '.pl-ad-slide{position:absolute;left:0;right:0;top:0;box-sizing:border-box;visibility:hidden}' +
+      '.pl-ad-slide.pl-ad-ativo{position:relative;visibility:visible;z-index:2}' +
+      '.pl-ad-slide.pl-ad-saindo{visibility:visible;z-index:1}' +
       '.pl-ad-slide .pl-ad-box{height:100%;box-sizing:border-box}' +
       '.pl-ad-slide img.pl-ad-img{display:block;width:100%;height:auto}' +
       '.pl-ad-tema-vermelho{background:linear-gradient(100deg,#5c0512,#8f0d1d 60%,#b30d27)!important;color:#fff!important;border:0!important}' +
@@ -107,7 +115,7 @@
       '.pl-banner-rodape .pl-ad-nav{display:none}' +
       '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:15px;line-height:1.25}' +
       '.pl-banner-rodape .pl-ad-sub{display:none}}' +
-      '@media(prefers-reduced-motion:reduce){.pl-ad-trilho{transition:none}.pl-ad-slide.pl-ad-virando .pl-ad-box{animation:none}}';
+      '@media(prefers-reduced-motion:reduce){.pl-ad-trilho{transition:none}.pl-ad-slide.pl-ad-entrando .pl-ad-box{animation:none}}';
     document.head.appendChild(st);
   }
   function plAdSlide(ad, espaco) {
@@ -167,7 +175,10 @@
         trilho.appendChild(slide);
       });
       caixa.appendChild(trilho);
-      if (ads.length < 2) return;
+      if (ads.length < 2) {
+        if (trilho.children[0]) trilho.children[0].classList.add('pl-ad-ativo');
+        return;
+      }
       var atual = ((deslocamento || 0) % ads.length + ads.length) % ads.length;
       var pontos = document.createElement('div');
       pontos.className = 'pl-ad-pontos';
@@ -195,17 +206,28 @@
       }
       seta('pl-ad-ant', 'Anúncio anterior', -1);
       seta('pl-ad-prox', 'Próximo anúncio', 1);
-      var primeiraVez = true;
+      var primeiraVez = true, timerPlaca = null;
       function ir(i) {
+        var anterior = atual;
         atual = ((i % ads.length) + ads.length) % ads.length;
-        if (!primeiraVez) {
-          var alvo = trilho.children[atual];
-          alvo.classList.remove('pl-ad-virando');
+        clearTimeout(timerPlaca);
+        Array.prototype.forEach.call(trilho.children, function (slide) {
+          slide.classList.remove('pl-ad-ativo', 'pl-ad-saindo', 'pl-ad-entrando');
+        });
+        var alvo = trilho.children[atual];
+        if (!primeiraVez && anterior !== atual) {
+          /* a placa antiga fica embaixo e a nova CAI por cima dela */
+          trilho.children[anterior].classList.add('pl-ad-saindo');
           void alvo.offsetWidth;
-          alvo.classList.add('pl-ad-virando');
+          alvo.classList.add('pl-ad-entrando');
+          timerPlaca = setTimeout(function () {
+            Array.prototype.forEach.call(trilho.children, function (slide) {
+              slide.classList.remove('pl-ad-saindo', 'pl-ad-entrando');
+            });
+          }, 1150);
         }
         primeiraVez = false;
-        trilho.style.transform = 'translateX(-' + (atual * 100) + '%)';
+        alvo.classList.add('pl-ad-ativo');
         botoes.forEach(function (b, j) {
           if (j === atual) b.setAttribute('aria-current', 'true');
           else b.removeAttribute('aria-current');
