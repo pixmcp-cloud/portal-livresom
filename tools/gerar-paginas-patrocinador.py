@@ -35,6 +35,10 @@ CSS = """
 .pl-jingles .sub{text-align:center;margin:0 0 18px;font-size:16px}
 .pl-jingle{position:relative;display:flex;align-items:center;gap:16px;border-radius:18px;padding:18px;margin:14px 0;color:#fff;background:linear-gradient(115deg,#071633,#0a1f44 45%,#123a7a 80%,#1d4e9e);border:2px solid #c9a227;box-shadow:0 10px 26px rgba(10,31,68,.35),inset 0 1px 0 rgba(255,255,255,.25),inset 0 0 0 1px rgba(245,197,66,.35);overflow:hidden}
 .pl-jingle::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% -20%,rgba(245,197,66,.35),transparent 45%);pointer-events:none}
+.pl-jingle.spot{background:linear-gradient(115deg,#2b060d,#5c0a18 45%,#8f0d1d 80%,#c8102e);border-color:#f0b429}
+.pl-jingle.spot .pl-play{border-color:#ffd166;background:radial-gradient(circle at 35% 30%,#fff3c4,#ffd166 55%,#e8a13a);color:#5c0a18}
+.pl-jingle.spot .seg{color:#ffd166}
+.pl-jingles h2.spot-tit{background:linear-gradient(90deg,#5c0a18,#c8102e 55%,#e8a13a);-webkit-background-clip:text;background-clip:text}
 .pl-jingle.tocando{border-color:#f5c542;box-shadow:0 12px 32px rgba(201,162,39,.5),inset 0 0 0 1px rgba(245,197,66,.6)}
 .pl-play{position:relative;flex:none;width:68px;height:68px;border-radius:50%;border:3px solid #f5c542;background:radial-gradient(circle at 35% 30%,#ffe9a8,#f5c542 55%,#c9a227);color:#0a1f44;font-size:28px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .15s}
 .pl-play:hover{transform:scale(1.07)}.pl-play:active{transform:scale(.96)}
@@ -71,16 +75,25 @@ def pagina(ad):
     modelos = p.get("modelos_jingle") or []
     jingles = ""
     if modelos:
-        itens = "".join(
-            f'<div class="pl-jingle"><button class="pl-play" type="button" aria-label="Ouvir jingle {html.escape(m["nome"])}">▶</button>'
+        def item(m):
+            cls = "pl-jingle spot" if m.get("tipo") == "spot" else "pl-jingle"
+            return (f'<div class="{cls}"><button class="pl-play" type="button" aria-label="Ouvir {html.escape(m["nome"])}">▶</button>'
             f'<span class="info"><span class="nome">♪ {html.escape(m["nome"])}</span>'
             f'<span class="seg">{html.escape(m.get("segmento",""))}</span>'
             f'<span class="pl-barra"><i></i></span><span class="pl-tempo">0:00 / 0:00</span></span>'
-            f'<audio preload="metadata" src="{m["audio"]}"></audio></div>'
-            for m in modelos)
-        jingles = ('<section class="pl-jingles"><h2>Modelos de jingle e spot</h2>'
-                   '<p class="sub">Ouça jingles e spots que a LivreSom já gravou — o seu pode ser o próximo.<br><strong>Locutor: Maikon Cristian</strong></p>'
-                   + itens + '</section>'
+            f'<audio preload="metadata" src="{m["audio"]}"></audio></div>')
+        jingles_lista = [m for m in modelos if m.get("tipo") != "spot"]
+        spots_lista = [m for m in modelos if m.get("tipo") == "spot"]
+        secoes = ""
+        if jingles_lista:
+            secoes += ('<h2>Modelos de Jingle</h2>'
+                       '<p class="sub">Ouça jingles que a LivreSom já gravou — o seu pode ser o próximo.</p>'
+                       + "".join(item(m) for m in jingles_lista))
+        if spots_lista:
+            secoes += ('<h2 class="spot-tit" style="margin-top:34px">Amostras de Locução / Spot</h2>'
+                       '<p class="sub">Spots comerciais gravados pela LivreSom.<br><strong>Locutor: Maikon Cristian</strong></p>'
+                       + "".join(item(m) for m in spots_lista))
+        jingles = ('<section class="pl-jingles">' + secoes + '</section>'
                    '<script>document.querySelectorAll(".pl-jingle").forEach(function(card){'
                    'var a=card.querySelector("audio"),b=card.querySelector(".pl-play"),'
                    'barra=card.querySelector(".pl-barra"),fill=barra.querySelector("i"),t=card.querySelector(".pl-tempo");'
