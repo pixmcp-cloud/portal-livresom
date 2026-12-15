@@ -2232,3 +2232,4 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Regra reforçada: página comercial fala como publicidade humana; nada de meta-linguagem de método/transparência no texto de venda.
 - Auditoria visual e validações na execução; publicação/verificação ao vivo na execução.
 - Botões WhatsApp (Maikon 23:35, "esse botão feio de wpp"): CTAs de Colunistas e Anuncie redesenhados premium — proporcionais, ícone WhatsApp, gradiente verde profundo, sombra, texto em uma linha sem quebrar o número.
+- Botões WhatsApp só com ícone (Maikon 23:36): sem a palavra WhatsApp e sem número aparecendo no botão — [ícone] Quero ser colunista, [ícone] Patrocinar uma coluna, [ícone] Pedir orçamento, [ícone] Enviar foto ou vídeo; clique leva ao WhatsApp.
