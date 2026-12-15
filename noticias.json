@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "torres-praia-gaucha-mais-procurada-verao-pesquisa-fecomercio-rs",
+    "titulo": "Torres é a praia gaúcha mais procurada para o verão, aponta pesquisa da Fecomércio-RS",
+    "subtitulo": "Pesquisa de Férias 2027 mostra Torres na liderança das citações, com 23,3%, à frente de Tramandaí e Capão da Canoa; litoral catarinense aparece com 34,5% das intenções",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "categoria": "Economia",
+    "categoria_key": "economia",
+    "data": "2026-12-15",
+    "hora": "20:00",
+    "imagem": "torres-praia-mais-procurada-verao-pesquisa-fecomercio-20261215.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_nome": "Redação RS, com dados da Fecomércio-RS",
+    "fonte_url": "https://redacaors.com.br/litoral-rs-preferencia-turistas/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 152,
+    "img_alt": "Praia Grande de Torres em manhã de verão, com guarda-sóis coloridos, veranistas, calçadão e as falésias de basalto ao fundo",
+    "cidades_keys": [
+      "torres"
+    ],
+    "label": "Economia · Torres · 15/12, 20:00",
+    "data_cat": "",
+    "data_city": "",
+    "resumo": "Pesquisa de Férias 2027 mostra Torres na liderança das citações, com 23,3%, à frente de Tramandaí e Capão da Canoa; litoral catarinense aparece com 34,5% das in",
+    "corpo": [
+      "Torres é a praia gaúcha mais procurada para o verão 2026/2027, segundo a Pesquisa de Férias 2027 da Fecomércio-RS, divulgada nesta terça-feira (15). O município lidera as citações entre os destinos do litoral do Rio Grande do Sul, com 23,3% das menções, à frente de Tramandaí, com 21,4%, e de Capão da Canoa, com 15,7%.",
+      "De acordo com o levantamento, 53,2% dos gaúchos que planejam viajar no verão pretendem visitar destinos do próprio Rio Grande do Sul — 41,3% no litoral, 8,3% em cidades do interior e 3,6% em Porto Alegre. O litoral catarinense aparece na sequência, com 34,5% das intenções, mostrando a concorrência entre os dois estados na preferência dos turistas. As viagens devem se concentrar na primeira quinzena de janeiro, período citado por 37,9% dos entrevistados que viajarão.",
+      "A familiaridade com os destinos também pesa na escolha: entre os entrevistados que viajaram no verão anterior, 55,8% pretendem repetir o destino principal. Para a Fecomércio-RS, o resultado indica a força da preferência por locais já conhecidos e aponta oportunidades para os municípios turísticos ampliarem a capacidade de atrair novos visitantes.",
+      "Entre as melhorias consideradas prioritárias para as cidades turísticas estão a infraestrutura de praias e calçadões, mencionada por 18,4% dos entrevistados, o melhor atendimento no comércio e nos serviços, com 13,8%, e a limpeza e a conservação dos espaços públicos, com 13,5%. A principal reclamação de quem consome no litoral é a formação de filas e a lotação dos estabelecimentos, apontada por 50,5%, seguida pelos preços elevados, com 20,8%.",
+      "A Pesquisa de Férias 2027 da Fecomércio-RS foi realizada entre 30 de outubro e 14 de novembro de 2026 e ouviu 620 pessoas nas principais cidades das oito regiões geográficas intermediárias do Rio Grande do Sul. Desse total, 385 entrevistados, ou 62,1%, manifestaram intenção de viajar no verão 2026/2027.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Redação RS e dados da Fecomércio-RS. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "prefeitura-torres-brigada-militar-fiscalizacao-seguranca-verao-2026-2027",
     "titulo": "Prefeitura de Torres e Brigada Militar alinham fiscalização e segurança para o verão 2026/2027",
     "subtitulo": "Reunião na tarde desta terça-feira (15) reuniu Fiscalização, Vigilância Sanitária e o comando do 2º BPAT para ordenar a orla, cuidar da segurança alimentar e dar apoio às equipes na alta temporada",
@@ -2098,6 +2135,7 @@
       "Atualização — 14/12/2026 hr19:00: os 25 tripulantes do Alalunga V foram identificados e as buscas pelos 15 desaparecidos completam cinco dias nesta segunda-feira (14), com a Marinha e a Força Aérea Brasileira mobilizadas e as circunstâncias do naufrágio investigadas pela Polícia Federal e pela Marinha. Seguem desaparecidos Antonio Carlos Reinaldo Paiva, Bruno Rafael Melo Castro Oliveira, Dereck Denilson Fonseca, Douglas da Silva, Euclydes Primo da Silva Filho, Francisco Julio Ferreira Rodrigues, José Enilson Paulo da Silva, José Marcos Pereira, Lindemberg Ribeiro do Nascimento, Nicassio Jovino Alves Filho, Paulo Gedielson Rodrigues, Paulo Henrique Januario Gomes, Romero Isaias Costa, Silvio Gonçalves da Silva e Walmir Correa Lourenço Filho. Dos 10 resgatados após 36 horas à deriva, o mestre Ednilson Paulo da Silva, de 53 anos, morreu no sábado (12); cinco sobreviventes receberam alta — Marcos José de Mello, Tony Byanco Zilz, Rafael de Souza Trindade, Luiz Gustavo Crescêncio Antunes e Alielson Soares Saraiva — e quatro seguem internados no Hospital Tramandaí: Jairo João Vieira, de 55 anos, Ademir Carlos Prudente, de 50, Michael de Freitas Rangel, de 44, e Leandro de Paiva Madeiro, na Unidade de Terapia Intensiva, com transferência para Itajaí prevista para esta semana. O balanço segue inalterado: 25 a bordo, 10 resgatados, 1 morto e 15 desaparecidos. (Fonte: g1, 14/12/2026.)",
       "Atualização — 15/12/2026 hr12:00: as buscas pelos 15 tripulantes desaparecidos do pesqueiro Alalunga V chegaram ao sexto dia nesta terça-feira (15), com a Marinha do Brasil e a Força Aérea Brasileira atuando em alto-mar e o Corpo de Bombeiros monitorando a costa gaúcha em busca de destroços da embarcação. O balanço segue inalterado: 25 pessoas a bordo, 10 resgatadas com vida, um morto e 15 desaparecidas. Dos sobreviventes, seis já receberam alta — Michael de Freitas Rangel foi liberado na segunda-feira (14) — e três seguem hospitalizados: Leandro Paiva Madeiro foi transferido para Santa Catarina na segunda, enquanto Jairo João Vieira e Ademir Carlos Prudente permanecem no Hospital de Tramandaí. Segundo o diretor-geral do hospital, César Santos, Jairo ainda precisa de tratamento para uma lesão na coluna lombar, com transferência para Santa Catarina prevista ainda nesta terça; a situação de Ademir depende de exames laboratoriais. (Fonte: g1 RS, 15/12/2026.)",
       "Atualização — 15/12/2026 hr17:00: o Ministério do Trabalho e Emprego investiga as condições de trabalho a bordo do pesqueiro Alalunga V. A Auditoria-Fiscal do Trabalho começou a apuração na sexta-feira (11), de forma independente e paralela às investigações da Marinha do Brasil e da Polícia Federal, tratando o naufrágio como acidente de trabalho, já que ocorreu durante o exercício da atividade profissional dos pescadores. Os auditores vão verificar o registro e a formalização dos vínculos, a jornada e os períodos de descanso, a qualificação e o treinamento da tripulação para emergências, o planejamento das viagens diante da previsão de mau tempo, os meios de comunicação de emergência e as medidas de prevenção, segurança e salvamento, com referência à Norma Regulamentadora nº 30, a NR-30, que estabelece regras de segurança e saúde no trabalho aquaviário. O auditor fiscal Otávio Kolowski Rodrigues, coordenador regional do Projeto de Análise de Acidentes e Doenças do Trabalho, destacou o caráter preventivo da investigação, que busca identificar possíveis falhas nas medidas de prevenção adotadas pelo empregador. Nesta terça-feira (15), a Secretaria de Estado da Saúde de Santa Catarina informou o início da transferência dos pescadores catarinenses atendidos no Hospital de Tramandaí, no Rio Grande do Sul, e as buscas pelos 15 desaparecidos continuam, no sexto dia. O balanço segue inalterado: 25 pessoas a bordo, 10 resgatadas com vida, um morto e 15 desaparecidas. (Fonte: g1, 15/12/2026.)",
+      "Atualização — 15/12/2026 hr20:00: os dois últimos sobreviventes do naufrágio do pesqueiro Alalunga V que permaneciam internados no Rio Grande do Sul foram transferidos para Santa Catarina nesta terça-feira (15), concluindo a transferência dos pescadores catarinenses atendidos no Hospital de Tramandaí, no Litoral Norte gaúcho. Com a saída dos dois pacientes, nenhum dos pescadores resgatados permanece internado no Rio Grande do Sul; na segunda-feira (14), outro sobrevivente já havia sido encaminhado a uma unidade hospitalar catarinense, onde continuava internado. Segundo o diretor-geral do Hospital de Tramandaí, César Santos, a transferência para hospitais mais próximos de casa era um pedido dos próprios sobreviventes, que desejavam ficar perto dos familiares. O balanço segue inalterado: o Alalunga V saiu de Itajaí em 12 de novembro com 25 tripulantes e naufragou na quarta-feira (9), a cerca de 74 quilômetros da costa gaúcha; dez foram resgatados com vida, o mestre morreu no hospital no sábado (12) e 15 seguem desaparecidos, com buscas da Marinha do Brasil e da Força Aérea Brasileira em alto-mar e monitoramento da costa pelos bombeiros no sexto dia de operação. (Fonte: g1, 15/12/2026.)",
       "Por Maikon Cristian — Portal LivreSom, com informações do Fantástico/g1. Narração: repórter do Portal LivreSom."
     ],
     "fonte_nome": "Fantástico/g1 (13/12/2026) e g1 RS (14/12/2026), com informações da Marinha do Brasil; atualização: Secretaria de Estado da Saúde de SC, via Jornal de Canoas (14/12/2026); atualização: Ministério do Trabalho e Emprego, via g1 (15/12/2026)",
