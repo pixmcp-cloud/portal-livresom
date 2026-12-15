@@ -2338,3 +2338,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Botão azul premium centralizado logo abaixo do "Falar agora", com ícone de compartilhar: usa o compartilhamento nativo do aparelho (WhatsApp e demais apps); sem suporte, copia o link ("Link copiado!") ou abre o WhatsApp com título + URL.
 - Implementado no gerador tools/gerar-paginas-patrocinador.py (pagina.compartilhar em publicidade.json, ligado só no jingle-livresom), pra não sumir em regeneração.
 - Auditoria visual PC 1920/tablet 834/mobile 390 (capturas compartilhar-jingle-20261215/, botão abaixo do Falar agora e centralizado nos três, overflow 0, zero erros JS), validações PASS (identidade 335 páginas, municipal, verify 255 registros), publicação/verificação ao vivo na execução.
+
+## 2026-12-15 01:08 (Brasília) — Rodapé: fechar no X vale só na página atual (Maikon)
+- Maikon: publicidade do rodapé fechada no X deve voltar ao atualizar a página (fechar só na sessão/página atual, sem persistir).
+- Removida a persistência em sessionStorage (pl-banner-rodape-fechado): X remove o banner só da página aberta; atualizar/navegar traz a publicidade de volta. portal-extras.js?v=20261215-rodapepush2.
+- Teste mobile: banner presente → X fecha (0) → atualizar → banner de volta (1), descrição preta visível abaixo do nome verde, zero erros JS. Validações e verificação ao vivo na execução.

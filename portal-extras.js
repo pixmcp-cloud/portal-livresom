@@ -102,6 +102,15 @@
       'background:rgba(127,127,127,.55);transition:all .3s}' +
       '.pl-ad-ponto[aria-current="true"]{background:#c8102e;width:20px;border-radius:99px}' +
       '.pl-banner-rodape .pl-ad-carrossel{flex:1;min-width:0;border-radius:0;overflow:hidden;padding-bottom:12px}' +
+      /* Rodapé (Maikon 15/12/2026 01:03): push lateral, sem sobrepor —
+         o anúncio novo entra pela direita empurrando o atual pra fora.
+         Banner geral mantém a virada de placa de cima pra baixo. */
+      '.pl-ad-carrossel.pl-ad-push{perspective:none}' +
+      '.pl-ad-push .pl-ad-trilho{display:flex;align-items:flex-start;' +
+      'transition:transform .65s cubic-bezier(.22,.61,.36,1),height .65s ease;will-change:transform}' +
+      '.pl-ad-push .pl-ad-slide{position:relative;left:auto;right:auto;top:auto;' +
+      'flex:0 0 100%;width:100%;visibility:visible}' +
+      '.pl-ad-push .pl-ad-slide .pl-ad-box{width:100%;height:auto}' +
       /* Rodapé (Maikon 15/12/2026 00:34): fundo BRANCO, fontes PRETAS,
          destaques em VERMELHO — igual nos três temas. */
       '.pl-banner-rodape .pl-ad-slide .pl-ad-box{background:transparent!important;border:0;min-height:0;' +
@@ -115,8 +124,9 @@
       '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#c8102e}' +
       '.pl-banner-rodape .pl-ad-nav{display:none}' +
       '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:15px;line-height:1.25}' +
-      '.pl-banner-rodape .pl-ad-sub{display:none}}' +
-      '@media(prefers-reduced-motion:reduce){.pl-ad-trilho{transition:none}.pl-ad-slide.pl-ad-entrando .pl-ad-box{animation:none}}';
+      /* descrição preta abaixo do nome verde, também no celular (Maikon 15/12/2026 01:05) */
+      '.pl-banner-rodape .pl-ad-sub{display:block;font-size:12px;line-height:1.3;color:#222!important}}' +
+      '@media(prefers-reduced-motion:reduce){.pl-ad-trilho,.pl-ad-push .pl-ad-trilho{transition:none}.pl-ad-slide.pl-ad-entrando .pl-ad-box{animation:none}}';
     document.head.appendChild(st);
   }
   function plAdSlide(ad, espaco) {
@@ -157,7 +167,7 @@
   function plAdCarrossel(espaco, deslocamento) {
     plAdEstilo();
     var caixa = document.createElement('div');
-    caixa.className = 'pl-ad-carrossel';
+    caixa.className = 'pl-ad-carrossel' + (espaco === 'rodape' ? ' pl-ad-push' : '');
     caixa.setAttribute('role', 'region');
     caixa.setAttribute('aria-roledescription', 'carrossel');
     caixa.setAttribute('aria-label', 'Publicidade');
@@ -175,6 +185,20 @@
         slide.appendChild(plAdSlide(ad, espaco));
         trilho.appendChild(slide);
       });
+      if (espaco === 'rodape' && ads.length > 1) {
+        /* clones nas pontas: a volta do último pro primeiro (e vice-versa)
+           segue empurrando pro mesmo lado, sem rebobinar pela fila */
+        var cloneUltimo = trilho.children[ads.length - 1].cloneNode(true);
+        var clonePrimeiro = trilho.children[0].cloneNode(true);
+        [cloneUltimo, clonePrimeiro].forEach(function (clone) {
+          clone.classList.add('pl-ad-clone');
+          clone.setAttribute('aria-hidden', 'true');
+          var linkClone = clone.querySelector('a');
+          if (linkClone) linkClone.tabIndex = -1;
+        });
+        trilho.insertBefore(cloneUltimo, trilho.children[0]);
+        trilho.appendChild(clonePrimeiro);
+      }
       caixa.appendChild(trilho);
       if (ads.length < 2) {
         if (trilho.children[0]) trilho.children[0].classList.add('pl-ad-ativo');
@@ -208,6 +232,9 @@
       seta('pl-ad-ant', 'Anúncio anterior', -1);
       seta('pl-ad-prox', 'Próximo anúncio', 1);
       var primeiraVez = true, timerPlaca = null;
+      function slideReal(j) {
+        return trilho.children[espaco === 'rodape' ? j + 1 : j];
+      }
       function ir(i) {
         var anterior = atual;
         atual = ((i % ads.length) + ads.length) % ads.length;
@@ -215,10 +242,32 @@
         Array.prototype.forEach.call(trilho.children, function (slide) {
           slide.classList.remove('pl-ad-ativo', 'pl-ad-saindo', 'pl-ad-entrando');
         });
-        var alvo = trilho.children[atual];
-        if (!primeiraVez && anterior !== atual) {
+        var alvo = slideReal(atual);
+        if (espaco === 'rodape') {
+          /* push lateral: trilho inteiro desliza, anúncios lado a lado,
+             um empurrando o outro pra fora — nunca sobrepostos */
+          var posicao = atual + 1; /* +1 por causa do clone inicial */
+          var volta = !primeiraVez && anterior !== atual &&
+            ((anterior === ads.length - 1 && atual === 0) ||
+             (anterior === 0 && atual === ads.length - 1));
+          if (volta) posicao = atual === 0 ? ads.length + 1 : 0;
+          if (primeiraVez) trilho.style.transition = 'none';
+          trilho.style.height = alvo.offsetHeight + 'px';
+          trilho.style.transform = 'translateX(' + (-posicao * 100) + '%)';
+          if (primeiraVez) {
+            void trilho.offsetWidth;
+            trilho.style.transition = '';
+          } else if (volta) {
+            timerPlaca = setTimeout(function () {
+              trilho.style.transition = 'none';
+              trilho.style.transform = 'translateX(' + (-(atual + 1) * 100) + '%)';
+              void trilho.offsetWidth;
+              trilho.style.transition = '';
+            }, 680);
+          }
+        } else if (!primeiraVez && anterior !== atual) {
           /* a placa antiga fica embaixo e a nova CAI por cima dela */
-          trilho.children[anterior].classList.add('pl-ad-saindo');
+          slideReal(anterior).classList.add('pl-ad-saindo');
           void alvo.offsetWidth;
           alvo.classList.add('pl-ad-entrando');
           timerPlaca = setTimeout(function () {
@@ -233,7 +282,8 @@
           if (j === atual) b.setAttribute('aria-current', 'true');
           else b.removeAttribute('aria-current');
         });
-        Array.prototype.forEach.call(trilho.children, function (slide, j) {
+        ads.forEach(function (ad, j) {
+          var slide = slideReal(j);
           slide.setAttribute('aria-hidden', j === atual ? 'false' : 'true');
           var link = slide.querySelector('a');
           if (link) link.tabIndex = j === atual ? 0 : -1;
@@ -269,6 +319,11 @@
         toqueX = null;
         if (Math.abs(dx) > 40) { ir(atual + (dx < 0 ? 1 : -1)); reiniciar(); }
       }, { passive: true });
+      if (espaco === 'rodape') {
+        window.addEventListener('resize', function () {
+          trilho.style.height = slideReal(atual).offsetHeight + 'px';
+        });
+      }
       ir(atual);
       agendar();
     });
@@ -370,11 +425,11 @@
 
   /* ---------- 4) Banner fixo no rodapé (ordem do Maikon 13/12/2026) ----------
      "Sua marca aqui para toda a região" -> /anuncie.html. Discreto,
-     mobile-first, fecha no X (some na sessão), não cobre conteúdo
-     (reserva espaço no fim da página) nem botões de áudio. */
+     mobile-first, fecha no X só na página atual (Maikon 15/12/2026
+     01:08: ao atualizar, a publicidade volta — sem persistir), não
+     cobre conteúdo (reserva espaço no fim da página) nem áudio. */
   try {
-    if (!sessionStorage.getItem('pl-banner-rodape-fechado') &&
-        location.pathname !== '/anuncie.html') {
+    if (location.pathname !== '/anuncie.html') {
       var estilo = document.createElement('style');
       estilo.textContent =
         '.pl-banner-rodape{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));' +
@@ -411,7 +466,7 @@
         ev.preventDefault(); ev.stopPropagation();
         banner.remove();
         document.body.style.paddingBottom = '';
-        try { sessionStorage.setItem('pl-banner-rodape-fechado', '1'); } catch (e) {}
+        /* sem gravar nada: atualizar a página traz a publicidade de volta */
       });
       banner.appendChild(fechar);
       document.body.appendChild(banner);

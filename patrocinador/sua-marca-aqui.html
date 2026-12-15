@@ -3,6 +3,7 @@
 .pl-wrap h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 14px;text-align:center}
 .pl-wrap p{margin:10px 0}
 .pl-btn{display:flex;width:fit-content;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,#128c4b,#1faa55);color:#fff!important;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;padding:12px 22px;border-radius:999px;margin:14px auto;white-space:nowrap;max-width:100%;box-shadow:0 6px 18px rgba(18,140,75,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.pl-btn-share{background:linear-gradient(135deg,#0b5ed7,#1e88e5);box-shadow:0 6px 18px rgba(11,94,215,.35);border:0;cursor:pointer;font-family:inherit}
 .pl-btn-site{background:linear-gradient(135deg,#0a1f44,#123a7a);box-shadow:0 6px 18px rgba(10,31,68,.35)}
 .pl-hero{margin:0 0 18px}.pl-hero img{display:block;width:100%;height:auto;border-radius:14px}
 .pl-hero-txt{border-radius:14px;padding:34px 22px;text-align:center;color:#fff}
@@ -17,6 +18,25 @@
 .pl-beneficio{border:1px solid #8886;border-top:4px solid #cc0000;border-radius:12px;padding:16px;font-weight:600}
 .pl-arte{margin:18px auto;max-width:560px}.pl-arte img{display:block;width:100%;height:auto;border-radius:14px}.pl-foto{margin:18px 0}.pl-foto img{display:block;width:100%;height:auto;border-radius:14px}
 .pl-voltar{text-align:center;margin:22px 0 4px;font-weight:700}
+.pl-jingles{margin:30px 0}.pl-jingles h2{text-align:center;font-size:clamp(24px,4.5vw,34px);margin:0 0 6px;background:linear-gradient(90deg,#0a1f44,#123a7a 45%,#c9a227);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pl-jingles .sub{text-align:center;margin:0 0 18px;font-size:16px}
+.pl-jingle{position:relative;display:flex;align-items:center;gap:16px;border-radius:18px;padding:18px;margin:14px 0;color:#fff;background:linear-gradient(115deg,#071633,#0a1f44 45%,#123a7a 80%,#1d4e9e);border:2px solid #c9a227;box-shadow:0 10px 26px rgba(10,31,68,.35),inset 0 1px 0 rgba(255,255,255,.25),inset 0 0 0 1px rgba(245,197,66,.35);overflow:hidden}
+.pl-jingle::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% -20%,rgba(245,197,66,.35),transparent 45%);pointer-events:none}
+.pl-jingle.spot{background:linear-gradient(115deg,#2b060d,#5c0a18 45%,#8f0d1d 80%,#c8102e);border-color:#f0b429}
+.pl-jingle.spot .pl-play{border-color:#ffd166;background:radial-gradient(circle at 35% 30%,#fff3c4,#ffd166 55%,#e8a13a);color:#5c0a18}
+.pl-jingle.spot .seg{color:#ffd166}
+.pl-jingles h2.spot-tit{background:linear-gradient(90deg,#5c0a18,#c8102e 55%,#e8a13a);-webkit-background-clip:text;background-clip:text}
+.pl-jingle.tocando{border-color:#f5c542;box-shadow:0 12px 32px rgba(201,162,39,.5),inset 0 0 0 1px rgba(245,197,66,.6)}
+.pl-play{position:relative;flex:none;width:68px;height:68px;border-radius:50%;border:3px solid #f5c542;background:radial-gradient(circle at 35% 30%,#ffe9a8,#f5c542 55%,#c9a227);color:#0a1f44;font-size:28px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .15s}
+.pl-play:hover{transform:scale(1.07)}.pl-play:active{transform:scale(.96)}
+.pl-jingle .info{position:relative;flex:1;min-width:0}
+.pl-jingle .nome{display:block;font-weight:900;font-size:19px;line-height:1.2;color:#fff}
+.pl-jingle .seg{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f5c542;margin:3px 0 10px}
+.pl-barra{display:block;height:8px;border-radius:99px;background:rgba(255,255,255,.22);cursor:pointer;overflow:hidden}
+.pl-barra i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#f5c542,#ffe9a8)}
+.pl-tempo{display:block;font-size:12px;font-weight:700;color:#dbe7ff;margin-top:5px}
+.pl-jingle audio{display:none}
+@media(max-width:560px){.pl-jingle{gap:12px;padding:14px}.pl-play{width:58px;height:58px;font-size:24px}.pl-jingle .nome{font-size:17px}}
 @media(max-width:560px){.pl-beneficios{grid-template-columns:1fr}}
 </style><meta name="theme-color" content="#0a0a0a">
 <link rel="manifest" href="/manifest.json">
@@ -26,5 +46,5 @@
 <div class="pl-beneficios"><div class="pl-beneficio">✓ Presença diária nas notícias que a região lê</div><div class="pl-beneficio">✓ Carrossel de publicidade em todos os espaços do portal</div><div class="pl-beneficio">✓ Página exclusiva do seu negócio dentro do Portal</div><div class="pl-beneficio">✓ Divulgação também no Instagram e no Facebook do Portal</div></div>
 <p><a class="pl-btn" href="https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20anunciar%20e%20ter%20a%20p%C3%A1gina%20exclusiva%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>Falar agora</a></p>
 <p class="pl-voltar"><a href="/">← Voltar para as notícias</a></p>
-</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-verde1" defer></script>
+</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-rodapepush2" defer></script>
 </body></html>
