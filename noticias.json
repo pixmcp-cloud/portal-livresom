@@ -35,6 +35,41 @@
     "fixado": true
   },
   {
+    "slug": "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva",
+    "titulo": "Kiria Finger Garcia é nomeada secretária de Desenvolvimento Social de Balneário Arroio do Silva",
+    "subtitulo": "Nomeação foi feita pelo Decreto nº 212, de 14 de dezembro de 2026, assinado pelo prefeito Jorge Luiz Freitas e publicado no Diário Oficial dos Municípios",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "data": "2026-12-15",
+    "hora": "04:00",
+    "resumo": "Decreto nº 212/2026 nomeia Kiria Finger Garcia para comandar a Secretaria de Desenvolvimento Social de Balneário Arroio do Silva",
+    "imagem": "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "A Prefeitura de Balneário Arroio do Silva tem nova secretária de Desenvolvimento Social. Kiria Finger Garcia foi nomeada para o cargo pelo Decreto nº 212, de 14 de dezembro de 2026, assinado pelo prefeito Jorge Luiz Freitas.",
+      "O ato foi publicado no Diário Oficial dos Municípios de Santa Catarina na tarde desta segunda-feira (14), às 17h10. No mesmo dia, outro decreto municipal, o de nº 211/2026, cessou os efeitos do Decreto nº 243, de 13 de dezembro de 2021.",
+      "A Secretaria de Desenvolvimento Social é a pasta responsável pelas políticas de assistência social do município, com atendimento às famílias em situação de vulnerabilidade e os programas sociais da rede municipal.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Diário Oficial dos Municípios de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Diário Oficial dos Municípios de Santa Catarina (Decreto nº 212/2026)",
+    "fonte_url": "https://diariomunicipal.sc.gov.br/atos/9096641",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 135,
+    "img_alt": "Mão assinando documento oficial sobre mesa de repartição pública, com bandeiras do Brasil e de Santa Catarina ao fundo",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "label": "Política · Balneário Arroio do Silva · 15/12, 04:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4",
     "titulo": "Joelmo Silveira é eleito presidente da Câmara de Sombrio por 6 votos a 4",
     "subtitulo": "Vereador venceu Donisete Gubert, que concorreu em candidatura avulsa, e comandará a Casa no próximo biênio; Mesa terá Matheus Rocha, Adriano Magrão e Chico do Maracujá",
