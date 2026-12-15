@@ -12,7 +12,10 @@
   var main = document.getElementById('home-content');
   if (!form || !input || !secao || !grade || !window.PortalCards) return;
 
+  // Banner Web Rádio só na página inicial (ordem Maikon 14/12/2026 21:12).
+  var radioBanner = document.querySelector('#inicio .pl-web-radio.pl-radio-banner');
   function mostrarFeed() {
+    if (radioBanner && !new URLSearchParams(location.search).get('categoria')) radioBanner.hidden = false;
     secao.hidden = true;
     grade.replaceChildren();
     if (status) status.textContent = '';
@@ -21,6 +24,7 @@
   }
   function executar(consulta) {
     if (!consulta.trim()) { mostrarFeed(); return; }
+    if (radioBanner) radioBanner.hidden = true;
     if (limpar) limpar.hidden = false;
     secao.hidden = false;
     if (main) main.classList.add('pl-busca-oculto');
