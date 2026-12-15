@@ -2224,3 +2224,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Banner oficial instalado no rodapé da área /colunistas.html (antes do Repórter Cidadão/links/rodapé do site): srcset WebP 800/1200/1493 (banner-patrocinio-colunista-oficial-maikon-20261214*.webp, proporção original 1493×300 sem corte), texto do modelo e CTA WhatsApp "Patrocinar uma coluna". Arte oficial: não trocar sem ordem do Maikon.
 - MODELO registrado na ORDEM-MESTRE-EDITORIAL.md: cada colunista vende o patrocínio da própria coluna; espaço no rodapé da coluna, sempre sinalizado como patrocínio, separado do texto de opinião, sem propaganda disfarçada.
 - Auditoria visual PC/tablet/mobile e validações na execução; publicação/verificação ao vivo na execução.
+
+## 2026-12-14 23:32 (Brasília) — Copy humana comercial em Colunistas e Anuncie (reclamação do Maikon)
+- Maikon, com foto da página: o texto do patrocínio ("O espaço fica no rodapé da coluna, sempre sinalizado como patrocínio, separado do texto de opinião — sem propaganda disfarçada") era "texto de IA" e pediu "algo humano, texto destinado a publicidade do colunista".
+- Colunistas: patrocínio agora vende — "Sua marca ao lado de quem a região lê e respeita. Patrocine a coluna e apareça toda semana para Sombrio, Balneário Gaivota e toda a AMESC..."; varredura tirou também "separada da notícia", "Opinião é opinião... separada das notícias" e "Sem propaganda disfarçada" do Como funciona, trocados por texto comercial humano (assinatura em destaque, coluna pode ter patrocinador).
+- Anuncie: saíram "sem cara de propaganda", "Conteúdo patrocinado sinalizado/selo visível de conteúdo comercial" e "sem prometer números que não podemos comprovar", trocados por copy de venda ("o cliente lê, confia e chama"; "presença de verdade onde o seu cliente mora, compra e decide").
+- Regra reforçada: página comercial fala como publicidade humana; nada de meta-linguagem de método/transparência no texto de venda.
+- Auditoria visual e validações na execução; publicação/verificação ao vivo na execução.
