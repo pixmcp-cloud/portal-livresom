@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:00:00-03:00</news:publication_date>
+      <news:title>Jovem de 19 anos é preso por dupla tentativa de homicídio na Vila Samaria, em Araranguá</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:00:00-03:00</news:publication_date>
+      <news:title>Mediação no TRT: IBSaúde aponta passivo de cerca de R$ 5 milhões com médicos do Hospital de Torres</news:title>
+      <news:keywords>Torres, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/policia-federal-prende-investigado-sombrio-estupro-vulneravel.html</loc>
     <news:news>
       <news:publication>
