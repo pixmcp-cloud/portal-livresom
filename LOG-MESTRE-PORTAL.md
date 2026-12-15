@@ -2317,3 +2317,6 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Maikon: rodapé melhorou; nome da empresa em verde escuro pra contrastar com a descrição.
 - Título/nome do anúncio no rodapé em verde escuro (#0b5d34); fundo branco, descrição preta e destaques vermelhos mantidos, nos três temas. portal-extras.js?v=20261215-verde1 nas páginas + geradores (cidades.html protegido mantém versão anterior, mesmo arquivo novo).
 - Auditoria visual mobile 390 + tablet 834 + PC 1920 nos três temas (fundo rgb(255,255,255), título rgb(11,93,52), rótulo/botão rgb(200,16,46), overflow 0, zero erros JS; virada de placa conferida no meio da queda), validações e verificação ao vivo na execução.
+
+## 2026-12-15 00:52 — Modelos de jingle na página do carro de som
+Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.html com player de cada modelo enviado por ele: Farmácia Super Popular, Grupo Ritmi, Gelice, Potê Batata Recheada e Globo On — Natal. MP3s hospedados em /audios/jingles/, um toca por vez (pausa os demais áudios da página, incl. rádio). Dados em publicidade.json (pagina.modelos_jingle), gerador tools/gerar-paginas-patrocinador.py atualizado. Auditoria PC/tablet/mobile overflow 0, validações PASS.
