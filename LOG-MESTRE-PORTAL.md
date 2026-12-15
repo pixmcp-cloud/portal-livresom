@@ -2231,3 +2231,4 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Anuncie: saíram "sem cara de propaganda", "Conteúdo patrocinado sinalizado/selo visível de conteúdo comercial" e "sem prometer números que não podemos comprovar", trocados por copy de venda ("o cliente lê, confia e chama"; "presença de verdade onde o seu cliente mora, compra e decide").
 - Regra reforçada: página comercial fala como publicidade humana; nada de meta-linguagem de método/transparência no texto de venda.
 - Auditoria visual e validações na execução; publicação/verificação ao vivo na execução.
+- Botões WhatsApp (Maikon 23:35, "esse botão feio de wpp"): CTAs de Colunistas e Anuncie redesenhados premium — proporcionais, ícone WhatsApp, gradiente verde profundo, sombra, texto em uma linha sem quebrar o número.
