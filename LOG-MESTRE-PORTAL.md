@@ -2343,3 +2343,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Maikon: publicidade do rodapé fechada no X deve voltar ao atualizar a página (fechar só na sessão/página atual, sem persistir).
 - Removida a persistência em sessionStorage (pl-banner-rodape-fechado): X remove o banner só da página aberta; atualizar/navegar traz a publicidade de volta. portal-extras.js?v=20261215-rodapepush2.
 - Teste mobile: banner presente → X fecha (0) → atualizar → banner de volta (1), descrição preta visível abaixo do nome verde, zero erros JS. Validações e verificação ao vivo na execução.
+
+## 2026-12-15 01:13 (Brasília) — Publicidade: rodapé 6s, banner geral 7s (Maikon)
+- Maikon aprovou rodapé a cada 6 segundos e banner grande a cada 7 segundos (leitura do nome + descrição sem pressa).
+- portal-extras.js: seg rodapé 6 / geral 7; versão portal-extras.js?v=20261215-tempos6e7 nas páginas + geradores (cidades.html protegido mantém versão anterior, mesmo arquivo novo).
+- Validações e verificação ao vivo na execução.

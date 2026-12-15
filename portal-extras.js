@@ -295,7 +295,7 @@
       function agendar() {
         clearTimeout(timer);
         if (pausado || semMovimento || document.hidden) return;
-        var seg = espaco === 'rodape' ? 4 : 5; /* banner geral 5s, rodapé 4s (Maikon 15/12/2026 00:19) */
+        var seg = espaco === 'rodape' ? 6 : 7; /* rodapé 6s, banner geral 7s (Maikon 15/12/2026 01:13) */
         timer = setTimeout(function () { ir(atual + 1); agendar(); }, seg * 1000);
       }
       function reiniciar() { agendar(); }
