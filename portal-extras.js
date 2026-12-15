@@ -92,14 +92,24 @@
       'background:rgba(127,127,127,.55);transition:all .3s}' +
       '.pl-ad-ponto[aria-current="true"]{background:#c8102e;width:20px;border-radius:99px}' +
       '.pl-banner-rodape .pl-ad-carrossel{flex:1;min-width:0;border-radius:0;overflow:hidden;padding-bottom:12px}' +
-      '.pl-banner-rodape .pl-ad-slide .pl-ad-box{background:transparent;border:0;min-height:0;' +
-      'padding:0;align-items:flex-start;text-align:left}' +
-      '.pl-banner-rodape .pl-ad-titulo{font-size:19px;font-weight:900}.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700}' +
+      '.pl-banner-rodape .pl-ad-slide .pl-ad-box{background:transparent!important;border:0;min-height:0;' +
+      'padding:0;align-items:flex-start;text-align:left;color:#050505!important}' +
+      '.pl-banner-rodape .pl-ad-titulo{font-size:19px;font-weight:900;color:#050505!important}' +
+      '.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700;color:#050505!important}' +
+      '.pl-banner-rodape .pl-ad-rotulo{color:#050505!important}' +
       '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
-      '.pl-banner-rodape .pl-ad-ponto{background:rgba(255,255,255,.5)}' +
-      '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#fff}' +
+      '.pl-banner-rodape .pl-ad-ponto{background:rgba(5,5,5,.35)}' +
+      '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#050505}' +
+      'html[data-portal-theme="dark"] .pl-banner-rodape .pl-ad-box,' +
+      'html[data-portal-theme="dark"] .pl-banner-rodape .pl-ad-titulo,' +
+      'html[data-portal-theme="dark"] .pl-banner-rodape .pl-ad-sub,' +
+      'html[data-portal-theme="dark"] .pl-banner-rodape .pl-ad-rotulo{color:#f7f7f7!important}' +
+      'html[data-portal-theme="dark"] .pl-banner-rodape .pl-ad-ponto{background:rgba(255,255,255,.4)}' +
+      'html[data-portal-theme="dark"] .pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#fff}' +
       '.pl-banner-rodape .pl-ad-nav{display:none}' +
-      '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:14px}' +
+      '.pl-banner-rodape{text-shadow:0 1px 0 rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.95),0 0 14px rgba(255,255,255,.9)}' +
+      'html[data-portal-theme="dark"] .pl-banner-rodape{text-shadow:0 1px 0 rgba(0,0,0,.95),0 0 6px rgba(0,0,0,.95),0 0 14px rgba(0,0,0,.9)}' +
+      '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:14px}.pl-banner-rodape .pl-ad-sub{display:none}' +
       '.pl-banner-rodape .pl-ad-sub{display:none}}' +
       '@media(prefers-reduced-motion:reduce){.pl-ad-trilho{transition:none}}';
     document.head.appendChild(st);
@@ -208,7 +218,7 @@
       function agendar() {
         clearTimeout(timer);
         if (pausado || semMovimento || document.hidden) return;
-        var seg = 3; /* troca a cada 3s (ordem do Maikon 14/12/2026 23:48) */
+        var seg = espaco === 'rodape' ? 5 : 3; /* rodapé 5s, demais 3s (Maikon 15/12/2026 00:13) */
         timer = setTimeout(function () { ir(atual + 1); agendar(); }, seg * 1000);
       }
       function reiniciar() { agendar(); }
@@ -342,18 +352,20 @@
       estilo.textContent =
         '.pl-banner-rodape{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));' +
         'z-index:900;max-width:728px;margin:0 auto;display:flex;align-items:center;gap:10px;' +
-        'padding:10px 38px 10px 14px;border-radius:14px;text-decoration:none;color:#fff;' +
-        'background:linear-gradient(100deg,#8f0d1d 0%,#c8102e 55%,#e8a13a 130%);' +
-        'box-shadow:0 8px 24px rgba(0,0,0,.35);font-family:inherit}' +
+        'padding:10px 38px 10px 14px;border-radius:0;text-decoration:none;color:#050505;' +
+        'background:transparent;box-shadow:none;font-family:inherit}' +
+        'html[data-portal-theme="dark"] .pl-banner-rodape{color:#f7f7f7}' +
         '.pl-banner-rodape .pl-br-txt{flex:1;min-width:0}' +
         '.pl-banner-rodape .pl-br-rotulo{display:block;font-size:9px;font-weight:700;' +
         'letter-spacing:.14em;text-transform:uppercase;opacity:.85}' +
         '.pl-banner-rodape .pl-br-titulo{display:block;font-size:16px;font-weight:900;line-height:1.2}' +
         '.pl-banner-rodape .pl-br-sub{display:block;font-size:12px;opacity:.92;line-height:1.3}' +
-        '.pl-banner-rodape .pl-br-btn{flex:none;background:#ffb000;color:#1a1000;font-weight:900;' +
-        'font-size:13px;padding:8px 14px;border-radius:999px}' +
+        '.pl-banner-rodape .pl-br-btn{flex:none;background:transparent;color:#050505;font-weight:900;' +
+        'text-decoration:underline;text-underline-offset:3px;font-size:13px;padding:8px 14px}' +
+        'html[data-portal-theme="dark"] .pl-banner-rodape .pl-br-btn{color:#f7f7f7}' +
         '.pl-banner-rodape .pl-br-x{position:absolute;top:2px;right:4px;width:28px;height:28px;' +
-        'border:0;background:transparent;color:#fff;font-size:16px;line-height:1;cursor:pointer;opacity:.9}' +
+        'border:0;background:transparent;color:#050505;font-size:16px;line-height:1;cursor:pointer;opacity:.9}' +
+        'html[data-portal-theme="dark"] .pl-banner-rodape .pl-br-x{color:#f7f7f7}' +
         '@media(max-width:480px){.pl-banner-rodape .pl-br-titulo{font-size:14px}' +
         '.pl-banner-rodape .pl-br-sub{display:none}.pl-banner-rodape{padding:9px 34px 9px 12px}}';
       document.head.appendChild(estilo);
