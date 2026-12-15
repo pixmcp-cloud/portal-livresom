@@ -2238,3 +2238,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Maikon aprovou trocar Colunistas e Tempo de lugar: COLUNISTAS na 1ª linha mobile (posição do Tempo), Tempo nos extras (posição do Colunistas); PC/tablet mesma ordem. portal-nav.js v14→v15 (319 páginas + contrato/testes), index.html e baseline atualizados. Sem rearranjar ao abrir Mais: 1ª linha imóvel, Mais vira Fechar no mesmo lugar.
 - Botões WhatsApp de Colunistas/Anuncie centralizados no centro da página, como os demais.
 - Auditoria visual e validações na execução; publicação/verificação ao vivo na execução.
+
+- 14/12/2026 23:43:39 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
