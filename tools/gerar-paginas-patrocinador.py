@@ -64,13 +64,13 @@ def pagina(ad):
                 + (f' srcset="{ad["srcset"]}"' if ad.get("srcset") else "")
                 + f' sizes="(max-width:900px) 100vw, 860px" width="1493" height="300" '
                   f'fetchpriority="high" alt="{html.escape(ad.get("alt") or ad["titulo"])}"></figure>')
-        og_img = "https://portal.livresom.com" + ad["imagem"]
+        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215.jpg"  # OG 1200x630 WhatsApp (Maikon 15/12 01:16)
     else:
         hero = (f'<div class="pl-hero pl-hero-txt tema-{ad.get("tema","claro")}">'
                 f'<span class="rot">{html.escape(ad.get("rotulo","Publicidade"))}</span>'
                 f'<span class="tit">{html.escape(ad["titulo"])}</span>'
                 f'<span class="sub">{html.escape(ad.get("sub",""))}</span></div>')
-        og_img = "https://portal.livresom.com/logo-portal.webp"
+        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215.jpg"
     beneficios = "".join(f'<div class="pl-beneficio">✓ {html.escape(b)}</div>'
                          for b in p.get("beneficios", []))
     modelos = p.get("modelos_jingle") or []
@@ -129,7 +129,7 @@ def pagina(ad):
                         'b.textContent="Link copiado!";setTimeout(function(){b.innerHTML=t},2200)})'
                         '.catch(function(){window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")})}'
                         'else{window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")}})</script>')
-    return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a">
+    return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og_img}"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap">{hero}<p class="ed-kicker" style="text-align:center">{html.escape((ad.get("rotulo") or "Publicidade").upper())} · PORTAL LIVRESOM</p><h1>{titulo}</h1>
