@@ -338,13 +338,25 @@
       "thumbnail": "/images/capa-video-yt-e9MeCYhnihs.jpg"
     }
   ],
-  "checked_at": "2026-12-15T03:05:26.681880+00:00",
-  "source_errors": [],
-  "sources_checked": [
-    "Prefeitura de Sombrio",
-    "Câmara Municipal de Sombrio / SC",
-    "Câmara Municipal de Balneário Gaivota / SC",
-    "POST TV"
+  "checked_at": "2026-12-15T05:05:14.545441+00:00",
+  "source_errors": [
+    {
+      "source": "Prefeitura de Sombrio",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Câmara Municipal de Sombrio / SC",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Câmara Municipal de Balneário Gaivota / SC",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "POST TV",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
   ],
+  "sources_checked": [],
   "new_count": 0
 }
