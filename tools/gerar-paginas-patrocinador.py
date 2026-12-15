@@ -64,13 +64,13 @@ def pagina(ad):
                 + (f' srcset="{ad["srcset"]}"' if ad.get("srcset") else "")
                 + f' sizes="(max-width:900px) 100vw, 860px" width="1493" height="300" '
                   f'fetchpriority="high" alt="{html.escape(ad.get("alt") or ad["titulo"])}"></figure>')
-        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215.jpg"  # OG 1200x630 WhatsApp (Maikon 15/12 01:16)
+        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215-v2.jpg"  # OG 1200x630 WhatsApp v2 área segura (Maikon 15/12 01:20)
     else:
         hero = (f'<div class="pl-hero pl-hero-txt tema-{ad.get("tema","claro")}">'
                 f'<span class="rot">{html.escape(ad.get("rotulo","Publicidade"))}</span>'
                 f'<span class="tit">{html.escape(ad["titulo"])}</span>'
                 f'<span class="sub">{html.escape(ad.get("sub",""))}</span></div>')
-        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215.jpg"
+        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215-v2.jpg"
     beneficios = "".join(f'<div class="pl-beneficio">✓ {html.escape(b)}</div>'
                          for b in p.get("beneficios", []))
     modelos = p.get("modelos_jingle") or []
