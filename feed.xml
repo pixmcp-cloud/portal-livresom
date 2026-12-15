@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 15 Dec 2026 06:16:32 -0300</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 11:02:48 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Operação Metástase cumpre mandados em Torres e prende 34 em ação contra facção do Vale dos Sinos</title>
+<link>https://portal.livresom.com/noticias/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.html</guid>
+<pubDate>Tue, 15 Dec 2026 11:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Torres</category>
+<description>Polícia Civil do RS deflagrou a operação nesta terça-feira (15), com 40 mandados de prisão preventiva e 37 de busca e apreensão em cinco cidades gaúchas e em Penha (SC). A Polícia Civil do Rio Grande do Sul deflagrou nesta terça-feira (15) a Operação Metástase, contra uma organização criminosa oriunda do Vale dos Sinos. Os mandados judiciais foram cumpridos também em Torres, no Litoral Norte gaúcho, cidade vizinha ao sul catarinense.</description>
+<enclosure url="https://portal.livresom.com/images/operacao-metastase-apreensoes-denarc-torres-2026.webp" length="102646" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/operacao-metastase-apreensoes-denarc-torres-2026.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: terça instável com risco baixo no sul, bloqueio na SC-447 e nova Mesa da Câmara de Sombrio — terça-feira, 15/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-15.html</link>
@@ -599,18 +611,6 @@
 <description>Prefeita Gislaine Cunha e vice Jeriel Isoppo falaram ao público; Portal LivreSom acompanhou de perto, com imagens e reportagem de Maikon Cristian. O clima de Natal tomou conta do calçadão e da Rua Coberta de Sombrio neste domingo (13). Famílias inteiras ocuparam as cadeiras em frente ao palco para acompanhar a programação natalina, que teve a chegada do Papai Noel, apresentação musical com banda ao vivo e distribuição de brinquedos para as crianças, em uma tarde de festa no centro da cidade.</description>
 <enclosure url="https://portal.livresom.com/images/natal-sombrio-rua-coberta-papai-noel.webp" length="53432" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/natal-sombrio-rua-coberta-papai-noel.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Capitão Sanhudo assume comando da 3ª Companhia de Bombeiro Militar que atende Torres, Terra de Areia e Arroio do Sal</title>
-<link>https://portal.livresom.com/noticias/capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/capitao-sanhudo-comando-bombeiros-torres-terra-areia-arroio-sal.html</guid>
-<pubDate>Sun, 13 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Torres</category>
-<description>Oficial veio do comando da 2ª Companhia, em Gramado; prefeito Delci Dimer recebeu o novo comandante e o tenente responsável pelo atendimento em Torres. O Capitão Sanhudo, do Corpo de Bombeiros Militar do Rio Grande do Sul (CBMRS), assumiu o comando da 3ª Companhia de Bombeiro Militar, responsável pelo atendimento em Torres, Terra de Areia e Arroio do Sal, no Litoral Norte gaúcho. A transição foi marcada por uma agenda institucional no gabinete do prefeito de Torres, Delci Dimer, divulgada pela prefeitura no dia 8 de dezembro.</description>
-<enclosure url="https://portal.livresom.com/images/capitao-sanhudo-comando-bombeiros-torres.webp" length="73218" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/capitao-sanhudo-comando-bombeiros-torres.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

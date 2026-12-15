@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00-03:00</news:publication_date>
+      <news:title>Operação Metástase cumpre mandados em Torres e prende 34 em ação contra facção do Vale dos Sinos</news:title>
+      <news:keywords>Torres, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-15.html</loc>
     <news:news>
       <news:publication>
@@ -706,78 +718,6 @@
       <news:publication_date>2026-12-13T12:00:00-03:00</news:publication_date>
       <news:title>Araranguá divulga resultado preliminar da 1ª fase dos editais da Lei Aldir Blanc 2026</news:title>
       <news:keywords>Araranguá, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
-      <news:title>INMET eleva para laranja o alerta de tempestade deste domingo em Sombrio, Balneário Gaivota e toda a região</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/prova-concurso-pm-sc-soldado-domingo-criciuma-portoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
-      <news:title>Candidatos a soldado da PM-SC fazem prova neste domingo; Criciúma é cidade de aplicação, com portões às 12h30</news:title>
-      <news:keywords>Criciúma, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/natal-descentralizado-torres-bairro-sao-bras-domingo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
-      <news:title>Papai Noel nos Bairros de Torres é hoje, às 19h, na Vila São João; São Braz recebe no sábado (19)</news:title>
-      <news:keywords>Torres, Eventos</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-dezembro-vermelho-laranja-testes-rapidos-ubs.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
-      <news:title>Criciúma mantém em dezembro testes rápidos de HIV, sífilis e hepatites nas UBSs e alerta para o câncer de pele</news:title>
-      <news:keywords>Criciúma, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/abertura-verao-torres-parque-guarita-19-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
-      <news:title>Abertura do Verão de Torres será no sábado (19), às 10h, no Parque da Guarita, com programação musical</news:title>
-      <news:keywords>Torres, Eventos</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-formaturas-9o-ano-maos-que-criam.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado tem formatura do 9º ano de três escolas municipais na segunda (14) e do Projeto Mãos que Criam na quinta (17)</news:title>
-      <news:keywords>Jacinto Machado, Educação</news:keywords>
     </news:news>
   </url>
 </urlset>

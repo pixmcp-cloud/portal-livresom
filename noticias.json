@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "operacao-metastase-torres-34-presos-faccao-vale-dos-sinos",
+    "titulo": "Operação Metástase cumpre mandados em Torres e prende 34 em ação contra facção do Vale dos Sinos",
+    "subtitulo": "Polícia Civil do RS deflagrou a operação nesta terça-feira (15), com 40 mandados de prisão preventiva e 37 de busca e apreensão em cinco cidades gaúchas e em Penha (SC)",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "data": "2026-12-15",
+    "hora": "11:00",
+    "resumo": "Operação Metástase, da Polícia Civil do RS, cumpre mandados em Torres e prende 34 pessoas ligadas a facção do Vale dos Sinos",
+    "imagem": "operacao-metastase-apreensoes-denarc-torres-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "DCS/Polícia Civil RS",
+    "imagem_tipo": "foto",
+    "corpo": [
+      "A Polícia Civil do Rio Grande do Sul deflagrou nesta terça-feira (15) a Operação Metástase, contra uma organização criminosa oriunda do Vale dos Sinos. Os mandados judiciais foram cumpridos também em Torres, no Litoral Norte gaúcho, cidade vizinha ao sul catarinense.",
+      "Ao todo, são 77 medidas judiciais: 40 mandados de prisão preventiva e 37 de busca e apreensão, cumpridos em Porto Alegre, São Leopoldo, Novo Hamburgo, Sapucaia do Sul e Torres, além de Penha, em Santa Catarina. Até a divulgação do balanço, 34 pessoas haviam sido presas. Nas buscas, os policiais apreenderam kit Roni, munições e dinheiro.",
+      "Segundo a investigação da 2ª Delegacia de Investigação do Narcotráfico (2ª DIN/Denarc), o grupo atuava no tráfico de drogas, no comércio ilegal de armas e no planejamento de crimes violentos. A polícia apura ainda a interferência em um julgamento do Tribunal do Júri, mediante pagamento a uma testemunha para mudar a versão em benefício de um integrante da organização que respondia por homicídio.",
+      "O delegado Wesley Lopes, titular da 2ª DIN/Denarc, destacou a circulação de armamento de alto poder ofensivo entre os investigados, como pistolas, espingarda calibre 12, fuzil e granadas, além de coletes balísticos. De acordo com ele, as prisões preventivas têm como objetivo desarticular a estrutura do grupo, interromper as atividades e impedir novas interferências na produção de provas.",
+      "O diretor de Investigações do Denarc, delegado Alencar Carraro, afirmou que a organização contava com integrantes que seguiam atuando mesmo de dentro da penitenciária de segurança máxima, e que a operação alcança a estrutura em todos os níveis ao mesmo tempo, da liderança à base. Denúncias podem ser feitas ao Disque-Denúncia do Denarc, pelo telefone 0800 518 518.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Civil do Rio Grande do Sul. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Polícia Civil do Rio Grande do Sul",
+    "fonte_url": "https://www.pc.rs.gov.br/operacao-metastase-mira-organizacao-criminosa-ligada-ao-trafico-de-drogas-e-comercio-ilegal-de-armas-no-rs",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 139,
+    "img_alt": "Arma, munições e dinheiro apreendidos expostos em bancada da Polícia Civil durante a Operação Metástase",
+    "cidades_keys": [
+      "torres"
+    ],
+    "label": "Polícia · Torres · 15/12, 11:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "bom-dia-amesc-2026-12-15",
     "titulo": "Bom dia, AMESC: terça instável com risco baixo no sul, bloqueio na SC-447 e nova Mesa da Câmara de Sombrio — terça-feira, 15/12",
     "subtitulo": "Defesa Civil mantém chuva intermitente hoje e tempo firme na quinta; simulado na BR-101 às 9h, agenda de Sombrio e Balneário Gaivota e manchetes da madrugada",
