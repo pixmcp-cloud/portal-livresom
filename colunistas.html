@@ -15,11 +15,28 @@
 .pl-passos{counter-reset:passo;padding:0;list-style:none}
 .pl-passos li{counter-increment:passo;margin:12px 0;padding-left:44px;position:relative}
 .pl-passos li::before{content:counter(passo);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:#cc0000;color:#fff;font-weight:900;display:grid;place-items:center}
-@media(max-width:560px){.pl-grid{grid-template-columns:1fr}}.pl-capa-oficial{margin:0 0 18px}.pl-capa-oficial img{display:block;width:100%;height:auto;border-radius:14px}</style><meta name="theme-color" content="#0a0a0a">
+@media(max-width:560px){.pl-grid{grid-template-columns:1fr}}.pl-colunista{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;border:1px solid #8886;border-top:4px solid #d4af37;border-radius:16px;padding:20px;margin:18px 0}
+.pl-colunista img{display:block;width:100%;height:auto;border-radius:14px}
+.pl-colunista h3{margin:0 0 6px;font-size:clamp(21px,3.4vw,27px)}
+.pl-colunista .pl-cred{font-weight:700;margin:0 0 8px}
+.pl-colunista p{margin:8px 0}
+.pl-colunista a.pl-conhecer{font-weight:800}
+@media(max-width:560px){.pl-colunista{grid-template-columns:1fr}.pl-colunista img{max-width:280px;margin:auto}}
+.pl-capa-oficial{margin:0 0 18px}.pl-capa-oficial img{display:block;width:100%;height:auto;border-radius:14px}</style><meta name="theme-color" content="#0a0a0a">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap"><figure class="pl-capa-oficial"><img src="/capa-colunistas-oficial-maikon-20261214-1200.webp" srcset="/capa-colunistas-oficial-maikon-20261214-800.webp 800w, /capa-colunistas-oficial-maikon-20261214-1200.webp 1200w, /capa-colunistas-oficial-maikon-20261214.webp 1752w" sizes="(max-width:768px) 100vw, 860px" width="1752" height="544" fetchpriority="high" alt="Portal LivreSom — Colunistas: opiniões, análises e especialistas da região"></figure><p class="ed-kicker">OPINIÃO E ESPECIALISTAS DA REGIÃO</p><h1>Colunistas do Portal LivreSom</h1>
 <p>Quem vive a região da AMESC explicando a região: profissionais de Sombrio, Balneário Gaivota, Araranguá e dos 17 municípios cobertos pelo portal escrevem aqui, com nome, foto e assinatura — a visão de quem conhece o assunto de perto e vive a nossa região.</p>
+<h2>Nossos colunistas</h2>
+<article class="pl-colunista">
+<a href="/franco" aria-label="Conheça Franco Vasconcellos e Souza"><img src="/franco-vasconcellos-colunista-20261215-480.webp" width="480" height="600" loading="lazy" alt="Franco Vasconcellos e Souza, colunista do Portal LivreSom"></a>
+<div>
+<h3><a href="/franco">Franco Vasconcellos e Souza</a></h3>
+<p class="pl-cred">Jornalista desde 1996, escritor e bacharel em Direito</p>
+<p>Humor, ironia e observação do cotidiano: Franco transforma experiências comuns em reflexões sobre a vida, as relações humanas e a fé. É autor do livro <em>Não Sou Guerreiro (Mas Sei Quem Peleja Minhas Peleias)</em>.</p>
+<p><a class="pl-conhecer" href="/franco">Conheça o Franco e acompanhe a coluna →</a></p>
+</div>
+</article>
 <h2>Áreas das colunas</h2>
 <div class="pl-grid">
 <div class="pl-area"><h3>⚖️ Direito</h3><p>Seus direitos no dia a dia: consumidor, trabalho, família e previdência, em linguagem simples.</p></div>
