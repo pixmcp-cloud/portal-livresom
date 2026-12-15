@@ -2158,3 +2158,5 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Item 209 (assembleia CISAMESC 17/12) segurado: pauta ainda não confirmada. Criciúma (164/168/169/187/193/194/200/204/206) segue segurada pela meta 50/10/40 (Criciúma 24,6% do acervo; últimas 20 sem Criciúma).
 - RSS regenerado com tools/gerar-feed.py --limite 50 (primeira entrada = matéria de Araranguá), sitemaps regenerados preservando as 24 entradas brasil-e-mundo, home-audio.json atualizado, páginas municipais de Araranguá e Torres finalizadas. Auditoria: distribuição Sombrio+Gaivota 19,0% / Criciúma 24,6% / demais 56,3% (últimas 20: 15%/0%/85%).
 - Validações: portal_identity --check PASS (310 páginas), editorial_municipal PASS, verify_portal PASS (252 registros). Publicação/verificação ao vivo, Instagram (fila 429, sem gerar carrossel novo; sem Reel nesta rotina) e IndexNow na execução.
+
+- 14/12/2026 22:03:59 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
