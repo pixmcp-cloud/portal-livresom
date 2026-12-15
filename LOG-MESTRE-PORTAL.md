@@ -2583,3 +2583,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Validações: auditoria capas repetidas 0 (filtro municipal quebrado segue 13, divergências antigas, sem aumento), portal_identity --check PASS (439 páginas), editorial_municipal PASS (268 registros), verify_portal PASS — todos exit 0 antes do push.
 
 - 15/12/2026 16:03:37 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Conferência ao vivo da edição das 16h: 3 páginas 200 (16.161, 16.394 e 16.222 bytes), 3 capas 200 image/webp iguais às locais, 3 MP3 200 audio/mpeg iguais aos locais, noticias.json com 268 registros e Alpha fixada primeiro, feed.xml com a Saúde de Sombrio como primeira entrada. IndexNow HTTP 200 (3 URLs). Commit da edição: a80362ae25d8.
