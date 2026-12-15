@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Gera as páginas exclusivas dos patrocinadores (ordem do Maikon 14/12/2026
+23:50): clicar na propaganda do carrossel abre a página estática dedicada
+do patrocinador dentro do Portal.
+
+Novo patrocinador: acrescentar o anúncio em /publicidade.json com o bloco
+"pagina" (chamada, texto, beneficios, wpp, site opcional) e
+href="/patrocinador/<id>.html"; rodar este script e publicar.
+"""
+import html, json, os, urllib.parse
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WPP_ICON = ('<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" '
+            'aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>')
+CSS = """
+.pl-wrap{max-width:860px;margin:auto;padding:24px 16px 48px;line-height:1.65}
+.pl-wrap h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 14px;text-align:center}
+.pl-wrap p{margin:10px 0}
+.pl-btn{display:flex;width:fit-content;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,#128c4b,#1faa55);color:#fff!important;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;padding:12px 22px;border-radius:999px;margin:14px auto;white-space:nowrap;max-width:100%;box-shadow:0 6px 18px rgba(18,140,75,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.pl-btn-site{background:linear-gradient(135deg,#0a1f44,#123a7a);box-shadow:0 6px 18px rgba(10,31,68,.35)}
+.pl-hero{margin:0 0 18px}.pl-hero img{display:block;width:100%;height:auto;border-radius:14px}
+.pl-hero-txt{border-radius:14px;padding:34px 22px;text-align:center;color:#fff}
+.pl-hero-txt .rot{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.pl-hero-txt .tit{display:block;font-size:clamp(24px,5vw,38px);font-weight:900;line-height:1.15;margin:6px 0}
+.pl-hero-txt .sub{display:block;font-size:15px;opacity:.94}
+.tema-vermelho{background:linear-gradient(100deg,#8f0d1d,#c8102e 55%,#e8a13a 130%)}
+.tema-azul{background:linear-gradient(100deg,#0a1f44,#123a7a 60%,#8a6d1f 135%)}
+.tema-verde{background:linear-gradient(100deg,#065f46,#059669 60%,#a3e635 140%)}
+.tema-claro{background:linear-gradient(100deg,#0a1f44,#123a7a 60%,#c8102e 140%)}
+.pl-beneficios{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.pl-beneficio{border:1px solid #8886;border-top:4px solid #cc0000;border-radius:12px;padding:16px;font-weight:600}
+.pl-voltar{text-align:center;margin:22px 0 4px;font-weight:700}
+@media(max-width:560px){.pl-beneficios{grid-template-columns:1fr}}
+"""
+
+def pagina(ad):
+    p = ad["pagina"]
+    titulo = html.escape(p["chamada"])
+    desc = html.escape(ad.get("sub") or p["texto"][:150])
+    url = f"https://portal.livresom.com/patrocinador/{ad['id']}.html"
+    if ad.get("imagem"):
+        hero = (f'<figure class="pl-hero"><img src="{ad["imagem"]}"'
+                + (f' srcset="{ad["srcset"]}"' if ad.get("srcset") else "")
+                + f' sizes="(max-width:900px) 100vw, 860px" width="1493" height="300" '
+                  f'fetchpriority="high" alt="{html.escape(ad.get("alt") or ad["titulo"])}"></figure>')
+        og_img = "https://portal.livresom.com" + ad["imagem"]
+    else:
+        hero = (f'<div class="pl-hero pl-hero-txt tema-{ad.get("tema","claro")}">'
+                f'<span class="rot">{html.escape(ad.get("rotulo","Publicidade"))}</span>'
+                f'<span class="tit">{html.escape(ad["titulo"])}</span>'
+                f'<span class="sub">{html.escape(ad.get("sub",""))}</span></div>')
+        og_img = "https://portal.livresom.com/logo-portal.webp"
+    beneficios = "".join(f'<div class="pl-beneficio">✓ {html.escape(b)}</div>'
+                         for b in p.get("beneficios", []))
+    wpp = "https://wa.me/5548999951729?text=" + urllib.parse.quote(p["wpp"])
+    site = (f'<p><a class="pl-btn pl-btn-site" href="{p["site"]}" target="_blank" '
+            f'rel="noopener sponsored">Conhecer o site</a></p>') if p.get("site") else ""
+    return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
+<link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap">{hero}<p class="ed-kicker" style="text-align:center">{html.escape((ad.get("rotulo") or "Publicidade").upper())} · PORTAL LIVRESOM</p><h1>{titulo}</h1>
+<p>{html.escape(p["texto"])}</p>
+<div class="pl-beneficios">{beneficios}</div>
+<p><a class="pl-btn" href="{wpp}" target="_blank" rel="noopener">{WPP_ICON}Falar agora</a></p>{site}
+<p class="pl-voltar"><a href="/">← Voltar para as notícias</a></p>
+</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261214-carrossel3s" defer></script>
+</body></html>"""
+
+def main():
+    dados = json.load(open(os.path.join(BASE, "publicidade.json")))
+    destino = os.path.join(BASE, "patrocinador")
+    os.makedirs(destino, exist_ok=True)
+    geradas = []
+    for ad in dados["anuncios"]:
+        if not ad.get("pagina"):
+            continue
+        caminho = os.path.join(destino, ad["id"] + ".html")
+        with open(caminho, "w") as f:
+            f.write(pagina(ad))
+        geradas.append(caminho)
+    print("\n".join(geradas))
+
+if __name__ == "__main__":
+    main()
