@@ -2550,3 +2550,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Fotos reais inéditas conferidas visualmente (8 enviadas): capa das agentes de endemias 1200x800 (79.312 bytes) + galeria com 4 fotos de criadouros (baldes com água parada, pneus empilhados, caixa d'água aberta e pneu no quintal), todas WebP até 120 KB com nome novo e legenda com crédito.
 - Áudio MP3 padrão (sino 3s + locução imediata, sem silêncio, 1,15x; Saúde, Peculiar Root avocado_v2:qvd_03311 conferida no retorno, 94,86s), assinatura, OG/JSON-LD, WhatsApp. noticias.json 264 -> 265, Alpha fixada primeiro; feed.xml regenerado (50 matérias, primeira entrada = esta matéria); sitemaps atualizados com 122 entradas Brasil e Mundo preservadas.
 - Instagram: limite diário ativo (429); matéria entra na fila, sem gerar carrossel/story/Reel agora. IndexNow após conferência ao vivo.
+
+- 15/12/2026 14:19:59 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
