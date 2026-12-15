@@ -20,30 +20,229 @@
     }
   } catch (e) { /* idem */ }
 
-  /* ---------- 2) Espaços de anúncio próprios ---------- */
-  function caixaAnuncio() {
+
+  /* ---------- 2) Publicidade em carrossel (ordem do Maikon 14/12/2026
+     23:43): vários anúncios alternando no mesmo espaço, SEM LIMITE de
+     quantidade. A lista vive em /publicidade.json — para anunciar,
+     basta acrescentar um item lá (ativo, espaços, título/imagem, link).
+     Rotação suave automática, indicadores e setas, deslize no toque,
+     pausa ao passar o mouse/tocar/focar, respeito a reduced-motion. */
+  var PL_ADS_PADRAO = [
+    { id:'sua-marca-aqui', ativo:true, espacos:['rodape','feed','materia'],
+      rotulo:'Publicidade', titulo:'Sua marca aqui para toda a região',
+      sub:'Anuncie no Portal LivreSom e apareça nas notícias do Sul de SC',
+      cta:'Anuncie', href:'/anuncie.html', tema:'vermelho', duracao:6 },
+    { id:'anuncie-portal', ativo:true, espacos:['feed','materia','rodape'],
+      rotulo:'Publicidade', titulo:'Anuncie no Portal LivreSom',
+      sub:'Sua marca nas notícias do Sul de Santa Catarina — saiba como anunciar',
+      cta:'Saiba como', href:'/anuncie.html', tema:'claro', duracao:6 }
+  ];
+  var plAdsPromise = null;
+  function plAds() {
+    if (!plAdsPromise) {
+      plAdsPromise = (window.fetch
+        ? fetch('/publicidade.json', { cache:'no-cache' })
+            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+            .then(function (d) {
+              var lista = d && Array.isArray(d.anuncios) ? d.anuncios : [];
+              lista = lista.filter(function (a) {
+                return a && a.ativo !== false && a.href && (a.titulo || a.imagem) &&
+                       Array.isArray(a.espacos) && a.espacos.length;
+              });
+              return lista.length ? lista : PL_ADS_PADRAO;
+            })
+        : Promise.reject(new Error('sem fetch'))
+      ).catch(function () { return PL_ADS_PADRAO; });
+    }
+    return plAdsPromise;
+  }
+  var plAdEstiloPronto = false;
+  function plAdEstilo() {
+    if (plAdEstiloPronto) return; plAdEstiloPronto = true;
+    var st = document.createElement('style');
+    st.textContent =
+      '.pl-ad-carrossel{position:relative;overflow:hidden;border-radius:12px}' +
+      '.pl-ad-trilho{display:flex;transition:transform .65s cubic-bezier(.22,.61,.36,1)}' +
+      '.pl-ad-slide{flex:0 0 100%;min-width:0;box-sizing:border-box}' +
+      '.pl-ad-slide .pl-ad-box{height:100%;box-sizing:border-box}' +
+      '.pl-ad-slide img.pl-ad-img{display:block;width:100%;height:auto}' +
+      '.pl-ad-tema-vermelho{background:linear-gradient(100deg,#8f0d1d,#c8102e 55%,#e8a13a 130%)!important;color:#fff!important;border:0!important}' +
+      '.pl-ad-tema-vermelho .pl-ad-titulo,.pl-ad-tema-vermelho .pl-ad-sub,.pl-ad-tema-vermelho .pl-ad-rotulo{color:#fff}' +
+      '.pl-ad-tema-azul{background:linear-gradient(100deg,#0a1f44,#123a7a 60%,#8a6d1f 135%)!important;color:#fff!important;border:0!important}' +
+      '.pl-ad-tema-azul .pl-ad-titulo,.pl-ad-tema-azul .pl-ad-sub,.pl-ad-tema-azul .pl-ad-rotulo{color:#fff}' +
+      '.pl-ad-tema-verde{background:linear-gradient(100deg,#065f46,#059669 60%,#a3e635 140%)!important;color:#fff!important;border:0!important}' +
+      '.pl-ad-tema-verde .pl-ad-titulo,.pl-ad-tema-verde .pl-ad-sub,.pl-ad-tema-verde .pl-ad-rotulo{color:#fff}' +
+      '.pl-ad-cta{display:inline-block;margin-top:4px;background:#fff;color:#b30d27;font-weight:900;' +
+      'font-size:13px;padding:7px 16px;border-radius:999px}' +
+      '.pl-ad-tema-claro .pl-ad-cta{background:#c8102e;color:#fff}' +
+      '.pl-ad-nav{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;' +
+      'border:0;border-radius:50%;background:rgba(0,0,0,.38);color:#fff;font-size:17px;line-height:1;' +
+      'cursor:pointer;opacity:0;transition:opacity .25s;z-index:3;padding:0}' +
+      '.pl-ad-carrossel:hover .pl-ad-nav,.pl-ad-carrossel:focus-within .pl-ad-nav{opacity:1}' +
+      '@media(hover:none){.pl-ad-nav{opacity:.55}}' +
+      '.pl-ad-ant{left:6px}.pl-ad-prox{right:6px}' +
+      '.pl-ad-pontos{position:absolute;left:0;right:0;bottom:5px;display:flex;gap:6px;' +
+      'justify-content:center;z-index:3}' +
+      '.pl-ad-ponto{width:8px;height:8px;border-radius:50%;border:0;padding:0;cursor:pointer;' +
+      'background:rgba(127,127,127,.55);transition:all .3s}' +
+      '.pl-ad-ponto[aria-current="true"]{background:#c8102e;width:20px;border-radius:99px}' +
+      '.pl-banner-rodape .pl-ad-carrossel{flex:1;min-width:0;border-radius:0;overflow:hidden;padding-bottom:12px}' +
+      '.pl-banner-rodape .pl-ad-slide .pl-ad-box{background:transparent;border:0;min-height:0;' +
+      'padding:0;align-items:flex-start;text-align:left}' +
+      '.pl-banner-rodape .pl-ad-titulo{font-size:16px}.pl-banner-rodape .pl-ad-sub{font-size:12px}' +
+      '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
+      '.pl-banner-rodape .pl-ad-ponto{background:rgba(255,255,255,.5)}' +
+      '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#fff}' +
+      '.pl-banner-rodape .pl-ad-nav{display:none}' +
+      '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:14px}' +
+      '.pl-banner-rodape .pl-ad-sub{display:none}}' +
+      '@media(prefers-reduced-motion:reduce){.pl-ad-trilho{transition:none}}';
+    document.head.appendChild(st);
+  }
+  function plAdSlide(ad, espaco) {
     var a = document.createElement('a');
-    a.className = 'pl-ad-box';
-    a.href = '/anuncie.html';
-    a.setAttribute('aria-label', 'Publicidade: anuncie no Portal LivreSom');
+    a.className = 'pl-ad-box pl-ad-tema-' + (ad.tema || 'claro');
+    a.href = ad.href;
+    if (/^https?:\/\//.test(ad.href) && ad.href.indexOf(location.origin) !== 0) {
+      a.target = '_blank'; a.rel = 'noopener sponsored';
+    } else { a.rel = 'sponsored'; }
+    a.setAttribute('aria-label', (ad.rotulo || 'Publicidade') + ': ' + (ad.titulo || ad.alt || 'anúncio'));
+    if (ad.imagem && (espaco === 'colunista' || espaco === 'feed')) {
+      var img = document.createElement('img');
+      img.className = 'pl-ad-img'; img.src = ad.imagem;
+      if (ad.srcset) img.srcset = ad.srcset;
+      img.sizes = '(max-width:900px) 100vw, 860px';
+      img.alt = ad.alt || ad.titulo || ''; img.loading = 'lazy';
+      a.style.padding = '0'; a.style.border = '0'; a.style.background = 'transparent';
+      a.appendChild(img);
+      return a;
+    }
     var rotulo = document.createElement('span');
-    rotulo.className = 'pl-ad-rotulo';
-    rotulo.textContent = 'Publicidade';
+    rotulo.className = 'pl-ad-rotulo'; rotulo.textContent = ad.rotulo || 'Publicidade';
     var titulo = document.createElement('span');
-    titulo.className = 'pl-ad-titulo';
-    titulo.textContent = 'Anuncie no Portal LivreSom';
-    var sub = document.createElement('span');
-    sub.className = 'pl-ad-sub';
-    sub.textContent = 'Sua marca nas notícias do Sul de Santa Catarina — saiba como anunciar';
-    a.appendChild(rotulo); a.appendChild(titulo); a.appendChild(sub);
+    titulo.className = 'pl-ad-titulo'; titulo.textContent = ad.titulo || '';
+    a.appendChild(rotulo); a.appendChild(titulo);
+    if (ad.sub) {
+      var sub = document.createElement('span');
+      sub.className = 'pl-ad-sub'; sub.textContent = ad.sub; a.appendChild(sub);
+    }
+    if (ad.cta && espaco !== 'rodape') {
+      var cta = document.createElement('span');
+      cta.className = 'pl-ad-cta'; cta.textContent = ad.cta; a.appendChild(cta);
+    }
     return a;
+  }
+  /* Monta o carrossel num espaço. Sem limite: quantos anúncios houver
+     na lista para aquele espaço, todos alternam. Um só = sem controles. */
+  function plAdCarrossel(espaco, deslocamento) {
+    plAdEstilo();
+    var caixa = document.createElement('div');
+    caixa.className = 'pl-ad-carrossel';
+    caixa.setAttribute('role', 'region');
+    caixa.setAttribute('aria-roledescription', 'carrossel');
+    caixa.setAttribute('aria-label', 'Publicidade');
+    plAds().then(function (lista) {
+      var ads = lista.filter(function (a) { return a.espacos.indexOf(espaco) >= 0; });
+      if (!ads.length) ads = PL_ADS_PADRAO;
+      var trilho = document.createElement('div');
+      trilho.className = 'pl-ad-trilho';
+      ads.forEach(function (ad, i) {
+        var slide = document.createElement('div');
+        slide.className = 'pl-ad-slide';
+        slide.setAttribute('role', 'group');
+        slide.setAttribute('aria-roledescription', 'anúncio');
+        slide.setAttribute('aria-label', (i + 1) + ' de ' + ads.length);
+        slide.appendChild(plAdSlide(ad, espaco));
+        trilho.appendChild(slide);
+      });
+      caixa.appendChild(trilho);
+      if (ads.length < 2) return;
+      var atual = ((deslocamento || 0) % ads.length + ads.length) % ads.length;
+      var pontos = document.createElement('div');
+      pontos.className = 'pl-ad-pontos';
+      var botoes = ads.map(function (ad, i) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'pl-ad-ponto';
+        b.setAttribute('aria-label', 'Ver anúncio ' + (i + 1) + ': ' + (ad.titulo || ''));
+        b.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation(); ir(i); reiniciar();
+        });
+        pontos.appendChild(b);
+        return b;
+      });
+      caixa.appendChild(pontos);
+      function seta(classe, rotulo, delta) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'pl-ad-nav ' + classe;
+        b.textContent = delta < 0 ? '‹' : '›';
+        b.setAttribute('aria-label', rotulo);
+        b.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          ir(atual + delta); reiniciar();
+        });
+        caixa.appendChild(b);
+      }
+      seta('pl-ad-ant', 'Anúncio anterior', -1);
+      seta('pl-ad-prox', 'Próximo anúncio', 1);
+      function ir(i) {
+        atual = ((i % ads.length) + ads.length) % ads.length;
+        trilho.style.transform = 'translateX(-' + (atual * 100) + '%)';
+        botoes.forEach(function (b, j) {
+          if (j === atual) b.setAttribute('aria-current', 'true');
+          else b.removeAttribute('aria-current');
+        });
+        Array.prototype.forEach.call(trilho.children, function (slide, j) {
+          slide.setAttribute('aria-hidden', j === atual ? 'false' : 'true');
+          var link = slide.querySelector('a');
+          if (link) link.tabIndex = j === atual ? 0 : -1;
+        });
+      }
+      var timer = null, pausado = false;
+      var semMovimento = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function agendar() {
+        clearTimeout(timer);
+        if (pausado || semMovimento || document.hidden) return;
+        var seg = Number(ads[atual].duracao) || 6;
+        timer = setTimeout(function () { ir(atual + 1); agendar(); }, seg * 1000);
+      }
+      function reiniciar() { agendar(); }
+      function pausar(v) { pausado = v; agendar(); }
+      caixa.addEventListener('mouseenter', function () { pausar(true); });
+      caixa.addEventListener('mouseleave', function () { pausar(false); });
+      caixa.addEventListener('focusin', function () { pausar(true); });
+      caixa.addEventListener('focusout', function () { pausar(false); });
+      caixa.addEventListener('touchstart', function () { pausar(true); }, { passive: true });
+      caixa.addEventListener('touchend', function () {
+        setTimeout(function () { pausar(false); }, 4000);
+      }, { passive: true });
+      document.addEventListener('visibilitychange', agendar);
+      var toqueX = null;
+      caixa.addEventListener('touchstart', function (ev) {
+        toqueX = ev.touches[0].clientX;
+      }, { passive: true });
+      caixa.addEventListener('touchend', function (ev) {
+        if (toqueX === null) return;
+        var dx = ev.changedTouches[0].clientX - toqueX;
+        toqueX = null;
+        if (Math.abs(dx) > 40) { ir(atual + (dx < 0 ? 1 : -1)); reiniciar(); }
+      }, { passive: true });
+      ir(atual);
+      agendar();
+    });
+    return caixa;
+  }
+
+  /* ---------- Espaços de anúncio (carrossel) ---------- */
+  function caixaAnuncio(espaco, deslocamento) {
+    return plAdCarrossel(espaco || 'feed', deslocamento || 0);
   }
   function preencherSlot(el) {
     if (!el || el.dataset.plAdPreenchido) return;
     el.dataset.plAdPreenchido = '1';
     el.classList.add('pl-ad');
     el.removeAttribute('hidden');
-    el.appendChild(caixaAnuncio());
+    el.appendChild(caixaAnuncio('materia', 1));
   }
   /* Ordem do Maikon (2026-12-12 22:51): NENHUM espaço publicitário acima
      da matéria fixada e apenas UM na home, imediatamente abaixo dela
@@ -74,7 +273,7 @@
       slot.className = 'pl-ad pl-ad-feed';
       slot.dataset.adSlot = 'home-feed';
       slot.dataset.plAdPreenchido = '1';
-      slot.appendChild(caixaAnuncio());
+      slot.appendChild(caixaAnuncio('feed', 0));
       cards[0].after(slot); /* imediatamente abaixo da fixada (1º card) */
       inserindo = false;
     }
@@ -87,6 +286,18 @@
       }).observe(grade, { childList: true });
     }
   }
+
+
+  /* Patrocínio da área Colunistas também alterna em carrossel: a arte
+     oficial é o primeiro anúncio do espaço "colunista" na lista. */
+  try {
+    var secPat = document.querySelector('.pl-patrocinio');
+    var imgPat = secPat && secPat.querySelector('img');
+    if (secPat && imgPat && !secPat.dataset.plAdCarrossel) {
+      secPat.dataset.plAdCarrossel = '1';
+      imgPat.replaceWith(plAdCarrossel('colunista', 0));
+    }
+  } catch (e) { /* patrocínio é melhoria progressiva */ }
 
   /* ---------- 3) Mais lidas (desligado até existir medição real) ---------- */
   var bloco = document.getElementById('pl-mais-lidas');
@@ -141,15 +352,14 @@
         '@media(max-width:480px){.pl-banner-rodape .pl-br-titulo{font-size:14px}' +
         '.pl-banner-rodape .pl-br-sub{display:none}.pl-banner-rodape{padding:9px 34px 9px 12px}}';
       document.head.appendChild(estilo);
-      var banner = document.createElement('a');
+      var banner = document.createElement('div');
       banner.className = 'pl-banner-rodape';
-      banner.href = '/anuncie.html';
       banner.setAttribute('aria-label', 'Publicidade: sua marca aqui para toda a região — anuncie no Portal LivreSom');
-      banner.innerHTML =
-        '<span class="pl-br-txt"><span class="pl-br-rotulo">Publicidade</span>' +
-        '<span class="pl-br-titulo">Sua marca aqui para toda a região</span>' +
-        '<span class="pl-br-sub">Anuncie no Portal LivreSom e apareça nas notícias do Sul de SC</span></span>' +
-        '<span class="pl-br-btn">Anuncie</span>';
+      banner.appendChild(plAdCarrossel('rodape', 0));
+      var btnAnuncie = document.createElement('span');
+      btnAnuncie.className = 'pl-br-btn';
+      btnAnuncie.textContent = 'Anuncie';
+      banner.appendChild(btnAnuncie);
       var fechar = document.createElement('button');
       fechar.className = 'pl-br-x';
       fechar.type = 'button';

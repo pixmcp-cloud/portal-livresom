@@ -194,6 +194,7 @@ DOCUMENTE TODAS AS AÇÕES.
 6. Não considerar alteração homologada só porque funciona tecnicamente: avaliar estética, usabilidade e experiência do leitor.
 7. Não criar novos espaços publicitários nem alterar posicionamento sem autorização expressa do Maikon.
 8. Na home: nenhum anúncio acima da matéria fixada; apenas um espaço, imediatamente abaixo dela.
+10. Publicidade em carrossel (ordem do Maikon, 14/12/2026 23:43): cada espaço autorizado alterna vários anúncios no mesmo lugar, SEM LIMITE de quantidade — rodapé fixo, espaço abaixo da fixada, dentro da matéria e patrocínio da área Colunistas. A lista vive em /publicidade.json (acrescentar item = novo anúncio no rodízio, com espaços, título/imagem, link e duração). Rotação suave automática com indicadores/setas/deslize, pausa ao interagir e respeito a reduced-motion. Banners de exemplo do colunista ("Seja colunista", "Patrocine uma coluna") divulgam no carrossel com CTA WhatsApp.
 9. Matéria fixada (regra do Maikon, 14/12/2026 21:17): fica SÓ no feed principal (home inicial, sem filtro) — nunca em editoria, cidade, busca, arquivo ou página interna/municipal. Vale para todas as fixadas, não só a Alpha.
 
 

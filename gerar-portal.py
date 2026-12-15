@@ -520,7 +520,7 @@ def render_artigo(a, artigos):
             "  <!-- ============ NOTÍCIAS RELACIONADAS ============ -->", 1)
         tpl = tpl.replace(
             "</body>",
-            '<script src="/portal-extras.js?v=20261213-logo1" defer></script>\n'
+            '<script src="/portal-extras.js?v=20261214-carrossel1" defer></script>\n'
             "</body>", 1)
     # Logo do topo em TODA a largura nas páginas de matéria (ordem do
     # Maikon 2026-12-11, cobrada de novo em 13/12 23:09 com print no
