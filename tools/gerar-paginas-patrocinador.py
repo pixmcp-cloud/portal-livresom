@@ -31,6 +31,12 @@ CSS = """
 .pl-beneficio{border:1px solid #8886;border-top:4px solid #cc0000;border-radius:12px;padding:16px;font-weight:600}
 .pl-arte{margin:18px auto;max-width:560px}.pl-arte img{display:block;width:100%;height:auto;border-radius:14px}.pl-foto{margin:18px 0}.pl-foto img{display:block;width:100%;height:auto;border-radius:14px}
 .pl-voltar{text-align:center;margin:22px 0 4px;font-weight:700}
+.pl-jingles{margin:26px 0}.pl-jingles h2{text-align:center;font-size:clamp(22px,4vw,30px);margin:0 0 6px}.pl-jingles .sub{text-align:center;margin:0 0 16px}
+.pl-jingle{display:flex;align-items:center;gap:14px;border:1px solid #8886;border-left:5px solid #c9a227;border-radius:14px;padding:14px 16px;margin:10px 0}
+.pl-jingle .nota{flex:none;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#0a1f44,#123a7a);color:#f5c542;display:flex;align-items:center;justify-content:center;font-size:22px}
+.pl-jingle .info{flex:1;min-width:0}.pl-jingle .nome{font-weight:800;font-size:17px;line-height:1.25}.pl-jingle .seg{font-size:13px;opacity:.75}
+.pl-jingle audio{width:100%;max-width:340px;height:38px}
+@media(max-width:560px){.pl-jingle{flex-wrap:wrap}.pl-jingle audio{max-width:100%}}
 @media(max-width:560px){.pl-beneficios{grid-template-columns:1fr}}
 """
 
@@ -53,6 +59,21 @@ def pagina(ad):
         og_img = "https://portal.livresom.com/logo-portal.webp"
     beneficios = "".join(f'<div class="pl-beneficio">✓ {html.escape(b)}</div>'
                          for b in p.get("beneficios", []))
+    modelos = p.get("modelos_jingle") or []
+    jingles = ""
+    if modelos:
+        itens = "".join(
+            f'<div class="pl-jingle"><span class="nota" aria-hidden="true">♪</span>'
+            f'<span class="info"><span class="nome">{html.escape(m["nome"])}</span><br>'
+            f'<span class="seg">{html.escape(m.get("segmento",""))}</span></span>'
+            f'<audio controls preload="none" src="{m["audio"]}" aria-label="Ouvir jingle {html.escape(m["nome"])}"></audio></div>'
+            for m in modelos)
+        jingles = ('<section class="pl-jingles"><h2>Modelos de jingle</h2>'
+                   '<p class="sub">Ouça jingles que a LivreSom já gravou — o seu pode ser o próximo.</p>'
+                   + itens + '</section>'
+                   '<script>document.querySelectorAll(".pl-jingle audio").forEach(function(a){'
+                   'a.addEventListener("play",function(){'
+                   'document.querySelectorAll("audio").forEach(function(o){if(o!==a&&!o.paused)o.pause()})})})</script>')
     arte = (f'<figure class="pl-arte"><img src="{p["arte"]}" loading="lazy" alt="{html.escape(p.get("arte_alt") or titulo)}"></figure>') if p.get("arte") else ""
     foto = (f'<figure class="pl-foto"><img src="{p["foto"]}" loading="lazy" alt="{html.escape(p.get("foto_alt") or titulo)}"></figure>') if p.get("foto") else ""
     wpp = "https://wa.me/5548999951729?text=" + urllib.parse.quote(p["wpp"])
@@ -63,7 +84,7 @@ def pagina(ad):
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap">{hero}<p class="ed-kicker" style="text-align:center">{html.escape((ad.get("rotulo") or "Publicidade").upper())} · PORTAL LIVRESOM</p><h1>{titulo}</h1>
 <p>{html.escape(p["texto"])}</p>
-<div class="pl-beneficios">{beneficios}</div>{arte}{foto}
+<div class="pl-beneficios">{beneficios}</div>{jingles}{arte}{foto}
 <p><a class="pl-btn" href="{wpp}" target="_blank" rel="noopener">{WPP_ICON}Falar agora</a></p>{site}
 <p class="pl-voltar"><a href="/">← Voltar para as notícias</a></p>
 </main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-verde1" defer></script>
