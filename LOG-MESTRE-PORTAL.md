@@ -2388,3 +2388,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Sem matéria nova, sem carrossel/story no Instagram (fila do limite diário segue), sem Reel nesta rotina (só 06h/10h/14h/18h/22h), sem texto de canal do WhatsApp e sem ping IndexNow. Publicação/verificação ao vivo na execução.
 
 - 15/12/2026 02:05:14 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 0 fontes consultadas; 4 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 15/12/2026 02:05:38 BRT — TV AMESC automático: 0 novos vídeos; 22 preservados; 0 fontes consultadas; 4 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
