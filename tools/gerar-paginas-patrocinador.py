@@ -78,8 +78,8 @@ def pagina(ad):
             f'<span class="pl-barra"><i></i></span><span class="pl-tempo">0:00 / 0:00</span></span>'
             f'<audio preload="metadata" src="{m["audio"]}"></audio></div>'
             for m in modelos)
-        jingles = ('<section class="pl-jingles"><h2>Modelos de jingle</h2>'
-                   '<p class="sub">Ouça jingles que a LivreSom já gravou — o seu pode ser o próximo.</p>'
+        jingles = ('<section class="pl-jingles"><h2>Modelos de jingle e spot</h2>'
+                   '<p class="sub">Ouça jingles e spots que a LivreSom já gravou — o seu pode ser o próximo.</p>'
                    + itens + '</section>'
                    '<script>document.querySelectorAll(".pl-jingle").forEach(function(card){'
                    'var a=card.querySelector("audio"),b=card.querySelector(".pl-play"),'
