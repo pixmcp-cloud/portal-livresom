@@ -35,6 +35,45 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-15",
+    "titulo": "Bom dia, AMESC: terça instável com risco baixo no sul, bloqueio na SC-447 e nova Mesa da Câmara de Sombrio — terça-feira, 15/12",
+    "subtitulo": "Defesa Civil mantém chuva intermitente hoje e tempo firme na quinta; simulado na BR-101 às 9h, agenda de Sombrio e Balneário Gaivota e manchetes da madrugada",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-15",
+    "hora": "06:00",
+    "resumo": "Terça instável com risco baixo no Litoral Sul, bloqueio na SC-447, simulado na BR-101 e agenda de Sombrio e Balneário Gaivota",
+    "imagem": "bom-dia-amesc-2026-12-15.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "imagem_tipo": "arte-programa",
+    "corpo": [
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta terça-feira, 15 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+      "TEMPO: a terça-feira segue instável em Santa Catarina, com chuva intermitente e temporais bastante isolados, especialmente na metade leste do estado. É o que diz a previsão para os próximos cinco dias número 349 de 2026, elaborada às 5h desta terça pela meteorologista Jéssica Silva, da Defesa Civil de Santa Catarina. O risco moderado de tempestades severas localizadas é para o Litoral Norte; nas demais regiões, incluindo o Litoral Sul de Sombrio e Balneário Gaivota, o risco é baixo. Segue valendo até as 23h59 de hoje o aviso laranja de tempestade do INMET para Sombrio, Balneário Gaivota e toda a região, com os detalhes na matéria do Portal sobre o alerta de terça. Na quarta-feira (16), os temporais isolados continuam no leste, com risco baixo; na quinta-feira (17), uma massa de ar seco deixa o tempo firme em grande parte do estado, com chuva fraca isolada no litoral. A Epagri/Ciram prevê temperatura em torno de 23 graus no sul nesta terça, com vento de noroeste a sudoeste e rajadas de 40 a 50 quilômetros por hora no Litoral. Validade desta previsão: de terça-feira, 15, a sábado, 19 de dezembro, segundo a Defesa Civil.",
+      "BR-101 E ESTRADAS: quem usa a SC-447 entre Balneário Arroio do Silva e Araranguá precisa programar a viagem hoje: a rodovia terá bloqueio total nos dois sentidos na ponte sobre o Rio Sangradouro, das 9h30 às 10h30 e das 14h30 às 15h30, para a instalação de uma passarela metálica para pedestres e ciclistas. Na BR-101, a partir das 9h, a Motiva Costeira realiza o terceiro Simulado de Atendimento a Acidentes com Produto Perigoso e Múltiplas Vítimas no quilômetro 389, em Criciúma, na pista sentido Norte, próximo ao contorno da Quarta Linha — movimentação de equipes de emergência no local é o simulado. Até o fechamento desta edição, às 6h, não havia interdição nova confirmada no trecho sul da BR-101, entre Criciúma e Passo de Torres. Com pista molhada, reduza a velocidade e mantenha distância.",
+      "AGENDA DE HOJE — SOMBRIO E BALNEÁRIO GAIVOTA: em Sombrio, a Câmara de Vereadores elegeu a nova Mesa Diretora para o próximo biênio: Joelmo Silveira será o presidente, eleito por 6 votos a 4 contra Donisete Gubert, com Matheus Rocha de vice-presidente, Adriano Magrão de primeiro secretário e Chico do Maracujá de segundo secretário. O Natal Encantado da Rua Coberta segue com programação de 17 a 20 de dezembro, com encerramento no domingo (20) e show nacional da banda Dazaranha às 22h, conforme a Prefeitura. Em Balneário Gaivota, o combate à dengue está na última etapa do cronograma: de segunda (14) a sexta-feira (18), as ações de vistoria e recolhimento de materiais que acumulam água passam pela Vila Matias, pela Vila Regina e pela Lagoa de Fora. A Secretaria de Saúde da Gaivota já divulgou os horários de fim de ano: dia 24 até as 17h, dia 29 feriado municipal e dias 30 e 31 ponto facultativo nos ESFs, no TFD e nas farmácias municipais. E o 6º Natal Dunas Encantadas segue na programação de fim de ano do município, que celebra 31 anos entre 29 e 31 de dezembro, com Réveillon gratuito na beira-mar.",
+      "MANCHETES DA MADRUGADA: Joelmo Silveira é eleito presidente da Câmara de Sombrio por 6 votos a 4; Kiria Finger Garcia é nomeada secretária de Desenvolvimento Social de Balneário Arroio do Silva; Ermo contrata uniformes e tênis escolares por 23.275 reais; Torres abre contratação para repasse à Escolinha do Mimi com emenda de bancada; e os prefeitos da AMESC se reúnem na quinta-feira (17), em Araranguá, para eleger os conselhos do CISAMESC. As matérias completas estão no Portal LivreSom.",
+      "HORÓSCOPO: a previsão desta terça-feira, 15 de dezembro, para os 12 signos já está publicada e narrada na página do Horóscopo do Portal LivreSom, com trabalho, amor, sorte, cor do dia, número da sorte e bicho do dia.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET, da Epagri/Ciram e das prefeituras de Sombrio e de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Defesa Civil de Santa Catarina (previsão 5 dias nº 349/2026, 15/12 05h), INMET e Epagri/Ciram",
+    "fonte_url": "https://www.defesacivil.sc.gov.br/2026/12/15/previsao-para-os-proximos-5-dias-15-12-3/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 138,
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de terça-feira, 15 de dezembro, às 6h",
+    "label": "Serviço · Sombrio · 15/12, 06:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "ermo-contrata-uniformes-tenis-escolares-23275-contrato-36",
     "titulo": "Ermo contrata fornecimento de uniformes e tênis escolares por R$ 23.275",
     "subtitulo": "Extrato do Contrato nº 36/2026 com a empresa Sofia Amaral Indústria e Comércio Ltda. foi publicado no Diário Oficial dos Municípios nesta segunda-feira (14)",
@@ -1484,6 +1523,7 @@
       "A recomendação oficial em caso de rajadas de vento é não se abrigar debaixo de árvores, por causa do risco de queda e de descargas elétricas, e não estacionar veículos perto de torres de transmissão e placas de propaganda. Durante os temporais, busque um local abrigado, longe de janelas e de objetos que possam ser arremessados, e nunca atravesse ruas alagadas. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 14/12/2026 hr16:00: a Epagri/Ciram prevê que a terça-feira (15) segue instável, com nuvens e chuva em Santa Catarina, e risco de temporais isolados especialmente no oeste e nas áreas próximas ao Paraná, na madrugada e no início da manhã. No decorrer da tarde, o tempo melhora gradativamente, começando pelo oeste e pelo sul do estado, região de Sombrio e Balneário Gaivota. A temperatura diminui no oeste e no sul, ficando em torno de 23 graus, e à noite cai em todo o estado. O vento sopra de noroeste a sudoeste, fraco a moderado, com rajadas de 40 a 50 quilômetros por hora no Litoral, pelo deslocamento da frente fria por Santa Catarina e pelo Paraná.",
       "Atualização — 14/12/2026 hr17:00: na Nota Meteorológica elaborada nesta segunda-feira (14) pela meteorologista Nicolle Reis, a Defesa Civil de Santa Catarina prevê que os temporais seguem até a madrugada de terça-feira (15), pela formação de um ciclone extratropical no mar entre o Rio Grande do Sul e o Uruguai, e que ainda na terça o sistema se afasta e o tempo volta a ficar firme em boa parte do estado. Na quarta-feira (16), uma frente fria pelo litoral mantém o tempo instável no leste catarinense, principalmente na Grande Florianópolis, no Vale do Itajaí, no Planalto Norte e no Litoral Norte. Entre quinta-feira (17) e sexta-feira (18), uma massa de ar seco deixa o tempo estável, com apenas variação de nebulosidade e chance de chuva fraca no Litoral no amanhecer e no fim do dia; as máximas ficam entre 23 e 27 graus no Litoral na quinta e passam dos 32 graus no Litoral na sexta. Previsão válida de 14 a 18 de dezembro de 2026.",
+      "Atualização — 15/12/2026 hr06:00: na previsão para os próximos cinco dias número 349 de 2026, elaborada às 5h desta terça-feira (15) pela meteorologista Jéssica Silva, a Defesa Civil de Santa Catarina mantém o tempo instável no estado, com chuva intermitente e temporais bastante isolados, especialmente na metade leste. O risco moderado de tempestades severas localizadas é para o Litoral Norte; nas demais regiões, incluindo o Litoral Sul de Sombrio e Balneário Gaivota, o risco é baixo. Na quarta-feira (16) seguem temporais isolados no leste, com risco baixo; na quinta-feira (17), uma massa de ar seco deixa o tempo firme em grande parte de Santa Catarina, com chuva fraca isolada no litoral e sem risco associado. Na sexta-feira (18) o tempo segue firme na maior parte do dia, com a instabilidade voltando entre a noite de sexta e o sábado (19). O aviso laranja do INMET para esta terça segue valendo até as 23h59.",
       "Por Maikon Cristian — Portal LivreSom, com informações do INMET e da Defesa Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
     ],
     "fonte_nome": "INMET (aviso de 15/12/2026, via RadarAlerta), Defesa Civil de Santa Catarina (Atenção Meteorológica nº 221/2026 e Nota Meteorológica de 14/12/2026, meteorologista Nicolle Reis) e Epagri/Ciram (previsão para terça-feira, 15/12/2026, via Notícias SC)",

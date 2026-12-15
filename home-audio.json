@@ -412,8 +412,8 @@
     "src": "/audios/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo-v2.mp3"
   },
   "inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota": {
-    "seconds": 281.03,
-    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v4.mp3"
+    "seconds": 340.03,
+    "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v5.mp3"
   },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
     "seconds": 246.77,
@@ -1034,5 +1034,9 @@
   "torres-repasse-escolinha-do-mimi-emenda-bancada-86": {
     "seconds": 77.16,
     "src": "/audios/torres-repasse-escolinha-do-mimi-emenda-bancada-86.mp3"
+  },
+  "bom-dia-amesc-2026-12-15": {
+    "seconds": 272.07,
+    "src": "/audios/bom-dia-amesc-2026-12-15.mp3"
   }
 }

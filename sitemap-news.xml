@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-15.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: terça instável com risco baixo no sul, bloqueio na SC-447 e nova Mesa da Câmara de Sombrio — terça-feira, 15/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ermo-contrata-uniformes-tenis-escolares-23275-contrato-36.html</loc>
     <news:news>
       <news:publication>
@@ -766,150 +778,6 @@
       <news:publication_date>2026-12-13T09:00:00-03:00</news:publication_date>
       <news:title>Jacinto Machado tem formatura do 9º ano de três escolas municipais na segunda (14) e do Projeto Mãos que Criam na quinta (17)</news:title>
       <news:keywords>Jacinto Machado, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-13.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: domingo de temporais, Natal em Sombrio e Gaivota e corrida no Arroio — domingo, 13/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/temporais-domingo-13-dezembro-litoral-sul-defesa-civil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Defesa Civil alerta para temporais neste domingo e mar agitado no Litoral Sul</news:title>
-      <news:keywords>Sul de SC, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/girls-run-arroio-do-silva-largada-7h-domingo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Corrida feminina Girls Run larga às 7h deste domingo na Praça Central de Balneário Arroio do Silva</news:title>
-      <news:keywords>Balneário Arroio do Silva, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-conselho-tutelar-eleicao-suplementar-domingo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Criciúma escolhe hoje novo conselheiro tutelar titular em eleição suplementar</news:title>
-      <news:keywords>Criciúma, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/workshop-ufsc-ararangua-agua-clima-termina-domingo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Workshop internacional sobre água, vida e clima termina neste domingo na UFSC em Araranguá</news:title>
-      <news:keywords>Araranguá, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/volei-praia-sub17-dupla-ararangua-brasileiro-saquarema.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Dupla de Araranguá disputa o Brasileiro Sub-17 de Vôlei de Praia, que termina neste domingo</news:title>
-      <news:keywords>Araranguá, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/camerata-florianopolis-concerto-natal-criciuma-17-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Camerata Florianópolis faz Concerto de Natal gratuito na Praça do Congresso, em Criciúma, na quinta-feira</news:title>
-      <news:keywords>Criciúma, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ciass-orcamento-2027-2-5-milhoes-seis-municipios.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>CIASS aprova orçamento de R$ 2,5 milhões para 2027, com rateio entre seis municípios do Extremo Sul</news:title>
-      <news:keywords>Turvo, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/vaquinha-patricia-porto-passo-de-torres-cirurgia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Moradora do Furacão, em Passo de Torres, faz vaquinha para cirurgia estimada em R$ 60 mil</news:title>
-      <news:keywords>Passo de Torres, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-decretos-tributos-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>São João do Sul publica decretos que reajustam tributos municipais e fixam calendário de vencimentos para 2027</news:title>
-      <news:keywords>São João do Sul, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-eja-157-estudantes-formados.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Criciúma entrega certificados a 157 estudantes da Educação de Jovens e Adultos</news:title>
-      <news:keywords>Criciúma, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/livro-associacao-coral-criciuma-60-anos-joice-quadros.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:00:00-03:00</news:publication_date>
-      <news:title>Livro da jornalista Joice Quadros registra os 60 anos da Associação Coral de Criciúma</news:title>
-      <news:keywords>Criciúma, Cultura</news:keywords>
     </news:news>
   </url>
 </urlset>
