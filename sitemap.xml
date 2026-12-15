@@ -91,6 +91,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>

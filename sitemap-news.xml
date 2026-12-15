@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:00:00-03:00</news:publication_date>
+      <news:title>INMET emite aviso amarelo de tempestade para sábado (19), com Sombrio e Balneário Gaivota na área</news:title>
+      <news:keywords>Sombrio, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:00:00-03:00</news:publication_date>
+      <news:title>Turvo, maior produtor de arroz de SC, recebe Dia de Campo da Epagri com 104 mil toneladas previstas</news:title>
+      <news:keywords>Turvo, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.html</loc>
     <news:news>
       <news:publication>
@@ -670,54 +694,6 @@
       <news:publication_date>2026-12-13T13:06:00-03:00</news:publication_date>
       <news:title>Convite para as famílias: Papai Noel chega hoje, às 17h30, à Rua Coberta de Sombrio com distribuição de brinquedos</news:title>
       <news:keywords>Sombrio, Eventos</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/praia-das-gaivotas-pavimentacao-lajotas-998-mil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:00:00-03:00</news:publication_date>
-      <news:title>Praia das Gaivotas recebe pavimentação com lajotas em 1.427,50 metros de vias, com investimento de R$ 998 mil</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-confirma-saida-rondinelli-executivo-futebol.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:00:00-03:00</news:publication_date>
-      <news:title>Criciúma confirma saída do executivo de futebol Júlio Rondinelli, 11 dias após a apresentação</news:title>
-      <news:keywords>Criciúma, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/arroio-do-silva-tarifa-agua-pode-subir-26-17.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:00:00-03:00</news:publication_date>
-      <news:title>Tarifa fixa de água de Balneário Arroio do Silva pode subir 26,17% a partir de quarta-feira (16)</news:title>
-      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-aldir-blanc-resultado-preliminar-1-fase.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:00:00-03:00</news:publication_date>
-      <news:title>Araranguá divulga resultado preliminar da 1ª fase dos editais da Lei Aldir Blanc 2026</news:title>
-      <news:keywords>Araranguá, Cultura</news:keywords>
     </news:news>
   </url>
 </urlset>
