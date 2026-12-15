@@ -1020,10 +1020,13 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
     var grid=document.getElementById('news-grid');
     if(!grid)return;
     if(!feedPrincipal()){
+      /* NUNCA adicionar classe sem checar: o MutationObserver abaixo observa
+         'class' no grid — add incondicional dispara o observer de novo e
+         congela a página em loop (bug 14/12/2026 21:41, clique nos ícones). */
       fixados.forEach(function(r){
         var link=grid.querySelector('a[href*="'+r.slug+'"]');
         var card=link&&(link.closest('.news-card')||link.closest('article'));
-        if(card)card.classList.add('hidden');
+        if(card&&!card.classList.contains('hidden'))card.classList.add('hidden');
       });
       return;
     }
