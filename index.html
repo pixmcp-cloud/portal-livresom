@@ -954,7 +954,7 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
 
 <script src="/home-audio.js?v=20261214-radio2"></script>
 <script src="/portal-municipios.js?v=20261213-a03qa1"></script>
-<script src="app.js?v=20261214-capa-esporte1"></script>
+<script src="app.js?v=20261214-fixada-so-feed1"></script>
 <script src="/portal-radio.js?v=20261214-radio2" defer></script>
 <script src="/portal-nav.js?v=11" defer></script>
 
@@ -1002,10 +1002,31 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
      então aqui o card da fixada é desocultado e movido para o topo do #news-grid
      após cada renderização (ordem do Maikon 2026-12-12: Alpha fixada até ele mandar tirar). */
   var fixados=null, aplicando=false;
+  /* REGRA (Maikon 14/12/2026 21:17): matéria fixada fica SÓ no feed principal
+     (home inicial); nunca em editoria, cidade, busca, arquivo ou página interna. */
+  function feedPrincipal(){
+    var q=new URLSearchParams(location.search);
+    if(q.get('categoria')||q.get('dia')||q.get('busca'))return false;
+    var cidade=document.getElementById('city-select');
+    if(cidade&&cidade.value&&cidade.value!=='todas')return false;
+    var busca=document.getElementById('pl-busca-input');
+    if(busca&&busca.value.trim())return false;
+    var picker=document.getElementById('ed-picker');
+    if(picker&&picker.value&&picker.max&&picker.value!==picker.max)return false;
+    return true;
+  }
   function garantirFixados(){
     if(!fixados||aplicando)return;
     var grid=document.getElementById('news-grid');
     if(!grid)return;
+    if(!feedPrincipal()){
+      fixados.forEach(function(r){
+        var link=grid.querySelector('a[href*="'+r.slug+'"]');
+        var card=link&&(link.closest('.news-card')||link.closest('article'));
+        if(card)card.classList.add('hidden');
+      });
+      return;
+    }
     aplicando=true;
     try{
       fixados.forEach(function(r){
@@ -1092,7 +1113,7 @@ html body .masthead .main-nav.pl-nav-ready svg{width:16px;height:16px}
 })();
 </script>
 <script src="/portal-cards.js?v=20261214-hora1" defer></script>
-<script src="/portal-busca.js?v=20261214-radio-so-home1" defer></script>
+<script src="/portal-busca.js?v=20261214-fixada-so-feed1" defer></script>
 <script src="/portal-extras.js?v=20261213-banner1" defer></script>
 </body>
 </html>
