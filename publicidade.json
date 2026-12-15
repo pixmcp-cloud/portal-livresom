@@ -61,8 +61,7 @@
    "duracao": 3,
    "espacos": [
     "colunista",
-    "rodape",
-    "feed"
+    "rodape"
    ],
    "href": "/patrocinador/patrocine-uma-coluna.html",
    "id": "patrocine-uma-coluna",
@@ -146,8 +145,7 @@
    "cta": "Patrocinar",
    "duracao": 3,
    "espacos": [
-    "colunista",
-    "feed"
+    "colunista"
    ],
    "href": "/patrocinador/patrocine-coluna-exemplo.html",
    "id": "patrocine-coluna-exemplo",
@@ -182,7 +180,7 @@
    ],
    "href": "/patrocinador/fulano-exemplo.html",
    "id": "fulano-exemplo",
-   "imagem": "/banner-fulano-exemplo-20261214-1200.webp",
+   "imagem": "/banner-fulano-exemplo-20261214-v2-1200.webp",
    "pagina": {
     "beneficios": [
      "Tudo pra sua obra, do alicerce ao acabamento",
@@ -195,7 +193,7 @@
     "wpp": "Olá, Portal LivreSom! Vi o exemplo Fulano e quero anunciar meu negócio assim."
    },
    "rotulo": "Patrocinador · Exemplo",
-   "srcset": "/banner-fulano-exemplo-20261214-800.webp 800w, /banner-fulano-exemplo-20261214-1200.webp 1200w, /banner-fulano-exemplo-20261214.webp 1493w",
+   "srcset": "/banner-fulano-exemplo-20261214-v2-800.webp 800w, /banner-fulano-exemplo-20261214-v2-1200.webp 1200w, /banner-fulano-exemplo-20261214-v2.webp 1493w",
    "sub": "Exemplo de patrocinador do Portal LivreSom — materiais de construção",
    "tema": "azul",
    "titulo": "Fulano Materiais de Construção"
@@ -213,7 +211,7 @@
    ],
    "href": "/patrocinador/ciclano-exemplo.html",
    "id": "ciclano-exemplo",
-   "imagem": "/banner-ciclano-exemplo-20261214-1200.webp",
+   "imagem": "/banner-ciclano-exemplo-20261214-v2-1200.webp",
    "pagina": {
     "beneficios": [
      "Pizza quentinha na sua casa, toda noite",
@@ -226,7 +224,7 @@
     "wpp": "Olá, Portal LivreSom! Vi o exemplo Ciclano e quero anunciar meu negócio assim."
    },
    "rotulo": "Patrocinador · Exemplo",
-   "srcset": "/banner-ciclano-exemplo-20261214-800.webp 800w, /banner-ciclano-exemplo-20261214-1200.webp 1200w, /banner-ciclano-exemplo-20261214.webp 1493w",
+   "srcset": "/banner-ciclano-exemplo-20261214-v2-800.webp 800w, /banner-ciclano-exemplo-20261214-v2-1200.webp 1200w, /banner-ciclano-exemplo-20261214-v2.webp 1493w",
    "sub": "Exemplo de patrocinador do Portal LivreSom — pizzaria e delivery",
    "tema": "azul",
    "titulo": "Ciclano Pizzaria & Delivery"
@@ -244,7 +242,7 @@
    ],
    "href": "/patrocinador/beltrano-exemplo.html",
    "id": "beltrano-exemplo",
-   "imagem": "/banner-beltrano-exemplo-20261214-1200.webp",
+   "imagem": "/banner-beltrano-exemplo-20261214-v2-1200.webp",
    "pagina": {
     "beneficios": [
      "Revisão completa com preço justo",
@@ -257,7 +255,7 @@
     "wpp": "Olá, Portal LivreSom! Vi o exemplo Beltrano e quero anunciar meu negócio assim."
    },
    "rotulo": "Patrocinador · Exemplo",
-   "srcset": "/banner-beltrano-exemplo-20261214-800.webp 800w, /banner-beltrano-exemplo-20261214-1200.webp 1200w, /banner-beltrano-exemplo-20261214.webp 1493w",
+   "srcset": "/banner-beltrano-exemplo-20261214-v2-800.webp 800w, /banner-beltrano-exemplo-20261214-v2-1200.webp 1200w, /banner-beltrano-exemplo-20261214-v2.webp 1493w",
    "sub": "Exemplo de patrocinador do Portal LivreSom — auto center",
    "tema": "azul",
    "titulo": "Beltrano Auto Center"

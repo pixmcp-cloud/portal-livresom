@@ -2260,3 +2260,10 @@ Os horários abaixo foram recuperados do registro local de restauração e do hi
 - Novo patrocinador: acrescentar anúncio em publicidade.json com bloco "pagina" (chamada, texto, beneficios, wpp, site opcional) + href /patrocinador/<id>.html e rodar tools/gerar-paginas-patrocinador.py.
 - Auditoria visual PC 1920/tablet 834/mobile 390 (overflow 0, zero erros, links do carrossel conferidos), validações PASS (identidade 326 páginas, municipal), publicação/verificação ao vivo na execução.
 - Complemento 23:51 (Maikon): modelo completo com 3 patrocinadores fictícios de demonstração, claramente exemplo — FULANO Materiais de Construção, CICLANO Pizzaria & Delivery e BELTRANO Auto Center, cada um com banner premium 1493×300 no carrossel (todos os espaços, rotação 3s) + página exclusiva completa, pra mostrar como fica vendido. publicidade.json com 9 anúncios.
+
+## 2026-12-14 23:57 (Brasília) — Feed sem colunista (só Seja colunista) + contraste dos anúncios do rodapé (Maikon)
+- Maikon: "no feed não coloque nada de colunista, só os exemplos fulano etc, deixe só um banner seja colunista .. melhore os anúncios modelo do rodapé as cores e contrastes não estao bons".
+- publicidade.json: patrocine-uma-coluna e patrocine-coluna-exemplo saíram do espaço feed (seguem na área Colunistas; o oficial também no rodapé). No feed, de colunista só o banner Seja colunista; Fulano/Ciclano/Beltrano mantidos.
+- Artes modelo refeitas v2 (banner-fulano/ciclano/beltrano-exemplo-20261214-v2*.webp 800/1200/1493): fundo sólido escuro, nome branco gigante, faixa e CTA dourados com texto escuro, subtítulo em negrito — contraste alto legível no rodapé e no mobile. Páginas de patrocinador regeneradas com as artes novas.
+- portal-extras.js?v=20261214-contraste1: temas dos cartões de texto escurecidos (vermelho/azul/verde/claro), rótulo dourado, subtítulo em negrito branco, CTA dourado, título/sub do rodapé maiores.
+- Auditoria visual e validações na execução; publicação/verificação ao vivo na execução.

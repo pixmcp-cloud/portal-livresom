@@ -67,15 +67,19 @@
       '.pl-ad-slide{flex:0 0 100%;min-width:0;box-sizing:border-box}' +
       '.pl-ad-slide .pl-ad-box{height:100%;box-sizing:border-box}' +
       '.pl-ad-slide img.pl-ad-img{display:block;width:100%;height:auto}' +
-      '.pl-ad-tema-vermelho{background:linear-gradient(100deg,#8f0d1d,#c8102e 55%,#e8a13a 130%)!important;color:#fff!important;border:0!important}' +
+      '.pl-ad-tema-vermelho{background:linear-gradient(100deg,#5c0512,#8f0d1d 60%,#b30d27)!important;color:#fff!important;border:0!important}' +
       '.pl-ad-tema-vermelho .pl-ad-titulo,.pl-ad-tema-vermelho .pl-ad-sub,.pl-ad-tema-vermelho .pl-ad-rotulo{color:#fff}' +
-      '.pl-ad-tema-azul{background:linear-gradient(100deg,#0a1f44,#123a7a 60%,#8a6d1f 135%)!important;color:#fff!important;border:0!important}' +
+      '.pl-ad-tema-azul{background:linear-gradient(100deg,#041236,#0a1f44 60%,#123a7a)!important;color:#fff!important;border:0!important}' +
       '.pl-ad-tema-azul .pl-ad-titulo,.pl-ad-tema-azul .pl-ad-sub,.pl-ad-tema-azul .pl-ad-rotulo{color:#fff}' +
-      '.pl-ad-tema-verde{background:linear-gradient(100deg,#065f46,#059669 60%,#a3e635 140%)!important;color:#fff!important;border:0!important}' +
+      '.pl-ad-tema-verde{background:linear-gradient(100deg,#022c22,#065f46 60%,#047857)!important;color:#fff!important;border:0!important}' +
       '.pl-ad-tema-verde .pl-ad-titulo,.pl-ad-tema-verde .pl-ad-sub,.pl-ad-tema-verde .pl-ad-rotulo{color:#fff}' +
-      '.pl-ad-cta{display:inline-block;margin-top:4px;background:#fff;color:#b30d27;font-weight:900;' +
+      '.pl-ad-cta{display:inline-block;margin-top:4px;background:#ffb000;color:#1a1000;font-weight:900;' +
       'font-size:13px;padding:7px 16px;border-radius:999px}' +
-      '.pl-ad-tema-claro .pl-ad-cta{background:#c8102e;color:#fff}' +
+      '.pl-ad-tema-claro{background:linear-gradient(100deg,#1a0505,#3d0a10 60%,#5c0512)!important;color:#fff!important;border:0!important}' +
+      '.pl-ad-tema-claro .pl-ad-titulo,.pl-ad-tema-claro .pl-ad-sub,.pl-ad-tema-claro .pl-ad-rotulo{color:#fff}' +
+      '.pl-ad-sub{font-weight:700;opacity:1}' +
+      '.pl-ad-rotulo{color:#ffb000!important;font-weight:900;letter-spacing:.08em}' +
+      '.pl-ad-tema-claro .pl-ad-cta{background:#ffb000;color:#1a1000}' +
       '.pl-ad-nav{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;' +
       'border:0;border-radius:50%;background:rgba(0,0,0,.38);color:#fff;font-size:17px;line-height:1;' +
       'cursor:pointer;opacity:0;transition:opacity .25s;z-index:3;padding:0}' +
@@ -90,7 +94,7 @@
       '.pl-banner-rodape .pl-ad-carrossel{flex:1;min-width:0;border-radius:0;overflow:hidden;padding-bottom:12px}' +
       '.pl-banner-rodape .pl-ad-slide .pl-ad-box{background:transparent;border:0;min-height:0;' +
       'padding:0;align-items:flex-start;text-align:left}' +
-      '.pl-banner-rodape .pl-ad-titulo{font-size:16px}.pl-banner-rodape .pl-ad-sub{font-size:12px}' +
+      '.pl-banner-rodape .pl-ad-titulo{font-size:19px;font-weight:900}.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700}' +
       '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
       '.pl-banner-rodape .pl-ad-ponto{background:rgba(255,255,255,.5)}' +
       '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#fff}' +
@@ -346,7 +350,7 @@
         'letter-spacing:.14em;text-transform:uppercase;opacity:.85}' +
         '.pl-banner-rodape .pl-br-titulo{display:block;font-size:16px;font-weight:900;line-height:1.2}' +
         '.pl-banner-rodape .pl-br-sub{display:block;font-size:12px;opacity:.92;line-height:1.3}' +
-        '.pl-banner-rodape .pl-br-btn{flex:none;background:#fff;color:#b30d27;font-weight:900;' +
+        '.pl-banner-rodape .pl-br-btn{flex:none;background:#ffb000;color:#1a1000;font-weight:900;' +
         'font-size:13px;padding:8px 14px;border-radius:999px}' +
         '.pl-banner-rodape .pl-br-x{position:absolute;top:2px;right:4px;width:28px;height:28px;' +
         'border:0;background:transparent;color:#fff;font-size:16px;line-height:1;cursor:pointer;opacity:.9}' +
