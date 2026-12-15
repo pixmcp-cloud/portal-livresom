@@ -35,6 +35,45 @@
     "fixado": true
   },
   {
+    "slug": "forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota",
+    "titulo": "Força-tarefa combate a dengue e a chikungunya e alerta para a esporotricose na Lagoa de Fora",
+    "subtitulo": "Agentes de endemias vistoriaram casas e comércios da Lagoa de Fora e da Vila Matias, eliminaram criadouros do Aedes aegypti e orientaram moradores sobre vacinação e cuidados com gatos com feridas",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-15",
+    "hora": "14:16",
+    "resumo": "Força-tarefa da Secretaria de Saúde de Balneário Gaivota combate a dengue e a chikungunya na Lagoa de Fora e alerta para a esporotricose na região",
+    "imagem": "forca-tarefa-dengue-lagoa-de-fora-agentes-gaivota-20261215.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Foto: Jorge Pimentel",
+    "imagem_tipo": "foto",
+    "corpo": [
+      "A Secretaria de Saúde de Balneário Gaivota, por meio do Setor de Endemias da Vigilância em Saúde, realizou nesta terça-feira (15) mais uma força-tarefa de prevenção e combate à dengue e à chikungunya.",
+      "A mobilização concentrou-se no bairro Lagoa de Fora, na região limítrofe com o município de Sombrio, dando sequência ao cronograma de ações estratégicas nas áreas de divisa da cidade.",
+      "Durante a operação, os agentes de endemias percorreram ruas, residências e estabelecimentos comerciais da região central da Lagoa de Fora e da Vila Matias. Além da vistoria minuciosa e da eliminação de focos e criadouros do mosquito Aedes aegypti, a equipe realizou um trabalho direto de conscientização com os moradores.",
+      "Entre as orientações repassadas à comunidade, os agentes reforçaram a importância de manter a vacinação contra a dengue em dia para o público elegível. Também alertaram sobre os casos de esporotricose na região, com instruções práticas de manejo adequado para tutores de gatos que apresentem feridas.",
+      "O poder público de Balneário Gaivota segue atuando na linha de frente para conter o avanço das arboviroses e proteger a saúde coletiva. E você, está fazendo a sua parte?",
+      "A prevenção mais eficaz começa dentro de casa. Reserve 10 minutos por dia para vistoriar seu quintal, limpar calhas, eliminar água parada em pratos de plantas, garrafas e pneus e manter caixas d'água bem vedadas. Juntos, vencemos o mosquito.",
+      "Fotos e matéria: Jorge Pimentel."
+    ],
+    "fonte_nome": "Jorge Pimentel",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 143,
+    "img_alt": "Agentes de endemias da Prefeitura de Balneário Gaivota durante força-tarefa contra a dengue na Lagoa de Fora",
+    "cidades_keys": [
+      "gaivota",
+      "sombrio"
+    ],
+    "label": "Saúde · Balneário Gaivota · 15/12, 14:16",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana",
     "titulo": "Balneário Arroio do Silva terá Papai Noel na Praia da Caçamba no sábado (19) e na Praça Central no domingo (20)",
     "subtitulo": "Natal na Caçamba acontece das 13h às 17h, com balas e brinquedos infláveis; no domingo, João Cechinel se apresenta a partir das 17h, com o Papai e a Mamãe Noel",
