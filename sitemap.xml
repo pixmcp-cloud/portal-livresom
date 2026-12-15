@@ -2,93 +2,99 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://portal.livresom.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/sobre.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/contato.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/anuncie.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/agenda.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/utilidade.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/expediente.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/autor-maikon-cristian.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/correcoes.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/privacidade.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/transparencia-ia.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/cidades.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/horoscopo.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/videos.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/tempo.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/policia-federal-prende-investigado-sombrio-estupro-vulneravel.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/homem-morto-tiros-arroio-do-silva-outro-ferido-segunda.html</loc>
@@ -1585,6 +1591,48 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/morre-cacique-raoni-94-anos-luto-oficial-tres-dias.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/brasil-reconhece-responsabilidade-chacina-candelaria-33-anos.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/onu-civis-mortos-ucrania-alta-76-por-cento-seis-meses.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/ataques-ia-nasa-80-orgaos-eua-falha-microsoft.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/papa-leao-xiv-primeiros-sete-cardeais-fevereiro.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/cade-processo-meta-ias-rivais-whatsapp.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/empresas-550-bilhoes-dividas-vencem-2027-2028-fitch.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/cidades/ararangua.html</loc>
   </url>
   <url>
@@ -1634,47 +1682,5 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/cidades/turvo.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/morre-cacique-raoni-94-anos-luto-oficial-tres-dias.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/brasil-reconhece-responsabilidade-chacina-candelaria-33-anos.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/onu-civis-mortos-ucrania-alta-76-por-cento-seis-meses.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/ataques-ia-nasa-80-orgaos-eua-falha-microsoft.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/papa-leao-xiv-primeiros-sete-cardeais-fevereiro.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/cade-processo-meta-ias-rivais-whatsapp.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/brasil-e-mundo/empresas-550-bilhoes-dividas-vencem-2027-2028-fitch.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>

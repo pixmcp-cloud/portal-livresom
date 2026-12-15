@@ -988,11 +988,15 @@
     "src": "/audios/timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico.mp3"
   },
   "homem-morto-tiros-arroio-do-silva-outro-ferido-segunda": {
-    "seconds": 52.42,
-    "src": "/audios/homem-morto-tiros-arroio-do-silva-outro-ferido-segunda.mp3"
+    "seconds": 93.25,
+    "src": "/audios/homem-morto-tiros-arroio-do-silva-outro-ferido-segunda-v2.mp3"
   },
   "diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande": {
     "seconds": 88.73,
     "src": "/audios/diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande.mp3"
+  },
+  "policia-federal-prende-investigado-sombrio-estupro-vulneravel": {
+    "seconds": 86.2,
+    "src": "/audios/policia-federal-prende-investigado-sombrio-estupro-vulneravel.mp3"
   }
 }
