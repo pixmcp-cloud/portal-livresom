@@ -2354,3 +2354,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Criado tools/gerar-og-patrocinador.py: OG próprio 1200×630 JPG por patrocinador (og-patrocinador-<id>-20261215.jpg), arte inteira em área segura + título/subtítulo legíveis + Portal LivreSom; gerador de páginas passa a usar esse OG com og:image:width/height/type e twitter:card. Vale pras 10 páginas de patrocinador.
 - Artigos conferidos: capas 1200×800 padrão, WhatsApp corta laterais levemente — mantido (não refazer 255 capas).
 - Validações PASS (identidade 335 páginas, municipal), publicação/verificação ao vivo na execução. WhatsApp pode cachear preview antigo do link já enviado; link novo/atualizado pega a arte nova.
+
+## 2026-12-15 01:20 (Brasília) — OG WhatsApp v2: nome novo + área segura maior (Maikon)
+- Maikon: banner do preview WhatsApp cortado de novo (provável cache do WhatsApp por URL + crop). URL da página intacta, regra mantida.
+- Novo arquivo og-patrocinador-<id>-20261215-v2.jpg (cache-bust) nas 10 páginas de patrocinador; conteúdo concentrado na área central (banner 820px, título até 800px em 1200×630), margens laterais largas — sobrevive a crop central 4:3. Geradores tools/gerar-og-patrocinador.py e gerar-paginas-patrocinador.py atualizados.
+- Simulação de preview conferida visualmente (og-whatsapp-20261215/). Validações PASS (identidade 335 páginas, municipal). Publicação/verificação ao vivo na execução.
