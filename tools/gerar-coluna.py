@@ -209,35 +209,55 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
 <script>document.getElementById('cl-compartilhar').addEventListener('click',async function(){{var dados={{title:document.title,text:document.title,url:'{url}'}};if(navigator.share){{try{{await navigator.share(dados)}}catch(e){{}}}}else{{try{{await navigator.clipboard.writeText(dados.url);this.textContent='Link copiado!'}}catch(e){{}}}}}});</script>
 </body></html>
 """
-    destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(pagina, encoding="utf-8")
-
-    # --- arquivo do colunista: feed "Ler a coluna" (catálogo lê os cartões)
+    # Valide todos os pontos de catálogo antes de escrever qualquer saída.
     pagina_autor = raiz / autor["pagina"]
     html_autor = pagina_autor.read_text(encoding="utf-8")
     card = (f'<a class="fr-artigo-card" data-data="{data_br}" href="/{autor_slug}/{slug}.html">'
             f'<h3>Coluna {numero:02d} — {esc(pacote["titulo"])}</h3>'
             f'<p>{esc(pacote["subtitulo"])} · {data_br}</p></a>\n')
-    if f'href="/{autor_slug}/{slug}.html"' not in html_autor:
-        html_autor = re.sub(r'(<section class="fr-feed"[^>]*>\n)', r"\1" + card, html_autor, count=1)
-        html_autor = re.sub(r'<div class="fr-artigos">.*?</div>\n', "", html_autor, count=1, flags=re.S)
-        pagina_autor.write_text(html_autor, encoding="utf-8")
+    if f'href="/{autor_slug}/{slug}.html"' in html_autor:
+        raise SystemExit("ERRO: catálogo do autor já aponta para essa URL")
+    feed = list(re.finditer(r'<section class="fr-feed"[^>]*>\n', html_autor))
+    if len(feed) == 1:
+        pos = feed[0].end()
+        # Retire somente a mensagem vazia que abre esse feed.
+        resto = re.sub(r'^<div class="fr-artigos">.*?</div>\n', "", html_autor[pos:], count=1, flags=re.S)
+        novo_autor = html_autor[:pos] + card + resto
+    elif not feed:
+        # O perfil original de Franco usa uma seção de estreia, não um feed.
+        estreia = list(re.finditer(r'(<section class="fr-artigos" aria-label="[^"]+">).*?</section>', html_autor, re.S))
+        if len(estreia) != 1 or estreia[0].start() < html_autor.find('id="colunas"') or 'id="colunas"' not in html_autor:
+            raise SystemExit("ERRO: área de artigos do autor não encontrada")
+        m = estreia[0]
+        abertura = m.group(1).replace('class="fr-artigos"', 'class="fr-feed"', 1)
+        novo_autor = html_autor[:m.start()] + abertura + '\n' + card + '</section>' + html_autor[m.end():]
+    else:
+        raise SystemExit("ERRO: área de artigos duplicada")
 
-    # --- card em colunistas.html: "Última coluna"
     pagina_cards = raiz / "colunistas.html"
     html_cards = pagina_cards.read_text(encoding="utf-8")
     ultima = (f'<p class="pl-ultima"><span>Última coluna</span>'
               f'<a href="/{autor_slug}/{slug}.html">Coluna {numero:02d} — {esc(pacote["titulo"])}</a></p>\n')
-    bloco = re.search(rf'(<article class="pl-colunista">\s*<a href="/{re.escape(autor["pagina"])}".*?</article>)',
-                      html_cards, re.S)
-    if bloco:
-        trecho = bloco.group(1)
-        if 'class="pl-ultima"' in trecho:
-            novo = re.sub(r'<p class="pl-ultima">.*?</p>\n', ultima, trecho, count=1, flags=re.S)
-        else:
-            novo = trecho.replace('<p class="pl-acoes">', ultima + '<p class="pl-acoes">', 1)
-        html_cards = html_cards.replace(trecho, novo, 1)
-        pagina_cards.write_text(html_cards, encoding="utf-8")
+    blocos = list(re.finditer(rf'<article class="pl-colunista">\s*<a href="/{re.escape(autor["pagina"])}".*?</article>',
+                             html_cards, re.S))
+    if len(blocos) != 1:
+        raise SystemExit("ERRO: cartão do autor ausente ou duplicado")
+    bloco = blocos[0]
+    trecho = bloco.group(0)
+    if trecho.count('class="pl-ultima"') == 1:
+        novo, n = re.subn(r'<p class="pl-ultima">.*?</p>\n', lambda _: ultima, trecho, count=1, flags=re.S)
+        if n != 1:
+            raise SystemExit("ERRO: cartão de última coluna inconsistente")
+    elif 'class="pl-ultima"' not in trecho and trecho.count('<p class="pl-acoes">') == 1:
+        novo = trecho.replace('<p class="pl-acoes">', ultima + '<p class="pl-acoes">', 1)
+    else:
+        raise SystemExit("ERRO: cartão do autor inconsistente")
+    novos_cards = html_cards[:bloco.start()] + novo + html_cards[bloco.end():]
+
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(pagina, encoding="utf-8")
+    pagina_autor.write_text(novo_autor, encoding="utf-8")
+    pagina_cards.write_text(novos_cards, encoding="utf-8")
 
     registro["artigos"].insert(0, {
         "autor": autor_slug, "numero": numero, "slug": slug,
