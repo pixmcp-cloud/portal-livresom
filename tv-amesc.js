@@ -26,6 +26,6 @@ function draw(){list.replaceChildren();const shown=items.filter(x=>!onlyLocal||p
  fetch('/tv-amesc.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(d=>{
  if(!Array.isArray(d.items))throw Error('catalog');const seen=new Set();items=d.items.filter(x=>{if(!safe(x))return false;const k=x.platform+':'+x.id;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)||Number(priority(b))-Number(priority(a))||a.id.localeCompare(b.id));
  if(!items.length)throw Error('empty');status.textContent=items.length+' vídeos no acervo · '+(d.checked_at?'Última conferência: '+new Date(d.checked_at).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}):'Acervo editorial inicial')+(d.source_errors?.length?' · Algumas fontes indisponíveis; acervo preservado.':'');
- const newest=items.find(x=>x.platform==='youtube'&&x.embed===true&&x.available!==false)||items[0];choose(newest)
+ choose(items[0])
  }).catch(()=>{status.textContent='Catálogo indisponível no momento. Vídeo anterior preservado.'});
 })();
