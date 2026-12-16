@@ -3252,3 +3252,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-16 16:50 — Colunistas: deploy/cache atrasado, bump de service worker
 - Maikon: "nada mudou"; ao vivo colunistas.html antiga (Artigos/Conhecer) e Brasil e Mundo 15:35, embora main tivesse 304a651 e 7b930d1 (colunistas.html 18044 bytes sha256 328421b7, só Ler a coluna, grade 3 colunas 9/16).
 - Causa: deploy/CDN Hostinger atrasado. Bump SW para portal-livresom-v20261216-colunistas3col1 (commit 59681d8) p/ forçar deploy e limpar cache do aparelho; URL inalterada.
+
+## 2026-12-16 16:52 — Publicador de colunas: slug do autor normalizado (KeyError 'maikon-cristian')
+- Causa exata: o cadastro privado do editor grava autor `maikon-cristian`, mas `colunas.json`/página/diretório usam o slug canônico `maikon`; o publicador quebrava com `KeyError: 'maikon-cristian'` a cada rodada no pedido já enfileirado do Maikon (Village Dunas).
+- Correção na raiz, sem tocar Franco/Pimentel: alias canônico `maikon-cristian → maikon` em `tools/preparar-publicacao-coluna.py` (entrada normaliza autor e foto, aceita payload antigo e novo — o pedido enfileirado publica sozinho na rodada seguinte após reenviar o módulo), `portal-publicacao-privada.php` (payload/foto e conferência de recibo/URL já canônicos) e `portal-profissional-lib.php` (temas do autor). Commits f3f8f90, ef65028, 078f242.
+- Teste local com pacote equivalente (autor `maikon-cristian`, mesmo id do pedido): staged com 5 arquivos, página `maikon/coluna-38badce73be5b6eabc2d791df875414e.html`, catálogo com autor `maikon`; franco/pimentel/maikon inalterados. Gate: portal_identity --check e editorial_municipal exit 0.
+- Pendente operacional: reenviar só `preparar-publicacao-coluna.py` corrigido à área privada da Hostinger (raiz de column-publisher-20261216/ e tools/); PHP já vai pelo deploy da main.
