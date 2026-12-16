@@ -262,7 +262,7 @@ def render_card(a):
             <p class="img-caption">{esc(a.get('imagem_credito', 'Imagem ilustrativa'))}</p>
           <div class="news-card-body">
             <span class="section-label">{esc(label(a))}</span>
-            <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+            {byline_html(x)}
             <h3><a href="noticias/{esc(a['slug'])}.html">{esc(a['titulo'])}</a></h3>
             <p>{esc(resumo)}</p>
             <p class="source">{fonte_html(a)}</p>
@@ -400,6 +400,48 @@ def relacionadas(a, artigos):
     return "\n".join(cards)
 
 
+AUTORES_COLUNISTAS = {
+    "Maikon Cristian": ("/maikon.html", "/maikon-cristian-colunista-20261216-480.webp"),
+    "Franco Vasconcellos e Souza": ("/franco.html", "/franco-vasconcellos-colunista-20261215-480.webp"),
+    "Jorge Luis Pimentel": ("/pimentel.html", "/jorge-pimentel-colunista-20261215-480.webp"),
+}
+
+
+def autor_nome(a):
+    return a.get("autor") or "Maikon Cristian"
+
+
+def autor_url(a):
+    if a.get("autor_url"):
+        return a["autor_url"]
+    return AUTORES_COLUNISTAS.get(autor_nome(a), ("/autor-maikon-cristian.html", ""))[0]
+
+
+def autor_foto(a):
+    # Miniatura redonda do autor junto à assinatura (ordem do Maikon
+    # 16/12/2026): só quando o registro declara o autor, para não
+    # alterar matérias antigas em massa numa regeneração.
+    if a.get("autor_foto"):
+        return a["autor_foto"]
+    if a.get("autor"):
+        return AUTORES_COLUNISTAS.get(a["autor"], ("", ""))[1]
+    return ""
+
+
+def byline_html(a):
+    nome = autor_nome(a)
+    foto = autor_foto(a)
+    img = ""
+    if foto:
+        img = (f'<img class="autor-miniatura" src="{esc(foto)}" '
+               f'alt="{esc(nome)}" width="36" height="36" loading="lazy" '
+               'style="width:36px;height:36px;border-radius:50%;'
+               'object-fit:cover;object-position:center top;'
+               'vertical-align:middle;margin-right:8px">')
+    return (f'<p class="byline">{img}Por <a href="{esc(autor_url(a))}">'
+            f'{esc(nome)}</a> — Portal LivreSom</p>')
+
+
 def json_ld(a):
     img_url = f"{SITE_URL}/images/{a['imagem']}"
     dados = {
@@ -411,9 +453,9 @@ def json_ld(a):
         "image": [img_url],
         "datePublished": data_iso(a),
         "dateModified": data_iso(a),
-        "author": {"@type": "Person", "name": "Maikon Cristian",
-                   "@id": f"{SITE_URL}/autor-maikon-cristian.html#person",
-                   "url": f"{SITE_URL}/autor-maikon-cristian.html"},
+        "author": {"@type": "Person", "name": autor_nome(a),
+                   "@id": f"{SITE_URL}{autor_url(a)}#person",
+                   "url": f"{SITE_URL}{autor_url(a)}"},
         "publisher": {"@type": "NewsMediaOrganization",
                       "@id": f"{SITE_URL}/#organization",
                       "name": "Portal LivreSom",
@@ -441,11 +483,12 @@ def render_artigo(a, artigos):
     # v3 detecta a meta e mostra o player de MP3 (com fallback p/ voz do
     # aparelho). Sem MP3, sem meta — o leitor usa só a voz do aparelho.
     # NÃO inserir caixa #pl-audio aqui: o leitor v3 a cria sozinho.
-    audio_path = BASE / "audios" / f"{a['slug']}.mp3"
+    audio_nome = a.get("audio") or f"{a['slug']}.mp3"
+    audio_path = BASE / "audios" / audio_nome
     if audio_path.exists():
         audio_meta = (
             f'<meta name="portal:audio" '
-            f'content="/audios/{a["slug"]}.mp3">'
+            f'content="/audios/{audio_nome}">'
         )
     else:
         audio_meta = ""
@@ -504,8 +547,7 @@ def render_artigo(a, artigos):
             f"{esc(a['cidade'])}</a> / ", 1)
     tpl = tpl.replace(
         '<p class="byline">Por Maikon Cristian — Portal LivreSom</p>',
-        '<p class="byline">Por <a href="/autor-maikon-cristian.html">'
-        'Maikon Cristian</a> — Portal LivreSom</p>', 1)
+        byline_html(a), 1)
     if "portal-extras" not in tpl:
         tpl = tpl.replace(
             "</head>",
