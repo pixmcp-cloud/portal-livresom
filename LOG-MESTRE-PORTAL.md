@@ -2810,5 +2810,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Instagram: carrossel 20261215-1958 segue em fila do limite diário (429) para 2026-12-16 08:00; matéria entra na fila atrás das anteriores, sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h, rotina separada). Texto do canal do WhatsApp incluído no reporte. IndexNow após conferência ao vivo.
 - Validações: portal_identity --check PASS (519 páginas), editorial_municipal PASS (281 registros), verify_portal PASS — todos exit 0 antes do push. Conferência ao vivo e commit na execução.
 - Pendência mantida: utilidade.html com dados de 12/12/2026 aguarda renovação com fonte oficial (interdição de Criciúma vencida em 13/12); agenda.html com cards válidos a partir de 16/12/2026.
-
-- 16/12/2026 01:02:43 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Conferência ao vivo da edição das 01h: página 200 (15.551 bytes, igual à local), capa 200 (94.418 bytes), MP3 200 audio/mpeg (532.269 bytes, igual ao local), noticias.json com 281 registros e Alpha fixada primeiro, feed.xml com a matéria da UTI Neonatal como primeira entrada. IndexNow pingado com a URL nova (resultado na execução). Commit da edição: b19024cdeae5.
