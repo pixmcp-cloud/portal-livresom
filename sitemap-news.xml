@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/casa-da-cultura-sombrio-850-alunos-21-oficinas-balanco-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00-03:00</news:publication_date>
+      <news:title>Casa da Cultura de Sombrio atende mais de 850 alunos em 21 oficinas em 2026</news:title>
+      <news:keywords>Sombrio, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ponte-boca-do-pique-meleiro-65-por-cento-conclusao-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00-03:00</news:publication_date>
+      <news:title>Ponte de Boca do Pique, em Meleiro, chega a 65% de execução e tem conclusão prevista para 2027</news:title>
+      <news:keywords>Meleiro, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/br-101-laguna-bloqueio-total-quinta-17-noite-icamento-vigas-passarela.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00-03:00</news:publication_date>
+      <news:title>BR-101 Sul terá bloqueio total em Laguna na noite de quinta (17) para içamento de vigas de passarela</news:title>
+      <news:keywords>Região, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/angel-dennis-emociona-seminario-internacional-desporto-escolar-meleiro.html</loc>
     <news:news>
       <news:publication>
@@ -706,42 +742,6 @@
       <news:publication_date>2026-12-14T17:00:00-03:00</news:publication_date>
       <news:title>Núcleo de Mulheres da CERSUL encerra as atividades de 2026 e segue como voluntário na programação de Natal</news:title>
       <news:keywords>Morro Grande, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-saude-horarios-especiais-fim-de-ano.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:00:00-03:00</news:publication_date>
-      <news:title>Saúde de Balneário Gaivota divulga horários de fim de ano: dia 24 até as 17h, 29 feriado e 30 e 31 ponto facultativo</news:title>
-      <news:keywords>Balneário Gaivota, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-operacao-quinta-roda-prf-carretas-adulteradas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:00:00-03:00</news:publication_date>
-      <news:title>Operação Quinta Roda: PRF e Polícia Civil cumprem mandados em transportadora de Araranguá investigada por adulterar carretas roubadas</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:00:00-03:00</news:publication_date>
-      <news:title>Cremers aponta plantões de até 96 horas na maternidade do Hospital Nossa Senhora dos Navegantes, em Torres</news:title>
-      <news:keywords>Torres, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>
