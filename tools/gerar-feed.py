@@ -107,7 +107,7 @@ def gerar(records, limite=50):
         linhas.append(f"<link>{escape(link)}</link>")
         linhas.append(f'<guid isPermaLink="true">{escape(link)}</guid>')
         linhas.append(f"<pubDate>{pub_date(r)}</pubDate>")
-        linhas.append("<dc:creator>Maikon Cristian</dc:creator>")
+        linhas.append(f"<dc:creator>{escape(r.get('autor') or 'Maikon Cristian')}</dc:creator>")
         if r.get("categoria"):
             linhas.append(f"<category>{escape(r['categoria'])}</category>")
         if r.get("cidade"):
