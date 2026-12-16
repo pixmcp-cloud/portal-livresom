@@ -28,7 +28,9 @@ html.pl-public-internal body .masthead .main-nav.pl-nav-ready svg{width:18px;hei
 html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-item[href="/"]{order:-4}
 html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-item[href="/?categoria=politica"]{order:-3}
 html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-item[href="/?categoria=esporte"]{display:flex!important;order:-2}
-html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-item[href="/tempo.html"]{order:-1}
+/* Mobile: mesma ordem fixa da home, independentemente da editoria ativa. */
+html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-item[href="/colunistas.html"]{order:-1}
+html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-item.pl-nav-extra{order:1}
 html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-more{order:0}
 }
 html.pl-public-internal main,html.pl-public-internal .cid-main,html.pl-public-internal .wx-main{color:var(--pl-ink)}

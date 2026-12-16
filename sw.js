@@ -80,8 +80,8 @@ self.addEventListener('fetch', function (event) {
     url.pathname === '/';
   if (ehDocumento) { event.respondWith(networkFirst(request)); return; }
 
-  // LivreSom login: revalidate only navigation, including future Muse menu updates.
-  if (url.pathname === '/portal-nav.js') { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
+  // LivreSom: revalidar assets compartilhados do menu e da conta, sem cache de versões antigas.
+  if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
 
   var versionado = /[?&]v=/.test(url.search);
   var estatico = /\.(?:css|js|png|jpe?g|webp|gif|svg|ico|woff2?)$/i.test(url.pathname);
