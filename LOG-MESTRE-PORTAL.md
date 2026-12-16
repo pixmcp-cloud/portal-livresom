@@ -2829,3 +2829,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Pendência mantida: utilidade.html com dados de 12/12/2026 aguarda renovação com fonte oficial (interdição de Criciúma vencida em 13/12); agenda.html com cards válidos a partir de 16/12/2026.
 
 - 16/12/2026 02:02:35 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 3 fontes consultadas; 1 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Conferência ao vivo da edição das 02h: página 200 (15.528 bytes, igual à local), capa 200 (119.632 bytes), MP3 200 audio/mpeg (698.349 bytes, igual ao local), noticias.json com 282 registros e Alpha fixada primeiro, feed.xml com a matéria das multas por descarte irregular como primeira entrada. IndexNow pingado com a URL nova (HTTP 200). Commit da edição: d15ae454e70c.
