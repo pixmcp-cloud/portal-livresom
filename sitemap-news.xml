@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:00:00-03:00</news:publication_date>
+      <news:title>Super El Niño não é só natural e 2026 pode ser o ano mais quente já registrado, alerta James Hansen</news:title>
+      <news:keywords>Sombrio, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/medicos-hospital-regional-ararangua-vitoria-judicial-fgts-multas-simesc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:00:00-03:00</news:publication_date>
+      <news:title>Médicos do Hospital Regional de Araranguá garantem na Justiça indenização de 40% do FGTS e multas trabalhistas</news:title>
+      <news:keywords>Araranguá, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/geovana-benedet-zanette-presidente-camara-criciuma-2027-mesa-diretora.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:00:00-03:00</news:publication_date>
+      <news:title>Geovana Benedet Zanette é eleita presidente da Câmara de Criciúma para 2027</news:title>
+      <news:keywords>Criciúma, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/criciuma-rede-municipal-selo-petronilha-mec-segunda-vez-educacao-antirracista.html</loc>
     <news:news>
       <news:publication>

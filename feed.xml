@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 09:03:10 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 13:06:50 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Super El Niño não é só natural e 2026 pode ser o ano mais quente já registrado, alerta James Hansen</title>
+<link>https://portal.livresom.com/noticias/super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul.html</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Clima</category>
+<category>Sombrio</category>
+<description>Análise do climatologista da Universidade Columbia, divulgada pela MetSul Meteorologia, aponta oceanos mais aquecidos e maior potencial para tempestades, chuvas extremas e inundações; 2027 poderá superar a marca. O atual Super El Niño não é apenas um fenômeno natural: ele estaria sendo intensificado pelo aquecimento global provocado pelas atividades humanas. O alerta é do climatologista James Hansen, da Universidade Columbia, em análise divulgada nesta quarta-feira (16) pela MetSul Meteorologia. Segundo Hansen, 2026 deverá ser o ano mais quente já registrado e 2027 poderá superar a marca, com oceanos mais aquecidos e maior potencial para tempestades, chuvas extremas e inundações.</description>
+<enclosure url="https://portal.livresom.com/images/praia-verao-calor-multidao-mar-20261216.webp" length="104602" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/praia-verao-calor-multidao-mar-20261216.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Médicos do Hospital Regional de Araranguá garantem na Justiça indenização de 40% do FGTS e multas trabalhistas</title>
+<link>https://portal.livresom.com/noticias/medicos-hospital-regional-ararangua-vitoria-judicial-fgts-multas-simesc.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/medicos-hospital-regional-ararangua-vitoria-judicial-fgts-multas-simesc.html</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Araranguá</category>
+<description>Ação coletiva do SIMESC, ajuizada em 2018 após o fim do contrato de gestão da SPDM, está em fase de execução, com cálculos homologados e execução coletiva autorizada desde 2024. Os médicos que atuaram no Hospital Regional de Araranguá durante a gestão da Associação Paulista para o Desenvolvimento da Medicina, a SPDM, têm assegurado na Justiça o direito à indenização de 40% sobre o FGTS e às multas trabalhistas previstas nos artigos 467 e 477 da CLT. A conquista da Assessoria Jurídica Trabalhista do Sindicato dos Médicos do Estado de Santa Catarina, o SIMESC, foi divulgada nesta quarta-feira (16).</description>
+<enclosure url="https://portal.livresom.com/images/medicos-jaleco-corredor-hospital-20261216.webp" length="86060" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/medicos-jaleco-corredor-hospital-20261216.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Geovana Benedet Zanette é eleita presidente da Câmara de Criciúma para 2027</title>
+<link>https://portal.livresom.com/noticias/geovana-benedet-zanette-presidente-camara-criciuma-2027-mesa-diretora.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/geovana-benedet-zanette-presidente-camara-criciuma-2027-mesa-diretora.html</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Política</category>
+<category>Criciúma</category>
+<description>Chapa da vereadora do PSD venceu por 12 votos a 4 a candidatura de Obadias Benones (PL); posse da nova Mesa Diretora está prevista para 1º de janeiro de 2027. A vereadora Geovana Benedet Zanette, do PSD, foi eleita presidente da Câmara de Vereadores de Criciúma para 2027. A votação ocorreu na terça-feira (15) e a chapa liderada por ela recebeu 12 votos favoráveis, contra quatro da candidatura encabeçada por Obadias Benones, do PL.</description>
+<enclosure url="https://portal.livresom.com/images/plenario-camara-municipal-votacao-20261216.webp" length="112022" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/plenario-camara-municipal-votacao-20261216.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Rede municipal de Criciúma recebe pela segunda vez o Selo Petronilha do MEC</title>
 <link>https://portal.livresom.com/noticias/criciuma-rede-municipal-selo-petronilha-mec-segunda-vez-educacao-antirracista.html</link>
@@ -575,42 +611,6 @@
 <description>Cerimônia na sede da 3ª Companhia do 9º Batalhão de Bombeiro Militar contou com o prefeito Delci Dimer, o vice André Pozzi e o novo comandante da companhia, Capitão Sanhudo. A formatura de mais uma turma do Projeto Bombeiro Mirim reuniu estudantes das escolas municipais Santa Rita e Manoel Oliveira Carneiro, em Torres. A solenidade foi realizada na sede da 3ª Companhia do 9º Batalhão de Bombeiro Militar e contou com a presença do prefeito Delci Dimer, do vice-prefeito André Pozzi e do vereador Gimi.</description>
 <enclosure url="https://portal.livresom.com/images/torres-bombeiro-mirim-formatura-2026.webp" length="89658" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-bombeiro-mirim-formatura-2026.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Núcleo de Mulheres da CERSUL encerra as atividades de 2026 e segue como voluntário na programação de Natal</title>
-<link>https://portal.livresom.com/noticias/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.html</guid>
-<pubDate>Mon, 14 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidades</category>
-<category>Morro Grande</category>
-<description>Confraternização na noite de 9 de dezembro teve dinâmica de amigo-elogio e homenagem às integrantes; grupo realizou o 1º Workshop Feminino ao longo do ano. O Núcleo de Mulheres da CERSUL realizou na noite de 9 de dezembro o encontro de encerramento das atividades de 2026, em clima de confraternização, integração e valorização dos vínculos construídos ao longo do ano. A noite contou com uma dinâmica de amigo-elogio, em que cada participante reconheceu qualidades das colegas, e terminou com uma homenagem da cooperativa a cada integrante.</description>
-<enclosure url="https://portal.livresom.com/images/cersul-nucleo-mulheres-encerramento-2026.webp" length="104278" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/cersul-nucleo-mulheres-encerramento-2026.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Saúde de Balneário Gaivota divulga horários de fim de ano: dia 24 até as 17h, 29 feriado e 30 e 31 ponto facultativo</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-saude-horarios-especiais-fim-de-ano.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-saude-horarios-especiais-fim-de-ano.html</guid>
-<pubDate>Mon, 14 Dec 2026 16:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Balneário Gaivota</category>
-<description>Cronograma vale para as Estratégias Saúde da Família, o Tratamento Fora do Domicílio e as Farmácias Municipais; dia 28 o atendimento é em horário normal. ⏳ Validade deste aviso: horários especiais de fim de ano de 24/12/2026 a 31/12/2026 (Secretaria Municipal de Saúde de Balneário Gaivota). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-saude-horarios-fim-de-ano.webp" length="108968" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-saude-horarios-fim-de-ano.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Operação Quinta Roda: PRF e Polícia Civil cumprem mandados em transportadora de Araranguá investigada por adulterar carretas roubadas</title>
-<link>https://portal.livresom.com/noticias/ararangua-operacao-quinta-roda-prf-carretas-adulteradas.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-operacao-quinta-roda-prf-carretas-adulteradas.html</guid>
-<pubDate>Mon, 14 Dec 2026 16:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Araranguá</category>
-<description>Foram dez mandados de busca e apreensão em quatro estados, metade deles em um mesmo complexo empresarial em Araranguá; veículos com indícios de adulteração passarão por perícia. Uma transportadora com complexo empresarial em Araranguá é alvo de investigação por suspeita de adulterar os sinais de identificação de carretas provenientes de roubos, para utilizá-las nas próprias operações comerciais ou destiná-las à revenda. A Polícia Rodoviária Federal (PRF) e a Polícia Civil deflagraram na manhã desta segunda-feira (14) a Operação Quinta Roda, com ações em quatro estados.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-operacao-quinta-roda-carretas.webp" length="102012" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-operacao-quinta-roda-carretas.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
