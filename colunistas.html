@@ -31,12 +31,37 @@
 .pl-conhecer-btn:hover{transform:translateY(-1px)}
 @media(max-width:560px){.pl-acoes{flex-direction:column}.pl-ler,.pl-conhecer-btn{width:100%;box-sizing:border-box}}
 @media(max-width:560px){.pl-colunista{grid-template-columns:1fr}.pl-colunista img{max-width:280px;margin:auto}}
-.pl-capa-oficial{margin:0 0 18px}.pl-capa-oficial img{display:block;width:100%;height:auto;border-radius:14px}</style><meta name="theme-color" content="#0a0a0a">
+.pl-capa-oficial{margin:0 0 18px}.pl-capa-oficial img{display:block;width:100%;height:auto;border-radius:14px}
+.pl-colunistas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0;align-items:stretch}
+.pl-colunistas-grid .pl-colunista{display:flex;flex-direction:column;gap:0;margin:0;padding:14px;aspect-ratio:9/16;overflow:hidden}
+.pl-colunistas-grid .pl-colunista>a{display:block}
+.pl-colunistas-grid .pl-colunista img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:12px}
+.pl-colunistas-grid .pl-colunista>div{display:flex;flex-direction:column;flex:1;min-height:0}
+.pl-colunistas-grid .pl-colunista h3{font-size:20px;line-height:1.2;margin:12px 0 4px}
+.pl-colunistas-grid .pl-cred{font-size:13.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pl-colunistas-grid .pl-colunista>div>p:not(.pl-cred):not(.pl-ultima):not(.pl-acoes){display:none}
+.pl-colunistas-grid .pl-ultima{margin:8px 0!important;padding:4px 0 4px 9px}
+.pl-colunistas-grid .pl-ultima a{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pl-colunistas-grid .pl-acoes{margin-top:auto;padding-top:10px}
+.pl-colunistas-grid .pl-ler{width:100%;box-sizing:border-box;font-size:15px;padding:12px 8px;min-height:44px}
+@media(max-width:700px){
+.pl-wrap{padding-left:10px;padding-right:10px}
+.pl-colunistas-grid{gap:8px}
+.pl-colunistas-grid .pl-colunista{padding:8px;border-radius:12px}
+.pl-colunistas-grid .pl-colunista img{border-radius:9px}
+.pl-colunistas-grid .pl-colunista h3{font-size:14.5px;margin:8px 0 3px;overflow-wrap:break-word}
+.pl-colunistas-grid .pl-cred{font-size:11px;-webkit-line-clamp:3}
+.pl-colunistas-grid .pl-ultima span{font-size:9.5px}
+.pl-colunistas-grid .pl-ultima a{font-size:11.5px;-webkit-line-clamp:4}
+.pl-colunistas-grid .pl-ler{font-size:12.5px;padding:10px 4px;gap:4px}
+}
+</style><meta name="theme-color" content="#0a0a0a">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap"><figure class="pl-capa-oficial"><img src="/capa-colunistas-oficial-maikon-20261214-1200.webp" srcset="/capa-colunistas-oficial-maikon-20261214-800.webp 800w, /capa-colunistas-oficial-maikon-20261214-1200.webp 1200w, /capa-colunistas-oficial-maikon-20261214.webp 1752w" sizes="(max-width:768px) 100vw, 860px" width="1752" height="544" fetchpriority="high" alt="Portal LivreSom — Colunistas: opiniões, análises e especialistas da região"></figure><p class="ed-kicker">OPINIÃO E ESPECIALISTAS DA REGIÃO</p><h1>Colunistas do Portal LivreSom</h1>
 <p>Quem vive a região da AMESC explicando a região: profissionais de Sombrio, Balneário Gaivota, Araranguá e dos 17 municípios cobertos pelo portal escrevem aqui, com nome, foto e assinatura — a visão de quem conhece o assunto de perto e vive a nossa região.</p>
 <h2>Nossos colunistas</h2>
+<div class="pl-colunistas-grid">
 <article class="pl-colunista">
 <a href="/franco.html" aria-label="Conheça Franco Vasconcellos e Souza"><img src="/franco-vasconcellos-colunista-20261215-480.webp" width="480" height="600" loading="lazy" alt="Franco Vasconcellos e Souza, colunista do Portal LivreSom"></a>
 <div>
@@ -65,6 +90,7 @@
 <p class="pl-acoes"><a class="pl-ler" href="/maikon.html#colunas">📰 Ler a coluna</a></p>
 </div>
 </article>
+</div>
 <h2>Áreas das colunas</h2>
 <div class="pl-grid">
 <div class="pl-area"><h3>⚖️ Direito</h3><p>Seus direitos no dia a dia: consumidor, trabalho, família e previdência, em linguagem simples.</p></div>
