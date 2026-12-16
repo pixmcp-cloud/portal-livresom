@@ -99,12 +99,12 @@ def main():
                     except OSError: time.sleep(.1)
                 a=client()
                 status,_,body=get(a,url)
-                assert status==200 and "Enviar para revisão" in body and "Publicar na coluna</button>" not in body
+                assert status==200 and "Enviar para revisão" in body and "Publicar Agora</button>" not in body
                 assert "Publicação direta ainda indisponível" in post(a,url,{**form(body),"action":"publish"})[2]
                 (private/"column-direct-qa.enabled").touch()
                 assert get(client(),url,"3")[0]==403
                 body=get(a,url)[2]
-                assert "Publicar na coluna</button>" in body and "Enviar para revisão" not in body
+                assert "Publicar Agora</button>" in body and "Enviar para revisão" not in body
                 row={**form(body),"title":"Coluna de teste","subtitle":"Subtítulo","body":"Texto de teste","tema":"humor","caption":"Legenda","credit":"Crédito","action":"publish"}
                 generated=private/"professional-v1"
                 assert "Sessão inválida" in post(a,url,{**row,"csrf":"invalid"},photo=FIXTURE_PNG)[2]
