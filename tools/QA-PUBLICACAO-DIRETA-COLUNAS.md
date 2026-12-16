@@ -75,3 +75,22 @@ após salvar, ainda existe rascunho; se outra sessão editar no intervalo, a
 revisão impede que um instantâneo errado seja publicado. Antes da ativação,
 validar a recuperação de falhas e incluir edição 24h, exclusão 48h e auditoria.
 Nenhuma mudança da branch de publicação direta entrou na main.
+
+## Continuação · 16/12/2026 depois das 15h13 BRT
+
+O publicador de QA já consome um pedido privado, publica os cinco arquivos
+em remoto Git local sem forçar push, e só registra recibo após verificar em HTTP
+a página, a foto e os três pontos de listagem. O teste de integração mostrou:
+Git avançou mas, com a página ausente ou publicação parcial, ficou aguardando;
+após a sincronização de todos os arquivos o recibo foi criado; retentativas não
+duplicaram o commit e o pedido original ficou intacto. Roda com
+`python tools/test-publicar-fila-coluna-qa.py`. O código está restrito a Git bare
+local e HTTP loopback; ainda não há integração ativa com Hostinger/GitHub.
+
+Conferido pelo Commander no Codex do PC: conector Hostinger configurado,
+transporte streamable HTTP e status literal `Not logged in`. O checkpoint
+histórico de login bem-sucedido não comprova a sessão atual. Uma leitura no Codex
+não confirmou cron/publicador nem permissões de deploy. Próxima ação real é
+reautorizar a conexão já existente e verificar os recursos do plano e os dados
+do deploy oficial. Não foi habilitado botão direto, publicado rascunho, alterada
+main ou mexido no trabalho da Muse.
