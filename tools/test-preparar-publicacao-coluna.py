@@ -20,6 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SPEC = spec_from_file_location("preparar_coluna", ROOT / "tools/preparar-publicacao-coluna.py")
 WORKER = module_from_spec(SPEC)
 SPEC.loader.exec_module(WORKER)
+SPEC_GIT = spec_from_file_location("commit_coluna", ROOT / "tools/commit-publicacao-coluna.py")
+G = module_from_spec(SPEC_GIT)
+SPEC_GIT.loader.exec_module(G)
 
 PHP_FIXTURE = """<?php
 define('LS_PRO_CONTEXT', true);
@@ -132,6 +135,54 @@ class TestBridge(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.preparar()
         self.assertEqual((self.out / "manifesto.json").read_bytes(), old)
+
+    def init_git(self):
+        def cmd(*args): return G.git(self.site,*args)
+        cmd("init","-b","main")
+        cmd("config","user.email","fixture@example.invalid")
+        cmd("config","user.name","Fixture de QA")
+        cmd("add",".")
+        cmd("commit","-m","Base")
+        base=cmd("rev-parse","HEAD")
+        cmd("checkout","--detach",base)
+        return base
+
+    def test_git_publica_lote_em_remoto_local(self):
+        base=self.init_git()
+        bare=self.tmp/"remote.git"
+        G.git(self.tmp,"clone","--bare",str(self.site),str(bare))
+        self.preparar()
+        head=G.criar_commit(self.site,self.out,base)
+        G.git(self.site,"push",str(bare),head+":refs/heads/main")
+        self.assertEqual(G.git(bare,"rev-parse","refs/heads/main"),head)
+        files=G.git(self.site,"diff-tree","--no-commit-id","--name-only","-r",head).splitlines()
+        self.assertEqual(len(files),5)
+        self.assertNotIn("feed.xml",files)
+        self.assertNotIn("noticias.json",files)
+
+    def test_git_preserva_edicao_concorrente(self):
+        base=self.init_git()
+        bare=self.tmp/"remote.git"
+        muse=self.tmp/"muse-local"
+        G.git(self.tmp,"clone","--bare",str(self.site),str(bare))
+        G.git(self.tmp,"clone",str(bare),str(muse))
+        self.preparar()
+        head=G.criar_commit(self.site,self.out,base)
+        (muse/"noticias.json").write_text('{"edicao":"mais recente"}')
+        G.git(muse,"-c","user.email=fixture@example.invalid","-c","user.name=Muse simulada","commit","-am","Edição concorrente QA")
+        G.git(muse,"push","origin","main")
+        with self.assertRaises(subprocess.CalledProcessError):
+            G.git(self.site,"push",str(bare),head+":refs/heads/main")
+        self.assertEqual(G.git(bare,"show","main:noticias.json"),'{"edicao":"mais recente"}')
+
+    def test_git_recusa_preimagem_alterada_sem_editar_checkout(self):
+        self.preparar()
+        p=self.site/"franco.html"
+        p.write_text(p.read_text()+"\\n<!-- revisão editorial nova -->")
+        base=self.init_git()
+        with self.assertRaises(ValueError):
+            G.criar_commit(self.site,self.out,base)
+        self.assertEqual(G.git(self.site,"status","--porcelain=v1"),"")
 
 
 if __name__ == "__main__":
