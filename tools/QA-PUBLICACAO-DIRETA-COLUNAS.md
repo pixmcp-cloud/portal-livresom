@@ -19,3 +19,15 @@ Não houve alteração em produção, publicação de teste real ou alteração 
 transporte privado de um pacote pelo servidor autenticado, sem credencial no
 navegador, com autorização por autoria e idempotência. Não exibir sucesso de
 publicação até confirmar a URL final. Preservar main editorial e registrar o evento.
+
+## Continuação, 16/12 às 14h31 BRT
+
+O print do titular mostra a versão nova de prévia/upload, mas o botão de publicação
+em produção continua em revisão. Nesta branch `portal-publicacao-privada.php` forma
+uma solicitação no armazenamento privado a partir do rascunho do autor autenticado.
+Sem rota nova, sem chamada em produção. Somente o módulo e o teste da fila entraram
+na branch; 23 verificações no PHP local (autoria, leitor negado, versão, dados da foto,
+permissões, legenda/crédito e idempotência). Para retomar: não refazer essa camada.
+Falta o publicador persistente que leia a fila e use a publicação oficial, edições e
+exclusões, ligar a ação POST com CSRF e confirmar URL e catálogo ao vivo. A data de
+publicação deve vir do publicador, nunca do instante em que entrou na fila.
