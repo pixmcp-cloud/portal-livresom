@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
+      <news:title>Moradores de quatro bairros de Sombrio podem ficar sem água entre quinta à noite e sexta de manhã</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
+      <news:title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/dic-ararangua-falsos-roubos-fraudes-bancos-seguradoras-arroio-do-silva.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
+      <news:title>Esquema de falsos roubos contra bancos e seguradoras passaria de R$ 500 mil, aponta investigação da DIC de Araranguá</news:title>
+      <news:keywords>Balneário Arroio do Silva, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/policia-civil-ararangua-incinera-1-5-tonelada-drogas-sangao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
+      <news:title>Polícia Civil de Araranguá incinera uma tonelada e meia de drogas apreendidas</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/secretario-meio-ambiente-gaivota-registra-bo-ameacas-notificacao-dunas.html</loc>
     <news:news>
       <news:publication>
@@ -742,30 +790,6 @@
       <news:publication_date>2026-12-14T21:00:00-03:00</news:publication_date>
       <news:title>Polícia Federal prende em Sombrio investigado por estupro de vulnerável e abuso sexual infantil na internet</news:title>
       <news:keywords>Sombrio, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/homem-morto-tiros-arroio-do-silva-outro-ferido-segunda.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:00:00-03:00</news:publication_date>
-      <news:title>Homem de 25 anos é morto a tiros em Balneário Arroio do Silva; dois suspeitos são presos em Araranguá</news:title>
-      <news:keywords>Balneário Arroio do Silva, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:00:00-03:00</news:publication_date>
-      <news:title>Diocese de Criciúma anuncia mudanças em paróquias para 2027, com trocas em Passo de Torres, Jacinto Machado e Morro Grande</news:title>
-      <news:keywords>Passo de Torres, Comunidade</news:keywords>
     </news:news>
   </url>
 </urlset>
