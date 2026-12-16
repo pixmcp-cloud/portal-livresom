@@ -2906,3 +2906,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Validações: portal_identity --check PASS (566 páginas), editorial_municipal PASS (286 registros), verify_portal PASS — todos exit 0 antes do push. Conferência ao vivo e commit na execução.
 
 - 16/12/2026 07:03:36 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Conferência ao vivo da edição das 07h: página 200 (15.847 bytes, igual à local), capa 200 image/webp, MP3 200 audio/mpeg (534.573 bytes local), noticias.json com 286 registros e Alpha fixada primeiro, feed.xml com a matéria da Seara como primeira entrada. IndexNow HTTP 200 com a URL nova. Commit da edição: 30265e3b85e7.
