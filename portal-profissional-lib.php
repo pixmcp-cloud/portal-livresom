@@ -24,6 +24,20 @@ function pro_admin(?array $u):bool{return ($u['role']??'')==='admin';}
 function pro_author(?array $u,array $authors):?string{
  $id=$u['author']??null;return in_array($u['role']??'',['admin','columnist'],true)&&is_string($id)&&isset($authors[$id])?$id:null;
 }
+function pro_themes(string $author):array{
+ return match($author){
+  'maikon'=>['opiniao'=>'Opinião','politica'=>'Política','cultura'=>'Cultura','comunicacao'=>'Comunicação'],
+  'franco'=>['cotidiano'=>'Cotidiano','humor'=>'Humor','relacoes'=>'Relações humanas','fe'=>'Fé e reflexão'],
+  'pimentel'=>['politica'=>'Política','gente'=>'Gente','eventos'=>'Eventos'],
+  default=>['opiniao'=>'Opinião'],
+ };
+}
+function pro_theme(string $author,mixed $value,bool $required):string{
+ $options=pro_themes($author);
+ pro_need(is_string($value)&&($value===''||isset($options[$value])),'Escolha um tema da sua coluna.');
+ pro_need(!$required||$value!=='','Escolha um tema antes de enviar.');
+ return $value;
+}
 function pro_can_read(array $u,array $draft,array $authors):bool{return pro_admin($u)||pro_author($u,$authors)===$draft['author'];}
 function pro_can_edit(array $u,array $draft,array $authors):bool{return pro_author($u,$authors)===$draft['author']&&in_array($draft['status'],['draft','returned'],true);}
 function pro_photo(string $raw):array{
@@ -45,6 +59,7 @@ function pro_save(string $base,array $u,array $authors,array $in,?array $photo):
  return pro_store($base,'drafts',function(&$s)use($u,$authors,$author,$title,$body,$subtitle,$credit,$caption,$id,$in,$photo,$submit){
   if($id===''){pro_need(count($s)<100&&count(array_filter($s,fn($x)=>$x['author']===$author))<35,'Limite de rascunhos da área profissional atingido.');$id=bin2hex(random_bytes(16));$d=['id'=>$id,'author'=>$author,'created'=>time(),'status'=>'draft','revision'=>0];}
   else{pro_need(isset($s[$id])&&pro_can_edit($u,$s[$id],$authors),'Rascunho não editável.');$d=$s[$id];pro_need((string)$d['revision']===(string)($in['revision']??''),'Rascunho atualizado em outra sessão. Reabra antes de salvar.');}
+  $d['tema']=pro_theme($author,array_key_exists('tema',$in)?$in['tema']:($d['tema']??''),$submit);
   $d['title']=$title;$d['subtitle']=$subtitle;$d['body']=$body;$d['credit']=$credit;$d['caption']=$caption;
   if(($in['remove_photo']??'')==='1')unset($d['photo']);if($photo!==null)$d['photo']=$photo;
   if($submit){pro_need(!isset($d['photo'])||$credit!=='','Informe o crédito da foto.');$d['status']='submitted';}else $d['status']='draft';
