@@ -3143,3 +3143,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Maikon abriu /tv-amesc.html (404; URL correta é /videos.html#tv-amesc) e o player abria no YouTube mais novo, não no destaque do monitoramento contra violência doméstica (Governo SC/Polícia Penal SC), que já era o 1º item do tv-amesc.json com capa e crédito.
 - Correções: tv-amesc.js passa a abrir no 1º item do catálogo (destaque editorial); videos.html referencia tv-amesc.js?v=3; nova página tv-amesc.html redireciona para /videos.html#tv-amesc.
 - Gate: portal_identity --check, editorial_municipal e verify_portal exit 0.
+
+- 16/12/2026 14:24:19 BRT — TV AMESC automático: 0 novos vídeos; 25 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
