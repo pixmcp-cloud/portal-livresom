@@ -56,4 +56,5 @@ class IdentityTests(unittest.TestCase):
         paths,errors=audit(ROOT)
         self.assertGreater(len(paths),200)
         self.assertEqual(errors,[])
+from tools.test_editorial_freshness import Fresh
 if __name__=='__main__':unittest.main(verbosity=2)

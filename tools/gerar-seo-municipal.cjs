@@ -1,7 +1,7 @@
 'use strict';
 // Geração incremental explícita: não publica, não toca artigos, feeds ou layout da home.
 const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..'),M=require('../portal-municipios.js');
-const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/\r\n/g,'\n');
 const cities=JSON.parse(read('cidades.json')).cidades,data=JSON.parse(read('noticias.json'));
 const cityHtml=read('cidades.html');
 const header=cityHtml.match(/<header class="masthead">[\s\S]*?<\/header>/)?.[0];

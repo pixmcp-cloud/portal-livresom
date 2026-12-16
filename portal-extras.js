@@ -48,6 +48,7 @@
               var lista = d && Array.isArray(d.anuncios) ? d.anuncios : [];
               lista = lista.filter(function (a) {
                 return a && a.ativo !== false && a.href && (a.titulo || a.imagem) &&
+                       !(/^(fulano|ciclano|beltrano)-exemplo$/.test(a.id||"")) &&
                        Array.isArray(a.espacos) && a.espacos.length;
               });
               return lista.length ? lista : PL_ADS_PADRAO;
@@ -470,7 +471,22 @@
       });
       banner.appendChild(fechar);
       document.body.appendChild(banner);
-      document.body.style.paddingBottom = (banner.offsetHeight + 20) + 'px';
+      var desktop=window.matchMedia('(min-width: 768px)');
+      function posicionarBanner(){
+        if(!banner.isConnected)return;
+        if(desktop.matches){
+          Object.assign(banner.style,{position:'relative',left:'auto',right:'auto',bottom:'auto',margin:'16px auto',width:'min(728px, calc(100% - 32px))',boxSizing:'border-box'});
+          var footer=document.querySelector('footer.footer,footer');
+          if(footer&&banner.nextElementSibling!==footer)footer.before(banner);
+          document.body.style.paddingBottom='';
+        }else{
+          Object.assign(banner.style,{position:'',left:'',right:'',bottom:'',margin:'',width:'',boxSizing:''});
+          if(banner.parentElement!==document.body||banner!==document.body.lastElementChild)document.body.appendChild(banner);
+          document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';
+        }
+      }
+      desktop.addEventListener('change',posicionarBanner);posicionarBanner();
+      if(window.ResizeObserver)new ResizeObserver(function(){if(banner.isConnected&&!desktop.matches)document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';}).observe(banner);
     }
   } catch (e) { /* banner é melhoria progressiva */ }
 
@@ -492,4 +508,34 @@
       setTimeout(function () { obsPlayer.disconnect(); }, 10000);
     }
   } catch (e) { /* texto é melhoria progressiva */ }
+})();
+
+/* Auditoria editorial: contraste, URLs canônicas e resumo do boletim na capa.
+   Não altera narrações nem arquivos editoriais durante a leitura. */
+(function(){
+ var style=document.createElement('style');
+ style.textContent='html body .masthead .tagline{opacity:1!important;color:#30343b!important;font-weight:600!important}html[data-portal-theme="dark"] body .masthead .tagline{color:#e7e7eb!important}';
+ document.head.append(style);
+ document.querySelectorAll('a[href]').forEach(function(a){try{var u=new URL(a.href,location.origin);if(u.origin===location.origin&&/^\/(?:franco|pimentel)(?:\/(?:index\.html)?)?$/.test(u.pathname)){u.pathname='/'+u.pathname.split('/')[1]+'.html';a.href=u.href;}}catch(e){}});
+ var grid=document.querySelector('#news-grid');if(!grid)return;
+ var records=null,loading=false;
+ function aplicar(){
+  if(!records)return;
+  var bySlug=new Map(records.map(function(r){return [r.slug,r];}));
+  var newest=records.filter(function(r){return !r.fixado&&/^\d{4}-\d{2}-\d{2}$/.test(r.data||'');}).map(function(r){return r.data;}).sort().pop();
+  if(newest){var foot=document.querySelector('footer');if(foot)foot.querySelectorAll('p').forEach(function(p){var t=p.textContent.replace(/Conteúdo atualizado em \d{2}\/\d{2}\/\d{4}/,'Conteúdo atualizado em '+newest.split('-').reverse().join('/'));if(t!==p.textContent)p.textContent=t;});}
+  grid.querySelectorAll('.news-card').forEach(function(c){
+   var a=c.querySelector('h3 a');if(!a)return;var m=a.pathname.match(/\/(bom-dia-amesc-\d{4}-\d{2}-\d{2})\.html$/);if(!m)return;
+   var r=bySlug.get(m[1]);if(!r||!r.fonte_url)return;
+   var detail=records.find(function(x){return x.slug!==r.slug&&x.data===r.data&&x.categoria_key==='clima'&&x.fonte_url===r.fonte_url;});if(!detail)return;
+   var title='Bom dia, AMESC: serviços e agenda — '+r.data.slice(8)+'/'+r.data.slice(5,7);if(a.textContent!==title)a.textContent=title;
+   var body=c.querySelector('.news-card-body,.news-body')||c;
+   var lead=body.querySelector('.home-summary')||Array.from(body.children).find(function(x){return x.tagName==='P'&&!x.matches('.news-meta,.source,.byline,.img-caption,[data-pl-weather-detail]');});
+   if(lead){var summary='Resumo da manhã: tempo, trânsito, agenda e serviços da região.';if(lead.textContent!==summary)lead.textContent=summary;}
+   if(!body.querySelector('[data-pl-weather-detail]')){var p=document.createElement('p');p.dataset.plWeatherDetail='1';var link=document.createElement('a');link.href='/noticias/'+detail.slug+'.html';link.textContent='Previsão completa da Defesa Civil';p.append(link);if(lead)lead.after(p);else body.append(p);}
+  });
+ }
+ function load(){if(loading)return;loading=true;fetch('/noticias.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error();return r.json();}).then(function(d){if(Array.isArray(d)){records=d;aplicar();}}).catch(function(){}).finally(function(){loading=false;});}
+ var pending=false;new MutationObserver(function(){if(pending)return;pending=true;requestAnimationFrame(function(){pending=false;aplicar();});}).observe(grid,{childList:true,subtree:true});
+ load();setInterval(load,300000);
 })();

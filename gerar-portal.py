@@ -618,7 +618,7 @@ def render_sitemap_news(artigos):
     recentes = []
     for a in ordenar_recentes(artigos):
         publicado = datetime.fromisoformat(data_iso(a))
-        if publicado >= corte:
+        if corte <= publicado <= agora:
             recentes.append(a)
     recentes = recentes[:1000]
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
