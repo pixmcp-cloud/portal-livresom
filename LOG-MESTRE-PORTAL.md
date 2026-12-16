@@ -3220,3 +3220,11 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Instagram: as três matérias entram na fila para a próxima rodada, sem gerar carrossel novo nesta rotina e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h, rotina separada). Texto do canal do WhatsApp incluído no reporte. IndexNow após conferência ao vivo.
 - Validações: portal_identity --check PASS (355 páginas), editorial_municipal PASS (303 registros), verify_portal PASS — todos exit 0 antes do push. Conferência ao vivo e commit na execução.
 - Conferência ao vivo da edição das 16h: as três páginas carregaram com título e selo 16/12 16:00 (Cultura/Sombrio, Cidades/Meleiro, Trânsito/Região); feed.xml ao vivo com primeira entrada = Casa da Cultura de Sombrio (lastBuildDate 16:03:10), seguida de Ponte de Boca do Pique e BR-101 Laguna. Commit da edição: 2f295cdbcfe8 (sobre a main b3398ce1f020). IndexNow HTTP 200 com as 3 URLs.
+
+## 2026-12-16 16:17 -03:00 — Publicar Agora ATIVADO (Muse, ordem do Maikon 15:53)
+- Merge QA→main já registrado às 15:58: editor com “Visualizar rascunho” + **“Publicar Agora”**, sem fila de aprovação editorial.
+- Hostinger (conta motosom@gmail.com, confirmada pelo Maikon como a conta do Portal): launcher instalado na área privada, módulos do publicador copiados para a raiz da área privada e cron criado rodando a cada minuto.
+- Deploy key SSH com escrita restrita a este repositório cadastrada para o publicador (fingerprint pública SHA256:3cggIp2uYQp17K6hrmUjLujuYNAeDsYoVYn5uLbSISI; nenhum segredo registrado).
+- Marcador privado column-direct-production.enabled criado às 16:16 — **botão “Publicar Agora” ativo** para colunista autenticado no editor (https://portal.livresom.com/control-center/editorial.php).
+- Conferência ao vivo nesta rodada: tentativa de leitura do editor, da home e de colunistas.html pela ferramenta de navegação falhou por erro de rede da ferramenta, sem status HTTP da fonte — não é evidência de queda; última conferência ao vivo válida é a das 15:58 (editor anônimo 303 para login, conta.php/home/colunistas 200, Alpha fixada). Reconfirmar ao vivo na próxima rodada.
+- **Não homologado**: edição pelo autor até 24h e exclusão até 48h ainda não existem no código. Primeiro uso real do botão pendente de coluna verdadeira (nenhuma matéria fictícia publicada para testar).
