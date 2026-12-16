@@ -3248,3 +3248,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Ordem do Maikon: cards menores, no celular os 3 colunistas um ao lado do outro, card comprido tipo 9:16; grande só na página do colunista.
 - colunistas.html: grade de 3 colunas (mobile, tablet e desktop proporcionais), card vertical aspect-ratio 9/16 com foto, nome, categoria/credencial truncada, última coluna truncada e botão Ler a coluna compacto (toque mínimo 44px); bio longa fora do card, completa na página do colunista.
 - Commit 7b930d1cd8e74e0eef35b1a31dbb683b3a0621b4. Gate: portal_identity --check, editorial_municipal e verify_portal exit 0.
+
+## 2026-12-16 16:50 — Colunistas: deploy/cache atrasado, bump de service worker
+- Maikon: "nada mudou"; ao vivo colunistas.html antiga (Artigos/Conhecer) e Brasil e Mundo 15:35, embora main tivesse 304a651 e 7b930d1 (colunistas.html 18044 bytes sha256 328421b7, só Ler a coluna, grade 3 colunas 9/16).
+- Causa: deploy/CDN Hostinger atrasado. Bump SW para portal-livresom-v20261216-colunistas3col1 (commit 59681d8) p/ forçar deploy e limpar cache do aparelho; URL inalterada.
