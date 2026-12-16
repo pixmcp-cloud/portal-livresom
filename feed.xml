@@ -5,7 +5,7 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 14:26:14 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:43:03 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
@@ -21,8 +21,8 @@
 <category>Polícia</category>
 <category>Santa Catarina</category>
 <description>Novo sistema conecta o dispositivo de proteção da mulher à tornozeleira eletrônica do agressor: se ele se aproximar, vítima e Central de Monitoramento recebem alerta imediato. Santa Catarina iniciou a implantação de um novo sistema de monitoramento eletrônico no combate à violência contra a mulher. O dispositivo de proteção entregue à vítima é conectado à tornozeleira eletrônica do agressor e acompanhado 24 horas pela Central de Monitoramento.</description>
-<enclosure url="https://portal.livresom.com/images/capa-video-monitoramento-vitima-sc-20261216.jpg" length="77489" type="image/jpeg"/>
-<media:content url="https://portal.livresom.com/images/capa-video-monitoramento-vitima-sc-20261216.jpg" medium="image" type="image/jpeg"/>
+<enclosure url="https://portal.livresom.com/images/capa-original-monitoramento-vitima-sc-20261216.jpg" length="180261" type="image/jpeg"/>
+<media:content url="https://portal.livresom.com/images/capa-original-monitoramento-vitima-sc-20261216.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
 <title>Operação Bel Vivere cumpre buscas em Torres e afasta prefeito de Canoas e outros dez agentes por 180 dias</title>
