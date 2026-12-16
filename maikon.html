@@ -49,7 +49,7 @@
 <script>(function(){var b=document.getElementById('fr-bio-btn'),a=document.getElementById('fr-bio-audio'),s=document.getElementById('fr-bio-status'),p=document.getElementById('fr-bio-prog');if(!b||!a)return;b.addEventListener('click',function(){if(a.paused){document.querySelectorAll('audio').forEach(function(o){if(o!==a)o.pause();});a.play();}else a.pause();});a.addEventListener('play',function(){b.textContent='⏸';b.setAttribute('aria-pressed','true');b.setAttribute('aria-label','Pausar a biografia de Maikon Cristian');s.textContent='Tocando a biografia…';});a.addEventListener('pause',function(){b.textContent='▶';b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Ouvir a biografia de Maikon Cristian');if(!a.ended)s.textContent='Pausado. Toque no play para continuar.';});a.addEventListener('ended',function(){b.textContent='▶';s.textContent='Fim da biografia. Toque para ouvir de novo.';p.style.width='0';a.currentTime=0;});a.addEventListener('timeupdate',function(){if(a.duration)p.style.width=(a.currentTime/a.duration*100)+'%';});})();</script>
 </figure>
 <div class="fr-hero-txt">
-<p class="fr-kicker">Colunista do Portal LivreSom · Opinião Crítica</p>
+<p class="fr-kicker">Colunista do Portal LivreSom</p>
 <h1>Maikon Cristian</h1>
 <p class="fr-cred">Locutor desde 1999, cantor, produtor e fundador da LivreSom e do Portal LivreSom</p>
 <ul class="fr-tags"><li>Opinião Crítica</li><li>Comunicação</li><li>Cultura</li><li>AMESC</li></ul>
