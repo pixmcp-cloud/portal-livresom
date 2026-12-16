@@ -139,23 +139,13 @@ plTemperaturaHora(v=>{if(!el){el=document.createElement('span');el.className='pl
 
 // Feed infinito com data sempre à mostra (ordem Maikon 15/12/2026 23:13):
 // no feed principal as matérias de todos os dias aparecem em ordem, com faixa
-// separadora por dia (Hoje/Ontem/data por extenso) fixa ao rolar (sticky).
-// Idempotente: só reordena/insere quando a assinatura da grade muda.
+// ordem cronológica contínua, sem separadores de data (ordem Maikon 16/12).
+// Idempotente: somente reordena quando a assinatura da grade muda.
 let plFeedAssinatura='';
-function plRotuloDia(data){
- const base=label(data);
- const cap=base.charAt(0).toUpperCase()+base.slice(1);
- if(data===current)return 'Hoje — '+cap;
- if(data===shift(current,-1))return 'Ontem — '+cap;
- return cap;
-}
 function plSeparadoresFeed(ativo){
  if(!grid)return;
- if(!ativo){
-  grid.querySelectorAll(':scope > .pl-dia-sep').forEach(e=>e.remove());
-  plFeedAssinatura='';
-  return;
- }
+ grid.querySelectorAll(':scope > .pl-dia-sep').forEach(e=>e.remove());
+ if(!ativo){plFeedAssinatura='';return;}
  const cards=[...grid.querySelectorAll(':scope > .news-card')].filter(el=>bySlug.get(slug(el)));
  const ordenados=[...cards].sort((a,b)=>{
   const ra=bySlug.get(slug(a)),rb=bySlug.get(slug(b));
@@ -166,22 +156,9 @@ function plSeparadoresFeed(ativo){
   return (rb.ordem||0)-(ra.ordem||0);
  });
  const assinatura=ordenados.map(el=>slug(el)).join('|')+'@'+current;
- if(assinatura===plFeedAssinatura&&grid.querySelector(':scope > .pl-dia-sep'))return;
+ if(assinatura===plFeedAssinatura&&cards.every((el,i)=>el===ordenados[i]))return;
  plFeedAssinatura=assinatura;
- grid.querySelectorAll(':scope > .pl-dia-sep').forEach(e=>e.remove());
- let diaAtual=null;
- for(const el of ordenados){
-  const rec=bySlug.get(slug(el));
-  if(!rec.fixado&&rec.data!==diaAtual){
-   diaAtual=rec.data;
-   const sep=create('div',plRotuloDia(rec.data),'pl-dia-sep');
-   sep.dataset.dia=rec.data;
-   sep.setAttribute('role','heading');
-   sep.setAttribute('aria-level','3');
-   grid.append(sep);
-  }
-  grid.append(el);
- }
+ for(const el of ordenados)grid.append(el);
 }
 
 function render(){const dateEl=$('data-hoje');if(dateEl){dateEl.textContent=plLinhaData(+day.slice(0,4),+day.slice(5,7),+day.slice(8,10)).replace('AMESC · ','');dateEl.title=label(day);}$('ed-date').textContent=(day===current?'Hoje · ':'Arquivo · ')+label(day);$('ed-picker').max=current;$('ed-picker').value=day;$('ed-next').disabled=day>=current;$('ed-today').disabled=day===current;
@@ -190,7 +167,7 @@ function render(){const dateEl=$('data-hoje');if(dateEl){dateEl.textContent=plLi
 const plRadioBanner=document.querySelector('#inicio .pl-web-radio.pl-radio-banner');if(plRadioBanner){const buscaAtiva=!!($('pl-busca-input')?.value||'').trim();plRadioBanner.hidden=!(cat==='todas'&&city==='todas'&&day===current&&!buscaAtiva)}
 const plCapa=$('pl-editoria-capa');if(plCapa){const capas={policia:['capa-policia-oficial-maikon-20261214','Portal LivreSom — Polícia: segurança, investigação, ocorrências e operações'],politica:['capa-politica-oficial-maikon-20261214','Portal LivreSom — Política: cobertura, análises, bastidores e debates'],esporte:['capa-esporte-oficial-maikon-20261214-v4','Portal LivreSom — Esporte profissional e amador: futebol, campeonatos, bastidores e informação']};const c=capas[cat];if(c){const im=$('pl-editoria-capa-img');im.src='/'+c[0]+'-1200.webp';im.srcset='/'+c[0]+'-800.webp 800w, /'+c[0]+'-1200.webp 1200w, /'+c[0]+'.webp 1752w';im.sizes='(max-width:768px) 100vw, (max-width:1024px) 992px, 1200px';im.alt=c[1];plCapa.hidden=false;const og=document.querySelector('meta[property="og:image"]');if(og)og.content='https://portal.livresom.com/'+c[0]+'-og.jpg'}else plCapa.hidden=true}window.PLJogos?.toggle(cat==='esporte')
 syncLed();if(!loaded)return;const main=[...document.querySelectorAll('.headline,#news-grid .news-card,#escolas .news-card')];const plFeedPrincipal=cat==='todas'&&city==='todas'&&day===current&&!($('pl-busca-input')?.value||'').trim();for(const el of main){const rec=bySlug.get(slug(el));const naGrade=!!el.closest('#news-grid');hide(el,rec?.fixado?!plFeedPrincipal:(plFeedPrincipal&&naGrade?!rec:!matches(rec,el)))}plSeparadoresFeed(plFeedPrincipal);if(schools)hide(schools,!schools.querySelector('.news-card:not(.hidden)'));if(latest){for(const item of latest.querySelectorAll('.latest-list li'))hide(item,!matches(bySlug.get(slug(item)),item));hide(latest,!latest.querySelector('.latest-list li:not(.hidden)'))}
-decorate(main);const count=records.filter(r=>matches(r,main.find(el=>slug(el)===r.slug)));window.PortalHomeAudio?.setSelection?.([day,cat,city].join('|'),count.map(r=>r.slug));window.PortalHomeAudio?.reconcile();const stamp=$('pl-last-update');if(stamp){const latestHour=records.filter(r=>r.data===day&&typeof r.hora==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(r.hora)).map(r=>r.hora).sort().pop();stamp.textContent=latestHour?'atualizado às '+latestHour:''}$('ed-count').textContent=plFeedPrincipal?(count.length?count.length+' notícias de hoje — role para ver os dias anteriores, separados por data.':'Role para ver as notícias dos dias anteriores, separadas por data.'):(count.length?count.length+' notícias nesta edição.':'Nenhuma notícia nesta edição com os filtros selecionados. Veja o dia anterior ou altere a data.');if(latest){const t=latest.querySelector('.section-title span');if(t)t.textContent=day===current?'Últimas notícias':'Notícias do arquivo'}if(note){note.textContent=(cat==='politica'?'POLÍTICA · Santa Catarina, Governo Federal e decisões relevantes para a região. ':'')+(count.length?'':'Nenhuma notícia para esta seleção.');note.hidden=!note.textContent.trim()}
+decorate(main);const count=records.filter(r=>matches(r,main.find(el=>slug(el)===r.slug)));window.PortalHomeAudio?.setSelection?.([day,cat,city].join('|'),count.map(r=>r.slug));window.PortalHomeAudio?.reconcile();const stamp=$('pl-last-update');if(stamp){const latestHour=records.filter(r=>r.data===day&&typeof r.hora==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(r.hora)).map(r=>r.hora).sort().pop();stamp.textContent=latestHour?'atualizado às '+latestHour:''}$('ed-count').textContent=plFeedPrincipal?(count.length?count.length+' notícias de hoje — role para ver as notícias anteriores.':'Role para ver as notícias dos dias anteriores.'):(count.length?count.length+' notícias nesta edição.':'Nenhuma notícia nesta edição com os filtros selecionados. Veja o dia anterior ou altere a data.');if(latest){const t=latest.querySelector('.section-title span');if(t)t.textContent=day===current?'Últimas notícias':'Notícias do arquivo'}if(note){note.textContent=(cat==='politica'?'POLÍTICA · Santa Catarina, Governo Federal e decisões relevantes para a região. ':'')+(count.length?'':'Nenhuma notícia para esta seleção.');note.hidden=!note.textContent.trim()}
 const empty=$('home-empty');if(empty){empty.hidden=!!count.length;$('home-empty-title').textContent=day===current?'Ainda não há notícias nesta seleção':'Nenhuma notícia nesta seleção';$('home-empty-text').textContent='Escolha outra cidade ou consulte as edições anteriores.';}
  const bar=breaking?.closest('.breaking');if(bar){bar.hidden=!count.length;const lab=bar.querySelector('.breaking-label');if(lab)lab.textContent=day===current?'ÚLTIMAS':'ARQUIVO';}
  if(grid)hide(grid,!grid.querySelector('.news-card:not(.hidden)'));ticker=count.map(r=>r.titulo);idx=0;if(breaking)breaking.textContent=ticker[0]||'Nenhuma notícia nesta edição';document.documentElement.dataset.edReady='1';nav.forEach(b=>{const a=b.dataset.filter===cat;b.classList.toggle('active',a);b.setAttribute('aria-pressed',String(a))});document.querySelector('.main-nav a[href="#escolas"]')?.classList.toggle('active',cat==='escolas');if(select)select.value=city;plLetreiroData();
