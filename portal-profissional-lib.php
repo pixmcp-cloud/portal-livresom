@@ -97,7 +97,7 @@ function pro_report(string $base,int $days,int $now):array{
 function pro_favorites(array $cfg,string $base):array{
  $a=ls_config($cfg);$out=[];
  if(($a['storage']??'')==='d1'){
-  $d=$a['d1']??[];pro_need(($d['database_id']??'')==='e54f662c-3c67-4b82-8ef3-73adb000247b'&&($d['account_id']??'')==='9042c89a5bf717c627d93d5b30d89c84'&&!empty($d['token'])&&!preg_match('/[\r\n]/',$d['token']),'D1 indisponível.');
+  $d=$a['d1']??[];pro_need(preg_match('/^[a-f0-9-]{36}$/iD',(string)($d['database_id']??''))===1&&preg_match('/^[a-f0-9]{32}$/iD',(string)($d['account_id']??''))===1&&!empty($d['token'])&&!preg_match('/[\r\n]/',$d['token']),'D1 indisponível.');
   $r=ls_http('https://api.cloudflare.com/client/v4/accounts/'.$d['account_id'].'/d1/database/'.$d['database_id'].'/query','POST',['Authorization: Bearer '.$d['token'],'Content-Type: application/json'],json_encode(['sql'=>'SELECT path, COUNT(*) AS total FROM ls_favorites GROUP BY path ORDER BY total DESC LIMIT 100','params'=>[]],JSON_THROW_ON_ERROR));
   pro_need(($r['success']??false)===true&&($r['result'][0]['success']??false)===true,'Favoritos indisponíveis.');
   foreach($r['result'][0]['results']??[] as $row)$out[(string)$row['path']]=(int)$row['total'];
