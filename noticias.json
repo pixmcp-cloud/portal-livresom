@@ -35,6 +35,67 @@
     "fixado": true
   },
   {
+    "slug": "angel-dennis-emociona-seminario-internacional-desporto-escolar-meleiro",
+    "titulo": "Angel Dennis emociona público em Seminário Internacional do Desporto Escolar",
+    "subtitulo": "Atleta olímpico e campeão mundial, treinador do projeto de vôlei da APAV em Meleiro, contou sua trajetória de superação no evento em Foz do Iguaçu, a convite de Giba",
+    "resumo": "Atleta olímpico e campeão mundial, treinador do projeto de vôlei da APAV em Meleiro, contou sua trajetória de superação no evento em Foz do Iguaçu, a convite de",
+    "cidade": "Meleiro",
+    "cidade_key": "meleiro",
+    "cidades_keys": [
+      "meleiro"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "data": "2026-12-16",
+    "hora": "15:19",
+    "imagem": "angel-dennis-seminario-desporto-escolar-20261216.webp",
+    "img_w": 960,
+    "img_h": 1280,
+    "imagem_credito": "Divulgação",
+    "imagem_tipo": "foto",
+    "fonte_nome": "Confederação Brasileira do Desporto Escolar (CBDE) e Federação Internacional do Esporte Escolar (ISF)",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 179,
+    "img_alt": "Angel Dennis segurando troféu no palco do Seminário Internacional do Desporto Escolar, em Foz do Iguaçu",
+    "label": "Esporte · Meleiro · 16/12, 15:19",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Jorge Pimentel",
+    "autor_url": "/pimentel.html",
+    "autor_foto": "/jorge-pimentel-colunista-20261215-480.webp",
+    "galeria": [
+      {
+        "imagem": "angel-dennis-premiados-palco-seminario-20261216.webp",
+        "legenda": "Premiados com troféus no palco do seminário, em Foz do Iguaçu",
+        "credito": "Divulgação"
+      },
+      {
+        "imagem": "angel-dennis-trofeus-global-sports-20261216.webp",
+        "legenda": "Angel Dennis, ao centro, com troféu do evento",
+        "credito": "Divulgação"
+      },
+      {
+        "imagem": "angel-dennis-global-sports-experience-20261216.webp",
+        "legenda": "Angel Dennis, à direita, com troféu em frente ao painel do evento",
+        "credito": "Divulgação"
+      },
+      {
+        "imagem": "angel-dennis-trofeu-seminario-escolar-20261216.webp",
+        "legenda": "Angel Dennis com o troféu recebido no seminário",
+        "credito": "Divulgação"
+      }
+    ],
+    "corpo": [
+      "O atleta olímpico e campeão mundial Angel Dennis participa do Seminário Internacional do Desporto Escolar 2026, em Foz do Iguaçu, a convite do também campeão mundial Giba do vôlei. O evento reúne personalidades, dirigentes e gestores esportivos de diferentes partes do mundo para compartilhar experiências e discutir o esporte escolar.",
+      "Durante o seminário, Dennis emocionou os presentes ao contar sua trajetória de superação e determinação no esporte. Sua história inspira atletas e profissionais e também se reflete no trabalho como treinador e comandante do projeto de vôlei da APAV, em Meleiro.",
+      "A participação representa uma oportunidade enriquecedora de troca de conhecimentos e reforça seu compromisso com a formação de crianças e jovens por meio do esporte.",
+      "O seminário é promovido pela Confederação Brasileira do Desporto Escolar (CBDE), em parceria com a Federação Internacional do Esporte Escolar (ISF).",
+      "Por Jorge Pimentel — Portal LivreSom. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "celesc-reforca-rede-litoral-sul-verao-viaturas-gaivota-arroio-silva",
     "titulo": "Celesc reforça rede elétrica do litoral Sul para o verão, com viaturas novas para Gaivota e Arroio do Silva",
     "subtitulo": "Investimento passa de R$ 13 milhões nas regionais de Criciúma e Tubarão; equipes de Sombrio, Araranguá e Criciúma atuarão integradas durante a temporada",

@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 15:02:24 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 15:20:37 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Angel Dennis emociona público em Seminário Internacional do Desporto Escolar</title>
+<link>https://portal.livresom.com/noticias/angel-dennis-emociona-seminario-internacional-desporto-escolar-meleiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/angel-dennis-emociona-seminario-internacional-desporto-escolar-meleiro.html</guid>
+<pubDate>Wed, 16 Dec 2026 15:19:00 -0300</pubDate>
+<dc:creator>Jorge Pimentel</dc:creator>
+<category>Esporte</category>
+<category>Meleiro</category>
+<description>Atleta olímpico e campeão mundial, treinador do projeto de vôlei da APAV em Meleiro, contou sua trajetória de superação no evento em Foz do Iguaçu, a convite de Giba. O atleta olímpico e campeão mundial Angel Dennis participa do Seminário Internacional do Desporto Escolar 2026, em Foz do Iguaçu, a convite do também campeão mundial Giba do vôlei. O evento reúne personalidades, dirigentes e gestores esportivos de diferentes partes do mundo para compartilhar experiências e discutir o esporte escolar.</description>
+<enclosure url="https://portal.livresom.com/images/angel-dennis-seminario-desporto-escolar-20261216.webp" length="51788" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/angel-dennis-seminario-desporto-escolar-20261216.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Celesc reforça rede elétrica do litoral Sul para o verão, com viaturas novas para Gaivota e Arroio do Silva</title>
 <link>https://portal.livresom.com/noticias/celesc-reforca-rede-litoral-sul-verao-viaturas-gaivota-arroio-silva.html</link>
@@ -599,18 +611,6 @@
 <description>Primeira audiência pedida pelo Simers ocorreu nesta segunda-feira (14); empresas e instituto têm até 18 de dezembro para apresentar a lista de médicos e valores, e nova conciliação ficou para fevereiro. O Instituto Brasileiro de Saúde, o IBSaúde, apontou um passivo de cerca de R$ 5 milhões devido às empresas responsáveis pelas escalas e aos médicos contratados como pessoa jurídica que atuaram no Hospital Nossa Senhora dos Navegantes, em Torres. O valor foi apresentado nesta segunda-feira (14), na primeira mediação no Tribunal Regional do Trabalho, pedida pelo Sindicato Médico do Rio Grande do Sul, o Simers.</description>
 <enclosure url="https://portal.livresom.com/images/torres-hospital-navegantes-mediacao-ibsaude-medicos-2026.webp" length="111578" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-hospital-navegantes-mediacao-ibsaude-medicos-2026.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Polícia Federal prende em Sombrio investigado por estupro de vulnerável e abuso sexual infantil na internet</title>
-<link>https://portal.livresom.com/noticias/policia-federal-prende-investigado-sombrio-estupro-vulneravel.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/policia-federal-prende-investigado-sombrio-estupro-vulneravel.html</guid>
-<pubDate>Mon, 14 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Sombrio</category>
-<description>Prisão preventiva foi cumprida em Sombrio, com buscas no endereço do investigado e apreensão de mídias que serão analisadas, informou a Delegacia da PF em Criciúma nesta segunda-feira (14). A Polícia Federal prendeu preventivamente em Sombrio um investigado por estupro de vulnerável e por crimes relacionados à produção, ao armazenamento e à divulgação de material de abuso sexual infantil. A prisão foi informada nesta segunda-feira (14) pela Delegacia de Polícia Federal em Criciúma, responsável pela ação.</description>
-<enclosure url="https://portal.livresom.com/images/pf-prisao-sombrio-midias-apreendidas-2026.webp" length="95830" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/pf-prisao-sombrio-midias-apreendidas-2026.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
