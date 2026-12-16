@@ -43,12 +43,12 @@ function pro_save(string $base,array $u,array $authors,array $in,?array $photo):
  $caption=trim((string)($in['caption']??''));if($caption!=='')$caption=pro_text($caption,400);
  $id=(string)($in['id']??'');$submit=($in['action']??'')==='submit';
  return pro_store($base,'drafts',function(&$s)use($u,$authors,$author,$title,$body,$subtitle,$credit,$caption,$id,$in,$photo,$submit){
-  if($id===''){$id=bin2hex(random_bytes(16));$d=['id'=>$id,'author'=>$author,'created'=>time(),'status'=>'draft','revision'=>0];}
+  if($id===''){pro_need(count($s)<100&&count(array_filter($s,fn($x)=>$x['author']===$author))<35,'Limite de rascunhos da área profissional atingido.');$id=bin2hex(random_bytes(16));$d=['id'=>$id,'author'=>$author,'created'=>time(),'status'=>'draft','revision'=>0];}
   else{pro_need(isset($s[$id])&&pro_can_edit($u,$s[$id],$authors),'Rascunho não editável.');$d=$s[$id];pro_need((string)$d['revision']===(string)($in['revision']??''),'Rascunho atualizado em outra sessão. Reabra antes de salvar.');}
   $d['title']=$title;$d['subtitle']=$subtitle;$d['body']=$body;$d['credit']=$credit;$d['caption']=$caption;
   if(($in['remove_photo']??'')==='1')unset($d['photo']);if($photo!==null)$d['photo']=$photo;
   if($submit){pro_need(!isset($d['photo'])||$credit!=='','Informe o crédito da foto.');$d['status']='submitted';}else $d['status']='draft';
-  $d['updated']=time();$d['revision']++;$s[$id]=$d;return $id;
+  $d['updated']=time();$d['revision']++;$s[$id]=$d;pro_need(strlen(json_encode($s,JSON_THROW_ON_ERROR))<=33554432,'Limite de armazenamento editorial atingido.');return $id;
  },true);
 }
 function pro_review(string $base,array $u,string $id,string $action,string $revision,string $note):void{
