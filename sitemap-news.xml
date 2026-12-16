@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/alalunga-v-sete-dias-15-desaparecidos-familias-ato-quinta-itajai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:00:00-03:00</news:publication_date>
+      <news:title>Alalunga V: sete dias depois, 15 pescadores seguem desaparecidos e famílias fazem ato nesta quinta em Itajaí</news:title>
+      <news:keywords>Sul de SC, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-roubos-caem-53-por-cento-2026-balanco-9-bpm.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:00:00-03:00</news:publication_date>
+      <news:title>Criciúma registra queda de 53% nos roubos em 2026, segundo balanço do 9º Batalhão da Polícia Militar</news:title>
+      <news:keywords>Criciúma, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/alesc-praia-grande-capital-canyons-balonismo-morro-grande-paleotocas.html</loc>
     <news:news>
       <news:publication>
@@ -742,30 +766,6 @@
       <news:publication_date>2026-12-14T18:20:00-03:00</news:publication_date>
       <news:title>Moradores e turistas lotam a beira-mar para apreciar a decoração de Natal de Balneário Gaivota</news:title>
       <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ermo-energia-do-natal-cersul-familias-sabado.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:00:00-03:00</news:publication_date>
-      <news:title>Energia do Natal da CERSUL reúne famílias em Ermo com caravana, brinquedos e presente para as crianças</news:title>
-      <news:keywords>Ermo, Eventos</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:00:00-03:00</news:publication_date>
-      <news:title>Formatura do Projeto Bombeiro Mirim reúne alunos de duas escolas municipais de Torres</news:title>
-      <news:keywords>Torres, Educação</news:keywords>
     </news:news>
   </url>
 </urlset>
