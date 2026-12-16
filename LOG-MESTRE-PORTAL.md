@@ -3286,3 +3286,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Cada matéria com página própria em /brasil-e-mundo/, assinatura Por Maikon Cristian — Portal LivreSom, capa foto-realista inédita conferida visualmente (legenda Imagem ilustrativa), fonte citada em texto sem link clicável (ordem de 16/12), OG/JSON-LD, botão WhatsApp. Áudios sino 3s + locução imediata 1,15x na voz exclusiva Astonished Cello (avocado_v2:vd2_suave_cello, conferida no retorno do TTS nas 7), fechamento repórter.
 - brasil-mundo.json 291 -> 298; cards no topo de brasil-e-mundo.html preservando capa oficial, abas e player; sitemap.xml com as 7 URLs novas. Sem entrada em noticias.json, home, feed.xml regional, carrossel/Reel AMESC nem meta 50/10/40. Validações portal_identity --check e editorial_municipal exit 0 antes do push. Conferência ao vivo e IndexNow na execução.
 - Conferência ao vivo da edição das 17h35: área e as 7 páginas HTTP 200, brasil-mundo.json ao vivo com Fux/Deltan no topo, áudio principal 200, zero vazamento no feed.xml regional. IndexNow HTTP 200 com as 8 URLs. Commit da edição: e4a1bba8a6e5.
+
+## 2026-12-16 18:02 — Divulgação da estreia da coluna do Maikon
+- Autorizada pelo Maikon às 17:54. Instagram @portal.livresom: post https://www.instagram.com/p/DhBgq6JDwrH/ + story, foto casa de madeira nas dunas aprovada por ele, metadados limpos.
+- Facebook Portal.Livresom: post https://facebook.com/100063761340760/posts/pfbid02bKhLgo314VsBcTBSjUoBXoEXyxfowWE96MT3AoyKoVx6D5yiChvcLf771mJgnfEXl/ + story na página, com link da coluna.
+- Texto do canal do WhatsApp entregue ao Maikon para colar. Logs das rotinas atualizados.
