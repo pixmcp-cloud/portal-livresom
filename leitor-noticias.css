@@ -21,3 +21,5 @@
 .pl-audio .pl-seek:focus-visible{outline:3px solid #1663ab;outline-offset:3px}
 @media(max-width:360px){.pl-audio{padding-inline:12px}.pl-player-row{gap:8px}.pl-audio .pl-round-play,.pl-audio .pl-audio-play{flex-basis:58px;width:58px;height:58px;min-height:58px}.pl-audio .pl-recorded-controls{gap:5px 8px}}
 @media(prefers-reduced-motion:reduce){.pl-audio .pl-round-play:active,.pl-audio .pl-audio-play:active{transform:none}}
+
+.pl-progress{height:8px;border-radius:99px;background:#e3e3e8;overflow:hidden}.pl-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d92430,#f85358);border-radius:99px;transition:width .4s ease}@media(prefers-reduced-motion:reduce){.pl-progress i{transition:none}}
