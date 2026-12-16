@@ -91,6 +91,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-projeto-dragagem-desassoreamento-rio-mampituba-11-hectares.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/seara-100-vagas-operador-producao-feiroes-gaivota-arroio-meleiro-ararangua-criciuma.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -3245,28 +3257,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portal.livresom.com/franco.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/pimentel.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/colunistas.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/pimentel/coluna-01-presidente-camara-balneario-gaivota.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/mpox-brasil-2932-casos-4-mortes-maior-numero-desde-2022.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -3307,6 +3297,28 @@
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/franco.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/colunistas.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel/coluna-01-presidente-camara-balneario-gaivota.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://portal.livresom.com/cidades/ararangua.html</loc>

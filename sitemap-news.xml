@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:00:00-03:00</news:publication_date>
+      <news:title>Passo de Torres suspende prazos dos processos administrativos de 20 de dezembro a 6 de janeiro</news:title>
+      <news:keywords>Passo de Torres, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-projeto-dragagem-desassoreamento-rio-mampituba-11-hectares.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:00:00-03:00</news:publication_date>
+      <news:title>Passo de Torres contrata projeto de desassoreamento e dragagem de 11 hectares do Rio Mampituba</news:title>
+      <news:keywords>Passo de Torres, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/seara-100-vagas-operador-producao-feiroes-gaivota-arroio-meleiro-ararangua-criciuma.html</loc>
     <news:news>
       <news:publication>
@@ -730,30 +754,6 @@
       <news:publication_date>2026-12-14T09:00:00-03:00</news:publication_date>
       <news:title>Jacinto Machado terá orçamento de R$ 92 milhões em 2027, segundo a Lei Orçamentária sancionada</news:title>
       <news:keywords>Jacinto Machado, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/camerata-di-venezia-passo-de-torres-sabado-19-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:00:00-03:00</news:publication_date>
-      <news:title>Orquestra Camerata di Venezia se apresenta em Passo de Torres no sábado (19), às 20h</news:title>
-      <news:keywords>Passo de Torres, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/livro-65-anos-sao-joao-do-sul-2-mil-exemplares.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:00:00-03:00</news:publication_date>
-      <news:title>São João do Sul manda imprimir 2 mil exemplares de livro comemorativo dos 65 anos do município</news:title>
-      <news:keywords>São João do Sul, Cultura</news:keywords>
     </news:news>
   </url>
 </urlset>
