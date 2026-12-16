@@ -2690,3 +2690,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - noticias.json segue com 274 registros, Alpha fixada primeiro; feed.xml regenerado (50 matérias, primeira entrada = Torres praia mais procurada, matéria mais recente); sitemaps atualizados preservando 174 entradas externas (Brasil e Mundo, franco.html, colunistas.html).
 - Instagram: carrossel 20261215-1958 segue em fila do limite diário (429) para a janela de 2026-12-16 08:00, sem gerar carrossel novo e sem duplicar; as atualizações entram na fila atrás das anteriores. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h, rotina separada). Sem texto de canal do WhatsApp (sem matéria nova). IndexNow após conferência ao vivo.
 - Validações: portal_identity --check PASS (482 páginas), editorial_municipal PASS (274 registros), verify_portal PASS — todos exit 0 antes do push.
+
+- 15/12/2026 21:05:54 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
