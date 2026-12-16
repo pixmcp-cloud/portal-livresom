@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 00:10:31 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 01:00:20 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>UTI Neonatal do Hospital Materno Infantil Santa Catarina, em Criciúma, passa por reforma de R$ 1,8 milhão</title>
+<link>https://portal.livresom.com/noticias/uti-neonatal-hospital-materno-infantil-criciuma-reforma-1-8-milhao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/uti-neonatal-hospital-materno-infantil-criciuma-reforma-1-8-milhao.html</guid>
+<pubDate>Wed, 16 Dec 2026 01:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Criciúma</category>
+<description>Quatro etapas da reestruturação foram concluídas neste mês; depois da entrega da unidade neonatal, a modernização da Emergência entra no cronograma. A Unidade de Terapia Intensiva (UTI) Neonatal do Hospital Materno Infantil Santa Catarina (HMISC), em Criciúma, está passando por uma reforma para melhorar a estrutura e as condições de atendimento aos recém-nascidos. O investimento do Governo de Santa Catarina é de R$ 1,8 milhão.</description>
+<enclosure url="https://portal.livresom.com/images/uti-neonatal-criciuma-reforma-pintura-incubadoras-20261216.webp" length="94418" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/uti-neonatal-criciuma-reforma-pintura-incubadoras-20261216.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Quarta-feira (16) terá sol entre nuvens em Sombrio e Balneário Gaivota, com chance de chuva isolada no Litoral</title>
 <link>https://portal.livresom.com/noticias/tempo-quarta-16-sol-entre-nuvens-chuva-isolada-litoral-sombrio-gaivota.html</link>
@@ -599,18 +611,6 @@
 <description>Contrato de R$ 35,9 mil prevê compartimentos separados, ar-condicionado e isolamento térmico no veículo municipal; vigência vai até 27 de março de 2027. A Prefeitura de Balneário Gaivota contratou a adaptação de um furgão leve da frota municipal para o transporte de animais. O Contrato Administrativo nº 23/2026/FMS, publicado no Diário Oficial dos Municípios de Santa Catarina em 1º de dezembro, prevê a instalação de dois compartimentos separados, sistema de ar-condicionado e isolamento térmico no veículo, com fornecimento de materiais, equipamentos e mão de obra.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-furgao-transporte-animais.webp" length="121096" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-furgao-transporte-animais.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Gaivota abre pregão para vigilantes dos eventos do município, com sessão pública na quinta-feira (18)</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro.html</guid>
-<pubDate>Mon, 14 Dec 2026 11:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Gaivota</category>
-<description>Registro de preços estima R$ 160.520,00 para segurança privada desarmada em eventos culturais, turísticos, esportivos e institucionais; propostas são recebidas pelo Portal de Compras Públicas. ⏳ Validade deste aviso: propostas até a abertura da sessão pública, na quinta-feira, 18/12/2026, às 9h (Prefeitura de Balneário Gaivota). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-vigilantes-eventos.webp" length="97708" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-vigilantes-eventos.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
