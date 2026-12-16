@@ -4,17 +4,10 @@ Registro oficial compartilhado pelo ChatGPT, Muse e demais agentes autorizados.
 Repositório: pixmcp-cloud/portal-livresom | Branch oficial: main
 Horário de referência: America/Sao_Paulo (UTC−03:00 em dezembro de 2026).
 
-## Ordem permanente de registro
+## Onde consultar as regras
 
-- Antes de atuar, sincronizar com a main, ler este log e verificar a versão publicada. Não repetir etapas homologadas.
-- Registrar toda ação relevante: pesquisa editorial, inclusão ou correção de notícia, alteração técnica, testes, backups, publicação, falhas, bloqueios, reversões e reconciliações. Registrar também ações que não geraram alterações.
-- Identificar data e hora com fuso, agente, objetivo/autorização, base inicial, ações realizadas, arquivos/URLs afetados, fontes (nas notícias), testes e resultados, status de publicação, checkpoint/commit ou PR, pendências e próximo passo.
-- Acrescentar registros em ordem cronológica. Não apagar, reescrever nem esconder registros anteriores; corrigir informações por meio de uma nova entrada.
-- Toda alteração de código ou conteúdo deve incluir o registro correspondente no mesmo PR/commit sempre que possível. Após publicação, acrescentar o resultado da validação pública. Ações sem mudança de código podem gerar commit exclusivamente documental.
-- Se outro agente atualizar a main durante o trabalho, reconciliar os registros e preservar os dois históricos; nunca sobrescrever o log.
-- Não registrar senhas, tokens, chaves, dados pessoais desnecessários, detalhes privados de infraestrutura ou conteúdo confidencial. Este arquivo pode ser acessível publicamente.
-- O Muse tem autorização editorial, não autorização para alterar componentes protegidos. Executar python tools/verify_portal.py antes de publicar.
-- Este log é a referência compartilhada, não um mecanismo automático de captura de ações externas. Cada agente deve cumprir o procedimento em toda atuação.
+Este arquivo guarda os registros de execução. **Antes de qualquer ação, consulte
+o [Log de Regras](LOG-REGRAS-PORTAL.md) na versão atual da `main`.**
 
 ### Modelo de entrada
 
@@ -3189,3 +3182,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Áudio de qualidade no play: audios/angel-dennis-emociona-seminario-internacional-desporto-escolar-meleiro.mp3 (73,31s), voz Esporte Bantering Waterfall (avocado_v2:vdc_13210_pt_br, conferida no retorno do TTS), sino 3s + locução imediata 1,15x, fechamento repórter.
 - noticias.json 299 -> 300, Alpha fixada em 1º; feed.xml regenerado com a matéria como primeira entrada; sitemaps atualizados preservando entradas externas; cidades/meleiro pelo editorial_municipal; home-audio.json atualizado. Sincronização sobre a main 4ee3595, sem restaurar arquivo velho, sem force push, módulos e capa homologada preservados.
 - Gate completo exit 0: editorial_municipal, portal_identity --check e verify_portal (300 registros). Conferência ao vivo e IndexNow na execução; sem gastos.
+
+### 2026-12-16 15:22 -03:00 — LIA — Separação de regras e registros
+
+- Diretriz do titular: tornar o Log de Regras a primeira leitura antes de executar ações no Portal LivreSom.
+- Regras operacionais permanentes movidas para `LOG-REGRAS-PORTAL.md`. `AGENTS.md` e a Ordem Mestre Editorial apontam para essa primeira leitura.
+- Histórico anterior preservado. Alteração exclusivamente documental; nenhuma mudança no site, nas matérias, nas credenciais ou no editor.
