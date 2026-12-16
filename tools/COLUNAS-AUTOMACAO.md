@@ -12,10 +12,9 @@ timbre no final: **"Opinião e visão pessoal do colunista."**
 2. A Muse monta o pacote JSON com o conteúdo aprovado, sem inventar:
    `autor`, `titulo`, `subtitulo`, `texto` (parágrafos separados por
    linha em branco; `## ` vira subtítulo), `foto` (inédita, conferida),
-   `legenda`, `credito`, `data`, `audio` (MP3 narrado SEMPRE na voz do Brasil e Mundo —
-   Astonished Cello, `avocado_v2:vd2_suave_cello`, nunca voz padrão
-   robótica; sino 3s + locução 1.15x, fechamento "Narração: repórter
-   do Portal LivreSom.", conferindo o campo voice retornado pelo TTS), e opcionalmente `slug`, `numero`, `og`, `alt`.
+   `legenda`, `credito`, `data`; opcionais: `slug`, `numero`, `og`, `alt`, `audio`.
+   O MP3 revisado **não bloqueia** a publicação do texto: abaixo da foto,
+   o player compartilhado usa provisoriamente a voz em português do aparelho.
 3. Roda, sincronizada com a main mais recente:
 
    ```
@@ -37,12 +36,27 @@ timbre no final: **"Opinião e visão pessoal do colunista."**
    - registra o artigo em `colunas.json` (arquivo do colunista).
 5. Validações do gerador: campos obrigatórios, foto existente e
    inédita (não repete foto de outra coluna), crédito obrigatório,
-   áudio obrigatório, slug único (URL compartilhada nunca muda).
+   MP3 local validado quando fornecido, slug único (URL compartilhada nunca muda).
    Coluna fica fora do feed de notícias e do RSS regional.
 6. Depois: gate completo (`editorial_municipal`,
    `portal_identity.py --check`, `verify_portal`, todos exit 0),
    Log Mestre, push sincronizado (nunca force push) e conferência
    ao vivo PC/tablet/mobile.
+
+## Troca da narração pela Muse
+
+Após revisar a narração definitiva na voz Brasil e Mundo (Astonished Cello,
+com o padrão de produção aprovado), salve um MP3 versionado em `audios/` e rode:
+
+```
+python3 tools/gerar-coluna.py --atualizar-audio AUTOR SLUG audios/coluna-revisada-v2.mp3
+```
+
+Publique juntos o MP3 e o HTML alterado pelo comando. Só muda o metadado
+de áudio: mesma página, botão, foto, texto, data e catálogo. Não regenere
+o artigo com o mesmo slug. Se o MP3 não carregar, o leitor ainda pode usar
+a voz em português do aparelho, quando compatível. Nenhuma voz provisória
+é gerada ou enviada a um serviço externo pelo portal.
 
 ## Registro de colunistas
 
