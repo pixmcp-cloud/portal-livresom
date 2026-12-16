@@ -10,7 +10,7 @@
     var meta=document.querySelector('meta[name="theme-color"]');
     if(meta)meta.content=mode==='dark'?'#08090b':mode==='diversity'?'#fff8fb':'#ffffff';
     var button=document.getElementById('pl-theme-toggle');
-    if(button){var label=mode==='dark'?'Ativar Modo Diversidade':mode==='diversity'?'Ativar tema claro':'Ativar tema escuro';button.setAttribute('aria-label',label);button.title=label;}
+    if(button){var label=mode==='dark'?'Ativar tema Colorido':mode==='diversity'?'Ativar tema claro':'Ativar tema escuro';button.setAttribute('aria-label',label);button.title=label;}
   }
   root.dataset.portalTheme=saved();
   document.addEventListener('DOMContentLoaded',function(){
