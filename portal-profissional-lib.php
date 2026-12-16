@@ -40,14 +40,16 @@ function pro_theme(string $author,mixed $value,bool $required):string{
 }
 function pro_can_read(array $u,array $draft,array $authors):bool{return pro_admin($u)||pro_author($u,$authors)===$draft['author'];}
 function pro_can_edit(array $u,array $draft,array $authors):bool{return pro_author($u,$authors)===$draft['author']&&in_array($draft['status'],['draft','returned'],true);}
+const PRO_PHOTO_MAX_BYTES=5 * 1024 * 1024;
 function pro_photo(string $raw):array{
- pro_need(strlen($raw)>15&&strlen($raw)<=2097152,'Foto de até 2 MB.');
- $i=@getimagesizefromstring($raw);pro_need(is_array($i)&&in_array($i[2],[IMAGETYPE_JPEG,IMAGETYPE_PNG,IMAGETYPE_WEBP],true)&&$i[0]>0&&$i[1]>0&&$i[0]<=4096&&$i[1]<=4096&&$i[0]*$i[1]<=12000000,'Use JPG, PNG ou WebP de até 4096 pixels.');
+ pro_need(strlen($raw)>15&&strlen($raw)<=PRO_PHOTO_MAX_BYTES,'Foto de até 5 MB.');
+ $i=@getimagesizefromstring($raw);pro_need(is_array($i)&&in_array($i[2],[IMAGETYPE_JPEG,IMAGETYPE_PNG,IMAGETYPE_WEBP],true)&&$i[0]>0&&$i[1]>0&&$i[0]<=4096&&$i[1]<=4096&&$i[0]*$i[1]<=12000000,'Use JPG, JPEG, PNG ou WebP de até 4096 pixels.');
  return ['mime'=>$i['mime'],'data'=>base64_encode($raw)];
 }
 function pro_upload(array $files):?array{
  $f=$files['photo']??null;if(!$f||($f['error']??UPLOAD_ERR_NO_FILE)===UPLOAD_ERR_NO_FILE)return null;
- pro_need(($f['error']??-1)===UPLOAD_ERR_OK&&($f['size']??0)<=2097152&&is_uploaded_file($f['tmp_name']??''),'Falha no envio da foto.');$raw=file_get_contents($f['tmp_name']);pro_need(is_string($raw),'Foto inválida.');return pro_photo($raw);
+ pro_need(!in_array($f['error']??-1,[UPLOAD_ERR_INI_SIZE,UPLOAD_ERR_FORM_SIZE],true)&&($f['size']??0)<=PRO_PHOTO_MAX_BYTES,'Foto de até 5 MB.');
+ pro_need(($f['error']??-1)===UPLOAD_ERR_OK&&is_uploaded_file($f['tmp_name']??''),'Falha no envio da foto.');$raw=file_get_contents($f['tmp_name']);pro_need(is_string($raw),'Foto inválida.');return pro_photo($raw);
 }
 function pro_save(string $base,array $u,array $authors,array $in,?array $photo):string{
  $author=pro_author($u,$authors);pro_need($author!==null,'Conta sem coluna vinculada.');
