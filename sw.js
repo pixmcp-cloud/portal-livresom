@@ -7,7 +7,7 @@
      garante que arquivo novo nunca é confundido com o antigo).
    - Restante: network-first com reserva de cache.
    - POST, outra origem, PHP e pedidos com Range (áudio/vídeo): fora do SW. */
-var CACHE = 'portal-livresom-v20261216-seletor-tema1';
+var CACHE = 'portal-livresom-v20261216-colunistas3col1';
 var PRE_CACHE = [
   '/',
   '/manifest.json',
