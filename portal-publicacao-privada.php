@@ -10,6 +10,13 @@ if (!defined('LS_PRO_CONTEXT')) {
  * Caller must use the verified session user and check POST/CSRF.
  * No site writes or publication acknowledgement belong in this module.
  */
+/** Slug canônico público por slug do cadastro privado (editor grava
+ * 'maikon-cristian'; colunas.json/página/diretório usam 'maikon'). */
+function pro_author_canonico(string $author): string
+{
+    return ['maikon-cristian'=>'maikon'][$author] ?? $author;
+}
+
 function pro_stage_column(string $base, array $user, array $authors, string $id, int $revision): array
 {
     $author = pro_author($user, $authors);
@@ -38,13 +45,13 @@ function pro_stage_column(string $base, array $user, array $authors, string $id,
             $ext = ['image/jpeg'=>'jpg','image/png'=>'png','image/webp'=>'webp'][$photo['mime']];
             $slug = 'coluna-'.$id;
             $payload = [
-                'autor'=>$author, 'slug'=>$slug, 'tema'=>$tema,
+                'autor'=>pro_author_canonico($author), 'slug'=>$slug, 'tema'=>$tema,
                 'titulo'=>pro_text($d['title'] ?? '', 240),
                 'subtitulo'=>pro_text($d['subtitle'] ?? '', 400),
                 'texto'=>pro_text($d['body'] ?? '', 100000, true),
                 'legenda'=>pro_text($d['caption'] ?? '', 400),
                 'credito'=>pro_text($d['credit'] ?? '', 240),
-                'foto'=>'images/'.$author.'-'.$slug.'.'.$ext,
+                'foto'=>'images/'.pro_author_canonico($author).'-'.$slug.'.'.$ext,
             ];
             $job = [
                 'schema'=>1, 'id'=>$id, 'author'=>$author, 'revision'=>$revision,
@@ -86,10 +93,11 @@ function pro_column_public_url(string $base, array $draft): ?string
     $raw=file_get_contents($path,false,null,0,4097);
     if(!is_string($raw)||strlen($raw)>4096)return null;
     $r=json_decode($raw,true);
-    $expected='https://portal.livresom.com/'.$author.'/coluna-'.$id.'.html';
+    $canonico=pro_author_canonico($author);
+    $expected='https://portal.livresom.com/'.$canonico.'/coluna-'.$id.'.html';
     if(!is_array($r)||($r['schema']??null)!==1||($r['status']??null)!=='published'||
        ($r['revision']??null)!==($draft['revision']??null)||($r['id']??null)!==$id||
-       ($r['author']??null)!==$author||($r['url']??null)!==$expected||
+       pro_author_canonico((string)($r['author']??''))!==$canonico||($r['url']??null)!==$expected||
        !is_string($r['commit_seen']??null)||!preg_match('/^[a-f0-9]{40}$/D',$r['commit_seen']))return null;
     return $expected;
 }
