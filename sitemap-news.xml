@@ -708,16 +708,4 @@
       <news:keywords>Araranguá, Saúde</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/natal-dunas-encantadas-balneario-gaivota-papai-noel.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T20:20:00-03:00</news:publication_date>
-      <news:title>Natal Dunas Encantadas ilumina Balneário Gaivota com Papai Noel, desfile e famílias na beira-mar</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
 </urlset>
