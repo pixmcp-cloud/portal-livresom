@@ -3238,3 +3238,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Ordem do Maikon (print do celular): tirar os botões “Conhecer o colunista” e “📚 Artigos” dos cards em `colunistas.html` — praticamente a mesma coisa que “📰 Ler a coluna”.
 - Removidos os 6 botões (2 por card: Franco, Pimentel e Maikon); mantido só o botão grande “📰 Ler a coluna” (feed do colunista, atual por cima). Nome e foto de cada card já eram clicáveis para a página/biografia do colunista — acesso preservado. Catálogo Artigos continua dentro da página de cada colunista.
 - Commit `304a651` na main. Gate completo exit 0: editorial_municipal, portal_identity --check e verify_portal (303 registros, 305 páginas).
+
+## 2026-12-16 16:41 — Diagnóstico do publicador de colunas (pedido do Maikon recusado)
+- Pedido publication-38badce73be5b6eabc2d791df875414e.json na fila, cron rodando a cada minuto, saída "column: refused; no confirmation", sem receipt. Essa mensagem é o catch-all do cron (publicar-fila-coluna-cron.py): qualquer exceção vira essa linha, sem registrar a causa — não é falta de campo de confirmação no pedido.
+- Simulação local completa (clone esparso parcial da main + plano + commit com pacote equivalente) passou; schema do colunas.json e payload do editor conferem com as validações. A falha está no ambiente Hostinger ou no pedido real, e o catch-all escondia qual.
+- Correção mínima: cron passa a gravar log privado publisher-error.log na pasta da fila (professional-v1, 700) com data/hora, nome do pedido, classe e mensagem da exceção e subcomando git — sem payload, foto, credenciais ou stderr. Commit 7a3f57aa na main.
+- Pendente: reenviar tools/publicar-fila-coluna-cron.py para a raiz da área privada do publicador na Hostinger; na rodada seguinte, ler publisher-error.log e corrigir a causa real. Coluna do Maikon ainda não publicada.
