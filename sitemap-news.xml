@@ -744,28 +744,4 @@
       <news:keywords>Timbé do Sul, Cidade</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:25:00-03:00</news:publication_date>
-      <news:title>Carros por debaixo dos navios: o túnel submerso que vai ligar Itajaí a Navegantes</news:title>
-      <news:keywords>Santa Catarina, Curiosidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/moradores-turistas-decoracao-natal-balneario-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:20:00-03:00</news:publication_date>
-      <news:title>Moradores e turistas lotam a beira-mar para apreciar a decoração de Natal de Balneário Gaivota</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
 </urlset>

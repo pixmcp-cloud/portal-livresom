@@ -1,11 +1,73 @@
 """Atualização incremental de datas e validação editorial, sem tocar no acervo."""
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
+from html import escape
 import json, re, xml.etree.ElementTree as ET
 NS='{http://www.sitemaps.org/schemas/sitemap/0.9}'
 NEWS='{http://www.google.com/schemas/sitemap-news/0.9}'
 SITE='https://portal.livresom.com'
 BRT=timezone(timedelta(hours=-3))
 FOOT=re.compile(r'Conteúdo atualizado em \d{2}/\d{2}/\d{4}')
+HOME_BLOCK = re.compile(r'<!-- GERADOR:INICIO:MANCHETE -->\s*<article class="headline"[^>]*>[\s\S]*?</article>\s*<!-- GERADOR:FIM:MANCHETE -->')
+CLOCK = re.compile(r'(?:[01]\d|2[0-3]):[0-5]\d')
+SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
+IMAGE = re.compile(r'[a-zA-Z0-9_.-]+\.(?:jpe?g|png|webp)', re.I)
+
+TICKER = re.compile(r'(<span class="breaking-text" id="breaking-text">)[\s\S]*?(</span>)')
+
+def home_pick(records, now):
+    # Reserve the pinned item for its current slot; don't advance the edition on future cards.
+    local = now.astimezone(BRT)
+    candidates = []
+    for row in records:
+        if row.get('fixado') or not SLUG.fullmatch(str(row.get('slug', ''))):
+            continue
+        day = date.fromisoformat(row['data'])
+        hour = row.get('hora') or ''
+        # Keep valid but untimed legacy archive entries below timestamped entries of the same day.
+        clock = hour if CLOCK.fullmatch(hour) else ''
+        if day > local.date() or (day == local.date() and clock > local.strftime('%H:%M')):
+            continue
+        candidates.append((day, clock, row.get('ordem') or 0, row))
+    if not candidates:
+        raise ValueError('Sem manchete regional publicada')
+    return max(candidates, key=lambda item: item[:3])
+
+def home_headline(day, clock, row):
+    esc = lambda text: escape(str(text or ''), quote=True)
+    title = esc(row['titulo'])
+    url = ('/' if row.get('pagina_raiz') else '/noticias/') + row['slug'] + '.html'
+    city = esc(row.get('cidade_key') or 'regiao')
+    category = esc(row.get('categoria_key'))
+    label = ' · '.join(esc(x) for x in (row.get('categoria'), row.get('cidade'),day.strftime('%d/%m')+(', '+clock if clock else '')) if x)
+    image = row.get('imagem') or ''
+    alt = esc(row.get('img_alt') or row['titulo'])
+    caption = esc(row.get('imagem_credito'))
+    figure = ''
+    if IMAGE.fullmatch(image) and '..' not in image:
+        figcaption = '<figcaption>'+caption+'</figcaption>' if caption else ''
+        figure = '      <figure class="headline-img"><img src="/images/'+esc(image)+'" alt="'+alt+'" loading="lazy">'+figcaption+'</figure>\n'
+    sub = esc(row.get('subtitulo') or row.get('resumo'))
+    summary = '        <p class="headline-sub">'+sub+'</p>\n' if sub else ''
+    by = esc(row.get('autor'))
+    byline = '        <p class="byline">Por '+by+'</p>\n' if by else ''
+    return ('<!-- GERADOR:INICIO:MANCHETE -->\n'
+            '<article class="headline" data-city="'+city+'" data-cat="'+category+'" data-slug="'+row['slug']+'">\n'
+            + figure + '      <div class="headline-body">\n'
+            '        <span class="section-label">'+label+'</span>\n'
+            + byline + '        <h1><a href="'+url+'">'+title+'</a></h1>\n'
+            + summary + '      </div>\n'
+            '    </article>\n<!-- GERADOR:FIM:MANCHETE -->')
+
+def refresh_home(source, records, now):
+    day, clock, _, row = home_pick(records, now)
+    fixed, count = HOME_BLOCK.subn(lambda _: home_headline(day, clock, row),source)
+    if count != 1:
+        raise ValueError('Marcador de manchete ausente/duplicado')
+    fixed, count = TICKER.subn(lambda m: m[1]+escape(row['titulo'])+m[2],fixed)
+    if count != 1:
+        raise ValueError('Marcador do letreiro ausente/duplicado')
+    return fixed
+
 def stamp(row):
     if not row.get('hora'):
         return None
@@ -42,7 +104,7 @@ def repair(root,now=None):
     p=root/'index.html';html=p.read_text(encoding='utf-8')
     fixed,count=FOOT.subn('Conteúdo atualizado em '+latest_date(records,now),html)
     if count!=1:raise ValueError('Marcador de data editorial ausente/duplicado')
-    updates={p:fixed,root/'sitemap-news.xml':sitemap(records,now)}
+    updates={p:refresh_home(fixed,records,now),root/'sitemap-news.xml':sitemap(records,now)}
     bm=root/'brasil-e-mundo.html'
     if bm.is_file():updates[bm]=clean_bm(bm.read_text(encoding='utf-8'))
     for f,s in updates.items():
@@ -52,6 +114,7 @@ def check(root,now=None):
     records=json.loads((root/'noticias.json').read_text(encoding='utf-8'))
     h=(root/'index.html').read_text(encoding='utf-8')
     if FOOT.findall(h)!=['Conteúdo atualizado em '+latest_date(records,now)]:raise ValueError('Rodapé editorial desatualizado')
+    if refresh_home(h,records,now)!=h:raise ValueError('Manchete inicial não corresponde à edição publicada')
     rows=ET.parse(root/'sitemap-news.xml').getroot().findall(NS+'url')
     if len(rows)>1000:raise ValueError('Sitemap News acima de 1000 URLs')
     lookup={SITE+('/' if r.get('pagina_raiz') else '/noticias/')+r['slug']+'.html':r for r in records}
