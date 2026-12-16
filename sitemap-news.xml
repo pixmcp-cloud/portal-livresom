@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/celesc-reforca-rede-litoral-sul-verao-viaturas-gaivota-arroio-silva.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00-03:00</news:publication_date>
+      <news:title>Celesc reforça rede elétrica do litoral Sul para o verão, com viaturas novas para Gaivota e Arroio do Silva</news:title>
+      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-sede-etapa-wsl-circuito-banco-brasil-surfe-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00-03:00</news:publication_date>
+      <news:title>Torres vai sediar etapa da WSL no Circuito Banco do Brasil de Surfe 2027</news:title>
+      <news:keywords>Torres, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sc-monitoramento-alerta-vitima-violencia-domestica-tornozeleira.html</loc>
     <news:news>
       <news:publication>
@@ -706,18 +730,6 @@
       <news:publication_date>2026-12-14T16:00:00-03:00</news:publication_date>
       <news:title>Cremers aponta plantões de até 96 horas na maternidade do Hospital Nossa Senhora dos Navegantes, em Torres</news:title>
       <news:keywords>Torres, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:00:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado abre quatro processos seletivos com 94 vagas temporárias; inscrições vão até 27 de dezembro</news:title>
-      <news:keywords>Jacinto Machado, Cidade</news:keywords>
     </news:news>
   </url>
 </urlset>
