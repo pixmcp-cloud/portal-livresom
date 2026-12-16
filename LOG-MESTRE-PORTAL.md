@@ -3064,3 +3064,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Torres/RS (Governo do RS/Sema/FEPAM, consultado 16/12 12:45): ainda sem boletim vigente da temporada 2026/2027; primeiro boletim com classificação dos pontos previsto para 18/12/2026. Bloco com validade até 18/12/2026 00:00 BRT e fallback "Sem informação atual" fora da validade.
 - Marés (Marinha do Brasil/CHM, Tábua das Marés 2026, Porto de Imbituba, consultada 16/12 12:45): previsão de 16, 17 e 18/12 publicada com horários/alturas oficiais; validade até 19/12/2026 00:00 BRT.
 - Farmácia de plantão e emergências sem alteração de conteúdo nesta rodada. Gate e deploy conferidos na execução; sem gastos.
+
+
+## 2026-12-16 12:52 BRT — NOVO COLUNISTA: MAIKON CRISTIAN (OPINIÃO CRÍTICA)
+- Página do colunista Maikon Cristian publicada em /maikon.html (canonical oficial; /maikon e /maikon/index.html redirecionam 301 pelo .htaccess da pasta, mesmo padrão de Franco/Pimentel), categoria Opinião Crítica (geral). Foto oficial enviada pelo titular (terno azul-marinho com logo do Portal), versões WebP 800/480 e OG 1200x630 geradas a partir dela.
+- Card em colunistas.html com foto, nome, categoria e botões "📰 Ler a coluna" (feed infinito do colunista, mais novo no topo), "📚 Artigos" (catálogo clicável, sem digitar) e "Conhecer o colunista". Biografia só com fatos do dossiê do titular (locutor desde 1999, LivreSom, boxe 2005, Embaixada Fla Sombrio, Telemensagem Alpha, cantor). Sem artigo ainda: estado vazio elegante, nenhum texto inventado em nome dele. Coluna fora do feed de notícias; espaço de patrocínio sinalizado, sem patrocinador inventado, WhatsApp só ícone.
+- Sincronização sobre a main mais recente, preservando todos os módulos do repasse técnico; nenhuma permissão/conta alterada (autoria do titular já existente no sistema). Gate e deploy conferidos na execução; sem gastos.
