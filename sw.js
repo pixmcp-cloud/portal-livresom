@@ -81,7 +81,7 @@ self.addEventListener('fetch', function (event) {
   if (ehDocumento) { event.respondWith(networkFirst(request)); return; }
 
   // LivreSom: revalidar assets compartilhados do menu e da conta, sem cache de versões antigas.
-  if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
+  if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js','/portal-metricas.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
 
   var versionado = /[?&]v=/.test(url.search);
   var estatico = /\.(?:css|js|png|jpe?g|webp|gif|svg|ico|woff2?)$/i.test(url.pathname);
