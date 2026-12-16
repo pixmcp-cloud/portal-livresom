@@ -65,10 +65,17 @@ function plTemperaturaHora(cb){plTemperaturaAtual(cb);let ultima=Math.floor(Date
 plTemperaturaHora(v=>{linha='🌡 '+v+'°C · '+plLinhaData(pv.year,pv.month,pv.day);copia.textContent=linha;date.title='Temperatura atual em Sombrio (MET Norway)';letreiro();});
 
  top.append(date);
+ const existing=document.getElementById('pl-theme-toggle');
+ if(existing){apply(root.dataset.portalTheme);return;} // a capa já tem botão e eventos próprios
  const b=document.createElement('button');b.type='button';b.id='pl-theme-toggle';b.className='pl-global-theme-toggle';
  const icons={dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg>',diversity:'<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#e44853" d="M2 18a10 10 0 0 1 20 0"/><path stroke="#e88a24" d="M5 18a7 7 0 0 1 14 0"/><path stroke="#c69b00" d="M8 18a4 4 0 0 1 8 0"/><path stroke="#238649" d="M11 18a1 1 0 0 1 2 0"/><path stroke="#3975cc" d="M3 21h8"/><path stroke="#8d42bd" d="M13 21h8"/></svg>',light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>'};
  for(const [mode,svg] of Object.entries(icons)){const span=document.createElement('span');span.dataset.next=mode;span.className='pl-global-theme-icon';span.innerHTML=svg;b.append(span);}
- top.append(b);b.addEventListener('click',()=>{const mode=next[root.dataset.portalTheme]||'light';apply(mode);try{localStorage.setItem(key,mode)}catch(e){}});
+ const previous=document.getElementById('bm-dia-ant'), dateLabel=document.getElementById('bm-dia-label'), upcoming=document.getElementById('bm-dia-prox'), play=document.getElementById('bm-ouvir-tudo');
+ if(previous&&[dateLabel,upcoming,play].every(node=>node?.parentElement===previous.parentElement)){
+  const actions=document.createElement('div');actions.className='pl-bm-ed-navigation';
+  previous.before(actions);b.classList.add('pl-theme-inline');actions.append(previous,dateLabel,upcoming,b,play);
+ }else{top.append(b);}
+ b.addEventListener('click',()=>{const mode=next[root.dataset.portalTheme]||'light';apply(mode);try{localStorage.setItem(key,mode)}catch(e){}});
  let m=document.querySelector('meta[name="theme-color"]');if(!m){m=document.createElement('meta');m.name='theme-color';document.head.append(m);}
  apply(root.dataset.portalTheme);
 }
