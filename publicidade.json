@@ -173,10 +173,7 @@
    "cta": "Conhecer",
    "duracao": 3,
    "espacos": [
-    "feed",
-    "rodape",
-    "materia",
-    "colunista"
+    "anuncie"
    ],
    "href": "/patrocinador/fulano-exemplo.html",
    "id": "fulano-exemplo",
@@ -204,10 +201,7 @@
    "cta": "Conhecer",
    "duracao": 3,
    "espacos": [
-    "feed",
-    "rodape",
-    "materia",
-    "colunista"
+    "anuncie"
    ],
    "href": "/patrocinador/ciclano-exemplo.html",
    "id": "ciclano-exemplo",
@@ -235,10 +229,7 @@
    "cta": "Conhecer",
    "duracao": 3,
    "espacos": [
-    "feed",
-    "rodape",
-    "materia",
-    "colunista"
+    "anuncie"
    ],
    "href": "/patrocinador/beltrano-exemplo.html",
    "id": "beltrano-exemplo",

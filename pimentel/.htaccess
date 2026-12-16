@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^(?:index\.html)?$ /pimentel.html [R=301,L,NE]

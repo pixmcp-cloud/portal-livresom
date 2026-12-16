@@ -7,7 +7,7 @@
      garante que arquivo novo nunca é confundido com o antigo).
    - Restante: network-first com reserva de cache.
    - POST, outra origem, PHP e pedidos com Range (áudio/vídeo): fora do SW. */
-var CACHE = 'portal-livresom-v20261212-extras1';
+var CACHE = 'portal-livresom-v20261216-auditoria1';
 var PRE_CACHE = [
   '/',
   '/manifest.json',
@@ -81,7 +81,7 @@ self.addEventListener('fetch', function (event) {
   if (ehDocumento) { event.respondWith(networkFirst(request)); return; }
 
   // LivreSom: revalidar assets compartilhados do menu e da conta, sem cache de versões antigas.
-  if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js','/portal-metricas.js','/portal-perfil.js','/portal-identidade.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
+  if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js','/portal-metricas.js','/portal-perfil.js','/portal-identidade.js','/portal-extras.js','/app.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
 
   var versionado = /[?&]v=/.test(url.search);
   var estatico = /\.(?:css|js|png|jpe?g|webp|gif|svg|ico|woff2?)$/i.test(url.pathname);

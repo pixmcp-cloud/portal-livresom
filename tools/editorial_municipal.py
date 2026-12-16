@@ -65,7 +65,7 @@ def check_municipal(root):
     node(root,'--check')
 
 def derived_paths(root):
-    return [root/'sitemap.xml']+[root/'cidades'/f'{k}.html' for k in sorted(CITIES)]
+    return [root/'sitemap.xml',root/'sitemap-news.xml',root/'index.html',root/'brasil-e-mundo.html']+[root/'cidades'/f'{k}.html' for k in sorted(CITIES)]
 
 def finalize(root=ROOT,check_only=False):
     preflight(root)
@@ -77,6 +77,8 @@ def finalize(root=ROOT,check_only=False):
     snapshot={p:p.read_bytes() if p.exists() else None for p in outputs}
     try:
         node(root)
+        from editorial_freshness import repair
+        repair(root)
         # Existing guard now also requires municipal freshness; never bypass it.
         subprocess.run([sys.executable,'tools/verify_portal.py'],cwd=root,check=True)
     except BaseException:
