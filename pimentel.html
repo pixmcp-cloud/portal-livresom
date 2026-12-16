@@ -18,7 +18,19 @@
 .fr-btn-azul{background:linear-gradient(135deg,#1450a0,#1d6fd1);box-shadow:0 6px 18px rgba(20,80,160,.35)}
 .fr-voltar{text-align:center;margin:22px 0 0;font-weight:700}
 @media(max-width:760px){.fr-hero{grid-template-columns:1fr;gap:18px}.fr-foto{max-width:420px;margin:auto;width:100%}.fr-hero-txt{text-align:center}.fr-tags{justify-content:center}}
-.fr-artigo-card{display:block;border:1px solid #8887;border-radius:16px;padding:18px 20px;margin:0 0 14px;text-decoration:none;color:inherit}.fr-artigo-card h3{margin:0 0 6px;font-size:21px}.fr-artigo-card p{margin:0;font-size:16px}</style><meta name="theme-color" content="#0a0a0a">
+.fr-artigo-card{display:block;border:1px solid #8887;border-radius:16px;padding:18px 20px;margin:0 0 14px;text-decoration:none;color:inherit}.fr-artigo-card h3{margin:0 0 6px;font-size:21px}.fr-artigo-card p{margin:0;font-size:16px}
+.fr-feed{margin:18px 0}
+.fr-busca-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:transparent;border:2px solid #d4af37;color:inherit;font-weight:800;font-size:16px;padding:13px 24px;border-radius:999px;cursor:pointer;font-family:inherit;margin:4px 0 14px}
+.fr-busca{border:1px solid #8887;border-radius:16px;padding:18px;margin:0 0 18px}
+.fr-busca[hidden]{display:none}
+.fr-busca input{width:100%;box-sizing:border-box;font-size:17px;padding:13px 16px;border-radius:999px;border:2px solid #8888;background:transparent;color:inherit;font-family:inherit}
+.fr-busca ul{list-style:none;margin:14px 0 0;padding:0}
+.fr-busca li{margin:0}
+.fr-busca li a{display:block;padding:11px 6px;border-bottom:1px solid #8885;text-decoration:none;color:inherit;font-weight:700}
+.fr-busca li a span{font-weight:400;opacity:.75;font-size:14px}
+.fr-busca .fr-vazio{opacity:.8}
+@media(max-width:560px){.fr-busca-btn{width:100%}}
+</style><meta name="theme-color" content="#0a0a0a">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="fr-wrap">
@@ -40,9 +52,16 @@
 <p>Casado com Liane e pai de Lauanne, Pimentel mantém uma forte identificação com a comunidade e um interesse especial pela política, pela vida social e pelos acontecimentos que movimentam a região.</p>
 <div class="fr-livro"><h3>📰 Bastidores da Política, Gente e Eventos</h3><p>Agora, como colunista do Portal LivreSom, assina a coluna Bastidores da Política, Gente e Eventos, trazendo sua experiência, conhecimento regional e olhar jornalístico para os fatos, personagens e acontecimentos que fazem parte da nossa sociedade.</p></div>
 <p>Jorge Luis Pimentel — uma vida dedicada à comunicação e ao jornalismo.</p>
-<h2>Artigos do Pimentel</h2>
-<section class="fr-artigos" aria-label="Artigos do Pimentel">
-<a class="fr-artigo-card" href="/pimentel/coluna-01-presidente-camara-balneario-gaivota.html"><h3>Coluna 01 — Quem será o presidente da Câmara de Balneário Gaivota?</h3><p>Paulinho (PRD), Ita Trajano (PL) ou Jussara Mattos (MDB)? Pimentel analisa a disputa pela mesa diretora na última sessão do ano. · 15/12/2026</p></a><p>Toda semana, um texto novo do Pimentel sobre política, gente e eventos da nossa região.</p>
+<h2 id="colunas">Artigos do Pimentel</h2>
+<p>Todas as colunas do Pimentel, da mais recente para a mais antiga — role e leia sem sair da página.</p>
+<button class="fr-busca-btn" type="button" id="fr-buscar" aria-expanded="false">🔎 Buscar artigos</button>
+<div class="fr-busca" id="fr-busca" hidden>
+<label for="fr-busca-campo"><strong>Buscar nas colunas de Jorge Luis Pimentel</strong></label>
+<input id="fr-busca-campo" type="search" placeholder="Digite o nome do artigo ou a data…" autocomplete="off">
+<ul id="fr-busca-lista"></ul>
+</div>
+<section class="fr-feed" aria-label="Artigos do Pimentel">
+<a class="fr-artigo-card" data-data="15/12/2026" href="/pimentel/coluna-01-presidente-camara-balneario-gaivota.html"><h3>Coluna 01 — Quem será o presidente da Câmara de Balneário Gaivota?</h3><p>Paulinho (PRD), Ita Trajano (PL) ou Jussara Mattos (MDB)? Pimentel analisa a disputa pela mesa diretora na última sessão do ano. · 15/12/2026</p></a><p>Toda semana, um texto novo do Pimentel sobre política, gente e eventos da nossa região.</p>
 </section>
 <div class="fr-acoes">
 <a class="fr-btn" href="https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20saber%20sobre%20patrocinar%20a%20coluna%20do%20Pimentel." target="_blank" rel="noopener" aria-label="Falar com a redação sobre patrocinar a coluna do Pimentel"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>Patrocinar a coluna</a>
@@ -51,4 +70,5 @@
 <p class="fr-voltar"><a href="/colunistas.html">← Conheça os colunistas do Portal LivreSom</a></p>
 </main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-tempos6e7" defer></script>
 <script>document.getElementById('fr-compartilhar').addEventListener('click',async function(){var dados={title:document.title,text:'Conheça a coluna Bastidores da Política, Gente e Eventos, do Jorge Luis Pimentel, no Portal LivreSom',url:'https://portal.livresom.com/pimentel'};if(navigator.share){try{await navigator.share(dados)}catch(e){}}else{try{await navigator.clipboard.writeText(dados.url);this.textContent='Link copiado!'}catch(e){}}});</script>
+<script>(function(){var btn=document.getElementById('fr-buscar'),painel=document.getElementById('fr-busca'),campo=document.getElementById('fr-busca-campo'),lista=document.getElementById('fr-busca-lista');if(!btn||!painel)return;var cards=[].slice.call(document.querySelectorAll('.fr-artigo-card'));function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}function render(q){lista.innerHTML='';var termo=norm(q||'');var achou=0;cards.forEach(function(c){var t=c.querySelector('h3').textContent;var d=c.getAttribute('data-data')||'';if(!termo||norm(t+' '+d).indexOf(termo)>-1){achou++;var li=document.createElement('li');var a=document.createElement('a');a.href=c.getAttribute('href');a.textContent=t+' ';var s=document.createElement('span');s.textContent=d;a.appendChild(s);li.appendChild(a);lista.appendChild(li)}});if(!achou){var li=document.createElement('li');li.className='fr-vazio';li.textContent=cards.length?'Nenhum artigo encontrado para essa busca.':'Ainda não há artigos publicados nesta coluna.';lista.appendChild(li)}}function abrir(){painel.hidden=false;render(campo.value);campo.focus()}btn.addEventListener('click',function(){if(painel.hidden){abrir()}else{painel.hidden=true}});campo.addEventListener('input',function(){render(campo.value)});if(location.hash==='#buscar-colunas'){abrir()}})();</script>
 </body></html>
