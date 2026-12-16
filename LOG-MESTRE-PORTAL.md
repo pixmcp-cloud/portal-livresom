@@ -2949,3 +2949,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Validações: portal_identity --check PASS (583 páginas), editorial_municipal PASS (289 registros), verify_portal PASS — todos exit 0 antes do push. Conferência ao vivo e commit na execução.
 
 - 16/12/2026 09:06:11 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Conferência ao vivo da edição das 09h: página 200 (16.995 bytes, igual à local), capa 200 image/webp (111.402 bytes), MP3 200 audio/mpeg (1.266.093 bytes, igual ao local), noticias.json com 289 registros e Alpha fixada primeiro, feed.xml com a matéria do Selo Petronilha como primeira entrada. IndexNow HTTP 200 com a URL nova (primeira tentativa caiu por conexão encerrada pelo servidor, segunda confirmou). Commit da edição: 432546ca3408.
