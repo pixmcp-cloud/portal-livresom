@@ -3111,3 +3111,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Áudio regerado com a assinatura correta: audios/alesc-aprova-aumento-37-subsidios-governador-vice-secretarios-sc-v2.mp3 (195,65s), voz Política Irked Stewpot conferida no retorno do TTS, sino 3s + locução imediata 1,15x, fechamento repórter; arquivo novo, URL da matéria inalterada. noticias.json (autor/autor_url/autor_foto/audio + corpo), JSON-LD, home-audio.json e feed.xml (dc:creator) atualizados. Sincronização sobre a main 73f6f31, módulos e capa homologada preservados; gate e deploy conferidos na execução; sem gastos.
 
 - 16/12/2026 13:45:42 BRT — TV AMESC automático: 0 novos vídeos; 24 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 16/12/2026 13:47:46 BRT — TV AMESC automático: 0 novos vídeos; 24 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
