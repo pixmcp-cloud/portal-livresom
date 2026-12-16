@@ -2692,3 +2692,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Validações: portal_identity --check PASS (482 páginas), editorial_municipal PASS (274 registros), verify_portal PASS — todos exit 0 antes do push.
 
 - 15/12/2026 21:05:54 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- Conferência ao vivo da edição das 21h: páginas atualizadas 200 com bloco hr21:00 (26.321 e 17.445 bytes, iguais às locais), 2 MP3 200 audio/mpeg iguais aos locais (5.513.901 e 1.507.245 bytes), noticias.json com 274 registros e Alpha fixada primeiro, feed.xml com Torres praia mais procurada como primeira entrada. IndexNow HTTP 200 (2 URLs atualizadas). Commit da edição: 96f6edc8a004.
