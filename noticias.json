@@ -35,6 +35,46 @@
     "fixado": true
   },
   {
+    "slug": "seara-100-vagas-operador-producao-feiroes-gaivota-arroio-meleiro-ararangua-criciuma",
+    "titulo": "Seara abre 100 vagas de operador de produção e faz feirões de recrutamento na Gaivota, Arroio, Meleiro, Araranguá e Criciúma até sexta",
+    "subtitulo": "Contratação imediata na unidade de Forquilhinha, sem experiência prévia e com vagas também para pessoas com deficiência; candidatos devem levar documento com foto aos feirões de 15 a 18 de dezembro",
+    "resumo": "Contratação imediata na unidade de Forquilhinha, sem experiência prévia e com vagas também para pessoas com deficiência; candidatos devem levar documento com fo",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-16",
+    "hora": "07:00",
+    "imagem": "feirao-recrutamento-emprego-fila-candidatos-documentos-20261216.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_nome": "Coluna Pelo Estado — Associação de Diários do Interior de Santa Catarina (ADI/SC), edição de 16/12/2026",
+    "fonte_url": "https://www.adisc.com.br/2026/12/16/pelo-estado-16-12-jorginho-mello-e-o-novo-presidente-do-cosud-e-codesul/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 164,
+    "img_alt": "Candidatos em fila com documentos e currículos em salão comunitário durante feirão de recrutamento de emprego",
+    "cidades_keys": [
+      "gaivota",
+      "arroio-do-silva",
+      "meleiro",
+      "ararangua",
+      "criciuma"
+    ],
+    "label": "Serviço · Balneário Gaivota · 16/12, 07:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "⏳ Validade deste serviço: feirões de recrutamento de terça-feira, 15/12/2026, a sexta-feira, 18/12/2026 (coluna Pelo Estado, da Associação de Diários do Interior de Santa Catarina, edição de 16/12/2026). Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Quem procura emprego no sul catarinense tem uma oportunidade nesta semana. A JBS está com 100 vagas abertas para operador de produção na unidade da Seara em Forquilhinha, com contratação imediata. Não é exigida experiência prévia, e as vagas também estão abertas a pessoas com deficiência.",
+      "Para facilitar o acesso dos candidatos da região, a empresa realiza nove feirões de recrutamento entre os dias 15 e 18 de dezembro, em seis municípios: Balneário Gaivota, Balneário Arroio do Silva, Meleiro, Araranguá, Criciúma e Siderópolis. Quem for a um dos feirões deve levar documento com foto.",
+      "Também é possível se candidatar sem sair de casa: as inscrições estão abertas na plataforma Gupy e pelo WhatsApp da unidade, no número (48) 3431-1121.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da coluna Pelo Estado, da Associação de Diários do Interior de Santa Catarina (ADI/SC). Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "bom-dia-amesc-2026-12-16",
     "titulo": "Bom dia, AMESC: quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C — quarta-feira, 16/12",
     "subtitulo": "Defesa Civil prevê circulação marítima hoje em Sombrio e Balneário Gaivota; agenda da casa, manchetes da madrugada e horóscopo do dia",

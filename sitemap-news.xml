@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/seara-100-vagas-operador-producao-feiroes-gaivota-arroio-meleiro-ararangua-criciuma.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00-03:00</news:publication_date>
+      <news:title>Seara abre 100 vagas de operador de produção e faz feirões de recrutamento na Gaivota, Arroio, Meleiro, Araranguá e Criciúma até sexta</news:title>
+      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-16.html</loc>
     <news:news>
       <news:publication>
@@ -742,54 +754,6 @@
       <news:publication_date>2026-12-14T08:00:00-03:00</news:publication_date>
       <news:title>São João do Sul manda imprimir 2 mil exemplares de livro comemorativo dos 65 anos do município</news:title>
       <news:keywords>São João do Sul, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/defesa-civil-temporais-segunda-14-dezembro-frente-fria-sombrio-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:00:00-03:00</news:publication_date>
-      <news:title>Defesa Civil prevê temporais nesta segunda (14) com frente fria e ciclone extratropical; terça perde força e quinta e sexta volta o tempo firme</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/energia-natal-cersul-morro-grande-sabado-19-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:00:00-03:00</news:publication_date>
-      <news:title>Energia do Natal CERSUL encerra a edição 2026 em Morro Grande, no sábado (19), depois de passar por Turvo e Ermo</news:title>
-      <news:keywords>Morro Grande, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-14.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: segunda de temporais, prêmio para contador da Gaivota e buscas no mar — segunda-feira, 14/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:00:00-03:00</news:publication_date>
-      <news:title>INMET eleva para laranja o aviso de tempestade de terça-feira (15) em Sombrio, Balneário Gaivota e toda Santa Catarina</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
     </news:news>
   </url>
 </urlset>
