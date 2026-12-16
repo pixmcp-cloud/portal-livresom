@@ -3155,3 +3155,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Feed: card logo após a Alpha fixada com a capa original inteira em 9:16 (portal-extras.js, idempotente, só este card; cache-bust no index.html).
 - TV AMESC (/videos.html#tv-amesc): item do monitoramento toca o vídeo hospedado dentro do Portal em moldura 9:16 com a capa original (tv-amesc.js v4, video_local no catálogo e no editorial); removidos "Assistir na fonte original" e "assista na origem" — fonte citada só em texto na TV.
 - Gate completo exit 0: editorial_municipal, portal_identity --check e verify_portal (297 registros). Conferência ao vivo na execução.
+
+- 16/12/2026 14:39:56 BRT — TV AMESC automático: 0 novos vídeos; 25 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
