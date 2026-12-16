@@ -3294,3 +3294,10 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - noticias.json 306 -> 308, Alpha fixada em 1º; feed.xml regenerado (tools/gerar-feed.py --limite 50, primeira entrada = Alalunga V sete dias); sitemap.xml/sitemap-news.xml atualizados preservando 28 entradas externas; cidades/criciuma pelo editorial_municipal; home-audio.json com durações medidas.
 - Instagram: as duas matérias entram na fila para a próxima rodada, sem gerar carrossel novo nesta rotina e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h, rotina separada). Texto do canal do WhatsApp incluído no reporte. IndexNow após conferência ao vivo.
 - Validações: portal_identity --check PASS (374 páginas), editorial_municipal PASS (308 registros), verify_portal PASS — todos exit 0 antes do push. Conferência ao vivo e commit na execução.
+- Conferência ao vivo da edição das 18h: commit da edição e9a2bf7adf1b na main (sobre 226e61f9c995); deploy Hostinger com atraso inicial de poucos minutos, depois páginas, capas e MP3s HTTP 200 com tamanhos iguais aos locais, noticias.json ao vivo com 308 registros e Alpha em 1º, feed.xml ao vivo com Alalunga V sete dias na primeira entrada. IndexNow HTTP 200 com as 2 URLs.
+- Nota de reconciliação: a entrada "2026-12-16 18:02 — Divulgação da estreia da coluna do Maikon", publicada na main em 226e61f9c995 durante a produção desta edição, ficou fora do Log Mestre enviado no commit e9a2bf7adf1b e é restaurada integralmente logo abaixo, sem apagar nenhum registro.
+
+## 2026-12-16 18:02 — Divulgação da estreia da coluna do Maikon
+- Autorizada pelo Maikon às 17:54. Instagram @portal.livresom: post https://www.instagram.com/p/DhBgq6JDwrH/ + story, foto casa de madeira nas dunas aprovada por ele, metadados limpos.
+- Facebook Portal.Livresom: post https://facebook.com/100063761340760/posts/pfbid02bKhLgo314VsBcTBSjUoBXoEXyxfowWE96MT3AoyKoVx6D5yiChvcLf771mJgnfEXl/ + story na página, com link da coluna.
+- Texto do canal do WhatsApp entregue ao Maikon para colar. Logs das rotinas atualizados.
