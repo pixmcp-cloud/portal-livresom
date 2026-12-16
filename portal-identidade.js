@@ -2,7 +2,7 @@
 const root=document.documentElement,key='portal-livresom-theme';
 root.classList.add('pl-public-internal');
 const read=()=>{try{const v=localStorage.getItem(key);return ['light','dark','diversity'].includes(v)?v:'light'}catch(e){return 'light'}};
-const next={light:'dark',dark:'diversity',diversity:'light'},label={light:'Ativar tema escuro',dark:'Ativar Modo Diversidade',diversity:'Ativar tema claro'},metaColor={light:'#ffffff',dark:'#08090b',diversity:'#fff8fb'};
+const next={light:'dark',dark:'diversity',diversity:'light'},label={light:'Ativar tema escuro',dark:'Ativar tema Colorido',diversity:'Ativar tema claro'},metaColor={light:'#ffffff',dark:'#08090b',diversity:'#fff8fb'};
 function apply(mode){root.dataset.portalTheme=mode;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=metaColor[mode];const b=document.getElementById('pl-theme-toggle');if(b){b.title=label[mode];b.setAttribute('aria-label',label[mode]);b.querySelectorAll('[data-next]').forEach(i=>i.hidden=i.dataset.next!==next[mode]);}}
 apply(read());
 // Linha da data do cabeçalho (ordens Maikon 14/12/2026): "AMESC · dia da semana, DD/MM/AAAA"
