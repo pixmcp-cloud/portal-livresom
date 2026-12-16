@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/jadiel-boza-della-vechia-posse-novo-mandato-aciva-ararangua-bienio-2027-2028.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:00:00-03:00</news:publication_date>
+      <news:title>Jadiel Boza Della Vechia toma posse para novo mandato à frente da ACIVA, em Araranguá</news:title>
+      <news:keywords>Araranguá, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/moradores-village-dunas-apoiam-fiscalizacao-embargos-areas-preservacao-gaivota.html</loc>
     <news:news>
       <news:publication>
@@ -694,30 +706,6 @@
       <news:publication_date>2026-12-14T00:00:00-03:00</news:publication_date>
       <news:title>Sobreviventes do Alalunga V relatam que não houve tempo de pegar coletes; buscas pelos 15 continuam</news:title>
       <news:keywords>Sul de SC, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:00:00-03:00</news:publication_date>
-      <news:title>Polícia Civil de Araranguá alerta para golpe com voz clonada por inteligência artificial</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:00:00-03:00</news:publication_date>
-      <news:title>IMA recolhe 5.801 pneus inservíveis na AMESC em 2026; Araranguá lidera com 3.190 unidades</news:title>
-      <news:keywords>Araranguá, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>
