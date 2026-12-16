@@ -36,7 +36,7 @@
     "src": "/audios/alalunga-v-sobrevivente-hemodialise-uti-buscas-15.mp3"
   },
   "alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15": {
-    "seconds": 689.15,
+    "seconds": 689.151,
     "src": "/audios/alalunga-v-sobreviventes-relatam-jangada-improvisada-buscas-15-v9.mp3"
   },
   "amesc-orcamento-2027-2-93-milhoes-rateio-municipios": {
@@ -54,6 +54,10 @@
   "ararangua-aldir-blanc-resultado-preliminar-1-fase": {
     "seconds": 74.697,
     "src": "/audios/ararangua-aldir-blanc-resultado-preliminar-1-fase.mp3"
+  },
+  "ararangua-operacao-quinta-roda-prf-carretas-adulteradas": {
+    "seconds": 84.368,
+    "src": "/audios/ararangua-operacao-quinta-roda-prf-carretas-adulteradas.mp3"
   },
   "arroio-do-silva-calendario-verao-2026-2027-ira-31-anos": {
     "seconds": 154.939,
@@ -75,6 +79,10 @@
     "seconds": 22.56,
     "src": "/audios/arvore-croche-passo-torres.mp3"
   },
+  "assistencia-social-passo-de-torres-celebra-natal-encerra-atividades-2026": {
+    "seconds": 145.864,
+    "src": "/audios/assistencia-social-passo-de-torres-celebra-natal-encerra-atividades-2026.mp3"
+  },
   "associacao-moradores-praia-meta-utilidade-publica": {
     "seconds": 24.92,
     "src": "/audios/associacao-moradores-praia-meta-utilidade-publica.mp3"
@@ -95,6 +103,10 @@
     "seconds": 103.967,
     "src": "/audios/balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro.mp3"
   },
+  "balneario-gaivota-saude-horarios-especiais-fim-de-ano": {
+    "seconds": 108.158,
+    "src": "/audios/balneario-gaivota-saude-horarios-especiais-fim-de-ano.mp3"
+  },
   "bom-dia-amesc-2026-12-13": {
     "seconds": 228.16,
     "src": "/audios/bom-dia-amesc-2026-12-13.mp3"
@@ -102,6 +114,10 @@
   "bom-dia-amesc-2026-12-14": {
     "seconds": 241.375,
     "src": "/audios/bom-dia-amesc-2026-12-14.mp3"
+  },
+  "bom-dia-amesc-2026-12-15": {
+    "seconds": 272.066,
+    "src": "/audios/bom-dia-amesc-2026-12-15.mp3"
   },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
@@ -111,6 +127,10 @@
     "seconds": 86.72,
     "src": "/audios/br-101-interdicao-parcial-criciuma-11-a-13-dezembro.mp3"
   },
+  "br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389": {
+    "seconds": 188.319,
+    "src": "/audios/br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389-v2.mp3"
+  },
   "camara-ararangua-aprova-contas-2025-refis-social-2027": {
     "seconds": 106.04,
     "src": "/audios/camara-ararangua-aprova-contas-2025-refis-social-2027.mp3"
@@ -118,6 +138,10 @@
   "camara-criciuma-sessao-solene-titulos-honorificos": {
     "seconds": 110.48,
     "src": "/audios/camara-criciuma-sessao-solene-titulos-honorificos.mp3"
+  },
+  "camara-passo-de-torres-abono-5500-servidores-dezembro": {
+    "seconds": 80.666,
+    "src": "/audios/camara-passo-de-torres-abono-5500-servidores-dezembro.mp3"
   },
   "camara-sombrio-donisete-lanca-candidatura-presidencia-joelmo": {
     "seconds": 78.28,
@@ -151,6 +175,10 @@
     "seconds": 82.36,
     "src": "/audios/centro-uniao-artes-marciais-40-alunos-exame-faixa-gaivota.mp3"
   },
+  "cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal": {
+    "seconds": 96.064,
+    "src": "/audios/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.mp3"
+  },
   "chuva-temporais-sexta-feira-sul-sc-defesa-civil": {
     "seconds": 168.88,
     "src": "/audios/chuva-temporais-sexta-feira-sul-sc-defesa-civil.mp3"
@@ -158,6 +186,10 @@
   "ciass-orcamento-2027-2-5-milhoes-seis-municipios": {
     "seconds": 99.44,
     "src": "/audios/ciass-orcamento-2027-2-5-milhoes-seis-municipios.mp3"
+  },
+  "cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua": {
+    "seconds": 94.901,
+    "src": "/audios/cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua.mp3"
   },
   "clima-fim-de-semana-sul-sc-sol-pancadas-vento-mar-agitado": {
     "seconds": 120.96,
@@ -287,9 +319,17 @@
     "seconds": 75.2,
     "src": "/audios/dengue-gaivota-ultima-etapa-cronograma-14-18-dezembro.mp3"
   },
+  "detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026": {
+    "seconds": 131.981,
+    "src": "/audios/detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026.mp3"
+  },
   "dezembro-vermelho-ararangua-testes-rapidos-quintas": {
     "seconds": 60.68,
     "src": "/audios/dezembro-vermelho-ararangua-testes-rapidos-quintas.mp3"
+  },
+  "diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande": {
+    "seconds": 88.728,
+    "src": "/audios/diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande.mp3"
   },
   "dsc-rede-radios-sete-emissoras-criciuma-ararangua": {
     "seconds": 62.84,
@@ -307,13 +347,29 @@
     "seconds": 134.98,
     "src": "/audios/epagri-ciram-tendencia-natal-temporais-20-22-24-25-dezembro-sc.mp3"
   },
+  "epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas": {
+    "seconds": 130.661,
+    "src": "/audios/epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas.mp3"
+  },
   "equipamentos-agricolas-113-municipios-sul-sc-sc-rural": {
     "seconds": 109.96,
     "src": "/audios/equipamentos-agricolas-113-municipios-sul-sc-sc-rural.mp3"
   },
+  "ermo-contrata-uniformes-tenis-escolares-23275-contrato-36": {
+    "seconds": 64.751,
+    "src": "/audios/ermo-contrata-uniformes-tenis-escolares-23275-contrato-36.mp3"
+  },
+  "ermo-energia-do-natal-cersul-familias-sabado": {
+    "seconds": 93.907,
+    "src": "/audios/ermo-energia-do-natal-cersul-familias-sabado.mp3"
+  },
   "escola-skrabski-criciuma-reforma-ampliacao-2-7-milhoes": {
     "seconds": 108.68,
     "src": "/audios/escola-skrabski-criciuma-reforma-ampliacao-2-7-milhoes.mp3"
+  },
+  "esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026": {
+    "seconds": 151.923,
+    "src": "/audios/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.mp3"
   },
   "estacao-verao-bombeiros-alta-temporada-17-dezembro-praias-sul": {
     "seconds": 111.92,
@@ -342,6 +398,10 @@
   "fiscalizacao-320-kg-alimentos-torres": {
     "seconds": 38.68,
     "src": "/audios/fiscalizacao-320-kg-alimentos-torres.mp3"
+  },
+  "forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota": {
+    "seconds": 94.864,
+    "src": "/audios/forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota.mp3"
   },
   "funcionario-apaga-incendio-camara-fria-padaria-dembosk-criciuma": {
     "seconds": 78.253,
@@ -391,6 +451,10 @@
     "seconds": 28.56,
     "src": "/audios/homem-embriagado-criciuma.mp3"
   },
+  "homem-morto-tiros-arroio-do-silva-outro-ferido-segunda": {
+    "seconds": 140.416,
+    "src": "/audios/homem-morto-tiros-arroio-do-silva-outro-ferido-segunda-v3.mp3"
+  },
   "homem-preso-arrastar-ex-companheira-ararangua": {
     "seconds": 100.56,
     "src": "/audios/homem-preso-arrastar-ex-companheira-ararangua.mp3"
@@ -412,11 +476,15 @@
     "src": "/audios/inmet-alerta-laranja-tempestade-sombrio-gaivota-domingo-v2.mp3"
   },
   "inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota": {
-    "seconds": 392.39,
+    "seconds": 392.387,
     "src": "/audios/inmet-amarelo-tempestade-terca-15-dezembro-sombrio-gaivota-v6.mp3"
   },
+  "inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota": {
+    "seconds": 131.838,
+    "src": "/audios/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota.mp3"
+  },
   "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul": {
-    "seconds": 246.77,
+    "seconds": 246.772,
     "src": "/audios/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul-v4.mp3"
   },
   "jacinto-machado-46-medalhas-festival-kiai-karate-turvo": {
@@ -431,9 +499,17 @@
     "seconds": 82.244,
     "src": "/audios/jacinto-machado-orcamento-2027-92-milhoes-lei-1055.mp3"
   },
+  "jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro": {
+    "seconds": 224.213,
+    "src": "/audios/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro.mp3"
+  },
   "jerva-gaivota-quarto-lugar-72-pontos-2026": {
     "seconds": 80.48,
     "src": "/audios/jerva-gaivota-quarto-lugar-72-pontos-2026.mp3"
+  },
+  "joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4": {
+    "seconds": 53.288,
+    "src": "/audios/joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4.mp3"
   },
   "jovem-afogado-jazida-ararangua": {
     "seconds": 41.12,
@@ -442,6 +518,14 @@
   "jovem-detido-criciuma": {
     "seconds": 35.8,
     "src": "/audios/jovem-detido-criciuma.mp3"
+  },
+  "jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua": {
+    "seconds": 91.144,
+    "src": "/audios/jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua.mp3"
+  },
+  "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva": {
+    "seconds": 63.844,
+    "src": "/audios/kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva.mp3"
   },
   "lei-sombrio-nomes-placas-inauguracao-obras-publicas": {
     "seconds": 50.2,
@@ -483,6 +567,14 @@
     "seconds": 107.36,
     "src": "/audios/meleiro-recebe-nova-ambulancia-saude.mp3"
   },
+  "moradores-turistas-decoracao-natal-balneario-gaivota": {
+    "seconds": 75.887,
+    "src": "/audios/moradores-turistas-decoracao-natal-balneario-gaivota.mp3"
+  },
+  "moradores-village-dunas-apoiam-fiscalizacao-embargos-areas-preservacao-gaivota": {
+    "seconds": 135.316,
+    "src": "/audios/moradores-village-dunas-apoiam-fiscalizacao-embargos-areas-preservacao-gaivota.mp3"
+  },
   "morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos": {
     "seconds": 135.0,
     "src": "/audios/morre-edmilson-mestre-alalunga-v-buscas-15-desaparecidos.mp3"
@@ -514,6 +606,10 @@
   "nascimentos-superam-mortes-torres-divisa-ibge": {
     "seconds": 116.84,
     "src": "/audios/nascimentos-superam-mortes-torres-divisa-ibge.mp3"
+  },
+  "natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana": {
+    "seconds": 85.589,
+    "src": "/audios/natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana.mp3"
   },
   "natal-criciuma-desfiles-rio-maina-sao-luiz-pinheirinho": {
     "seconds": 78.68,
@@ -563,6 +659,10 @@
     "seconds": 50.44,
     "src": "/audios/natal-torres-bairros.mp3"
   },
+  "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao": {
+    "seconds": 102.441,
+    "src": "/audios/natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao.mp3"
+  },
   "nota-fiscal-aluguel-2027-criciuma-orientacao": {
     "seconds": 67.56,
     "src": "/audios/nota-fiscal-aluguel-2027-criciuma-orientacao.mp3"
@@ -578,6 +678,10 @@
   "operacao-alem-da-divisa-passo-de-torres-torres": {
     "seconds": 118.52,
     "src": "/audios/operacao-alem-da-divisa-passo-de-torres-torres.mp3"
+  },
+  "operacao-metastase-torres-34-presos-faccao-vale-dos-sinos": {
+    "seconds": 124.171,
+    "src": "/audios/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.mp3"
   },
   "operacao-sala-vazia-diplomas-falsos-mpsc-gaeco-5-mil-certificados": {
     "seconds": 168.247,
@@ -607,6 +711,14 @@
     "seconds": 63.56,
     "src": "/audios/papai-noel-nos-bairros-torres-sete-localidades.mp3"
   },
+  "passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045": {
+    "seconds": 73.381,
+    "src": "/audios/passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045.mp3"
+  },
+  "passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro": {
+    "seconds": 90.613,
+    "src": "/audios/passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro.mp3"
+  },
   "passo-torres-reveillon-industria-nacional": {
     "seconds": 20.88,
     "src": "/audios/passo-torres-reveillon-industria-nacional.mp3"
@@ -627,6 +739,10 @@
     "seconds": 90.332,
     "src": "/audios/pm-apreende-drogas-apartamento-quarta-linha-criciuma.mp3"
   },
+  "pm-prende-homem-21-anos-revolver-numero-suprimido-jardim-ultramar-gaivota": {
+    "seconds": 89.222,
+    "src": "/audios/pm-prende-homem-21-anos-revolver-numero-suprimido-jardim-ultramar-gaivota.mp3"
+  },
   "policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial": {
     "seconds": 95.294,
     "src": "/audios/policia-civil-ararangua-alerta-golpe-voz-clonada-inteligencia-artificial.mp3"
@@ -634,6 +750,10 @@
   "policia-civil-roubos-residencias-criciuma-suspeito-preso": {
     "seconds": 97.6,
     "src": "/audios/policia-civil-roubos-residencias-criciuma-suspeito-preso.mp3"
+  },
+  "policia-federal-prende-investigado-sombrio-estupro-vulneravel": {
+    "seconds": 86.196,
+    "src": "/audios/policia-federal-prende-investigado-sombrio-estupro-vulneravel.mp3"
   },
   "policial-penal-afastado-ararangua": {
     "seconds": 29.68,
@@ -659,6 +779,10 @@
     "seconds": 159.609,
     "src": "/audios/praiano-torres-fim-janeiro-circuito-verao-sesc-v2.mp3"
   },
+  "prefeito-torres-recebe-novos-proprietarios-area-antiga-rodoviaria": {
+    "seconds": 70.586,
+    "src": "/audios/prefeito-torres-recebe-novos-proprietarios-area-antiga-rodoviaria.mp3"
+  },
   "prefeitos-sul-sc-voo-direto-forquilhinha-sao-paulo": {
     "seconds": 93.48,
     "src": "/audios/prefeitos-sul-sc-voo-direto-forquilhinha-sao-paulo.mp3"
@@ -670,6 +794,10 @@
   "prefeitura-sombrio-turno-unico-ate-31-janeiro-2027": {
     "seconds": 87.36,
     "src": "/audios/prefeitura-sombrio-turno-unico-ate-31-janeiro-2027.mp3"
+  },
+  "prefeitura-torres-brigada-militar-fiscalizacao-seguranca-verao-2026-2027": {
+    "seconds": 100.665,
+    "src": "/audios/prefeitura-torres-brigada-militar-fiscalizacao-seguranca-verao-2026-2027.mp3"
   },
   "prefeitura-torres-simto-revisao-salarial-concurso": {
     "seconds": 51.24,
@@ -787,6 +915,14 @@
     "seconds": 76.24,
     "src": "/audios/sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao.mp3"
   },
+  "saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026": {
+    "seconds": 152.428,
+    "src": "/audios/saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026.mp3"
+  },
+  "sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro": {
+    "seconds": 101.026,
+    "src": "/audios/sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro.mp3"
+  },
   "sc-maior-temperatura-primavera-37-graus-criciuma-36": {
     "seconds": 79.12,
     "src": "/audios/sc-maior-temperatura-primavera-37-graus-criciuma-36.mp3"
@@ -843,25 +979,53 @@
     "seconds": 78.76,
     "src": "/audios/temporal-sul-sc.mp3"
   },
+  "timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico": {
+    "seconds": 109.457,
+    "src": "/audios/timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico.mp3"
+  },
   "torres-case-sucesso-seguranca-tecnologia-dgt": {
     "seconds": 74.68,
     "src": "/audios/torres-case-sucesso-seguranca-tecnologia-dgt.mp3"
+  },
+  "torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes": {
+    "seconds": 137.253,
+    "src": "/audios/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.mp3"
+  },
+  "torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro": {
+    "seconds": 86.469,
+    "src": "/audios/torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro.mp3"
   },
   "torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro": {
     "seconds": 62.2,
     "src": "/audios/torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro.mp3"
   },
+  "torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital": {
+    "seconds": 114.032,
+    "src": "/audios/torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital.mp3"
+  },
   "torres-nova-pista-skate": {
     "seconds": 29.6,
     "src": "/audios/torres-nova-pista-skate.mp3"
+  },
+  "torres-praia-gaucha-mais-procurada-verao-pesquisa-fecomercio-rs": {
+    "seconds": 145.642,
+    "src": "/audios/torres-praia-gaucha-mais-procurada-verao-pesquisa-fecomercio-rs.mp3"
   },
   "torres-proposta-monumento-maconico-avenida-castelo-branco": {
     "seconds": 71.4,
     "src": "/audios/torres-proposta-monumento-maconico-avenida-castelo-branco.mp3"
   },
+  "torres-repasse-escolinha-do-mimi-emenda-bancada-86": {
+    "seconds": 77.165,
+    "src": "/audios/torres-repasse-escolinha-do-mimi-emenda-bancada-86.mp3"
+  },
   "trafico-januaria-sombrio": {
     "seconds": 19.96,
     "src": "/audios/trafico-januaria-sombrio.mp3"
+  },
+  "tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios": {
+    "seconds": 214.668,
+    "src": "/audios/tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios.mp3"
   },
   "turvo-forma-112-alunos-defesa-civil-na-escola": {
     "seconds": 70.0,
@@ -874,6 +1038,10 @@
   "turvo-processo-seletivo-9-vagas-inscricoes-18-dezembro": {
     "seconds": 89.84,
     "src": "/audios/turvo-processo-seletivo-9-vagas-inscricoes-18-dezembro.mp3"
+  },
+  "turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519": {
+    "seconds": 82.076,
+    "src": "/audios/turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519.mp3"
   },
   "turvo-sub9-terceiro-lugar-copa-litoral-melhor-ataque-defesa": {
     "seconds": 56.2,
@@ -911,6 +1079,10 @@
     "seconds": 112.36,
     "src": "/audios/vaquinha-patricia-porto-passo-de-torres-cirurgia.mp3"
   },
+  "verao-balneario-gaivota-2026-2027-programacao-completa-reveillon-carnagaiva": {
+    "seconds": 227.212,
+    "src": "/audios/verao-balneario-gaivota-2026-2027-programacao-completa-reveillon-carnagaiva.mp3"
+  },
   "vereador-criciuma-viagem-internacional-desconto-salario": {
     "seconds": 55.36,
     "src": "/audios/vereador-criciuma-viagem-internacional-desconto-salario.mp3"
@@ -926,173 +1098,5 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
-  },
-  "sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro": {
-    "seconds": 101.03,
-    "src": "/audios/sc-447-bloqueio-total-terca-15-dezembro-ponte-rio-sangradouro.mp3"
-  },
-  "camara-passo-de-torres-abono-5500-servidores-dezembro": {
-    "seconds": 80.67,
-    "src": "/audios/camara-passo-de-torres-abono-5500-servidores-dezembro.mp3"
-  },
-  "turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519": {
-    "seconds": 82.08,
-    "src": "/audios/turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519.mp3"
-  },
-  "passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045": {
-    "seconds": 73.38,
-    "src": "/audios/passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045.mp3"
-  },
-  "passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro": {
-    "seconds": 90.61,
-    "src": "/audios/passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro.mp3"
-  },
-  "jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro": {
-    "seconds": 224.21,
-    "src": "/audios/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro.mp3"
-  },
-  "balneario-gaivota-saude-horarios-especiais-fim-de-ano": {
-    "seconds": 108.16,
-    "src": "/audios/balneario-gaivota-saude-horarios-especiais-fim-de-ano.mp3"
-  },
-  "ararangua-operacao-quinta-roda-prf-carretas-adulteradas": {
-    "seconds": 84.37,
-    "src": "/audios/ararangua-operacao-quinta-roda-prf-carretas-adulteradas.mp3"
-  },
-  "torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes": {
-    "seconds": 137.25,
-    "src": "/audios/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.mp3"
-  },
-  "cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal": {
-    "seconds": 96.06,
-    "src": "/audios/cersul-nucleo-mulheres-encerramento-2026-voluntarias-natal.mp3"
-  },
-  "ermo-energia-do-natal-cersul-familias-sabado": {
-    "seconds": 93.91,
-    "src": "/audios/ermo-energia-do-natal-cersul-familias-sabado.mp3"
-  },
-  "torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro": {
-    "seconds": 86.47,
-    "src": "/audios/torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro.mp3"
-  },
-  "moradores-turistas-decoracao-natal-balneario-gaivota": {
-    "seconds": 75.89,
-    "src": "/audios/moradores-turistas-decoracao-natal-balneario-gaivota.mp3"
-  },
-  "tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios": {
-    "seconds": 214.67,
-    "src": "/audios/tunel-submerso-itajai-navegantes-carros-debaixo-dos-navios.mp3"
-  },
-  "timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico": {
-    "seconds": 109.46,
-    "src": "/audios/timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico.mp3"
-  },
-  "homem-morto-tiros-arroio-do-silva-outro-ferido-segunda": {
-    "seconds": 140.42,
-    "src": "/audios/homem-morto-tiros-arroio-do-silva-outro-ferido-segunda-v3.mp3"
-  },
-  "diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande": {
-    "seconds": 88.73,
-    "src": "/audios/diocese-criciuma-mudancas-paroquias-2027-passo-jacinto-morro-grande.mp3"
-  },
-  "policia-federal-prende-investigado-sombrio-estupro-vulneravel": {
-    "seconds": 86.2,
-    "src": "/audios/policia-federal-prende-investigado-sombrio-estupro-vulneravel.mp3"
-  },
-  "jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua": {
-    "seconds": 91.14,
-    "src": "/audios/jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua.mp3"
-  },
-  "torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital": {
-    "seconds": 114.03,
-    "src": "/audios/torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital.mp3"
-  },
-  "cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua": {
-    "seconds": 94.9,
-    "src": "/audios/cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua.mp3"
-  },
-  "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao": {
-    "seconds": 102.44,
-    "src": "/audios/natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao.mp3"
-  },
-  "br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389": {
-    "seconds": 188.32,
-    "src": "/audios/br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389-v2.mp3"
-  },
-  "joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4": {
-    "seconds": 53.29,
-    "src": "/audios/joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4.mp3"
-  },
-  "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva": {
-    "seconds": 63.84,
-    "src": "/audios/kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva.mp3"
-  },
-  "ermo-contrata-uniformes-tenis-escolares-23275-contrato-36": {
-    "seconds": 64.75,
-    "src": "/audios/ermo-contrata-uniformes-tenis-escolares-23275-contrato-36.mp3"
-  },
-  "torres-repasse-escolinha-do-mimi-emenda-bancada-86": {
-    "seconds": 77.16,
-    "src": "/audios/torres-repasse-escolinha-do-mimi-emenda-bancada-86.mp3"
-  },
-  "bom-dia-amesc-2026-12-15": {
-    "seconds": 272.07,
-    "src": "/audios/bom-dia-amesc-2026-12-15.mp3"
-  },
-  "operacao-metastase-torres-34-presos-faccao-vale-dos-sinos": {
-    "seconds": 124.17,
-    "src": "/audios/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.mp3"
-  },
-  "inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota": {
-    "seconds": 131.84,
-    "src": "/audios/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota.mp3"
-  },
-  "epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas": {
-    "seconds": 130.66,
-    "src": "/audios/epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas.mp3"
-  },
-  "natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana": {
-    "seconds": 85.59,
-    "src": "/audios/natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana.mp3"
-  },
-  "forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota": {
-    "seconds": 94.86,
-    "src": "/audios/forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota.mp3"
-  },
-  "saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026": {
-    "seconds": 152.43,
-    "src": "/audios/saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026.mp3"
-  },
-  "detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026": {
-    "seconds": 131.98,
-    "src": "/audios/detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026.mp3"
-  },
-  "esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026": {
-    "seconds": 151.92,
-    "src": "/audios/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.mp3"
-  },
-  "pm-prende-homem-21-anos-revolver-numero-suprimido-jardim-ultramar-gaivota": {
-    "seconds": 89.22,
-    "src": "/audios/pm-prende-homem-21-anos-revolver-numero-suprimido-jardim-ultramar-gaivota.mp3"
-  },
-  "assistencia-social-passo-de-torres-celebra-natal-encerra-atividades-2026": {
-    "seconds": 145.86,
-    "src": "/audios/assistencia-social-passo-de-torres-celebra-natal-encerra-atividades-2026.mp3"
-  },
-  "verao-balneario-gaivota-2026-2027-programacao-completa-reveillon-carnagaiva": {
-    "seconds": 227.21,
-    "src": "/audios/verao-balneario-gaivota-2026-2027-programacao-completa-reveillon-carnagaiva.mp3"
-  },
-  "prefeitura-torres-brigada-militar-fiscalizacao-seguranca-verao-2026-2027": {
-    "seconds": 100.67,
-    "src": "/audios/prefeitura-torres-brigada-militar-fiscalizacao-seguranca-verao-2026-2027.mp3"
-  },
-  "prefeito-torres-recebe-novos-proprietarios-area-antiga-rodoviaria": {
-    "seconds": 70.59,
-    "src": "/audios/prefeito-torres-recebe-novos-proprietarios-area-antiga-rodoviaria.mp3"
-  },
-  "torres-praia-gaucha-mais-procurada-verao-pesquisa-fecomercio-rs": {
-    "seconds": 145.64,
-    "src": "/audios/torres-praia-gaucha-mais-procurada-verao-pesquisa-fecomercio-rs.mp3"
   }
 }
