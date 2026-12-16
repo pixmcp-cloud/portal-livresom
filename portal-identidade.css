@@ -78,3 +78,11 @@ html.pl-public-internal .pl-global-date.pl-marquee:hover .pl-date-track,html.pl-
 html.pl-public-internal .pl-date-clone{margin-left:32px}
 @keyframes pl-letreiro{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 16px))}}
 @media(prefers-reduced-motion:reduce){html.pl-public-internal .pl-global-date.pl-marquee .pl-date-track{animation:none}}
+
+/* Navegação da edição: tema entre Próximo e Play, sem apertar as editorias. */
+html.pl-public-internal .pl-bm-ed-navigation{display:flex;align-items:center;gap:8px;min-width:0}
+html.pl-public-internal .pl-theme-inline{position:static;flex:0 0 44px}
+@media(max-width:768px){
+html.pl-public-internal .pl-bm-ed-navigation{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 44px minmax(0,1.15fr);gap:4px}
+html.pl-public-internal .pl-bm-ed-navigation #bm-ouvir-tudo{white-space:normal;line-height:1.15}
+}
