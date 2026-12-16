@@ -11,9 +11,11 @@ import base64
 import hashlib
 import io
 import json
+import os
 import shutil
 import subprocess
 import tarfile
+from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
 spec=spec_from_file_location("local_publisher",ROOT/"tools/publicar-fila-coluna-qa.py")
@@ -85,6 +87,42 @@ def verify():
             assert worker.run(queue,remote,origin,moment)=="published_qa" and branch()==pushed
             assert json.loads(queue.read_text())==body
             print("PASS: exact five paths; delayed/partial deploy; idempotent retry; receipts only after public links and photo.")
+
+            # Exercise the official adapter mechanics using only local substitutes.
+            ident="2"*32
+            slug="coluna-"+ident
+            body["id"]=ident
+            body["payload"].update(slug=slug,foto="images/franco-"+slug+".png")
+            private=tmp/"producer"
+            private.mkdir(mode=0o700)
+            staging=private/"professional-v1"
+            staging.mkdir(mode=0o700)
+            pending=staging/f"publication-{ident}.json"
+            pending.write_text(json.dumps(body))
+            env={"GIT_AUTHOR_NAME":"QA Ghost","GIT_AUTHOR_EMAIL":"qa@example.invalid",
+                 "GIT_COMMITTER_NAME":"QA Ghost","GIT_COMMITTER_EMAIL":"qa@example.invalid"}
+            before=branch()
+            with patch.object(worker,"OFFICIAL_PRIVATE",private), patch.object(worker,"OFFICIAL_REMOTE",remote.as_uri()), patch.dict(os.environ,env):
+                try:
+                    worker.consume(pending,remote.as_uri(),worker.CANON,moment,production=True)
+                except ValueError:
+                    pass
+                else:
+                    raise AssertionError("Official adapter ran without private activation marker")
+                assert branch()==before
+                (private/"column-direct-production.enabled").touch()
+                real_check=worker.published
+                with patch.object(worker,"published",side_effect=lambda _origin,*args:real_check(origin+"/",*args)):
+                    assert worker.consume(pending,remote.as_uri(),worker.CANON,moment,production=True)=="awaiting_site"
+                    after=branch()
+                    assert after!=before and not (staging/f"receipt-{ident}.json").exists()
+                    archive=subprocess.check_output(["git","-C",str(remote),"archive",after])
+                    with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
+                        tar.extractall(path=site,filter="data")
+                    assert worker.consume(pending,remote.as_uri(),worker.CANON,moment,production=True)=="published"
+                    assert json.loads((staging/f"receipt-{ident}.json").read_text())["url"]==worker.CANON+"franco/"+slug+".html"
+                    assert branch()==after
+            print("PASS: adapter guarded by private marker; sparse Git and official receipt exercised with local substitutes.")
         finally:
             web.shutdown()
             thread.join()
