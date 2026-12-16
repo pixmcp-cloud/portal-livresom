@@ -14,6 +14,12 @@ from zoneinfo import ZoneInfo
 
 MAX_PHOTO = 5 * 1024 * 1024
 TYPE = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp"}
+# Slug canônico público (colunas.json/página/diretório) por slug gravado no
+# editor privado. O cadastro privado do Maikon usa "maikon-cristian"; o
+# catálogo oficial usa "maikon". Normalizar aqui, na entrada, faz todo o
+# restante (gerador, commit, recibo) enxergar só o slug canônico — inclusive
+# pedidos já enfileirados com o slug privado.
+AUTOR_CANONICO = {"maikon-cristian": "maikon"}
 SPEC = spec_from_file_location("gerador_colunas", Path(__file__).with_name("gerar-coluna.py"))
 GERADOR = module_from_spec(SPEC)
 SPEC.loader.exec_module(GERADOR)
@@ -38,7 +44,8 @@ def entrada(job):
     original, image = job.get("payload"), job.get("image")
     exigir(isinstance(original, dict) and isinstance(image, dict), "Pacote incompleto.")
     slug = f"coluna-{ident}"
-    exigir(original.get("autor") == autor and original.get("slug") == slug, "Autoria ou URL divergente.")
+    exigir(original.get("autor") in (autor, AUTOR_CANONICO.get(autor, autor))
+           and original.get("slug") == slug, "Autoria ou URL divergente.")
     mime, encoded = image.get("mime"), image.get("data")
     exigir(isinstance(mime, str) and mime in TYPE and isinstance(encoded, str)
            and len(encoded) <= 4 * ((MAX_PHOTO + 2) // 3), "Capa inválida.")
@@ -53,8 +60,11 @@ def entrada(job):
     )
     exigir(formato and 15 < len(capa) <= MAX_PHOTO and digest(capa) == job.get("image_sha256"),
            "Tamanho, formato ou integridade da capa inválidos.")
-    foto = f"images/{autor}-{slug}.{TYPE[mime]}"
-    exigir(original.get("foto") == foto, "Destino de capa divergente.")
+    canonico = AUTOR_CANONICO.get(autor, autor)
+    foto = f"images/{canonico}-{slug}.{TYPE[mime]}"
+    exigir(original.get("foto") in (foto, f"images/{autor}-{slug}.{TYPE[mime]}"),
+           "Destino de capa divergente.")
+    autor = canonico
     # Lista positiva: não herda número, arquivo de áudio, OG, data ou outras chaves
     # da solicitação. A foto e o slug são derivados da própria identidade persistida.
     pacote = {k: original.get(k) for k in ("titulo", "subtitulo", "texto", "legenda", "credito")}
