@@ -2889,3 +2889,10 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Conferência ao vivo e IndexNow registrados na execução.
 
 - 16/12/2026 06:02:22 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 2026-12-16 06:35 (Brasília) — Brasil e Mundo: 7 matérias novas (rodada horária)
+- Sincronização: main 880a2c460a85 no início; brasil-mundo.json, brasil-e-mundo.html, sitemap.xml, noticias.json, feed.xml e BRASIL-E-MUNDO.md locais idênticos à main (blob SHA conferido); LOG-MESTRE-PORTAL.md mesclado com a linha TV AMESC 06:02 da main, sem restaurar local velho, sem force push e sem sobrescrever trabalho simultâneo.
+- Curadoria da hora (Brasil 1, Mundo 3, Economia 3), fatos novos fora do feed AMESC, sem repetir as rodadas anteriores: stf-valida-lei-dosimetria-8-a-2-bolsonaro-454-condenados (UOL Notícias), byd-rescinde-contrato-construtora-protesto-operarios-chineses-camacari (UOL Notícias), coreia-norte-dispara-misseis-balisticos-costa-oeste-segunda-semana (Reuters), cuba-indulto-709-presos-natal-papa-leao (Reuters), europa-esa-capacidade-propria-lancar-astronautas-260-milhoes-euros (Le Monde), zona-euro-crescimento-menor-seis-meses-pmi-513-dezembro (Reuters), asia-queima-mais-carvao-gas-natural-caro-guerra-ira (Reuters).
+- Cada matéria: página própria em /brasil-e-mundo/<slug>.html, capa foto-realista inédita 1200x800 conferida visualmente, áudio MP3 padrão (sino 3s + locução imediata + 1,15x) na voz exclusiva Astonished Cello (avocado_v2:vd2_suave_cello, voz retornada conferida nos 7), assinatura, OG/JSON-LD, WhatsApp, fonte creditada com link. brasil-mundo.json 235 -> 242, cards no topo da área com data-dia 2026-12-16, sitemap com as 7 URLs novas da área.
+- Isolamento conferido: zero vazamento em noticias.json e feed.xml; fora de carrossel/Reel regional e da meta 50/10/40. Sem texto de canal do WhatsApp nesta rotina.
+- Validações e conferência ao vivo/IndexNow na execução; push via Git Data API com merge sobre a main se ela tiver andado, sem force push e sem sobrescrever trabalho simultâneo.
