@@ -3203,7 +3203,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Conferência ao vivo da edição das 15h35: área e as 7 páginas HTTP 200, brasil-mundo.json ao vivo com 284 registros e Toffoli/reforma tributária no topo, áudios 200 (deploy do MP3 principal confirmado após espera), zero vazamento no feed.xml regional. IndexNow HTTP 200 com as 8 URLs. Validações portal_identity --check e editorial_municipal exit 0 antes do push. Commit da edição: 28d6168eb3c9.
 
 
-## 2026-12-16 16:02 -03:00 — Publicação direta de colunas: código na main, ativação pendente na Hostinger (Muse, ordem do Maikon 15:53)
+## 2026-12-16 15:58 -03:00 — Publicação direta de colunas: código na main, ativação pendente na Hostinger (Muse, ordem do Maikon 15:53)
 - Ordem do Maikon: concluir o botão de publicação direta sem fila de aprovação; correção 15:54: o botão se chama **“Publicar Agora”** (não “Publicar na coluna”). Nome aplicado em control-center/editorial.php e no teste HTTP (commits e2bd1429, 2744b60e na branch QA).
 - Estado conferido antes de gravar: main em 2d6fb3bd; branch qa/publicacao-direta-colunas-20261216 divergida 27 à frente/55 atrás, sem sobreposição de arquivos com a main desde a base cc2bee6a. Lido LOG-REGRAS-PORTAL.md e tools/QA-PUBLICACAO-DIRETA-COLUNAS.md.
 - Mescla da branch QA na main: merge d960baa3. Entram editor com “Visualizar rascunho” + “Publicar Agora”, portal-publicacao-privada.php, gerador com estreia de perfil, publicador de fila e testes. **Botão ainda NÃO aparece para colunista**: ele exige o marcador privado column-direct-production.enabled, que não foi criado.
