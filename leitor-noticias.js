@@ -1,6 +1,7 @@
 'use strict';
 (()=>{
-const title=document.querySelector('main article h1'),article=title?.closest('article');
+const column=document.querySelector('main[data-pl-column-audio]');
+const title=(column||document).querySelector(column?'h1':'main article h1'),article=column||title?.closest('article');
 if(!article||document.getElementById('pl-audio'))return;
 const synth=window.speechSynthesis, supported=!!synth&&typeof SpeechSynthesisUtterance==='function';
 const content=article.querySelector('.artigo-corpo')||article;
@@ -10,7 +11,11 @@ const chunks=[];for(const part of parts){let buf='';for(const w of part.split(/\
 if(chunks.length<2)return;
 const box=document.createElement('section');box.id='pl-audio';box.className='pl-audio';box.setAttribute('aria-label','Leitura em voz alta da notícia');
 box.innerHTML='<div class="pl-audio-head"><button type="button" class="pl-audio-play" aria-label="Ouvir notícia"><span aria-hidden="true">▶</span> Ouvir notícia</button><div><strong>Ouça esta reportagem</strong><p>Narração automática em português · voz do aparelho</p></div></div><div class="pl-audio-controls"><button type="button" class="pl-audio-stop" disabled>Recomeçar</button><label>Velocidade <select aria-label="Velocidade da narração"><option value="0.85">Lenta</option><option value="1" selected>Normal</option><option value="1.2">Rápida</option></select></label></div><p class="pl-audio-status" role="status" aria-live="polite">Toque para ouvir.</p>';
-title.insertAdjacentElement('afterend',box);if(location.hash==='#pl-audio')requestAnimationFrame(()=>box.scrollIntoView({block:'start'}));
+(column?.querySelector('.cl-capa')||title).insertAdjacentElement('afterend',box);if(location.hash==='#pl-audio')requestAnimationFrame(()=>box.scrollIntoView({block:'start'}));
+if(column){
+ box.setAttribute('aria-label','Narração da coluna');
+ box.querySelector('.pl-audio-head strong').textContent='Ouça esta coluna';
+}
 const play=box.querySelector('.pl-audio-play'),stop=box.querySelector('.pl-audio-stop'),rate=box.querySelector('select'),status=box.querySelector('.pl-audio-status');
 let index=0,generation=0,mode='idle',active=null,timer=0;
 function sayStatus(s){status.textContent=s}
@@ -25,12 +30,18 @@ const declarations=document.querySelectorAll('meta[name="portal:audio"]');
 const path=declarations.length===1?declarations[0].content.trim():'';
 const slug=location.pathname.split('/').pop()?.replace(/\.html$/,'');
 const validPath=slug&&/^[a-z0-9-]+$/.test(slug)&&new RegExp('^/audios/'+slug+'(?:-v[2-9][0-9]*|-v1[0-9]+)?\\.mp3$').test(path);
-if(validPath){
+// Columns opt in in their generated template and can retain legacy local MP3 names.
+const validColumnPath=!!column&&/^\/audios\/[a-z0-9][a-z0-9-]*\.mp3$/.test(path);
+if(validPath||validColumnPath){
  const native=document.createElement('div');native.className='pl-audio-native';
  while(box.firstChild)native.append(box.firstChild);
  const recorded=document.createElement('div');recorded.className='pl-recorded';
  recorded.innerHTML='<div class="pl-recorded-heading"><strong>🎧 Ouvir notícia</strong><p>Narração jornalística em português brasileiro · voz de IA do Portal LivreSom</p></div><audio preload="none" aria-label="Narração da reportagem"></audio><div class="pl-player-row"><button type="button" class="pl-recorded-play pl-round-play" aria-label="Reproduzir notícia"><span aria-hidden="true">▶</span></button><div class="pl-timeline"><input class="pl-seek" type="range" min="0" max="1" step="0.1" value="0" disabled aria-label="Posição da narração"><div class="pl-time" aria-hidden="true">0:00 / —:—</div></div><button type="button" class="pl-mute" aria-label="Silenciar áudio" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="pl-volume-wave" d="M16 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></svg></button></div><p class="pl-recorded-status" role="status">Toque em reproduzir para ouvir.</p><div class="pl-recorded-controls"><button type="button" class="pl-recorded-restart">↻ Recomeçar</button><label>Velocidade <select aria-label="Velocidade do áudio"><option value="0.85">Lenta</option><option value="1" selected>Normal</option><option value="1.2">Rápida</option><option value="1.5">1,5×</option></select></label></div><button type="button" class="pl-recorded-fallback">Usar voz do aparelho</button>';
 
+ if(column){
+ recorded.querySelector('.pl-recorded-heading strong').textContent='🎧 Ouça esta coluna';
+ recorded.querySelector('.pl-recorded-heading p').textContent='Narração: repórter do Portal LivreSom.';
+}
  const audio=recorded.querySelector('audio'),rs=recorded.querySelector('.pl-recorded-status'),fallback=recorded.querySelector('.pl-recorded-fallback'),restart=recorded.querySelector('.pl-recorded-restart');
  native.hidden=true;box.append(recorded,native);
  const rp=recorded.querySelector('.pl-recorded-play'),seek=recorded.querySelector('.pl-seek'),clock=recorded.querySelector('.pl-time'),mute=recorded.querySelector('.pl-mute');
