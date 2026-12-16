@@ -23,3 +23,6 @@ if(isHome)new MutationObserver(active).observe(nav,{subtree:true,attributes:true
    carrega em todas as páginas para ela continuar tocando ao trocar de página,
    em segundo plano, e pausar se outro áudio tocar. */
 (()=>{if(window.PortalRadio||document.querySelector('script[src*="portal-radio.js"]'))return;const s=document.createElement('script');s.src='/portal-radio.js?v=20261214-radio2';s.defer=true;document.body.appendChild(s)})();
+
+/* LivreSom: login unificado */
+(()=>{if(document.querySelector('script[src*="portal-conta.js"]'))return;const s=document.createElement('script');s.src='/portal-conta.js?v=20261216-conta1';s.defer=true;document.body.appendChild(s)})();
