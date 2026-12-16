@@ -13,6 +13,18 @@
 .fr-livro h3{margin:0 0 6px;font-size:21px}.fr-livro p{margin:0}
 .fr-artigos{border:2px dashed #8888;border-radius:16px;padding:22px;margin:18px 0;text-align:center}
 .fr-artigos p{max-width:640px;margin:8px auto}
+.fr-feed{margin:18px 0}
+.fr-busca-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:transparent;border:2px solid #d4af37;color:inherit;font-weight:800;font-size:16px;padding:13px 24px;border-radius:999px;cursor:pointer;font-family:inherit;margin:4px 0 14px}
+.fr-busca{border:1px solid #8887;border-radius:16px;padding:18px;margin:0 0 18px}
+.fr-busca[hidden]{display:none}
+.fr-busca input{width:100%;box-sizing:border-box;font-size:17px;padding:13px 16px;border-radius:999px;border:2px solid #8888;background:transparent;color:inherit;font-family:inherit}
+.fr-busca ul{list-style:none;margin:14px 0 0;padding:0}
+.fr-busca li{margin:0}
+.fr-busca li a{display:block;padding:11px 6px;border-bottom:1px solid #8885;text-decoration:none;color:inherit;font-weight:700}
+.fr-busca li a span{font-weight:400;opacity:.75;font-size:14px}
+.fr-busca .fr-vazio{opacity:.8}
+@media(max-width:560px){.fr-busca-btn{width:100%}}
+
 .fr-acoes{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 6px}
 .fr-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,#128c4b,#1faa55);color:#fff!important;font-weight:700;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:999px;box-shadow:0 6px 18px rgba(18,140,75,.35);border:0;cursor:pointer;font-family:inherit}
 .fr-btn-azul{background:linear-gradient(135deg,#1450a0,#1d6fd1);box-shadow:0 6px 18px rgba(20,80,160,.35)}
@@ -38,7 +50,14 @@
 <div class="fr-livro"><h3>📖 Não Sou Guerreiro (Mas Sei Quem Peleja Minhas Peleias)</h3><p>É autor do livro <em>Não Sou Guerreiro (Mas Sei Quem Peleja Minhas Peleias)</em>, um testemunho de fé que compartilha experiências pessoais e a certeza de que Deus continua conduzindo a história, mesmo nos dias mais difíceis.</p></div>
 <p>Também atua no ministério Doutores da Vida, levando arte, acolhimento e esperança a pacientes hospitalizados, e participa de iniciativas teatrais e projetos de evangelização.</p>
 <p>Casado com Carla, pai de duas filhas, acredita que a vida merece ser contada com verdade, um pouco de bom humor e a consciência de que, sem Deus, nenhuma história está completa.</p>
-<h2>Artigos do Franco</h2>
+<h2 id="colunas">Artigos do Franco</h2>
+<p>Todas as colunas do Franco, da mais recente para a mais antiga — role e leia sem sair da página.</p>
+<button class="fr-busca-btn" type="button" id="fr-buscar" aria-expanded="false">🔎 Buscar artigos</button>
+<div class="fr-busca" id="fr-busca" hidden>
+<label for="fr-busca-campo"><strong>Buscar nas colunas de Franco Vasconcellos e Souza</strong></label>
+<input id="fr-busca-campo" type="search" placeholder="Digite o nome do artigo ou a data…" autocomplete="off">
+<ul id="fr-busca-lista"></ul>
+</div>
 <section class="fr-artigos" aria-label="Artigos do Franco">
 <p><strong>A coluna do Franco está chegando ao Portal LivreSom.</strong></p>
 <p>Toda semana, um texto novo com humor, ironia e aquele olhar atento sobre o cotidiano da nossa região. Fique de olho: a estreia sai aqui nesta página.</p>
@@ -50,4 +69,5 @@
 <p class="fr-voltar"><a href="/colunistas.html">← Conheça os colunistas do Portal LivreSom</a></p>
 </main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-tempos6e7" defer></script>
 <script>document.getElementById('fr-compartilhar').addEventListener('click',async function(){var dados={title:document.title,text:'Conheça a coluna do Franco Vasconcellos e Souza no Portal LivreSom',url:'https://portal.livresom.com/franco'};if(navigator.share){try{await navigator.share(dados)}catch(e){}}else{try{await navigator.clipboard.writeText(dados.url);this.textContent='Link copiado!'}catch(e){}}});</script>
+<script>(function(){var btn=document.getElementById('fr-buscar'),painel=document.getElementById('fr-busca'),campo=document.getElementById('fr-busca-campo'),lista=document.getElementById('fr-busca-lista');if(!btn||!painel)return;var cards=[].slice.call(document.querySelectorAll('.fr-artigo-card'));function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}function render(q){lista.innerHTML='';var termo=norm(q||'');var achou=0;cards.forEach(function(c){var t=c.querySelector('h3').textContent;var d=c.getAttribute('data-data')||'';if(!termo||norm(t+' '+d).indexOf(termo)>-1){achou++;var li=document.createElement('li');var a=document.createElement('a');a.href=c.getAttribute('href');a.textContent=t+' ';var s=document.createElement('span');s.textContent=d;a.appendChild(s);li.appendChild(a);lista.appendChild(li)}});if(!achou){var li=document.createElement('li');li.className='fr-vazio';li.textContent=cards.length?'Nenhum artigo encontrado para essa busca.':'Ainda não há artigos publicados nesta coluna.';lista.appendChild(li)}}function abrir(){painel.hidden=false;render(campo.value);campo.focus()}btn.addEventListener('click',function(){if(painel.hidden){abrir()}else{painel.hidden=true}});campo.addEventListener('input',function(){render(campo.value)});if(location.hash==='#buscar-colunas'){abrir()}})();</script>
 </body></html>
