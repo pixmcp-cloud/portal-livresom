@@ -354,11 +354,15 @@
       "thumbnail": "/images/capa-video-yt-e9MeCYhnihs.jpg"
     }
   ],
-  "checked_at": "2026-12-16T04:02:43.597912+00:00",
-  "source_errors": [],
+  "checked_at": "2026-12-16T05:02:35.906987+00:00",
+  "source_errors": [
+    {
+      "source": "Câmara Municipal de Sombrio / SC",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
+  ],
   "sources_checked": [
     "Prefeitura de Sombrio",
-    "Câmara Municipal de Sombrio / SC",
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],

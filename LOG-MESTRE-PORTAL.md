@@ -2827,3 +2827,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Instagram: carrossel 20261215-1958 segue em fila do limite diário (429) para 2026-12-16 08:00; matéria entra na fila atrás das anteriores, sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (só 06h/10h/14h/18h/22h, rotina separada). Texto do canal do WhatsApp incluído no reporte. IndexNow após conferência ao vivo.
 - Validações: portal_identity --check PASS (527 páginas), editorial_municipal PASS (282 registros), verify_portal PASS — todos exit 0 antes do push. Conferência ao vivo e commit na execução.
 - Pendência mantida: utilidade.html com dados de 12/12/2026 aguarda renovação com fonte oficial (interdição de Criciúma vencida em 13/12); agenda.html com cards válidos a partir de 16/12/2026.
+
+- 16/12/2026 02:02:35 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 3 fontes consultadas; 1 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
