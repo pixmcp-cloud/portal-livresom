@@ -94,3 +94,25 @@ não confirmou cron/publicador nem permissões de deploy. Próxima ação real �
 reautorizar a conexão já existente e verificar os recursos do plano e os dados
 do deploy oficial. Não foi habilitado botão direto, publicado rascunho, alterada
 main ou mexido no trabalho da Muse.
+
+## 16/12, após reautorização da Hostinger
+
+O conector autenticou: encontrou o domínio exato ativo. A consulta do
+subdomínio retornou `gitAutoDeployment:null`; a listagem de cron da conta veio
+vazia. Não deduzir inexistência do deploy oficial: o Log Mestre já registrou
+implantações do hPanel e conteúdo vindo da main. Verificar a divergência sem
+reconfigurar domínio pai, site ou caminho de produção.
+
+Candidato oficial `2819718`: entrada de cron privada, repo e origem fixados,
+checkout descartável de só cinco arquivos, push normal e recibo privado apenas
+após validar a publicação por HTTP. Sem marcador privado, a entrada oficial não
+processa pedidos e o editor mantém o comportamento atual. Não criar marcador
+antes de validar cron, autenticação de escrita restrita ao repo e deploy.
+O PHP só mostra o link oficial quando o recibo corresponde à autoria, revisão,
+URL e SHA esperados. Testes PHP lint + HTTP e dois testes do publicador passaram;
+o caminho de checkout reduzido e recibo oficial foi testado com substitutos
+locais, não na Hostinger. Sem chave nova, deploy, cron oficial ou post público.
+
+Atenção: antes de ativar para colunistas, tratar sugestões antigas em revisão,
+auditar o fluxo, preservar edição/exclusão nos prazos autorizados e verificar
+um primeiro uso real do portal sem publicar conteúdo sintético.
