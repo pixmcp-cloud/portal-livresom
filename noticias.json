@@ -35,6 +35,45 @@
     "fixado": true
   },
   {
+    "slug": "defesa-civil-quarta-nuvens-chuva-intermitente-quinta-firme-sexta-temporais-35-graus-litoral-sul",
+    "titulo": "Defesa Civil prevê quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C no Litoral Sul",
+    "subtitulo": "Boletim nº 350/2026 indica circulação marítima nesta quarta (16) em Sombrio e Balneário Gaivota, massa de ar seco na quinta (17) e temporais isolados a partir da tarde de sexta (18)",
+    "resumo": "Boletim nº 350/2026 indica circulação marítima nesta quarta (16) em Sombrio e Balneário Gaivota, massa de ar seco na quinta (17) e temporais isolados a partir d",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "categoria": "Clima",
+    "categoria_key": "clima",
+    "data": "2026-12-16",
+    "hora": "05:00",
+    "imagem": "praia-nublada-chuva-fina-calcadao-molhado-litoral-sul-20261216.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_nome": "Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina (previsão para os próximos 5 dias nº 350/2026, meteorologista Pedro Souza)",
+    "fonte_url": "https://www.defesacivil.sc.gov.br/2026/12/16/previsao-para-os-proximos-5-dias-16-12-3/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 162,
+    "img_alt": "Praia do litoral sul catarinense em manhã nublada, com chuva fina, calçadão molhado, guarda-sol fechado e cadeiras recolhidas",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "label": "Clima · Sombrio · 16/12, 05:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "⏳ Validade desta previsão: de quarta-feira, 16/12/2026, a domingo, 20/12/2026 (Defesa Civil de Santa Catarina, previsão para os próximos 5 dias nº 350/2026, elaborada às 05h desta quarta). Depois disso, considere encerrada e confira a atualização mais recente.",
+      "A quarta-feira (16) começa com muitas nuvens e chuva intermitente no litoral de Sombrio e Balneário Gaivota. No boletim de previsão para os próximos cinco dias nº 350/2026, elaborado às 5h desta quarta pelo meteorologista Pedro Souza, a Defesa Civil de Santa Catarina indica tempo firme entre o Grande Oeste e parte dos Planaltos, enquanto no leste catarinense a circulação marítima mantém maior cobertura de nuvens e condições para chuva intermitente, por vezes de moderada intensidade, especialmente no Litoral Norte e no Baixo e Médio Vale do Itajaí.",
+      "O risco é baixo para ocorrências associadas a alagamentos pontuais. Pela manhã, as temperaturas seguem mais altas no Litoral, com mínimas entre 20°C e 24°C; à tarde, as máximas ficam próximas dos 30°C no Oeste, no Litoral Norte e no Vale do Itajaí.",
+      "Na quinta-feira (17), uma massa de ar seco avança pelo Sul do Brasil e deixa o tempo firme em grande parte de Santa Catarina. No Litoral, o dia terá variação de nebulosidade e não se descarta chuva fraca ou chuviscos isolados por causa da circulação marítima, especialmente no norte catarinense, mas sem risco para ocorrências associadas às condições de tempo. As mínimas ficam em torno dos 20°C no Litoral e as máximas, próximas dos 30°C.",
+      "A sexta-feira (18) começa com tempo firme em todo o estado, mas a partir da tarde a intensificação de um sistema de baixa pressão no interior do continente volta a deixar o tempo instável, com condições para temporais isolados, raios, rajadas de vento e eventual queda de granizo em todas as regiões catarinenses. O risco é baixo a pontualmente moderado para destelhamentos, queda de galhos, danos na rede elétrica e alagamentos pontuais. À tarde, as temperaturas passam dos 30°C em grande parte do estado, com destaque para o Litoral Sul, onde as máximas podem chegar aos 35°C.",
+      "Entre o sábado (19) e o domingo (20), o tempo segue instável em Santa Catarina, com condições para temporais isolados e chuva pontualmente intensa, especialmente entre as tardes e as noites, por causa do calor, da umidade e das instabilidades na atmosfera. Quem tem programação ao ar livre no fim de semana deve acompanhar as atualizações dos órgãos oficiais.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "tendencia-tempo-20-29-dezembro-chuva-temporais-litoral-sombrio-gaivota",
     "titulo": "Tendência de 20 a 29 de dezembro indica chuva e temporais isolados frequentes no litoral de Sombrio e Gaivota",
     "subtitulo": "Epagri/Ciram prevê duas frentes frias no período, nos dias 20 e 24–25, com maior instabilidade nas tardes e noites; temperaturas seguem elevadas, sem indicativo de calor extremo",

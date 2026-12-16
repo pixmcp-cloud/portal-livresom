@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 04:00:00 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:01:09 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Defesa Civil prevê quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C no Litoral Sul</title>
+<link>https://portal.livresom.com/noticias/defesa-civil-quarta-nuvens-chuva-intermitente-quinta-firme-sexta-temporais-35-graus-litoral-sul.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/defesa-civil-quarta-nuvens-chuva-intermitente-quinta-firme-sexta-temporais-35-graus-litoral-sul.html</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Clima</category>
+<category>Sombrio</category>
+<description>Boletim nº 350/2026 indica circulação marítima nesta quarta (16) em Sombrio e Balneário Gaivota, massa de ar seco na quinta (17) e temporais isolados a partir da tarde de sexta (18). ⏳ Validade desta previsão: de quarta-feira, 16/12/2026, a domingo, 20/12/2026 (Defesa Civil de Santa Catarina, previsão para os próximos 5 dias nº 350/2026, elaborada às 05h desta quarta). Depois disso, considere encerrada e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/praia-nublada-chuva-fina-calcadao-molhado-litoral-sul-20261216.webp" length="89426" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/praia-nublada-chuva-fina-calcadao-molhado-litoral-sul-20261216.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Tendência de 20 a 29 de dezembro indica chuva e temporais isolados frequentes no litoral de Sombrio e Gaivota</title>
 <link>https://portal.livresom.com/noticias/tendencia-tempo-20-29-dezembro-chuva-temporais-litoral-sombrio-gaivota.html</link>
@@ -599,18 +611,6 @@
 <description>Concorrência Eletrônica nº 100/2026 prevê adequação de seis rampas existentes, piso elevado e novo corrimão, com valor estimado de R$ 65.053,36. A Pista de Skate de Bellatorres, na Avenida Beira Mar, nº 1.218, em Passo de Torres, vai passar por uma reforma completa. A Prefeitura abriu a Concorrência Eletrônica nº 100/2026 para contratar a empresa que executará a obra, com propostas das interessadas até esta quinta-feira, 17 de dezembro, e valor estimado de R$ 65.053,36, pelo critério de menor preço global.</description>
 <enclosure url="https://portal.livresom.com/images/passo-de-torres-pista-skate-bellatorres-reforma.webp" length="108398" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/passo-de-torres-pista-skate-bellatorres-reforma.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Câmara de Passo de Torres concede abono de R$ 5.500 aos servidores, pago em parcela única em dezembro</title>
-<link>https://portal.livresom.com/noticias/camara-passo-de-torres-abono-5500-servidores-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/camara-passo-de-torres-abono-5500-servidores-dezembro.html</guid>
-<pubDate>Mon, 14 Dec 2026 13:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Política</category>
-<category>Passo de Torres</category>
-<description>Resolução nº 006/2026 vale para efetivos e comissionados em exercício na data da publicação; valor não se incorpora à remuneração. Os servidores da Câmara de Vereadores de Passo de Torres vão receber um abono salarial de R$ 5.500,00 ainda neste mês de dezembro. O benefício foi concedido pela Resolução nº 006/2026, de 8 de dezembro, promulgada pelo presidente da Casa, Ademilson Batista da Silva, e publicada no Diário Oficial dos Municípios de Santa Catarina no dia 10.</description>
-<enclosure url="https://portal.livresom.com/images/camara-passo-de-torres-abono-servidores-5500.webp" length="50486" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/camara-passo-de-torres-abono-servidores-5500.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
