@@ -2756,3 +2756,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Botões bem visíveis PC/tablet/mobile (mobile largura total empilhado), temas claro/escuro/diversidade preservados, nenhuma URL compartilhada alterada, identidade intacta. Arquivo: colunistas.html.
 - Sincronização: colunistas.html local idêntico ao ao vivo antes da edição (13.933 bytes, cmp igual), sem restaurar local velho, sem force push.
 - Auditoria visual real PC 1366/tablet 834/mobile 390, screenshots conferidos: botões grandes legíveis, sem overflow. Validações portal_identity --check e editorial_municipal exit 0 antes do push. Conferência ao vivo na execução.
+
+## 2026-12-15 23:21–23:22 (Brasília) — Colunistas: feed infinito do colunista + busca de artigos (ordens do Maikon)
+- "Ler a coluna" abre o FEED INFINITO do colunista: botão grande em colunistas.html leva a /pimentel#colunas (e /franco#colunas), seção "Artigos" com todas as colunas em ordem, mais recente por cima, título+data+resumo+link, sem paginação nem quebra ocultando nada. Artigo individual continua na URL própria.
+- Botão "🔎 Buscar artigos" no card e na página do colunista: abre painel com campo de busca filtrando por título e data de todas as colunas dele, cada resultado linkando ao artigo; funciona com 1 ou 100 artigos. Franco sem artigos: busca vazia elegante ("Ainda não há artigos publicados nesta coluna"), nada inventado.
+- Arquivos: colunistas.html, pimentel.html, pimentel/index.html, franco.html, franco/index.html. Temas claro/escuro/diversidade preservados, nenhuma URL compartilhada alterada.
+- Auditoria visual PC 1366/tablet 834/mobile 390, screenshots conferidos (painel de busca aberto listando a Coluna 01). Validações portal_identity/editorial exit 0. Conferência ao vivo na execução.
