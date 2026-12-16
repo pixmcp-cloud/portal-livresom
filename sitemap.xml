@@ -91,6 +91,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-rede-municipal-selo-petronilha-mec-segunda-vez-educacao-antirracista.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -3299,28 +3305,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portal.livresom.com/franco.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/pimentel.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/colunistas.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/pimentel/coluna-01-presidente-camara-balneario-gaivota.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/senado-tenta-votar-pec-fim-reeleicao-mandatos-cinco-anos.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -3361,6 +3345,28 @@
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/franco.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/colunistas.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel/coluna-01-presidente-camara-balneario-gaivota.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://portal.livresom.com/cidades/ararangua.html</loc>

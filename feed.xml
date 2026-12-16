@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:03:42 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:03:10 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Rede municipal de Criciúma recebe pela segunda vez o Selo Petronilha do MEC</title>
+<link>https://portal.livresom.com/noticias/criciuma-rede-municipal-selo-petronilha-mec-segunda-vez-educacao-antirracista.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-rede-municipal-selo-petronilha-mec-segunda-vez-educacao-antirracista.html</guid>
+<pubDate>Wed, 16 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Criciúma</category>
+<description>Certificação reconhece o trabalho de educação para as relações étnico-raciais nas escolas municipais e a implementação das leis que tratam da história e da cultura afro-brasileira e indígena. A Rede Municipal de Ensino de Criciúma foi certificada pela segunda vez com o Selo Petronilha Beatriz Gonçalves e Silva, do Ministério da Educação. O reconhecimento, concedido por meio da Secretaria Nacional de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão, a Secadi, premia o compromisso do município com a Educação para as Relações Étnico-Raciais e com a implementação das Leis nº 10.639, de 2003, e nº 11.645, de 2008.</description>
+<enclosure url="https://portal.livresom.com/images/sala-aula-leitura-cultura-afro-indigena-criancas-20261216.webp" length="111402" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sala-aula-leitura-cultura-afro-indigena-criancas-20261216.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Passo de Torres suspende prazos dos processos administrativos de 20 de dezembro a 6 de janeiro</title>
 <link>https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</link>
@@ -599,18 +611,6 @@
 <description>Foram dez mandados de busca e apreensão em quatro estados, metade deles em um mesmo complexo empresarial em Araranguá; veículos com indícios de adulteração passarão por perícia. Uma transportadora com complexo empresarial em Araranguá é alvo de investigação por suspeita de adulterar os sinais de identificação de carretas provenientes de roubos, para utilizá-las nas próprias operações comerciais ou destiná-las à revenda. A Polícia Rodoviária Federal (PRF) e a Polícia Civil deflagraram na manhã desta segunda-feira (14) a Operação Quinta Roda, com ações em quatro estados.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-operacao-quinta-roda-carretas.webp" length="102012" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-operacao-quinta-roda-carretas.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Cremers aponta plantões de até 96 horas na maternidade do Hospital Nossa Senhora dos Navegantes, em Torres</title>
-<link>https://portal.livresom.com/noticias/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.html</guid>
-<pubDate>Mon, 14 Dec 2026 16:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Torres</category>
-<description>Fiscalização feita em novembro em hospitais do Litoral Norte gaúcho também encontrou falta de escala específica para a sala de parto; resultados foram apresentados a hospitais e prefeituras na sexta-feira (11). O Conselho Regional de Medicina do Rio Grande do Sul (Cremers) divulgou nesta segunda-feira (14) o resultado das fiscalizações realizadas ao longo de novembro em hospitais do Litoral Norte gaúcho, às vésperas da temporada de verão. No Hospital Nossa Senhora dos Navegantes, em Torres, a vistoria identificou médicos cumprindo plantões de até 96 horas ininterruptas nos setores de maternidade e atendimento obstétrico.</description>
-<enclosure url="https://portal.livresom.com/images/torres-cremers-maternidade-plantoes-96-horas.webp" length="75676" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-cremers-maternidade-plantoes-96-horas.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

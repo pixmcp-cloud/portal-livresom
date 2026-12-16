@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-rede-municipal-selo-petronilha-mec-segunda-vez-educacao-antirracista.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-03:00</news:publication_date>
+      <news:title>Rede municipal de Criciúma recebe pela segunda vez o Selo Petronilha do MEC</news:title>
+      <news:keywords>Criciúma, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</loc>
     <news:news>
       <news:publication>
@@ -730,30 +742,6 @@
       <news:publication_date>2026-12-14T09:10:00-03:00</news:publication_date>
       <news:title>Operação Sala Vazia: escola de fachada teria vendido quase 5 mil diplomas falsos, apura o Ministério Público</news:title>
       <news:keywords>Região, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/arroio-do-silva-calendario-verao-2026-2027-ira-31-anos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-03:00</news:publication_date>
-      <news:title>Verão 2026/2027 do Arroio do Silva tem IRA! nos 31 anos do município, em 29 de dezembro, e programação até o Carnarroio</news:title>
-      <news:keywords>Balneário Arroio do Silva, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-orcamento-2027-92-milhoes-lei-1055.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado terá orçamento de R$ 92 milhões em 2027, segundo a Lei Orçamentária sancionada</news:title>
-      <news:keywords>Jacinto Machado, Política</news:keywords>
     </news:news>
   </url>
 </urlset>
