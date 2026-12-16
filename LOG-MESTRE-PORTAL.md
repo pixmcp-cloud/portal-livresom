@@ -2887,3 +2887,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - RSS regenerado (tools/gerar-feed.py --limite 50) no mesmo commit; editorial_municipal, portal_identity --check e verify_portal exit 0. Auditoria: capas repetidas 0; últimas 20 Sombrio+Gaivota 65% / Criciúma 10% / demais 25%.
 - Instagram: carrossel 20261215-1958 segue em fila do limite diário (429) para 2026-12-16 08:00; Bom dia entra na fila atrás, sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (Reel 06h é da rotina de 4h).
 - Conferência ao vivo e IndexNow registrados na execução.
+
+- 16/12/2026 06:02:22 BRT — TV AMESC automático: 0 novos vídeos; 23 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
