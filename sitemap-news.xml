@@ -660,16 +660,4 @@
       <news:keywords>Passo de Torres, Esporte</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/camara-passo-de-torres-abono-5500-servidores-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:00:00-03:00</news:publication_date>
-      <news:title>Câmara de Passo de Torres concede abono de R$ 5.500 aos servidores, pago em parcela única em dezembro</news:title>
-      <news:keywords>Passo de Torres, Política</news:keywords>
-    </news:news>
-  </url>
 </urlset>
