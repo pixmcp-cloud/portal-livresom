@@ -31,3 +31,19 @@ permissões, legenda/crédito e idempotência). Para retomar: não refazer essa 
 Falta o publicador persistente que leia a fila e use a publicação oficial, edições e
 exclusões, ligar a ação POST com CSRF e confirmar URL e catálogo ao vivo. A data de
 publicação deve vir do publicador, nunca do instante em que entrou na fila.
+
+## Continuação, 16/12 às 14h36 BRT
+
+O pedido privado do PHP já chega ao gerador Python e sai em pacote isolado com
+somente cinco arquivos: página da coluna, foto, perfil, cartão geral e catálogo.
+Manifesto inclui os hashes da base e do resultado. O commit só é preparado em
+checkout descartável, com HEAD destacado e sem alterações, e não publica sozinho.
+Nove testes passaram: artigo e três listagens em HTTP local, validações, commit em
+remoto local e rejeição de envio normal quando uma edição concorrente chega primeiro.
+Notícias e RSS não fazem parte do lote; nada foi publicado no domínio oficial.
+
+Fronteira seguinte: validar a ponte entre a fila privada na Hostinger e um processo no
+servidor que use a publicação oficial, ligar a ação autenticada/CSRF, observar a
+URL real antes de marcar sucesso e adicionar as ações de edição/exclusão. O Codex
+no PC foi encontrado com o conector Hostinger configurado/ativado; isso não valida
+uma sessão nem prova que exista um publicador automático em produção.
