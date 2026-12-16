@@ -539,3 +539,32 @@
  var pending=false;new MutationObserver(function(){if(pending)return;pending=true;requestAnimationFrame(function(){pending=false;aplicar();});}).observe(grid,{childList:true,subtree:true});
  load();setInterval(load,300000);
 })();
+
+/* Vídeo vertical em destaque no feed (ordem Maikon 16/12/2026): card do
+   monitoramento SC mostra a capa original inteira na moldura 9:16, sem
+   recorte deformado. Idempotente; não altera os demais cards. */
+(function(){
+ var SLUG='sc-monitoramento-alerta-vitima-violencia-domestica-tornozeleira';
+ function aplicar(){
+  var grid=document.querySelector('#news-grid');if(!grid)return false;
+  var card=null;
+  grid.querySelectorAll('.news-card').forEach(function(c){
+   var a=c.querySelector('h3 a');
+   if(a&&a.pathname.indexOf(SLUG)!==-1)card=c;
+  });
+  if(!card)return false;
+  var fig=card.querySelector('.news-thumb');if(!fig)return false;
+  if(fig.dataset.plVideoVertical)return true;
+  fig.dataset.plVideoVertical='1';
+  fig.style.cssText+=';height:auto;aspect-ratio:9/16;max-width:340px;width:100%;margin-inline:auto;overflow:hidden;border-radius:10px;background:#000';
+  var img=fig.querySelector('img');
+  if(img)img.style.cssText+=';width:100%;height:100%;object-fit:cover;display:block';
+  return true;
+ }
+ if(aplicar())return;
+ if(window.MutationObserver){
+  var obs=new MutationObserver(function(){if(aplicar())obs.disconnect();});
+  obs.observe(document.body,{childList:true,subtree:true});
+  setTimeout(function(){obs.disconnect();},15000);
+ }
+})();
