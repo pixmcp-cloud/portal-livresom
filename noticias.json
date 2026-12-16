@@ -35,6 +35,45 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-16",
+    "titulo": "Bom dia, AMESC: quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C — quarta-feira, 16/12",
+    "subtitulo": "Defesa Civil prevê circulação marítima hoje em Sombrio e Balneário Gaivota; agenda da casa, manchetes da madrugada e horóscopo do dia",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-16",
+    "hora": "06:00",
+    "resumo": "Quarta de nuvens e chuva intermitente no Litoral Sul, quinta firme, sexta com temporais e agenda de Sombrio e Balneário Gaivota",
+    "imagem": "bom-dia-amesc-2026-12-16.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "imagem_tipo": "arte-programa",
+    "corpo": [
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta quarta-feira, 16 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+      "TEMPO: a quarta-feira começa com muitas nuvens e chuva intermitente no litoral de Sombrio e Balneário Gaivota, por causa da circulação marítima. É o que diz a previsão para os próximos cinco dias número 350 de 2026, elaborada às 5h desta quarta pelo meteorologista Pedro Souza, da Defesa Civil de Santa Catarina, com risco baixo para alagamentos pontuais e mínimas entre 20 e 24 graus no Litoral. O modelo da MET Norway para Balneário Gaivota indica o dia parcialmente nublado, entre 20 e 26 graus, sem chuva significativa. Na quinta-feira (17), uma massa de ar seco deixa o tempo firme em grande parte do estado, com máximas próximas dos 30 graus no Litoral. Na sexta-feira (18), a partir da tarde, voltam os temporais isolados, com raios, rajadas de vento e eventual granizo, e as máximas podem chegar aos 35 graus no Litoral Sul. Validade desta previsão: de quarta-feira, 16, a domingo, 20 de dezembro, segundo a Defesa Civil.",
+      "BR-101 E ESTRADAS: até o fechamento desta edição, às 6h, não havia interdição nova confirmada no trecho sul da BR-101, entre Criciúma e Passo de Torres. Com pista molhada pela chuva intermitente, reduza a velocidade e mantenha distância do veículo à frente.",
+      "AGENDA DE HOJE — SOMBRIO E BALNEÁRIO GAIVOTA: em Sombrio, o Natal Encantado da Rua Coberta tem programação de 17 a 20 de dezembro, com encerramento no domingo (20) e show nacional da banda Dazaranha às 22h, conforme a Prefeitura. Em Balneário Gaivota, o combate à dengue segue na última etapa do cronograma até sexta-feira (18), com vistoria e recolhimento de materiais que acumulam água na Vila Matias, na Vila Regina e na Lagoa de Fora. A Secretaria de Saúde da Gaivota já divulgou os horários de fim de ano: dia 24 até as 17h, dia 29 feriado municipal e dias 30 e 31 ponto facultativo nos ESFs, no TFD e nas farmácias municipais. E o 6º Natal Dunas Encantadas segue na programação de fim de ano do município, que celebra 31 anos entre 29 e 31 de dezembro, com Réveillon gratuito na beira-mar.",
+      "MANCHETES DA MADRUGADA: a Defesa Civil prevê quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35 graus no Litoral Sul; a Epagri/Ciram aponta chuva e temporais isolados frequentes entre 20 e 29 de dezembro; a Câmara de Criciúma aprovou multas para o descarte irregular de resíduos; a UTI Neonatal do Hospital Materno Infantil de Criciúma passa por reforma de 1,8 milhão de reais; e Sombrio fechou os balanços de 2026 da Agricultura, do Meio Ambiente e da Casa da Cultura. As matérias completas estão no Portal LivreSom.",
+      "HORÓSCOPO: a previsão desta quarta-feira, 16 de dezembro, para os 12 signos já está publicada e narrada na página do Horóscopo do Portal LivreSom, com trabalho, amor, sorte, cor do dia, número da sorte e bicho do dia.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, da MET Norway e das prefeituras de Sombrio e de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Defesa Civil de Santa Catarina (previsão 5 dias nº 350/2026, 16/12 05h) e MET Norway",
+    "fonte_url": "https://www.defesacivil.sc.gov.br/2026/12/16/previsao-para-os-proximos-5-dias-16-12-3/",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 163,
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de quarta-feira, 16 de dezembro, às 6h",
+    "label": "Serviço · Sombrio · 16/12, 06:00",
+    "data_cat": "",
+    "data_city": ""
+  },
+  {
     "slug": "defesa-civil-quarta-nuvens-chuva-intermitente-quinta-firme-sexta-temporais-35-graus-litoral-sul",
     "titulo": "Defesa Civil prevê quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C no Litoral Sul",
     "subtitulo": "Boletim nº 350/2026 indica circulação marítima nesta quarta (16) em Sombrio e Balneário Gaivota, massa de ar seco na quinta (17) e temporais isolados a partir da tarde de sexta (18)",

@@ -2879,3 +2879,11 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Cada matéria: página própria em /brasil-e-mundo/<slug>.html, capa foto-realista inédita 1200x800 conferida visualmente, áudio MP3 padrão (sino 3s + locução imediata + 1,15x) na voz exclusiva Astonished Cello (avocado_v2:vd2_suave_cello, voz retornada conferida nos 7), assinatura, OG/JSON-LD, WhatsApp, fonte creditada com link. brasil-mundo.json 228 -> 235, cards no topo da área com data-dia 2026-12-16, sitemap com as 7 URLs novas da área.
 - Isolamento conferido: zero vazamento em noticias.json e feed.xml; fora de carrossel/Reel regional e da meta 50/10/40. Sem texto de canal do WhatsApp nesta rotina.
 - Validações e conferência ao vivo/IndexNow na execução; push via Git Data API com merge sobre a main se ela tiver andado, sem force push e sem sobrescrever trabalho simultâneo.
+
+## 2026-12-16 06:00 (Brasília) — Edição 06h: Bom dia AMESC de quarta
+- Sincronização: main 3a55063d5c33 no início; noticias.json local idêntico ao remoto (SHA-256 conferido), sem restaurar local velho, sem force push.
+- Varredura dos 17 municípios (Sombrio e Balneário Gaivota primeiro) sem fato novo além do publicado na madrugada (Defesa Civil nº 350/2026 às 05h, tendência Epagri/Ciram às 04h, Câmara de Criciúma às 02h, UTI Neonatal às 01h, balanços de Sombrio à 00h). Edição de serviço: bom-dia-amesc-2026-12-16 (285 registros, Alpha fixada 1ª), com tempo Defesa Civil nº 350/2026 (validade 16 a 20/12) + MET Norway, BR-101 sem interdição nova confirmada, agenda Sombrio/Gaivota, manchetes da madrugada e horóscopo de 16/12 (já renovado, 12 signos).
+- Capa de programa do kit premium com data/horário reais (QUA 16/12 • 06:00), conferida visualmente; áudio padrão sino 3s + locução imediata + 1,15x, voz padrão, 212,74s.
+- RSS regenerado (tools/gerar-feed.py --limite 50) no mesmo commit; editorial_municipal, portal_identity --check e verify_portal exit 0. Auditoria: capas repetidas 0; últimas 20 Sombrio+Gaivota 65% / Criciúma 10% / demais 25%.
+- Instagram: carrossel 20261215-1958 segue em fila do limite diário (429) para 2026-12-16 08:00; Bom dia entra na fila atrás, sem gerar carrossel novo e sem duplicar. Sem Reel nesta rotina (Reel 06h é da rotina de 4h).
+- Conferência ao vivo e IndexNow registrados na execução.
