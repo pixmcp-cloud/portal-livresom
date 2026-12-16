@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 13:06:50 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 13:26:26 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Alesc aprova aumento de 37% nos subsídios do governador, vice e secretários de SC</title>
+<link>https://portal.livresom.com/noticias/alesc-aprova-aumento-37-subsidios-governador-vice-secretarios-sc.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/alesc-aprova-aumento-37-subsidios-governador-vice-secretarios-sc.html</guid>
+<pubDate>Wed, 16 Dec 2026 13:25:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Política</category>
+<category>Santa Catarina</category>
+<description>Remuneração mensal passa de R$ 25,3 mil para R$ 34,7 mil a partir de 6 de janeiro de 2027, alcançando 27 cargos do Executivo; projeto ainda autoriza gratificação de até 30% para secretários. A Assembleia Legislativa de Santa Catarina aprovou, na sessão de terça-feira (15), o reajuste de 37,3% nos subsídios do governador Jorginho Mello, do PL, do vice-governador Adriano Silva, do Novo, e dos secretários de Estado. Com a aprovação do Projeto de Lei nº 764/2026, de autoria da Comissão de Finanças e Tributação, a remuneração mensal dos cargos passa de R$ 25.322,25 para R$ 34.774,64, o mesmo valor pago atualmente aos deputados estaduais. Os novos valores entram em vigor em 6 de janeiro de 2027, data prevista para a posse do governador e do vice, e o projeto segue agora para sanção do governador.</description>
+<enclosure url="https://portal.livresom.com/images/plenario-alesc-sessao-votacao-20261216.webp" length="138692" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/plenario-alesc-sessao-votacao-20261216.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Super El Niño não é só natural e 2026 pode ser o ano mais quente já registrado, alerta James Hansen</title>
 <link>https://portal.livresom.com/noticias/super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul.html</link>
@@ -599,18 +611,6 @@
 <description>Quarta das cinco edições de 2026 foi realizada na tarde de sábado (12) e reuniu mais famílias do que no ano passado; encerramento será em Morro Grande, no dia 19. Ermo recebeu na tarde de sábado (12) mais uma edição do CERSUL e a Energia do Natal. A ação foi a quarta das cinco programadas pela cooperativa para 2026 e reuniu mais famílias do que a edição de 2025, em uma tarde de confraternização com a comunidade.</description>
 <enclosure url="https://portal.livresom.com/images/ermo-energia-do-natal-cersul-2026.webp" length="114218" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ermo-energia-do-natal-cersul-2026.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Formatura do Projeto Bombeiro Mirim reúne alunos de duas escolas municipais de Torres</title>
-<link>https://portal.livresom.com/noticias/torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Educação</category>
-<category>Torres</category>
-<description>Cerimônia na sede da 3ª Companhia do 9º Batalhão de Bombeiro Militar contou com o prefeito Delci Dimer, o vice André Pozzi e o novo comandante da companhia, Capitão Sanhudo. A formatura de mais uma turma do Projeto Bombeiro Mirim reuniu estudantes das escolas municipais Santa Rita e Manoel Oliveira Carneiro, em Torres. A solenidade foi realizada na sede da 3ª Companhia do 9º Batalhão de Bombeiro Militar e contou com a presença do prefeito Delci Dimer, do vice-prefeito André Pozzi e do vereador Gimi.</description>
-<enclosure url="https://portal.livresom.com/images/torres-bombeiro-mirim-formatura-2026.webp" length="89658" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-bombeiro-mirim-formatura-2026.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
