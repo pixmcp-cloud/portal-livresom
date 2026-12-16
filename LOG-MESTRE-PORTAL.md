@@ -3159,3 +3159,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - 16/12/2026 14:39:56 BRT — TV AMESC automático: 0 novos vídeos; 25 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
 
 - 16/12/2026 14:41:11 BRT — TV AMESC automático: 0 novos vídeos; 25 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 2026-12-16 14:41 BRT — VÍDEO MONITORAMENTO SC: ÁUDIO DE QUALIDADE E CAPA ORIGINAL
+- Ordem do titular (14:41): áudio sintético ruim não fica; capa é a original do Instagram da fonte, sem print solto — o vídeo destacado 9:16 é o elemento visual.
+- Áudio gerado com qualidade: audios/sc-monitoramento-alerta-vitima-violencia-domestica-tornozeleira.mp3 (68,81s), voz da categoria Polícia (Stalwart Gong, conferida no retorno do TTS), sino 3s + locução imediata 1,15x, fechamento repórter. Meta portal:audio na página e home-audio.json atualizados — play no padrão do Portal.
+- Capa original do reel do Governo SC (@governosc) obtida e conferida visualmente: policial penal com "TOLERÂNCIA ZERO!" (941x1672), salva como images/capa-original-monitoramento-vitima-sc-20261216.jpg, crédito Governo de SC / Polícia Penal SC só em texto. Substitui o print anterior no poster do vídeo, OG/Twitter, card do feed e thumbnail da TV AMESC. Nenhuma imagem/print solta na página.
+- Fonte apenas citação em texto, sem link (regra 14:37). Gate completo exit 0; conferência ao vivo na execução.
