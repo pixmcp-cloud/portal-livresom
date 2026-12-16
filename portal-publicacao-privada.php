@@ -56,3 +56,49 @@ function pro_stage_column(string $base, array $user, array $authors, string $id,
         }, true);
     });
 }
+
+/** QA: opt in on an isolated runtime only; the production route remains unchanged. */
+function pro_column_direct_qa(string $base): bool
+{
+    return getenv('LS_COLUMN_DIRECT_QA') === '1' && is_file($base.'/column-direct-qa.enabled');
+}
+
+function pro_column_pending(string $base, string $id, string $author): bool
+{
+    if (!preg_match('/^[a-f0-9]{32}$/D', $id)) return false;
+    $key = 'publication-'.$id;
+    if (!is_file(pro_dir($base).'/'.$key.'.json')) return false;
+    return pro_store($base, $key, fn($job) => ($job['author'] ?? null) === $author && ($job['status'] ?? null) === 'pending');
+}
+
+/** Called by the authenticated editor after CSRF validation; no network or site writes. */
+function pro_request_column_form(string $base, array $user, array $authors, array $post, array $files, array &$tokens): string
+{
+    pro_need(pro_column_direct_qa($base),'Publicação direta ainda indisponível.');
+    $author = pro_author($user,$authors);
+    $actor = $user['sub'] ?? null;
+    pro_need($author !== null && is_string($actor) && preg_match('/^[0-9]{1,64}$/D',$actor) === 1,'Conta editorial não autorizada.');
+    $token = $post['publish_token'] ?? '';
+    pro_need(is_string($token) && preg_match('/^[a-f0-9]{32}$/D',$token) === 1 && isset($tokens[$token]),'Formulário expirado. Reabra antes de publicar.');
+    $entry = &$tokens[$token];
+    $id = (string)($post['id'] ?? '');
+    $revision = (string)($post['revision'] ?? '');
+    pro_need($entry['actor'] === $actor && $entry['input_id'] === $id && $entry['input_revision'] === $revision,'Formulário inválido.');
+    if (!isset($entry['saved_id'])) {
+        pro_text($post['subtitle'] ?? '',400);
+        pro_text($post['caption'] ?? '',400);
+        pro_text($post['credit'] ?? '',240);
+        pro_theme($author,$post['tema'] ?? '',true,pro_admin($user));
+        $photo = pro_upload($files);
+        if ($photo === null) {
+            $retained = $id !== '' && ($post['remove_photo'] ?? '') !== '1' && pro_store($base,'drafts',
+                fn($drafts) => isset($drafts[$id]['photo']) && pro_can_edit($user,$drafts[$id],$authors));
+            pro_need($retained,'Envie uma foto para publicar.');
+        }
+        // Saving uses the same optimistic revision check as the regular editor.
+        $entry['saved_id'] = pro_save($base,$user,$authors,$post,$photo);
+        $entry['saved_revision'] = (int)$revision + 1;
+    }
+    pro_stage_column($base,$user,$authors,$entry['saved_id'],$entry['saved_revision']);
+    return $entry['saved_id'];
+}
