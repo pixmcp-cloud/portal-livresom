@@ -51,7 +51,7 @@
   "imagem_credito": "Governo de SC / Polícia Penal SC",
   "imagem_tipo": "foto",
   "fonte_nome": "Governo de Santa Catarina / Polícia Penal SC (16/12/2026)",
-  "fonte_url": "https://www.instagram.com/reel/DhA4lGLR40l/",
+  "fonte_url": "",
   "destaque": false,
   "secao": "grid",
   "ordem": 175,
@@ -64,7 +64,9 @@
    "Santa Catarina iniciou a implantação de um novo sistema de monitoramento eletrônico no combate à violência contra a mulher. O dispositivo de proteção entregue à vítima é conectado à tornozeleira eletrônica do agressor e acompanhado 24 horas pela Central de Monitoramento.",
    "Se o agressor ultrapassar o perímetro de proteção, a vítima e a Central recebem alertas em tempo real, e a polícia é acionada. O aparelho da mulher também funciona como botão de pânico.",
    "Nesta primeira etapa serão 500 dispositivos de proteção, com projeção de mais de 15 mil tornozeleiras eletrônicas em uso simultâneo até 2031. Assista ao vídeo oficial do Governo de SC e da Polícia Penal SC nesta página e na TV AMESC do Portal LivreSom."
-  ]
+  ],
+  "video_local": "/video/monitoramento-vitima-sc-20261216.mp4",
+  "video_vertical": true
  },
  {
   "slug": "operacao-bel-vivere-buscas-torres-afasta-prefeito-canoas-corrupcao",
