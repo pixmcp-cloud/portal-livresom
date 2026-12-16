@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Consume one private column request end-to-end in loopback QA; never push to production."""
+"""Consume a verified column request. Standard CLI remains loopback-only; official runner opt-in is separate."""
 import argparse
 from datetime import datetime
 import fcntl
@@ -20,6 +20,8 @@ from zoneinfo import ZoneInfo
 HERE=Path(__file__).resolve().parent
 CANON="https://portal.livresom.com/"
 MAX=8*1024*1024
+OFFICIAL_REMOTE="https://github.com/pixmcp-cloud/portal-livresom.git"
+OFFICIAL_PRIVATE=Path("/home/u919125494/domains/livresom.com/livresom-login-qa-20261216")
 
 
 def load(name):
@@ -112,16 +114,25 @@ def published(origin, article, cover, profile, photo_hash, payload):
 
 
 def run(queue, remote, origin, moment=None):
+    return consume(queue, remote, origin, moment, production=False)
+
+
+def consume(queue, remote, origin, moment, *, production):
     if queue.parent.is_symlink() or not queue.parent.is_dir() or queue.parent.stat().st_mode & 0o077:
         raise ValueError("A fila precisa estar em diretório privado.")
     # QA entry point only. An existing trusted cron/transport must be verified
     # separately before providing a production adapter.
     u=urlsplit(origin)
-    if u.scheme!="http" or u.hostname!="127.0.0.1" or u.username or u.password or not u.port or u.path not in ("","/") or u.query or u.fragment:
-        raise ValueError("A confirmação QA aceita apenas HTTP local.")
-    origin=f"http://127.0.0.1:{u.port}/"
-    if remote.is_symlink() or git(remote,"rev-parse","--is-bare-repository")!="true":
-        raise ValueError("Use remoto Git local bare separado do portal.")
+    if production:
+        marker=OFFICIAL_PRIVATE/"column-direct-production.enabled"
+        if origin!=CANON or remote!=OFFICIAL_REMOTE or queue.parent.resolve(strict=True)!=OFFICIAL_PRIVATE/"professional-v1" or marker.is_symlink() or not marker.is_file():
+            raise ValueError("Publicador oficial não habilitado.")
+    else:
+        if u.scheme!="http" or u.hostname!="127.0.0.1" or u.username or u.password or not u.port or u.path not in ("","/") or u.query or u.fragment:
+            raise ValueError("A confirmação QA aceita apenas HTTP local.")
+        origin=f"http://127.0.0.1:{u.port}/"
+        if remote.is_symlink() or git(remote,"rev-parse","--is-bare-repository")!="true":
+            raise ValueError("Use remoto Git local bare separado do portal.")
     if re.fullmatch(r"publication-[a-f0-9]{32}\.json",queue.name) is None:
         raise ValueError("Arquivo fora da fila de publicação.")
     with open(queue.parent/".column-qa-worker.lock","a",opener=lambda path,flags:os.open(path,flags|os.O_NOFOLLOW,0o600)) as lock:
@@ -139,19 +150,32 @@ def run(queue, remote, origin, moment=None):
         with tempfile.TemporaryDirectory(prefix="livresom-column-qa-") as tmp:
             root=Path(tmp)
             clone=root/"source"
-            subprocess.run(["git","clone","--quiet","--single-branch","--branch","main",str(remote.resolve()),str(clone)],
-                           check=True,capture_output=True,timeout=45)
+            opts=["--no-checkout","--filter=blob:none","--depth=1"] if production else []
+            url=remote if production else str(remote.resolve())
+            subprocess.run(["git","clone","--quiet","--single-branch","--branch","main",*opts,"--",url,str(clone)],
+                           check=True,capture_output=True,timeout=90,env={**os.environ,"GIT_TERMINAL_PROMPT":"0"})
             base=git(clone,"rev-parse","HEAD")
-            git(clone,"checkout","--detach",base)
-            profile=json.loads((clone/"colunas.json").read_text())["colunistas"][author]["pagina"]
+            if production:
+                profile=json.loads(git(clone,"show",base+":colunas.json"))["colunistas"][author]["pagina"]
+            else:
+                profile=json.loads((clone/"colunas.json").read_text())["colunistas"][author]["pagina"]
             if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,60}\.html",profile):
                 raise ValueError("Perfil inválido.")
+            if production:
+                patterns=["/"+p for p in (article,cover,profile,"colunistas.html","colunas.json")]
+                subprocess.run(["git","-C",str(clone),"sparse-checkout","set","--no-cone","--stdin"],
+                               input="\n".join(patterns)+"\n",text=True,check=True,capture_output=True,timeout=45)
+            git(clone,"checkout","--detach",base)
             now=moment or datetime.now(ZoneInfo("America/Sao_Paulo"))
             if not (clone/article).exists():
                 bundle=root/"bundle"
                 plan.plano(job,clone,bundle,now)
-                git(clone,"config","user.name","LivreSom QA")
-                git(clone,"config","user.email","livresom-qa@example.invalid")
+                if not production:
+                    git(clone,"config","user.name","LivreSom QA")
+                    git(clone,"config","user.email","livresom-qa@example.invalid")
+                else:
+                    # Provision the publisher-only identity in the cron user's Git config.
+                    git(clone,"var","GIT_AUTHOR_IDENT")
                 source=commit.criar_commit(clone,bundle,base)
                 try:
                     git(clone,"push","origin","HEAD:refs/heads/main")
@@ -166,9 +190,10 @@ def run(queue, remote, origin, moment=None):
                     raise ValueError("Foto da publicação divergente.")
             if not published(origin,article,cover,profile,job["image_sha256"],payload):
                 return "awaiting_site"
-            write_once(receipt,{"schema":1,"status":"published_qa","id":ident,"revision":rev,"author":author,
+            status="published" if production else "published_qa"
+            write_once(receipt,{"schema":1,"status":status,"id":ident,"revision":rev,"author":author,
                                 "commit_seen":source,"verified_at":now.isoformat(),"url":origin+article})
-            return "published_qa"
+            return status
 
 
 if __name__=="__main__":
