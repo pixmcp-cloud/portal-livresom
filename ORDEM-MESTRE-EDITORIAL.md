@@ -16,14 +16,16 @@ notícias diariamente. NÃO reconstruir, redesenhar ou modificar a infraestrutur
 - Portal: https://portal.livresom.com
 - GitHub: https://github.com/pixmcp-cloud/portal-livresom (branch main)
 - Hospedagem: Hostinger
-- Log Mestre: LOG-MESTRE-PORTAL.md
+- Log de Regras (primeira leitura): [LOG-REGRAS-PORTAL.md](LOG-REGRAS-PORTAL.md)
+- Log de Registros: [LOG-MESTRE-PORTAL.md](LOG-MESTRE-PORTAL.md)
 - Instruções de áudio: docs/MUSE-AUDIO.md
 - Verificador: tools/verify_portal.py
 - Último checkpoint de referência da integração de áudio: 7e59622
 
-Antes de qualquer atualização: (1) sincronizar a main, (2) ler integralmente o Log Mestre,
-(3) consultar README e instruções de áudio, (4) identificar alterações de outros agentes,
-(5) trabalhar só sobre a versão oficial mais recente. Nunca usar cópia antiga como base.
+Antes de qualquer atualização: (1) sincronizar a main e consultar o Log de Regras,
+(2) consultar o Log Mestre conforme a rotina editorial, (3) consultar README e instruções
+de áudio, (4) identificar alterações de outros agentes, (5) trabalhar só sobre a
+versão oficial mais recente. Nunca usar cópia antiga como base.
 O GitHub é a fonte oficial compartilhada com o ChatGPT.
 
 ## 3. Proteção absoluta da identidade visual
