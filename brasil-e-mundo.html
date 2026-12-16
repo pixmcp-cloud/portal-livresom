@@ -93,7 +93,16 @@ main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
 .bm-lista{grid-template-columns:minmax(0,1fr)}
 .bm-card h3{font-size:20px}
 }
-@media(max-width:380px){.bm-tab{font-size:10.5px;padding:9px 2px}.bm-dia-label{font-size:11.5px}}</style>
+@media(max-width:380px){.bm-tab{font-size:10.5px;padding:9px 2px}.bm-dia-label{font-size:11.5px}}
+/* Brasil e Mundo: ações individuais, sem rótulo visual. */
+.bm-card-actions{display:flex;align-items:center;gap:9px;margin:8px 0 0;min-height:48px}
+.bm-card-actions>.ls-favorite{order:0;margin:0}
+.bm-card-actions>.bm-card-play{order:1;display:inline-grid;place-items:center;width:44px;height:44px;min-width:44px;border:1px solid #a50c16;border-radius:50%;color:#fff;background:linear-gradient(155deg,#f85158,#e51d29 38%,#b90f19);box-shadow:inset 0 1px 2px #fff6,0 3px 0 #8c0b14,0 4px 6px #0003;cursor:pointer;padding:0;font:700 19px system-ui}
+.bm-card-play:disabled{opacity:.45;cursor:default}
+.bm-card-play:focus-visible{outline:3px solid #f5c542;outline-offset:2px}
+.bm-card-play:active:not(:disabled){transform:translateY(2px)}
+.bm-card-actions .ls-favorite svg{width:26px;height:26px}
+</style>
 <link rel="stylesheet" href="/portal-nav.css?v=1"><link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Brasil e Mundo — Portal LivreSom", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://portal.livresom.com/brasil-e-mundo/russia-anuncia-tres-treguas-ucrania-natal-ano-novo.html", "name": "Rússia anuncia três tréguas de 48 horas na Ucrânia para o Natal e o Ano Novo"}, {"@type": "ListItem", "position": 2, "url": "https://portal.livresom.com/brasil-e-mundo/focus-inflacao-520-2026-quarta-alta-seguida.html", "name": "Mercado eleva inflação de 2026 para 5,20% pela quarta semana seguida, aponta Focus"}, {"@type": "ListItem", "position": 3, "url": "https://portal.livresom.com/brasil-e-mundo/dolar-fecha-alta-577-bolsa-cai-menor-nivel-janeiro.html", "name": "Dólar fecha em alta, a R$ 5,77, e Bolsa cai quase 1% ao menor nível desde janeiro"}, {"@type": "ListItem", "position": 4, "url": "https://portal.livresom.com/brasil-e-mundo/caixa-nao-vai-comprar-brb-durigan-descarta-federalizacao.html", "name": "Caixa não vai comprar o BRB: Durigan descarta federalização e DF terá de buscar outra saída"}, {"@type": "ListItem", "position": 5, "url": "https://portal.livresom.com/brasil-e-mundo/congresso-vota-ldo-2027-34-vetos-terca-feira.html", "name": "Congresso vota nesta terça a LDO de 2027 e analisa 34 vetos presidenciais"}, {"@type": "ListItem", "position": 6, "url": "https://portal.livresom.com/brasil-e-mundo/petroleo-sobe-tensao-oriente-medio-ataques-ira-houthis.html", "name": "Petróleo sobe com novos ataques no Oriente Médio e volta a pressionar combustíveis"}, {"@type": "ListItem", "position": 7, "url": "https://portal.livresom.com/brasil-e-mundo/operacao-global-desmantela-ransomware-akira-12-mil-empresas.html", "name": "Operação global desmantela rede do ransomware Akira, que mirou 12 mil empresas"}, {"@type": "ListItem", "position": 8, "url": "https://portal.livresom.com/brasil-e-mundo/stf-escala-5x2-tres-votos-transicao-quarta-feira.html", "name": "STF forma 3 a 0 para a escala 5x2 começar na quarta-feira e mudar a jornada de milhões de trabalhadores"}, {"@type": "ListItem", "position": 9, "url": "https://portal.livresom.com/brasil-e-mundo/lula-g20-miami-critica-tarifas-discurso-cupula.html", "name": "No G20 em Miami, Lula critica tarifas discriminatórias e defende comércio sem disputa geopolítica"}, {"@type": "ListItem", "position": 10, "url": "https://portal.livresom.com/brasil-e-mundo/terremoto-china-62-mortos-resgate-neve-gansu.html", "name": "Terremoto na China deixa 62 mortos e equipes de resgate trabalham sob neve no noroeste do país"}]}</script>
 </head>
@@ -2340,17 +2349,68 @@ main.layout.bm-layout{padding:0 12px 32px;max-width:100%}
     b.classList.add('ativa');document.querySelectorAll('.bm-tab[data-filtro]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});parar();aplicar();});});
   bAnt.addEventListener('click',function(){var i=dias.indexOf(diaSel);if(i<dias.length-1){diaSel=dias[i+1];parar();aplicar();}});
   bProx.addEventListener('click',function(){var i=dias.indexOf(diaSel);if(i>0){diaSel=dias[i-1];parar();aplicar();}});
-  function montar(){var f=filtro();return fetch('/brasil-mundo.json').then(function(r){return r.json();}).then(function(d){
-    lista=d.filter(function(x){return x.audio&&x.data.slice(0,10)===diaSel&&(f==='todas'||x.categoria===f||(f==='economia'&&x.categoria==='mundo'));});});}
-  function destacar(){cards.forEach(function(c){c.classList.toggle('tocando',!!(lista[idx]&&c.getAttribute('data-slug')===lista[idx].slug));});}
-  function tocar(i){if(i<0||i>=lista.length){parar();return;}idx=i;audio.src=lista[i].audio;audio.play();
-    btn.textContent='⏸ Pausar';status.textContent='▶ '+(i+1)+' de '+lista.length+' — '+lista[i].titulo;destacar();}
-  function parar(){audio.pause();idx=-1;btn.textContent='▶ Ouvir tudo';status.textContent='';destacar();}
+  // Um único motor de áudio para Play individual e Ouvir tudo.
+  audio.preload='none';audio.hidden=true;document.body.append(audio);
+  var catalog=null,loadingCatalog=null,mode='',activeSlug='',requestId=0,playButtons=new Map();
+  function catalogar(){
+    if(catalog)return Promise.resolve(catalog);
+    if(loadingCatalog)return loadingCatalog;
+    loadingCatalog=fetch('/brasil-mundo.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('catálogo');return r.json();}).then(function(d){
+      if(!Array.isArray(d))throw Error('catálogo');
+      catalog=new Map(d.filter(function(x){return /^[a-z0-9-]+$/.test(x.slug||'')&&typeof x.audio==='string'&&new RegExp('^/audios/'+x.slug+'(?:-v[0-9]+)?\\.mp3$').test(x.audio);}).map(function(x){return [x.slug,x];}));
+      return catalog;
+    }).finally(function(){loadingCatalog=null;atualizar();});
+    return loadingCatalog;
+  }
+  function montar(){
+    return catalogar().then(function(d){return cards.filter(function(c){return !c.hidden;}).map(function(c){return d.get(c.dataset.slug);}).filter(Boolean);});
+  }
+  function atualizar(){
+    cards.forEach(function(c){
+      var slug=c.dataset.slug,active=activeSlug===slug&&mode!=='',playing=active&&!audio.paused;
+      c.classList.toggle('tocando',playing);
+      var p=playButtons.get(slug);if(!p)return;
+      p.disabled=!!catalog&&!catalog.has(slug);
+      p.textContent=playing?'Ⅱ':'▶';p.setAttribute('aria-pressed',String(playing));
+      p.setAttribute('aria-label',(playing?'Pausar':active?'Continuar':'Ouvir')+' notícia: '+(c.querySelector('h3')?.textContent.trim()||''));
+      p.title=p.disabled?'Áudio indisponível':playing?'Pausar notícia':active?'Continuar notícia':'Ouvir notícia';
+    });
+    btn.textContent=mode==='queue'?(audio.paused?'▶ Continuar':'⏸ Pausar'):'▶ Ouvir tudo';
+  }
+  function parar(){
+    requestId++;mode='';activeSlug='';idx=-1;lista=[];audio.pause();audio.removeAttribute('src');audio.load();status.textContent='';atualizar();
+  }
+  function reproduzir(){
+    window.PortalRadio?.pause();
+    var ticket=requestId;audio.play().catch(function(e){if(ticket!==requestId||e.name==='AbortError')return;parar();status.textContent='Não foi possível reproduzir. Toque no Play para tentar novamente.';});
+  }
+  function tocar(i){
+    if(i<0||i>=lista.length){parar();return;}
+    idx=i;var item=lista[i];activeSlug=item.slug;audio.src=item.audio;
+    status.textContent='▶ '+(mode==='queue'?(i+1)+' de '+lista.length+' — ':'')+item.titulo;
+    reproduzir();atualizar();
+  }
+  function individual(slug){
+    if(activeSlug===slug&&mode){if(audio.paused)reproduzir();else audio.pause();atualizar();return;}
+    parar();var ticket=requestId;
+    catalogar().then(function(d){if(ticket!==requestId)return;var item=d.get(slug);if(!item){status.textContent='Áudio indisponível nesta matéria.';return;}mode='single';lista=[item];tocar(0);}).catch(function(){if(ticket===requestId)status.textContent='Não foi possível carregar o áudio.';});
+  }
+  cards.forEach(function(c){
+    var slug=c.dataset.slug;if(!slug)return;
+    var actions=document.createElement('div');actions.className='bm-card-actions';
+    var p=document.createElement('button');p.type='button';p.className='bm-card-play';p.textContent='▶';p.setAttribute('aria-pressed','false');p.setAttribute('aria-label','Ouvir notícia: '+(c.querySelector('h3')?.textContent.trim()||''));
+    p.addEventListener('click',function(){individual(slug);});actions.append(p);c.append(actions);playButtons.set(slug,p);
+  });
   btn.addEventListener('click',function(){
-    if(idx>-1&&!audio.paused){audio.pause();btn.textContent='▶ Continuar';return;}
-    if(idx>-1&&audio.paused){audio.play();btn.textContent='⏸ Pausar';return;}
-    montar().then(function(){if(lista.length)tocar(0);});});
-  audio.addEventListener('ended',function(){tocar(idx+1);});
+    if(mode==='queue'&&idx>-1){if(audio.paused)reproduzir();else audio.pause();atualizar();return;}
+    parar();var ticket=requestId;
+    montar().then(function(items){if(ticket!==requestId)return;if(!items.length){status.textContent='Nenhum áudio nesta seleção.';return;}mode='queue';lista=items;tocar(0);}).catch(function(){if(ticket===requestId)status.textContent='Não foi possível carregar os áudios.';});
+  });
+  audio.addEventListener('ended',function(){if(mode==='queue')tocar(idx+1);else parar();});
+  ['play','pause','playing'].forEach(function(e){audio.addEventListener(e,atualizar);});
+  audio.addEventListener('error',function(){if(!mode)return;parar();status.textContent='Áudio indisponível. Tente novamente.';});
+  document.addEventListener('play',function(e){if(e.target!==audio&&e.target instanceof HTMLMediaElement&&mode&&!audio.paused)audio.pause();},true);
+  catalogar().catch(function(){});
   busca.addEventListener('input',function(){parar();aplicar();});
   var topo=document.getElementById('bm-topo');
   window.addEventListener('scroll',function(){topo.hidden=window.scrollY<600;},{passive:true});
