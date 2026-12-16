@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 20:05:12 -0300</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:16:43 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Natal de Sombrio e Gaivota: contratos de shows passam de R$ 573 mil em Sombrio; Gaivota registrou teto de R$ 515 mil para enfeites</title>
+<link>https://portal.livresom.com/noticias/natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara.html</guid>
+<pubDate>Wed, 16 Dec 2026 20:20:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Política</category>
+<category>Sombrio</category>
+<description>Documentos oficiais mostram reaproveitamento de enfeites nas duas cidades; em Sombrio, o maior contrato é o show de Guilherme &amp; Benuto, de R$ 410 mil, e na Gaivota o valor de R$ 515.501,76 é teto estimado para compras eventuais, não gasto confirmado. A capivara de bambu de Brusque, orçada em R$ 69 mil dentro de um pacote de decoração alugada de R$ 399.982, levantou a pergunta que interessa aqui: quanto Sombrio e Balneário Gaivota estão gastando com o Natal de 2026, e o que fica para as duas cidades quando as luzes apagam?</description>
+<enclosure url="https://portal.livresom.com/images/rua-coberta-decoracao-natal-enfeites-reaproveitados-20261216.webp" length="153636" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/rua-coberta-decoracao-natal-enfeites-reaproveitados-20261216.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Moradores de quatro bairros de Sombrio podem ficar sem água entre quinta à noite e sexta de manhã</title>
 <link>https://portal.livresom.com/noticias/sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede.html</link>
@@ -599,18 +611,6 @@
 <description>Balanço de 2026 do departamento traz ainda cerca de 400 placas implantadas ou substituídas e sistema informatizado de ordens de serviço desde setembro. O Departamento Municipal de Trânsito de Sombrio, o Detrasom, apresentou nesta terça-feira (15) o balanço das ações de segurança viária e mobilidade urbana realizadas ao longo de 2026. Entre os principais resultados estão aproximadamente 4,8 mil metros quadrados de pintura e revitalização de faixas de pedestres e a implantação e substituição de cerca de 400 placas de sinalização em diferentes regiões do município.</description>
 <enclosure url="https://portal.livresom.com/images/detrasom-sombrio-faixas-pedestres-placas-20261215.webp" length="113870" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/detrasom-sombrio-faixas-pedestres-placas-20261215.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Esporte de Sombrio soma mais de 3,3 mil participações em eventos e 18 modalidades em 2026</title>
-<link>https://portal.livresom.com/noticias/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026.html</guid>
-<pubDate>Tue, 15 Dec 2026 16:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Sombrio</category>
-<description>Balanço do Departamento Municipal de Esportes traz os grandes eventos do ano, o Campeonato Municipal de Futebol Amador com 32 equipes e as competições educacionais. Com mais de 3,3 mil participações em eventos esportivos, 18 modalidades ofertadas pelo Projeto Futuro do Esporte e mais de 20 competições educacionais realizadas, o Departamento Municipal de Esportes de Sombrio, o DME, vinculado à Secretaria Municipal de Educação, Cultura e Esportes, apresentou nesta terça-feira (15) o balanço de 2026, com ações voltadas à formação de atletas, ao incentivo à atividade física e à integração da comunidade.</description>
-<enclosure url="https://portal.livresom.com/images/esporte-sombrio-balanco-2026-modalidades-20261215.webp" length="109340" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/esporte-sombrio-balanco-2026-modalidades-20261215.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
