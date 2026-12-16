@@ -7,7 +7,8 @@ profissional no padrão da Muse, com timbre no final:
 "Opinião e visão pessoal do colunista."
 
 Uso:
-  python3 tools/gerar-coluna.py pacote.json [--raiz .] [--permitir-sem-audio]
+  python3 tools/gerar-coluna.py pacote.json [--raiz .]
+  python3 tools/gerar-coluna.py --atualizar-audio AUTOR SLUG audios/versao.mp3 [--raiz .]
 
 Pacote (JSON) — campos obrigatórios:
   autor      slug do colunista em colunas.json (maikon|franco|pimentel)
@@ -22,7 +23,8 @@ Pacote (JSON) — campos obrigatórios:
 Opcionais:
   slug       slug do artigo (padrão: derivado do título)
   numero     número da coluna (padrão: próximo do autor)
-  audio      caminho do MP3 narrado — SEMPRE na voz do Brasil e Mundo
+  audio      opcional na publicação: sem MP3 o mesmo player usa a voz provisória
+             do aparelho; o MP3 revisado é na voz do Brasil e Mundo
              (Astonished Cello, avocado_v2:vd2_suave_cello; ordem do
              titular 16/12/2026, nunca voz padrão robótica), sino 3s +
              1.15x, fechamento "Narração: repórter do Portal LivreSom."
@@ -102,6 +104,47 @@ def corpo_html(texto):
     return "\n".join(blocos)
 
 
+def validar_mp3(raiz, valor):
+    audio = str(valor or "").lstrip("/")
+    if not re.fullmatch(r"audios/[a-z0-9][a-z0-9-]*\.mp3", audio):
+        raise SystemExit("ERRO: áudio deve ser um MP3 local em audios/")
+    arquivo = (raiz / audio).resolve()
+    if not arquivo.is_relative_to((raiz / "audios").resolve()) or not arquivo.is_file():
+        raise SystemExit(f"ERRO: áudio não encontrado: {audio}")
+    if not 0 < arquivo.stat().st_size <= 20 * 1024 * 1024:
+        raise SystemExit("ERRO: tamanho de MP3 fora do limite")
+    with arquivo.open("rb") as f:
+        header = f.read(3)
+    if not (header == b"ID3" or (len(header) >= 2 and header[0] == 255 and header[1] & 224 == 224)):
+        raise SystemExit("ERRO: arquivo sem cabeçalho MP3")
+    return audio
+
+
+def atualizar_audio(raiz, autor, slug, caminho):
+    registro = json.loads((raiz / "colunas.json").read_text(encoding="utf-8"))
+    if not all(re.fullmatch(r"[a-z0-9][a-z0-9-]*", x) for x in (autor, slug)):
+        raise SystemExit("ERRO: autor ou slug inválido")
+    if autor not in registro["colunistas"] or not any(
+        a["autor"] == autor and a["slug"] == slug for a in registro["artigos"]
+    ):
+        raise SystemExit("ERRO: artigo não encontrado na coluna indicada")
+    audio = validar_mp3(raiz, caminho)
+    destino = raiz / autor / f"{slug}.html"
+    pagina = destino.read_text(encoding="utf-8")
+    if '<main class="fr-wrap" data-pl-column-audio>' not in pagina:
+        raise SystemExit("ERRO: artigo ainda não usa o player compartilhado")
+    meta = f'<meta name="portal:audio" content="/{esc(audio)}">'
+    regra = r'<meta name="portal:audio" content="[^"]*"\s*/?>'
+    if meta in pagina:
+        return destino
+    head, sep, body = pagina.partition("</head>")
+    if not sep or len(re.findall(regra, head)) > 1:
+        raise SystemExit("ERRO: metadado de áudio inconsistente")
+    head, n = re.subn(regra, lambda _: meta, head, count=1)
+    destino.write_text(head + ("" if n else meta) + sep + body, encoding="utf-8")
+    return destino
+
+
 def gerar(pacote, raiz, permitir_sem_audio=False):
     registro = json.loads((raiz / "colunas.json").read_text(encoding="utf-8"))
     autores = registro["colunistas"]
@@ -116,12 +159,7 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
     foto = pacote["foto"].lstrip("/")
     if not (raiz / foto).is_file():
         raise SystemExit(f"ERRO: foto não encontrada: {foto}")
-    audio = (pacote.get("audio") or "").lstrip("/")
-    if audio and not (raiz / audio).is_file():
-        raise SystemExit(f"ERRO: áudio não encontrado: {audio}")
-    if not audio and not permitir_sem_audio:
-        raise SystemExit("ERRO: áudio narrado é obrigatório (sino 3s + 1.15x); "
-                         "use --permitir-sem-audio só em teste local")
+    audio = validar_mp3(raiz, pacote["audio"]) if pacote.get("audio") else ""
     try:
         data = datetime.strptime(pacote["data"], "%Y-%m-%d")
     except ValueError:
@@ -145,10 +183,6 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
     og = (pacote.get("og") or foto).lstrip("/")
     nome = autor["nome"]
     coluna = autor["coluna"]
-    audio_html = ""
-    if audio:
-        audio_html = (f'<div class="cl-audio"><audio controls preload="none" src="/{esc(audio)}"></audio>'
-                      f'<p class="cl-leg">Narração: repórter do Portal LivreSom.</p></div>\n')
     ld = {"@context": "https://schema.org", "@type": "Article",
           "headline": pacote["titulo"], "description": pacote["subtitulo"],
           "image": f"https://portal.livresom.com/{og}", "datePublished": iso,
@@ -157,21 +191,22 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
           "publisher": {"@type": "Organization", "name": "Portal LivreSom",
                         "url": "https://portal.livresom.com"},
           "mainEntityOfPage": url}
-    pagina = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(pacote['titulo'])} | {esc(coluna)} — Portal LivreSom</title><meta name="description" content="{esc(pacote['subtitulo'])}"><link rel="canonical" href="{url}"><meta property="og:title" content="{esc(pacote['titulo'])}"><meta property="og:description" content="{esc(pacote['subtitulo'])}"><meta property="og:type" content="article"><meta property="og:url" content="{url}"><meta property="og:image" content="https://portal.livresom.com/{esc(og)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">{f'<meta name="portal:audio" content="/{esc(audio)}">' if audio else ''}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="fr-wrap">
+    ld_json = json.dumps(ld, ensure_ascii=False).replace("<", r"\u003c")
+    pagina = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(pacote['titulo'])} | {esc(coluna)} — Portal LivreSom</title><meta name="description" content="{esc(pacote['subtitulo'])}"><link rel="canonical" href="{url}"><meta property="og:title" content="{esc(pacote['titulo'])}"><meta property="og:description" content="{esc(pacote['subtitulo'])}"><meta property="og:type" content="article"><meta property="og:url" content="{url}"><meta property="og:image" content="https://portal.livresom.com/{esc(og)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">{f'<meta name="portal:audio" content="/{esc(audio)}">' if audio else ''}<script type="application/ld+json">{ld_json}</script><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/leitor-noticias.css"><script src="/leitor-noticias.js?v=20261216-coluna-audio1" defer></script><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="fr-wrap" data-pl-column-audio>
 <p class="fr-kicker">{esc(coluna)} · Coluna {numero:02d}</p>
 <h1>{esc(pacote['titulo'])}</h1>
 <p class="fr-sub">{esc(pacote['subtitulo'])}</p>
 <p class="fr-byline"><img src="/{esc(autor['foto'])}" alt="{esc(nome)}, colunista do Portal LivreSom" width="52" height="52">Por {esc(nome)} · {data_br}</p>
 <div class="cl-opiniao"><strong>Coluna de opinião.</strong> Este texto é assinado pelo colunista e expressa a visão dele.</div>
 <figure class="cl-capa"><img src="/{esc(foto)}" fetchpriority="high" alt="{esc(pacote.get('alt') or pacote['legenda'])}"><figcaption class="cl-leg">{esc(pacote['legenda'])} Foto: {esc(pacote['credito'])}.</figcaption></figure>
-{audio_html}{corpo_html(pacote['texto'])}
+<div class="artigo-corpo">{corpo_html(pacote['texto'])}</div>
 <p class="cl-assina">{esc(nome)} — coluna {esc(coluna)}</p>
 <div class="cl-timbre" role="note" aria-label="Timbre da coluna"><p><strong>{TIMBRE}</strong><br>— {esc(nome)}</p></div>
 <section class="cl-patrocinio" aria-label="Patrocínio da coluna"><p class="cl-patrocinio-rotulo">Patrocínio da coluna</p><p><strong>Patrocine esta coluna.</strong> Sua marca toda semana ao lado de {esc(nome.split()[0])}, bem aqui no rodapé de cada artigo.</p><p class="cl-patrocinio-acao"><a class="fr-btn cl-wpp-icone" href="{WPP}Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20saber%20sobre%20patrocinar%20a%20coluna%20de%20{esc(nome.replace(' ', '%20'))}." target="_blank" rel="noopener" aria-label="Falar com a redação sobre patrocinar a coluna de {esc(nome)}" title="Patrocine esta coluna">{WPP_SVG}</a></p></section>
 <div class="fr-acoes"><a class="fr-btn" href="/{esc(autor['pagina'])}#colunas">📰 Ler a coluna</a><a class="fr-btn fr-btn-azul" href="/{esc(autor['pagina'])}#buscar-colunas">📚 Artigos</a><button class="fr-btn fr-btn-azul" type="button" id="cl-compartilhar">Compartilhar coluna</button></div>
 <p class="fr-voltar"><a href="/{esc(autor['pagina'])}">← Página de {esc(nome)}</a> · <a href="/colunistas.html">Conheça os colunistas do Portal LivreSom</a></p>
 </main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-tempos6e7" defer></script>
-<script>document.getElementById('cl-compartilhar').addEventListener('click',async function(){{var dados={{title:document.title,text:'{esc(pacote['titulo'])} — {esc(coluna)} no Portal LivreSom',url:'{url}'}};if(navigator.share){{try{{await navigator.share(dados)}}catch(e){{}}}}else{{try{{await navigator.clipboard.writeText(dados.url);this.textContent='Link copiado!'}}catch(e){{}}}}}});</script>
+<script>document.getElementById('cl-compartilhar').addEventListener('click',async function(){{var dados={{title:document.title,text:document.title,url:'{url}'}};if(navigator.share){{try{{await navigator.share(dados)}}catch(e){{}}}}else{{try{{await navigator.clipboard.writeText(dados.url);this.textContent='Link copiado!'}}catch(e){{}}}}}});</script>
 </body></html>
 """
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -215,11 +250,21 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("pacote", help="JSON do pacote aprovado do colunista")
+    ap.add_argument("pacote", nargs="?", help="JSON do pacote editorial do colunista")
+    ap.add_argument("--atualizar-audio", nargs=3, metavar=("AUTOR", "SLUG", "MP3"),
+                    help="troca somente a narração de uma coluna existente")
     ap.add_argument("--raiz", default=".", help="raiz do site (padrão: atual)")
     ap.add_argument("--permitir-sem-audio", action="store_true",
-                    help="só para teste local; publicação exige áudio narrado")
+                    help="compatibilidade: a voz provisória agora é o padrão sem MP3")
     args = ap.parse_args()
+    if args.atualizar_audio:
+        if args.pacote:
+            ap.error("escolha gerar um pacote ou atualizar só o áudio")
+        destino = atualizar_audio(Path(args.raiz).resolve(), *args.atualizar_audio)
+        print(f"OK áudio atualizado: {destino}")
+        return
+    if not args.pacote:
+        ap.error("informe o pacote ou use --atualizar-audio")
     pacote = json.loads(Path(args.pacote).read_text(encoding="utf-8"))
     destino, url = gerar(pacote, Path(args.raiz).resolve(), args.permitir_sem_audio)
     print(f"OK coluna gerada: {destino}\nURL: {url}")
