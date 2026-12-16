@@ -47,3 +47,31 @@ servidor que use a publicação oficial, ligar a ação autenticada/CSRF, observ
 URL real antes de marcar sucesso e adicionar as ações de edição/exclusão. O Codex
 no PC foi encontrado com o conector Hostinger configurado/ativado; isso não valida
 uma sessão nem prova que exista um publicador automático em produção.
+
+
+## Continuação, 16/12 às 15h09 BRT
+
+A ação `Publicar na coluna` do formulário foi ligada em QA: a sessão verificada,
+o CSRF e o formulário de uso controlado precedem a validação de foto, legenda,
+crédito, tema, autoria e revisão. O clique salva os dados atuais e registra um
+pedido privado, sem aprovação nem exportação. Uma repetição da mesma submissão
+na mesma sessão não cria outro pedido. A prévia segue privada e não gera pedido;
+um rascunho que aguarda a fila não aceita outra gravação. A interface confirma
+somente que houve enfileiramento no teste. Nenhum post de produção foi enviado.
+
+O botão novo exige `LS_COLUMN_DIRECT_QA=1` **e** marcador
+`column-direct-qa.enabled` em base privada isolada. Não ativar esses controles na
+Hostinger oficial: ainda são QA. Três lints PHP e teste HTTP com multipart, em
+loopback e sessões sintéticas, passaram; executar com
+`python tools/test-editorial-http.py --php /caminho/para/php`. Cobertura:
+flag fechada, leitor sem editor, click, CSRF, foto, idempotência, prévia privada,
+isolamento, concorrência de revisão e bloqueio de edição enquanto enfileirado.
+
+Ainda falta um consumidor autorizado e persistente da fila na infraestrutura
+real, com deploy preservando a versão editorial corrente e confirmação do
+artigo e perfis pelo portal público, antes de informar "Publicado". Gravação de
+rascunho e fila são etapas sucessivas, não transação única: se a fila falhar
+após salvar, ainda existe rascunho; se outra sessão editar no intervalo, a
+revisão impede que um instantâneo errado seja publicado. Antes da ativação,
+validar a recuperação de falhas e incluir edição 24h, exclusão 48h e auditoria.
+Nenhuma mudança da branch de publicação direta entrou na main.
