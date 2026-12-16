@@ -3188,3 +3188,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Diretriz do titular: tornar o Log de Regras a primeira leitura antes de executar ações no Portal LivreSom.
 - Regras operacionais permanentes movidas para `LOG-REGRAS-PORTAL.md`. `AGENTS.md` e a Ordem Mestre Editorial apontam para essa primeira leitura.
 - Histórico anterior preservado. Alteração exclusivamente documental; nenhuma mudança no site, nas matérias, nas credenciais ou no editor.
+
+### 2026-12-16 15:27 -03:00 — LIA — Consolidação de regras históricas
+
+- Solicitação do titular: localizar e levar para `LOG-REGRAS-PORTAL.md` as regras operacionais ainda vigentes do antigo Log Mestre.
+- Varredura do histórico de 10 a 16/12, com referências à revisão `494d4885312c`, consulta aos contratos editoriais e reconciliação de decisões posteriores (fixada, áudio, temas, feed e publicidade).
+- Apenas documentação. Histórico anterior mantido integralmente; nada editado no portal, nas matérias, na publicidade ou no fluxo de login/colunistas.
