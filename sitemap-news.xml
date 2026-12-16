@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/operacao-bel-vivere-buscas-torres-afasta-prefeito-canoas-corrupcao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00-03:00</news:publication_date>
+      <news:title>Operação Bel Vivere cumpre buscas em Torres e afasta prefeito de Canoas e outros dez agentes por 180 dias</news:title>
+      <news:keywords>Torres, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/cinfra-amesc-aprova-orcamento-20-milhoes-2027-assembleia-ermo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00-03:00</news:publication_date>
+      <news:title>Consórcio rodoviário da AMESC aprova orçamento de R$ 20 milhões para 2027 em assembleia em Ermo</news:title>
+      <news:keywords>Ermo, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/morro-grande-sanciona-orcamento-47-milhoes-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00-03:00</news:publication_date>
+      <news:title>Morro Grande sanciona orçamento de R$ 47 milhões para 2027</news:title>
+      <news:keywords>Morro Grande, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/alesc-aprova-aumento-37-subsidios-governador-vice-secretarios-sc.html</loc>
     <news:news>
       <news:publication>
@@ -670,42 +706,6 @@
       <news:publication_date>2026-12-14T15:00:00-03:00</news:publication_date>
       <news:title>Jacinto Machado abre quatro processos seletivos com 94 vagas temporárias; inscrições vão até 27 de dezembro</news:title>
       <news:keywords>Jacinto Machado, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:00:00-03:00</news:publication_date>
-      <news:title>Turvo instaura sindicância para apurar possível irregularidade em recursos da instituição de acolhimento do CIASS</news:title>
-      <news:keywords>Turvo, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-de-torres-projeto-orla-avenida-beira-mar-desapropriacao-decreto-1045.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres declara de utilidade pública áreas do Projeto Orla da Avenida Beira Mar, para fins de desapropriação</news:title>
-      <news:keywords>Passo de Torres, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres licita reforma da Pista de Skate de Bellatorres, com quatro rampas novas; propostas vão até quinta-feira (17)</news:title>
-      <news:keywords>Passo de Torres, Esporte</news:keywords>
     </news:news>
   </url>
 </urlset>
