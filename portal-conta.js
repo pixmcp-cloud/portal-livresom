@@ -1,18 +1,19 @@
 (()=>{'use strict';
 const header=document.querySelector('header.masthead');if(!header||header.querySelector('[data-ls-account]'))return;
-/* Cabeçalho de conta: data à esquerda, botão compacto à direita; tema somente no perfil. */
+/* Cabeçalho de conta: data à esquerda, perfil à direita; tema na navegação ou ao lado do perfil. */
 let row=header.querySelector('.masthead-top');if(!row){row=document.createElement('div');row.className='masthead-top';header.prepend(row);}
 row.classList.add('ls-header-account-row');
 const css=document.createElement('style');css.id='ls-header-account-css';css.textContent=`
 html body .masthead .masthead-top.ls-header-account-row{display:grid!important;grid-template-columns:minmax(0,1fr) 72px!important;gap:6px!important;padding:4px 8px 7px!important;align-items:center!important;justify-content:stretch!important;box-sizing:border-box;min-height:43px!important}
 html body .masthead .masthead-top.ls-header-account-row>.pl-global-date,html body .masthead .masthead-top.ls-header-account-row>.masthead-date{grid-column:1;grid-row:1;min-width:0;max-width:100%;overflow:hidden;white-space:nowrap}
-html body #pl-theme-toggle{display:none!important}
+html body .masthead .masthead-top.ls-header-account-row:has(>.pl-global-theme-toggle){grid-template-columns:minmax(0,1fr) 44px 72px!important}
+html body .masthead .masthead-top.ls-header-account-row>.pl-global-theme-toggle{position:static;grid-column:2;grid-row:1}
+html body .masthead .masthead-top.ls-header-account-row:has(>.pl-global-theme-toggle)>[data-ls-account]{grid-column:3}
 html body .masthead .masthead-top.ls-header-account-row>[data-ls-account]{grid-column:2;grid-row:1;min-width:0;width:100%;padding:0;display:flex;align-items:center;justify-content:flex-end}
 html body .masthead .masthead-top.ls-header-account-row>[data-ls-account]>a{box-sizing:border-box;width:72px;height:32px;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font:700 12px system-ui;color:#fff!important;text-decoration:none;border:1px solid #a50c16;border-radius:7px;background:linear-gradient(155deg,#f85158,#e51d29 38%,#b90f19);box-shadow:inset 0 1px 2px #fff6,inset 0 -2px 3px #73091155,0 3px 0 #8c0b14,0 4px 6px #0003}
 html body .masthead .masthead-top.ls-header-account-row>[data-ls-account]>a[data-auth="true"]{border-color:#126039;background:linear-gradient(155deg,#29b968,#19854d 38%,#106333);box-shadow:inset 0 1px 2px #fff6,inset 0 -2px 3px #06402055,0 3px 0 #084a27,0 4px 6px #0003}
 html body .masthead .masthead-top.ls-header-account-row>[data-ls-account]>a:active{transform:translateY(2px);box-shadow:inset 0 2px 3px #0004}
 html body .masthead .masthead-top.ls-header-account-row>[data-ls-account]>a:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
-#inicio .pl-compact-controls>.pl-ed-navigation{grid-template-columns:minmax(0,21%) minmax(0,21%) minmax(0,1fr)!important}
 #inicio .news-grid>.pl-dia-sep{display:none!important}
 `;document.head.append(css);
 const box=document.createElement('div');box.dataset.lsAccount='1';
@@ -20,7 +21,6 @@ const link=document.createElement('a');link.href='/conta.php?action=login';link.
 const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','16');svg.setAttribute('height','16');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.8');svg.setAttribute('aria-hidden','true');
 const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d','M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0');svg.append(path);
 const label=document.createElement('span');label.textContent='Entrar';link.append(svg,label);box.append(link);row.append(box);
-// O tema segue aplicado pelo mecanismo existente; o seletor público fica oculto.
 requestAnimationFrame(()=>window.dispatchEvent(new Event('resize')));
 let status=null,loading=null;const buttons=new Map();const busy=new Set();let known=new Set();
 const heartStyle=document.createElement('style');heartStyle.textContent=`
