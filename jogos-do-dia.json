@@ -1,42 +1,34 @@
 {
- "atualizado_em": "2026-12-15T07:52:00-03:00",
+ "atualizado_em": "2026-12-16T07:48:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
-     "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
-     "detalhe": "Grupo C · 1ª rodada",
-     "estadio": "Ilha do Retiro · Recife (PE)",
-     "horario": "15:00",
-     "mandante": "ABC/União-RN",
-     "visitante": "Juventude-SE"
-    },
-    {
-     "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
-     "detalhe": "Grupo B · 1ª rodada",
-     "estadio": "Ilha do Retiro · Recife (PE)",
-     "horario": "20:00",
-     "mandante": "Sampaio Corrêa-MA",
-     "visitante": "Piripiri-PI"
+     "canal": "sportv, Record News, HBO Max e CazéTV",
+     "detalhe": "Final · jogo de ida",
+     "estadio": "Arena Crefisa Barueri · Barueri (SP)",
+     "horario": "20:30",
+     "mandante": "Palmeiras",
+     "visitante": "Ferroviária"
     }
    ],
-   "nome": "Copa Maria Bonita · Futebol Feminino"
+   "nome": "Campeonato Paulista Feminino"
   },
   {
    "jogos": [
     {
-     "canal": "sportv",
-     "detalhe": "Final · jogo único · campeão brasileiro x campeão da Copa do Brasil da categoria",
-     "estadio": "Neo Química Arena · São Paulo (SP)",
-     "horario": "20:00",
-     "mandante": "Corinthians",
-     "visitante": "Athletico-PR"
+     "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+     "detalhe": "Grupo A · 2ª rodada",
+     "estadio": "Ilha do Retiro · Recife (PE)",
+     "horario": "15:00",
+     "mandante": "CRB-AL",
+     "visitante": "Mixto-PB"
     }
    ],
-   "nome": "Supercopa do Brasil Sub-17"
+   "nome": "Copa Maria Bonita · Futebol Feminino"
   }
  ],
- "data": "2026-12-15",
+ "data": "2026-12-16",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -64,8 +56,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "CBF, UOL Esporte e tabela oficial da Copa Maria Bonita Petrobras",
- "fonte_url": "https://www.cbf.com.br/a-cbf/noticias/informes-arbitragem/a/comissao-de-arbitragem-define-as-escalas-das-partidas-da-supercopa-sub-17-e-sub-20",
+ "fonte": "UOL Esporte, CBF e tabela oficial da Copa Maria Bonita Petrobras",
+ "fonte_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/palmeiras-x-ferroviaria-onde-assistir-a-final-do-paulistao-feminino.ghtm",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -104,16 +96,6 @@
   {
    "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
    "competicao": "Copa Maria Bonita · Feminino",
-   "data": "16/12",
-   "detalhe": "Grupo A",
-   "estadio": "Ilha do Retiro · Recife (PE)",
-   "horario": "15:00",
-   "mandante": "CRB-AL",
-   "visitante": "Mixto-PB"
-  },
-  {
-   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
-   "competicao": "Copa Maria Bonita · Feminino",
    "data": "17/12",
    "detalhe": "Grupo B",
    "estadio": "Ilha do Retiro · Recife (PE)",
@@ -142,6 +124,36 @@
    "visitante": "Sport-PE"
   },
   {
+   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "19/12",
+   "detalhe": "Grupo B",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "15:00",
+   "mandante": "Vitória-BA",
+   "visitante": "Sampaio Corrêa-MA"
+  },
+  {
+   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "19/12",
+   "detalhe": "Grupo C",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "20:00",
+   "mandante": "Juventude-SE",
+   "visitante": "Ceará-CE"
+  },
+  {
+   "canal": "Globo, sportv, Record News, HBO Max e CazéTV",
+   "competicao": "Campeonato Paulista Feminino",
+   "data": "20/12",
+   "detalhe": "Final · jogo de volta",
+   "estadio": "Arena da Fonte · Araraquara (SP)",
+   "horario": "15:30",
+   "mandante": "Ferroviária",
+   "visitante": "Palmeiras"
+  },
+  {
    "canal": "",
    "competicao": "Supercopa do Brasil 2027",
    "data": "24/01/2027",
@@ -153,6 +165,33 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Supercopa do Brasil Sub-17 · Final",
+   "data": "15/12",
+   "detalhe": "Neo Química Arena · Corinthians campeão",
+   "mandante": "Corinthians",
+   "placar_mandante": 2,
+   "placar_visitante": 0,
+   "visitante": "Athletico-PR"
+  },
+  {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo C",
+   "data": "15/12",
+   "detalhe": "Ilha do Retiro",
+   "mandante": "ABC/União-RN",
+   "placar_mandante": 1,
+   "placar_visitante": 0,
+   "visitante": "Juventude-SE"
+  },
+  {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo B",
+   "data": "15/12",
+   "detalhe": "Ilha do Retiro",
+   "mandante": "Sampaio Corrêa-MA",
+   "placar_mandante": 0,
+   "placar_visitante": 1,
+   "visitante": "Piripiri-PI"
+  },
   {
    "competicao": "Copa Maria Bonita · Feminino · Grupo A",
    "data": "14/12",
