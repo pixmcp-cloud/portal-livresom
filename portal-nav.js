@@ -25,4 +25,4 @@ if(isHome)new MutationObserver(active).observe(nav,{subtree:true,attributes:true
 (()=>{if(window.PortalRadio||document.querySelector('script[src*="portal-radio.js"]'))return;const s=document.createElement('script');s.src='/portal-radio.js?v=20261214-radio2';s.defer=true;document.body.appendChild(s)})();
 
 /* LivreSom: login unificado */
-(()=>{if(document.querySelector('script[src*="portal-conta.js"]'))return;const s=document.createElement('script');s.src='/portal-conta.js?v=20261216-cabecalho2';s.defer=true;document.body.appendChild(s)})();
+(()=>{if(document.querySelector('script[src*="portal-conta.js"]'))return;const s=document.createElement('script');s.src='/portal-conta.js?v=20261216-perfil1';s.defer=true;document.body.appendChild(s)})();
