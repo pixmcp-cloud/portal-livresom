@@ -63,6 +63,37 @@ function pro_column_direct_qa(string $base): bool
     return getenv('LS_COLUMN_DIRECT_QA') === '1' && is_file($base.'/column-direct-qa.enabled');
 }
 
+function pro_column_production(string $base): bool
+{
+    $root='/home/u919125494/domains/livresom.com/livresom-login-qa-20261216';
+    $flag=$root.'/column-direct-production.enabled';
+    return $base===$root && !is_link($flag) && is_file($flag);
+}
+
+function pro_column_direct_enabled(string $base): bool
+{
+    return pro_column_direct_qa($base)||pro_column_production($base);
+}
+
+function pro_column_public_url(string $base, array $draft): ?string
+{
+    if(!pro_column_production($base))return null;
+    $id=$draft['id']??'';
+    $author=$draft['author']??'';
+    if(!is_string($id)||!preg_match('/^[a-f0-9]{32}$/D',$id)||!is_string($author)||!preg_match('/^[a-z0-9][a-z0-9-]{0,60}$/D',$author))return null;
+    $path=pro_dir($base).'/receipt-'.$id.'.json';
+    if(is_link($path)||!is_readable($path))return null;
+    $raw=file_get_contents($path,false,null,0,4097);
+    if(!is_string($raw)||strlen($raw)>4096)return null;
+    $r=json_decode($raw,true);
+    $expected='https://portal.livresom.com/'.$author.'/coluna-'.$id.'.html';
+    if(!is_array($r)||($r['schema']??null)!==1||($r['status']??null)!=='published'||
+       ($r['revision']??null)!==($draft['revision']??null)||($r['id']??null)!==$id||
+       ($r['author']??null)!==$author||($r['url']??null)!==$expected||
+       !is_string($r['commit_seen']??null)||!preg_match('/^[a-f0-9]{40}$/D',$r['commit_seen']))return null;
+    return $expected;
+}
+
 function pro_column_pending(string $base, string $id, string $author): bool
 {
     if (!preg_match('/^[a-f0-9]{32}$/D', $id)) return false;
@@ -74,7 +105,7 @@ function pro_column_pending(string $base, string $id, string $author): bool
 /** Called by the authenticated editor after CSRF validation; no network or site writes. */
 function pro_request_column_form(string $base, array $user, array $authors, array $post, array $files, array &$tokens): string
 {
-    pro_need(pro_column_direct_qa($base),'Publicação direta ainda indisponível.');
+    pro_need(pro_column_direct_enabled($base),'Publicação direta ainda indisponível.');
     $author = pro_author($user,$authors);
     $actor = $user['sub'] ?? null;
     pro_need($author !== null && is_string($actor) && preg_match('/^[0-9]{1,64}$/D',$actor) === 1,'Conta editorial não autorizada.');
