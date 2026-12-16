@@ -30,6 +30,7 @@ function pro_themes(string $author,bool $admin=false):array{
   'franco'=>['cotidiano'=>'Cotidiano','humor'=>'Humor','relacoes'=>'Relações humanas','fe'=>'Fé e reflexão'],
   'pimentel'=>['politica'=>'Política','gente'=>'Gente','eventos'=>'Eventos'],
  ];
+ $author=['maikon-cristian'=>'maikon'][$author]??$author;
  if(!$admin)return $lists[$author]??['opiniao'=>'Opinião'];
  $all=[];foreach($lists as $themes)$all+=$themes;return $all;
 }
