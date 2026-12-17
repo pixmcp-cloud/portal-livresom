@@ -1600,6 +1600,386 @@
       "slug": "camara-passo-de-torres-abono-5500-servidores-dezembro",
       "origem": "propria",
       "usado_em": "2026-12-14T18:03:19"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/bom-dia-amesc-2026-12-15.webp",
+      "sha256": "745911f6ec9ffb3f3ebdcafa3f8cf119fcb0c604e57337a744b39fe1787fca95",
+      "dhash": "9090616923066460",
+      "slug": "bom-dia-amesc-2026-12-15",
+      "origem": "propria",
+      "usado_em": "2026-12-15T10:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ermo-uniformes-tenis-escolares-contrato-36-2026.webp",
+      "sha256": "3b7954e743c0aec018683b7caaeb4ea3a79c3c05d37d06be4178b874e3e846b0",
+      "dhash": "9ebcb83e72a4c515",
+      "slug": "ermo-contrata-uniformes-tenis-escolares-23275-contrato-36",
+      "origem": "propria",
+      "usado_em": "2026-12-15T10:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-escolinha-do-mimi-repasse-emenda-bancada-2026.webp",
+      "sha256": "ba996f08380088610a4972c507bd95c276c2d4f462aed0a0509b261552183d88",
+      "dhash": "002c75613569314b",
+      "slug": "torres-repasse-escolinha-do-mimi-emenda-bancada-86",
+      "origem": "propria",
+      "usado_em": "2026-12-15T10:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva-2026.webp",
+      "sha256": "5a01758d268f43bf3756a9746a81898ec3804728bfdd67c632664784623b4eb9",
+      "dhash": "616362644f0d0d5d",
+      "slug": "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva",
+      "origem": "propria",
+      "usado_em": "2026-12-15T10:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/joelmo-silveira-presidente-camara-sombrio-2026.webp",
+      "sha256": "46885d31b641db97dd0992d0b1c4adc2db087334d7978a932db9d28d9a07e668",
+      "dhash": "c0a0b4b6a3a5a56b",
+      "slug": "joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4",
+      "origem": "propria",
+      "usado_em": "2026-12-15T10:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-torres-bairros-fim-de-semana-papai-noel-2026.webp",
+      "sha256": "6784922cb84ee9db2e365836f231a10fd4572e7a90cb191f3f0479bc9e7badf2",
+      "dhash": "a4e02a0a194d8d8d",
+      "slug": "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao",
+      "origem": "propria",
+      "usado_em": "2026-12-15T13:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/simulado-br101-criciuma-produto-perigoso-2026.webp",
+      "sha256": "e6f83a2262666d275cc41b546b51ec8b39511c5dbaa3d8b39caf4e41417ae51f",
+      "dhash": "4b9b696739763e0f",
+      "slug": "br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389",
+      "origem": "propria",
+      "usado_em": "2026-12-15T13:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/cisamesc-assembleia-prefeitos-eleicao-conselhos-ararangua-2026.webp",
+      "sha256": "f88b01a0561a0c2f97c250eefcbb3e98aa3877dcc16a6e600cd66a96b8b769d4",
+      "dhash": "f373b5266243199b",
+      "slug": "cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua",
+      "origem": "propria",
+      "usado_em": "2026-12-15T13:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-vila-samaria-revolveres-apreendidos-pm-2026.webp",
+      "sha256": "61268f50987ee58f1bcd308605e866e9d9be9bdfdc5d03a2c687724d3c084b2d",
+      "dhash": "686363514064e9c9",
+      "slug": "jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua",
+      "origem": "propria",
+      "usado_em": "2026-12-15T13:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-hospital-navegantes-mediacao-ibsaude-medicos-2026.webp",
+      "sha256": "f4bd96a86f0afeca6a5ae7419ad914a32648fe97a9034b1188a99ae44396525a",
+      "dhash": "3b6169792125c565",
+      "slug": "torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital",
+      "origem": "propria",
+      "usado_em": "2026-12-15T13:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota-20261215.webp",
+      "sha256": "77c7a7fccc05efa97b84da52bbf2b8523e6bd75cf1131c228e2b7c6b1b683187",
+      "dhash": "32a27f7b775b2f25",
+      "slug": "inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota",
+      "origem": "propria",
+      "usado_em": "2026-12-15T16:57:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/epagri-dia-campo-arroz-turvo-lavoura-20261215.webp",
+      "sha256": "7585c7eaae83aa7bd6a586c8b106db64e667df136b0bf7abd5d06c09904b5fe7",
+      "dhash": "0307838945992919",
+      "slug": "epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas",
+      "origem": "propria",
+      "usado_em": "2026-12-15T16:57:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/operacao-metastase-apreensoes-denarc-torres-2026.webp",
+      "sha256": "07f49e5fb928cf228451079978f4b7a190a72dabb6fc8c6150203166f1874a89",
+      "dhash": "172b575d1f078e96",
+      "slug": "operacao-metastase-torres-34-presos-faccao-vale-dos-sinos",
+      "origem": "propria",
+      "usado_em": "2026-12-15T16:57:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/pf-prisao-sombrio-midias-apreendidas-2026.webp",
+      "sha256": "3b495129ec58ec4971d313261bf8c2a50f7eefe8c4b825006209d200470c3816",
+      "dhash": "66380c240ccccc8d",
+      "slug": "policia-federal-prende-investigado-sombrio-estupro-vulneravel",
+      "origem": "propria",
+      "usado_em": "2026-12-15T16:57:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/arroio-do-silva-homicidio-policia-militar-2026.webp",
+      "sha256": "ae542f09ae4606e2511199f0df9c8c80505003ac5fe36b84bba7f175de0806ed",
+      "dhash": "1b4fefc6bdf07878",
+      "slug": "homem-morto-tiros-arroio-do-silva-outro-ferido-segunda",
+      "origem": "propria",
+      "usado_em": "2026-12-15T16:57:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/saude-sombrio-balanco-2026-consultas-exames-20261215.webp",
+      "sha256": "df6f0330fbadcad7865848de2ee5b1c59c53c95ad240daed581c1abf765772d1",
+      "dhash": "3153d2d674342429",
+      "slug": "saude-sombrio-92-mil-consultas-171-mil-exames-balanco-2026",
+      "origem": "propria",
+      "usado_em": "2026-12-15T19:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/detrasom-sombrio-faixas-pedestres-placas-20261215.webp",
+      "sha256": "ecdd69b0445b71cefa258766e003a997aff8f7f7cb1eb22d5d157a1b46536f83",
+      "dhash": "21274d0bc3c64545",
+      "slug": "detrasom-sombrio-48-mil-metros-faixas-pedestres-400-placas-2026",
+      "origem": "propria",
+      "usado_em": "2026-12-15T19:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/esporte-sombrio-balanco-2026-modalidades-20261215.webp",
+      "sha256": "1d320a091a7d1b09a39a9251201a54adbb2f205d9643b44caebc045177879321",
+      "dhash": "c79b33bf1f1e121e",
+      "slug": "esporte-sombrio-33-mil-participacoes-18-modalidades-balanco-2026",
+      "origem": "propria",
+      "usado_em": "2026-12-15T19:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/forca-tarefa-dengue-lagoa-de-fora-agentes-gaivota-20261215.webp",
+      "sha256": "9322188f9aa6c4e046bc837b84a65db5d85ef563f24fbc250ad4a318195a3357",
+      "dhash": "0dc4e2ab686ab2f2",
+      "slug": "forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota",
+      "origem": "propria",
+      "usado_em": "2026-12-15T19:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/natal-arroio-do-silva-papai-noel-cacamba-praca-central-20261215.webp",
+      "sha256": "4061e1e0125d3d61a79bb66e21e1af25f8484638799a67f08430b303a1fe8e29",
+      "dhash": "09494b4949656965",
+      "slug": "natal-arroio-do-silva-papai-noel-praia-cacamba-praca-central-fim-semana",
+      "origem": "propria",
+      "usado_em": "2026-12-15T19:58:00",
+      "nota": "restaurado 2026-12-16 14h a partir da legenda do carrossel publicado (log.json havia revertido)"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/operacao-busca-apreensao-predio-publico-20261216.webp",
+      "sha256": "743eb34314a135b7658e2b0beb9528c86953ae6e3cd9f4194105f3f06197f155",
+      "dhash": "bf7d6eacaca6abbb",
+      "slug": "operacao-bel-vivere-buscas-torres-afasta-prefeito-canoas-corrupcao",
+      "origem": "propria",
+      "usado_em": "2026-12-16T17:00:49"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/assembleia-prefeitos-mapa-rodoviario-20261216.webp",
+      "sha256": "b88c2e238fc4cdfe1ce26c2c236dde6ccf29dc1746fbe24c90285a3bbc646cd2",
+      "dhash": "f13b3b991383171f",
+      "slug": "cinfra-amesc-aprova-orcamento-20-milhoes-2027-assembleia-ermo",
+      "origem": "propria",
+      "usado_em": "2026-12-16T17:00:49"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/prefeitura-cidade-pequena-morros-20261216.webp",
+      "sha256": "8a23baf17fdd5b2966438f2b8433eb8a7d0105211f2d8827c2fa37ed77082c19",
+      "dhash": "24c8483202dbcd17",
+      "slug": "morro-grande-sanciona-orcamento-47-milhoes-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-16T17:00:49"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/plenario-alesc-sessao-votacao-20261216.webp",
+      "sha256": "22bd62a625354d4a0b1a01a30003edfde9cfd5000fedfbcb1e0ac9c1a28aab18",
+      "dhash": "179a97170f2f0e6c",
+      "slug": "alesc-aprova-aumento-37-subsidios-governador-vice-secretarios-sc",
+      "origem": "propria",
+      "usado_em": "2026-12-16T17:00:49"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/praia-verao-calor-multidao-mar-20261216.webp",
+      "sha256": "aefe9cf1ee0a64fe6966470d9c382b76ebae73c55d3a610e55bd8075268ce8a4",
+      "dhash": "cf5065b3e3e3a7a1",
+      "slug": "super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul",
+      "origem": "propria",
+      "usado_em": "2026-12-16T17:00:49"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/casa-cultura-aula-violao-ballet-sombrio-20261216.webp",
+      "sha256": "85ede990581d05a8953925abd7f99298d6fe29f43d03cb745c810a0979265e4b",
+      "dhash": "2f2b6fcbd14c4949",
+      "slug": "casa-da-cultura-sombrio-850-alunos-21-oficinas-balanco-2026",
+      "origem": "propria",
+      "usado_em": "2026-12-16T19:58:08"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ponte-concreto-obra-rio-meleiro-20261216.webp",
+      "sha256": "a7ea16ff1a18ea923c55395ec6dc7788fa6392a22fb9fa6bc8f48f13dbe60682",
+      "dhash": "033b3f2a8b1f1745",
+      "slug": "ponte-boca-do-pique-meleiro-65-por-cento-conclusao-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-16T19:58:08"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/icamento-viga-passarela-rodovia-noite-20261216.webp",
+      "sha256": "f894130b7b1d9551e48aca0bad30fb34149593057c95237ef758ccb0e31dc558",
+      "dhash": "0b1f3f173f696737",
+      "slug": "br-101-laguna-bloqueio-total-quinta-17-noite-icamento-vigas-passarela",
+      "origem": "propria",
+      "usado_em": "2026-12-16T19:58:08"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/angel-dennis-seminario-desporto-escolar-20261216.webp",
+      "sha256": "00ef2c270f17b521e9721d759bbee16bfe9b9746e892e23e77d1d9e4adf822f6",
+      "dhash": "e0e0181868f878d0",
+      "slug": "angel-dennis-emociona-seminario-internacional-desporto-escolar-meleiro",
+      "origem": "propria",
+      "usado_em": "2026-12-16T19:58:08"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/eletricista-rede-balneario-litoral-sul-20261216.webp",
+      "sha256": "71bbb23d6077b91e53e0458805dfd70f45d3900a3bd572a5246538d059e06b14",
+      "dhash": "1a18180c4c4b433e",
+      "slug": "celesc-reforca-rede-litoral-sul-verao-viaturas-gaivota-arroio-silva",
+      "origem": "propria",
+      "usado_em": "2026-12-16T19:58:08"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/gerson-pimentel-secretario-meio-ambiente-gaivota-20261216.webp",
+      "sha256": "36a42002f2016dc8ed0622c728b5ca8d3274c294c852a523045f8f3e4611a412",
+      "dhash": "eaf03c1d65759099",
+      "slug": "secretario-meio-ambiente-gaivota-registra-bo-ameacas-notificacao-dunas",
+      "origem": "propria",
+      "usado_em": "2026-12-16T22:58:15"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/delegacia-conducao-preso-entardecer-20261216.webp",
+      "sha256": "58d152846ffbee66ce22e8eeb78b86a7b2c2dd0fb2c4add8d680a8ae8b9e8e5e",
+      "dhash": "3933312333d39313",
+      "slug": "tres-presos-descumprir-medidas-protetivas-ararangua-jacinto-machado",
+      "origem": "propria",
+      "usado_em": "2026-12-16T22:58:15"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/avenida-larga-rio-farol-litoral-sul-20261216.webp",
+      "sha256": "c4a862da60f72cc8f217ab6b1a9c659d361c4288235c57f11c45766f08b483b7",
+      "dhash": "f8fc0c0c5424e6c3",
+      "slug": "ararangua-cidade-das-avenidas-historia-sctraz-gaivota-sexta-sombrio-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-16T22:58:15"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/familias-pescadores-porto-amanhecer-20261216.webp",
+      "sha256": "84795623e392b6079658c32626a422d5dea6e707fd1d86876e3d16c3a30647d2",
+      "dhash": "259199360c545ec6",
+      "slug": "alalunga-v-sete-dias-15-desaparecidos-familias-ato-quinta-itajai",
+      "origem": "propria",
+      "usado_em": "2026-12-16T22:58:15"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/coletiva-batalhao-policia-militar-microfones-20261216.webp",
+      "sha256": "25c267fdd2148432926a685a4310ec5ffae8c14528eeeb96dbd172ccdbe84eef",
+      "dhash": "61616143d39e9697",
+      "slug": "criciuma-roubos-caem-53-por-cento-2026-balanco-9-bpm",
+      "origem": "propria",
+      "usado_em": "2026-12-16T22:58:15"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ermo-calendario-fim-de-ano-reparticoes-18-dezembro-4-janeiro.webp",
+      "sha256": "bd13b2166ef2c76fba5b7c2cde94a8f63e8116f8701b288f4bc46b351c50763d",
+      "dhash": "3b3fcccf9d152706",
+      "slug": "ermo-calendario-fim-de-ano-reparticoes-18-dezembro-4-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-17T13:58:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149.webp",
+      "sha256": "ef23bdde06a643f702cc7408460cb5caa44054f91f0ab56c826491660342a47f",
+      "dhash": "cece3a3ab391a6ce",
+      "slug": "sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149",
+      "origem": "propria",
+      "usado_em": "2026-12-17T13:58:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-calendario-fiscal-2027-iptu-cota-unica-15-marco-desconto-20.webp",
+      "sha256": "6dfd33b15e2da8b90a21bf9c7a103f6ff9a35e9d4f7cef7177aa6c58c1242a59",
+      "dhash": "795e5ad86d1c1c1e",
+      "slug": "sombrio-calendario-fiscal-2027-iptu-cota-unica-15-marco-desconto-20",
+      "origem": "propria",
+      "usado_em": "2026-12-17T13:58:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.webp",
+      "sha256": "e2e375e763afa1313ca0762ae2fdddd6f4856b9f2817e9f85b16dec0a01bec77",
+      "dhash": "3e7c735317677377",
+      "slug": "sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt",
+      "origem": "propria",
+      "usado_em": "2026-12-17T13:58:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.webp",
+      "sha256": "2d030dcfed3bddb750ae1f54dde1fdac92f49be9f15da7a7de1cc07356c469cb",
+      "dhash": "000040440434161c",
+      "slug": "torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta",
+      "origem": "propria",
+      "usado_em": "2026-12-17T13:58:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.webp",
+      "sha256": "3650d7de9144d9f5cc4165754541261b302df52606fbd58980294241385aec87",
+      "dhash": "8ff7b7a171c3ca16",
+      "slug": "kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade",
+      "origem": "propria",
+      "usado_em": "2026-12-17T20:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.webp",
+      "sha256": "8b3327ecc25568071bc42dcc04079d650360c370a09958a5d8b6fec858b1e5e9",
+      "dhash": "862624ada325a131",
+      "slug": "crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal",
+      "origem": "propria",
+      "usado_em": "2026-12-17T20:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira.webp",
+      "sha256": "f5788be041b90b93d9ab88a782783755f7c00968a6b04ab226fa3c8c6b23784f",
+      "dhash": "7d1c90c44d089889",
+      "slug": "arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira",
+      "origem": "propria",
+      "usado_em": "2026-12-17T20:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.webp",
+      "sha256": "db2349ea3b00ebc06679cb88a9304a5d9f46e3cbff4353930ad33baee53bbf49",
+      "dhash": "312f2f9cc8630e0f",
+      "slug": "timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico",
+      "origem": "propria",
+      "usado_em": "2026-12-17T20:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo.webp",
+      "sha256": "6522cecb55fa21ce294d83680772e76a3e2e354fc55487fe829aac9ed568f4ee",
+      "dhash": "0a27612535713173",
+      "slug": "meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo",
+      "origem": "propria",
+      "usado_em": "2026-12-17T20:12:44"
     }
   ]
 }

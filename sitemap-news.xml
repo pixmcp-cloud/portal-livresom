@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:00-03:00</news:publication_date>
+      <news:title>Kekinha, de Balneário Gaivota, é eleito por unanimidade 1º vice-presidente da AMESC</news:title>
+      <news:keywords>Balneário Gaivota, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:00-03:00</news:publication_date>
+      <news:title>Crocheteiras de Balneário Gaivota se reúnem para criar guirlandas que vão decorar a Prefeitura</news:title>
+      <news:keywords>Balneário Gaivota, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva anuncia recurso de mais de R$ 140 mil para a saúde</news:title>
+      <news:keywords>Balneário Arroio do Silva, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.html</loc>
     <news:news>
       <news:publication>
@@ -934,30 +970,6 @@
       <news:publication_date>2026-12-15T18:44:00-03:00</news:publication_date>
       <news:title>Verão Balneário Gaivota 2026/2027: Réveillon com fogos, Arena Verão, Arrancada de Motos e Carnagaiva na programação completa</news:title>
       <news:keywords>Balneário Gaivota, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/pm-prende-homem-21-anos-revolver-numero-suprimido-jardim-ultramar-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:00:00-03:00</news:publication_date>
-      <news:title>Polícia Militar prende homem de 21 anos com revólver de numeração suprimida no Jardim Ultramar, em Balneário Gaivota</news:title>
-      <news:keywords>Balneário Gaivota, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/assistencia-social-passo-de-torres-celebra-natal-encerra-atividades-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:00:00-03:00</news:publication_date>
-      <news:title>Assistência Social de Passo de Torres celebra o Natal e encerra as atividades de 2026 com famílias atendidas</news:title>
-      <news:keywords>Passo de Torres, Cidades</news:keywords>
     </news:news>
   </url>
 </urlset>
