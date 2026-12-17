@@ -514,7 +514,7 @@
    Não altera narrações nem arquivos editoriais durante a leitura. */
 (function(){
  var style=document.createElement('style');
- style.textContent='html body .masthead .tagline{opacity:1!important;color:#30343b!important;font-weight:600!important}html[data-portal-theme="dark"] body .masthead .tagline{color:#e7e7eb!important}';
+ style.textContent='html body .masthead .tagline{opacity:1!important;background:#171a1d!important;color:#ffffff!important;font-weight:600!important}';
  document.head.append(style);
  document.querySelectorAll('a[href]').forEach(function(a){try{var u=new URL(a.href,location.origin);if(u.origin===location.origin&&/^\/(?:franco|pimentel)(?:\/(?:index\.html)?)?$/.test(u.pathname)){u.pathname='/'+u.pathname.split('/')[1]+'.html';a.href=u.href;}}catch(e){}});
  var grid=document.querySelector('#news-grid');if(!grid)return;
