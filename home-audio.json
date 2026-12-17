@@ -684,8 +684,8 @@
     "src": "/audios/natal-dunas-encantadas-gaivota-abertura-domingo-13.mp3"
   },
   "natal-encantado-jacinto-machado-abertura-sabado-12": {
-    "seconds": 74.48,
-    "src": "/audios/natal-encantado-jacinto-machado-abertura-sabado-12.mp3"
+    "seconds": 114.48,
+    "src": "/audios/natal-encantado-jacinto-machado-abertura-sabado-12-v2.mp3"
   },
   "natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta": {
     "seconds": 80.12,
@@ -1378,5 +1378,13 @@
   "jacinto-machado-2-fejam-mais-80-criancas-adolescentes-voleibol-futsal": {
     "seconds": 57.3,
     "src": "/audios/jacinto-machado-2-fejam-mais-80-criancas-adolescentes-voleibol-futsal.mp3"
+  },
+  "meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo": {
+    "seconds": 78.41,
+    "src": "/audios/meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo.mp3"
+  },
+  "turvo-transporte-escolar-1100-estudantes-dia-motoristas": {
+    "seconds": 82.89,
+    "src": "/audios/turvo-transporte-escolar-1100-estudantes-dia-motoristas.mp3"
   }
 }

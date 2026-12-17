@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:00:00-03:00</news:publication_date>
+      <news:title>Meleiro pavimenta mais de 1 km de vias na Boa Vista, em direção à ponte da divisa com Turvo</news:title>
+      <news:keywords>Meleiro, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-transporte-escolar-1100-estudantes-dia-motoristas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:00:00-03:00</news:publication_date>
+      <news:title>Transporte escolar de Turvo leva cerca de 1,1 mil estudantes por dia; prefeito reúne motoristas em avaliação do ano</news:title>
+      <news:keywords>Turvo, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-muda-programacao-fim-de-semana-centro-comunitario-frei-adercide.html</loc>
     <news:news>
       <news:publication>
@@ -958,18 +982,6 @@
       <news:publication_date>2026-12-15T16:00:00-03:00</news:publication_date>
       <news:title>Esporte de Sombrio soma mais de 3,3 mil participações em eventos e 18 modalidades em 2026</news:title>
       <news:keywords>Sombrio, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:16:00-03:00</news:publication_date>
-      <news:title>Força-tarefa combate a dengue e a chikungunya e alerta para a esporotricose na Lagoa de Fora</news:title>
-      <news:keywords>Balneário Gaivota, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>

@@ -35,6 +35,78 @@
     "fixado": true
   },
   {
+    "slug": "meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo",
+    "data": "2026-12-17",
+    "hora": "15:00",
+    "imagem": "meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "titulo": "Meleiro pavimenta mais de 1 km de vias na Boa Vista, em direção à ponte da divisa com Turvo",
+    "subtitulo": "São 910,52 metros na MEL-255, a Coronel João Fernandes de Souza, e 120 metros na MEL-469, ao lado da igreja da comunidade",
+    "cidade": "Meleiro",
+    "cidade_key": "meleiro",
+    "cidades_keys": [
+      "meleiro"
+    ],
+    "categoria": "Cidades",
+    "categoria_key": "cidades",
+    "resumo": "Meleiro pavimenta mais de 1 km na Boa Vista: 910,52 m na MEL-255 rumo à ponte da divisa com Turvo e 120 m na MEL-469, ao lado da igreja",
+    "corpo": [
+      "A Prefeitura de Meleiro está pavimentando mais de um quilômetro de vias na comunidade de Boa Vista, na zona rural do município. A principal frente é a estrada MEL-255, a Coronel João Fernandes de Souza, com 910,52 metros de pavimentação em direção à ponte na divisa com Turvo.",
+      "A segunda via é a MEL-469, a Otávio Fernandes de Souza, com 120 metros ao lado da igreja da comunidade. Somados, os dois trechos passam de um quilômetro de asfalto novo para quem mora e circula pela Boa Vista.",
+      "Os contratos da obra foram publicados no Diário Oficial dos Municípios de Santa Catarina no início de dezembro, incluindo o fornecimento de agregados para a pavimentação das duas estradas e a placa de obra com a sinalização horizontal e vertical dos trechos.",
+      "Para o morador, a pavimentação melhora o acesso à ponte da divisa com Turvo e o deslocamento diário da comunidade, principalmente em dias de chuva, quando a estrada de chão dificulta a passagem de veículos, do transporte escolar e da produção rural.",
+      "Por Máikon Cristian — Portal LivreSom, com informações da Prefeitura de Meleiro e do Diário Oficial dos Municípios de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Prefeitura de Meleiro",
+    "fonte_url": "https://www.instagram.com/reel/DhDcLEWhBAa/",
+    "ordem": 226,
+    "img_alt": "Máquina pavimentadora e rolo compressor aplicando asfalto novo em estrada rural, com igreja e ponte ao fundo",
+    "label": "Cidades · Meleiro · 17/12, 15:00"
+  },
+  {
+    "slug": "turvo-transporte-escolar-1100-estudantes-dia-motoristas",
+    "data": "2026-12-17",
+    "hora": "15:00",
+    "imagem": "turvo-transporte-escolar-1100-estudantes-dia-motoristas.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "titulo": "Transporte escolar de Turvo leva cerca de 1,1 mil estudantes por dia; prefeito reúne motoristas em avaliação do ano",
+    "subtitulo": "Frota própria tem 8 ônibus, 3 micro-ônibus e 7 vans, com cinco motoristas mulheres; outros 6 ônibus terceirizados completam o serviço",
+    "cidade": "Turvo",
+    "cidade_key": "turvo",
+    "cidades_keys": [
+      "turvo"
+    ],
+    "categoria": "Educação",
+    "categoria_key": "educacao",
+    "resumo": "Transporte escolar de Turvo atende cerca de 1,1 mil estudantes por dia; prefeito reuniu motoristas para avaliar o ano e valorizar a equipe",
+    "corpo": [
+      "O transporte escolar de Turvo leva cerca de 1,1 mil estudantes por dia às escolas do município. Os números foram apresentados pela Prefeitura nesta quinta-feira (17), depois da reunião do prefeito Heriberto Afonso Schmidt com os motoristas do serviço, na segunda-feira (14), para avaliar o ano e valorizar a equipe.",
+      "Segundo a Prefeitura, a frota própria do município tem 8 ônibus, 3 micro-ônibus e 7 vans, que rodam cerca de 100 quilômetros por dia por veículo e atendem aproximadamente 700 alunos. Outros 6 ônibus terceirizados completam o serviço, com cerca de 400 estudantes.",
+      "Na reunião, que contou com o vice-prefeito Laerte Casagrande e a secretária municipal de Educação, Liandra Piazza Dal Pont, o prefeito destacou o trabalho dos motoristas e, em especial, das cinco mulheres que dirigem os veículos da frota escolar de Turvo.",
+      "É o transporte escolar que garante, todos os dias, a chegada dos alunos das comunidades do interior às salas de aula — um serviço que depende diretamente da dedicação de quem está ao volante nas estradas do município.",
+      "Por Máikon Cristian — Portal LivreSom, com informações da Prefeitura de Turvo. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Prefeitura de Turvo",
+    "fonte_url": "https://www.instagram.com/p/DhDIAu_nrHs/",
+    "ordem": 225,
+    "img_alt": "Ônibus escolares amarelos e vans alinhados em frente a escola de cidade do interior, com motoristas e estudantes",
+    "label": "Educação · Turvo · 17/12, 15:00"
+  },
+  {
     "slug": "sao-joao-do-sul-muda-programacao-fim-de-semana-centro-comunitario-frei-adercide",
     "data": "2026-12-17",
     "hora": "14:00",
@@ -8639,6 +8711,7 @@
     "imagem_credito": "Foto: José Fernando / Agência Alesc",
     "imagem_tipo": "foto",
     "corpo": [
+      "Atualização — 17/12/2026 hr15:00: o 7º Natal Encantado segue neste sábado (19) com a 1ª Night Run Encantada, a corrida noturna da programação, com percursos de 5 e 10 quilômetros e categoria kids, organizada pela LMD Eventos Esportivos com a Prefeitura de Jacinto Machado; as inscrições online já estão encerradas. Na noite de quarta-feira (16), a praça Capitão Jorge Tramontin recebeu música e dança com a Fanfarra Municipal, o Coral Municipal e as turmas baby e juvenil do Grupo Municipal de Dança, do coreógrafo Renan Bitencourt, segundo a Prefeitura. Validade deste serviço: sábado, 19 de dezembro de 2026, à noite, no Centro de Jacinto Machado.",
       "Jacinto Machado abre neste sábado, 12 de dezembro, o 7º Natal Encantado. A programação começa com o 5º Desfile de Natal, às 19h30, e segue com o espetáculo Um sonho de Natal, que reúne participantes dos 5 anos de idade à terceira idade, com coordenação de Marksa Beterli.",
       "A noite de abertura terá ainda a entrega da chave da cidade ao Papai Noel e shows, entre eles o do cantor Bruno Rosa, contratado pelo município por inexigibilidade de licitação, no valor de R$ 100 mil, conforme publicação no Diário Oficial dos Municípios de Santa Catarina.",
       "A programação natalina foi apresentada pela comitiva de Jacinto Machado na Assembleia Legislativa de Santa Catarina no dia 25 de novembro, com a participação do secretário municipal de Indústria, Comércio e Turismo, Eduardo Dominguini Tramontin.",
@@ -8652,7 +8725,8 @@
     "img_alt": "7º Natal Encantado de Jacinto Machado abre neste sábado (12) com desfile às 19h30 e show de Bruno Rosa",
     "label": "Eventos · Jacinto Machado · 11/12, 21:00",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "audio": "natal-encantado-jacinto-machado-abertura-sabado-12-v2.mp3"
   },
   {
     "slug": "criciuma-negocia-goleiro-gabriel-vasconcelos-ex-milan",
