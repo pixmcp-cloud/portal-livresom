@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 07:07:58 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:02:54 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio abre crédito de R$ 2,8 milhões: R$ 2,7 milhões vão para o Ensino Fundamental e R$ 100 mil para o Turismo</title>
+<link>https://portal.livresom.com/noticias/sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149.html</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Sombrio</category>
+<description>Decreto nº 149/2026, da prefeita Gislane Dias da Cunha, usa o excesso de arrecadação para reforçar o orçamento vigente do município. A Prefeitura de Sombrio reforçou o orçamento vigente com um crédito suplementar de 2 milhões e 800 mil reais. O Decreto nº 149/2026, assinado pela prefeita Gislane Dias da Cunha na terça-feira (15) e publicado no Diário Oficial dos Municípios de Santa Catarina, direciona a maior parte do valor para a educação municipal.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149.webp" length="101758" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio define o calendário fiscal de 2027: IPTU em cota única com 20% de desconto vence em 15 de março</title>
 <link>https://portal.livresom.com/noticias/sombrio-calendario-fiscal-2027-iptu-cota-unica-15-marco-desconto-20.html</link>
@@ -599,18 +611,6 @@
 <description>Defesa Civil prevê circulação marítima hoje em Sombrio e Balneário Gaivota; agenda da casa, manchetes da madrugada e horóscopo do dia. Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta quarta-feira, 16 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota. TEMPO: a quarta-feira começa com muitas nuvens e chuva intermitente no litoral de Sombrio e Balneário Gaivota, por causa da circulação marítima. É o que diz a previsão para os próximos cinco dias número 350 de 2026, elaborada às 5h desta quarta pelo meteorologista Pedro Souza, da Defesa Civil de Santa Catarina, com risco baixo para alagamentos pontuais e mínimas entre 20 e 24 graus no Litoral. O modelo da MET Norway para Balneário Gaivota indica o dia parcialmente nublado, entre 20 e 26 graus, sem chuva significativa. Na quinta-feira (17), uma massa de ar seco deixa o tempo firme em grande parte do estado, com máximas próximas dos 30 graus no Litoral. Na sexta-feira (18), a partir da tarde, voltam os temporais isolados, com raios, rajadas de vento e eventual granizo, e as máximas podem chegar aos 35 graus no Litoral Sul. Validade desta previsão: de quarta-feira, 16, a domingo, 20 de dezembro, segundo a Defesa Civil.</description>
 <enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-16.webp" length="37816" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-16.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Defesa Civil prevê quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C no Litoral Sul</title>
-<link>https://portal.livresom.com/noticias/defesa-civil-quarta-nuvens-chuva-intermitente-quinta-firme-sexta-temporais-35-graus-litoral-sul.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/defesa-civil-quarta-nuvens-chuva-intermitente-quinta-firme-sexta-temporais-35-graus-litoral-sul.html</guid>
-<pubDate>Wed, 16 Dec 2026 05:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Clima</category>
-<category>Sombrio</category>
-<description>Boletim nº 350/2026 indica circulação marítima nesta quarta (16) em Sombrio e Balneário Gaivota, massa de ar seco na quinta (17) e temporais isolados a partir da tarde de sexta (18). ⏳ Validade desta previsão: de quarta-feira, 16/12/2026, a domingo, 20/12/2026 (Defesa Civil de Santa Catarina, previsão para os próximos 5 dias nº 350/2026, elaborada às 05h desta quarta). Depois disso, considere encerrada e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/praia-nublada-chuva-fina-calcadao-molhado-litoral-sul-20261216.webp" length="89426" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/praia-nublada-chuva-fina-calcadao-molhado-litoral-sul-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
