@@ -10,7 +10,7 @@ html.pl-public-internal .masthead-top>.masthead-date,html.pl-public-internal .ma
 html.pl-public-internal body .masthead .logo-row{display:block;max-width:none;padding:0;background:#16191b}
 html.pl-public-internal body .masthead .logo-row .logo{display:block;max-width:600px;width:100%;margin:auto;flex:none}
 html.pl-public-internal body .masthead .logo-row .logo img{display:block;width:100%!important;max-width:none!important;height:184px!important;max-height:none!important;object-fit:cover;object-position:center;margin:0!important}
-html.pl-public-internal body .masthead .tagline{display:block;text-align:center;margin:0;color:#e4e4e4;font-size:clamp(10px,2.8vw,14px);padding:5px 10px 8px;line-height:1.3}
+html.pl-public-internal body .masthead .tagline{display:block;text-align:center;margin:0;background:#171a1d;color:#fff;font-size:clamp(10px,2.8vw,14px);padding:5px 10px 8px;line-height:1.3}
 html.pl-public-internal body .masthead .main-nav.pl-nav-ready{background:var(--pl-nav-bg);border-top:1px solid var(--pl-line);gap:0}
 html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-item,html.pl-public-internal body .masthead .main-nav.pl-nav-ready .pl-nav-more{color:var(--pl-ink);border-bottom-color:transparent}
 html.pl-public-internal body .masthead .main-nav.pl-nav-ready .active{color:var(--pl-ink);background:var(--pl-active);border-bottom-color:#e62430}
