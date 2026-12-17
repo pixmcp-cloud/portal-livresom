@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-inaugura-familia-acolhedora-sexta-turimar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota inaugura o Serviço de Acolhimento em Família Acolhedora nesta sexta, no Turimar</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/paulinho-souza-reconduzido-presidencia-camara-ararangua-2027-2028.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00-03:00</news:publication_date>
+      <news:title>Paulinho Souza é reconduzido à presidência da Câmara de Araranguá para o biênio 2027/2028</news:title>
+      <news:keywords>Araranguá, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/serra-do-faxinal-morro-dos-cabritos-siga-e-pare-18-dezembro-4-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00-03:00</news:publication_date>
+      <news:title>Travessia do Morro dos Cabritos, na Serra do Faxinal, abre de 18 de dezembro a 4 de janeiro em sistema Siga e Pare</news:title>
+      <news:keywords>Praia Grande, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:20:00-03:00</news:publication_date>
+      <news:title>Natal de Sombrio e Gaivota: contratos de shows passam de R$ 573 mil em Sombrio; Gaivota registrou teto de R$ 515 mil para enfeites</news:title>
+      <news:keywords>Sombrio, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede.html</loc>
     <news:news>
       <news:publication>
@@ -92,7 +140,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-16T18:00:00-03:00</news:publication_date>
-      <news:title>Alalunga V: sete dias depois, 15 pescadores seguem desaparecidos e famílias fazem ato nesta quinta em Itajaí</news:title>
+      <news:title>Alalunga V: Marinha suspende as buscas pelos 15 desaparecidos após sete dias; famílias fazem ato nesta quinta em Itajaí</news:title>
       <news:keywords>Sul de SC, Polícia</news:keywords>
     </news:news>
   </url>
@@ -778,18 +826,6 @@
       <news:publication_date>2026-12-14T22:00:00-03:00</news:publication_date>
       <news:title>Mediação no TRT: IBSaúde aponta passivo de cerca de R$ 5 milhões com médicos do Hospital de Torres</news:title>
       <news:keywords>Torres, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/policia-federal-prende-investigado-sombrio-estupro-vulneravel.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:00:00-03:00</news:publication_date>
-      <news:title>Polícia Federal prende em Sombrio investigado por estupro de vulnerável e abuso sexual infantil na internet</news:title>
-      <news:keywords>Sombrio, Polícia</news:keywords>
     </news:news>
   </url>
 </urlset>
