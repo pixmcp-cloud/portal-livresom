@@ -355,6 +355,7 @@
      "Sabor que vicia, do primeiro ao último pedaço"
     ],
     "chamada": "Patrola Lanches",
+    "compartilhar": true,
     "galeria": [
      {
       "alt": "Xis Patrola montado na tábua — peça o seu agora",
@@ -403,9 +404,10 @@
     "logo": "/patrola-lanches-logo-20261217.webp",
     "og": "https://portal.livresom.com/og-patrocinador-patrola-lanches-20261217-v1.jpg",
     "texto": "Bateu aquela fome de noite em Balneário Gaivota? A Patrola Lanches entrega na sua casa o xis que a região já conhece pelo sabor que vicia: lanche grande, bem montado, com carne suculenta, ovo, salada fresquinha e aquele capricho que faz sorrir na primeira mordida. É só chamar no WhatsApp, escolher o seu — o famoso Xis Patrola, o caramelizado ou o de calabresa — e esperar a entrega chegar quentinha.",
-    "wpp": "Olá, Patrola Lanches! Vi vocês no Portal LivreSom e quero pedir um lanche.",
-    "wpp_icone": true,
-    "wpp_numero": "5548996318213"
+    "wpp": "Olá! Vim pelo Portal LivreSom e quero pedir um lanche.",
+    "wpp_icone": false,
+    "wpp_numero": "5548996318213",
+    "wpp_texto": "Pedir lanches"
    },
    "rotulo": "Patrocínio da coluna",
    "srcset": "/banner-patrola-lanches-20261217-800.webp 800w, /banner-patrola-lanches-20261217-1200.webp 1200w, /banner-patrola-lanches-20261217.webp 1493w",
