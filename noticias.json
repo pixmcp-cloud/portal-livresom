@@ -35,6 +35,77 @@
     "fixado": true
   },
   {
+    "slug": "passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos",
+    "data": "2026-12-17",
+    "hora": "18:00",
+    "imagem": "passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "titulo": "Telefone do Setor de Tributos de Passo de Torres está instável; veja os canais alternativos",
+    "subtitulo": "Prefeitura orienta moradores a usar e-mail e WhatsApp enquanto a linha (48) 3548-0035 não completa as ligações",
+    "cidade": "Passo de Torres",
+    "cidade_key": "passo-de-torres",
+    "cidades_keys": [
+      "passo-de-torres"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "resumo": "Telefone do Setor de Tributos de Passo de Torres está instável; Prefeitura indica e-mail e WhatsApp alternativos para atendimento",
+    "corpo": [
+      "⏳ Validade deste serviço: a partir desta quinta-feira, 17 de dezembro de 2026, enquanto durar a instabilidade informada pela Prefeitura de Passo de Torres. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Quem precisa falar com o Setor de Tributos da Prefeitura de Passo de Torres deve usar os canais alternativos nesta quinta-feira (17). Segundo a Prefeitura, a linha telefônica (48) 3548-0035 está com instabilidade e as ligações não estão sendo concluídas.",
+      "Para atendimento, a orientação é enviar e-mail para atendimento.tributos@prefeitura-passo.sc.gov.br ou chamar no telefone e WhatsApp (48) 9833-0630. O contato do Fiscal de Tributos é o (48) 9833-0629, também por telefone e WhatsApp.",
+      "O Setor de Tributos é o responsável por assuntos como IPTU, taxas municipais e certidões, serviços muito procurados no fechamento do ano. A Prefeitura não informou prazo para a normalização da linha fixa.",
+      "Por Máikon Cristian — Portal LivreSom, com informações da Prefeitura de Passo de Torres. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Prefeitura de Passo de Torres",
+    "fonte_url": "",
+    "ordem": 232,
+    "img_alt": "Servidora municipal atendendo morador em mesa de repartição pública com computador, telefone fixo e pilhas de documentos",
+    "label": "Serviço · Passo de Torres · 17/12, 18:00"
+  },
+  {
+    "slug": "santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal",
+    "data": "2026-12-17",
+    "hora": "18:00",
+    "imagem": "santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "titulo": "Santa Rosa do Sul forma turmas da Educação Infantil da rede municipal em dois dias de cerimônias",
+    "subtitulo": "Formaturas reuniram os prés de seis escolas municipais na terça-feira (15) e na quarta-feira (16), segundo a Prefeitura",
+    "cidade": "Santa Rosa do Sul",
+    "cidade_key": "santa-rosa-do-sul",
+    "cidades_keys": [
+      "santa-rosa-do-sul"
+    ],
+    "categoria": "Educação",
+    "categoria_key": "educacao",
+    "resumo": "Santa Rosa do Sul formou turmas da Educação Infantil da rede municipal em cerimônias na terça (15) e na quarta-feira (16)",
+    "corpo": [
+      "Santa Rosa do Sul celebrou nesta semana as formaturas da Educação Infantil da rede municipal de ensino, em dois dias de cerimônias com alunos, famílias e educadores. O registro foi divulgado pela Prefeitura nesta quinta-feira (17).",
+      "Na terça-feira (15), foi a vez dos prés da EMEB Governador Pedro Ivo Campos. Na quarta-feira (16), formaram-se os alunos da EMEB Alzira Ramos de Souza, da EMEB Ana Régis Arantes, da EMEB Professor Hercílio de Faveri, da EMEB Irmã Inês Ogliari e do Pré-escolar Os Espertinhos.",
+      "A formatura da Educação Infantil marca a passagem das crianças para o Ensino Fundamental e é um dos momentos mais aguardados pelas famílias no calendário escolar do município, com entrega de certificados e homenagens às turmas.",
+      "Por Máikon Cristian — Portal LivreSom, com informações da Prefeitura de Santa Rosa do Sul. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Prefeitura de Santa Rosa do Sul",
+    "fonte_url": "",
+    "ordem": 231,
+    "img_alt": "Crianças de Educação Infantil com becas coloridas e capelos segurando certificados em palco decorado para formatura, com famílias aplaudindo",
+    "label": "Educação · Santa Rosa do Sul · 17/12, 18:00"
+  },
+  {
     "slug": "kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade",
     "data": "2026-12-17",
     "hora": "17:00",
@@ -131,16 +202,17 @@
     "categoria_key": "saude",
     "resumo": "Prefeitura de Balneário Arroio do Silva anunciou recurso de mais de R$ 140 mil para a saúde, articulado pelo vereador Clailton Oliveira",
     "corpo": [
+      "Atualização — 17/12/2026 hr18:00: segundo a Prefeitura, o recurso de mais de 140 mil reais para a saúde foi viabilizado por articulação do vereador Clailton Oliveira junto ao senador Jorge Seif. O anúncio foi feito no gabinete do prefeito Jorge Luiz Freitas, com a secretária de Saúde, Manoella Porto, e o secretário de Administração e Finanças, Amarante Jairo de Matos. O Portal LivreSom atualizará esta matéria assim que a Prefeitura confirmar o destino exato do valor na rede municipal e o prazo de liberação.",
       "Balneário Arroio do Silva contará com um recurso de mais de 140 mil reais para a área da saúde. O anúncio foi feito pela Prefeitura nesta quinta-feira (17).",
       "Segundo a administração municipal, o valor foi viabilizado por articulação do vereador Clailton Oliveira e será destinado ao fortalecimento do atendimento de saúde no município, que recebe um grande aumento de população na temporada de verão.",
-      "O Portal LivreSom atualizará esta matéria assim que a Prefeitura e a Secretaria de Saúde confirmarem a origem do recurso, o destino exato na rede municipal e o prazo de liberação do valor.",
       "Por Máikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
     ],
     "fonte_nome": "Prefeitura de Balneário Arroio do Silva",
     "fonte_url": "",
     "ordem": 228,
     "img_alt": "Entrada de unidade básica de saúde com moradores aguardando atendimento em bancos azuis e ambulância estacionada ao lado, com palmeiras ao fundo",
-    "label": "Saúde · Balneário Arroio do Silva · 17/12, 17:00"
+    "label": "Saúde · Balneário Arroio do Silva · 17/12, 17:00",
+    "audio": "arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira-v2.mp3"
   },
   {
     "slug": "timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico",

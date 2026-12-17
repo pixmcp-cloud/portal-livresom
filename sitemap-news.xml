@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:00:00-03:00</news:publication_date>
+      <news:title>Telefone do Setor de Tributos de Passo de Torres está instável; veja os canais alternativos</news:title>
+      <news:keywords>Passo de Torres, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:00:00-03:00</news:publication_date>
+      <news:title>Santa Rosa do Sul forma turmas da Educação Infantil da rede municipal em dois dias de cerimônias</news:title>
+      <news:keywords>Santa Rosa do Sul, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.html</loc>
     <news:news>
       <news:publication>

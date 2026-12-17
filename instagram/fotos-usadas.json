@@ -1980,6 +1980,46 @@
       "slug": "meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo",
       "origem": "propria",
       "usado_em": "2026-12-17T20:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.webp",
+      "sha256": "39309e87730beb386bba121b3e38d793f51c5e34e68f6013e37b9cd4829fb2a0",
+      "dhash": "d3dbdbd9ae8a82e0",
+      "slug": "passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos",
+      "origem": "propria",
+      "usado_em": "2026-12-17T21:07:36"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal.webp",
+      "sha256": "8c980f18b8ac619502635d03b06c03db9217712b41888cf793316c532409818f",
+      "dhash": "4e19192dbc343611",
+      "slug": "santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal",
+      "origem": "propria",
+      "usado_em": "2026-12-17T21:07:36"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-transporte-escolar-1100-estudantes-dia-motoristas.webp",
+      "sha256": "b20ac8bc148f239dbfb2045431006280ef1569d18b88355537341cfe9e7db012",
+      "dhash": "ff7f5cd5254683f3",
+      "slug": "turvo-transporte-escolar-1100-estudantes-dia-motoristas",
+      "origem": "propria",
+      "usado_em": "2026-12-17T21:07:36"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sao-joao-do-sul-muda-programacao-fim-de-semana-centro-comunitario-frei-adercide.webp",
+      "sha256": "6e7c007db3ea610028420d7d40cfee3fd2fba8843ced88b0accb4e9a666804b7",
+      "dhash": "7c262b6a6a2bd9d8",
+      "slug": "sao-joao-do-sul-muda-programacao-fim-de-semana-centro-comunitario-frei-adercide",
+      "origem": "propria",
+      "usado_em": "2026-12-17T21:07:36"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-formatura-eja-45-estudantes-ensino-fundamental-medio.webp",
+      "sha256": "1556d49488e3c6d543d848eec777557a1ddeee5a9253987789d7f761c345ce03",
+      "dhash": "0f99945439616356",
+      "slug": "turvo-formatura-eja-45-estudantes-ensino-fundamental-medio",
+      "origem": "propria",
+      "usado_em": "2026-12-17T21:07:36"
     }
   ]
 }
