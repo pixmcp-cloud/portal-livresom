@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:00:00-03:00</news:publication_date>
+      <news:title>Sombrio se despede do policial civil Edevaldo Scheffer Ramos; velório é nesta quinta, das 13h às 17h, na Guarita</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:00:00-03:00</news:publication_date>
+      <news:title>Comércio e associativismo em pauta: presidente da ACIBG é o convidado do Sem Marcação nesta quinta, às 20h, na Gaivota</news:title>
+      <news:keywords>Balneário Gaivota, Comércio</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ermo-calendario-fim-de-ano-reparticoes-18-dezembro-4-janeiro.html</loc>
     <news:news>
       <news:publication>
@@ -886,18 +910,6 @@
       <news:publication_date>2026-12-15T13:00:00-03:00</news:publication_date>
       <news:title>Turvo, maior produtor de arroz de SC, recebe Dia de Campo da Epagri com 104 mil toneladas previstas</news:title>
       <news:keywords>Turvo, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/operacao-metastase-torres-34-presos-faccao-vale-dos-sinos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:00:00-03:00</news:publication_date>
-      <news:title>Operação Metástase cumpre mandados em Torres e prende 34 em ação contra facção do Vale dos Sinos</news:title>
-      <news:keywords>Torres, Polícia</news:keywords>
     </news:news>
   </url>
 </urlset>
