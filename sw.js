@@ -7,14 +7,14 @@
      garante que arquivo novo nunca é confundido com o antigo).
    - Restante: network-first com reserva de cache.
    - POST, outra origem, PHP e pedidos com Range (áudio/vídeo): fora do SW. */
-var CACHE = 'portal-livresom-v20261217-mostruario-pimentel';
+var CACHE = 'portal-livresom-v20261217-timer-patrocinio';
 var PRE_CACHE = [
   '/',
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png',
   '/portal-extras.css?v=20261212-extras1',
-  '/portal-extras.js?v=20261217-rodape-pimentel-4'
+  '/portal-extras.js?v=20261217-timer-patrocinio'
 ];
 
 self.addEventListener('install', function (event) {
