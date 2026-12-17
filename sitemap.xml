@@ -91,6 +91,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/ermo-calendario-fim-de-ano-reparticoes-18-dezembro-4-janeiro.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -2863,10 +2869,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/banco-central-corta-pela-metade-previsao-pib-2027-inflacao-meta-2029.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
@@ -2949,6 +2951,10 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://portal.livresom.com/cidades/ararangua.html</loc>
