@@ -47,12 +47,20 @@
   function plAds() {
     if (!plAdsPromise) {
       plAdsPromise = (window.fetch
-        ? fetch('/publicidade.json?v=20261217-mostruario-pimentel', { cache:'no-cache' })
+        ? fetch('/publicidade.json?v=20261217-timer-patrocinio', { cache:'no-cache' })
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (d) {
               var lista = d && Array.isArray(d.anuncios) ? d.anuncios : [];
+              var agora = Date.now();
               lista = lista.filter(function (a) {
+                /* timer de validade (Maikon 17/12/2026): anúncio com
+                   validade_de/validade_ate fora da janela se esconde
+                   sozinho em todos os espaços; renovação é manual,
+                   só com confirmação de pagamento do Maikon */
+                var de = a && a.validade_de ? Date.parse(a.validade_de) : NaN;
+                var ate = a && a.validade_ate ? Date.parse(a.validade_ate) : NaN;
                 return a && a.ativo !== false && a.href && (a.titulo || a.imagem) &&
+                       (isNaN(de) || agora >= de) && (isNaN(ate) || agora <= ate) &&
                        !(/^(fulano|ciclano|beltrano)-exemplo$/.test(a.id||"")) &&
                        Array.isArray(a.espacos) && a.espacos.length;
               });
@@ -457,6 +465,30 @@
       })
       .catch(function () { /* sem medição: bloco continua oculto */ });
   }
+
+  /* Bloco "Patrocínio da coluna" com timer: o banner grande é HTML
+     estático da coluna; se o anúncio dele (data-patrocinio-anuncio)
+     venceu a validade ou saiu do publicidade.json, o bloco volta ao
+     convite "Patrocine esta coluna" — nunca espaço quebrado. */
+  try {
+    var blocoPatr = document.querySelector('.cl-patrocinio[data-patrocinio-anuncio]');
+    if (blocoPatr) {
+      plAds().then(function (lista) {
+        var id = blocoPatr.getAttribute('data-patrocinio-anuncio');
+        var vigente = lista.some(function (a) { return a.id === id; });
+        if (!vigente) {
+          blocoPatr.innerHTML =
+            '<p class="cl-patrocinio-rotulo">Patrocínio da coluna</p>' +
+            '<p><strong>Patrocine esta coluna.</strong> Sua marca toda semana ' +
+            'ao lado do Pimentel, bem aqui no rodapé de cada artigo.</p>' +
+            '<p class="cl-patrocinio-acao"><a class="fr-btn" ' +
+            'href="https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20' +
+            'Quero%20saber%20sobre%20patrocinar%20a%20coluna%20de%20Jorge%20Luis%20Pimentel." ' +
+            'target="_blank" rel="noopener">Patrocine esta coluna</a></p>';
+        }
+      }).catch(function () { /* mantém o banner estático */ });
+    }
+  } catch (e) { /* idem */ }
 
   /* ---------- 4) Banner fixo no rodapé (ordem do Maikon 13/12/2026) ----------
      "Sua marca aqui para toda a região" -> /anuncie.html. Discreto,
