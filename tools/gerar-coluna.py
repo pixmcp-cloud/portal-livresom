@@ -47,6 +47,9 @@ from pathlib import Path
 
 TIMBRE = "Opinião e visão pessoal do colunista."
 WPP = "https://wa.me/5548999951729?text="
+# Primeira publicidade de rodapé de coluna (ordem do Maikon, 17/12/2026):
+# Patrola Lanches patrocina a coluna do Pimentel; clique abre a página exclusiva.
+PATROCINIO_PIMENTEL = '<section class="cl-patrocinio" aria-label="Patrocínio da coluna"><p class="cl-patrocinio-rotulo">Patrocínio da coluna</p><a class="cl-patrocinio-banner" href="/patrocinador/patrola-lanches.html" rel="sponsored" aria-label="Patrocínio da coluna: Patrola Lanches — conhecer"><img src="/banner-patrola-lanches-20261217-1200.webp" srcset="/banner-patrola-lanches-20261217-800.webp 800w, /banner-patrola-lanches-20261217-1200.webp 1200w, /banner-patrola-lanches-20261217.webp 1493w" sizes="(max-width:900px) 100vw, 860px" width="1200" height="337" loading="lazy" alt="Patrola Lanches — Balneário Gaivota SC"></a><p class="cl-patrocinio-nome">Patrola Lanches</p><p>O melhor xis da região, sabor que vicia — delivery em Balneário Gaivota, terça a domingo das 18h30 às 23h30. Toque no banner e peça o seu.</p></section>'
 
 CSS = """
 .fr-wrap{max-width:980px;margin:auto;padding:24px 16px 52px;line-height:1.65}
@@ -73,7 +76,7 @@ CSS = """
 .cl-patrocinio-rotulo{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
 .cl-patrocinio p{margin:0 auto 10px;max-width:640px}
 .cl-patrocinio-acao{margin:14px 0 2px!important}
-.cl-wpp-icone{width:52px;height:52px;padding:0;border-radius:50%}
+.cl-wpp-icone{width:52px;height:52px;padding:0;border-radius:50%}.cl-patrocinio-banner{display:block;margin:4px auto 10px;max-width:860px}.cl-patrocinio-banner img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 10px 26px rgba(0,0,0,.25)}.cl-patrocinio-nome{font-size:19px;font-weight:900;margin:0 auto 4px!important}
 """
 
 WPP_SVG = ('<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" '
@@ -192,6 +195,8 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
                         "url": "https://portal.livresom.com"},
           "mainEntityOfPage": url}
     ld_json = json.dumps(ld, ensure_ascii=False).replace("<", r"\u003c")
+    patrocinio = PATROCINIO_PIMENTEL if autor_slug == "pimentel" else (
+        f"""<section class="cl-patrocinio" aria-label="Patrocínio da coluna"><p class="cl-patrocinio-rotulo">Patrocínio da coluna</p><p><strong>Patrocine esta coluna.</strong> Sua marca toda semana ao lado de {esc(nome.split()[0])}, bem aqui no rodapé de cada artigo.</p><p class="cl-patrocinio-acao"><a class="fr-btn cl-wpp-icone" href="{WPP}Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20saber%20sobre%20patrocinar%20a%20coluna%20de%20{esc(nome.replace(' ', '%20'))}." target="_blank" rel="noopener" aria-label="Falar com a redação sobre patrocinar a coluna de {esc(nome)}" title="Patrocine esta coluna">{WPP_SVG}</a></p></section>""")
     pagina = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(pacote['titulo'])} | {esc(coluna)} — Portal LivreSom</title><meta name="description" content="{esc(pacote['subtitulo'])}"><link rel="canonical" href="{url}"><meta property="og:title" content="{esc(pacote['titulo'])}"><meta property="og:description" content="{esc(pacote['subtitulo'])}"><meta property="og:type" content="article"><meta property="og:url" content="{url}"><meta property="og:image" content="https://portal.livresom.com/{esc(og)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">{f'<meta name="portal:audio" content="/{esc(audio)}">' if audio else ''}<script type="application/ld+json">{ld_json}</script><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/leitor-noticias.css?v=20261216-botao-3d-premium"><script src="/leitor-noticias.js?v=20261216-botao-3d-premium" defer></script><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="fr-wrap" data-pl-column-audio>
 <p class="fr-kicker">{esc(coluna)} · Coluna {numero:02d}</p>
 <h1>{esc(pacote['titulo'])}</h1>
@@ -202,7 +207,7 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
 <div class="artigo-corpo">{corpo_html(pacote['texto'])}</div>
 <p class="cl-assina">{esc(nome)} — coluna {esc(coluna)}</p>
 <div class="cl-timbre" role="note" aria-label="Timbre da coluna"><p><strong>{TIMBRE}</strong><br>— {esc(nome)}</p></div>
-<section class="cl-patrocinio" aria-label="Patrocínio da coluna"><p class="cl-patrocinio-rotulo">Patrocínio da coluna</p><p><strong>Patrocine esta coluna.</strong> Sua marca toda semana ao lado de {esc(nome.split()[0])}, bem aqui no rodapé de cada artigo.</p><p class="cl-patrocinio-acao"><a class="fr-btn cl-wpp-icone" href="{WPP}Ol%C3%A1%2C%20Portal%20LivreSom%21%20Quero%20saber%20sobre%20patrocinar%20a%20coluna%20de%20{esc(nome.replace(' ', '%20'))}." target="_blank" rel="noopener" aria-label="Falar com a redação sobre patrocinar a coluna de {esc(nome)}" title="Patrocine esta coluna">{WPP_SVG}</a></p></section>
+{patrocinio}
 <div class="fr-acoes"><a class="fr-btn" href="/{esc(autor['pagina'])}#colunas">📰 Ler a coluna</a><a class="fr-btn fr-btn-azul" href="/{esc(autor['pagina'])}#buscar-colunas">📚 Artigos</a><button class="fr-btn fr-btn-azul" type="button" id="cl-compartilhar">Compartilhar coluna</button></div>
 <p class="fr-voltar"><a href="/{esc(autor['pagina'])}">← Página de {esc(nome)}</a> · <a href="/colunistas.html">Conheça os colunistas do Portal LivreSom</a></p>
 </main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-tempos6e7" defer></script>
