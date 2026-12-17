@@ -1,0 +1,12 @@
+# Portal LivreSom — cache (17/12/2026): HTML, JSON e o service worker
+# nunca podem ficar presos no cache do celular/CDN, senão o leitor
+# não vê notícia nem publicidade nova. Assets versionados (?v=)
+# seguem com cache longo da hospedagem.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html?|json|xml)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  <Files "sw.js">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </Files>
+</IfModule>
