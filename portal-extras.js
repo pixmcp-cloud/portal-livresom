@@ -47,7 +47,7 @@
   function plAds() {
     if (!plAdsPromise) {
       plAdsPromise = (window.fetch
-        ? fetch('/publicidade.json?v=20261217-patrola2', { cache:'no-cache' })
+        ? fetch('/publicidade.json?v=20261217-mostruario-pimentel', { cache:'no-cache' })
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (d) {
               var lista = d && Array.isArray(d.anuncios) ? d.anuncios : [];
@@ -172,15 +172,17 @@
   /* Monta o carrossel num espaço. Sem limite: quantos anúncios houver
      na lista para aquele espaço, todos alternam. Um só = sem controles. */
   /* Páginas do Pimentel (catálogo + colunas): o banner fixo do rodapé
-     é do patrocinador da coluna dele (Maikon 17/12/2026 16:48:
-     "cadê o banner fixo no rodapé do Pimentel"). Nas demais páginas,
-     o rodapé segue o carrossel global de sempre. */
+     é o mostruário da coluna dele, alternando Patrola Lanches
+     (patrocinadora) e Jingle grátis (Maikon 17/12/2026 17:04:
+     "vou deixar os 2 de mostruário"). O bloco "Patrocínio da coluna"
+     dentro das colunas segue fixo só com a Patrola. Nas demais
+     páginas, o rodapé segue o carrossel global de sempre. */
   function plPaginaPimentel() {
     return location.pathname === '/pimentel.html' ||
            location.pathname === '/pimentel' ||
            location.pathname.indexOf('/pimentel/') === 0;
   }
-  function plAdCarrossel(espaco, deslocamento) {
+  function plAdCarrossel(espaco, deslocamento, aoTrocar) {
     plAdEstilo();
     var caixa = document.createElement('div');
     caixa.className = 'pl-ad-carrossel' + (espaco === 'rodape' ? ' pl-ad-push' : '');
@@ -192,6 +194,11 @@
       if (espaco === 'rodape' && plPaginaPimentel()) {
         ads = lista.filter(function (a) {
           return a.espacos.indexOf('coluna-pimentel') >= 0;
+        });
+        /* patrocinadora da coluna abre o mostruário, jingle em seguida */
+        ads.sort(function (a, b) {
+          return (a.id === 'patrola-lanches' ? 0 : 1) -
+                 (b.id === 'patrola-lanches' ? 0 : 1);
         });
         if (!ads.length) {
           ads = lista.filter(function (a) { return a.espacos.indexOf('rodape') >= 0; });
@@ -228,6 +235,7 @@
       caixa.appendChild(trilho);
       if (ads.length < 2) {
         if (trilho.children[0]) trilho.children[0].classList.add('pl-ad-ativo');
+        if (aoTrocar && ads[0]) aoTrocar(ads[0]);
         return;
       }
       var atual = ((deslocamento || 0) % ads.length + ads.length) % ads.length;
@@ -314,6 +322,7 @@
           var link = slide.querySelector('a');
           if (link) link.tabIndex = j === atual ? 0 : -1;
         });
+        if (aoTrocar) aoTrocar(ads[atual]);
       }
       var timer = null, pausado = false;
       var semMovimento = window.matchMedia &&
@@ -479,12 +488,13 @@
       banner.className = 'pl-banner-rodape';
       var noPimentel = plPaginaPimentel();
       banner.setAttribute('aria-label', noPimentel
-        ? 'Patrocínio da coluna do Pimentel: Patrola Lanches — delivery em Balneário Gaivota'
+        ? 'Publicidade da coluna do Pimentel'
         : 'Publicidade: sua marca aqui para toda a região — anuncie no Portal LivreSom');
-      banner.appendChild(plAdCarrossel('rodape', 0));
       var btnAnuncie = document.createElement(noPimentel ? 'a' : 'span');
       btnAnuncie.className = 'pl-br-btn';
       if (noPimentel) {
+        /* botão acompanha o anúncio da vez no mostruário
+           (Patrola <-> Jingle grátis), nunca aponta pro destino errado */
         btnAnuncie.href = '/patrocinador/patrola-lanches.html';
         btnAnuncie.rel = 'sponsored';
         btnAnuncie.style.textDecoration = 'none';
@@ -492,6 +502,13 @@
       } else {
         btnAnuncie.textContent = 'Anuncie';
       }
+      banner.appendChild(plAdCarrossel('rodape', 0, noPimentel
+        ? function (ad) {
+            btnAnuncie.href = ad.href;
+            banner.setAttribute('aria-label',
+              (ad.rotulo || 'Publicidade') + ': ' + (ad.titulo || ''));
+          }
+        : null));
       banner.appendChild(btnAnuncie);
       var fechar = document.createElement('button');
       fechar.className = 'pl-br-x';
