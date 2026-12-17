@@ -13,6 +13,18 @@ ASSETS = {
     'portal-nav.js': ('body', 'script', '/portal-nav.js?v=15'),
 }
 PUBLIC_ROOTS = set('sobre contato anuncie colunistas agenda utilidade expediente autor-maikon-cristian correcoes privacidade transparencia-ia cidades horoscopo videos tempo salvetti-gaivota'.split())
+# GA4 do Portal LivreSom (conta portallivresom@gmail.com, propriedade criada em
+# 17/12/2026 por ordem do Maikon): snippet oficial no <head> de toda página
+# pública, inserido por ensure_identity para páginas futuras nascerem medidas.
+GA_ID = 'G-RJLD45385F'
+GA_SNIPPET = ('<!-- Google tag (gtag.js) -->\n'
+              '<script async src="https://www.googletagmanager.com/gtag/js?id=' + GA_ID + '"></script>\n'
+              '<script>\n'
+              'window.dataLayer = window.dataLayer || [];\n'
+              'function gtag(){dataLayer.push(arguments);}\n'
+              "gtag('js', new Date());\n"
+              "gtag('config', '" + GA_ID + "');\n"
+              '</script>\n')
 PRIVATE = re.compile(r'(^|[-_])(admin|login|comercial|teste|test|preview|backup|rascunho|private)([-_.]|$)', re.I)
 
 class Scan(HTMLParser):
@@ -66,6 +78,8 @@ def problems(source):
     for name, entries in scan.refs.items():
         if len(entries) != 1 or not valid_ref(name, entries[0]):
             errors.append(name + ': expected exactly one correctly placed/versioned reference')
+    if source.count(GA_SNIPPET) != 1:
+        errors.append('ga4: expected exactly one official gtag snippet in head')
     return errors
 
 def insert_before(source, close, addition):
@@ -104,6 +118,10 @@ def ensure_identity(source):
         markup = ('<link rel="stylesheet" href="'+url+'">' if tag == 'link' else
                   '<script src="'+url+'"'+(' defer' if area == 'body' else '')+'></script>')
         source = insert_before(source, area, markup)
+    if GA_ID in source and source.count(GA_SNIPPET) != 1:
+        raise ValueError('conflicting or duplicate GA4 snippet')
+    if GA_SNIPPET not in source:
+        source = insert_before(source, 'head', GA_SNIPPET)
     issues = problems(source)
     if issues:
         raise ValueError('; '.join(issues))
@@ -148,6 +166,8 @@ def audit(root=ROOT):
                     errors.append(rel+': invalid '+name)
             if scan.refs['portal-identidade.js'] or scan.refs['portal-identidade.css']:
                 errors.append(rel+': internal theme must not override home')
+            if source.count(GA_SNIPPET) != 1:
+                errors.append(rel+': ga4 expected exactly one official gtag snippet in head')
             continue
         errors.extend(rel+': '+e for e in problems(source))
     return paths, errors
