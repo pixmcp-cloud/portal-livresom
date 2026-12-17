@@ -816,40 +816,4 @@
       <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ermo-contrata-uniformes-tenis-escolares-23275-contrato-36.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T05:00:00-03:00</news:publication_date>
-      <news:title>Ermo contrata fornecimento de uniformes e tênis escolares por R$ 23.275</news:title>
-      <news:keywords>Ermo, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-repasse-escolinha-do-mimi-emenda-bancada-86.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T05:00:00-03:00</news:publication_date>
-      <news:title>Torres abre contratação para repasse à Associação Desportiva e Escolinha do Mimi</news:title>
-      <news:keywords>Torres, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:00:00-03:00</news:publication_date>
-      <news:title>Kiria Finger Garcia é nomeada secretária de Desenvolvimento Social de Balneário Arroio do Silva</news:title>
-      <news:keywords>Balneário Arroio do Silva, Política</news:keywords>
-    </news:news>
-  </url>
 </urlset>
