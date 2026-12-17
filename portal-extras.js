@@ -14,7 +14,12 @@
     if ('serviceWorker' in navigator &&
         (location.protocol === 'https:' || location.hostname === 'localhost')) {
       window.addEventListener('load', function () {
-        navigator.serviceWorker.register('/sw.js', { scope: '/' })
+        /* updateViaCache:'none' + update(): o sw.js tem cache HTTP de
+           7 dias na hospedagem; sem isto o celular fica preso num
+           service worker velho e não vê banner/página nova (cobrança
+           do Maikon em 17/12/2026 16:55). */
+        navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' })
+          .then(function (reg) { if (reg && reg.update) reg.update().catch(function () {}); })
           .catch(function () { /* PWA é melhoria progressiva: falha não quebra nada */ });
       });
     }
@@ -42,7 +47,7 @@
   function plAds() {
     if (!plAdsPromise) {
       plAdsPromise = (window.fetch
-        ? fetch('/publicidade.json', { cache:'no-cache' })
+        ? fetch('/publicidade.json?v=20261217-patrola2', { cache:'no-cache' })
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (d) {
               var lista = d && Array.isArray(d.anuncios) ? d.anuncios : [];
