@@ -840,16 +840,4 @@
       <news:keywords>Criciúma, Trânsito</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/cisamesc-assembleia-prefeitos-quinta-17-eleicao-conselhos-ararangua.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:00:00-03:00</news:publication_date>
-      <news:title>Prefeitos da AMESC se reúnem na quinta-feira (17), em Araranguá, para eleger os conselhos do CISAMESC</news:title>
-      <news:keywords>Araranguá, Saúde</news:keywords>
-    </news:news>
-  </url>
 </urlset>
