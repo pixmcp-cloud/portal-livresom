@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:59:26 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 02:01:03 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Lei sancionada cria microrregião única de água e esgoto e destrava recursos federais para os municípios da AMESC</title>
+<link>https://portal.livresom.com/noticias/mirae-sc-lei-microrregiao-agua-esgoto-amesc-recursos-federais.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/mirae-sc-lei-microrregiao-agua-esgoto-amesc-recursos-federais.html</guid>
+<pubDate>Thu, 17 Dec 2026 02:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidades</category>
+<category>AMESC</category>
+<description>Mirae-SC vale para os 295 municípios catarinenses, sem estrutura nem orçamento próprios; municípios terão 65% dos votos nas decisões e contratos atuais ficam preservados. O governador Jorginho Mello sancionou o Projeto de Lei Complementar 30/2026, que institui a Microrregião de Águas e Esgoto de Santa Catarina (Mirae-SC). A proposta, de autoria do Governo do Estado, foi aprovada pelo plenário da Assembleia Legislativa de Santa Catarina (Alesc) na terça-feira (15) e a regulamentação está prevista para o início de 2027. A nova estrutura vale para os 295 municípios catarinenses, incluindo Sombrio, Balneário Gaivota e os demais municípios da AMESC.</description>
+<enclosure url="https://portal.livresom.com/images/mirae-sc-estacao-tratamento-agua-20261217.webp" length="122328" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/mirae-sc-estacao-tratamento-agua-20261217.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Escolas da AMESC têm até sexta-feira (18) para se inscrever no Programa Defesa Civil na Escola 2027</title>
 <link>https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Balanço do ano inclui o programa Meio Ambiente no Seu Bairro em Januária, São Pedro e Boa Esperança, o Pet Levado a Sério nas escolas e cinco Pontos de Entrega Voluntária do Penso, Logo Destino. A Diretoria Municipal de Meio Ambiente de Sombrio realizou, ao longo de 2026, uma série de ações voltadas à proteção animal, à preservação ambiental e à aproximação dos serviços públicos com as comunidades. Entre os principais resultados do ano está a realização de mais de mil castrações gratuitas de cães e gatos, contribuindo para o controle populacional e a prevenção do abandono de animais.</description>
 <enclosure url="https://portal.livresom.com/images/meio-ambiente-sombrio-castracao-veterinaria-2026-20261216.webp" length="104676" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/meio-ambiente-sombrio-castracao-veterinaria-2026-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Casa da Cultura de Sombrio atende mais de 850 alunos em 21 oficinas em 2026</title>
-<link>https://portal.livresom.com/noticias/casa-da-cultura-sombrio-850-alunos-21-oficinas-2026-balanco.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/casa-da-cultura-sombrio-850-alunos-21-oficinas-2026-balanco.html</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>Sombrio</category>
-<description>Artesanato, ballet, canto e instrumentos estão entre as oficinas; Grupo Açor Sul Catarinense, Som, Voz e Harmonia e Cia Liberty de Dança levaram Sombrio a festivais em SC e no RS. A formação artística e o acesso à cultura estiveram entre as principais frentes de atuação da Gerência Municipal de Cultura de Sombrio em 2026. Com atendimento de mais de 850 crianças, jovens e adultos, a Casa da Cultura disponibiliza 21 oficinas, realizadas de forma individual ou coletiva, contemplando diferentes linguagens artísticas.</description>
-<enclosure url="https://portal.livresom.com/images/casa-da-cultura-sombrio-aula-violao-alunos-2026-20261216.webp" length="106822" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/casa-da-cultura-sombrio-aula-violao-alunos-2026-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
