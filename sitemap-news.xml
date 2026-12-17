@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:00:00-03:00</news:publication_date>
+      <news:title>Escolas da AMESC têm até sexta-feira (18) para se inscrever no Programa Defesa Civil na Escola 2027</news:title>
+      <news:keywords>AMESC, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/vespas-passarela-magia-da-sereia-balneario-gaivota-alerta.html</loc>
     <news:news>
       <news:publication>
@@ -838,30 +850,6 @@
       <news:publication_date>2026-12-15T01:45:00-03:00</news:publication_date>
       <news:title>Joelmo Silveira é eleito presidente da Câmara de Sombrio por 6 votos a 4</news:title>
       <news:keywords>Sombrio, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:00:00-03:00</news:publication_date>
-      <news:title>Natal de Torres leva Papai Noel e shows locais a três bairros no fim de semana</news:title>
-      <news:keywords>Torres, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:00:00-03:00</news:publication_date>
-      <news:title>BR-101 terá simulado de acidente com produto perigoso e múltiplas vítimas nesta terça (15), em Criciúma</news:title>
-      <news:keywords>Criciúma, Trânsito</news:keywords>
     </news:news>
   </url>
 </urlset>

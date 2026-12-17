@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:05:06 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:02:44 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Escolas da AMESC têm até sexta-feira (18) para se inscrever no Programa Defesa Civil na Escola 2027</title>
+<link>https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>AMESC</category>
+<description>Podem participar escolas com 6º e/ou 7º ano, turmas da EJA e instituições do terceiro setor com alunos de 10 a 15 anos; quem perder o prazo terá nova etapa de 1º a 28 de fevereiro de 2027. ⏳ Validade deste serviço: inscrições abertas até sexta-feira, 18/12/2026 (Defesa Civil de Santa Catarina). Depois disso, a nova etapa vai de 1º a 28 de fevereiro de 2027.</description>
+<enclosure url="https://portal.livresom.com/images/defesa-civil-na-escola-sala-aula-mapa-riscos-20261217.webp" length="112576" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/defesa-civil-na-escola-sala-aula-mapa-riscos-20261217.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Vespas são encontradas na Passarela Magia da Sereia, em Balneário Gaivota; orientação é manter distância</title>
 <link>https://portal.livresom.com/noticias/vespas-passarela-magia-da-sereia-balneario-gaivota-alerta.html</link>
@@ -599,18 +611,6 @@
 <description>Artesanato, ballet, canto e instrumentos estão entre as oficinas; Grupo Açor Sul Catarinense, Som, Voz e Harmonia e Cia Liberty de Dança levaram Sombrio a festivais em SC e no RS. A formação artística e o acesso à cultura estiveram entre as principais frentes de atuação da Gerência Municipal de Cultura de Sombrio em 2026. Com atendimento de mais de 850 crianças, jovens e adultos, a Casa da Cultura disponibiliza 21 oficinas, realizadas de forma individual ou coletiva, contemplando diferentes linguagens artísticas.</description>
 <enclosure url="https://portal.livresom.com/images/casa-da-cultura-sombrio-aula-violao-alunos-2026-20261216.webp" length="106822" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/casa-da-cultura-sombrio-aula-violao-alunos-2026-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Jadiel Boza Della Vechia toma posse para novo mandato à frente da ACIVA, em Araranguá</title>
-<link>https://portal.livresom.com/noticias/jadiel-boza-della-vechia-posse-novo-mandato-aciva-ararangua-bienio-2027-2028.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/jadiel-boza-della-vechia-posse-novo-mandato-aciva-ararangua-bienio-2027-2028.html</guid>
-<pubDate>Tue, 15 Dec 2026 23:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Economia</category>
-<category>Araranguá</category>
-<description>Cerimônia no auditório da entidade marcou a continuidade da gestão para o biênio 2027/2028; prefeito Cesar Cesa anunciou a licitação do Centro do Empreendedor para 8 de janeiro. Jadiel Boza Della Vechia tomou posse para um novo mandato como presidente da Associação Empresarial de Araranguá e Extremo Sul Catarinense (ACIVA). A cerimônia, realizada na segunda-feira (14) no auditório da entidade, reuniu lideranças empresariais e políticas e marcou a continuidade da gestão para o biênio 2027/2028.</description>
-<enclosure url="https://portal.livresom.com/images/aciva-posse-jadiel-boza-della-vechia-novo-mandato-20261215.webp" length="92046" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/aciva-posse-jadiel-boza-della-vechia-novo-mandato-20261215.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
