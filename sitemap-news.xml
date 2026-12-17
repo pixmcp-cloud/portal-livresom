@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:00:00-03:00</news:publication_date>
+      <news:title>Desafio da Costa leva nadadores da Praia dos Molhes à Guarita neste sábado, em Torres</news:title>
+      <news:keywords>Torres, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-caps-aniversario-paciente-rock-vinil-cuidado.html</loc>
     <news:news>
       <news:publication>
@@ -934,30 +946,6 @@
       <news:publication_date>2026-12-15T14:00:00-03:00</news:publication_date>
       <news:title>Balneário Arroio do Silva terá Papai Noel na Praia da Caçamba no sábado (19) e na Praça Central no domingo (20)</news:title>
       <news:keywords>Balneário Arroio do Silva, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/inmet-aviso-amarelo-tempestade-sabado-19-sombrio-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-03:00</news:publication_date>
-      <news:title>INMET emite aviso amarelo de tempestade para sábado (19), com Sombrio e Balneário Gaivota na área</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/epagri-dia-campo-arroz-turvo-maior-produtor-sc-104-mil-toneladas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-03:00</news:publication_date>
-      <news:title>Turvo, maior produtor de arroz de SC, recebe Dia de Campo da Epagri com 104 mil toneladas previstas</news:title>
-      <news:keywords>Turvo, Economia</news:keywords>
     </news:news>
   </url>
 </urlset>

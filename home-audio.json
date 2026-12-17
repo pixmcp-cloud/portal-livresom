@@ -1,7 +1,7 @@
 {
   "abertura-verao-torres-parque-guarita-19-dezembro": {
-    "seconds": 68.12,
-    "src": "/audios/abertura-verao-torres-parque-guarita-19-dezembro-v2.mp3"
+    "seconds": 105.85,
+    "src": "/audios/abertura-verao-torres-parque-guarita-19-dezembro-v3.mp3"
   },
   "acidente-sc290-sao-joao-do-sul-mulher-ferida": {
     "seconds": 52.52,
@@ -1362,5 +1362,9 @@
   "arroio-do-silva-prefeitura-horarios-fim-de-ano-natal-aniversario": {
     "seconds": 64.98,
     "src": "/audios/arroio-do-silva-prefeitura-horarios-fim-de-ano-natal-aniversario.mp3"
+  },
+  "torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado": {
+    "seconds": 82.03,
+    "src": "/audios/torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.mp3"
   }
 }

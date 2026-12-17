@@ -35,6 +35,44 @@
     "fixado": true
   },
   {
+    "slug": "torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado",
+    "data": "2026-12-17",
+    "hora": "13:00",
+    "imagem": "torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "titulo": "Desafio da Costa leva nadadores da Praia dos Molhes à Guarita neste sábado, em Torres",
+    "subtitulo": "Travessia de natação em mar aberto tem briefing às 5h30 na SAPT e largada às 6h20, sem cronometragem nem caráter de competição",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "resumo": "Desafio da Costa, travessia de natação em mar aberto em Torres, é neste sábado (19), dos Molhes à Guarita, com largada às 6h20",
+    "corpo": [
+      "⏳ Validade deste serviço: Desafio da Costa de Torres neste sábado, 19 de dezembro de 2026, com briefing às 5h30 e largada às 6h20; em caso de necessidade, a prova pode ser transferida para o domingo, 20 de dezembro.",
+      "Torres recebe neste sábado (19) o Desafio da Costa, travessia de natação em mar aberto que liga a Praia dos Molhes à Praia da Guarita, passando por alguns dos cartões-postais do litoral gaúcho: o Morro do Farol, a Prainha, as Furnas e a Praia da Cal.",
+      "O ponto de encontro para o briefing é às 5h30, na Sociedade Amigos da Praia de Torres, a SAPT, com largada prevista para as 6h20. Se as condições exigirem, a prova pode ser transferida para o domingo (20).",
+      "A travessia não tem cronometragem nem caráter de competição. Os nadadores podem usar nadadeiras, escolher a extensão que desejam percorrer e retornar ao barco de apoio, a Marina III, a qualquer momento.",
+      "A segurança é feita por equipe especializada, com apoio de caiaques e do barco, além da exigência de boia de sinalização individual para cada participante.",
+      "Serviço — Desafio da Costa: sábado, 19 de dezembro, briefing às 5h30 na SAPT e largada às 6h20, da Praia dos Molhes à Praia da Guarita, em Torres. Inscrições a R$ 300, com vagas limitadas.",
+      "Por Máikon Cristian — Portal LivreSom, com informações do Da Praia News. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Da Praia News",
+    "fonte_url": "https://www.folhadolitoralnorte.com.br/noticia/4881f5bb-093b-4b03-a901-94c77c95232f",
+    "ordem": 221,
+    "img_alt": "Nadadores de águas abertas com boias laranja e caiaques de apoio ao amanhecer, com formações rochosas e farol ao fundo",
+    "label": "Esporte · Torres · 17/12, 13:00"
+  },
+  {
     "slug": "sombrio-caps-aniversario-paciente-rock-vinil-cuidado",
     "data": "2026-12-17",
     "hora": "12:00",
@@ -5438,14 +5476,14 @@
   {
     "slug": "abertura-verao-torres-parque-guarita-19-dezembro",
     "titulo": "Abertura do Verão de Torres será no sábado (19), às 10h, no Parque da Guarita, com programação musical",
-    "subtitulo": "Evento da Secretaria de Turismo é aberto ao público e marca a chegada da temporada; credenciamento de expositores encerrou no dia 12",
+    "subtitulo": "Governador Eduardo Leite e vice Gabriel Souza lançam a Operação Verão Total 2026/2027 no ato de sábado (19), às 10h, na praia da Guarita",
     "cidade": "Torres",
     "cidade_key": "torres",
     "categoria": "Eventos",
     "categoria_key": "eventos",
     "data": "2026-12-13",
     "hora": "09:00",
-    "resumo": "Evento da Secretaria de Turismo é aberto ao público e marca a chegada da temporada; credenciamento de expositores encerrou no dia 12",
+    "resumo": "Abertura do Verão de Torres, sábado (19) às 10h na Guarita, terá o lançamento da Operação Verão Total com o governador Eduardo Leite",
     "imagem": "abertura-verao-torres-parque-guarita-v2.webp",
     "img_w": 1200,
     "img_h": 800,
@@ -5455,7 +5493,9 @@
       "⏳ Validade: evento no sábado, 19/12/2026, a partir das 10h, no Parque da Guarita, em Torres (Prefeitura de Torres). Depois dessa data, considere o aviso encerrado.",
       "A Secretaria de Turismo de Torres realiza no sábado (19) o lançamento da Abertura do Verão, no Parque da Guarita. O evento é aberto ao público, com início às 10h, e contará com programação musical e atividades para marcar a chegada da temporada de verão no município, um dos destinos mais procurados do litoral gaúcho e vizinho do Extremo Sul catarinense.",
       "O credenciamento de expositores e entidades interessados em participar do lançamento ficou aberto até o dia 12 de dezembro e já se encerrou — não há mais inscrição aberta para expositores. A Prefeitura não divulgou, na nota oficial, as atrações musicais nem o horário de encerramento da programação; quem pretende ir deve acompanhar os canais oficiais do município nos próximos dias.",
-      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
+      "Atualização — 17/12/2026, 13h: o ato de sábado (19), às 10h, na praia da Guarita, também marca o lançamento da Operação Verão Total 2026/2027 do governo do Rio Grande do Sul, com a presença do governador Eduardo Leite e do vice-governador Gabriel Souza, conforme o Portal do Estado do Rio Grande do Sul.",
+      "A operação mobiliza dezenas de órgãos estaduais para reforçar os serviços públicos, a segurança e a oferta de atividades aos veranistas durante a temporada de calor, com estrutura ampliada de atendimento ao público e parceria da Prefeitura de Torres. O secretário-chefe da Casa Civil, Ranolfo Vieira Júnior, que coordena a Operação Verão neste ano, e outros secretários também participam do lançamento.",
+      "Por Máikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres e do Portal do Estado do Rio Grande do Sul. Narração: repórter do Portal LivreSom."
     ],
     "fonte_nome": "Prefeitura de Torres (oficial)",
     "fonte_url": "https://torres.rs.gov.br/2026/12/07/secretaria-de-turismo-abre-credenciamento-para-expositores-e-entidades-na-abertura-do-verao/",
@@ -5468,7 +5508,8 @@
     ],
     "label": "Eventos · Torres · 13/12, 09:00",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "audio": "abertura-verao-torres-parque-guarita-19-dezembro-v3.mp3"
   },
   {
     "slug": "jacinto-machado-formaturas-9o-ano-maos-que-criam",

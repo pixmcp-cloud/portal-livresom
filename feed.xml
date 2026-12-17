@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 12:05:54 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:04:01 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Desafio da Costa leva nadadores da Praia dos Molhes à Guarita neste sábado, em Torres</title>
+<link>https://portal.livresom.com/noticias/torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.html</guid>
+<pubDate>Thu, 17 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Esporte</category>
+<category>Torres</category>
+<description>Travessia de natação em mar aberto tem briefing às 5h30 na SAPT e largada às 6h20, sem cronometragem nem caráter de competição. ⏳ Validade deste serviço: Desafio da Costa de Torres neste sábado, 19 de dezembro de 2026, com briefing às 5h30 e largada às 6h20; em caso de necessidade, a prova pode ser transferida para o domingo, 20 de dezembro.</description>
+<enclosure url="https://portal.livresom.com/images/torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.webp" length="117544" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Com bolo, rock e discos de vinil, equipe do CAPS de Sombrio celebra aniversário de paciente acompanhado há anos</title>
 <link>https://portal.livresom.com/noticias/sombrio-caps-aniversario-paciente-rock-vinil-cuidado.html</link>
@@ -599,18 +611,6 @@
 <description>Remuneração mensal passa de R$ 25,3 mil para R$ 34,7 mil a partir de 6 de janeiro de 2027, alcançando 27 cargos do Executivo; projeto ainda autoriza gratificação de até 30% para secretários. A Assembleia Legislativa de Santa Catarina aprovou, na sessão de terça-feira (15), o reajuste de 37,3% nos subsídios do governador Jorginho Mello, do PL, do vice-governador Adriano Silva, do Novo, e dos secretários de Estado. Com a aprovação do Projeto de Lei nº 764/2026, de autoria da Comissão de Finanças e Tributação, a remuneração mensal dos cargos passa de R$ 25.322,25 para R$ 34.774,64, o mesmo valor pago atualmente aos deputados estaduais. Os novos valores entram em vigor em 6 de janeiro de 2027, data prevista para a posse do governador e do vice, e o projeto segue agora para sanção do governador.</description>
 <enclosure url="https://portal.livresom.com/images/plenario-alesc-sessao-votacao-20261216.webp" length="138692" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/plenario-alesc-sessao-votacao-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Super El Niño não é só natural e 2026 pode ser o ano mais quente já registrado, alerta James Hansen</title>
-<link>https://portal.livresom.com/noticias/super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul.html</guid>
-<pubDate>Wed, 16 Dec 2026 13:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Clima</category>
-<category>Sombrio</category>
-<description>Análise do climatologista da Universidade Columbia, divulgada pela MetSul Meteorologia, aponta oceanos mais aquecidos e maior potencial para tempestades, chuvas extremas e inundações; 2027 poderá superar a marca. O atual Super El Niño não é apenas um fenômeno natural: ele estaria sendo intensificado pelo aquecimento global provocado pelas atividades humanas. O alerta é do climatologista James Hansen, da Universidade Columbia, em análise divulgada nesta quarta-feira (16) pela MetSul Meteorologia. Segundo Hansen, 2026 deverá ser o ano mais quente já registrado e 2027 poderá superar a marca, com oceanos mais aquecidos e maior potencial para tempestades, chuvas extremas e inundações.</description>
-<enclosure url="https://portal.livresom.com/images/praia-verao-calor-multidao-mar-20261216.webp" length="104602" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/praia-verao-calor-multidao-mar-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
