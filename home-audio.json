@@ -900,8 +900,8 @@
     "src": "/audios/prova-concurso-pm-sc-soldado-domingo-criciuma-portoes-v2.mp3"
   },
   "prova-vida-rpps-torres-prorrogada-15-dezembro": {
-    "seconds": 88.2,
-    "src": "/audios/prova-vida-rpps-torres-prorrogada-15-dezembro.mp3"
+    "seconds": 138.06,
+    "src": "/audios/prova-vida-rpps-torres-prorrogada-15-dezembro-v2.mp3"
   },
   "rafael-silveira-presidente-camara-torres": {
     "seconds": 42.2,
@@ -1290,5 +1290,13 @@
   "timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias": {
     "seconds": 95.35,
     "src": "/audios/timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias.mp3"
+  },
+  "vespas-passarela-magia-da-sereia-balneario-gaivota-alerta": {
+    "seconds": 77.36,
+    "src": "/audios/vespas-passarela-magia-da-sereia-balneario-gaivota-alerta.mp3"
+  },
+  "praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto": {
+    "seconds": 58.97,
+    "src": "/audios/praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto.mp3"
   }
 }

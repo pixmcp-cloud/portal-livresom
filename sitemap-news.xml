@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/vespas-passarela-magia-da-sereia-balneario-gaivota-alerta.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:00:00-03:00</news:publication_date>
+      <news:title>Vespas são encontradas na Passarela Magia da Sereia, em Balneário Gaivota; orientação é manter distância</news:title>
+      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:00:00-03:00</news:publication_date>
+      <news:title>Praia Grande retira estruturas da antiga ponte da Casa Nova de dentro do rio, no Recanto</news:title>
+      <news:keywords>Praia Grande, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/cine-mais-arte-sombrio-programacao-semana-17-23-dezembro-vingadores.html</loc>
     <news:news>
       <news:publication>
