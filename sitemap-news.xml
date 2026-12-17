@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/mirae-sc-lei-microrregiao-agua-esgoto-amesc-recursos-federais.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:00:00-03:00</news:publication_date>
+      <news:title>Lei sancionada cria microrregião única de água e esgoto e destrava recursos federais para os municípios da AMESC</news:title>
+      <news:keywords>AMESC, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</loc>
     <news:news>
       <news:publication>
@@ -838,18 +850,6 @@
       <news:publication_date>2026-12-15T04:00:00-03:00</news:publication_date>
       <news:title>Kiria Finger Garcia é nomeada secretária de Desenvolvimento Social de Balneário Arroio do Silva</news:title>
       <news:keywords>Balneário Arroio do Silva, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/joelmo-silveira-eleito-presidente-camara-sombrio-6-a-4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T01:45:00-03:00</news:publication_date>
-      <news:title>Joelmo Silveira é eleito presidente da Câmara de Sombrio por 6 votos a 4</news:title>
-      <news:keywords>Sombrio, Política</news:keywords>
     </news:news>
   </url>
 </urlset>
