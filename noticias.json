@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado",
+    "data": "2026-12-17",
+    "hora": "19:00",
+    "imagem": "torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "titulo": "Documentário sobre o balonismo de Torres terá cinema ao ar livre neste sábado (19), na Praça XV",
+    "subtitulo": "“Céu nos Olhos de um Balão” conta quase quatro décadas do Festival Internacional de Balonismo; sessão aberta ao público começa às 20h",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Cultura",
+    "categoria_key": "cultura",
+    "resumo": "Documentário “Céu nos Olhos de um Balão” será exibido ao ar livre neste sábado (19), às 20h, na Praça XV de Novembro, em Torres",
+    "corpo": [
+      "⏳ Validade desta agenda: exibição neste sábado, 19 de dezembro de 2026, às 20h, na Praça XV de Novembro, em Torres (RS). Por ser ao ar livre, acompanhe os canais oficiais para eventuais alterações por causa do tempo.",
+      "Torres troca, por uma noite, o espetáculo dos balões no céu pela tela do cinema ao ar livre. Neste sábado (19), às 20h, a Praça XV de Novembro recebe a exibição do documentário “Céu nos Olhos de um Balão”, aberto ao público, sobre a história do Festival Internacional de Balonismo de Torres.",
+      "O filme retrata a dimensão humana do festival: os balões em formatos especiais, o calor dos queimadores, a expectativa das decolagens e a emoção das famílias que, há quase quatro décadas, transformaram Torres em referência internacional do balonismo. O festival começou em 1989, com apenas dez balões, e hoje atrai competidores nacionais e estrangeiros ao litoral norte gaúcho.",
+      "O projeto tem apoio institucional da Prefeitura de Torres, por meio da Secretaria Municipal de Turismo, pelo Chamamento Público nº 006/2026. A sessão é uma opção de passeio também para moradores de Passo de Torres, São João do Sul, Praia Grande e Sombrio, que ficam a poucos quilômetros de Torres.",
+      "Quem for deve levar agasalho leve e calçado confortável, manter as crianças acompanhadas e respeitar as orientações dos organizadores na praça. O Portal LivreSom atualizará esta matéria assim que a Prefeitura de Torres confirmar eventual mudança de local ou horário em razão do tempo.",
+      "Por Máikon Cristian — Portal LivreSom, com informações do AeroJota e da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "AeroJota, com apoio institucional da Prefeitura de Torres (Secretaria Municipal de Turismo)",
+    "fonte_url": "",
+    "ordem": 233,
+    "img_alt": "Famílias assistindo a cinema ao ar livre à noite em praça, com balões coloridos sobre o mar na tela grande",
+    "label": "Cultura · Torres · 17/12, 19:00"
+  },
+  {
     "slug": "passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos",
     "data": "2026-12-17",
     "hora": "18:00",
@@ -1513,13 +1550,15 @@
     "data_cat": "",
     "data_city": "",
     "corpo": [
-      "⏳ Validade deste aviso: entrega marcada para segunda-feira, 22/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura de Balneário Gaivota.",
+      "⏳ Validade deste aviso: entrega marcada para terça-feira, 22/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura de Balneário Gaivota.",
+      "Atualização — 17/12/2026 hr19:00: a cerimônia de inauguração do novo Posto Central de Guarda-Vidas, na terça-feira, 22 de dezembro, às 10h, na Avenida Beira-Mar, no Centro, será aberta à comunidade, segundo o Gaivota Online. A data de 22/12 é a da entrega oficial da estrutura de 160 metros quadrados, com sala de observação elevada, para as equipes do Corpo de Bombeiros Militar na temporada de verão. O Portal LivreSom atualizará esta matéria assim que a Prefeitura de Balneário Gaivota divulgar a programação completa da cerimônia.",
       "Balneário Gaivota ganha um reforço importante para a temporada de verão: a entrega das chaves do novo Posto de Guarda-Vidas Central já tem data marcada, no dia 22 de dezembro, às 10h, na Avenida Beira-Mar, no Centro.",
       "Com 160 metros quadrados de área construída, a estrutura foi planejada para dar melhores condições de trabalho às equipes de salvamento e mais agilidade no atendimento aos banhistas, justamente no trecho mais movimentado da orla.",
       "Um dos destaques do novo posto é a sala de observação elevada, com visão panorâmica da faixa de areia e do mar. É de lá que os guarda-vidas acompanham o movimento na água, identificam pontos de risco e acionam o resgate com mais rapidez.",
       "A conclusão da obra reforça a segurança e a infraestrutura da orla de Balneário Gaivota para a alta temporada, quando a cidade recebe milhares de moradores e visitantes. Para quem vai à praia, a orientação segue a mesma: procurar os trechos guarnecidos e respeitar as bandeiras de sinalização.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota. Narração: repórter do Portal LivreSom."
-    ]
+    ],
+    "audio": "posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro-v2.mp3"
   },
   {
     "slug": "dic-ararangua-falsos-roubos-fraudes-bancos-seguradoras-arroio-do-silva",

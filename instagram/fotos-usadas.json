@@ -2020,6 +2020,46 @@
       "slug": "turvo-formatura-eja-45-estudantes-ensino-fundamental-medio",
       "origem": "propria",
       "usado_em": "2026-12-17T21:07:36"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.webp",
+      "sha256": "f82afe9052c00eec4d69130c408d944b51cb4aa377ef3d2c9cc6ba5845747da5",
+      "dhash": "6466ce2c70c489e9",
+      "slug": "torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado",
+      "origem": "propria",
+      "usado_em": "2026-12-17T22:07:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jacinto-machado-2-fejam-mais-80-criancas-adolescentes-voleibol-futsal.webp",
+      "sha256": "8ecbbbdf0de246bebc582eb6b88188ab4a993a2993aa67c739a55272917bbf6d",
+      "dhash": "1ffb8b3f195b5fdf",
+      "slug": "jacinto-machado-2-fejam-mais-80-criancas-adolescentes-voleibol-futsal",
+      "origem": "propria",
+      "usado_em": "2026-12-17T22:07:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado.webp",
+      "sha256": "f79b630c13c29faf54c66ce738dad384087304d5ae902166ffbdecd1eda0e3f7",
+      "dhash": "db9d7dffffcffdff",
+      "slug": "torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado",
+      "origem": "propria",
+      "usado_em": "2026-12-17T22:07:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-caps-aniversario-paciente-rock-vinil-cuidado.webp",
+      "sha256": "cfb6b2b7b63fecb7276cd834bd7b27df2fbcc29e0e44390ecbd09c8860f10f59",
+      "dhash": "4c4c7d332123634d",
+      "slug": "sombrio-caps-aniversario-paciente-rock-vinil-cuidado",
+      "origem": "propria",
+      "usado_em": "2026-12-17T22:07:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/arroio-do-silva-ambulantes-regularizar-temporada-verao-decreto-188.webp",
+      "sha256": "2c47c53ad26eb6a90a552b32bf5bbcc29e235dfac126ed0163633dfb2117cf48",
+      "dhash": "5f07452d2d686d2d",
+      "slug": "arroio-do-silva-ambulantes-regularizar-temporada-verao-decreto-188",
+      "origem": "propria",
+      "usado_em": "2026-12-17T22:07:37"
     }
   ]
 }

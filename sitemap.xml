@@ -91,6 +91,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -3448,10 +3454,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/deltan-diplomado-senador-maioria-tse-contra-registro.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
@@ -3492,5 +3494,9 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:00:00-03:00</news:publication_date>
+      <news:title>Documentário sobre o balonismo de Torres terá cinema ao ar livre neste sábado (19), na Praça XV</news:title>
+      <news:keywords>Torres, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.html</loc>
     <news:news>
       <news:publication>
@@ -958,42 +970,6 @@
       <news:publication_date>2026-12-15T20:00:00-03:00</news:publication_date>
       <news:title>Torres é a praia gaúcha mais procurada para o verão, aponta pesquisa da Fecomércio-RS</news:title>
       <news:keywords>Torres, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/prefeitura-torres-brigada-militar-fiscalizacao-seguranca-verao-2026-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:00:00-03:00</news:publication_date>
-      <news:title>Prefeitura de Torres e Brigada Militar alinham fiscalização e segurança para o verão 2026/2027</news:title>
-      <news:keywords>Torres, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/prefeito-torres-recebe-novos-proprietarios-area-antiga-rodoviaria.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:00:00-03:00</news:publication_date>
-      <news:title>Prefeito de Torres recebe representantes dos novos proprietários da área da antiga rodoviária</news:title>
-      <news:keywords>Torres, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/verao-balneario-gaivota-2026-2027-programacao-completa-reveillon-carnagaiva.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:44:00-03:00</news:publication_date>
-      <news:title>Verão Balneário Gaivota 2026/2027: Réveillon com fogos, Arena Verão, Arrancada de Motos e Carnagaiva na programação completa</news:title>
-      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
     </news:news>
   </url>
 </urlset>

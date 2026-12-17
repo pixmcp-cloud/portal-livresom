@@ -1248,8 +1248,8 @@
     "src": "/audios/sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede.mp3"
   },
   "posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro": {
-    "seconds": 87.99,
-    "src": "/audios/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.mp3"
+    "seconds": 106.45,
+    "src": "/audios/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro-v2.mp3"
   },
   "dic-ararangua-falsos-roubos-fraudes-bancos-seguradoras-arroio-do-silva": {
     "seconds": 93.37,
@@ -1410,5 +1410,9 @@
   "santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal": {
     "seconds": 61.12,
     "src": "/audios/santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal.mp3"
+  },
+  "torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado": {
+    "seconds": 93.19,
+    "src": "/audios/torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.mp3"
   }
 }
