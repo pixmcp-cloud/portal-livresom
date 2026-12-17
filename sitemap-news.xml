@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:37:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota recebe o 2º Hard Roía nos dias 19 e 20 de dezembro no Estádio Domingos da Silva</news:title>
+      <news:keywords>Balneário Gaivota, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita.html</loc>
     <news:news>
       <news:publication>

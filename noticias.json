@@ -35,6 +35,60 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva",
+    "data": "2026-12-17",
+    "hora": "11:37",
+    "titulo": "Balneário Gaivota recebe o 2º Hard Roía nos dias 19 e 20 de dezembro no Estádio Domingos da Silva",
+    "subtitulo": "Enduro para trilheiros reúne pilotos de várias cidades da região no sábado e no domingo, com Circuito Kids, show à noite e competições a partir das 9h30 de domingo",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "balneario-gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "resumo": "2º Hard Roía movimenta Balneário Gaivota no sábado e no domingo (19 e 20/12), no Estádio Domingos da Silva, com enduro, Circuito Kids e show",
+    "imagem": "balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Divulgação/Jorge Pimentel",
+    "imagem_tipo": "foto",
+    "img_alt": "Piloto de enduro de capacete rosa e moto vermelha acelerando em trilha de terra e mato",
+    "fonte_nome": "Jorge Pimentel",
+    "fonte_url": "",
+    "autor": "Jorge Pimentel",
+    "autor_url": "/pimentel.html",
+    "autor_foto": "/jorge-pimentel-colunista-20261215-480.webp",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 217,
+    "label": "Esporte · Balneário Gaivota · 17/12, 11:37",
+    "data_cat": "",
+    "data_city": "",
+    "galeria": [
+      {
+        "imagem": "hard-roia-gaivota-estadio-domingos-silva-20261217.webp",
+        "legenda": "Estádio Municipal Domingos da Silva, em Balneário Gaivota, palco do 2º Hard Roía",
+        "credito": "Divulgação/Jorge Pimentel"
+      },
+      {
+        "imagem": "hard-roia-gaivota-piloto-trilha-20261217.webp",
+        "legenda": "Piloto em ação na trilha durante prova de enduro",
+        "credito": "Divulgação/Jorge Pimentel"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade desta agenda: 2º Hard Roía no sábado e no domingo, 19 e 20 de dezembro de 2026, no Estádio Municipal Domingos da Silva, em Balneário Gaivota.",
+      "Os apaixonados pelo motociclismo off-road têm encontro marcado neste fim de semana no litoral sul catarinense. Nos dias 19 e 20 de dezembro, Balneário Gaivota sedia a 2ª edição do Hard Roía, evento de enduro para trilheiros que promete movimentar pilotos, equipes, famílias e o público em geral no Estádio Municipal Domingos da Silva (pista atrás do estádio), com apoio da Prefeitura Municipal.",
+      "A expectativa da organização é reunir competidores de várias cidades da região em dois dias de percursos desafiadores, integração e espírito esportivo. Além de valorizar o esporte e o turismo regional, o encontro reforça o calendário de eventos ao ar livre do município no início da temporada de verão.",
+      "Na programação, sábado e domingo têm Circuito Kids. A pista oficial será liberada no sábado para treino dos competidores. À noite, show com Jean Matos e Banda, praça de alimentação e exposição de autopropelidos. No domingo, a abertura oficial é às 9h e o início das competições, às 9h30.",
+      "As provas terão disputas divididas em diferentes categorias para motos nacionais e importadas: Nacional até 200cc, Nacional até 230cc, Nacional 250/300cc, Importada até 300cc e Importada até 450cc.",
+      "A competição também prevê premiação para os primeiros colocados na classificação geral, do 1º ao 4º lugar, incentivando o desempenho técnico dos participantes ao longo do circuito. As inscrições para o evento estão em lote promocional (3º lote) e seguem abertas conforme a disponibilidade.",
+      "Serviço — Evento: 2º Hard Roía, etapa Balneário Gaivota. Datas: 19 e 20 de dezembro de 2026. Local: Estádio Municipal Domingos da Silva (SC-449/Rodovia José Tiscoski, 1510, ao lado da Lagoa da Terneira), Balneário Gaivota (SC). Apoio: Prefeitura de Balneário Gaivota.",
+      "Por Jorge Pimentel — Portal LivreSom. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita",
     "data": "2026-12-17",
     "hora": "11:00",

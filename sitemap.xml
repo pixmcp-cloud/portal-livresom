@@ -91,6 +91,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -2113,6 +2119,57 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/cidades/ararangua.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/arroio-do-silva.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/criciuma.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/ermo.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/gaivota.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/jacinto-machado.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/maracaja.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/meleiro.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/morro-grande.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/passo-de-torres.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/praia-grande.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/santa-rosa-do-sul.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/sao-joao-do-sul.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/sombrio.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/timbe-do-sul.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/torres.html</loc>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/cidades/turvo.html</loc>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/pf-buscas-ibaneis-rocha-caso-master-brb-passaportes.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -3009,56 +3066,5 @@
   <url>
     <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
     <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/ararangua.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/arroio-do-silva.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/gaivota.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/criciuma.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/ermo.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/jacinto-machado.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/maracaja.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/meleiro.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/morro-grande.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/passo-de-torres.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/praia-grande.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/santa-rosa-do-sul.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/sao-joao-do-sul.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/sombrio.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/timbe-do-sul.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/torres.html</loc>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/cidades/turvo.html</loc>
   </url>
 </urlset>

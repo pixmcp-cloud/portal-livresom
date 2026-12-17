@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 11:03:13 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:40:24 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Gaivota recebe o 2º Hard Roía nos dias 19 e 20 de dezembro no Estádio Domingos da Silva</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.html</guid>
+<pubDate>Thu, 17 Dec 2026 11:37:00 -0300</pubDate>
+<dc:creator>Jorge Pimentel</dc:creator>
+<category>Esporte</category>
+<category>Balneário Gaivota</category>
+<description>Enduro para trilheiros reúne pilotos de várias cidades da região no sábado e no domingo, com Circuito Kids, show à noite e competições a partir das 9h30 de domingo. ⏳ Validade desta agenda: 2º Hard Roía no sábado e no domingo, 19 e 20 de dezembro de 2026, no Estádio Municipal Domingos da Silva, em Balneário Gaivota.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.webp" length="104306" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio se despede do policial civil Edevaldo Scheffer Ramos; velório é nesta quinta, das 13h às 17h, na Guarita</title>
 <link>https://portal.livresom.com/noticias/sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita.html</link>
@@ -599,18 +611,6 @@
 <description>Certificação reconhece o trabalho de educação para as relações étnico-raciais nas escolas municipais e a implementação das leis que tratam da história e da cultura afro-brasileira e indígena. A Rede Municipal de Ensino de Criciúma foi certificada pela segunda vez com o Selo Petronilha Beatriz Gonçalves e Silva, do Ministério da Educação. O reconhecimento, concedido por meio da Secretaria Nacional de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão, a Secadi, premia o compromisso do município com a Educação para as Relações Étnico-Raciais e com a implementação das Leis nº 10.639, de 2003, e nº 11.645, de 2008.</description>
 <enclosure url="https://portal.livresom.com/images/sala-aula-leitura-cultura-afro-indigena-criancas-20261216.webp" length="111402" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sala-aula-leitura-cultura-afro-indigena-criancas-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Passo de Torres suspende prazos dos processos administrativos de 20 de dezembro a 6 de janeiro</title>
-<link>https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Passo de Torres</category>
-<description>Decreto nº 1.054/2026, do prefeito Valmir Augusto Rodrigues, acompanha o recesso do Judiciário; quem tem processo em tramitação na Prefeitura ganha o período sem contagem de prazo. ⏳ Validade deste serviço: suspensão dos prazos administrativos de domingo, 20/12/2026, a quarta-feira, 06/01/2027 (Decreto nº 1.054, de 14/12/2026, Prefeitura de Passo de Torres). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/prefeitura-litoranea-fachada-bandeiras-porta-fechada-20261216.webp" length="111736" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/prefeitura-litoranea-fachada-bandeiras-porta-fechada-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
