@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 15:02:50 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:02:49 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Timbé do Sul vai ganhar parque infantil de 609 m² no centro, com investimento de R$ 497 mil</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.html</guid>
+<pubDate>Thu, 17 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidades</category>
+<category>Timbé do Sul</category>
+<description>Ordem de serviço foi assinada na segunda-feira (14); espaço na Rua Zelindo Savi, ao lado da Câmara, terá três playgrounds, área coberta, bancos, iluminação e cercamento total. Timbé do Sul vai ganhar um novo espaço de lazer para as crianças e as famílias no centro da cidade. A ordem de serviço para a construção do parque infantil foi assinada na manhã de segunda-feira (14), na Prefeitura, e a obra deve começar nos próximos dias, segundo a administração municipal.</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.webp" length="117978" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Meleiro pavimenta mais de 1 km de vias na Boa Vista, em direção à ponte da divisa com Turvo</title>
 <link>https://portal.livresom.com/noticias/meleiro-pavimentacao-boa-vista-mel-255-mel-469-ponte-turvo.html</link>
@@ -599,18 +611,6 @@
 <description>Investimento passa de R$ 13 milhões nas regionais de Criciúma e Tubarão; equipes de Sombrio, Araranguá e Criciúma atuarão integradas durante a temporada. A Celesc está reforçando a operação, a manutenção e a infraestrutura da rede elétrica no litoral Sul de Santa Catarina para a temporada de verão, com investimentos superiores a R$ 13 milhões nas regiões atendidas pelas regionais de Criciúma e Tubarão. O planejamento concentra esforços nos municípios litorâneos e nos circuitos que abastecem os balneários, onde o aumento da população e da demanda por energia é mais expressivo nos meses de calor.</description>
 <enclosure url="https://portal.livresom.com/images/eletricista-rede-balneario-litoral-sul-20261216.webp" length="109276" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/eletricista-rede-balneario-litoral-sul-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres vai sediar etapa da WSL no Circuito Banco do Brasil de Surfe 2027</title>
-<link>https://portal.livresom.com/noticias/torres-sede-etapa-wsl-circuito-banco-brasil-surfe-2027.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-sede-etapa-wsl-circuito-banco-brasil-surfe-2027.html</guid>
-<pubDate>Wed, 16 Dec 2026 15:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Torres</category>
-<description>Prefeitura assinou carta acordo com a World Surf League e a Federação Gaúcha de Surf; etapa vale pelo Qualifying Series, a divisão de acesso da liga mundial. Torres será cidade-sede de uma etapa da World Surf League, a WSL, em 2027. O prefeito Delci Dimer, o vice-prefeito André Pozzi, o secretário municipal de Turismo, Gabriel de Mello, e o secretário municipal da Cultura e do Esporte, Gilberto Thumé Beier, assinaram a Carta Acordo de Intenções e Compromissos para a realização da etapa Torres/RS do Circuito Banco do Brasil de Surfe 2027, promovida pela WSL. O ato contou com o tour manager da liga, Marcel Miranda, e os representantes da Federação Gaúcha de Surf, Uilian Barra e Fernando Cunha.</description>
-<enclosure url="https://portal.livresom.com/images/surfista-onda-verde-falesias-torres-20261216.webp" length="109356" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/surfista-onda-verde-falesias-torres-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
