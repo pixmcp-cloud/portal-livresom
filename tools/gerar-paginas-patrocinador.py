@@ -143,8 +143,8 @@ def pagina(ad):
     if p.get("wpp_icone"):
         botao_wpp = f'<a class="pl-btn pl-wpp-icone" href="{wpp}" target="_blank" rel="noopener sponsored" aria-label="Pedir pelo WhatsApp" title="Pedir pelo WhatsApp">{WPP_ICON}</a>'
     else:
-        botao_wpp = f'<a class="pl-btn" href="{wpp}" target="_blank" rel="noopener">{WPP_ICON}Falar agora</a>'
-    acoes = f'<div class="pl-acoes">{botao_wpp}{insta}</div>' if (p.get("wpp_icone") or insta) else f'<p>{botao_wpp}</p>'
+        botao_wpp = f'<a class="pl-btn" href="{wpp}" target="_blank" rel="noopener sponsored">{WPP_ICON}{html.escape(p.get("wpp_texto") or "Falar agora")}</a>'
+    acoes = f'<div class="pl-acoes">{botao_wpp}{insta}</div>' if (p.get("wpp_icone") or insta or p.get("wpp_texto")) else f'<p>{botao_wpp}</p>'
     site = (f'<p><a class="pl-btn pl-btn-site" href="{p["site"]}" target="_blank" '
             f'rel="noopener sponsored">Conhecer o site</a></p>') if p.get("site") else ""
     compartilhar = ""
