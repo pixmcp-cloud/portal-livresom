@@ -91,6 +91,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-17.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/alesc-aprova-pl-ze-milton-hospitais-cnd-2027-amesc.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-vale-uniforme-2027-cartao-lojas-cidade.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/mirae-sc-lei-microrregiao-agua-esgoto-amesc-recursos-federais.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>

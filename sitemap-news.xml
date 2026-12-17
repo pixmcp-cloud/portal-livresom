@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-17.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: quinta firme e de sol no litoral, sexta com calor de até 35°C e temporais — quinta-feira, 17/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/alesc-aprova-pl-ze-milton-hospitais-cnd-2027-amesc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:00:00-03:00</news:publication_date>
+      <news:title>Alesc aprova projeto de Zé Milton que prorroga até 2027 a dispensa de certidão negativa para hospitais receberem recursos do Estado</news:title>
+      <news:keywords>AMESC, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-vale-uniforme-2027-cartao-lojas-cidade.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:00:00-03:00</news:publication_date>
+      <news:title>Turvo implanta o Vale-Uniforme em 2027: pais compram o uniforme escolar com cartão nas lojas da cidade</news:title>
+      <news:keywords>Turvo, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/mirae-sc-lei-microrregiao-agua-esgoto-amesc-recursos-federais.html</loc>
     <news:news>
       <news:publication>
@@ -802,18 +838,6 @@
       <news:publication_date>2026-12-15T11:00:00-03:00</news:publication_date>
       <news:title>Operação Metástase cumpre mandados em Torres e prende 34 em ação contra facção do Vale dos Sinos</news:title>
       <news:keywords>Torres, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-15.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: terça instável com risco baixo no sul, bloqueio na SC-447 e nova Mesa da Câmara de Sombrio — terça-feira, 15/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>
