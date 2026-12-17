@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/cine-mais-arte-sombrio-programacao-semana-17-23-dezembro-vingadores.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:00-03:00</news:publication_date>
+      <news:title>Cine Mais Arte de Sombrio divulga a programação da semana de 17 a 23 de dezembro, com Vingadores em cartaz</news:title>
+      <news:keywords>Sombrio, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-entrega-distribuidor-adubo-sementes-plaina-agrisul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:00-03:00</news:publication_date>
+      <news:title>Santa Rosa do Sul entrega distribuidor de adubo e sementes e plaina agrícola à Agrisul</news:title>
+      <news:keywords>Santa Rosa do Sul, Agricultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:00-03:00</news:publication_date>
+      <news:title>Vigilância Sanitária de Timbé do Sul intensifica a fiscalização de terrenos com mato alto, com prazo de 30 dias para limpar</news:title>
+      <news:keywords>Timbé do Sul, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-cidade-multiplica-verao-100-mil-inverno-15-mil.html</loc>
     <news:news>
       <news:publication>
@@ -814,30 +850,6 @@
       <news:publication_date>2026-12-14T23:00:00-03:00</news:publication_date>
       <news:title>Prefeitos da AMESC se reúnem na quinta-feira (17), em Araranguá, para eleger os conselhos do CISAMESC</news:title>
       <news:keywords>Araranguá, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T22:00:00-03:00</news:publication_date>
-      <news:title>Jovem de 19 anos é preso por dupla tentativa de homicídio na Vila Samaria, em Araranguá</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T22:00:00-03:00</news:publication_date>
-      <news:title>Mediação no TRT: IBSaúde aponta passivo de cerca de R$ 5 milhões com médicos do Hospital de Torres</news:title>
-      <news:keywords>Torres, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>
