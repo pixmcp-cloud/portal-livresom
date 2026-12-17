@@ -35,6 +35,44 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-cidade-multiplica-verao-100-mil-inverno-15-mil",
+    "titulo": "A cidade que multiplica no verão: Gaivota passa de 100 mil pessoas na temporada e volta a 15,6 mil moradores",
+    "subtitulo": "Censo 2022 contou 15.669 moradores e 45% das casas de uso ocasional; na temporada, a Prefeitura estima população superior a 100 mil pessoas nos 23 km da maior orla de Santa Catarina",
+    "resumo": "Censo 2022 contou 15.669 moradores e 45% das casas de uso ocasional; na temporada, a Prefeitura estima população superior a 100 mil pessoas nos 23 km da maior o",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "categoria": "Curiosidades",
+    "categoria_key": "curiosidades",
+    "data": "2026-12-16",
+    "hora": "21:20",
+    "imagem": "balneario-gaivota-praia-lotada-verao-aerea-20261216.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_nome": "IBGE, Censo Demográfico 2022 e Estimativas de População 2026; Prefeitura de Balneário Gaivota",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 199,
+    "img_alt": "Vista aérea da praia de Balneário Gaivota lotada no verão, com guarda-sóis coloridos, passarelas sobre as dunas e casas ao longo da orla",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "label": "Curiosidades · Balneário Gaivota · 16/12, 21:20",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "Balneário Gaivota é uma cidade que muda de tamanho conforme a estação. No verão, a Prefeitura estima uma população superior a 100 mil pessoas. Quando a temporada acaba, a cidade volta ao ritmo de um município de menos de 16 mil moradores.",
+      "O Censo Demográfico de 2022, do IBGE, contou 15.669 moradores em Balneário Gaivota. A estimativa mais recente do instituto, para 2026, é de 18.651 habitantes — crescimento rápido, mas ainda muito longe da multidão que ocupa a orla entre dezembro e fevereiro.",
+      "O segredo dessa transformação está nas casas de veraneio. No Censo de 2022, 45% dos domicílios particulares permanentes do município eram de uso ocasional: 5.600 imóveis de um total de 12.420, usados principalmente para férias e temporada. Quase metade da cidade passa boa parte do ano esperando o verão para acordar.",
+      "A multidão se espalha por 23 quilômetros de praia, a maior orla de Santa Catarina, segundo a Prefeitura. É uma faixa de areia contínua, cortada pelas passarelas de madeira sobre as dunas que deram à cidade o apelido de Praia das Passarelas e ajudam a preservar a restinga.",
+      "No inverno, o cenário inverte: areia quase vazia, casas fechadas e o silêncio de uma cidade pequena. No verão, bares, mercados, ruas e a faixa de areia trabalham em ritmo de cidade grande. É esse contraste que faz de Balneário Gaivota um dos retratos mais curiosos do litoral sul catarinense.",
+      "E você: prefere a Gaivota do verão, cheia de gente, ou a do inverno, com a praia quase só para você?",
+      "Por Maikon Cristian — Portal LivreSom. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-inaugura-familia-acolhedora-sexta-turimar",
     "titulo": "Balneário Gaivota inaugura o Serviço de Acolhimento em Família Acolhedora nesta sexta, no Turimar",
     "subtitulo": "Ato aberto à população será às 14h, na Rua Espírito Santo, nº 1125; serviço garante proteção, cuidado e lar temporário para crianças e adolescentes em situação de risco",
