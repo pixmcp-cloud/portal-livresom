@@ -272,8 +272,11 @@
      "Exclusividade LivreSom para o seu negócio"
     ],
     "chamada": "Jingle profissional grátis este mês!",
+    "compartilhar": true,
     "foto": "/jingle-livresom-arte-oficial-20261215-v2-1200.webp",
     "foto_alt": "Arte oficial Jingle Grátis LivreSom — Duster carro de som",
+    "hero": "/jingle-livresom-arte-oficial-20261215-v2-1200.webp",
+    "hero_srcset": "/jingle-livresom-arte-oficial-20261215-v2-800.webp 800w, /jingle-livresom-arte-oficial-20261215-v2-1200.webp 1200w, /jingle-livresom-arte-oficial-20261215-v2.webp 1344w",
     "modelos_jingle": [
      {
       "audio": "/audios/jingles/farmacia-super-popular.mp3",
@@ -325,16 +328,90 @@
      }
     ],
     "texto": "Atenção, comerciantes: vocês foram pegos no pulo! A LivreSom grava o jingle profissional do seu negócio de presente este mês — você só paga a divulgação no nosso carro de som, rodando pelas ruas de Sombrio, Balneário Gaivota e toda a região. Exclusividade LivreSom para o seu negócio, com respeito ao cliente e impacto real de marketing (consulte regras).",
-    "wpp": "Olá, LivreSom! Quero o jingle profissional grátis e divulgar meu negócio no carro de som.",
-    "compartilhar": true,
-    "hero": "/jingle-livresom-arte-oficial-20261215-v2-1200.webp",
-    "hero_srcset": "/jingle-livresom-arte-oficial-20261215-v2-800.webp 800w, /jingle-livresom-arte-oficial-20261215-v2-1200.webp 1200w, /jingle-livresom-arte-oficial-20261215-v2.webp 1344w"
+    "wpp": "Olá, LivreSom! Quero o jingle profissional grátis e divulgar meu negócio no carro de som."
    },
    "rotulo": "Publicidade",
    "srcset": "/banner-jingle-livresom-20261215-v2-800.webp 800w, /banner-jingle-livresom-20261215-v2-1200.webp 1200w, /banner-jingle-livresom-20261215-v2.webp 1493w",
    "sub": "A gente grava o seu jingle e você só paga a divulgação no carro de som LivreSom",
    "tema": "azul",
    "titulo": "Jingle profissional grátis este mês!"
+  },
+  {
+   "alt": "Patrola Lanches — o melhor xis da região, delivery em Balneário Gaivota SC",
+   "ativo": true,
+   "cta": "Pedir agora",
+   "duracao": 3,
+   "espacos": [
+    "coluna-pimentel"
+   ],
+   "href": "/patrocinador/patrola-lanches.html",
+   "id": "patrola-lanches",
+   "imagem": "/banner-patrola-lanches-20261217-1200.webp",
+   "pagina": {
+    "beneficios": [
+     "Xis Patrola, o famoso da casa",
+     "Xis Patrola caramelizado",
+     "Xis Calabresa",
+     "Sabor que vicia, do primeiro ao último pedaço"
+    ],
+    "chamada": "Patrola Lanches",
+    "galeria": [
+     {
+      "alt": "Xis Patrola montado na tábua — peça o seu agora",
+      "legenda": "Peça o seu agora",
+      "src": "/patrola-lanches-peca-o-seu-20261217.webp"
+     },
+     {
+      "alt": "Xis com ovo e calabresa da Patrola Lanches",
+      "legenda": "Noite de lanche",
+      "src": "/patrola-lanches-noite-de-lanche-20261217.webp"
+     },
+     {
+      "alt": "Xis Patrola aberto, com carne, ovo e salada",
+      "legenda": "O famoso Xis Patrola",
+      "src": "/patrola-lanches-xis-patrola-20261217.webp"
+     },
+     {
+      "alt": "Xis Calabresa da Patrola Lanches",
+      "legenda": "Xis Calabresa",
+      "src": "/patrola-lanches-xis-calabresa-20261217.webp"
+     }
+    ],
+    "hero": "/banner-patrola-lanches-20261217-1200.webp",
+    "hero_alt": "Patrola Lanches — Balneário Gaivota SC",
+    "hero_dim": "width=\"1200\" height=\"337\"",
+    "hero_srcset": "/banner-patrola-lanches-20261217-800.webp 800w, /banner-patrola-lanches-20261217-1200.webp 1200w, /banner-patrola-lanches-20261217.webp 1493w",
+    "info": [
+     {
+      "rotulo": "Onde",
+      "valor": "Balneário Gaivota SC — somente delivery"
+     },
+     {
+      "rotulo": "Entrega",
+      "valor": "Balneário Gaivota e Lagoa de Fora"
+     },
+     {
+      "rotulo": "Horário",
+      "valor": "Terça a domingo, das 18h30 às 23h30"
+     },
+     {
+      "rotulo": "Pedidos",
+      "valor": "Pelo WhatsApp, no botão verde aqui da página"
+     }
+    ],
+    "instagram": "https://www.instagram.com/patrola_lanches/",
+    "logo": "/patrola-lanches-logo-20261217.webp",
+    "og": "https://portal.livresom.com/og-patrocinador-patrola-lanches-20261217-v1.jpg",
+    "texto": "Bateu aquela fome de noite em Balneário Gaivota? A Patrola Lanches entrega na sua casa o xis que a região já conhece pelo sabor que vicia: lanche grande, bem montado, com carne suculenta, ovo, salada fresquinha e aquele capricho que faz sorrir na primeira mordida. É só chamar no WhatsApp, escolher o seu — o famoso Xis Patrola, o caramelizado ou o de calabresa — e esperar a entrega chegar quentinha.",
+    "wpp": "Olá, Patrola Lanches! Vi vocês no Portal LivreSom e quero pedir um lanche.",
+    "wpp_icone": true,
+    "wpp_numero": "5548996318213"
+   },
+   "rotulo": "Patrocínio da coluna",
+   "srcset": "/banner-patrola-lanches-20261217-800.webp 800w, /banner-patrola-lanches-20261217-1200.webp 1200w, /banner-patrola-lanches-20261217.webp 1493w",
+   "sub": "O melhor xis da região, sabor que vicia — delivery em Balneário Gaivota, ter a dom das 18h30 às 23h30",
+   "tema": "claro",
+   "titulo": "Patrola Lanches"
   }
  ],
  "descricao": "Publicidade do Portal LivreSom em carrossel (ordem do Maikon, 14/12/2026 23:43): varios anuncios alternando no mesmo espaco, SEM LIMITE de quantidade. Para adicionar um anuncio, acrescente um item em \"anuncios\" com ativo=true e os espacos onde ele aparece: \"rodape\" (banner fixo), \"feed\" (abaixo da materia fixada), \"materia\" (dentro da materia) e \"colunista\" (rodape da area Colunistas). Anuncio com imagem: preencher imagem/srcset/alt. Sem imagem: titulo/sub/cta viram o cartao. duracao = segundos na tela (3 para todos, ordem do Maikon 14/12/2026 23:48; pausa ao interagir)."
