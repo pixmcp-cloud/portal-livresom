@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-calendario-fiscal-2027-iptu-cota-unica-15-marco-desconto-20.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:00:00-03:00</news:publication_date>
+      <news:title>Sombrio define o calendário fiscal de 2027: IPTU em cota única com 20% de desconto vence em 15 de março</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:00:00-03:00</news:publication_date>
+      <news:title>Pronto-Socorro do Hospital Dom Joaquim terá gestão do Instituto Maria Schmitt, com R$ 4 milhões por oito meses</news:title>
+      <news:keywords>Sombrio, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:00:00-03:00</news:publication_date>
+      <news:title>Torres recebe jornalistas de turismo nesta quinta e sexta para mostrar a cidade além do verão</news:title>
+      <news:keywords>Torres, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-17.html</loc>
     <news:news>
       <news:publication>
