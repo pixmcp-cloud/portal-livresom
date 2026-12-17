@@ -52,6 +52,19 @@ CSS = """
 .pl-jingle audio{display:none}
 @media(max-width:560px){.pl-jingle{gap:12px;padding:14px}.pl-play{width:58px;height:58px;font-size:24px}.pl-jingle .nome{font-size:17px}}
 @media(max-width:560px){.pl-beneficios{grid-template-columns:1fr}}
+.pl-logo{display:block;width:min(300px,70vw);height:auto;margin:6px auto 4px;border-radius:18px}
+.pl-galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0}
+.pl-galeria figure{margin:0}.pl-galeria img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.pl-galeria figcaption{text-align:center;font-weight:800;margin-top:7px}
+.pl-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:20px 0}
+.pl-info div{border:1px solid #8886;border-top:4px solid #f5a623;border-radius:12px;padding:14px 16px}
+.pl-info span{display:block;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;opacity:.65;margin-bottom:4px}
+.pl-info strong{display:block;line-height:1.35}
+.pl-acoes{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;margin:22px 0 6px}.pl-acoes .pl-btn{margin:0}
+.pl-wpp-icone{width:64px;height:64px;padding:0;border-radius:50%}
+.pl-wpp-icone svg{width:30px;height:30px}
+.pl-btn-insta{background:linear-gradient(135deg,#833ab4,#fd1d1d 55%,#fcb045);box-shadow:0 6px 18px rgba(253,29,29,.35)}
+@media(max-width:560px){.pl-galeria{grid-template-columns:repeat(2,1fr)}.pl-info{grid-template-columns:1fr}}
 """
 
 def pagina(ad):
@@ -62,13 +75,13 @@ def pagina(ad):
     if ad.get("imagem"):
         hero_src = p.get("hero") or ad["imagem"]  # arte oficial no topo (Maikon 15/12 01:28)
         hero_set = p.get("hero_srcset") or ad.get("srcset")
-        hero_dim = 'width="1344" height="756"' if p.get("hero") else 'width="1493" height="300"'
+        hero_dim = p.get("hero_dim") or ('width="1344" height="756"' if p.get("hero") else 'width="1493" height="300"')
         hero = (f'<figure class="pl-hero"><img src="{hero_src}"'
                 + (f' srcset="{hero_set}"' if hero_set else "")
                 + f' sizes="(max-width:900px) 100vw, 860px" {hero_dim} '
-                  f'fetchpriority="high" alt="{html.escape(ad.get("alt") or ad["titulo"])}"></figure>')
+                  f'fetchpriority="high" alt="{html.escape(p.get("hero_alt") or ad.get("alt") or ad["titulo"])}"></figure>')
         og_ver = "v3" if p.get("hero") else "v2"  # OG arte oficial nome novo (Maikon 15/12 01:28)
-        og_img = f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215-{og_ver}.jpg"
+        og_img = p.get("og") or f"https://portal.livresom.com/og-patrocinador-{ad['id']}-20261215-{og_ver}.jpg"
     else:
         hero = (f'<div class="pl-hero pl-hero-txt tema-{ad.get("tema","claro")}">'
                 f'<span class="rot">{html.escape(ad.get("rotulo","Publicidade"))}</span>'
@@ -116,7 +129,22 @@ def pagina(ad):
                    'if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration})})</script>')
     arte = (f'<figure class="pl-arte"><img src="{p["arte"]}" loading="lazy" alt="{html.escape(p.get("arte_alt") or titulo)}"></figure>') if p.get("arte") else ""
     foto = (f'<figure class="pl-foto"><img src="{p["foto"]}" loading="lazy" alt="{html.escape(p.get("foto_alt") or titulo)}"></figure>') if p.get("foto") else ""
-    wpp = "https://wa.me/5548999951729?text=" + urllib.parse.quote(p["wpp"])
+    wpp = "https://wa.me/" + str(p.get("wpp_numero") or "5548999951729") + "?text=" + urllib.parse.quote(p["wpp"])
+    logo = (f'<img class="pl-logo" src="{p["logo"]}" loading="lazy" alt="Logo {titulo}">') if p.get("logo") else ""
+    galeria = ""
+    if p.get("galeria"):
+        figs = "".join(f'<figure><img src="{i["src"]}" loading="lazy" width="756" height="1344" alt="{html.escape(i.get("alt") or titulo)}"><figcaption>{html.escape(i.get("legenda") or "")}</figcaption></figure>' for i in p["galeria"])
+        galeria = f'<div class="pl-galeria">{figs}</div>'
+    info = ""
+    if p.get("info"):
+        itens = "".join(f'<div><span>{html.escape(i["rotulo"])}</span><strong>{html.escape(i["valor"])}</strong></div>' for i in p["info"])
+        info = f'<div class="pl-info">{itens}</div>'
+    insta = (f'<a class="pl-btn pl-btn-insta" href="{p["instagram"]}" target="_blank" rel="noopener sponsored">Ver no Instagram</a>') if p.get("instagram") else ""
+    if p.get("wpp_icone"):
+        botao_wpp = f'<a class="pl-btn pl-wpp-icone" href="{wpp}" target="_blank" rel="noopener sponsored" aria-label="Pedir pelo WhatsApp" title="Pedir pelo WhatsApp">{WPP_ICON}</a>'
+    else:
+        botao_wpp = f'<a class="pl-btn" href="{wpp}" target="_blank" rel="noopener">{WPP_ICON}Falar agora</a>'
+    acoes = f'<div class="pl-acoes">{botao_wpp}{insta}</div>' if (p.get("wpp_icone") or insta) else f'<p>{botao_wpp}</p>'
     site = (f'<p><a class="pl-btn pl-btn-site" href="{p["site"]}" target="_blank" '
             f'rel="noopener sponsored">Conhecer o site</a></p>') if p.get("site") else ""
     compartilhar = ""
@@ -133,13 +161,13 @@ def pagina(ad):
                         'b.textContent="Link copiado!";setTimeout(function(){b.innerHTML=t},2200)})'
                         '.catch(function(){window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")})}'
                         'else{window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")}})</script>')
-    return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og_img}"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a">
+    return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og_img}"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RJLD45385F"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-RJLD45385F');</script>
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap">{hero}<p class="ed-kicker" style="text-align:center">{html.escape((ad.get("rotulo") or "Publicidade").upper())} · PORTAL LIVRESOM</p><h1>{titulo}</h1>
 <p>{html.escape(p["texto"])}</p>
-<div class="pl-beneficios">{beneficios}</div>{jingles}{arte}{foto}
-<p><a class="pl-btn" href="{wpp}" target="_blank" rel="noopener">{WPP_ICON}Falar agora</a></p>{compartilhar}{site}
+<div class="pl-beneficios">{beneficios}</div>{jingles}{arte}{foto}{galeria}{info}{logo}
+{acoes}{compartilhar}{site}
 <p class="pl-voltar"><a href="/">← Voltar para as notícias</a></p>
 </main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261215-tempos6e7" defer></script>
 </body></html>"""
