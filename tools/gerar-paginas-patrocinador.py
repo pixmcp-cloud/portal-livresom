@@ -127,6 +127,34 @@ def pagina(ad):
                    'else{a.pause();b.textContent="▶";card.classList.remove("tocando")}});'
                    'barra.addEventListener("click",function(e){var r=barra.getBoundingClientRect();'
                    'if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration})})</script>')
+    # Player de narração da propaganda (Maikon 17/12/2026 17:12): logo
+    # debaixo do texto publicitário, card premium do padrão da página de
+    # patrocinador com play dourado bem visível no celular.
+    narracao = ""
+    audio_meta = ""
+    if p.get("audio_narracao"):
+        an = p["audio_narracao"]
+        audio_meta = f'<meta name="portal:audio" content="{an["src"]}">'
+        narracao = (f'<div class="pl-jingle pl-narracao" role="region" aria-label="{html.escape(an.get("titulo") or "Ouça a propaganda")}">'
+                    f'<button class="pl-play" type="button" aria-label="Ouvir a propaganda de {titulo}">▶</button>'
+                    f'<span class="info"><span class="nome">🎧 {html.escape(an.get("titulo") or "Ouça a propaganda")}</span>'
+                    f'<span class="seg">{html.escape(an.get("subtitulo") or titulo)}</span>'
+                    f'<span class="pl-barra"><i></i></span><span class="pl-tempo">0:00 / 0:00</span></span>'
+                    f'<audio preload="metadata" src="{an["src"]}"></audio></div>'
+                    '<script>document.querySelectorAll(".pl-narracao").forEach(function(card){'
+                    'var a=card.querySelector("audio"),b=card.querySelector(".pl-play"),'
+                    'barra=card.querySelector(".pl-barra"),fill=barra.querySelector("i"),t=card.querySelector(".pl-tempo");'
+                    'function fmt(s){if(!isFinite(s))return"0:00";s=Math.floor(s);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}'
+                    'function upd(){t.textContent=fmt(a.currentTime)+" / "+fmt(a.duration);'
+                    'fill.style.width=(a.duration?a.currentTime/a.duration*100:0)+"%"}'
+                    'a.addEventListener("loadedmetadata",upd);a.addEventListener("timeupdate",upd);'
+                    'a.addEventListener("ended",function(){b.textContent="▶";card.classList.remove("tocando");upd()});'
+                    'b.addEventListener("click",function(){if(a.paused){'
+                    'document.querySelectorAll("audio").forEach(function(o){if(o!==a&&!o.paused)o.pause()});'
+                    'a.play();b.textContent="❚❚";card.classList.add("tocando")}'
+                    'else{a.pause();b.textContent="▶";card.classList.remove("tocando")}});'
+                    'barra.addEventListener("click",function(e){var r=barra.getBoundingClientRect();'
+                    'if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration})})</script>')
     arte = (f'<figure class="pl-arte"><img src="{p["arte"]}" loading="lazy" alt="{html.escape(p.get("arte_alt") or titulo)}"></figure>') if p.get("arte") else ""
     foto = (f'<figure class="pl-foto"><img src="{p["foto"]}" loading="lazy" alt="{html.escape(p.get("foto_alt") or titulo)}"></figure>') if p.get("foto") else ""
     wpp = "https://wa.me/" + str(p.get("wpp_numero") or "5548999951729") + "?text=" + urllib.parse.quote(p["wpp"])
@@ -161,11 +189,11 @@ def pagina(ad):
                         'b.textContent="Link copiado!";setTimeout(function(){b.innerHTML=t},2200)})'
                         '.catch(function(){window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")})}'
                         'else{window.open("https://wa.me/?text="+encodeURIComponent(titulo+" "+url),"_blank")}})</script>')
-    return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og_img}"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RJLD45385F"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-RJLD45385F');</script>
+    return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} | Portal LivreSom</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}"><meta property="og:title" content="{titulo} | Portal LivreSom"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og_img}">{audio_meta}<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=20261210-logo-largura"><link rel="stylesheet" href="/editorial.css?v=1"><link rel="stylesheet" href="/portal-nav.css?v=1"><style>{CSS}</style><meta name="theme-color" content="#0a0a0a"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RJLD45385F"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-RJLD45385F');</script>
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/portal-extras.css?v=20261212-extras1">
 <link rel="stylesheet" href="/portal-identidade.css?v=20261214-cabecalho1"><script src="/portal-identidade.js?v=20261214-cabecalho1"></script></head><body><header class="masthead"><div class="logo-row"><a href="/" class="logo"><img src="/logo-portal.webp?v=20261210-identidade-final2" alt="Portal LivreSom" style="display:block;width:min(440px,85vw);height:auto;margin:auto"></a><p class="tagline">O jornal do sul de Santa Catarina — região da AMESC</p></div><nav class="main-nav" aria-label="Navegação"><a class="nav-link" href="/">Início</a><a class="nav-link" href="/tempo.html">Tempo</a><a class="nav-link" href="/cidades.html">Cidades</a><a class="nav-link" href="/horoscopo.html">Horóscopo</a><a class="nav-link" href="/videos.html">Vídeos</a><a class="nav-link" href="/videos.html#tv-amesc">TV AMESC</a></nav></header><main class="pl-wrap">{hero}<p class="ed-kicker" style="text-align:center">{html.escape((ad.get("rotulo") or "Publicidade").upper())} · PORTAL LIVRESOM</p><h1>{titulo}</h1>
-<p>{html.escape(p["texto"])}</p>
+<p>{html.escape(p["texto"])}</p>{narracao}
 <div class="pl-beneficios">{beneficios}</div>{jingles}{arte}{foto}{galeria}{info}{logo}
 {acoes}{compartilhar}{site}
 <p class="pl-voltar"><a href="/">← Voltar para as notícias</a></p>
