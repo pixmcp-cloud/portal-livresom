@@ -349,6 +349,11 @@
    "id": "patrola-lanches",
    "imagem": "/banner-patrola-lanches-20261217-1200.webp",
    "pagina": {
+    "audio_narracao": {
+     "src": "/audios/patrola-lanches-20261217.mp3",
+     "subtitulo": "Patrola Lanches · sabor que vicia",
+     "titulo": "Ouça a propaganda"
+    },
     "beneficios": [
      "Xis Patrola, o famoso da casa",
      "Xis Patrola caramelizado",
