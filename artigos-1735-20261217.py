@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Edição 17:35 de 17/12/2026 Brasil e Mundo (7 matérias). Fora do feed AMESC."""
+import html as H, json, re, subprocess, sys
+from pathlib import Path
+from urllib.parse import quote
+from PIL import Image
+BASE = Path.home() / "workspace/portal-livresom"
+sys.path.insert(0, str(BASE))
+from importlib import import_module
+ARTIGOS = import_module("artigos-1735-20261217-dados").ARTIGOS
+DATA_ISO = "2026-12-17T17:35:00-03:00"; HORA = "17:35"
+VOZ = "avocado_v2:vd2_suave_cello"  # Astonished Cello, exclusiva da sessão
+
+def esc(s): return H.escape(s, quote=True)
+
+def imagem(a):
+    src = sorted((BASE / "capas-raw-1735-20261217" / a["raw"]).glob("*.*"))[0] if False else [x for x in sorted((BASE / "capas-raw-1735-20261217" / a["raw"]).glob("*.*")) if x.suffix.lower() in (".webp",".jpg",".jpeg",".png")][0]; dst = BASE / "images" / a["img"]
+    im = Image.open(src).convert("RGB")
+    w, h = im.size; alvo = 1200/800
+    if w/h > alvo:
+        nw = int(h*alvo); x = (w-nw)//2; im = im.crop((x,0,x+nw,h))
+    else:
+        nh = int(w/alvo); y = (h-nh)//2; im = im.crop((0,y,w,y+nh))
+    im = im.resize((1200,800), Image.LANCZOS)
+    for q in (82,76,70,64,58,52,46):
+        im.save(dst, "WEBP", quality=q, method=6)
+        if dst.stat().st_size <= 120_000: break
+    print("capa", dst.name, dst.stat().st_size, flush=True)
+
+def audio(a):
+    dst = BASE / "audios" / f"{a['slug']}.mp3"
+    if dst.exists(): print("audio existe", dst.name); return
+    bruto = dst.with_name(".bruto-" + dst.name)
+    texto = a["titulo"] + ". " + " ".join(a["corpo"]) + " Por Máikon Cristian, Portal LivreSom. Narração: repórter do Portal LivreSom."
+    x = subprocess.run(["/opt/hatch/bin/tts","speak","--output",str(bruto),"--text-stdin",
+                        "--language","pt_BR","--voice",VOZ],
+                       input=texto, capture_output=True, text=True, timeout=900)
+    print("tts", a["slug"], x.stdout[:300], flush=True)
+    assert x.returncode == 0 and bruto.exists(), (x.returncode, x.stderr[:400])
+    y = subprocess.run(["python3", str(Path.home()/"workspace/scripts/prefixar-sinal-portal.py"),
+                        str(bruto), str(dst)], capture_output=True, text=True, timeout=300)
+    assert y.returncode == 0, y.stderr[:400]
+    bruto.unlink(); print("audio", dst.name, dst.stat().st_size, flush=True)
+
+# Template clonado da matéria da estreia (identidade homologada, menu PC/tablet 1 linha, nav v8)
+tpl = (BASE/"brasil-e-mundo/moraes-rejeita-suspender-processo-calunia-flavio-bolsonaro-lula.html").read_text(encoding="utf-8")
+head_extra = tpl.split('<meta name="portal:audio"')[1].split("</head>")[0]
+head_extra = head_extra.split("\n",1)[1]  # depois da meta de áudio
+masthead = re.search(r"<header class=\"masthead\">.*?</header>", tpl, re.S).group(0)
+footer = re.search(r"<footer class=\"footer\">.*?</footer>", tpl, re.S).group(0)
+scripts = tpl.split("</footer>")[1].replace("</body>","").replace("</html>","").strip()
+
+def pagina(a, outros):
+    url = f"https://portal.livresom.com/brasil-e-mundo/{a['slug']}.html"
+    img_url = f"https://portal.livresom.com/images/{a['img']}"
+    corpo = "\n".join(f"        <p>{esc(p)}</p>" for p in a["corpo"])
+    rel = "\n".join(f'''        <article class="bm-card" data-cat="{o['cat']}">
+          <span class="bm-selo">🌎 {esc(o['cat_label'])} · 17/12, {HORA}</span>
+          <h3><a href="/brasil-e-mundo/{o['slug']}.html">{esc(o['titulo'])}</a></h3>
+        </article>''' for o in outros[:3])
+    ld = {"@context":"https://schema.org","@type":"NewsArticle",
+      "mainEntityOfPage":{"@type":"WebPage","@id":url},"headline":a["titulo"],
+      "description":a["subtitulo"],"image":[img_url],"datePublished":DATA_ISO,"dateModified":DATA_ISO,
+      "author":{"@type":"Person","name":"Maikon Cristian",
+        "@id":"https://portal.livresom.com/autor-maikon-cristian.html#person",
+        "url":"https://portal.livresom.com/autor-maikon-cristian.html"},
+      "publisher":{"@type":"NewsMediaOrganization","@id":"https://portal.livresom.com/#organization",
+        "name":"Portal LivreSom","url":"https://portal.livresom.com",
+        "logo":{"@type":"ImageObject","url":"https://portal.livresom.com/images/logo-portal.png"},
+        "sameAs":["https://www.instagram.com/portal.livresom/"]},
+      "articleSection":a["cat_label"],"inLanguage":"pt-BR"}
+    share = "https://wa.me/?text=" + quote(a["titulo"] + " — Portal LivreSom " + url)
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(a['titulo'])} — Portal LivreSom</title>
+<meta name="description" content="{esc(a['subtitulo'])}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Portal LivreSom">
+<meta property="og:title" content="{esc(a['titulo'])}">
+<meta property="og:description" content="{esc(a['subtitulo'])}">
+<meta property="og:image" content="{img_url}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<meta property="og:url" content="{url}">
+<meta property="article:published_time" content="{DATA_ISO}">
+<meta property="article:section" content="{esc(a['cat_label'])}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(a['titulo'])}">
+<meta name="twitter:description" content="{esc(a['subtitulo'])}">
+<meta name="twitter:image" content="{img_url}">
+<script type="application/ld+json">
+{json.dumps(ld, ensure_ascii=False, indent=2)}
+</script>
+<meta name="portal:audio" content="/audios/{a['slug']}.mp3">
+{head_extra}</head>
+<body id="inicio">
+{masthead}
+<main class="layout artigo-layout">
+  <article class="artigo">
+    <nav class="breadcrumb" aria-label="Você está aqui">
+      <a href="/index.html">Início</a> / <a href="/brasil-e-mundo.html">Brasil e Mundo</a> / {esc(a['cat_label'])}
+    </nav>
+    <div class="bm-hero bm-banner" style="padding:18px 20px;margin:14px 0">
+      <h2 style="font-size:clamp(22px,5vw,34px);margin:0">BRASIL E MUNDO — <span>Só o que é relevante.</span></h2>
+    </div>
+    <span class="section-label">{esc(a['cat_label'])} · 17/12, {HORA}</span>
+    <h1>{esc(a['titulo'])}</h1>
+    <p class="artigo-subtitulo">{esc(a['subtitulo'])}</p>
+    <p class="byline">Por <a href="/autor-maikon-cristian.html">Maikon Cristian</a> — Portal LivreSom</p>
+    <p class="artigo-data">17 de dezembro de 2026, às {HORA}</p>
+    <figure class="artigo-cover">
+      <img src="/images/{a['img']}" alt="{esc(a['alt'])}">
+      <figcaption>{esc(a.get("credito","Imagem ilustrativa"))}</figcaption>
+    </figure>
+    <div class="artigo-corpo">
+{corpo}
+        <p>Por Maikon Cristian — Portal LivreSom. Narração: repórter do Portal LivreSom.</p>
+    </div>
+    <p class="source fonte-box">Fonte: {esc(a['fonte_nome'])}</p>
+    <div class="share-row">
+      <a class="whatsapp-share" href="{share}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
+      <a class="voltar-portal" href="/brasil-e-mundo.html">← Brasil e Mundo</a>
+    </div>
+  </article>
+  <section class="relacionadas">
+    <h2 class="section-title"><span>Mais de Brasil e Mundo</span></h2>
+{rel}
+  </section>
+</main>
+{footer}
+{scripts}
+</body>
+</html>
+"""
+
+def main():
+    for a in ARTIGOS: imagem(a)
+    for a in ARTIGOS: audio(a)
+    for a in ARTIGOS:
+        outros = [o for o in ARTIGOS if o is not a]
+        (BASE/"brasil-e-mundo"/f"{a['slug']}.html").write_text(pagina(a,outros), encoding="utf-8")
+    # brasil-mundo.json: novas na frente
+    dados = json.loads((BASE/"brasil-mundo.json").read_text(encoding="utf-8"))
+    slugs = {d["slug"] for d in dados}
+    novas = [{"slug":a["slug"],"categoria":a["cat"],"titulo":a["titulo"],"subtitulo":a["subtitulo"],
+              "imagem":f"/images/{a['img']}","url":f"/brasil-e-mundo/{a['slug']}.html",
+              "audio":f"/audios/{a['slug']}.mp3","data":DATA_ISO,
+              "fonte":a["fonte_nome"],"fonte_url":a["fonte_url"]}
+             for a in ARTIGOS if a["slug"] not in slugs]
+    dados = novas + dados
+    (BASE/"brasil-mundo.json").write_text(json.dumps(dados,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print("brasil-mundo.json", len(dados))
+    # Cards no topo da lista da área (preserva capa oficial/abas/responsivo)
+    area = (BASE/"brasil-e-mundo.html").read_text(encoding="utf-8")
+    cards = "\n".join(f'''      <article class="bm-card" data-cat="{a['cat']}" data-dia="2026-12-17" data-slug="{a['slug']}">
+        <a href="/brasil-e-mundo/{a['slug']}.html"><img src="/images/{a['img']}" alt="{esc(a['alt'])}" loading="lazy"></a>
+        <p class="img-caption">{esc(a.get("credito","Imagem ilustrativa"))}</p>
+        <span class="bm-selo">🌎 {esc(a['cat_label'])} · 17/12, {HORA}</span>
+        <h3><a href="/brasil-e-mundo/{a['slug']}.html">{esc(a['titulo'])}</a></h3>
+        <p>{esc(a['subtitulo'])}</p>
+        <p class="byline">Por Maikon Cristian — Portal LivreSom</p>
+      </article>''' for a in ARTIGOS if a["slug"] not in area)
+    marca = '<section class="bm-lista" aria-label="Notícias de Brasil e Mundo">'
+    assert marca in area
+    if cards: area = area.replace(marca, marca+"\n"+cards, 1)
+    (BASE/"brasil-e-mundo.html").write_text(area, encoding="utf-8")
+    # Sitemap
+    sm = (BASE/"sitemap.xml").read_text(encoding="utf-8"); add=""
+    for a in ARTIGOS:
+        u = f"https://portal.livresom.com/brasil-e-mundo/{a['slug']}.html"
+        if u not in sm:
+            add += (f"  <url>\n    <loc>{u}</loc>\n    <lastmod>2026-12-17</lastmod>\n"
+                    f"    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>\n")
+    if add:
+        assert "</urlset>" in sm
+        (BASE/"sitemap.xml").write_text(sm.replace("</urlset>",add+"</urlset>",1),encoding="utf-8")
+    print("OK 7 matérias 17:35")
+
+if __name__ == "__main__": main()
