@@ -165,6 +165,15 @@
   }
   /* Monta o carrossel num espaço. Sem limite: quantos anúncios houver
      na lista para aquele espaço, todos alternam. Um só = sem controles. */
+  /* Páginas do Pimentel (catálogo + colunas): o banner fixo do rodapé
+     é do patrocinador da coluna dele (Maikon 17/12/2026 16:48:
+     "cadê o banner fixo no rodapé do Pimentel"). Nas demais páginas,
+     o rodapé segue o carrossel global de sempre. */
+  function plPaginaPimentel() {
+    return location.pathname === '/pimentel.html' ||
+           location.pathname === '/pimentel' ||
+           location.pathname.indexOf('/pimentel/') === 0;
+  }
   function plAdCarrossel(espaco, deslocamento) {
     plAdEstilo();
     var caixa = document.createElement('div');
@@ -173,7 +182,17 @@
     caixa.setAttribute('aria-roledescription', 'carrossel');
     caixa.setAttribute('aria-label', 'Publicidade');
     plAds().then(function (lista) {
-      var ads = lista.filter(function (a) { return a.espacos.indexOf(espaco) >= 0; });
+      var ads;
+      if (espaco === 'rodape' && plPaginaPimentel()) {
+        ads = lista.filter(function (a) {
+          return a.espacos.indexOf('coluna-pimentel') >= 0;
+        });
+        if (!ads.length) {
+          ads = lista.filter(function (a) { return a.espacos.indexOf('rodape') >= 0; });
+        }
+      } else {
+        ads = lista.filter(function (a) { return a.espacos.indexOf(espaco) >= 0; });
+      }
       if (!ads.length) ads = PL_ADS_PADRAO;
       var trilho = document.createElement('div');
       trilho.className = 'pl-ad-trilho';
@@ -452,11 +471,21 @@
       document.head.appendChild(estilo);
       var banner = document.createElement('div');
       banner.className = 'pl-banner-rodape';
-      banner.setAttribute('aria-label', 'Publicidade: sua marca aqui para toda a região — anuncie no Portal LivreSom');
+      var noPimentel = plPaginaPimentel();
+      banner.setAttribute('aria-label', noPimentel
+        ? 'Patrocínio da coluna do Pimentel: Patrola Lanches — delivery em Balneário Gaivota'
+        : 'Publicidade: sua marca aqui para toda a região — anuncie no Portal LivreSom');
       banner.appendChild(plAdCarrossel('rodape', 0));
-      var btnAnuncie = document.createElement('span');
+      var btnAnuncie = document.createElement(noPimentel ? 'a' : 'span');
       btnAnuncie.className = 'pl-br-btn';
-      btnAnuncie.textContent = 'Anuncie';
+      if (noPimentel) {
+        btnAnuncie.href = '/patrocinador/patrola-lanches.html';
+        btnAnuncie.rel = 'sponsored';
+        btnAnuncie.style.textDecoration = 'none';
+        btnAnuncie.textContent = 'Conhecer';
+      } else {
+        btnAnuncie.textContent = 'Anuncie';
+      }
       banner.appendChild(btnAnuncie);
       var fechar = document.createElement('button');
       fechar.className = 'pl-br-x';
