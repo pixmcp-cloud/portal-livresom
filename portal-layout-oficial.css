@@ -166,7 +166,8 @@ html:not([data-portal-theme="dark"]) body#inicio{background:#fff;color:#222;colo
 
 html:not([data-portal-theme="dark"]) #inicio .masthead,html:not([data-portal-theme="dark"]) #inicio .masthead-top{background:#fff;color:#333}
 html:not([data-portal-theme="dark"]) #inicio .masthead-top{border-bottom-color:#dedede}
-html:not([data-portal-theme="dark"]) #inicio .masthead-place,html:not([data-portal-theme="dark"]) #inicio .masthead .tagline{color:#333}
+html:not([data-portal-theme="dark"]) #inicio .masthead-place{color:#333}
+#inicio .masthead .tagline{background:#171a1d;color:#fff}
 html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready{background:#fff;border-top-color:#dedede}
 html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready .pl-nav-item,html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready .pl-nav-more{color:#222}
 html:not([data-portal-theme="dark"]) #inicio .masthead .main-nav.pl-nav-ready .active{background:#fff1f1;color:#222;border-bottom-color:#e62430}
