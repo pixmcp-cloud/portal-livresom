@@ -1,34 +1,29 @@
 {
- "atualizado_em": "2026-12-16T07:48:00-03:00",
+ "atualizado_em": "2026-12-17T07:48:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
-     "canal": "sportv, Record News, HBO Max e CazéTV",
-     "detalhe": "Final · jogo de ida",
-     "estadio": "Arena Crefisa Barueri · Barueri (SP)",
-     "horario": "20:30",
-     "mandante": "Palmeiras",
-     "visitante": "Ferroviária"
-    }
-   ],
-   "nome": "Campeonato Paulista Feminino"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
-     "detalhe": "Grupo A · 2ª rodada",
+     "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+     "detalhe": "Grupo B · 2ª rodada",
      "estadio": "Ilha do Retiro · Recife (PE)",
      "horario": "15:00",
-     "mandante": "CRB-AL",
-     "visitante": "Mixto-PB"
+     "mandante": "Piripiri-PI",
+     "visitante": "Vitória-BA"
+    },
+    {
+     "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+     "detalhe": "Grupo C · 2ª rodada",
+     "estadio": "Ilha do Retiro · Recife (PE)",
+     "horario": "20:00",
+     "mandante": "Ceará-CE",
+     "visitante": "ABC/União-RN"
     }
    ],
    "nome": "Copa Maria Bonita · Futebol Feminino"
   }
  ],
- "data": "2026-12-16",
+ "data": "2026-12-17",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -56,8 +51,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "UOL Esporte, CBF e tabela oficial da Copa Maria Bonita Petrobras",
- "fonte_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/palmeiras-x-ferroviaria-onde-assistir-a-final-do-paulistao-feminino.ghtm",
+ "fonte": "Tabela oficial da Copa Maria Bonita Petrobras, UOL Esporte e agenda esportiva do dia",
+ "fonte_url": "https://www.olimpiadatododia.com.br/agenda-esportiva/781620-agenda-esportiva-17-de-dezembro-2026/",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -94,50 +89,30 @@
  ],
  "proximos": [
   {
-   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
-   "competicao": "Copa Maria Bonita · Feminino",
-   "data": "17/12",
-   "detalhe": "Grupo B",
-   "estadio": "Ilha do Retiro · Recife (PE)",
-   "horario": "15:00",
-   "mandante": "Piripiri-PI",
-   "visitante": "Vitória-BA"
-  },
-  {
-   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
-   "competicao": "Copa Maria Bonita · Feminino",
-   "data": "17/12",
-   "detalhe": "Grupo C",
-   "estadio": "Ilha do Retiro · Recife (PE)",
-   "horario": "20:00",
-   "mandante": "Ceará-CE",
-   "visitante": "ABC/União-RN"
-  },
-  {
-   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
    "competicao": "Copa Maria Bonita · Feminino",
    "data": "18/12",
-   "detalhe": "Grupo A",
+   "detalhe": "Grupo A · 3ª rodada",
    "estadio": "Ilha do Retiro · Recife (PE)",
    "horario": "15:00",
    "mandante": "Mixto-PB",
    "visitante": "Sport-PE"
   },
   {
-   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
    "competicao": "Copa Maria Bonita · Feminino",
    "data": "19/12",
-   "detalhe": "Grupo B",
+   "detalhe": "Grupo B · 3ª rodada",
    "estadio": "Ilha do Retiro · Recife (PE)",
    "horario": "15:00",
    "mandante": "Vitória-BA",
    "visitante": "Sampaio Corrêa-MA"
   },
   {
-   "canal": "TV FPF, Canal GOAT e Canal GOL Brasil",
+   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
    "competicao": "Copa Maria Bonita · Feminino",
    "data": "19/12",
-   "detalhe": "Grupo C",
+   "detalhe": "Grupo C · 3ª rodada",
    "estadio": "Ilha do Retiro · Recife (PE)",
    "horario": "20:00",
    "mandante": "Juventude-SE",
@@ -147,11 +122,41 @@
    "canal": "Globo, sportv, Record News, HBO Max e CazéTV",
    "competicao": "Campeonato Paulista Feminino",
    "data": "20/12",
-   "detalhe": "Final · jogo de volta",
-   "estadio": "Arena da Fonte · Araraquara (SP)",
+   "detalhe": "Final · jogo de volta (ida: 1 a 1)",
+   "estadio": "Arena Fonte Luminosa · Araraquara (SP)",
    "horario": "15:30",
    "mandante": "Ferroviária",
    "visitante": "Palmeiras"
+  },
+  {
+   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "21/12",
+   "detalhe": "Semifinal 1",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "15:30",
+   "mandante": "Melhor 1º colocado",
+   "visitante": "Melhor 2º colocado"
+  },
+  {
+   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "21/12",
+   "detalhe": "Semifinal 2",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "20:30",
+   "mandante": "2º melhor 1º colocado",
+   "visitante": "3º melhor 1º colocado"
+  },
+  {
+   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+   "competicao": "Copa Maria Bonita · Feminino",
+   "data": "23/12",
+   "detalhe": "Final",
+   "estadio": "Ilha do Retiro · Recife (PE)",
+   "horario": "15:30",
+   "mandante": "Vencedor da semifinal 1",
+   "visitante": "Vencedor da semifinal 2"
   },
   {
    "canal": "",
@@ -165,6 +170,24 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Campeonato Paulista Feminino · Final (ida)",
+   "data": "16/12",
+   "detalhe": "Arena Crefisa Barueri · decisão domingo (20), em Araraquara",
+   "mandante": "Palmeiras",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "Ferroviária"
+  },
+  {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo A",
+   "data": "16/12",
+   "detalhe": "Ilha do Retiro",
+   "mandante": "CRB-AL",
+   "placar_mandante": 0,
+   "placar_visitante": 1,
+   "visitante": "Mixto-PB"
+  },
   {
    "competicao": "Supercopa do Brasil Sub-17 · Final",
    "data": "15/12",
@@ -257,6 +280,57 @@
   }
  ],
  "tabelas": [
+  {
+   "linhas": [
+    [
+     "A",
+     "Sport-PE",
+     "3"
+    ],
+    [
+     "A",
+     "Mixto-PB",
+     "3"
+    ],
+    [
+     "A",
+     "CRB-AL",
+     "0"
+    ],
+    [
+     "B",
+     "Piripiri-PI",
+     "3"
+    ],
+    [
+     "B",
+     "Vitória-BA",
+     "0"
+    ],
+    [
+     "B",
+     "Sampaio Corrêa-MA",
+     "0"
+    ],
+    [
+     "C",
+     "ABC/União-RN",
+     "3"
+    ],
+    [
+     "C",
+     "Ceará-CE",
+     "0"
+    ],
+    [
+     "C",
+     "Juventude-SE",
+     "0"
+    ]
+   ],
+   "nome": "Copa Maria Bonita 2026 · pontos por grupo",
+   "nota": "Grupo A: Sport e Mixto-PB decidem a vaga sexta (18); CRB sem pontos. Piripiri-PI e ABC/União-RN lideram os grupos B e C e podem garantir a semifinal hoje."
+  },
   {
    "linhas": [
     [
