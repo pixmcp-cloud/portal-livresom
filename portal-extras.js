@@ -124,7 +124,8 @@
       '/* nome da empresa em VERDE ESCURO (Maikon 15/12/2026 00:42) */' +
       '.pl-banner-rodape .pl-ad-titulo{font-size:19px;font-weight:900;color:#0b5d34!important}' +
       '.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700;color:#222!important}' +
-      '.pl-banner-rodape .pl-ad-rotulo{color:#c8102e!important}' +
+      '.pl-banner-rodape .pl-ad-rotulo{display:block;color:#c8102e!important;font-size:11px;text-transform:uppercase;margin-bottom:1px}' +
+      '.pl-banner-rodape .pl-ad-titulo{display:block}' +
       '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
       '.pl-banner-rodape .pl-ad-ponto{background:rgba(5,5,5,.28)}' +
       '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#c8102e}' +
