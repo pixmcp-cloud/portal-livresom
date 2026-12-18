@@ -185,13 +185,15 @@ function rec_planos():array{
   'horoscopo-rodape'=>['titulo'=>'Patrocínio Horóscopo — rodapé da seção, sem página'],
   'horoscopo-simples'=>['titulo'=>'Patrocínio Horóscopo — rodapé + página simples'],
   'tempo-simples'=>['titulo'=>'Patrocínio Tempo — rodapé + página simples'],
+  'topo-fixo'=>['titulo'=>'Banner fixo exclusivo do topo + página premium'],
+  'topo-rotativo'=>['titulo'=>'Banner rotativo do topo + página premium'],
  ];
 }
 /* Frente da venda: 'coluna' (patrocínio da coluna do colunista, 70% dele /
    30% Portal) ou 'feed' (publicidade no feed do Portal vendida pelo
    colunista, 70% Portal / 30% de comissão dele — ordem do Maikon,
    18/12/2026 16:18). Recibo antigo sem frente é patrocínio de coluna. */
-function rec_frente(array $r):string{$f=(string)($r['frente']??'coluna');return in_array($f,['feed','brasil-mundo','horoscopo','tempo'],true)?$f:'coluna';}
+function rec_frente(array $r):string{$f=(string)($r['frente']??'coluna');return in_array($f,['feed','brasil-mundo','horoscopo','tempo','topo'],true)?$f:'coluna';}
 function rec_plano_titulo(string $plano):string{
  return rec_planos()[$plano]['titulo']??rec_planos()['premium']['titulo'];
 }
@@ -281,6 +283,69 @@ function rec_descricao_tempo():string{
  .'patrocinador no Portal, com as informações do negócio e botão de contato. '
  .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.';
 }
+/* BANNERS DO TOPO (ordem do Maikon, 18/12/2026 16:30): dois espaços
+   logo ABAIXO da matéria fixada da Telemensagem Alpha — nunca acima dela,
+   nunca no lugar dela. Fixo exclusivo R$ 800,00 (um patrocinador por vez,
+   sem alternar) e rotativo R$ 600,00 (até 3 patrocinadores alternando no
+   segundo espaço), 30 dias, página premium com áudio inclusa nos dois.
+   Colunista vende com 30% de comissão (fixo: R$ 240,00 dele, R$ 560,00 do
+   Portal; rotativo: R$ 180,00 dele, R$ 420,00 do Portal), só em dinheiro,
+   e só entra no ar com pagamento confirmado pelo Maikon. Ao vencer sem
+   renovação paga confirmada, o banner sai sozinho do ar (validade no
+   publicidade.json) e a vaga libera. */
+function rec_descricao_topo(string $plano):string{
+ if($plano==='topo-fixo'){
+  return 'Banner fixo exclusivo no topo do feed do Portal LivreSom, logo abaixo da matéria '
+  .'fixada, sinalizado como publicidade e separado do conteúdo jornalístico: um único '
+  .'patrocinador no espaço durante toda a vigência, sem alternar com outros anunciantes, '
+  .'clicando para a página premium exclusiva do patrocinador no Portal, com as informações '
+  .'do negócio, botão de pedidos/contato e áudio da propaganda. '
+  .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.';
+ }
+ return 'Banner rotativo no topo do feed do Portal LivreSom, logo abaixo da matéria fixada, '
+ .'sinalizado como publicidade e separado do conteúdo jornalístico: espaço compartilhado '
+ .'com no máximo três patrocinadores alternando durante a vigência, clicando para a página '
+ .'premium exclusiva do patrocinador no Portal, com as informações do negócio, botão de '
+ .'pedidos/contato e áudio da propaganda. '
+ .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.';
+}
+/* Inventário do topo com trava real: fixo = 1 vaga, rotativo = 3 vagas,
+   contando só vendas com vigência sobreposta que ocupam vaga de verdade —
+   pagamento confirmado (liberado) ou aguardando confirmação dentro da
+   reserva de 72 horas da emissão. Reserva vencida sem confirmação NÃO
+   bloqueia o inventário: a vaga libera sozinha e o Maikon vê "reserva
+   expirada" no painel; confirmar depois só libera se ainda houver vaga. */
+function rec_topo_capacidade(string $plano):int{return $plano==='topo-fixo'?1:3;}
+function rec_topo_reserva_expirada(array $r):bool{
+ return rec_frente($r)==='topo'&&($r['status_publicacao']??'')!=='liberado'
+  &&time()>(int)($r['emissao']??0)+72*3600;
+}
+function rec_topo_ocupadas(array $s,string $plano,string $inicio,string $vencimento,?string $excetoId=null):int{
+ $n=0;
+ foreach($s as $r){
+  if(!is_array($r)||rec_cancelado($r)||rec_frente($r)!=='topo')continue;
+  if(($r['plano']??'')!==$plano)continue;
+  if($excetoId!==null&&($r['id']??'')===$excetoId)continue;
+  if(rec_topo_reserva_expirada($r))continue;
+  if((string)($r['inicio']??'')<=$vencimento&&(string)($r['vencimento']??'')>=$inicio)$n++;
+ }
+ return $n;
+}
+function rec_topo_inventario(array $rows):array{
+ $hoje=(new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->format('Y-m-d');
+ $fim=(new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->modify('+30 days')->format('Y-m-d');
+ $out=[];
+ foreach(['topo-fixo','topo-rotativo'] as $plano){
+  $ocupadas=rec_topo_ocupadas($rows,$plano,$hoje,$fim);
+  $cap=rec_topo_capacidade($plano);
+  $out[$plano]=['capacidade'=>$cap,'ocupadas'=>$ocupadas,'livres'=>max(0,$cap-$ocupadas)];
+ }
+ return $out;
+}
+function rec_topo_inventario_global(string $base):array{
+ $rows=rec_store($base,fn($s)=>array_values(array_filter($s,fn($r)=>is_array($r)&&!rec_cancelado($r))));
+ return rec_topo_inventario($rows);
+}
 /* Link de destino do cliente (Brasil e Mundo e Horóscopo sem página, ordem do Maikon 18/12/2026
    16:21): sem página do patrocinador, o clique no rodapé vai direto para
    o link escolhido pelo cliente (site, Instagram, WhatsApp ou outro).
@@ -315,14 +380,14 @@ function rec_montar(array $u,array $authors,array $in):array{
  }
  pro_need($author!==null,'Conta sem coluna vinculada. Só colunista gera recibo da própria coluna.');
  $frente=(string)($in['frente']??'coluna');
- pro_need(in_array($frente,['coluna','feed','brasil-mundo','horoscopo','tempo'],true),'Escolha a frente da venda: patrocínio da coluna, publicidade no feed, patrocínio Brasil e Mundo, patrocínio Horóscopo ou patrocínio Tempo.');
+ pro_need(in_array($frente,['coluna','feed','brasil-mundo','horoscopo','tempo','topo'],true),'Escolha a frente da venda: patrocínio da coluna, publicidade no feed, patrocínio Brasil e Mundo, patrocínio Horóscopo, patrocínio Tempo ou banner do topo.');
  $contato='';$linkDestino='';
- if($frente==='feed'||$frente==='brasil-mundo'||$frente==='horoscopo'||$frente==='tempo'){
+ if($frente==='feed'||$frente==='brasil-mundo'||$frente==='horoscopo'||$frente==='tempo'||$frente==='topo'){
   /* Publicidade no feed: o colunista registra a venda com o cliente novo
      (nome do negócio + contato), vinculada a ele como vendedor. Planos
      fechados R$ 200/R$ 400, só em dinheiro, sem desconto por conta dele.
      Divisão invertida: 70% Portal / 30% de comissão do colunista. */
-  $sufixo=$frente==='brasil-mundo'?'_bm':($frente==='horoscopo'?'_hor':($frente==='tempo'?'_tempo':''));
+  $sufixo=$frente==='brasil-mundo'?'_bm':($frente==='horoscopo'?'_hor':($frente==='tempo'?'_tempo':($frente==='topo'?'_topo':'')));
   $patrocinador=trim(preg_replace('/\s+/',' ',(string)($in['cliente_nome'.$sufixo]??'')));
   pro_need(mb_strlen($patrocinador)>=2&&mb_strlen($patrocinador)<=120,'Informe o nome do negócio anunciante.');
   $contato=trim((string)($in['cliente_contato'.$sufixo]??''));
@@ -338,6 +403,11 @@ function rec_montar(array $u,array $authors,array $in):array{
    if($opcao==='70')$linkDestino=rec_link_destino((string)($in['cliente_link_hor']??''));
   }elseif($frente==='tempo'){
    $opcao='100';$valor=10000;$plano='tempo-simples';
+  }elseif($frente==='topo'){
+   $opcao=(string)($in['valor_topo']??'');
+   pro_need(in_array($opcao,['800','600'],true),'Escolha o banner do topo: fixo exclusivo R$ 800,00 ou rotativo R$ 600,00.');
+   $valor=$opcao==='800'?80000:60000;
+   $plano=$opcao==='800'?'topo-fixo':'topo-rotativo';
   }else{
    $opcao=(string)($in['valor_feed']??'');
    pro_need(in_array($opcao,['200','400'],true),'Escolha o plano do feed: R$ 200,00 ou R$ 400,00.');
@@ -403,8 +473,8 @@ function rec_montar(array $u,array $authors,array $in):array{
   'pagina'=>$pagina,
   'plano'=>$plano,
   'plano_titulo'=>rec_plano_titulo($plano),
-  'descricao'=>$frente==='tempo'?rec_descricao_tempo():($frente==='horoscopo'?rec_descricao_horoscopo($plano,$linkDestino):($frente==='brasil-mundo'?rec_descricao_bm($linkDestino):($frente==='feed'?rec_descricao_feed($plano):rec_descricao_plano($plano,
-   rec_nome_publico($author,(string)($authors[$author]['name']??$author)),$pagina)))),
+  'descricao'=>$frente==='topo'?rec_descricao_topo($plano):($frente==='tempo'?rec_descricao_tempo():($frente==='horoscopo'?rec_descricao_horoscopo($plano,$linkDestino):($frente==='brasil-mundo'?rec_descricao_bm($linkDestino):($frente==='feed'?rec_descricao_feed($plano):rec_descricao_plano($plano,
+   rec_nome_publico($author,(string)($authors[$author]['name']??$author)),$pagina))))),
   /* Venda de feed nasce aguardando o Maikon confirmar o pagamento: o
      anúncio só entra no ar depois da liberação dele no painel. */
   'status_publicacao'=>$frente==='coluna'?'publicado':'aguardando_pagamento',
@@ -455,6 +525,16 @@ function rec_create(string $base,array $u,array $authors,array $in):array{
     &&(string)($r['vencimento']??'')>=$recibo['inicio'];
    if($sobrepoe){$r['_duplicado']=true;return rec_normalizar($r);}
   }
+  /* Trava de inventário do topo: fixo ocupado não vende outro fixo na
+     mesma vigência e rotativo com 3 ativos não vende o quarto. Reserva
+     aguardando confirmação segura a vaga por 72h; vencida, libera. */
+  if(rec_frente($recibo)==='topo'){
+   $cap=rec_topo_capacidade($recibo['plano']);
+   $ocupadas=rec_topo_ocupadas($s,$recibo['plano'],$recibo['inicio'],$recibo['vencimento']);
+   pro_need($ocupadas<$cap,$recibo['plano']==='topo-fixo'
+    ?'O banner fixo exclusivo do topo já está ocupado nesta vigência. Escolha outra data ou o banner rotativo.'
+    :'O banner rotativo do topo está lotado nesta vigência (3 patrocinadores). Escolha outra data.');
+  }
   pro_need(count($s)<5000,'Limite de recibos registrados atingido. Fale com o Maikon.');
   $maior=0;
   foreach($s as $r)if(is_array($r)&&preg_match('/-(\d+)$/',(string)($r['numero']??''),$m))$maior=max($maior,(int)$m[1]);
@@ -490,6 +570,11 @@ function rec_liberar_feed(string $base,array $u,string $id):array{
  pro_need(pro_admin($u),'Só o administrador confirma o pagamento e libera o anúncio.');
  return rec_store($base,function(&$s)use($u,$id){
   pro_need(isset($s[$id])&&is_array($s[$id])&&!rec_cancelado($s[$id])&&rec_frente($s[$id])!=='coluna','Venda aguardando liberação não encontrada.');
+  if(rec_frente($s[$id])==='topo'){
+   $cap=rec_topo_capacidade((string)$s[$id]['plano']);
+   $ocupadas=rec_topo_ocupadas($s,(string)$s[$id]['plano'],(string)$s[$id]['inicio'],(string)$s[$id]['vencimento'],$id);
+   pro_need($ocupadas<$cap,'Sem vaga no topo nesta vigência: a reserva expirou e outro patrocinador ocupou o espaço. Não libere este anúncio sem falar com o cliente.');
+  }
   $s[$id]['status_publicacao']='liberado';
   $s[$id]['pagamento_confirmado_por']=(string)($u['name']??$u['email']??'administrador');
   $s[$id]['pagamento_confirmado_em']=time();
@@ -557,10 +642,12 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .($previa?'<div class="previa-aviso">👁 Prévia — este recibo ainda NÃO foi gerado. Confira os dados: nada foi gravado e nenhum aviso foi enviado.</div>':'')
  .'<main class="folha">'
  .'<div class="topo"><div class="marca">PORTAL <span>LIVRESOM</span></div><div class="sub">portal.livresom.com · O jornal do sul de Santa Catarina — região da AMESC</div></div>'
- .'<h1>'.(rec_frente($r)==='feed'?'Recibo de publicidade':(rec_frente($r)==='brasil-mundo'?'Recibo de patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Recibo de patrocínio Horóscopo':(rec_frente($r)==='tempo'?'Recibo de patrocínio Tempo':'Recibo de patrocínio')))).($previa?'':' '.rec_h($r['numero']??'')).'</h1>'
+ .'<h1>'.(rec_frente($r)==='feed'?'Recibo de publicidade':(rec_frente($r)==='brasil-mundo'?'Recibo de patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Recibo de patrocínio Horóscopo':(rec_frente($r)==='topo'?'Recibo de banner do topo':(rec_frente($r)==='tempo'?'Recibo de patrocínio Tempo':'Recibo de patrocínio'))))).($previa?'':' '.rec_h($r['numero']??'')).'</h1>'
  .'<p class="valor">'.rec_brl((int)$r['valor_centavos']).'</p>'
  .'<p class="extenso">('.rec_h(rec_extenso((int)$r['valor_centavos'])).')</p>'
- .(rec_frente($r)==='tempo'
+ .(rec_frente($r)==='topo'
+  ?'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao banner no topo do feed do Portal LivreSom, logo abaixo da matéria fixada.</p>'
+  :(rec_frente($r)==='tempo'
   ?'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao patrocínio da página do Tempo do Portal LivreSom.</p>'
   :(rec_frente($r)==='horoscopo'
   ?'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao patrocínio da seção Horóscopo do Portal LivreSom.</p>'
@@ -568,11 +655,13 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
   ?'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao patrocínio da seção Brasil e Mundo do Portal LivreSom.</p>'
   :(rec_frente($r)==='feed'
   ?'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente à publicidade no feed do Portal LivreSom.</p>'
-  :'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao patrocínio da coluna de <strong>'.rec_h($r['author_name']).'</strong> no Portal LivreSom.</p>'))))
+  :'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao patrocínio da coluna de <strong>'.rec_h($r['author_name']).'</strong> no Portal LivreSom.</p>')))))
  .'<table>'
  .'<tr><th>Emitente</th><td>Portal LivreSom — Maikon Cristian Machado, Sombrio/SC</td></tr>'
  .'<tr><th>Pagador</th><td>'.rec_h($r['patrocinador']).'</td></tr>'
- .(rec_frente($r)==='tempo'
+ .(rec_frente($r)==='topo'
+  ?'<tr><th>Publicidade</th><td>Banner no topo do feed do Portal LivreSom, logo abaixo da matéria fixada</td></tr>'
+  :(rec_frente($r)==='tempo'
   ?'<tr><th>Patrocínio</th><td>Página do Tempo do Portal LivreSom</td></tr>'
   :(rec_frente($r)==='horoscopo'
   ?'<tr><th>Patrocínio</th><td>Seção Horóscopo do Portal LivreSom</td></tr>'
@@ -580,14 +669,14 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
   ?'<tr><th>Patrocínio</th><td>Seção Brasil e Mundo do Portal LivreSom</td></tr>'
   :(rec_frente($r)==='feed'
   ?'<tr><th>Publicidade</th><td>Feed do Portal LivreSom</td></tr>'
-  :'<tr><th>Coluna patrocinada</th><td>'.rec_h($r['author_name']).'</td></tr>'))))
+  :'<tr><th>Coluna patrocinada</th><td>'.rec_h($r['author_name']).'</td></tr>')))))
  .'<tr><th>Plano</th><td>'.rec_h($planoTitulo).'</td></tr>'
  .'<tr><th>Vigência</th><td>'.rec_data_br((string)$r['inicio']).' a '.rec_data_br((string)$r['vencimento']).'</td></tr>'
  .'<tr><th>Data de vencimento</th><td><strong>'.rec_data_br((string)$r['vencimento']).'</strong> — renovação somente com pagamento confirmado.</td></tr>'
  .(rec_comp($r)['permuta_centavos']>0?'<tr><th>Forma de pagamento</th><td>'.rec_h(rec_comp_texto($r)).'</td></tr>':'')
  .'<tr><th>Data de emissão</th><td>'.$emissao.'</td></tr>'
  .'</table>'
- .'<h2 style="font-size:17px">'.(rec_frente($r)==='feed'?'Descrição da publicidade':(rec_frente($r)==='brasil-mundo'?'Descrição do patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Descrição do patrocínio Horóscopo':(rec_frente($r)==='tempo'?'Descrição do patrocínio Tempo':'Descrição do patrocínio')))).'</h2>'
+ .'<h2 style="font-size:17px">'.(rec_frente($r)==='feed'?'Descrição da publicidade':(rec_frente($r)==='brasil-mundo'?'Descrição do patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Descrição do patrocínio Horóscopo':(rec_frente($r)==='topo'?'Descrição do banner do topo':(rec_frente($r)==='tempo'?'Descrição do patrocínio Tempo':'Descrição do patrocínio'))))).'</h2>'
  .'<p>'.rec_h(rec_descricao($r)).'</p>'
  .'<p>Sombrio/SC, '.$emissao.'.</p>'
  .'<div class="assinatura"><div class="linha">Maikon Cristian Machado<br><span class="sub">Portal LivreSom</span></div></div>'
@@ -596,7 +685,7 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
   ?'<div class="acoes"><a class="sec" href="/control-center/recibos.php'.(($previewForm['author']??'')!==''?'?author='.rawurlencode((string)$previewForm['author']):'').'" onclick="if(history.length>1){history.back();return false}">✏️ Voltar a editar</a>'
    .'<form method="post" action="/control-center/recibos.php" onsubmit="var b=this.querySelector(\'button[type=submit]\');if(b){if(b.disabled)return false;b.disabled=true;b.textContent=\'Gerando…\'}">'
    .implode('',array_map(fn($k)=>'<input type="hidden" name="'.rec_h($k).'" value="'.rec_h((string)($previewForm[$k]??'')).'">',
-     ['csrf','author','frente','cliente','cliente_nome','cliente_contato','cliente_nome_bm','cliente_contato_bm','cliente_link_bm','valor_bm','cliente_nome_hor','cliente_contato_hor','cliente_link_hor','valor_horoscopo','cliente_nome_tempo','cliente_contato_tempo','valor_tempo','valor_opcao','valor_feed','valor','plano','pct_dinheiro','pct_permuta','inicio','vencimento','idem']))
+     ['csrf','author','frente','cliente','cliente_nome','cliente_contato','cliente_nome_bm','cliente_contato_bm','cliente_link_bm','valor_bm','cliente_nome_hor','cliente_contato_hor','cliente_link_hor','valor_horoscopo','cliente_nome_tempo','cliente_contato_tempo','valor_tempo','cliente_nome_topo','cliente_contato_topo','valor_topo','valor_opcao','valor_feed','valor','plano','pct_dinheiro','pct_permuta','inicio','vencimento','idem']))
    .'<input type="hidden" name="action" value="create"><button type="submit">🧾 Gerar recibo</button></form></div>'
   :'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir</button>'
    .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'">↗ Compartilhar</button>':'')
@@ -639,10 +728,10 @@ function rec_financeiro_html(array $rows,bool $admin):string{
  $titulo=$admin?'Finanças dos patrocínios · todos os colunistas':'Minhas finanças de patrocínio';
  if(!$rows){
   return $css.'<section class="rec-fin"><h2>'.$titulo.'</h2>'
-  .'<p class="muted">Valores reais dos recibos gerados: patrocínio da coluna (70% do colunista / 30% do Portal), publicidade no feed e patrocínio Brasil e Mundo, patrocínio Horóscopo e patrocínio Tempo vendidos pelo colunista (30% de comissão dele / 70% do Portal).</p>'
+  .'<p class="muted">Valores reais dos recibos gerados: patrocínio da coluna (70% do colunista / 30% do Portal), publicidade no feed, patrocínio Brasil e Mundo, Horóscopo, Tempo e banner do topo vendidos pelo colunista (30% de comissão dele / 70% do Portal).</p>'
   .'<div class="vazio">Nenhuma venda registrada ainda.<br>Quando um recibo for gerado, o gráfico aparece aqui com os valores de verdade.</div></section>';
  }
- $total=0;$portal=0;$colunista=0;$dinheiro=0;$permuta=0;$meses=[];$patrocinadores=[];$porAutor=[];$frentes=['coluna'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'feed'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'brasil-mundo'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'horoscopo'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'tempo'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0]];
+ $total=0;$portal=0;$colunista=0;$dinheiro=0;$permuta=0;$meses=[];$patrocinadores=[];$porAutor=[];$frentes=['coluna'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'feed'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'brasil-mundo'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'horoscopo'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'tempo'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0],'topo'=>['total'=>0,'colunista'=>0,'portal'=>0,'n'=>0]];
  foreach($rows as $r){$r=rec_normalizar($r);
   $v=(int)($r['valor_centavos']??0);$p=(int)($r['portal_centavos']??0);$c=(int)($r['colunista_centavos']??0);
   $total+=$v;$portal+=$p;$colunista+=$c;
@@ -651,13 +740,13 @@ function rec_financeiro_html(array $rows,bool $admin):string{
   $mes=(new DateTimeImmutable('@'.(int)($r['emissao']??0)))->setTimezone($tz)->format('Y-m');
   $meses[$mes]??=['total'=>0,'portal'=>0,'colunista'=>0,'n'=>0];
   $meses[$mes]['total']+=$v;$meses[$mes]['portal']+=$p;$meses[$mes]['colunista']+=$c;$meses[$mes]['n']++;
-  $nome=(string)($r['patrocinador']??'').' · '.(rec_frente($r)==='feed'?'feed':(rec_frente($r)==='brasil-mundo'?'Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Horóscopo':(rec_frente($r)==='tempo'?'Tempo':'coluna'))));
+  $nome=(string)($r['patrocinador']??'').' · '.(rec_frente($r)==='feed'?'feed':(rec_frente($r)==='brasil-mundo'?'Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Horóscopo':(rec_frente($r)==='tempo'?'Tempo':(rec_frente($r)==='topo'?'Topo':'coluna')))));
   $patrocinadores[$nome]??=['total'=>0,'dinheiro'=>0,'permuta'=>0,'n'=>0,'vencimento'=>''];
   $patrocinadores[$nome]['total']+=$v;$patrocinadores[$nome]['n']++;
   $patrocinadores[$nome]['dinheiro']+=$comp['dinheiro_centavos'];$patrocinadores[$nome]['permuta']+=$comp['permuta_centavos'];
   if((string)($r['vencimento']??'')>$patrocinadores[$nome]['vencimento'])$patrocinadores[$nome]['vencimento']=(string)$r['vencimento'];
   $autor=(string)($r['author_name']??$r['author']??'');
-  $porAutor[$autor]??=['total'=>0,'portal'=>0,'colunista'=>0,'dinheiro'=>0,'permuta'=>0,'n'=>0,'coluna'=>0,'feed'=>0,'brasil-mundo'=>0,'horoscopo'=>0,'tempo'=>0];
+  $porAutor[$autor]??=['total'=>0,'portal'=>0,'colunista'=>0,'dinheiro'=>0,'permuta'=>0,'n'=>0,'coluna'=>0,'feed'=>0,'brasil-mundo'=>0,'horoscopo'=>0,'tempo'=>0,'topo'=>0];
   $porAutor[$autor]['total']+=$v;$porAutor[$autor]['portal']+=$p;$porAutor[$autor]['colunista']+=$c;$porAutor[$autor]['n']++;
   $porAutor[$autor][$fr]+=$c;
   $porAutor[$autor]['dinheiro']+=$comp['dinheiro_centavos'];$porAutor[$autor]['permuta']+=$comp['permuta_centavos'];
@@ -670,7 +759,7 @@ function rec_financeiro_html(array $rows,bool $admin):string{
  }
  $max=max(1,...array_map(fn($s)=>$s['dados']['total'],$serie));
  $html=$css.'<section class="rec-fin"><h2>'.$titulo.'</h2>'
- .'<p class="muted">Valores reais dos recibos gerados — patrocínio da coluna: 70% do colunista / 30% do Portal; publicidade no feed, Brasil e Mundo, Horóscopo e Tempo: 30% de comissão do colunista / 70% do Portal. Gráfico dos últimos 6 meses, pelo mês de emissão do recibo.</p>'
+ .'<p class="muted">Valores reais dos recibos gerados — patrocínio da coluna: 70% do colunista / 30% do Portal; publicidade no feed, Brasil e Mundo, Horóscopo, Tempo e Topo: 30% de comissão do colunista / 70% do Portal. Gráfico dos últimos 6 meses, pelo mês de emissão do recibo.</p>'
  .'<div class="cards">'
  .'<div class="card"><span>Total em vendas ('.count($rows).' '.(count($rows)===1?'recibo':'recibos').')</span><b>'.rec_brl($total).'</b></div>'
  .'<div class="card verde"><span>'.($admin?'Patrocínio de coluna — parte dos colunistas (70%)':'Patrocínio da minha coluna — minha parte (70%)').' · '.$frentes['coluna']['n'].' '.($frentes['coluna']['n']===1?'recibo':'recibos').'</span><b>'.rec_brl($frentes['coluna']['colunista']).'</b></div>'
@@ -678,11 +767,12 @@ function rec_financeiro_html(array $rows,bool $admin):string{
  .'<div class="card verde"><span>'.($admin?'Brasil e Mundo — comissão dos colunistas (30%)':'Brasil e Mundo — minha comissão (30%)').' · '.$frentes['brasil-mundo']['n'].' '.($frentes['brasil-mundo']['n']===1?'recibo':'recibos').'</span><b>'.rec_brl($frentes['brasil-mundo']['colunista']).'</b></div>'
  .'<div class="card verde"><span>'.($admin?'Horóscopo — comissão dos colunistas (30%)':'Horóscopo — minha comissão (30%)').' · '.$frentes['horoscopo']['n'].' '.($frentes['horoscopo']['n']===1?'recibo':'recibos').'</span><b>'.rec_brl($frentes['horoscopo']['colunista']).'</b></div>'
  .'<div class="card verde"><span>'.($admin?'Tempo — comissão dos colunistas (30%)':'Tempo — minha comissão (30%)').' · '.$frentes['tempo']['n'].' '.($frentes['tempo']['n']===1?'recibo':'recibos').'</span><b>'.rec_brl($frentes['tempo']['colunista']).'</b></div>'
- .'<div class="card vermelho"><span>Parte do Portal (coluna 30% + feed/Brasil e Mundo/Horóscopo/Tempo 70%)</span><b>'.rec_brl($portal).'</b></div>'
+ .'<div class="card verde"><span>'.($admin?'Topo do Portal — comissão dos colunistas (30%)':'Topo do Portal — minha comissão (30%)').' · '.$frentes['topo']['n'].' '.($frentes['topo']['n']===1?'recibo':'recibos').'</span><b>'.rec_brl($frentes['topo']['colunista']).'</b></div>'
+ .'<div class="card vermelho"><span>Parte do Portal (coluna 30% + feed/Brasil e Mundo/Horóscopo/Tempo/Topo 70%)</span><b>'.rec_brl($portal).'</b></div>'
  .'<div class="card"><span>Em dinheiro</span><b>'.rec_brl($dinheiro).'</b></div>'
  .'<div class="card"><span>Em permuta</span><b>'.rec_brl($permuta).'</b></div>'
  .'</div>'
- .($permuta>0?'<p class="muted">Permuta não é caixa e sai só da parte do colunista no patrocínio de coluna: a parte do Portal é sempre em dinheiro, e o valor em permuta fica separado nos totais acima. Publicidade no feed, Brasil e Mundo, Horóscopo e Tempo são só em dinheiro.</p>':'').'<div class="grafico" role="img" aria-label="Gráfico de barras dos patrocínios por mês, últimos 6 meses">';
+ .($permuta>0?'<p class="muted">Permuta não é caixa e sai só da parte do colunista no patrocínio de coluna: a parte do Portal é sempre em dinheiro, e o valor em permuta fica separado nos totais acima. Publicidade no feed, Brasil e Mundo, Horóscopo, Tempo e Topo são só em dinheiro.</p>':'').'<div class="grafico" role="img" aria-label="Gráfico de barras dos patrocínios por mês, últimos 6 meses">';
  foreach($serie as $s){
   $d=$s['dados'];$altura=$d['total']>0?max(4,(int)round($d['total']/$max*100)):0;
   $hPortal=$d['total']>0?(int)round($d['portal']/$d['total']*100):0;
@@ -694,12 +784,12 @@ function rec_financeiro_html(array $rows,bool $admin):string{
  }
  $html.='</div><div class="rotulos">';
  foreach($serie as $s)$html.='<span>'.$s['rotulo'].'</span>';
- $html.='</div><div class="legenda"><span><i style="background:#12a150"></i>Colunista (70% da coluna + 30% de comissão do feed/Brasil e Mundo/Horóscopo/Tempo)</span>'
- .'<span><i style="background:#b10b19"></i>Portal LivreSom (30% da coluna + 70% do feed/Brasil e Mundo/Horóscopo/Tempo)</span></div>';
+ $html.='</div><div class="legenda"><span><i style="background:#12a150"></i>Colunista (70% da coluna + 30% de comissão do feed/Brasil e Mundo/Horóscopo/Tempo/Topo)</span>'
+ .'<span><i style="background:#b10b19"></i>Portal LivreSom (30% da coluna + 70% do feed/Brasil e Mundo/Horóscopo/Tempo/Topo)</span></div>';
  if($admin&&count($porAutor)>1){
   uasort($porAutor,fn($a,$b)=>$b['total']<=>$a['total']);
-  $html.='<h3>Por colunista</h3><div class="scroll"><table><tr><th>Colunista</th><th>Recibos</th><th>Total vendido</th><th>Coluna — parte dele (70%)</th><th>Feed — comissão dele (30%)</th><th>Brasil e Mundo — comissão dele (30%)</th><th>Horóscopo — comissão dele (30%)</th><th>Tempo — comissão dele (30%)</th><th>Em dinheiro</th><th>Em permuta</th><th>Portal</th></tr>';
-  foreach($porAutor as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_brl($d['coluna']).'</td><td>'.rec_brl($d['feed']).'</td><td>'.rec_brl($d['brasil-mundo']).'</td><td>'.rec_brl($d['horoscopo']).'</td><td>'.rec_brl($d['tempo']).'</td><td>'.rec_brl($d['dinheiro']).'</td><td>'.rec_brl($d['permuta']).'</td><td>'.rec_brl($d['portal']).'</td></tr>';
+  $html.='<h3>Por colunista</h3><div class="scroll"><table><tr><th>Colunista</th><th>Recibos</th><th>Total vendido</th><th>Coluna — parte dele (70%)</th><th>Feed — comissão dele (30%)</th><th>Brasil e Mundo — comissão dele (30%)</th><th>Horóscopo — comissão dele (30%)</th><th>Tempo — comissão dele (30%)</th><th>Topo — comissão dele (30%)</th><th>Em dinheiro</th><th>Em permuta</th><th>Portal</th></tr>';
+  foreach($porAutor as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_brl($d['coluna']).'</td><td>'.rec_brl($d['feed']).'</td><td>'.rec_brl($d['brasil-mundo']).'</td><td>'.rec_brl($d['horoscopo']).'</td><td>'.rec_brl($d['tempo']).'</td><td>'.rec_brl($d['topo']).'</td><td>'.rec_brl($d['dinheiro']).'</td><td>'.rec_brl($d['permuta']).'</td><td>'.rec_brl($d['portal']).'</td></tr>';
   $html.='</table></div>';
  }
  uasort($patrocinadores,fn($a,$b)=>$b['total']<=>$a['total']);
@@ -731,7 +821,7 @@ function rec_financeiro_html(array $rows,bool $admin):string{
    sem acesso à lista nem a outros recibos. O token nasce no primeiro clique
    em Compartilhar e fica guardado no registro privado. */
 function rec_share_texto(array $r,string $url):string{
- return '🧾 '.(rec_frente($r)==='feed'?'Recibo de publicidade':(rec_frente($r)==='brasil-mundo'?'Recibo de patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Recibo de patrocínio Horóscopo':(rec_frente($r)==='tempo'?'Recibo de patrocínio Tempo':'Recibo de patrocínio')))).' '.($r['numero']??'').' — Portal LivreSom'."\n"
+ return '🧾 '.(rec_frente($r)==='feed'?'Recibo de publicidade':(rec_frente($r)==='brasil-mundo'?'Recibo de patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Recibo de patrocínio Horóscopo':(rec_frente($r)==='topo'?'Recibo de banner do topo':(rec_frente($r)==='tempo'?'Recibo de patrocínio Tempo':'Recibo de patrocínio'))))).' '.($r['numero']??'').' — Portal LivreSom'."\n"
  .'Patrocinador: '.($r['patrocinador']??'').' · Valor: '.rec_brl((int)($r['valor_centavos']??0))
  .(rec_comp($r)['permuta_centavos']>0?' ('.rec_comp_texto($r).')':'')
  .' · Vencimento: '.rec_data_br((string)($r['vencimento']??''))."\n".$url;
@@ -747,7 +837,7 @@ function rec_share_link(string $base,array $u,array $authors,string $id):array{
   });
  }
  $url='https://portal.livresom.com/control-center/recibos.php?compartilhado='.$r['share_token'];
- return ['url'=>$url,'texto'=>rec_share_texto($r,$url),'titulo'=>(rec_frente($r)==='feed'?'Recibo de publicidade':(rec_frente($r)==='brasil-mundo'?'Recibo de patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Recibo de patrocínio Horóscopo':(rec_frente($r)==='tempo'?'Recibo de patrocínio Tempo':'Recibo de patrocínio')))).' '.($r['numero']??'').' — Portal LivreSom'];
+ return ['url'=>$url,'texto'=>rec_share_texto($r,$url),'titulo'=>(rec_frente($r)==='feed'?'Recibo de publicidade':(rec_frente($r)==='brasil-mundo'?'Recibo de patrocínio Brasil e Mundo':(rec_frente($r)==='horoscopo'?'Recibo de patrocínio Horóscopo':(rec_frente($r)==='topo'?'Recibo de banner do topo':(rec_frente($r)==='tempo'?'Recibo de patrocínio Tempo':'Recibo de patrocínio'))))).' '.($r['numero']??'').' — Portal LivreSom'];
 }
 function rec_by_token(string $base,string $token):?array{
  if(preg_match('/^[a-f0-9]{48}$/D',$token)!==1)return null;
