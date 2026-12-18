@@ -22,6 +22,7 @@ try{
   'valor'=>rec_brl((int)$r['valor_centavos']),
   'portal'=>rec_brl((int)$r['portal_centavos']),
   'vencimento'=>rec_data_br((string)$r['vencimento']),
+  'composicao'=>rec_comp_texto($r),
  ],rec_unseen($base));
  echo json_encode(['unseen'=>$unseen,'csrf'=>(string)$_SESSION['csrf']],JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);
 }catch(Throwable $e){http_response_code(503);echo '{"unseen":[]}';}
