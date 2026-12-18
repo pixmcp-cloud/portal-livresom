@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:00:00-03:00</news:publication_date>
+      <news:title>Aluno de Praia Grande conquista medalha de ouro estadual e nacional na OBMEP</news:title>
+      <news:keywords>Praia Grande, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:00:00-03:00</news:publication_date>
+      <news:title>SINE, Carteira de Identidade e Junta Militar de Passo de Torres suspendem atendimento de 21 de dezembro a 3 de janeiro</news:title>
+      <news:keywords>Passo de Torres, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.html</loc>
     <news:news>
       <news:publication>
@@ -982,18 +1006,6 @@
       <news:publication_date>2026-12-15T22:27:00-03:00</news:publication_date>
       <news:title>Moradores do Village Dunas I apoiam fiscalização e embargos em áreas de preservação na Gaivota</news:title>
       <news:keywords>Balneário Gaivota, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-praia-gaucha-mais-procurada-verao-pesquisa-fecomercio-rs.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:00:00-03:00</news:publication_date>
-      <news:title>Torres é a praia gaúcha mais procurada para o verão, aponta pesquisa da Fecomércio-RS</news:title>
-      <news:keywords>Torres, Economia</news:keywords>
     </news:news>
   </url>
 </urlset>
