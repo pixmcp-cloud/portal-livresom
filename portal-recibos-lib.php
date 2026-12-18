@@ -209,6 +209,24 @@ function rec_titulo_recibo(string $frente):string{
 function rec_plano_titulo(string $plano):string{
  return rec_planos()[$plano]['titulo']??rec_planos()['premium']['titulo'];
 }
+/* PATROCINADOR FUNDADOR (decisão do Maikon, 18/12/2026 16:59): os preços
+   atuais ficam segurados e os produtos premium escassos — Resumo do Dia,
+   Bom Dia AMESC, Topo fixo exclusivo e Topo rotativo — são vendidos como
+   Patrocinador Fundador: preço de entrada travado por 6 MESES contados da
+   confirmação do pagamento (renovações dentro do período mantêm o valor
+   de entrada) e prioridade de renovação antes de abrir a vaga para novos
+   anunciantes quando os preços forem reajustados. Revisão dos preços
+   premium condicionada à leitura de audiência do GA4 e ao crescimento do
+   Instagram. Nenhum preço muda agora. */
+function rec_fundador_plano(string $plano):bool{
+ return in_array($plano,['resumo-pacote','bomdia-pacote','topo-fixo','topo-rotativo'],true);
+}
+function rec_fundador_texto():string{
+ return ' Condição de Patrocinador Fundador: quem entra agora garante este preço '
+ .'travado por 6 meses contados da confirmação do pagamento — as renovações dentro '
+ .'desse período mantêm o valor de entrada — com prioridade de renovação antes da '
+ .'abertura da vaga para novos anunciantes quando os preços forem reajustados.';
+}
 function rec_descricao_plano(string $plano,string $authorName,string $pagina):string{
  if($plano==='simples'){
   $txt='Patrocínio de rodapé na coluna do colunista '.$authorName.' no Portal LivreSom, '
@@ -312,14 +330,16 @@ function rec_descricao_topo(string $plano):string{
   .'patrocinador no espaço durante toda a vigência, sem alternar com outros anunciantes, '
   .'clicando para a página premium exclusiva do patrocinador no Portal, com as informações '
   .'do negócio, botão de pedidos/contato e áudio da propaganda. '
-  .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.';
+  .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.'
+  .rec_fundador_texto();
  }
  return 'Banner rotativo no topo do feed do Portal LivreSom, logo abaixo da matéria fixada, '
  .'sinalizado como publicidade e separado do conteúdo jornalístico: espaço compartilhado '
  .'com no máximo três patrocinadores alternando durante a vigência, clicando para a página '
  .'premium exclusiva do patrocinador no Portal, com as informações do negócio, botão de '
  .'pedidos/contato e áudio da propaganda. '
- .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.';
+ .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.'
+ .rec_fundador_texto();
 }
 /* PACOTES RESUMO DO DIA e BOM DIA AMESC (ordens do Maikon, 18/12/2026
    16:42 e 16:43): pacote único EXCLUSIVO de R$ 1.000,00 por 30 dias, um
@@ -344,7 +364,8 @@ function rec_descricao_pacote(string $frente):string{
  .'pedidos/contato e áudio da propaganda, e banner no espaço rotativo do topo do feed, '
  .'logo abaixo da matéria fixada, compartilhado com no máximo três patrocinadores '
  .'alternando. Um único patrocinador do pacote por vez durante a vigência. '
- .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.';
+ .'A veiculação começa após a confirmação do pagamento pelo Portal LivreSom.'
+ .rec_fundador_texto();
 }
 /* ESPORTE / Jogos de hoje (ordem do Maikon, 18/12/2026 16:44): R$ 200,00
    rodapé da seção + página simples (comissão de R$ 60,00, Portal
@@ -611,6 +632,15 @@ function rec_montar(array $u,array $authors,array $in):array{
   'pagina'=>$pagina,
   'plano'=>$plano,
   'plano_titulo'=>rec_plano_titulo($plano),
+  /* Patrocinador Fundador: trava de preço de 6 meses da confirmação do
+     pagamento. A data de início da trava nasce na confirmação (liberação
+     pelo Maikon) e fica guardada no registro para a renovação dentro do
+     prazo não ser cobrada mais cara. */
+  'fundador'=>rec_fundador_plano($plano),
+  'fundador_meses'=>rec_fundador_plano($plano)?6:0,
+  'fundador_preco_centavos'=>rec_fundador_plano($plano)?$valor:0,
+  'fundador_inicio'=>null,
+  'fundador_ate'=>null,
   'descricao'=>in_array($frente,['resumo','bom-dia'],true)?rec_descricao_pacote($frente):($frente==='videos'?rec_descricao_videos():($frente==='esporte'?rec_descricao_esporte($plano):($frente==='topo'?rec_descricao_topo($plano):($frente==='tempo'?rec_descricao_tempo():($frente==='horoscopo'?rec_descricao_horoscopo($plano,$linkDestino):($frente==='brasil-mundo'?rec_descricao_bm($linkDestino):($frente==='feed'?rec_descricao_feed($plano):rec_descricao_plano($plano,
    rec_nome_publico($author,(string)($authors[$author]['name']??$author)),$pagina)))))))),
   /* Venda de feed nasce aguardando o Maikon confirmar o pagamento: o
@@ -707,6 +737,17 @@ function rec_liberar_feed(string $base,array $u,string $id):array{
   $s[$id]['status_publicacao']='liberado';
   $s[$id]['pagamento_confirmado_por']=(string)($u['name']??$u['email']??'administrador');
   $s[$id]['pagamento_confirmado_em']=time();
+  /* Patrocinador Fundador: a trava de 6 meses conta da confirmação do
+     pagamento. Guarda início e fim da garantia de preço no registro. */
+  if(!empty($s[$id]['fundador'])||rec_fundador_plano((string)($s[$id]['plano']??''))){
+   $tzF=new DateTimeZone('America/Sao_Paulo');
+   $iniF=new DateTimeImmutable('now',$tzF);
+   $s[$id]['fundador']=true;
+   $s[$id]['fundador_meses']=6;
+   if(empty($s[$id]['fundador_preco_centavos']))$s[$id]['fundador_preco_centavos']=(int)($s[$id]['valor_centavos']??0);
+   $s[$id]['fundador_inicio']=$iniF->format('Y-m-d');
+   $s[$id]['fundador_ate']=$iniF->modify('+6 months')->format('Y-m-d');
+  }
   $s[$id]['visto_admin']=true;
   return rec_normalizar($s[$id]);
  });
@@ -786,6 +827,10 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .'<tr><th>Plano</th><td>'.rec_h($planoTitulo).'</td></tr>'
  .'<tr><th>Vigência</th><td>'.rec_data_br((string)$r['inicio']).' a '.rec_data_br((string)$r['vencimento']).'</td></tr>'
  .'<tr><th>Data de vencimento</th><td><strong>'.rec_data_br((string)$r['vencimento']).'</strong> — renovação somente com pagamento confirmado.</td></tr>'
+ .((!empty($r['fundador'])||rec_fundador_plano((string)($r['plano']??'')))
+  ?'<tr><th>Condição</th><td><strong>Patrocinador Fundador</strong> — preço de '.rec_brl((int)($r['fundador_preco_centavos']??$r['valor_centavos'])).' garantido por 6 meses contados da confirmação do pagamento'
+   .(!empty($r['fundador_ate'])?' (garantia até '.rec_data_br((string)$r['fundador_ate']).')':'')
+   .', com prioridade de renovação.</td></tr>':'')
  .(rec_comp($r)['permuta_centavos']>0?'<tr><th>Forma de pagamento</th><td>'.rec_h(rec_comp_texto($r)).'</td></tr>':'')
  .'<tr><th>Data de emissão</th><td>'.$emissao.'</td></tr>'
  .'</table>'
