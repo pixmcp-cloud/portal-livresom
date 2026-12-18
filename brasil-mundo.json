@@ -1,5 +1,89 @@
 [
   {
+    "slug": "stf-maioria-6-0-manter-cronograma-reforma-tributaria-cbs-ibs-2027",
+    "categoria": "economia",
+    "titulo": "STF forma maioria de 6 a 0 para manter cronograma da reforma tributária, com CBS e IBS a partir de 2027",
+    "subtitulo": "Ministros referendam liminar de Toffoli nas ADIs 8.053 e 8.071 em sessão virtual que termina ao meio-dia desta sexta; alíquota de referência da CBS foi fixada em 10,5%",
+    "imagem": "/images/brasil-mundo-plenario-tribunal-superior-brasilia-20261218-1135.webp",
+    "url": "/brasil-e-mundo/stf-maioria-6-0-manter-cronograma-reforma-tributaria-cbs-ibs-2027.html",
+    "audio": "/audios/stf-maioria-6-0-manter-cronograma-reforma-tributaria-cbs-ibs-2027.mp3",
+    "data": "2026-12-18T11:35:00-03:00",
+    "fonte": "Estadão e ConJur",
+    "fonte_url": "https://www.conjur.com.br"
+  },
+  {
+    "slug": "terremoto-magnitude-71-costa-hokkaido-japao-tsunami-encerrado",
+    "categoria": "mundo",
+    "titulo": "Terremoto de magnitude 7,1 atinge a costa leste de Hokkaido, no Japão; ameaça de tsunami é encerrada",
+    "subtitulo": "Tremor ocorreu às 21h54 locais desta sexta (9h54 em Brasília), a cerca de 80 km de profundidade; não havia relatos imediatos de danos ou feridos",
+    "imagem": "/images/brasil-mundo-costa-hokkaido-mar-agitado-farol-20261218-1135.webp",
+    "url": "/brasil-e-mundo/terremoto-magnitude-71-costa-hokkaido-japao-tsunami-encerrado.html",
+    "audio": "/audios/terremoto-magnitude-71-costa-hokkaido-japao-tsunami-encerrado.mp3",
+    "data": "2026-12-18T11:35:00-03:00",
+    "fonte": "USGS e Associated Press",
+    "fonte_url": "https://www.usgs.gov"
+  },
+  {
+    "slug": "cpi-torna-publicos-mandados-prisao-ex-chefes-contrainteligencia-venezuela",
+    "categoria": "mundo",
+    "titulo": "Tribunal Penal Internacional torna públicos mandados de prisão contra ex-chefes da contrainteligência venezuelana",
+    "subtitulo": "Alexander Granko Arteaga e Iván Hernández Dala são acusados de crimes contra a humanidade entre 2017 e 2020; são os primeiros mandados públicos da investigação aberta em 2021",
+    "imagem": "/images/brasil-mundo-tribunal-internacional-haia-entardecer-20261218-1135.webp",
+    "url": "/brasil-e-mundo/cpi-torna-publicos-mandados-prisao-ex-chefes-contrainteligencia-venezuela.html",
+    "audio": "/audios/cpi-torna-publicos-mandados-prisao-ex-chefes-contrainteligencia-venezuela.mp3",
+    "data": "2026-12-18T11:35:00-03:00",
+    "fonte": "Reuters e CNN",
+    "fonte_url": "https://www.reuters.com"
+  },
+  {
+    "slug": "onu-prorroga-forca-paz-undof-gola-2027-apos-morte-capacetes-azuis",
+    "categoria": "mundo",
+    "titulo": "Conselho de Segurança da ONU prorroga força de paz no Golã até junho de 2027, após morte de 4 capacetes azuis",
+    "subtitulo": "Resolução 2842 foi aprovada por unanimidade na quinta-feira, um dia depois de artilharia israelense matar 4 militares nepaleses e ferir 11",
+    "imagem": "/images/brasil-mundo-capacete-azul-gola-por-sol-20261218-1135.webp",
+    "url": "/brasil-e-mundo/onu-prorroga-forca-paz-undof-gola-2027-apos-morte-capacetes-azuis.html",
+    "audio": "/audios/onu-prorroga-forca-paz-undof-gola-2027-apos-morte-capacetes-azuis.mp3",
+    "data": "2026-12-18T11:35:00-03:00",
+    "fonte": "Reuters e UN News",
+    "fonte_url": "https://news.un.org"
+  },
+  {
+    "slug": "china-confirma-trabalho-eua-prorrogar-tregua-comercial-kuala-lumpur",
+    "categoria": "economia",
+    "titulo": "China confirma que trabalhará com os EUA para prorrogar trégua comercial que vence em janeiro",
+    "subtitulo": "Acordo de Kuala Lumpur limita tarifas americanas sobre produtos chineses a 20% e mantém isenções para minerais críticos e terras raras",
+    "imagem": "/images/brasil-mundo-porto-conteineres-guindastes-entardecer-20261218-1135.webp",
+    "url": "/brasil-e-mundo/china-confirma-trabalho-eua-prorrogar-tregua-comercial-kuala-lumpur.html",
+    "audio": "/audios/china-confirma-trabalho-eua-prorrogar-tregua-comercial-kuala-lumpur.mp3",
+    "data": "2026-12-18T11:35:00-03:00",
+    "fonte": "Reuters e Ministério do Comércio da China",
+    "fonte_url": "https://www.reuters.com"
+  },
+  {
+    "slug": "congresso-derruba-veto-dispensa-municipios-65-mil-regularidade-fiscal",
+    "categoria": "brasil",
+    "titulo": "Congresso derruba veto e dispensa municípios de até 65 mil habitantes de comprovar regularidade fiscal",
+    "subtitulo": "Mudança permanente na Lei de Responsabilidade Fiscal alcança 5.042 cidades, 90,5% do país, para receber transferências voluntárias da União",
+    "imagem": "/images/brasil-mundo-congresso-nacional-brasilia-ceu-azul-20261218-1135.webp",
+    "url": "/brasil-e-mundo/congresso-derruba-veto-dispensa-municipios-65-mil-regularidade-fiscal.html",
+    "audio": "/audios/congresso-derruba-veto-dispensa-municipios-65-mil-regularidade-fiscal.mp3",
+    "data": "2026-12-18T11:35:00-03:00",
+    "fonte": "InfoMoney, g1 e ConJur",
+    "fonte_url": "https://www.infomoney.com.br"
+  },
+  {
+    "slug": "anvisa-autoriza-estudo-fase-3-elevidys-distrofia-duchenne-brasil",
+    "categoria": "brasil",
+    "titulo": "Anvisa autoriza estudo clínico de fase 3 do Elevidys para distrofia muscular de Duchenne no Brasil",
+    "subtitulo": "Pesquisa com meninos de 4 a menos de 7 anos terá até 10 participantes no país, em centros de Campinas, Porto Alegre e São Paulo; medicamento segue sem registro",
+    "imagem": "/images/brasil-mundo-laboratorio-pesquisa-medica-frasco-20261218-1135.webp",
+    "url": "/brasil-e-mundo/anvisa-autoriza-estudo-fase-3-elevidys-distrofia-duchenne-brasil.html",
+    "audio": "/audios/anvisa-autoriza-estudo-fase-3-elevidys-distrofia-duchenne-brasil.mp3",
+    "data": "2026-12-18T11:35:00-03:00",
+    "fonte": "Anvisa",
+    "fonte_url": "https://www.gov.br/anvisa"
+  },
+  {
     "slug": "dolar-abre-estavel-568-sexta-bolsa-cai-abertura-contas-externas-japao",
     "categoria": "economia",
     "titulo": "Dólar abre estável, a R$ 5,68, e Bolsa cai na abertura desta sexta-feira",
@@ -186,7 +270,7 @@
     "subtitulo": "Disputa começa às 10h em São Paulo, com duas propostas; contrato de 30 anos prevê 306,6 km de duplicação e pedágio sem cancela, por pórticos",
     "imagem": "/images/brasil-mundo-rodovia-duplicada-bahia-portico-pedagio-amanhecer-20261218-0835.webp",
     "url": "/brasil-e-mundo/rota-2-de-julho-leilao-hoje-b3-653-km-br-116-324-bahia-143-bilhoes.html",
-    "audio": "/audios/rota-2-de-julho-leilao-hoje-b3-653-km-br-116-324-bahia-143-bilhoes.mp3",
+    "audio": "/audios/rota-2-de-julho-leilao-hoje-b3-653-km-br-116-324-bahia-143-bilhoes-v2.mp3",
     "data": "2026-12-18T08:35:00-03:00",
     "fonte": "ANTT, Ministério dos Transportes e imprensa baiana",
     "fonte_url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/novos-projetos-em-rodovias/BR-116-324-BA/contratacao-bndes-1600-capa"
