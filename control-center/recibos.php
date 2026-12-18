@@ -41,7 +41,11 @@ try{
 $autorForm=$author;
 if($admin){
  $pedido=(string)($_GET['author']??'');
- $autorForm=isset($authors[$pedido])?$pedido:($author??array_key_first($authors));
+ if(isset($authors[$pedido]))$autorForm=$pedido;
+ else{$autorForm=$author??array_key_first($authors);
+  /* Admin sem escolha: abre já num colunista com cliente ativo publicado,
+     para o patrocínio aparecer selecionável de cara (ex.: Patrola/Pimentel). */
+  if(!rec_clientes_ativos((string)$autorForm))foreach($authors as $aid=>$a)if(rec_clientes_ativos($aid)){$autorForm=$aid;break;}}
 }
 $clientes=$autorForm!==null?rec_clientes_ativos($autorForm):[];
 $tz=new DateTimeZone('America/Sao_Paulo');
