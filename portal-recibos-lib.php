@@ -220,9 +220,10 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null):str
  .'table{width:100%;border-collapse:collapse;margin:14px 0}td,th{padding:8px 6px;border-bottom:1px solid #e4e6ea;text-align:left;vertical-align:top}'
  .'th{width:210px;color:#444;font-weight:700}.divisao{background:#faf7f2;border:1px solid #e8ddc8;border-radius:10px;padding:14px 18px;margin:18px 0}'
  .'.assinatura{margin-top:44px}.linha{border-top:1px solid #333;width:300px;max-width:100%;padding-top:6px}'
- .'.acoes{max-width:760px;margin:14px auto 0;display:flex;gap:10px;flex-wrap:wrap}'
- .'.acoes a,.acoes button{display:inline-block;padding:11px 18px;border-radius:8px;border:0;background:#b10b19;color:#fff;font:700 15px system-ui;text-decoration:none;cursor:pointer}'
- .'.acoes a.sec{background:#fff;color:#b10b19;border:1px solid #b10b19}'
+ .'.acoes{max-width:760px;margin:14px auto 0;display:flex;gap:10px;flex-wrap:wrap;position:sticky;bottom:12px;background:rgba(255,255,255,.96);border:1px solid #d9dce2;border-radius:14px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);box-sizing:border-box}'
+ .'.acoes a,.acoes button{flex:1;min-width:130px;white-space:nowrap;text-align:center;display:inline-block;padding:14px 12px;border-radius:11px;border:0;background:linear-gradient(180deg,#d11425,#9c0a17);color:#fff;font:800 16px system-ui;text-decoration:none;cursor:pointer;box-shadow:0 6px 16px rgba(177,11,25,.35)}'
+ .'.acoes button.rec-share-btn{background:linear-gradient(180deg,#17a856,#0d7a3e)!important;box-shadow:0 6px 16px rgba(18,140,75,.35)}'
+ .'.acoes a.sec{background:#fff;color:#b10b19;border:2px solid #b10b19;box-shadow:none}'
  .'@media(max-width:560px){body{padding:10px}.folha{padding:22px 18px}th{width:130px}.valor{font-size:25px}}'
  .'@page{size:A4;margin:16mm}@media print{body{background:#fff;padding:0}.folha{border:0;border-radius:0;max-width:none;padding:0}.acoes{display:none}}'
  .'</style></head><body><main class="folha">'
@@ -248,10 +249,10 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null):str
  .'<p>Sombrio/SC, '.$emissao.'.</p>'
  .'<div class="assinatura"><div class="linha">Maikon Cristian Machado<br><span class="sub">Portal LivreSom</span></div></div>'
  .'</main>'
- .'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir recibo</button>'
- .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'" style="background:#128c4b">↗ Compartilhar recibo</button>':'')
- .($shareCsrf!==null?'<a class="sec" href="/control-center/recibos.php">Voltar aos recibos</a>':'')
+ .'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir</button>'
+ .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'">↗ Compartilhar</button>':'')
  .'</div>'
+ .($shareCsrf!==null?'<div class="acoes" style="position:static;box-shadow:none;border:0;background:transparent;padding:0"><a class="sec" href="/control-center/recibos.php">Voltar aos recibos</a></div>':'')
  .($shareCsrf!==null?rec_share_js($shareCsrf):'')
  .$auto.'</body></html>';
 }
