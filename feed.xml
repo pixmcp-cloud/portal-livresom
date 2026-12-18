@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 21:21:52 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:03:13 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Saúde de Timbé do Sul atende nos dias úteis do recesso e fecha só nos feriados de fim de ano</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.html</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Timbé do Sul</category>
+<description>Unidades funcionam em 21, 22, 23, 28, 29 e 30 de dezembro; fechamento apenas em 24, 25 e 31 de dezembro e 1º de janeiro. ⏳ Validade deste aviso: recesso administrativo de 21 de dezembro de 2026 a 3 de janeiro de 2027, com retorno das atividades em 4 de janeiro de 2027, conforme a Prefeitura de Timbé do Sul. A Secretaria Municipal de Saúde fecha apenas em 24, 25 e 31 de dezembro de 2026 e 1º de janeiro de 2027.</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.webp" length="113054" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Praia Grande entrega duas carretas basculantes para a limpeza urbana, com parte de emenda de R$ 120 mil</title>
+<link>https://portal.livresom.com/noticias/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.html</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Praia Grande</category>
+<description>Equipamentos hidráulicos custaram cerca de R$ 50 mil e foram entregues nesta quinta-feira (17) à Secretaria Municipal de Limpeza Urbana. A Prefeitura de Praia Grande entregou nesta quinta-feira (17) duas carretas basculantes hidráulicas para a Secretaria Municipal de Limpeza Urbana. O investimento nos equipamentos foi de aproximadamente R$ 50 mil, com parte dos recursos de uma emenda parlamentar de R$ 120 mil do deputado estadual Rodrigo Minotto, segundo a administração municipal.</description>
+<enclosure url="https://portal.livresom.com/images/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.webp" length="112502" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Alesc aprova tirzepatida gratuita para obesidade grau III em SC; texto aguarda sanção do governador</title>
+<link>https://portal.livresom.com/noticias/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.html</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Santa Catarina</category>
+<description>Projeto do deputado Sergio Motta prevê fornecimento pela rede pública a pacientes com IMC igual ou superior a 40 e renda de até três salários mínimos. A Assembleia Legislativa de Santa Catarina aprovou na terça-feira (15) o Projeto de Lei 766/2025, do deputado Sergio Motta, do Republicanos, que cria a política de fornecimento gratuito de tirzepatida — princípio ativo do medicamento conhecido como Mounjaro — pela rede pública estadual a pacientes com obesidade grau III. A proposta ainda depende de sanção ou veto do governador Jorginho Mello, do PL: o medicamento ainda não está disponível gratuitamente.</description>
+<enclosure url="https://portal.livresom.com/images/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.webp" length="119670" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</title>
 <link>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</link>
@@ -575,42 +611,6 @@
 <description>Maconha e cocaína foram destruídas nesta quarta (16) nos fornos de uma indústria cerâmica em Sangão, com transporte em caminhão basculante cedido pelo município. Cerca de uma tonelada e meia de drogas apreendidas foi destruída nesta quarta-feira (16) pela Polícia Civil de Araranguá. A incineração, coordenada pelo delegado Jorge Ghiraldo, foi feita pela Central de Plantão Policial (CPP) do município.</description>
 <enclosure url="https://portal.livresom.com/images/incineracao-drogas-forno-ceramica-policia-20261216.webp" length="115846" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/incineracao-drogas-forno-ceramica-policia-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Secretário de Meio Ambiente de Balneário Gaivota registra boletim de ocorrência após relatar ameaças por notificação em área de dunas</title>
-<link>https://portal.livresom.com/noticias/secretario-meio-ambiente-gaivota-registra-bo-ameacas-notificacao-dunas.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/secretario-meio-ambiente-gaivota-registra-bo-ameacas-notificacao-dunas.html</guid>
-<pubDate>Wed, 16 Dec 2026 19:19:00 -0300</pubDate>
-<dc:creator>Jorge Pimentel</dc:creator>
-<category>Polícia</category>
-<category>Balneário Gaivota</category>
-<description>Gerson Jesus da Silva Pimentel, secretário de Meio Ambiente e diretor de Projetos, relatou à Polícia Civil ter recebido mensagens com intimidações e ameaças depois de notificação a construção irregular nas dunas da orla. O secretário de Meio Ambiente e diretor de Projetos da Prefeitura de Balneário Gaivota, Gerson Jesus da Silva Pimentel, registrou boletim de ocorrência na tarde desta quarta-feira (16 de dezembro de 2026), após relatar ter sofrido ameaças por aplicativo de mensagens, logo depois de uma notificação referente a uma construção irregular na área de dunas da orla do município.</description>
-<enclosure url="https://portal.livresom.com/images/gerson-pimentel-secretario-meio-ambiente-gaivota-20261216.webp" length="55432" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/gerson-pimentel-secretario-meio-ambiente-gaivota-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Três homens são presos preventivamente por descumprir medidas protetivas no Sul de SC</title>
-<link>https://portal.livresom.com/noticias/tres-presos-descumprir-medidas-protetivas-ararangua-jacinto-machado.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/tres-presos-descumprir-medidas-protetivas-ararangua-jacinto-machado.html</guid>
-<pubDate>Wed, 16 Dec 2026 19:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Araranguá</category>
-<description>Prisões foram cumpridas nos dias 10 e 11 de dezembro após investigações da DPCAMI de Araranguá; a mais recente, em Jacinto Machado, envolve um homem de 44 anos. Três homens foram presos preventivamente nos dias 10 e 11 de dezembro por descumprimento de medidas protetivas de urgência, após investigações da Delegacia de Proteção à Criança, Adolescente, Mulher e Idoso (DPCAMI) de Araranguá. As prisões fazem parte da Operação Polícia Civil Por Elas.</description>
-<enclosure url="https://portal.livresom.com/images/delegacia-conducao-preso-entardecer-20261216.webp" length="116418" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/delegacia-conducao-preso-entardecer-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá, a Cidade das Avenidas que já foi mãe de Criciúma, ganha capítulo em série de histórias do Sul</title>
-<link>https://portal.livresom.com/noticias/ararangua-cidade-das-avenidas-historia-sctraz-gaivota-sexta-sombrio-janeiro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-cidade-das-avenidas-historia-sctraz-gaivota-sexta-sombrio-janeiro.html</guid>
-<pubDate>Wed, 16 Dec 2026 19:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Curiosidades</category>
-<category>Araranguá</category>
-<description>Coluna SCTraz de A a Z liberou nesta quarta (16) o capítulo de Araranguá; a série chega a Balneário Gaivota nesta sexta (18) e a Sombrio em 23 de janeiro. Araranguá é a cidade da vez na coluna SCTraz de A a Z, série que publica uma história por dia, sempre às 10h, em ordem alfabética das 46 cidades da cobertura do Portal SCTRAZ, nos municípios da AMUREL, da AMREC, da AMESC e de Garopaba. O capítulo de Araranguá foi liberado nesta quarta-feira (16).</description>
-<enclosure url="https://portal.livresom.com/images/avenida-larga-rio-farol-litoral-sul-20261216.webp" length="112062" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/avenida-larga-rio-farol-litoral-sul-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
