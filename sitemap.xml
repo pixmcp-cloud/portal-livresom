@@ -91,6 +91,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-pm-prende-homem-18-anos-trafico-apreende-447-kg-maconha-cocaina-crack.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -3670,10 +3676,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/fgts-reduz-juros-minha-casa-minha-vida-teto-290-mil.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
@@ -3756,5 +3758,9 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

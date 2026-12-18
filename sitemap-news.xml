@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-pm-prende-homem-18-anos-trafico-apreende-447-kg-maconha-cocaina-crack.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T00:00:00-03:00</news:publication_date>
+      <news:title>PM de Sombrio prende homem de 18 anos por tráfico e apreende 4,47 kg de maconha, cocaína e crack</news:title>
+      <news:keywords>Sombrio, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.html</loc>
     <news:news>
       <news:publication>
@@ -982,78 +994,6 @@
       <news:publication_date>2026-12-16T01:00:00-03:00</news:publication_date>
       <news:title>UTI Neonatal do Hospital Materno Infantil Santa Catarina, em Criciúma, passa por reforma de R$ 1,8 milhão</news:title>
       <news:keywords>Criciúma, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/tempo-quarta-16-sol-entre-nuvens-chuva-isolada-litoral-sombrio-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00-03:00</news:publication_date>
-      <news:title>Quarta-feira (16) terá sol entre nuvens em Sombrio e Balneário Gaivota, com chance de chuva isolada no Litoral</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/agricultura-sombrio-5160-horas-maquinas-2026-balanco.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00-03:00</news:publication_date>
-      <news:title>Agricultura de Sombrio soma 5.160 horas de serviços com máquinas agrícolas em 2026</news:title>
-      <news:keywords>Sombrio, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meio-ambiente-sombrio-mil-castracoes-gratuitas-2026-balanco.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00-03:00</news:publication_date>
-      <news:title>Meio Ambiente de Sombrio realiza mais de mil castrações gratuitas em 2026</news:title>
-      <news:keywords>Sombrio, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/casa-da-cultura-sombrio-850-alunos-21-oficinas-2026-balanco.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00-03:00</news:publication_date>
-      <news:title>Casa da Cultura de Sombrio atende mais de 850 alunos em 21 oficinas em 2026</news:title>
-      <news:keywords>Sombrio, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jadiel-boza-della-vechia-posse-novo-mandato-aciva-ararangua-bienio-2027-2028.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:00:00-03:00</news:publication_date>
-      <news:title>Jadiel Boza Della Vechia toma posse para novo mandato à frente da ACIVA, em Araranguá</news:title>
-      <news:keywords>Araranguá, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/moradores-village-dunas-apoiam-fiscalizacao-embargos-areas-preservacao-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:27:00-03:00</news:publication_date>
-      <news:title>Moradores do Village Dunas I apoiam fiscalização e embargos em áreas de preservação na Gaivota</news:title>
-      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
     </news:news>
   </url>
 </urlset>
