@@ -243,10 +243,14 @@
       } else {
         ads = lista.filter(function (a) { return a.espacos.indexOf(espaco) >= 0; });
       }
-      if (espaco === 'topo-fixo' || espaco === 'topo-rotativo') {
-        /* inventário do topo: fixo 1 patrocinador, rotativo até 3 —
-           mesmo que o cadastro traga mais, só os primeiros entram */
-        ads = ads.slice(0, espaco === 'topo-fixo' ? 1 : 3);
+      if (espaco === 'topo-fixo' || espaco === 'topo-rotativo' ||
+          espaco === 'videos-tv-amesc' || espaco === 'esporte' || espaco === 'esporte-banner') {
+        /* inventário com vaga: topo fixo 1, rotativo até 3 (inclui os
+           pacotes Resumo/Bom Dia quando cadastrados no rotativo),
+           Vídeos/TV AMESC exclusivo 1 — mesmo que o cadastro traga
+           mais, só os primeiros entram; sem patrocinador vendido,
+           nada de anúncio inventado nestes espaços */
+        ads = ads.slice(0, espaco === 'topo-rotativo' ? 3 : 1);
         if (!ads.length) {
           /* sem patrocinador vendido: nada de anúncio inventado; quem
              chamou decide convite discreto ou esconder o espaço */
@@ -510,6 +514,37 @@
     }
   }
 
+
+  /* Patrocínio Esporte (R$ 200 rodapé / R$ 400 banner+rodapé) e
+     Vídeos/TV AMESC (R$ 300 exclusivo), ordens do Maikon 18/12/2026:
+     o criativo entra no publicidade.json na liberação do pagamento
+     confirmado, com validade_ate = vencimento; vencido sem renovação
+     paga, some sozinho. Sem patrocinador vendido, nenhum espaço
+     vazio nem anúncio inventado aparece. */
+  try {
+    var plInserirSecao = function (espaco, ancora, antes) {
+      plAds().then(function (lista) {
+        var tem = lista.some(function (a) { return a.espacos.indexOf(espaco) >= 0; });
+        if (!tem || !ancora || ancora.querySelector('[data-ad-slot="' + espaco + '"]')) return;
+        var slot = document.createElement('div');
+        slot.className = 'pl-ad pl-ad-secao';
+        slot.dataset.adSlot = espaco;
+        slot.style.margin = '14px 0';
+        slot.appendChild(caixaAnuncio(espaco, 0));
+        if (antes) ancora.prepend(slot); else ancora.appendChild(slot);
+      });
+    };
+    var tvAmesc = document.getElementById('tv-amesc');
+    if (tvAmesc) plInserirSecao('videos-tv-amesc', tvAmesc, false);
+    if (/[?&]categoria=esporte(&|$)/.test(location.search)) {
+      var gradeEsporte = document.getElementById('news-grid');
+      var paiEsporte = gradeEsporte && gradeEsporte.parentElement;
+      if (paiEsporte) {
+        plInserirSecao('esporte-banner', paiEsporte, true);
+        plInserirSecao('esporte', paiEsporte, false);
+      }
+    }
+  } catch (e) { /* patrocínio de seção nunca quebra a página */ }
 
   /* Patrocínio da área Colunistas também alterna em carrossel: a arte
      oficial é o primeiro anúncio do espaço "colunista" na lista. */
