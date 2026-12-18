@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T02:00:00-03:00</news:publication_date>
+      <news:title>Defesa Civil emite aviso de temporais para sexta e sábado no Litoral Sul, com calor de até 35°C</news:title>
+      <news:keywords>Sombrio, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-anuncia-marco-gama-executivo-futebol-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T02:00:00-03:00</news:publication_date>
+      <news:title>Criciúma anuncia Marco Gama como novo executivo de futebol para a temporada 2027</news:title>
+      <news:keywords>Criciúma, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-pm-prende-homem-18-anos-trafico-apreende-447-kg-maconha-cocaina-crack.html</loc>
     <news:news>
       <news:publication>
