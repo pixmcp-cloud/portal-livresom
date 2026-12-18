@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 11:04:10 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:40:46 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Zé Milton e Tiago Zilli recebem hoje o diploma em Florianópolis; TRE-SC diploma os 64 eleitos de SC</title>
+<link>https://portal.livresom.com/noticias/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.html</guid>
+<pubDate>Fri, 18 Dec 2026 11:40:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Política</category>
+<category>Sombrio</category>
+<description>Cerimônia é nesta sexta (18), às 17h, no CIC, com transmissão pelo YouTube do TRE-SC; ex-prefeito de Sombrio assume como deputado federal em 2027 e Zilli segue na Assembleia. ⏳ Agenda de hoje: diplomação dos eleitos de Santa Catarina nesta sexta-feira (18), às 17h, no Centro Integrado de Cultura (CIC), em Florianópolis. A cerimônia é restrita a autoridades, diplomandos, convidados e imprensa credenciada, com transmissão pelo canal do TRE-SC no YouTube.</description>
+<enclosure url="https://portal.livresom.com/images/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.webp" length="78812" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>IFSC Araranguá e Criciúma: 274 vagas em cursos técnicos gratuitos, inscrição por ordem de chegada até 12 de janeiro</title>
 <link>https://portal.livresom.com/noticias/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Press trip “Viver Torres o Ano Inteiro!”, do Conselho de Entidades com a ABRAJET-RS, apresenta hotelaria, gastronomia, turismo náutico e empreendedorismo. Torres recebe, nesta quinta e sexta-feira (17 e 18), jornalistas de turismo de Porto Alegre e da Região Metropolitana para a press trip “Viver Torres o Ano Inteiro!”. A ação é do Conselho de Entidades de Torres, o CET, com a Associação Brasileira de Jornalistas de Turismo do Rio Grande do Sul, a ABRAJET-RS, que também abriu espaço para jornalistas convidados fora do seu quadro de associados.</description>
 <enclosure url="https://portal.livresom.com/images/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.webp" length="101854" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bom dia, AMESC: quinta firme e de sol no litoral, sexta com calor de até 35°C e temporais — quinta-feira, 17/12</title>
-<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-17.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-17.html</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Defesa Civil prevê dia firme em Sombrio e Balneário Gaivota; agenda da casa, manchetes da madrugada e serviço do dia. Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta quinta-feira, 17 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota. TEMPO: a quinta-feira será de tempo firme no litoral de Sombrio e Balneário Gaivota, com variação de nebulosidade e sem risco para ocorrências, segundo a previsão para os próximos cinco dias número 351 de 2026, elaborada às 5h desta quinta pelo meteorologista Pedro Souza, da Defesa Civil de Santa Catarina. As mínimas ficam em torno de 20 graus no Litoral e as máximas se aproximam dos 30 graus; o modelo da MET Norway para Balneário Gaivota indica céu limpo, entre 17 e 27 graus, sem chuva. Na sexta-feira (18), o dia começa firme, esquenta até 35 graus no Litoral Sul e, da tarde para a noite, uma área de baixa pressão traz temporais isolados com raios, rajadas de vento e eventual granizo, com risco baixo a moderado. Sábado (19) e domingo (20) seguem instáveis, com temporais isolados. Validade desta previsão: de quinta-feira, 17, a segunda-feira, 21 de dezembro, segundo a Defesa Civil.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-17.webp" length="41164" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-17.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
