@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:00:00-03:00</news:publication_date>
+      <news:title>Saúde de Timbé do Sul atende nos dias úteis do recesso e fecha só nos feriados de fim de ano</news:title>
+      <news:keywords>Timbé do Sul, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:00:00-03:00</news:publication_date>
+      <news:title>Praia Grande entrega duas carretas basculantes para a limpeza urbana, com parte de emenda de R$ 120 mil</news:title>
+      <news:keywords>Praia Grande, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:00:00-03:00</news:publication_date>
+      <news:title>Alesc aprova tirzepatida gratuita para obesidade grau III em SC; texto aguarda sanção do governador</news:title>
+      <news:keywords>Santa Catarina, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:20:00-03:00</news:publication_date>
+      <news:title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</loc>
     <news:news>
       <news:publication>
@@ -526,18 +574,6 @@
       <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
       <news:title>Moradores de quatro bairros de Sombrio podem ficar sem água entre quinta à noite e sexta de manhã</news:title>
       <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
-      <news:title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
     </news:news>
   </url>
   <url>
