@@ -47,7 +47,7 @@
   function plAds() {
     if (!plAdsPromise) {
       plAdsPromise = (window.fetch
-        ? fetch('/publicidade.json?v=20261217-timer-patrocinio', { cache:'no-cache' })
+        ? fetch('/publicidade.json?v=20261217-publicidade-automatica-coluna', { cache:'no-cache' })
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (d) {
               var lista = d && Array.isArray(d.anuncios) ? d.anuncios : [];
@@ -179,17 +179,28 @@
   }
   /* Monta o carrossel num espaço. Sem limite: quantos anúncios houver
      na lista para aquele espaço, todos alternam. Um só = sem controles. */
-  /* Páginas do Pimentel (catálogo + colunas): o banner fixo do rodapé
-     é o mostruário da coluna dele, alternando Patrola Lanches
-     (patrocinadora) e Jingle grátis (Maikon 17/12/2026 17:04:
-     "vou deixar os 2 de mostruário"). O bloco "Patrocínio da coluna"
-     dentro das colunas segue fixo só com o Patrola. Nas demais
-     páginas, o rodapé segue o carrossel global de sempre. */
-  function plPaginaPimentel() {
-    return location.pathname === '/pimentel.html' ||
-           location.pathname === '/pimentel' ||
-           location.pathname.indexOf('/pimentel/') === 0;
+  /* REGRA PERMANENTE (Maikon 17/12/2026 22:50): coluna nova de
+     colunista com patrocinador vigente recebe as publicidades
+     AUTOMÁTICAS — banner grande + rodapé alternando patrocinador/
+     jingle — sem ordem nem correção manual, e nunca nasce com o
+     convite genérico "Patrocine esta coluna" havendo patrocinador
+     vigente. Vale pra qualquer colunista: o patrocinador é o anúncio
+     do publicidade.json com "patrocinador_coluna": "<slug>" e espaço
+     "coluna-<slug>" (hoje: Pimentel = o Patrola Lanches, válido até
+     16/01/2027; o rodapé alterna Patrola e Jingle grátis, Maikon
+     17/12/2026 17:04 "vou deixar os 2 de mostruário"). Vencida a
+     validade sem pagamento confirmado pelo Maikon, o banner volta
+     ao convite genérico e o rodapé fica só com os demais anúncios
+     do espaço. Nas páginas sem espaço de coluna, o rodapé segue o
+     carrossel global de sempre. */
+  var PL_RESERVADOS = { noticias:1, 'brasil-e-mundo':1, patrocinador:1,
+    cidades:1, videos:1, audios:1, images:1, og:1 };
+  function plColunistaSlug() {
+    var m = location.pathname.match(/^\/([a-z0-9-]+)(?:\.html|\/.*)?$/);
+    if (!m || PL_RESERVADOS[m[1]]) return null;
+    return m[1];
   }
+  function plPaginaPimentel() { return plColunistaSlug() === 'pimentel'; }
   function plAdCarrossel(espaco, deslocamento, aoTrocar) {
     plAdEstilo();
     var caixa = document.createElement('div');
@@ -199,14 +210,15 @@
     caixa.setAttribute('aria-label', 'Publicidade');
     plAds().then(function (lista) {
       var ads;
-      if (espaco === 'rodape' && plPaginaPimentel()) {
+      var slugColuna = espaco === 'rodape' ? plColunistaSlug() : null;
+      if (slugColuna) {
         ads = lista.filter(function (a) {
-          return a.espacos.indexOf('coluna-pimentel') >= 0;
+          return a.espacos.indexOf('coluna-' + slugColuna) >= 0;
         });
-        /* patrocinadora da coluna abre o mostruário, jingle em seguida */
+        /* patrocinador da coluna abre o mostruário, jingle em seguida */
         ads.sort(function (a, b) {
-          return (a.id === 'patrola-lanches' ? 0 : 1) -
-                 (b.id === 'patrola-lanches' ? 0 : 1);
+          return (a.patrocinador_coluna === slugColuna ? 0 : 1) -
+                 (b.patrocinador_coluna === slugColuna ? 0 : 1);
         });
         if (!ads.length) {
           ads = lista.filter(function (a) { return a.espacos.indexOf('rodape') >= 0; });
@@ -466,27 +478,85 @@
       .catch(function () { /* sem medição: bloco continua oculto */ });
   }
 
-  /* Bloco "Patrocínio da coluna" com timer: o banner grande é HTML
-     estático da coluna; se o anúncio dele (data-patrocinio-anuncio)
-     venceu a validade ou saiu do publicidade.json, o bloco volta ao
-     convite "Patrocine esta coluna" — nunca espaço quebrado. */
+  /* Banner grande "Patrocínio da coluna" AUTOMÁTICO (regra permanente
+     acima): em qualquer página /<colunista>/<coluna>.html — inclusive
+     coluna publicada pelo perfil do colunista, que nasce com o bloco
+     genérico — o patrocinador vigente do publicidade.json entra
+     sozinho, sem editar a página. Se o bloco já traz o patrocinador
+     vigente (HTML estático do gerador), nada muda. Sem patrocinador
+     vigente (validade vencida sem pagamento confirmado), o bloco
+     volta ao convite "Patrocine esta coluna" — nunca espaço quebrado. */
   try {
-    var blocoPatr = document.querySelector('.cl-patrocinio[data-patrocinio-anuncio]');
-    if (blocoPatr) {
+    var slugPatr = plColunistaSlug();
+    var blocoPatr = document.querySelector('.cl-patrocinio');
+    var ehPaginaColuna = !!slugPatr &&
+      /^\/[a-z0-9-]+\/[^\/]+\.html$/.test(location.pathname);
+    if (slugPatr && (blocoPatr || ehPaginaColuna)) {
       plAds().then(function (lista) {
-        var id = blocoPatr.getAttribute('data-patrocinio-anuncio');
-        var vigente = lista.some(function (a) { return a.id === id; });
-        if (!vigente) {
+        var patr = null;
+        lista.forEach(function (a) {
+          if (!patr && a.patrocinador_coluna === slugPatr) patr = a;
+        });
+        if (patr) {
+          if (!blocoPatr) {
+            blocoPatr = document.createElement('section');
+            blocoPatr.className = 'cl-patrocinio';
+            blocoPatr.setAttribute('aria-label', 'Patrocínio da coluna');
+            var main = document.querySelector('main');
+            if (main) main.appendChild(blocoPatr);
+            else document.body.appendChild(blocoPatr);
+          }
+          if (blocoPatr.getAttribute('data-patrocinio-anuncio') === patr.id) return;
+          blocoPatr.setAttribute('data-patrocinio-anuncio', patr.id);
+          blocoPatr.innerHTML = '';
+          var rot = document.createElement('p');
+          rot.className = 'cl-patrocinio-rotulo';
+          rot.textContent = patr.rotulo || 'Patrocínio da coluna';
+          blocoPatr.appendChild(rot);
+          var link = document.createElement('a');
+          link.className = 'cl-patrocinio-banner';
+          link.href = patr.href; link.rel = 'sponsored';
+          link.setAttribute('aria-label',
+            'Patrocínio da coluna: ' + (patr.titulo || '') + ' — conhecer');
+          if (patr.imagem) {
+            var img = document.createElement('img');
+            img.src = patr.imagem;
+            if (patr.srcset) img.srcset = patr.srcset;
+            img.sizes = '(max-width:900px) 100vw, 860px';
+            img.width = 1200; img.height = 337; img.loading = 'lazy';
+            img.alt = patr.alt || patr.titulo || '';
+            link.appendChild(img);
+          } else {
+            link.textContent = patr.titulo || '';
+          }
+          blocoPatr.appendChild(link);
+          var nome = document.createElement('p');
+          nome.className = 'cl-patrocinio-nome';
+          nome.textContent = patr.titulo || '';
+          blocoPatr.appendChild(nome);
+          if (patr.sub) {
+            var sub = document.createElement('p');
+            sub.textContent = patr.sub + ' Toque no banner e conheça.';
+            blocoPatr.appendChild(sub);
+          }
+        } else if (blocoPatr &&
+                   blocoPatr.hasAttribute('data-patrocinio-anuncio')) {
+          var nomeCol = blocoPatr.getAttribute('data-colunista-nome') ||
+            (slugPatr === 'pimentel' ? 'Jorge Luis Pimentel'
+             : slugPatr.charAt(0).toUpperCase() + slugPatr.slice(1));
+          blocoPatr.removeAttribute('data-patrocinio-anuncio');
           blocoPatr.innerHTML =
             '<p class="cl-patrocinio-rotulo">Patrocínio da coluna</p>' +
             '<p><strong>Patrocine esta coluna.</strong> Sua marca toda semana ' +
-            'ao lado do Pimentel, bem aqui no rodapé de cada artigo.</p>' +
+            'ao lado de ' + nomeCol.split(' ')[0] +
+            ', bem aqui no rodapé de cada artigo.</p>' +
             '<p class="cl-patrocinio-acao"><a class="fr-btn" ' +
-            'href="https://wa.me/5548999951729?text=Ol%C3%A1%2C%20Portal%20LivreSom%21%20' +
-            'Quero%20saber%20sobre%20patrocinar%20a%20coluna%20de%20Jorge%20Luis%20Pimentel." ' +
+            'href="https://wa.me/5548999951729?text=' +
+            encodeURIComponent('Olá, Portal LivreSom! Quero saber sobre ' +
+              'patrocinar a coluna de ' + nomeCol + '.') + '" ' +
             'target="_blank" rel="noopener">Patrocine esta coluna</a></p>';
         }
-      }).catch(function () { /* mantém o banner estático */ });
+      }).catch(function () { /* mantém o bloco como está */ });
     }
   } catch (e) { /* idem */ }
 
@@ -518,27 +588,30 @@
       document.head.appendChild(estilo);
       var banner = document.createElement('div');
       banner.className = 'pl-banner-rodape';
-      var noPimentel = plPaginaPimentel();
-      banner.setAttribute('aria-label', noPimentel
-        ? 'Publicidade da coluna do Pimentel'
-        : 'Publicidade: sua marca aqui para toda a região — anuncie no Portal LivreSom');
-      var btnAnuncie = document.createElement(noPimentel ? 'a' : 'span');
+      var slugRodape = plColunistaSlug();
+      banner.setAttribute('aria-label',
+        'Publicidade: sua marca aqui para toda a região — anuncie no Portal LivreSom');
+      var btnAnuncie = document.createElement('a');
       btnAnuncie.className = 'pl-br-btn';
-      if (noPimentel) {
-        /* botão acompanha o anúncio da vez no mostruário
-           (Patrola <-> Jingle grátis), nunca aponta pro destino errado */
-        btnAnuncie.href = '/patrocinador/patrola-lanches.html';
-        btnAnuncie.rel = 'sponsored';
-        btnAnuncie.style.textDecoration = 'none';
-        btnAnuncie.textContent = 'Conhecer';
-      } else {
-        btnAnuncie.textContent = 'Anuncie';
-      }
-      banner.appendChild(plAdCarrossel('rodape', 0, noPimentel
+      btnAnuncie.href = '/anuncie.html';
+      btnAnuncie.style.textDecoration = 'none';
+      btnAnuncie.textContent = 'Anuncie';
+      banner.appendChild(plAdCarrossel('rodape', 0, slugRodape
         ? function (ad) {
-            btnAnuncie.href = ad.href;
-            banner.setAttribute('aria-label',
-              (ad.rotulo || 'Publicidade') + ': ' + (ad.titulo || ''));
+            /* botão acompanha o anúncio da vez no mostruário da coluna
+               (patrocinador <-> jingle), nunca aponta pro destino errado;
+               sem anúncio do espaço da coluna, volta ao "Anuncie" global */
+            if (ad.espacos && ad.espacos.indexOf('coluna-' + slugRodape) >= 0) {
+              btnAnuncie.href = ad.href;
+              btnAnuncie.rel = 'sponsored';
+              btnAnuncie.textContent = 'Conhecer';
+              banner.setAttribute('aria-label',
+                (ad.rotulo || 'Publicidade') + ': ' + (ad.titulo || ''));
+            } else {
+              btnAnuncie.href = '/anuncie.html';
+              btnAnuncie.removeAttribute('rel');
+              btnAnuncie.textContent = 'Anuncie';
+            }
           }
         : null));
       banner.appendChild(btnAnuncie);
