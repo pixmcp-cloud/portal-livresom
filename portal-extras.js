@@ -183,7 +183,7 @@
      é o mostruário da coluna dele, alternando Patrola Lanches
      (patrocinadora) e Jingle grátis (Maikon 17/12/2026 17:04:
      "vou deixar os 2 de mostruário"). O bloco "Patrocínio da coluna"
-     dentro das colunas segue fixo só com a Patrola. Nas demais
+     dentro das colunas segue fixo só com o Patrola. Nas demais
      páginas, o rodapé segue o carrossel global de sempre. */
   function plPaginaPimentel() {
     return location.pathname === '/pimentel.html' ||
