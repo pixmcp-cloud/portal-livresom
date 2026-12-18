@@ -117,9 +117,10 @@ function rec_comp(array $r):array{
 function rec_comp_texto(array $r):string{
  $c=rec_comp($r);
  if($c['permuta_centavos']<=0)return '';
- return 'Portal (30%) sempre em dinheiro: '.rec_brl((int)($r['portal_centavos']??0))
-  .'. Parte do colunista: '.$c['pct_dinheiro'].'% em dinheiro ('.rec_brl($c['colunista_dinheiro_centavos']).') e '
-  .$c['pct_permuta'].'% em permuta ('.rec_brl($c['colunista_permuta_centavos']).')';
+ /* Texto do recibo do cliente: composição do pagamento SEM a descrição
+    da divisão 30%/70% (ordem do Maikon, 18/12/2026 15:59 — a divisão só
+    aparece na tela de preenchimento e nos controles internos). */
+ return rec_brl($c['dinheiro_centavos']).' em dinheiro e '.rec_brl($c['permuta_centavos']).' em permuta';
 }
 /* Monta o recibo a partir do formulário, validando tudo, SEM gravar nada.
    Usado pela prévia (botão Visualizar ao lado do Gerar, ordem do Maikon
@@ -228,7 +229,7 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .'<meta name="robots" content="noindex,nofollow">'
  .'<title>'.($previa?'Prévia do recibo':'Recibo '.rec_h($r['numero']??'')).' — Portal LivreSom</title><style>'
  .'body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#16191f;background:#f4f5f7;margin:0;padding:20px}'
- .'.folha{max-width:760px;margin:auto;background:#fff;border:1px solid #d9dce2;border-radius:14px;padding:34px 38px;box-sizing:border-box}'
+ .'.folha{max-width:210mm;margin:auto;background:#fff;border:1px solid #d9dce2;border-radius:14px;padding:34px 38px;box-sizing:border-box}'
  .'.topo{border-bottom:3px solid #b10b19;padding-bottom:14px;margin-bottom:20px}'
  .'.marca{font-size:26px;font-weight:900;letter-spacing:.2px}.marca span{color:#b10b19}'
  .'.sub{color:#555;font-size:13px}h1{font-size:21px;margin:0 0 4px}'
@@ -242,14 +243,14 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .'.acoes a.sec{background:#fff;color:#b10b19;border:2px solid #b10b19;box-shadow:none}'
  .'.previa-aviso{max-width:760px;margin:0 auto 14px;background:#fff3cd;border:2px solid #e6c34a;color:#6b5200;border-radius:12px;padding:13px 16px;font-weight:800;text-align:center;box-sizing:border-box}'
  .'.acoes form{flex:1;display:flex;margin:0}.acoes form button{flex:1}'
- .'@media(prefers-color-scheme:dark){body{background:#10131a}.folha{background:#171b23;border-color:#2c333f;color:#eef1f6}.sub,.extenso,th{color:#aab3c0}td,th{border-bottom-color:#2c333f}.divisao{background:#241f16;border-color:#4a3f28}.linha{border-top-color:#eef1f6}.acoes{background:rgba(23,27,35,.96);border-color:#2c333f}.acoes a.sec{background:#171b23;color:#ff8a94;border-color:#ff4757}.previa-aviso{background:#3a2f10;border-color:#e6c34a;color:#ffe08a}}'
+ .'@media(prefers-color-scheme:dark){body{background:#10131a}.acoes{background:rgba(23,27,35,.96);border-color:#2c333f}.acoes a.sec{background:#171b23;color:#ff8a94;border-color:#ff4757}.previa-aviso{background:#3a2f10;border-color:#e6c34a;color:#ffe08a}}'
  .'@media(max-width:560px){body{padding:10px}.folha{padding:22px 18px}th{width:130px}.valor{font-size:25px}}'
  .'@page{size:A4;margin:16mm}@media print{body{background:#fff;color:#16191f;padding:0}.folha{background:#fff;color:#16191f;border:0;border-radius:0;max-width:none;padding:0}.acoes,.previa-aviso{display:none}}'
  .'</style></head><body>'
  .($previa?'<div class="previa-aviso">👁 Prévia — este recibo ainda NÃO foi gerado. Confira os dados: nada foi gravado e nenhum aviso foi enviado.</div>':'')
  .'<main class="folha">'
  .'<div class="topo"><div class="marca">PORTAL <span>LIVRESOM</span></div><div class="sub">portal.livresom.com · O jornal do sul de Santa Catarina — região da AMESC</div></div>'
- .'<h1>'.($previa?'Prévia do recibo de patrocínio (sem número ainda)':'Recibo de patrocínio '.rec_h($r['numero']??'')).'</h1>'
+ .'<h1>Recibo de patrocínio'.($previa?'':' '.rec_h($r['numero']??'')).'</h1>'
  .'<p class="valor">'.rec_brl((int)$r['valor_centavos']).'</p>'
  .'<p class="extenso">('.rec_h(rec_extenso((int)$r['valor_centavos'])).')</p>'
  .'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao patrocínio da coluna de <strong>'.rec_h($r['author_name']).'</strong> no Portal LivreSom.</p>'
@@ -264,9 +265,6 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .'</table>'
  .'<h2 style="font-size:17px">Descrição do patrocínio</h2>'
  .'<p>Patrocínio na coluna do colunista '.rec_h($r['author_name']).' no Portal LivreSom, sinalizado como patrocínio e separado do texto de opinião: banner fixo no rodapé das páginas da coluna, rodapé alternando, página exclusiva do patrocinador com botão de pedidos/contato e áudio da propaganda.'.$pagina.'</p>'
- .'<div class="divisao"><strong>Controle interno da divisão</strong>'
- .'<table style="margin:8px 0 0"><tr><td>Portal LivreSom (30%)</td><td style="text-align:right"><strong>'.rec_brl((int)$r['portal_centavos']).'</strong></td></tr>'
- .'<tr><td>Colunista '.rec_h($r['author_name']).' (70%)</td><td style="text-align:right"><strong>'.rec_brl((int)$r['colunista_centavos']).'</strong></td></tr></table></div>'
  .'<p>Sombrio/SC, '.$emissao.'.</p>'
  .'<div class="assinatura"><div class="linha">Maikon Cristian Machado<br><span class="sub">Portal LivreSom</span></div></div>'
  .'</main>'
