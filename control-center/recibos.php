@@ -43,6 +43,11 @@ try{
    $excluido=rec_delete($base,$user,$authors,(string)($_POST['id']??''));
    header('Location: /control-center/recibos.php?excluido='.rawurlencode((string)($excluido['numero']??'')),true,303);exit;
   }
+  if(($_POST['action']??'')==='liberar'){
+   /* Só admin confirma o pagamento e libera o anúncio do feed no ar. */
+   $liberado=rec_liberar_feed($base,$user,(string)($_POST['id']??''));
+   header('Location: /control-center/recibos.php?liberado='.rawurlencode((string)($liberado['numero']??'')),true,303);exit;
+  }
   pro_need(($_POST['action']??'')==='create','Ação inválida.');
   $r=rec_create($base,$user,$authors,$_POST);
   header('Location: /control-center/recibos.php?id='.rawurlencode($r['id']).(!empty($r['_duplicado'])?'&duplicado=1':'&novo=1'),true,303);exit;
@@ -119,24 +124,33 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'</style></head><body><header><h1>Recibos de patrocínio</h1>'.($admin?'Todos os recibos das colunas':'Recibos da sua coluna').'</header><main>'
 .'<p><a href="/conta.php">Minha conta</a> · <a href="/control-center/colunistas.php'.($admin?'':'?view=mine').'">'.($admin?'Control Center · Colunistas':'Minha coluna e financeiro').'</a> · <a href="/control-center/editorial.php">Escrever coluna</a></p>';
 if($error)echo '<p class="error">'.rec_h($error).'</p>';
+if((($_GET['liberado']??'')!==''))echo '<p style="background:#e7f7ee;border:1px solid #35d07f;color:#0d5c30;border-radius:10px;padding:12px 14px;font-weight:700">✅ Pagamento confirmado e anúncio liberado para entrar no ar (recibo '.rec_h((string)$_GET['liberado']).').</p>';
 if((($_GET['excluido']??'')!==''))echo '<p style="background:#e7f7ee;border:1px solid #35d07f;color:#0d5c30;border-radius:10px;padding:12px 14px;font-weight:700">🗑 Recibo '.rec_h((string)$_GET['excluido']).' excluído (anulado). Ele já saiu da lista e das finanças.</p>';
+$frentePadrao=$clientes?'coluna':'feed';
 echo '<section><h2>Gerar recibo novo</h2>'
-.'<p class="muted">Escolha o patrocínio ativo já publicado na coluna, o valor e a composição do pagamento. <strong>R$ 100,00 é patrocínio de rodapé + página simples; R$ 200,00 é patrocínio de rodapé, banner + página premium</strong> — a descrição do recibo muda automática com o valor. Modelo padrão do Portal: vigência de 30 dias, vencimento calculado, divisão automática de 70% para o colunista e 30% para o Portal.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').'</p>';
+.'<p class="muted">Duas frentes de venda, no mesmo gerador: <strong>patrocínio da coluna</strong> (R$ 100,00 rodapé + página simples; R$ 200,00 rodapé, banner + página premium — 70% do colunista e 30% do Portal) <strong>publicidade no feed do Portal</strong> (R$ 200,00 rodapé do feed + página simples; R$ 400,00 banner no feed, rodapé + página premium) e <strong>patrocínio Brasil e Mundo</strong> (R$ 70,00, só rodapé da seção, sem página — produto de entrada). Feed e Brasil e Mundo pagam 30% de comissão ao colunista e 70% ao Portal, preço fechado e só em dinheiro. A descrição do recibo muda automática com a frente e o plano. Vigência de 30 dias, vencimento calculado.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').' <strong>Anúncio de feed/Brasil e Mundo só entra no ar depois que o Maikon confirmar o pagamento</strong> — registrar a venda não publica sozinho.</p>';
 if($admin){
  echo '<form method="get"><label>Colunista<select name="author" onchange="this.form.submit()">';
  foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($autorForm===$a['id']?' selected':'').'>'.rec_h(rec_nome_publico((string)$a['id'],(string)$a['name'])).'</option>';
  echo '</select></label></form>';
 }
+/* Ação padrão é a prévia, nunca gerar: Enter no teclado ou reenvio do
+   formulário não cria recibo. Gerar só no clique explícito, com token
+   de idempotência deste formulário. */
+echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" id="acao-form" value="preview"><input type="hidden" name="idem" value="'.bin2hex(random_bytes(16)).'">'
+.($admin?'<input type="hidden" name="author" value="'.rec_h($autorForm).'">':'')
+.'<label style="margin-bottom:2px">Frente da venda</label>'
+.'<div class="valores planos" role="radiogroup" aria-label="Frente da venda">'
+.'<label><input type="radio" name="frente" value="coluna"'.($frentePadrao==='coluna'?' checked':'').'><span>📰 Patrocínio da coluna<small>cliente ativo da coluna · 70% do colunista</small></span></label>'
+.'<label><input type="radio" name="frente" value="feed"'.($frentePadrao==='feed'?' checked':'').'><span>📣 Publicidade no feed<small>cliente novo · 30% de comissão do colunista</small></span></label>'
+.'<label><input type="radio" name="frente" value="brasil-mundo"><span>🌎 Brasil e Mundo · R$ 70,00<small>só rodapé da seção, sem página · comissão de R$ 21,00</small></span></label>'
+.'</div>'
+.'<div id="bloco-coluna"'.($frentePadrao==='feed'?' hidden':'').'>';
 if(!$clientes){
  echo '<div class="vazio">Nenhum cliente ativo publicado nesta coluna ainda.<br>'
- .'O recibo só é gerado para patrocínio já publicado e ativo no Portal — quando o patrocínio entrar no ar, o cliente aparece aqui para selecionar.</div></section>';
+ .'O recibo de coluna só é gerado para patrocínio já publicado e ativo no Portal — quando o patrocínio entrar no ar, o cliente aparece aqui para selecionar. A venda de publicidade no feed já está liberada na outra frente.</div>';
 }else{
- /* Ação padrão é a prévia, nunca gerar: Enter no teclado ou reenvio do
-    formulário não cria recibo. Gerar só no clique explícito, com token
-    de idempotência deste formulário. */
- echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" id="acao-form" value="preview"><input type="hidden" name="idem" value="'.bin2hex(random_bytes(16)).'">'
- .($admin?'<input type="hidden" name="author" value="'.rec_h($autorForm).'">':'')
- .'<label>Patrocínio (cliente ativo publicado na coluna)<select name="cliente" id="cliente" required>';
+ echo '<label>Patrocínio (cliente ativo publicado na coluna)<select name="cliente" id="cliente" required>';
  foreach($clientes as $c){
   echo '<option value="'.rec_h($c['id']).'">'.rec_h($c['nome'])
   .($c['validade_ate']!==''?' · vigente até '.rec_data_br($c['validade_ate']):'').'</option>';
@@ -154,39 +168,65 @@ if(!$clientes){
  .'<label><input type="radio" name="plano" value="simples"><span>Rodapé + página simples<small>nome no rodapé da coluna e página simples do patrocinador</small></span></label>'
  .'<label><input type="radio" name="plano" value="premium" checked><span>Rodapé, banner + página premium<small>banner na coluna e página premium com botão de contato e áudio</small></span></label>'
  .'</div></div>'
- .'<div id="descricao-plano" aria-live="polite"><b>⭐ Patrocínio de rodapé, banner + página premium</b>'
- .'Descrição que vai no recibo: patrocínio de rodapé e banner na coluna, sinalizado como patrocínio, com página premium exclusiva do patrocinador, botão de pedidos/contato e áudio da propaganda.</div>'
  .'<div class="composicao">'
  .'<label>Parte do colunista em dinheiro (%)<input name="pct_dinheiro" id="pct-dinheiro" type="number" min="0" max="100" step="1" value="100" inputmode="numeric"><span class="erro-campo" id="erro-pct-dinheiro"></span></label>'
  .'<label>Parte do colunista em permuta (%) — automático<input id="pct-permuta" type="number" value="0" readonly tabindex="-1" aria-readonly="true" title="Calculado automático: 100% menos a parte em dinheiro"></label>'
- .'</div>'
- .'<div id="divisao-preview" aria-live="polite">'.'<div class="linha total"><span>Valor total do patrocínio</span><span>R$ 200,00</span></div>'.'<div class="linha"><span>− 30% do Portal (sempre em dinheiro)</span><span>R$ 60,00</span></div>'.'<div class="linha sobra"><span>Sobra pro colunista (70%)</span><span>R$ 140,00</span></div>'.'<div class="linha"><span>&nbsp;&nbsp;em dinheiro (100%)</span><span>R$ 140,00</span></div>'.'<div class="linha"><span>&nbsp;&nbsp;em permuta (0%, automático)</span><span>R$ 0,00</span></div></div>'
- .'<p class="muted" style="margin-top:0"><strong>Os 30% do Portal são sempre em dinheiro</strong> — a permuta sai só da parte do colunista (70%), e dinheiro + permuta somam sempre 100% dessa parte. Exemplo: recibo de R$ 200,00 com 50% de permuta = Portal R$ 60,00 em dinheiro + colunista R$ 70,00 em dinheiro e R$ 70,00 em permuta.</p>'
- .'<div class="grid">'
- .'<label>Início da vigência<input name="inicio" id="inicio" type="date" required value="'.$hoje.'"><span class="erro-campo" id="erro-inicio"></span></label>'
- .'<label>Vencimento<input name="vencimento" id="vencimento" type="date" required value="'.$venc.'"><span class="erro-campo" id="erro-vencimento"></span></label>'
- .'</div>'
- .'<div class="acoes-form"><button type="button" id="btn-visualizar">👁 Visualizar</button>'
- .'<button type="button" id="btn-gerar">🧾 Gerar recibo</button></div></form></section>';
+ .'</div>';
 }
+echo '</div>'
+.'<div id="bloco-feed"'.($frentePadrao==='coluna'?' hidden':'').'>'
+.'<div class="grid">'
+.'<label>Nome do negócio anunciante<input name="cliente_nome" id="cliente-nome" maxlength="120" placeholder="Ex.: Pizzaria do Zé" autocomplete="off"><span class="erro-campo" id="erro-cliente-nome"></span></label>'
+.'<label>Contato do anunciante (WhatsApp ou e-mail)<input name="cliente_contato" id="cliente-contato" maxlength="160" placeholder="Ex.: (48) 99999-0000" autocomplete="off"><span class="erro-campo" id="erro-cliente-contato"></span></label>'
+.'</div>'
+.'<label style="margin-bottom:2px">Plano do feed (preço fechado, só em dinheiro)</label>'
+.'<div class="valores planos" role="radiogroup" aria-label="Plano de publicidade no feed">'
+.'<label><input type="radio" name="valor_feed" value="200" checked><span>R$ 200,00<small>rodapé do feed + página simples do anunciante · comissão de R$ 60,00</small></span></label>'
+.'<label><input type="radio" name="valor_feed" value="400"><span>R$ 400,00<small>banner no feed, rodapé + página premium · comissão de R$ 120,00</small></span></label>'
+.'</div>'
+.'<p class="muted">A venda fica registrada no teu nome como vendedor e o Maikon é avisado na hora. O anúncio <strong>só entra no ar depois que ele confirmar o pagamento</strong> no painel.</p>'
+.'</div>'
+'.'<div id="bloco-bm" hidden>'
+.'<div class="grid">'
+.'<label>Nome do negócio patrocinador<input name="cliente_nome_bm" id="cliente-nome-bm" maxlength="120" placeholder="Ex.: Pizzaria do Zé" autocomplete="off"><span class="erro-campo" id="erro-cliente-nome-bm"></span></label>'
+.'<label>Contato do patrocinador (WhatsApp ou e-mail)<input name="cliente_contato_bm" id="cliente-contato-bm" maxlength="160" placeholder="Ex.: (48) 99999-0000" autocomplete="off"><span class="erro-campo" id="erro-cliente-contato-bm"></span></label>'
+.'</div>'
+.'<div class="valores planos"><label><input type="radio" name="valor_bm" value="70" checked><span>R$ 70,00 — rodapé da seção Brasil e Mundo<small>30 dias · sem página, sem banner, sem áudio · tua comissão de R$ 21,00</small></span></label></div>'
+.'<p class="muted">Produto de entrada: só o nome do patrocinador no rodapé da seção Brasil e Mundo. A venda fica registrada no teu nome, o Maikon é avisado na hora e o patrocínio <strong>só entra no ar depois que ele confirmar o pagamento</strong>.</p>'
+.'</div>'
+.'<div id="descricao-plano" aria-live="polite"></div>'
+.'<div id="divisao-preview" aria-live="polite"></div>'
+.'<p class="muted" id="texto-divisao" style="margin-top:0"></p>'
+.'<div class="grid">'
+.'<label>Início da vigência<input name="inicio" id="inicio" type="date" required value="'.$hoje.'"><span class="erro-campo" id="erro-inicio"></span></label>'
+.'<label>Vencimento<input name="vencimento" id="vencimento" type="date" required value="'.$venc.'"><span class="erro-campo" id="erro-vencimento"></span></label>'
+.'</div>'
+.'<div class="acoes-form"><button type="button" id="btn-visualizar">👁 Visualizar</button>'
+.'<button type="button" id="btn-gerar">🧾 Gerar recibo</button></div></form></section>';
 echo rec_financeiro_html($rows,$admin);
 echo '<section><h2>'.($admin?'Recibos gerados':'Meus recibos').'</h2>';
 if(!$rows)echo '<p class="muted">Nenhum recibo gerado ainda.</p>';
 else{
- echo '<div class="scroll"><table class="recibos"><thead><tr><th>Recibo</th>'.($admin?'<th>Colunista</th>':'').'<th>Patrocinador</th><th>Valor</th><th>Portal (30%)</th><th>Vencimento</th><th>Ações</th></tr></thead><tbody>';
+ echo '<div class="scroll"><table class="recibos"><thead><tr><th>Recibo</th>'.($admin?'<th>Colunista</th>':'').'<th>Patrocinador</th><th>Frente</th><th>Valor</th><th>Portal</th><th>Vencimento</th><th>Ações</th></tr></thead><tbody>';
  foreach($rows as $r){
   echo '<tr><td data-label="Recibo">'.rec_h($r['numero']??'').($admin&&empty($r['visto_admin'])?' <span class="novo">NOVO</span>':'').'<br><span class="muted">'.rec_data_br(gmdate('Y-m-d',(int)$r['emissao']-10800)).'</span></td>'
   .($admin?'<td data-label="Colunista">'.rec_h(rec_nome_publico((string)($r['author']??''),(string)$r['author_name'])).'</td>':'')
-  .'<td data-label="Patrocinador">'.rec_h($r['patrocinador']).'</td><td data-label="Valor">'.rec_brl((int)$r['valor_centavos'])
-  .(rec_comp($r)['permuta_centavos']>0?'<br><span class="muted">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td><td data-label="Portal (30%)">'.rec_brl((int)$r['portal_centavos']).'</td>'
+  .'<td data-label="Patrocinador">'.rec_h($r['patrocinador'])
+  .($admin&&rec_frente($r)!=='coluna'&&!empty($r['cliente_contato'])?'<br><span class="muted">'.rec_h($r['cliente_contato']).'</span>':'')
+  .($admin&&rec_frente($r)==='brasil-mundo'&&!empty($r['link_destino'])?'<br><span class="muted">Destino: <a href="'.rec_h($r['link_destino']).'" target="_blank" rel="noopener noreferrer">'.rec_h($r['link_destino']).'</a></span>':'')
+  .'</td><td data-label="Frente">'.(rec_frente($r)==='feed'?'📣 Feed':(rec_frente($r)==='brasil-mundo'?'🌎 Brasil e Mundo':'📰 Coluna'))
+  .(rec_frente($r)!=='coluna'?'<br><span class="muted">'.(($r['status_publicacao']??'')==='liberado'?'✅ pagamento confirmado, anúncio liberado':'⏳ aguardando confirmação de pagamento').'</span>':'')
+  .'</td><td data-label="Valor">'.rec_brl((int)$r['valor_centavos'])
+  .(rec_comp($r)['permuta_centavos']>0?'<br><span class="muted">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td><td data-label="Portal">'.rec_brl((int)$r['portal_centavos']).'</td>'
   .'<td data-label="Vencimento">'.rec_data_br((string)$r['vencimento']).'</td>'
   .'<td data-label="Ações"><a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'" target="_blank" rel="noopener">Visualizar</a> '
   .'<a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'&amp;print=1" target="_blank" rel="noopener">Imprimir</a> '
   .'<button type="button" class="btn sec rec-share-btn" data-id="'.rec_h($r['id']).'" style="background:#128c4b;color:#fff;border-color:#128c4b">↗ Compartilhar</button>'
+  .($admin&&rec_frente($r)!=='coluna'&&($r['status_publicacao']??'')!=='liberado'?' <form method="post" style="display:inline" onsubmit="return confirm(\'Confirmar o pagamento e liberar o anúncio do recibo '.rec_h($r['numero']??'').' de '.rec_h($r['patrocinador']).'?\')"><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" value="liberar"><input type="hidden" name="id" value="'.rec_h($r['id']).'"><button type="submit" class="btn sec" style="background:#128c4b;color:#fff;border-color:#128c4b">✅ Confirmar pagamento e liberar</button></form>':'')
   .($admin?' <form method="post" style="display:inline" onsubmit="return confirm(\'Excluir (anular) o recibo '.rec_h($r['numero']??'').' de '.rec_h($r['patrocinador']).', '.rec_brl((int)$r['valor_centavos']).'? Ele sai da lista e das finanças na hora.\')"><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="'.rec_h($r['id']).'"><button type="submit" class="btn sec" style="background:#22262d;color:#fff;border-color:#22262d">🗑 Excluir</button></form>':'')
   .'</td></tr>';
  }
  echo '</tbody></table></div>';
 }
 echo '</section></main>'.rec_share_js($csrf)
-.'<script src="/portal-recibos-form-20261218-1615.js?v=20261218-1615"></script></body></html>';
+.'<script src="/portal-recibos-form-20261218-1620.js?v=20261218-1620"></script></body></html>';
