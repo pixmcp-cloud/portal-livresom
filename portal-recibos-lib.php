@@ -117,7 +117,11 @@ function rec_comp_texto(array $r):string{
   .'. Parte do colunista: '.$c['pct_dinheiro'].'% em dinheiro ('.rec_brl($c['colunista_dinheiro_centavos']).') e '
   .$c['pct_permuta'].'% em permuta ('.rec_brl($c['colunista_permuta_centavos']).')';
 }
-function rec_create(string $base,array $u,array $authors,array $in):array{
+/* Monta o recibo a partir do formulário, validando tudo, SEM gravar nada.
+   Usado pela prévia (botão Visualizar ao lado do Gerar, ordem do Maikon
+   18/12/2026 15:47) e pelo gerar de verdade — a prévia sai exatamente como
+   o recibo vai sair, mas sem número definitivo e sem pop-up ao admin. */
+function rec_montar(array $u,array $authors,array $in):array{
  $admin=pro_admin($u);
  $author=pro_author($u,$authors);
  if($admin&&isset($in['author'])&&(string)$in['author']!==''){
@@ -174,6 +178,10 @@ function rec_create(string $base,array $u,array $authors,array $in):array{
   'visto_admin'=>$admin,
   'visto_em'=>$admin?time():null,
  ];
+ return $recibo;
+}
+function rec_create(string $base,array $u,array $authors,array $in):array{
+ $recibo=rec_montar($u,$authors,$in);
  return pro_store($base,'recibos-patrocinio',function(&$s)use($recibo){
   pro_need(count($s)<5000,'Limite de recibos registrados atingido. Fale com o Maikon.');
   $recibo['numero']='REC-'.gmdate('Y',$recibo['emissao']-10800).'-'.str_pad((string)(count($s)+1),4,'0',STR_PAD_LEFT);
@@ -204,13 +212,17 @@ function rec_mark_seen(string $base,string $id):bool{
   return true;
  },true);
 }
-function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null):string{
+/* $previewForm: campos do formulário + csrf para a prévia (botão Visualizar
+   ao lado do Gerar). Na prévia não há número, impressão nem compartilhar —
+   só voltar a editar ou gerar direto com os mesmos dados. */
+function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?array $previewForm=null):string{
+ $previa=$previewForm!==null;
  $emissao=(new DateTimeImmutable('@'.(int)$r['emissao']))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y');
  $pagina=($r['pagina']??'')!==''?' Página exclusiva do patrocinador: portal.livresom.com'.rec_h($r['pagina']).'.':'';
  $auto=$print?'<script>window.addEventListener("load",function(){setTimeout(function(){window.print()},300)});</script>':'';
  return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
  .'<meta name="robots" content="noindex,nofollow">'
- .'<title>Recibo '.rec_h($r['numero']??'').' — Portal LivreSom</title><style>'
+ .'<title>'.($previa?'Prévia do recibo':'Recibo '.rec_h($r['numero']??'')).' — Portal LivreSom</title><style>'
  .'body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#16191f;background:#f4f5f7;margin:0;padding:20px}'
  .'.folha{max-width:760px;margin:auto;background:#fff;border:1px solid #d9dce2;border-radius:14px;padding:34px 38px;box-sizing:border-box}'
  .'.topo{border-bottom:3px solid #b10b19;padding-bottom:14px;margin-bottom:20px}'
@@ -224,11 +236,16 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null):str
  .'.acoes a,.acoes button{flex:1;min-width:130px;white-space:nowrap;text-align:center;display:inline-block;padding:14px 12px;border-radius:11px;border:0;background:linear-gradient(180deg,#d11425,#9c0a17);color:#fff;font:800 16px system-ui;text-decoration:none;cursor:pointer;box-shadow:0 6px 16px rgba(177,11,25,.35)}'
  .'.acoes button.rec-share-btn{background:linear-gradient(180deg,#17a856,#0d7a3e)!important;box-shadow:0 6px 16px rgba(18,140,75,.35)}'
  .'.acoes a.sec{background:#fff;color:#b10b19;border:2px solid #b10b19;box-shadow:none}'
+ .'.previa-aviso{max-width:760px;margin:0 auto 14px;background:#fff3cd;border:2px solid #e6c34a;color:#6b5200;border-radius:12px;padding:13px 16px;font-weight:800;text-align:center;box-sizing:border-box}'
+ .'.acoes form{flex:1;display:flex;margin:0}.acoes form button{flex:1}'
+ .'@media(prefers-color-scheme:dark){body{background:#10131a}.folha{background:#171b23;border-color:#2c333f;color:#eef1f6}.sub,.extenso,th{color:#aab3c0}td,th{border-bottom-color:#2c333f}.divisao{background:#241f16;border-color:#4a3f28}.linha{border-top-color:#eef1f6}.acoes{background:rgba(23,27,35,.96);border-color:#2c333f}.acoes a.sec{background:#171b23;color:#ff8a94;border-color:#ff4757}.previa-aviso{background:#3a2f10;border-color:#e6c34a;color:#ffe08a}}'
  .'@media(max-width:560px){body{padding:10px}.folha{padding:22px 18px}th{width:130px}.valor{font-size:25px}}'
- .'@page{size:A4;margin:16mm}@media print{body{background:#fff;padding:0}.folha{border:0;border-radius:0;max-width:none;padding:0}.acoes{display:none}}'
- .'</style></head><body><main class="folha">'
+ .'@page{size:A4;margin:16mm}@media print{body{background:#fff;color:#16191f;padding:0}.folha{background:#fff;color:#16191f;border:0;border-radius:0;max-width:none;padding:0}.acoes,.previa-aviso{display:none}}'
+ .'</style></head><body>'
+ .($previa?'<div class="previa-aviso">👁 Prévia — este recibo ainda NÃO foi gerado. Confira os dados: nada foi gravado e nenhum aviso foi enviado.</div>':'')
+ .'<main class="folha">'
  .'<div class="topo"><div class="marca">PORTAL <span>LIVRESOM</span></div><div class="sub">portal.livresom.com · O jornal do sul de Santa Catarina — região da AMESC</div></div>'
- .'<h1>Recibo de patrocínio '.rec_h($r['numero']??'').'</h1>'
+ .'<h1>'.($previa?'Prévia do recibo de patrocínio (sem número ainda)':'Recibo de patrocínio '.rec_h($r['numero']??'')).'</h1>'
  .'<p class="valor">'.rec_brl((int)$r['valor_centavos']).'</p>'
  .'<p class="extenso">('.rec_h(rec_extenso((int)$r['valor_centavos'])).')</p>'
  .'<p>Recebemos de <strong>'.rec_h($r['patrocinador']).'</strong> a importância acima, referente ao patrocínio da coluna de <strong>'.rec_h($r['author_name']).'</strong> no Portal LivreSom.</p>'
@@ -249,10 +266,16 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null):str
  .'<p>Sombrio/SC, '.$emissao.'.</p>'
  .'<div class="assinatura"><div class="linha">Maikon Cristian Machado<br><span class="sub">Portal LivreSom</span></div></div>'
  .'</main>'
- .'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir</button>'
- .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'">↗ Compartilhar</button>':'')
- .'</div>'
- .($shareCsrf!==null?'<div class="acoes" style="position:static;box-shadow:none;border:0;background:transparent;padding:0"><a class="sec" href="/control-center/recibos.php">Voltar aos recibos</a></div>':'')
+ .($previa
+  ?'<div class="acoes"><a class="sec" href="/control-center/recibos.php'.(($previewForm['author']??'')!==''?'?author='.rawurlencode((string)$previewForm['author']):'').'" onclick="if(history.length>1){history.back();return false}">✏️ Voltar a editar</a>'
+   .'<form method="post" action="/control-center/recibos.php">'
+   .implode('',array_map(fn($k)=>'<input type="hidden" name="'.rec_h($k).'" value="'.rec_h((string)($previewForm[$k]??'')).'">',
+     ['csrf','author','cliente','valor_opcao','valor','pct_dinheiro','pct_permuta','inicio','vencimento']))
+   .'<input type="hidden" name="action" value="create"><button type="submit">🧾 Gerar recibo</button></form></div>'
+  :'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir</button>'
+   .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'">↗ Compartilhar</button>':'')
+   .'</div>'
+   .($shareCsrf!==null?'<div class="acoes" style="position:static;box-shadow:none;border:0;background:transparent;padding:0"><a class="sec" href="/control-center/recibos.php">Voltar aos recibos</a></div>':''))
  .($shareCsrf!==null?rec_share_js($shareCsrf):'')
  .$auto.'</body></html>';
 }
