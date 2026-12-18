@@ -5,6 +5,10 @@ declare(strict_types=1);
    Cada recibo novo de colunista gera pop-up de aviso para o Maikon
    (portal-recibos-aviso.js), visível em qualquer página, inclusive no feed. */
 try{$base='/home/u919125494/domains/livresom.com/livresom-login-qa-20261216';require $base.'/bootstrap.php';require $base.'/conta.php';headers_private();ls_session($cfg);define('LS_PRO_CONTEXT',true);require dirname(__DIR__).'/portal-profissional-lib.php';require dirname(__DIR__).'/portal-recibos-lib.php';$user=ls_current($cfg);$authors=$store->run(fn($s)=>$s['authors']);}catch(Throwable $e){http_response_code(503);exit('Área de recibos indisponível.');}
+/* CSP própria: sem script-src o navegador bloqueava todo o JS da tela
+   (permuta não atualizava e o resumo ficava vazio no celular, 18/12 15:59). */
+header("Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; connect-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'");
+header('Cache-Control: no-store');
 if(isset($_GET['compartilhado'])){
  $r=rec_by_token($base,(string)$_GET['compartilhado']);
  if($r===null){http_response_code(404);exit('Recibo não encontrado.');}
@@ -130,7 +134,7 @@ if(!$clientes){
  .'<label>Parte do colunista em dinheiro (%)<input name="pct_dinheiro" id="pct-dinheiro" type="number" min="0" max="100" step="1" value="100" inputmode="numeric"><span class="erro-campo" id="erro-pct-dinheiro"></span></label>'
  .'<label>Parte do colunista em permuta (%) — automático<input id="pct-permuta" type="number" value="0" readonly tabindex="-1" aria-readonly="true" title="Calculado automático: 100% menos a parte em dinheiro"></label>'
  .'</div>'
- .'<div id="divisao-preview" aria-live="polite"></div>'
+ .'<div id="divisao-preview" aria-live="polite">'.'<div class="linha total"><span>Valor total do patrocínio</span><span>R$ 200,00</span></div>'.'<div class="linha"><span>− 30% do Portal (sempre em dinheiro)</span><span>R$ 60,00</span></div>'.'<div class="linha sobra"><span>Sobra pro colunista (70%)</span><span>R$ 140,00</span></div>'.'<div class="linha"><span>&nbsp;&nbsp;em dinheiro (100%)</span><span>R$ 140,00</span></div>'.'<div class="linha"><span>&nbsp;&nbsp;em permuta (0%, automático)</span><span>R$ 0,00</span></div></div>'
  .'<p class="muted" style="margin-top:0"><strong>Os 30% do Portal são sempre em dinheiro</strong> — a permuta sai só da parte do colunista (70%), e dinheiro + permuta somam sempre 100% dessa parte. Exemplo: recibo de R$ 200,00 com 50% de permuta = Portal R$ 60,00 em dinheiro + colunista R$ 70,00 em dinheiro e R$ 70,00 em permuta.</p>'
  .'<div class="grid">'
  .'<label>Início da vigência<input name="inicio" id="inicio" type="date" required value="'.$hoje.'"><span class="erro-campo" id="erro-inicio"></span></label>'
@@ -156,54 +160,5 @@ else{
  }
  echo '</table></div>';
 }
-echo '</section></main>'.rec_share_js($csrf).'<script>'
-.'(function(){var inicio=document.getElementById("inicio"),venc=document.getElementById("vencimento"),prev=document.getElementById("divisao-preview");'
-.'if(!prev)return;'
-.'var valorInput=document.getElementById("valor"),pers=document.getElementById("valor-personalizado");'
-.'var pctDin=document.getElementById("pct-dinheiro"),pctPerm=document.getElementById("pct-permuta");'
-.'function brl(c){return "R$ "+(c/100).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})}'
-.'function parse(v){v=(v||"").replace(/[^0-9.,]/g,"");if(v.indexOf(",")>=0)v=v.replace(/\\./g,"").replace(",",".");var n=parseFloat(v);return isNaN(n)?0:Math.round(n*100)}'
-.'function opcao(){var r=document.querySelector("input[name=valor_opcao]:checked");return r?r.value:"200"}'
-.'function total(){var o=opcao();return o==="100"?10000:(o==="200"?20000:parse(valorInput.value))}'
-.'function clampPct(el){var n=parseInt(el.value,10);if(isNaN(n))n=0;return Math.max(0,Math.min(100,n))}'
-.'function atualiza(){var o=opcao();pers.hidden=o!=="personalizado";valorInput.required=o==="personalizado";'
-.'var pd=clampPct(pctDin),pp=100-pd;pctPerm.value=pp;'
-.'var c=total(),p=Math.round(c*0.30),col=c-p,perm=Math.round(col*pp/100),colDin=col-perm;'
-.'if(c>0){prev.innerHTML="<div class=\"linha total\"><span>Valor total do patrocínio</span><span>"+brl(c)+"</span></div>"'
-.'+"<div class=\"linha\"><span>− 30% do Portal (sempre em dinheiro)</span><span>"+brl(p)+"</span></div>"'
-.'+"<div class=\"linha sobra\"><span>Sobra pro colunista (70%)</span><span>"+brl(col)+"</span></div>"'
-.'+"<div class=\"linha\"><span>&nbsp;&nbsp;em dinheiro ("+pd+"%)</span><span>"+brl(colDin)+"</span></div>"'
-.'+"<div class=\"linha\"><span>&nbsp;&nbsp;em permuta ("+pp+"%, automático)</span><span>"+brl(perm)+"</span></div>";}'
-.'else prev.textContent="Informe o valor personalizado para ver o total já descontando os 30% do Portal."}'
-.'document.querySelectorAll("input[name=valor_opcao]").forEach(function(r){r.addEventListener("change",atualiza)});'
-.'valorInput.addEventListener("input",atualiza);'
-.'pctDin.addEventListener("input",atualiza);pctDin.addEventListener("change",atualiza);'
-.'inicio.addEventListener("change",function(){if(!inicio.value)return;var d=new Date(inicio.value+"T12:00:00");d.setDate(d.getDate()+30);venc.value=d.toISOString().slice(0,10)});'
-.'function marca(el,msg){el.classList.add("invalido");el.setAttribute("aria-invalid","true");var e=document.getElementById("erro-"+el.id);if(e){e.textContent=msg;e.classList.add("mostrar")}return false}'
-.'function limpa(el){el.classList.remove("invalido");el.removeAttribute("aria-invalid");var e=document.getElementById("erro-"+el.id);if(e){e.textContent="";e.classList.remove("mostrar")}return true}'
-.'function pctValido(el){return el.value.trim()!==""&&/^\d{1,3}$/.test(el.value.trim())&&+el.value>=0&&+el.value<=100}'
-.'function validaCampo(el){'
-.'if(el.id==="cliente")return el.value?limpa(el):marca(el,"Escolha o patrocínio ativo publicado na coluna.");'
-.'if(el.id==="valor"){if(opcao()!=="personalizado")return limpa(el);return parse(el.value)>0?limpa(el):marca(el,"Informe um valor maior que zero, ex.: 350,00.");}'
-.'if(el.id==="pct-dinheiro")return pctValido(el)?limpa(el):marca(el,"Percentual em dinheiro de 0% a 100%. A permuta completa sozinha.");'
-.'if(el.id==="inicio")return el.value?limpa(el):marca(el,"Informe o início da vigência.");'
-.'if(el.id==="vencimento"){'
-.'if(!el.value)return marca(el,"Informe o vencimento.");'
-.'if(inicio.value&&el.value<inicio.value)return marca(el,"O vencimento não pode ser antes do início da vigência.");'
-.'if(inicio.value&&(new Date(el.value)-new Date(inicio.value))/86400000>366)return marca(el,"Vigência longa demais. Confira as datas.");'
-.'return limpa(el)}'
-.'return true}'
-.'var campos=[document.getElementById("cliente"),valorInput,pctDin,inicio,venc].filter(Boolean);'
-.'campos.forEach(function(el){el.addEventListener("input",function(){if(el.classList.contains("invalido"))validaCampo(el)});'
-.'el.addEventListener("change",function(){if(el.classList.contains("invalido"))validaCampo(el)})});'
-.'document.querySelectorAll("input[name=valor_opcao]").forEach(function(r){r.addEventListener("change",function(){validaCampo(valorInput)})});'
-.'var form=document.getElementById("form-recibo"),acao=document.getElementById("acao-form");'
-.'function validaTudo(){var primeiro=null;'
-.'campos.forEach(function(el){if(!validaCampo(el)&&!primeiro)primeiro=el});'
-.'if(primeiro){primeiro.focus();primeiro.scrollIntoView({behavior:"smooth",block:"center"});return false}'
-.'return true}'
-.'if(form)form.addEventListener("submit",function(ev){if(acao)acao.value="create";if(!validaTudo())ev.preventDefault()});'
-.'var btnVis=document.getElementById("btn-visualizar");'
-.'if(btnVis&&form)btnVis.addEventListener("click",function(){if(!validaTudo())return;if(acao)acao.value="preview";form.submit()});'
-.'atualiza();'
-.'})();</script></body></html>';
+echo '</section></main>'.rec_share_js($csrf)
+.'<script src="/portal-recibos-form-20261218-1600.js?v=20261218-1600"></script></body></html>';
