@@ -11,9 +11,11 @@ function mostrar(r){
  fechar();mostrando=r;
  const box=el('div',null,'position:fixed;right:14px;bottom:14px;z-index:2147483000;width:min(360px,calc(100vw - 28px));box-sizing:border-box;background:#fff;color:#16191f;border:2px solid #b10b19;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.35);padding:16px;font:15px/1.45 system-ui,sans-serif');
  box.id='ls-recibo-popup';box.setAttribute('role','alertdialog');box.setAttribute('aria-label','Recibo novo gerado');
- const feed=r.frente==='feed'||r.frente==='brasil-mundo';
+ const feed=r.frente==='feed'||r.frente==='brasil-mundo'||r.frente==='horoscopo'||r.frente==='tempo';
  const bm=r.frente==='brasil-mundo';
- box.append(el('div',bm?'🌎 Venda de patrocínio Brasil e Mundo':(feed?'📣 Venda de publicidade no feed':'🧾 Recibo novo gerado'),'font-size:17px;font-weight:900;margin-bottom:6px'));
+ const hor=r.frente==='horoscopo';
+ const tempo=r.frente==='tempo';
+ box.append(el('div',tempo?'🌦️ Venda de patrocínio Tempo':(hor?'🔮 Venda de patrocínio Horóscopo':(bm?'🌎 Venda de patrocínio Brasil e Mundo':(feed?'📣 Venda de publicidade no feed':'🧾 Recibo novo gerado'))),'font-size:17px;font-weight:900;margin-bottom:6px'));
  box.append(el('div',r.patrocinador+' · '+r.valor,'font-weight:700'));
  box.append(el('div',feed
   ?('Vendido por '+r.colunista+' · Portal fica com '+r.portal+' · comissão dele '+r.comissao+' · vencimento '+r.vencimento)

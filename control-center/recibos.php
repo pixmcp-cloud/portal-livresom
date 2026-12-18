@@ -128,7 +128,7 @@ if((($_GET['liberado']??'')!==''))echo '<p style="background:#e7f7ee;border:1px 
 if((($_GET['excluido']??'')!==''))echo '<p style="background:#e7f7ee;border:1px solid #35d07f;color:#0d5c30;border-radius:10px;padding:12px 14px;font-weight:700">🗑 Recibo '.rec_h((string)$_GET['excluido']).' excluído (anulado). Ele já saiu da lista e das finanças.</p>';
 $frentePadrao=$clientes?'coluna':'feed';
 echo '<section><h2>Gerar recibo novo</h2>'
-.'<p class="muted">Duas frentes de venda, no mesmo gerador: <strong>patrocínio da coluna</strong> (R$ 100,00 rodapé + página simples; R$ 200,00 rodapé, banner + página premium — 70% do colunista e 30% do Portal) <strong>publicidade no feed do Portal</strong> (R$ 200,00 rodapé do feed + página simples; R$ 400,00 banner no feed, rodapé + página premium) e <strong>patrocínio Brasil e Mundo</strong> (R$ 70,00, só rodapé da seção, sem página — produto de entrada). Feed e Brasil e Mundo pagam 30% de comissão ao colunista e 70% ao Portal, preço fechado e só em dinheiro. A descrição do recibo muda automática com a frente e o plano. Vigência de 30 dias, vencimento calculado.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').' <strong>Anúncio de feed/Brasil e Mundo só entra no ar depois que o Maikon confirmar o pagamento</strong> — registrar a venda não publica sozinho.</p>';
+.'<p class="muted">Cinco frentes de venda, no mesmo gerador: <strong>patrocínio da coluna</strong> (R$ 100,00 rodapé + página simples; R$ 200,00 rodapé, banner + página premium — 70% do colunista e 30% do Portal) <strong>publicidade no feed do Portal</strong> (R$ 200,00 rodapé do feed + página simples; R$ 400,00 banner no feed, rodapé + página premium) <strong>patrocínio Brasil e Mundo</strong> (R$ 70,00, só rodapé da seção, sem página — produto de entrada) <strong>patrocínio Horóscopo</strong> (R$ 70,00 só rodapé, sem página; R$ 100,00 rodapé + página simples) e <strong>patrocínio Tempo</strong> (R$ 100,00 rodapé da página do Tempo + página simples). Feed, Brasil e Mundo, Horóscopo e Tempo pagam 30% de comissão ao colunista e 70% ao Portal, preço fechado e só em dinheiro. A descrição do recibo muda automática com a frente e o plano. Vigência de 30 dias, vencimento calculado.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').' <strong>Anúncio de feed/Brasil e Mundo/Horóscopo/Tempo só entra no ar depois que o Maikon confirmar o pagamento</strong> — registrar a venda não publica sozinho.</p>';
 if($admin){
  echo '<form method="get"><label>Colunista<select name="author" onchange="this.form.submit()">';
  foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($autorForm===$a['id']?' selected':'').'>'.rec_h(rec_nome_publico((string)$a['id'],(string)$a['name'])).'</option>';
@@ -144,6 +144,8 @@ echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name=
 .'<label><input type="radio" name="frente" value="coluna"'.($frentePadrao==='coluna'?' checked':'').'><span>📰 Patrocínio da coluna<small>cliente ativo da coluna · 70% do colunista</small></span></label>'
 .'<label><input type="radio" name="frente" value="feed"'.($frentePadrao==='feed'?' checked':'').'><span>📣 Publicidade no feed<small>cliente novo · 30% de comissão do colunista</small></span></label>'
 .'<label><input type="radio" name="frente" value="brasil-mundo"><span>🌎 Brasil e Mundo · R$ 70,00<small>só rodapé da seção, sem página · comissão de R$ 21,00</small></span></label>'
+.'<label><input type="radio" name="frente" value="horoscopo"><span>🔮 Horóscopo · R$ 70,00 ou R$ 100,00<small>sem página ou com página simples · 30% de comissão</small></span></label>'
+.'<label><input type="radio" name="frente" value="tempo"><span>🌦️ Tempo · R$ 100,00<small>rodapé da página do Tempo + página simples · comissão de R$ 30,00</small></span></label>'
 .'</div>'
 .'<div id="bloco-coluna"'.($frentePadrao==='feed'?' hidden':'').'>';
 if(!$clientes){
@@ -192,7 +194,29 @@ echo '</div>'
 .'<label>Contato do patrocinador (WhatsApp ou e-mail)<input name="cliente_contato_bm" id="cliente-contato-bm" maxlength="160" placeholder="Ex.: (48) 99999-0000" autocomplete="off"><span class="erro-campo" id="erro-cliente-contato-bm"></span></label>'
 .'</div>'
 .'<div class="valores planos"><label><input type="radio" name="valor_bm" value="70" checked><span>R$ 70,00 — rodapé da seção Brasil e Mundo<small>30 dias · sem página, sem banner, sem áudio · tua comissão de R$ 21,00</small></span></label></div>'
-.'<p class="muted">Produto de entrada: só o nome do patrocinador no rodapé da seção Brasil e Mundo. A venda fica registrada no teu nome, o Maikon é avisado na hora e o patrocínio <strong>só entra no ar depois que ele confirmar o pagamento</strong>.</p>'
+.'<label>Link de destino escolhido pelo cliente (clique vai direto pra lá)<input name="cliente_link_bm" id="cliente-link-bm" maxlength="500" placeholder="Ex.: https://instagram.com/negocio" autocomplete="off" inputmode="url"><span class="erro-campo" id="erro-cliente-link-bm"></span></label>'
+.'<p class="muted">Produto de entrada: só o nome do patrocinador no rodapé da seção Brasil e Mundo, sem página — ao clicar, o leitor vai direto para o link escolhido pelo cliente. A venda fica registrada no teu nome, o Maikon é avisado na hora e o patrocínio <strong>só entra no ar depois que ele confirmar o pagamento</strong>.</p>'
+.'</div>'
+.'<div id="bloco-horoscopo" hidden>'
+.'<div class="grid">'
+.'<label>Nome do negócio patrocinador<input name="cliente_nome_hor" id="cliente-nome-hor" maxlength="120" placeholder="Ex.: Floricultura da Ana" autocomplete="off"><span class="erro-campo" id="erro-cliente-nome-hor"></span></label>'
+.'<label>Contato do patrocinador (WhatsApp ou e-mail)<input name="cliente_contato_hor" id="cliente-contato-hor" maxlength="160" placeholder="Ex.: (48) 99999-0000" autocomplete="off"><span class="erro-campo" id="erro-cliente-contato-hor"></span></label>'
+.'</div>'
+.'<label style="margin-bottom:2px">Opção do Horóscopo (preço fechado, só em dinheiro)</label>'
+.'<div class="valores planos" role="radiogroup" aria-label="Opção de patrocínio Horóscopo">'
+.'<label><input type="radio" name="valor_horoscopo" value="70" checked><span>R$ 70,00 — só rodapé, sem página<small>30 dias · clique vai pro link do cliente · comissão de R$ 21,00</small></span></label>'
+.'<label><input type="radio" name="valor_horoscopo" value="100"><span>R$ 100,00 — rodapé + página simples<small>30 dias · página simples do patrocinador · comissão de R$ 30,00</small></span></label>'
+.'</div>'
+.'<div id="campo-link-hor"><label>Link de destino escolhido pelo cliente (clique vai direto pra lá)<input name="cliente_link_hor" id="cliente-link-hor" maxlength="500" placeholder="Ex.: https://instagram.com/negocio" autocomplete="off" inputmode="url"><span class="erro-campo" id="erro-cliente-link-hor"></span></label></div>'
+.'<p class="muted">O Horóscopo é consulta de todo dia: a marca do patrocinador aparece no rodapé da seção durante a vigência. A venda fica registrada no teu nome, o Maikon é avisado na hora e o patrocínio <strong>só entra no ar depois que ele confirmar o pagamento</strong>.</p>'
+.'</div>'
+.'<div id="bloco-tempo" hidden>'
+.'<div class="grid">'
+.'<label>Nome do negócio patrocinador<input name="cliente_nome_tempo" id="cliente-nome-tempo" maxlength="120" placeholder="Ex.: Agropecuária do Sul" autocomplete="off"><span class="erro-campo" id="erro-cliente-nome-tempo"></span></label>'
+.'<label>Contato do patrocinador (WhatsApp ou e-mail)<input name="cliente_contato_tempo" id="cliente-contato-tempo" maxlength="160" placeholder="Ex.: (48) 99999-0000" autocomplete="off"><span class="erro-campo" id="erro-cliente-contato-tempo"></span></label>'
+.'</div>'
+.'<div class="valores planos"><label><input type="radio" name="valor_tempo" value="100" checked><span>R$ 100,00 — rodapé da página do Tempo + página simples<small>30 dias · página simples do patrocinador · comissão de R$ 30,00</small></span></label></div>'
+.'<p class="muted">A previsão do tempo é consulta de todo dia para se programar: a marca do patrocinador aparece no rodapé da página do Tempo, clicando para a página simples dele. A venda fica registrada no teu nome, o Maikon é avisado na hora e o patrocínio <strong>só entra no ar depois que ele confirmar o pagamento</strong>.</p>'
 .'</div>'
 .'<div id="descricao-plano" aria-live="polite"></div>'
 .'<div id="divisao-preview" aria-live="polite"></div>'
@@ -213,8 +237,8 @@ else{
   .($admin?'<td data-label="Colunista">'.rec_h(rec_nome_publico((string)($r['author']??''),(string)$r['author_name'])).'</td>':'')
   .'<td data-label="Patrocinador">'.rec_h($r['patrocinador'])
   .($admin&&rec_frente($r)!=='coluna'&&!empty($r['cliente_contato'])?'<br><span class="muted">'.rec_h($r['cliente_contato']).'</span>':'')
-  .($admin&&rec_frente($r)==='brasil-mundo'&&!empty($r['link_destino'])?'<br><span class="muted">Destino: <a href="'.rec_h($r['link_destino']).'" target="_blank" rel="noopener noreferrer">'.rec_h($r['link_destino']).'</a></span>':'')
-  .'</td><td data-label="Frente">'.(rec_frente($r)==='feed'?'📣 Feed':(rec_frente($r)==='brasil-mundo'?'🌎 Brasil e Mundo':'📰 Coluna'))
+  .($admin&&in_array(rec_frente($r),['brasil-mundo','horoscopo'],true)&&!empty($r['link_destino'])?'<br><span class="muted">Destino: <a href="'.rec_h($r['link_destino']).'" target="_blank" rel="noopener noreferrer">'.rec_h($r['link_destino']).'</a></span>':'')
+  .'</td><td data-label="Frente">'.(rec_frente($r)==='feed'?'📣 Feed':(rec_frente($r)==='brasil-mundo'?'🌎 Brasil e Mundo':(rec_frente($r)==='horoscopo'?'🔮 Horóscopo':(rec_frente($r)==='tempo'?'🌦️ Tempo':'📰 Coluna'))))
   .(rec_frente($r)!=='coluna'?'<br><span class="muted">'.(($r['status_publicacao']??'')==='liberado'?'✅ pagamento confirmado, anúncio liberado':'⏳ aguardando confirmação de pagamento').'</span>':'')
   .'</td><td data-label="Valor">'.rec_brl((int)$r['valor_centavos'])
   .(rec_comp($r)['permuta_centavos']>0?'<br><span class="muted">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td><td data-label="Portal">'.rec_brl((int)$r['portal_centavos']).'</td>'
@@ -229,4 +253,4 @@ else{
  echo '</tbody></table></div>';
 }
 echo '</section></main>'.rec_share_js($csrf)
-.'<script src="/portal-recibos-form-20261218-1620.js?v=20261218-1620"></script></body></html>';
+.'<script src="/portal-recibos-form-20261218-1625.js?v=20261218-1625"></script></body></html>';
