@@ -403,7 +403,7 @@ def relacionadas(a, artigos):
 AUTORES_COLUNISTAS = {
     "Maikon Cristian": ("/maikon.html", "/maikon-cristian-colunista-20261216-480.webp"),
     "Franco Vasconcellos e Souza": ("/franco.html", "/franco-vasconcellos-colunista-20261215-480.webp"),
-    "Jorge Luis Pimentel": ("/pimentel.html", "/jorge-pimentel-colunista-20261215-480.webp"),
+    "Jorge Pimentel": ("/pimentel.html", "/jorge-pimentel-colunista-20261215-480.webp"),
 }
 
 
