@@ -74,6 +74,7 @@ if($admin){
   if(!rec_clientes_ativos((string)$autorForm))foreach($authors as $aid=>$a)if(rec_clientes_ativos($aid)){$autorForm=$aid;break;}}
 }
 $clientes=$autorForm!==null?rec_clientes_ativos($autorForm):[];
+$inventarioTopo=rec_topo_inventario_global($base);
 $tz=new DateTimeZone('America/Sao_Paulo');
 $hoje=(new DateTimeImmutable('now',$tz))->format('Y-m-d');
 $venc=(new DateTimeImmutable('now',$tz))->modify('+30 days')->format('Y-m-d');
@@ -119,7 +120,8 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'.valores input:checked+span{background:#b10b19;border-color:#ff6b76;color:#fff}.vazio{background:#1f2530;border-color:#3a4250;color:#c6cdd8}'
 .'input.invalido,select.invalido{background:#3a1420!important;border-color:#ff4757!important}.erro-campo{color:#ff8a94}'
 .'#btn-visualizar{background:#1f2530;color:#eef1f6;border-color:#eef1f6}'
-.'#descricao-plano{background:#1f2530;border-color:#3a4250;border-left-color:#ff4757}}'
+.'#descricao-plano{background:#1f2530;border-color:#3a4250;border-left-color:#ff4757}'
+.'#inventario-topo{background:#241f16!important;border-color:#4a3f28!important}}'
 .'@media(max-width:640px){main{padding:10px}section{padding:14px}.acoes-form{flex-direction:column}.acoes-form button{width:100%;min-width:0}'.'table.recibos thead{display:none}table.recibos,table.recibos tbody,table.recibos tr,table.recibos td{display:block;width:100%;box-sizing:border-box}'.'table.recibos tr{border:1px solid #d9dce2;border-radius:12px;padding:10px 12px;margin:0 0 12px}'.'table.recibos td{border-bottom:1px solid #e4e6ea;padding:7px 0;word-break:break-word}'.'table.recibos td:last-child{border-bottom:0}'.'table.recibos td::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#777;margin-bottom:2px}'.'table.recibos td .btn{margin:4px 6px 4px 0}}'.'@media(max-width:640px) and (prefers-color-scheme:dark){table.recibos tr{border-color:#2c333f}table.recibos td{border-bottom-color:#2c333f}table.recibos td::before{color:#9aa5b5}}'
 .'</style></head><body><header><h1>Recibos de patrocínio</h1>'.($admin?'Todos os recibos das colunas':'Recibos da sua coluna').'</header><main>'
 .'<p><a href="/conta.php">Minha conta</a> · <a href="/control-center/colunistas.php'.($admin?'':'?view=mine').'">'.($admin?'Control Center · Colunistas':'Minha coluna e financeiro').'</a> · <a href="/control-center/editorial.php">Escrever coluna</a></p>';
@@ -128,7 +130,7 @@ if((($_GET['liberado']??'')!==''))echo '<p style="background:#e7f7ee;border:1px 
 if((($_GET['excluido']??'')!==''))echo '<p style="background:#e7f7ee;border:1px solid #35d07f;color:#0d5c30;border-radius:10px;padding:12px 14px;font-weight:700">🗑 Recibo '.rec_h((string)$_GET['excluido']).' excluído (anulado). Ele já saiu da lista e das finanças.</p>';
 $frentePadrao=$clientes?'coluna':'feed';
 echo '<section><h2>Gerar recibo novo</h2>'
-.'<p class="muted">Cinco frentes de venda, no mesmo gerador: <strong>patrocínio da coluna</strong> (R$ 100,00 rodapé + página simples; R$ 200,00 rodapé, banner + página premium — 70% do colunista e 30% do Portal) <strong>publicidade no feed do Portal</strong> (R$ 200,00 rodapé do feed + página simples; R$ 400,00 banner no feed, rodapé + página premium) <strong>patrocínio Brasil e Mundo</strong> (R$ 70,00, só rodapé da seção, sem página — produto de entrada) <strong>patrocínio Horóscopo</strong> (R$ 70,00 só rodapé, sem página; R$ 100,00 rodapé + página simples) e <strong>patrocínio Tempo</strong> (R$ 100,00 rodapé da página do Tempo + página simples). Feed, Brasil e Mundo, Horóscopo e Tempo pagam 30% de comissão ao colunista e 70% ao Portal, preço fechado e só em dinheiro. A descrição do recibo muda automática com a frente e o plano. Vigência de 30 dias, vencimento calculado.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').' <strong>Anúncio de feed/Brasil e Mundo/Horóscopo/Tempo só entra no ar depois que o Maikon confirmar o pagamento</strong> — registrar a venda não publica sozinho.</p>';
+.'<p class="muted">Seis frentes de venda, no mesmo gerador: <strong>patrocínio da coluna</strong> (R$ 100,00 rodapé + página simples; R$ 200,00 rodapé, banner + página premium — 70% do colunista e 30% do Portal) <strong>publicidade no feed do Portal</strong> (R$ 200,00 rodapé do feed + página simples; R$ 400,00 banner no feed, rodapé + página premium) <strong>patrocínio Brasil e Mundo</strong> (R$ 70,00, só rodapé da seção, sem página — produto de entrada) <strong>patrocínio Horóscopo</strong> (R$ 70,00 só rodapé, sem página; R$ 100,00 rodapé + página simples) e <strong>patrocínio Tempo</strong> (R$ 100,00 rodapé da página do Tempo + página simples) e <strong>banner do topo</strong> logo abaixo da matéria fixada da Alpha, nunca acima nem no lugar dela (fixo exclusivo R$ 800,00, um patrocinador por vez; rotativo R$ 600,00, até 3 patrocinadores alternando — página premium com áudio nos dois). Feed, Brasil e Mundo, Horóscopo, Tempo e Topo pagam 30% de comissão ao colunista e 70% ao Portal, preço fechado e só em dinheiro. A descrição do recibo muda automática com a frente e o plano. Vigência de 30 dias, vencimento calculado.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').' <strong>Anúncio de feed/Brasil e Mundo/Horóscopo/Tempo/Topo só entra no ar depois que o Maikon confirmar o pagamento</strong> — registrar a venda não publica sozinho.</p>';
 if($admin){
  echo '<form method="get"><label>Colunista<select name="author" onchange="this.form.submit()">';
  foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($autorForm===$a['id']?' selected':'').'>'.rec_h(rec_nome_publico((string)$a['id'],(string)$a['name'])).'</option>';
@@ -146,6 +148,7 @@ echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name=
 .'<label><input type="radio" name="frente" value="brasil-mundo"><span>🌎 Brasil e Mundo · R$ 70,00<small>só rodapé da seção, sem página · comissão de R$ 21,00</small></span></label>'
 .'<label><input type="radio" name="frente" value="horoscopo"><span>🔮 Horóscopo · R$ 70,00 ou R$ 100,00<small>sem página ou com página simples · 30% de comissão</small></span></label>'
 .'<label><input type="radio" name="frente" value="tempo"><span>🌦️ Tempo · R$ 100,00<small>rodapé da página do Tempo + página simples · comissão de R$ 30,00</small></span></label>'
+.'<label><input type="radio" name="frente" value="topo"><span>🏆 Topo do Portal · R$ 800,00 ou R$ 600,00<small>banner abaixo da Alpha · 30% de comissão</small></span></label>'
 .'</div>'
 .'<div id="bloco-coluna"'.($frentePadrao==='feed'?' hidden':'').'>';
 if(!$clientes){
@@ -218,6 +221,21 @@ echo '</div>'
 .'<div class="valores planos"><label><input type="radio" name="valor_tempo" value="100" checked><span>R$ 100,00 — rodapé da página do Tempo + página simples<small>30 dias · página simples do patrocinador · comissão de R$ 30,00</small></span></label></div>'
 .'<p class="muted">A previsão do tempo é consulta de todo dia para se programar: a marca do patrocinador aparece no rodapé da página do Tempo, clicando para a página simples dele. A venda fica registrada no teu nome, o Maikon é avisado na hora e o patrocínio <strong>só entra no ar depois que ele confirmar o pagamento</strong>.</p>'
 .'</div>'
+echo '<div id="bloco-topo" hidden>'
+.'<div class="grid">'
+.'<label>Nome do negócio anunciante<input name="cliente_nome_topo" id="cliente-nome-topo" maxlength="120" placeholder="Ex.: Mercado Central" autocomplete="off"><span class="erro-campo" id="erro-cliente-nome-topo"></span></label>'
+.'<label>Contato do anunciante (WhatsApp ou e-mail)<input name="cliente_contato_topo" id="cliente-contato-topo" maxlength="160" placeholder="Ex.: (48) 99999-0000" autocomplete="off"><span class="erro-campo" id="erro-cliente-contato-topo"></span></label>'
+.'</div>'
+.'<label style="margin-bottom:2px">Banner do topo, logo abaixo da matéria fixada da Alpha (preço fechado, só em dinheiro)</label>'
+.'<div class="valores planos" role="radiogroup" aria-label="Banner do topo do Portal">'
+.'<label><input type="radio" name="valor_topo" value="800" checked><span>R$ 800,00 — fixo exclusivo<small>30 dias · um patrocinador por vez, sem alternar · página premium com áudio · comissão de R$ 240,00</small></span></label>'
+.'<label><input type="radio" name="valor_topo" value="600"><span>R$ 600,00 — rotativo<small>30 dias · até 3 patrocinadores alternando · página premium com áudio · comissão de R$ 180,00</small></span></label>'
+.'</div>'
+.'<div id="inventario-topo" style="background:#faf7f2;border:1px solid #e8ddc8;border-radius:9px;padding:11px 14px;margin:10px 0;line-height:1.55">'
+.'<strong>Vagas do topo agora:</strong> fixo exclusivo '.($inventarioTopo['topo-fixo']['livres']>0?'✅ livre':'⛔ ocupado nesta vigência').' · rotativo '.$inventarioTopo['topo-rotativo']['ocupadas'].' de 3 vagas ocupadas'.($inventarioTopo['topo-rotativo']['livres']>0?' ('.$inventarioTopo['topo-rotativo']['livres'].' livre'.($inventarioTopo['topo-rotativo']['livres']>1?'s':'').')':' — ⛔ lotado nesta vigência').'.<br>'
+.'<span class="muted">A venda aguardando confirmação de pagamento segura a vaga por <strong>72 horas</strong>; sem confirmação nesse prazo, a reserva expira e a vaga libera sozinha. Banner vencido sem renovação paga sai do ar e libera a vaga. Se estiver lotado nas datas escolhidas, o sistema bloqueia e não registra a venda.</span></div>'
+.'<p class="muted">O banner entra <strong>logo abaixo da matéria fixada da Telemensagem Alpha — nunca acima nem no lugar dela</strong>, sinalizado como publicidade, clicando para a página premium do patrocinador. A venda fica registrada no teu nome, o Maikon é avisado na hora e o banner <strong>só entra no ar depois que ele confirmar o pagamento</strong>.</p>'
+.'</div>';
 .'<div id="descricao-plano" aria-live="polite"></div>'
 .'<div id="divisao-preview" aria-live="polite"></div>'
 .'<p class="muted" id="texto-divisao" style="margin-top:0"></p>'
@@ -238,8 +256,8 @@ else{
   .'<td data-label="Patrocinador">'.rec_h($r['patrocinador'])
   .($admin&&rec_frente($r)!=='coluna'&&!empty($r['cliente_contato'])?'<br><span class="muted">'.rec_h($r['cliente_contato']).'</span>':'')
   .($admin&&in_array(rec_frente($r),['brasil-mundo','horoscopo'],true)&&!empty($r['link_destino'])?'<br><span class="muted">Destino: <a href="'.rec_h($r['link_destino']).'" target="_blank" rel="noopener noreferrer">'.rec_h($r['link_destino']).'</a></span>':'')
-  .'</td><td data-label="Frente">'.(rec_frente($r)==='feed'?'📣 Feed':(rec_frente($r)==='brasil-mundo'?'🌎 Brasil e Mundo':(rec_frente($r)==='horoscopo'?'🔮 Horóscopo':(rec_frente($r)==='tempo'?'🌦️ Tempo':'📰 Coluna'))))
-  .(rec_frente($r)!=='coluna'?'<br><span class="muted">'.(($r['status_publicacao']??'')==='liberado'?'✅ pagamento confirmado, anúncio liberado':'⏳ aguardando confirmação de pagamento').'</span>':'')
+  .'</td><td data-label="Frente">'.(rec_frente($r)==='feed'?'📣 Feed':(rec_frente($r)==='brasil-mundo'?'🌎 Brasil e Mundo':(rec_frente($r)==='horoscopo'?'🔮 Horóscopo':(rec_frente($r)==='tempo'?'🌦️ Tempo':(rec_frente($r)==='topo'?'🏆 Topo':'📰 Coluna')))))
+  .(rec_frente($r)!=='coluna'?'<br><span class="muted">'.(($r['status_publicacao']??'')==='liberado'?'✅ pagamento confirmado, anúncio liberado':(rec_topo_reserva_expirada($r)?'⌛ reserva expirada (72h sem confirmação) — vaga liberada':'⏳ aguardando confirmação de pagamento'.(rec_frente($r)==='topo'?' · reserva da vaga até '.(new DateTimeImmutable('@'.((int)$r['emissao']+72*3600)))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y H:i'):''))).'</span>':'')
   .'</td><td data-label="Valor">'.rec_brl((int)$r['valor_centavos'])
   .(rec_comp($r)['permuta_centavos']>0?'<br><span class="muted">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td><td data-label="Portal">'.rec_brl((int)$r['portal_centavos']).'</td>'
   .'<td data-label="Vencimento">'.rec_data_br((string)$r['vencimento']).'</td>'
@@ -253,4 +271,4 @@ else{
  echo '</tbody></table></div>';
 }
 echo '</section></main>'.rec_share_js($csrf)
-.'<script src="/portal-recibos-form-20261218-1625.js?v=20261218-1625"></script></body></html>';
+.'<script src="/portal-recibos-form-20261218-1635.js?v=20261218-1635"></script></body></html>';
