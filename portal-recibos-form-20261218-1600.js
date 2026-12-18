@@ -1,0 +1,139 @@
+/* Formulário do gerador de recibo de patrocínio — Portal LivreSom.
+   Arquivo externo versionado (18/12/2026): o JS inline era bloqueado pelo
+   CSP da página e o celular ficava com permuta travada e resumo vazio.
+   Digitar o % em dinheiro atualiza a permuta (100 − dinheiro, campo
+   travado) e o resumo já descontando os 30% do Portal, ao vivo. */
+(function () {
+  'use strict';
+  function init() {
+    var inicio = document.getElementById('inicio');
+    var venc = document.getElementById('vencimento');
+    var prev = document.getElementById('divisao-preview');
+    if (!prev) return;
+    var valorInput = document.getElementById('valor');
+    var pers = document.getElementById('valor-personalizado');
+    var pctDin = document.getElementById('pct-dinheiro');
+    var pctPerm = document.getElementById('pct-permuta');
+    function brl(c) {
+      return 'R$ ' + (c / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+    function parse(v) {
+      v = (v || '').replace(/[^0-9.,]/g, '');
+      if (v.indexOf(',') >= 0) v = v.replace(/\./g, '').replace(',', '.');
+      var n = parseFloat(v);
+      return isNaN(n) ? 0 : Math.round(n * 100);
+    }
+    function opcao() {
+      var r = document.querySelector('input[name=valor_opcao]:checked');
+      return r ? r.value : '200';
+    }
+    function total() {
+      var o = opcao();
+      return o === '100' ? 10000 : (o === '200' ? 20000 : parse(valorInput.value));
+    }
+    function clampPct(el) {
+      var n = parseInt(el.value, 10);
+      if (isNaN(n)) n = 0;
+      return Math.max(0, Math.min(100, n));
+    }
+    function atualiza() {
+      var o = opcao();
+      pers.hidden = o !== 'personalizado';
+      valorInput.required = o === 'personalizado';
+      var pd = clampPct(pctDin), pp = 100 - pd;
+      pctPerm.value = pp;
+      var c = total(), p = Math.round(c * 0.30), col = c - p;
+      var perm = Math.round(col * pp / 100), colDin = col - perm;
+      if (c > 0) {
+        prev.innerHTML =
+          '<div class="linha total"><span>Valor total do patrocínio</span><span>' + brl(c) + '</span></div>' +
+          '<div class="linha"><span>− 30% do Portal (sempre em dinheiro)</span><span>' + brl(p) + '</span></div>' +
+          '<div class="linha sobra"><span>Sobra pro colunista (70%)</span><span>' + brl(col) + '</span></div>' +
+          '<div class="linha"><span>&nbsp;&nbsp;em dinheiro (' + pd + '%)</span><span>' + brl(colDin) + '</span></div>' +
+          '<div class="linha"><span>&nbsp;&nbsp;em permuta (' + pp + '%, automático)</span><span>' + brl(perm) + '</span></div>';
+      } else {
+        prev.textContent = 'Informe o valor personalizado para ver o total já descontando os 30% do Portal.';
+      }
+    }
+    document.querySelectorAll('input[name=valor_opcao]').forEach(function (r) {
+      r.addEventListener('change', atualiza);
+      r.addEventListener('click', atualiza);
+    });
+    ['input', 'change', 'keyup'].forEach(function (ev) {
+      valorInput.addEventListener(ev, atualiza);
+      pctDin.addEventListener(ev, atualiza);
+    });
+    inicio.addEventListener('change', function () {
+      if (!inicio.value) return;
+      var d = new Date(inicio.value + 'T12:00:00');
+      d.setDate(d.getDate() + 30);
+      venc.value = d.toISOString().slice(0, 10);
+    });
+    function marca(el, msg) {
+      el.classList.add('invalido');
+      el.setAttribute('aria-invalid', 'true');
+      var e = document.getElementById('erro-' + el.id);
+      if (e) { e.textContent = msg; e.classList.add('mostrar'); }
+      return false;
+    }
+    function limpa(el) {
+      el.classList.remove('invalido');
+      el.removeAttribute('aria-invalid');
+      var e = document.getElementById('erro-' + el.id);
+      if (e) { e.textContent = ''; e.classList.remove('mostrar'); }
+      return true;
+    }
+    function pctValido(el) {
+      return el.value.trim() !== '' && /^\d{1,3}$/.test(el.value.trim()) && +el.value >= 0 && +el.value <= 100;
+    }
+    function validaCampo(el) {
+      if (el.id === 'cliente') return el.value ? limpa(el) : marca(el, 'Escolha o patrocínio ativo publicado na coluna.');
+      if (el.id === 'valor') {
+        if (opcao() !== 'personalizado') return limpa(el);
+        return parse(el.value) > 0 ? limpa(el) : marca(el, 'Informe um valor maior que zero, ex.: 350,00.');
+      }
+      if (el.id === 'pct-dinheiro') return pctValido(el) ? limpa(el) : marca(el, 'Percentual em dinheiro de 0% a 100%. A permuta completa sozinha.');
+      if (el.id === 'inicio') return el.value ? limpa(el) : marca(el, 'Informe o início da vigência.');
+      if (el.id === 'vencimento') {
+        if (!el.value) return marca(el, 'Informe o vencimento.');
+        if (inicio.value && el.value < inicio.value) return marca(el, 'O vencimento não pode ser antes do início da vigência.');
+        if (inicio.value && (new Date(el.value) - new Date(inicio.value)) / 86400000 > 366) return marca(el, 'Vigência longa demais. Confira as datas.');
+        return limpa(el);
+      }
+      return true;
+    }
+    var campos = [document.getElementById('cliente'), valorInput, pctDin, inicio, venc].filter(Boolean);
+    campos.forEach(function (el) {
+      el.addEventListener('input', function () { if (el.classList.contains('invalido')) validaCampo(el); });
+      el.addEventListener('change', function () { if (el.classList.contains('invalido')) validaCampo(el); });
+    });
+    document.querySelectorAll('input[name=valor_opcao]').forEach(function (r) {
+      r.addEventListener('change', function () { validaCampo(valorInput); });
+    });
+    var form = document.getElementById('form-recibo');
+    var acao = document.getElementById('acao-form');
+    function validaTudo() {
+      var primeiro = null;
+      campos.forEach(function (el) { if (!validaCampo(el) && !primeiro) primeiro = el; });
+      if (primeiro) {
+        primeiro.focus();
+        primeiro.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return false;
+      }
+      return true;
+    }
+    if (form) form.addEventListener('submit', function (ev) {
+      if (acao) acao.value = 'create';
+      if (!validaTudo()) ev.preventDefault();
+    });
+    var btnVis = document.getElementById('btn-visualizar');
+    if (btnVis && form) btnVis.addEventListener('click', function () {
+      if (!validaTudo()) return;
+      if (acao) acao.value = 'preview';
+      form.submit();
+    });
+    atualiza();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
