@@ -9,7 +9,9 @@ if(isset($_GET['compartilhado'])){
  $r=rec_by_token($base,(string)$_GET['compartilhado']);
  if($r===null){http_response_code(404);exit('Recibo não encontrado.');}
  header('Content-Type: text/html; charset=utf-8');header('X-Robots-Tag: noindex, nofollow');header('Cache-Control: no-store');
- echo rec_render_html($r,($_GET['print']??'')==='1',(string)$_SESSION['csrf']);exit;
+ /* Link compartilhado: quem recebe vê só este recibo, com Imprimir premium;
+    Compartilhar e voltar à lista ficam só para quem está logado. */
+ echo rec_render_html($r,($_GET['print']??'')==='1',null);exit;
 }
 if(!$user){header('Location: /conta.php?action=login&next=%2Fcontrol-center%2Frecibos.php',true,303);exit;}
 $admin=pro_admin($user);$author=pro_author($user,$authors);
