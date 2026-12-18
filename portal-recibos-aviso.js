@@ -13,7 +13,8 @@ function mostrar(r){
  box.id='ls-recibo-popup';box.setAttribute('role','alertdialog');box.setAttribute('aria-label','Recibo novo gerado');
  box.append(el('div','🧾 Recibo novo gerado','font-size:17px;font-weight:900;margin-bottom:6px'));
  box.append(el('div',r.patrocinador+' · '+r.valor,'font-weight:700'));
- box.append(el('div','Coluna de '+r.colunista+' · Portal fica com '+r.portal+' · vencimento '+r.vencimento,'color:#444;margin:2px 0 12px'));
+ box.append(el('div','Coluna de '+r.colunista+' · Portal fica com '+r.portal+' · vencimento '+r.vencimento,'color:#444;margin:2px 0 '+(r.composicao?'2px':'12px')));
+ if(r.composicao)box.append(el('div','Pagamento: '+r.composicao,'color:#444;margin:0 0 12px'));
  const acoes=el('div',null,'display:flex;gap:8px;flex-wrap:wrap');
  const btnCss='display:inline-block;padding:9px 13px;border-radius:8px;border:0;background:#b10b19;color:#fff;font:700 14px system-ui;text-decoration:none;cursor:pointer';
  const secCss='display:inline-block;padding:9px 13px;border-radius:8px;border:1px solid #b10b19;background:#fff;color:#b10b19;font:700 14px system-ui;text-decoration:none;cursor:pointer';
