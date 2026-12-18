@@ -5,13 +5,37 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 20:05:29 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:04:36 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Aluno de Praia Grande conquista medalha de ouro estadual e nacional na OBMEP</title>
+<link>https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</guid>
+<pubDate>Thu, 17 Dec 2026 21:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Praia Grande</category>
+<description>Davi Pauly Hayashida, do 7º ano da Escola Leonardo Pedro Thomaz, ficou em 9º lugar em Santa Catarina e recebeu homenagem da Educação nesta quinta-feira (17). Praia Grande tem um medalhista de ouro na matemática. Davi Pauly Hayashida, aluno do 7º ano A da Escola Básica Municipal Leonardo Pedro Thomaz, conquistou medalha de ouro na classificação estadual da 21ª Olimpíada Brasileira de Matemática das Escolas Públicas, a OBMEP, com o 9º lugar em Santa Catarina, segundo a Prefeitura de Praia Grande.</description>
+<enclosure url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" length="69570" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>SINE, Carteira de Identidade e Junta Militar de Passo de Torres suspendem atendimento de 21 de dezembro a 3 de janeiro</title>
+<link>https://portal.livresom.com/noticias/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.html</guid>
+<pubDate>Thu, 17 Dec 2026 21:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Passo de Torres</category>
+<description>Serviços param no recesso de fim de ano e retomam na segunda-feira, 4 de janeiro de 2027; quem precisa de documento deve se programar. ⏳ Validade deste aviso: suspensão de 21 de dezembro de 2026 a 3 de janeiro de 2027, com retomada do atendimento na segunda-feira, 4 de janeiro de 2027, conforme a Prefeitura de Passo de Torres.</description>
+<enclosure url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" length="116000" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Câmara de Araranguá anuncia devolução de cerca de R$ 3,3 milhões e corte de 15% no duodécimo a partir de 2027</title>
 <link>https://portal.livresom.com/noticias/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.html</link>
@@ -80,7 +104,7 @@
 <dc:creator>Maikon Cristian</dc:creator>
 <category>Política</category>
 <category>Balneário Gaivota</category>
-<description>Prefeito Everaldo dos Santos anunciou a eleição nesta quinta-feira (17); prefeito de Ermo seguirá o rodízio na presidência da associação, segundo Jarbas Vieira. O prefeito de Balneário Gaivota, Everaldo dos Santos, o Kekinha, foi eleito por unanimidade 1º vice-presidente da Diretoria Executiva da AMESC, a Associação dos Municípios do Extremo Sul Catarinense. O anúncio foi feito pelo próprio prefeito nesta quinta-feira (17).</description>
+<description>Prefeito Everaldo dos Santos anunciou a eleição nesta quinta-feira (17); prefeito de Ermo seguirá o rodízio na presidência da associação, segundo Jarbas Vieira. Atualização — 17/12/2026 hr21:00: a AMESC definiu por unanimidade a diretoria da gestão 2027. O prefeito de Ermo, Paulo Della Vecchia, presidirá a associação e o CIS-AMESC a partir de 1º de fevereiro de 2027, com o prefeito de Balneário Gaivota, Everaldo dos Santos, o Kekinha, como vice-presidente. A assembleia reconheceu o trabalho da gestão atual, do prefeito Alex Bianchin, com o Governo do Estado representado pelo assessor da Casa Civil André Fernandes, segundo a AMESC. O Portal LivreSom atualizará esta matéria assim que a associação divulgar a composição completa das diretorias.</description>
 <enclosure url="https://portal.livresom.com/images/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.webp" length="117344" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.webp" medium="image" type="image/webp"/>
 </item>
@@ -587,30 +611,6 @@
 <description>Coluna SCTraz de A a Z liberou nesta quarta (16) o capítulo de Araranguá; a série chega a Balneário Gaivota nesta sexta (18) e a Sombrio em 23 de janeiro. Araranguá é a cidade da vez na coluna SCTraz de A a Z, série que publica uma história por dia, sempre às 10h, em ordem alfabética das 46 cidades da cobertura do Portal SCTRAZ, nos municípios da AMUREL, da AMREC, da AMESC e de Garopaba. O capítulo de Araranguá foi liberado nesta quarta-feira (16).</description>
 <enclosure url="https://portal.livresom.com/images/avenida-larga-rio-farol-litoral-sul-20261216.webp" length="112062" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/avenida-larga-rio-farol-litoral-sul-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Alalunga V: Marinha suspende as buscas pelos 15 desaparecidos após sete dias; famílias fazem ato nesta quinta em Itajaí</title>
-<link>https://portal.livresom.com/noticias/alalunga-v-sete-dias-15-desaparecidos-familias-ato-quinta-itajai.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/alalunga-v-sete-dias-15-desaparecidos-familias-ato-quinta-itajai.html</guid>
-<pubDate>Wed, 16 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Sul de SC</category>
-<description>Decisão foi anunciada no início da noite desta quarta (16), após operação com cerca de 100 militares em 16 mil km²; monitoramento por satélite e inquérito continuam. ⏳ Validade deste aviso: ato das famílias nesta quinta-feira, 17 de dezembro de 2026, às 9h, em frente à sede da Marinha em Itajaí. Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/familias-pescadores-porto-amanhecer-20261216.webp" length="104900" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/familias-pescadores-porto-amanhecer-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Criciúma registra queda de 53% nos roubos em 2026, segundo balanço do 9º Batalhão da Polícia Militar</title>
-<link>https://portal.livresom.com/noticias/criciuma-roubos-caem-53-por-cento-2026-balanco-9-bpm.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-roubos-caem-53-por-cento-2026-balanco-9-bpm.html</guid>
-<pubDate>Wed, 16 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Criciúma</category>
-<description>Foram 81 roubos no ano, contra 173 em 2025; furtos de fiação caíram 55% entre maio e novembro e a PM fez 11.614 atendimentos até 2 de dezembro. Criciúma registrou queda de 53% nos roubos em 2026, segundo o balanço operacional apresentado nesta quarta-feira (16) pelo 9º Batalhão de Polícia Militar. Foram 81 roubos no ano, contra 173 em 2025 e 166 em 2024. Os dados foram divulgados em coletiva de imprensa pela manhã pelo comandante da unidade, tenente-coronel Mário Luiz Silva.</description>
-<enclosure url="https://portal.livresom.com/images/coletiva-batalhao-policia-militar-microfones-20261216.webp" length="72496" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/coletiva-batalhao-policia-militar-microfones-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
