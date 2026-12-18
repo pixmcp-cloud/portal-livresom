@@ -19,6 +19,18 @@ function mostrar(r){
  const secCss='display:inline-block;padding:9px 13px;border-radius:8px;border:1px solid #b10b19;background:#fff;color:#b10b19;font:700 14px system-ui;text-decoration:none;cursor:pointer';
  const ver=el('a','Visualizar',btnCss);ver.href='/control-center/recibos.php?id='+encodeURIComponent(r.id);ver.target='_blank';ver.rel='noopener';
  const imp=el('a','Imprimir',secCss);imp.href='/control-center/recibos.php?id='+encodeURIComponent(r.id)+'&print=1';imp.target='_blank';imp.rel='noopener';
+ const comp=el('button','↗ Compartilhar',btnCss);comp.type='button';comp.style.background='#128c4b';
+ comp.addEventListener('click',async()=>{
+  comp.disabled=true;const rotulo=comp.textContent;comp.textContent='Gerando link…';
+  try{
+   const resp=await fetch('/control-center/recibos.php',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({csrf:csrf,action:'share',id:r.id})});
+   const j=await resp.json();
+   if(!resp.ok||!j.url)throw new Error('falha');
+   if(navigator.share){try{await navigator.share({title:j.titulo,text:j.texto,url:j.url})}catch(e){if(e&&e.name!=='AbortError')window.open('https://wa.me/?text='+encodeURIComponent(j.texto),'_blank','noopener')}}
+   else window.open('https://wa.me/?text='+encodeURIComponent(j.texto),'_blank','noopener');
+  }catch(e){alert('Não consegui gerar o link agora. Tente de novo.')}
+  comp.disabled=false;comp.textContent=rotulo;
+ });
  const visto=el('button','Marcar como visto',secCss);visto.type='button';
  visto.addEventListener('click',async()=>{
   visto.disabled=true;
@@ -27,7 +39,7 @@ function mostrar(r){
  });
  const depois=el('button','Depois',secCss);depois.type='button';
  depois.addEventListener('click',()=>{dispensados.add(r.id);salvarDispensados();fechar()});
- acoes.append(ver,imp,visto,depois);box.append(acoes);
+ acoes.append(ver,imp,comp,visto,depois);box.append(acoes);
  document.body.append(box);
 }
 function proximo(){
