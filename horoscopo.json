@@ -10,20 +10,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Manhã e tarde podem trazer imprevisto, desentendimento e gente te tirando do sério. Mas você não é de fugir da raia e tende a descascar os abacaxis. O fim do dia promete mudança maravilinda pro seu bolso!"
+          "texto": "Uma ideia simples pode destravar um problema antigo; anote, teste e compartilhe com quem decide."
         },
         {
           "rotulo": "Amor",
-          "texto": "A vida amorosa promete pegar fogo! Um romance intenso e até secreto pode acontecer. Se já achou sua metade da laranja, tende a se jogar de cabeça no romance e curtir momentos calientes. Deus me livre, mas quem me dera!"
+          "texto": "Com mais atitude e poder de fogo, a bola tá com você e é só marcar o gol da conquista! Pode pintar examor na parada, veja se vale a pena ver de novo. No romance, bora rever certas coisas e aproveitar as delícias a dois."
         },
         {
           "rotulo": "Sorte",
-          "texto": "Um encontro casual pode trazer oportunidade; fique de olho nas coincidências do dia."
+          "texto": "Júpiter retrô no paraíso astral pede atenção às oportunidades que ficaram pelo caminho, ou seja, resgatar e rever um projeto pode ser uma boa. No início da noite, sua boa estrela tem tudo pra arrebentar a boca do balão!"
         }
       ],
-      "cor": "rosa",
-      "numero_sorte": 70,
-      "bicho": "carneiro"
+      "cor": "prata",
+      "numero_sorte": 80,
+      "bicho": "galo"
     },
     {
       "slug": "touro",
@@ -34,20 +34,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Urano retrô na Casa 2 dá uma bagunçada nas contas, e o aspecto tenso com a Lua alerta pro risco de gastos imprevistos. No trampo, parcerias e acordos podem render bons frutos, inclusive pra sua conta."
+          "texto": "Tem cheiro de dindin pintando no pedaço, sobretudo por meio de um negócio, acerto ou mãos de outras pessoas. À noite, pode receber ajuda financeira da família e conseguir pensar num jeito porreta de resolver um B.O."
         },
         {
           "rotulo": "Amor",
-          "texto": "Além de hiperfoco, a atração pelo crush tem tudo pra aumentar. Pode rolar um date marcante, mas tende a precisar de mais paciência. No romance, birra e treta não estão descartadas, mas aquele fogo delicinha também não."
+          "texto": "Pode ficar mais na sua e sem tanta vontade de socializar, mas nada de dar chá de sumiço no crush ou no seu bem, hein! Tudo tende a mudar à noite: o clima melhora, fica mais fácil abrir o jogo e o vucovuco esquenta!"
         },
         {
           "rotulo": "Sorte",
           "texto": "A sorte sorri para quem se movimenta; um convite ou recado inesperado pode render boa notícia."
         }
       ],
-      "cor": "laranja",
-      "numero_sorte": 25,
-      "bicho": "gato"
+      "cor": "azul",
+      "numero_sorte": 28,
+      "bicho": "coelho"
     },
     {
       "slug": "gemeos",
@@ -58,20 +58,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "A Lua chega na Casa 10 e atiça sua ambição. Mas faltou combinar com Marte e Urano, que podem revirar seus planos e trazer pepinos pra você resolver. Ainda bem que Vênus jogo no seu time e te ajuda a marcar golaços."
+          "texto": "Tende a mostrar um tremendo jogo de cintura, simpatia e lábia, o que promete abrir caminho pra acertar parcerias, fechar acordos e conquistar gente que pode dar uma força. Chances de receber uma proposta auspiciosa."
         },
         {
           "rotulo": "Amor",
-          "texto": "Seu lado sonhador tende a dar as caras e aguçar a vontade de viver um romance daqueles de novela. E se depender do seu radar, pode captar alguém. Se já fisgou seu xodó, tudo indica que vai fazer planos românticos."
+          "texto": "Tudo indica que vai entrar no modo tagarela e engraçado, com lábia de sobra pra fisgar o flerte ou se divertir com o amô! À noite, pode criar coragem, partir pro ataque e ficar de romancinho, inclusive com amigo(a)."
         },
         {
           "rotulo": "Sorte",
           "texto": "Um encontro casual pode trazer oportunidade; fique de olho nas coincidências do dia."
         }
       ],
-      "cor": "vermelho",
-      "numero_sorte": 24,
-      "bicho": "pavão"
+      "cor": "roxo",
+      "numero_sorte": 37,
+      "bicho": "cobra"
     },
     {
       "slug": "cancer",
@@ -82,20 +82,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Com sua comunicação mais direta, bom dia pra desenrolar assuntos importantes, negociar e ampliar sua rede de contatos. Mas a língua pode ficar afiada que nem faca e dar uns cortes nada legais. Segura o rojão, hein!"
+          "texto": "Tende a ser mais rápido e fácil desenrolar os pepinos e zerar o serviço. Pode ficar pertinho de conquistar o seu lugar ao Sol. E trago excelente notícia pro seu bolso: você tem tudo pra ampliar os ganhos!"
         },
         {
           "rotulo": "Amor",
-          "texto": "Vênus no seu paraíso astral te deixa um perigo de tão sedutor(a), o que promete esquentar a conquista ou dar aquela apimentada no romance. Se tá sonhando acordada(o) com alguém, esse love tem tudo pra virar real!"
+          "texto": "Tudo indica que vai deixar de mimimi e vai encarar os assuntos amorosos sem medinho de ser feliz! Boas chances de sair da sua zona de conforto e ousar mais com quem ama. Tem um crush? Pode ir pra cima sem rodeios."
         },
         {
           "rotulo": "Sorte",
-          "texto": "Dia perfeito sem defeitos pra arriscar uma jogada, participar de sorteios ou apostar em um projeto criativo. No fim do dia, os astros turbinam as chances de conseguir o que deseja. Mete o pé e vai na fé, caranguejinho!"
+          "texto": "Energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
         }
       ],
-      "cor": "verde",
-      "numero_sorte": 39,
-      "bicho": "avestruz"
+      "cor": "branco",
+      "numero_sorte": 73,
+      "bicho": "galo"
     },
     {
       "slug": "leao",
@@ -106,20 +106,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Terçou com os astros pedindo pra não bancar a(o) ricaça(o) com bolso de pobre. E atenção com cobranças e negociações! As coisas melhoram no fim do dia, inclusive com familiar te ajudando ou te pagando o que deve."
+          "texto": "Você tende a rugir alto no serviço, mas convém reavaliar certas atitudes pra não arranhar sua imagem, valeu? Dia favorável pra aprender coisas novas. Pode terminar o expediente com uma grande conquista."
         },
         {
           "rotulo": "Amor",
-          "texto": "A paixão tende a ficar com aquele gostinho de quero mais, só que ciúmes, cobranças e implicâncias podem azedar tudo. Hora de deixar o drama pra novela, bebê! Alguém do passado promete render um flashback sensacional."
+          "texto": "Seu poder de conquista tá no modo turbo e pode deixar o crush, peguete ou xodozinho in love por você. A paquera promete render uns pega arretados. Já o romance tem tudo pra incendiar e passar longe da sonolência."
         },
         {
           "rotulo": "Sorte",
-          "texto": "A sorte sorri para quem se movimenta; um convite ou recado inesperado pode render boa notícia."
+          "texto": "Pode abrir o sorrisão, pois os ventos da sorte prometem soprar a seu favor! Sol e Mercúrio no paraíso astral e bem aspectados à noite deixam o caminho aberto pra boas surpresas, diversões e aquela ajudinha do destino."
         }
       ],
       "cor": "rosa",
-      "numero_sorte": 38,
-      "bicho": "galo"
+      "numero_sorte": 2,
+      "bicho": "veado"
     },
     {
       "slug": "virgem",
@@ -130,20 +130,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Logo cedo, a chefia tende a inventar moda com uma mudança inesperada. À tarde, pode ficar pistola e azerar parcerias. A notícia boa é que o fim do expediente traz a chance de dialogar e resolver qualquer bagaça."
+          "texto": "É alto o risco de se precipitar e meter os pés pelas mãos. Mas também são enormes as chances de ser mais agressiva(o) em negociações e acabar acertando um débito antigo ou recuperando um dindin, inclusive de parente."
         },
         {
           "rotulo": "Amor",
-          "texto": "Tudo indica que vai querer ficar de love, mas sua paciência pode não colaborar muito e imprevistos prometem melar seus planos românticos. Com os astros estimulando o diálogo e a sedução, tende a terminar o dia no chamego."
+          "texto": "Seu signo pode ficar um tanto saidinho, e aí tende a deixar bem claro o que deseja do mozão, ficante ou crush. Só cuidado pra não impor só o que você quer, ok? Boas chances de sextar na cama (e não deve ser dormindo!)."
         },
         {
           "rotulo": "Sorte",
-          "texto": "Energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
+          "texto": "Dia de virada leve: o que parecia travado começa a andar com um empurrão seu."
         }
       ],
-      "cor": "verde",
-      "numero_sorte": 59,
-      "bicho": "coelho"
+      "cor": "vermelho",
+      "numero_sorte": 88,
+      "bicho": "carneiro"
     },
     {
       "slug": "libra",
@@ -154,20 +154,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Prepare o jogo de cintura, pois o serviço pode trazer reviravolta complicadinha. Cuidado pra não perder as estribeiras e se queimar! Mas trago notícia boa: seu ganhapão promete render uma graninha a mais."
+          "texto": "Eita como habla! É, pode ter que controlar as conversas fora de hora, mas seu poder de comunicação te favorece em reuniões, negociações e entrevistas. Um contato promete render indicação pra uma vaga sensacional."
         },
         {
           "rotulo": "Amor",
-          "texto": "Olhe com atenção ao redor, pois pode pintar um crush bem no meio de um corre, durante uma atividade corriqueira ou numa situação simples do dia. Se já tem um mô, tende a mostrar carinho em pequenos gestos da rotina."
+          "texto": "Seu lado espontâneo e atrevido pode dar o ar da graça, apimentando o relacionamento ou paquera. E quase abanado o dia, os astros dão aquela forcinha pra conversa engatar e avançar para os finalmente. Aleluia!"
         },
         {
           "rotulo": "Sorte",
-          "texto": "Dia de virada leve: o que parecia travado começa a andar com um empurrão seu."
+          "texto": "Boas vibrações em jogos, sorteios e apostas simbólicas; jogue com moderação e alegria."
         }
       ],
-      "cor": "branco",
-      "numero_sorte": 65,
-      "bicho": "cobra"
+      "cor": "dourado",
+      "numero_sorte": 15,
+      "bicho": "touro"
     },
     {
       "slug": "escorpiao",
@@ -178,20 +178,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Seus instintos pra fazer dindin e capacidade de conseguir melhores oportunidades vêm que vêm com tudo, e as chances de ter êxitos são enormes! Mas imprevistos podem rolar, então cautela em negociações e empréstimos."
+          "texto": "Com a Lua em Áries te deixando no maior pique, você deve dar conta do recado. Mas cuidado com a vontade de mandar e desmandar, que vem forte também. Pode bater metas e receber uma notícia topíssima no fim do dia."
         },
         {
           "rotulo": "Amor",
-          "texto": "Turbinando seu charme e jeito seduzente, a Lua no paraíso astral e Vênus no seu signo esquentam a paquera e romance. É fogo na gasolina! Mas atenção: podem pintar pedras no caminho, mudanças de planos e amigos xeretas."
+          "texto": "Pode ficar sem tanta paciência pra enrolação, e aí tem tudo pra chegar chegando no crush com a cara e a coragem. Mas vai com calma pra não assustar, hein! Se já achou sua metade da laranja, é fogo, muito fogo!"
         },
         {
           "rotulo": "Sorte",
-          "texto": "A sorte pode colar em você, só não vá achando que ganhou na loteria antes de conferir o bilhete. É que Marte e Urano tretam com a Lua e aprontam das suas, mas Vênus troca likes com o astro lunar e traz boas surpresas."
+          "texto": "Aposte na sua intuição nas escolhas rápidas; o acaso trabalha a seu favor hoje."
         }
       ],
-      "cor": "prata",
-      "numero_sorte": 24,
-      "bicho": "cavalo"
+      "cor": "lilás",
+      "numero_sorte": 39,
+      "bicho": "coelho"
     },
     {
       "slug": "sagitario",
@@ -202,20 +202,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Marte na Casa 10 traz gás pra correr atrás do sucesso. Até aí, beleza! O problema são os aspectos tensos, que podem fazer a paciência evaporar num piscar de olhos. O dia pede jogo de cintura com mudanças e colegas."
+          "texto": "Sua presença tem tudo pra ser marcante! Afinal, com a lábia tinindo, a mente fervilhando e a coragem bombando, pode expor e defender suas ideias fácil, fácil. Boas novas prometem chegar, inclusive pela internet."
         },
         {
           "rotulo": "Amor",
-          "texto": "O coração pode ficar nostálgico, mas um remember corre o risco de virar um Deus nos acuda. Ôxe! Também não está descartada uma atitude inesperada do parzinho ou reviravolta na paquera. Siga sua intuição, que tá on!"
+          "texto": "Nem vai precisar emprestar seu arco e flecha pro Cupido, afinal é você que tem tudo pra mirar, atirar e acertar o alvo em cheio! Se já achou um mozão, pode inventar moda e deixar o dia, tarde e noite pegando fogo."
         },
         {
           "rotulo": "Sorte",
-          "texto": "Aposte na sua intuição nas escolhas rápidas; o acaso trabalha a seu favor hoje."
+          "texto": "A Lua no paraíso astral ativa sua sorte e coragem, e aí você tem tudo pra arriscar e acertar a mão. E se depender do trígono com Mercúrio no fim do dia, pode fechar a sexta com uma surpresa maravilinda. Oxalá!"
         }
       ],
-      "cor": "azul",
-      "numero_sorte": 72,
-      "bicho": "peru"
+      "cor": "roxo",
+      "numero_sorte": 13,
+      "bicho": "elefante"
     },
     {
       "slug": "capricornio",
@@ -226,20 +226,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Com a Lua na Casa 3, sua lábia tende a ser uma ferramenta de trabalho daquelas! Pode se dar bem em seus contatos ou entrevistas. Mas os aspectos tensos pedem pra pensar antes de falar e revisar tudo antes de enviar."
+          "texto": "O dia pede cuidado com empréstimos, dívidas, acordos e finanças compartilhadas. Mas a vibe melhora no início da noite, quando pode ficar mais fácil renegociar pendências, destravar um negócio ou recuperar uma grana."
         },
         {
           "rotulo": "Amor",
-          "texto": "O caminho pro coração pode passar direto pela boca! Calma, tô falando do batepapo. Tudo indica que sua lábia solta e charmosa vai fisgar o crush. Já com o love, bom pra colocar a conversa em dia e resolver os paranauês."
+          "texto": "Se tá na pista, alguém conhecido ou do convívio familiar pode despertar sentimentos intensos. Agora, se já tem um parzinho, tende a crescer o desejo de ficar juntinho. Os momentos íntimos prometem ser quentíssimos!"
         },
         {
           "rotulo": "Sorte",
-          "texto": "A sorte sorri para quem se movimenta; um convite ou recado inesperado pode render boa notícia."
+          "texto": "Dia de virada leve: o que parecia travado começa a andar com um empurrão seu."
         }
       ],
-      "cor": "azul",
-      "numero_sorte": 76,
-      "bicho": "leão"
+      "cor": "roxo",
+      "numero_sorte": 93,
+      "bicho": "gato"
     },
     {
       "slug": "aquario",
@@ -250,20 +250,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "Com Vênus no ponto mais alto do mapa, você tem tudo pra dar show no serviço e sair com moral diante da chefia. E o trígono com a Lua avisa que pode terminar o expediente com uma bela recompensa pelos seus esforços."
+          "texto": "A Lua em Áries te ajuda a fazer seus contatos renderem, e até um dedinho de prosa no café pode acabar em negócio. Mas avalie bem com quem você se alia, ok? No fim do dia, um projeto em equipe tem tudo pra bombar!"
         },
         {
           "rotulo": "Amor",
-          "texto": "A vontade de se amarrar ou, se já tem um mozinho, ter segurança no romance tá on! Mas seu lado apegado também tá ativado e pode causar fuzuês. A dica astral é curtir a química, inclusive no bembom, sem tantas cobranças."
+          "texto": "Tudo indica que não vai ficar só curtindo os posts do crush, não. Tende a chegar junto, puxar assunto e ver até onde vão. Se tem um mô, pode ser hora de rever a relação. O clima a dois promete ser uma delícia mais tarde."
         },
         {
           "rotulo": "Sorte",
           "texto": "A sorte sorri para quem se movimenta; um convite ou recado inesperado pode render boa notícia."
         }
       ],
-      "cor": "verde",
-      "numero_sorte": 71,
-      "bicho": "jacaré"
+      "cor": "azul",
+      "numero_sorte": 68,
+      "bicho": "cabra"
     },
     {
       "slug": "peixes",
@@ -274,20 +274,20 @@
       "topicos": [
         {
           "rotulo": "Trabalho",
-          "texto": "A Lua entra no seu signo e faz seu peixe mostrar nadar. Complicações podem atravessar seu caminho, inclusive colegas e chefes. Mas, com seu jeito criativo, intuitivo e cortês, tem tudo pra superar e chegar longe."
+          "texto": "Júpiter retrô pede uma geral na rotina e pra você parar de abraçar os pepinos dos outros. Mas o trígono com o Sol promete trazer reconhecimento e avanço na carreira. Você tá com a faca e o queijo na mão pra crescer!"
         },
         {
           "rotulo": "Amor",
-          "texto": "Pode ficar in love e entrar num romance fácil, fácil, mas furdunços não estão descartados. Se já tem um amorzinho, tende a querer atenção, carinho e declaração. Só maneire nas cobranças e críticas se isso não rolar, tá?"
+          "texto": "Tá no projeto arrumar um love antes que o ano acabe? Tudo indica que vai confiar mais no seu taco e partir pro ataque, e pode atrair alguém. Se já se amarrou, tende a demonstrar sua paixão, mas também a ciumeira."
         },
         {
           "rotulo": "Sorte",
-          "texto": "Energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
+          "texto": "Um encontro casual pode trazer oportunidade; fique de olho nas coincidências do dia."
         }
       ],
-      "cor": "laranja",
-      "numero_sorte": 61,
-      "bicho": "urso"
+      "cor": "turquesa",
+      "numero_sorte": 46,
+      "bicho": "peru"
     }
   ]
 }
