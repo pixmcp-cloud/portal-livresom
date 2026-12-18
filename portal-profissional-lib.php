@@ -22,7 +22,8 @@ function pro_store(string $base,string $key,callable $fn,bool $write=false,array
 }
 function pro_admin(?array $u):bool{return ($u['role']??'')==='admin';}
 function pro_author(?array $u,array $authors):?string{
- $id=$u['author']??null;return in_array($u['role']??'',['admin','columnist'],true)&&is_string($id)&&isset($authors[$id])?$id:null;
+ $id=$u['author']??null;if(is_string($id))$id=['maikon-cristian'=>'maikon'][$id]??$id;
+ return in_array($u['role']??'',['admin','columnist'],true)&&is_string($id)&&isset($authors[$id])?$id:null;
 }
 function pro_themes(string $author,bool $admin=false):array{
  $lists=[
