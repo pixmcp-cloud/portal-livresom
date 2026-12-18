@@ -268,6 +268,26 @@ function rec_create(string $base,array $u,array $authors,array $in):array{
   return $recibo;
  });
 }
+/* Excluir recibo (ordem do Maikon, 18/12/2026 16:09): SÓ o administrador
+   exclui, para caso erre. Excluir ANULA o recibo: sai da lista, do gráfico
+   de finanças, dos totais dinheiro/permuta, dos vencimentos e do pop-up, e
+   não conta para a trava anti-duplicado (gerar o correto do mesmo
+   cliente/período volta a ser permitido). Registro auditável de quem
+   excluiu e quando fica guardado no próprio registro. Colunista comum não
+   vê o botão e não tem rota para excluir, nem o próprio recibo. */
+function rec_delete(string $base,array $u,array $authors,string $id):array{
+ pro_need(pro_admin($u),'Só o administrador pode excluir recibo.');
+ return rec_store($base,function(&$s)use($u,$id){
+  pro_need(isset($s[$id])&&is_array($s[$id])&&!rec_cancelado($s[$id]),'Recibo não encontrado ou já anulado.');
+  $s[$id]['cancelado']=true;
+  $s[$id]['cancelado_em']=time();
+  $s[$id]['cancelado_motivo']='Excluído (anulado) pelo administrador.';
+  $s[$id]['excluido_por']=(string)($u['name']??$u['email']??'administrador');
+  $s[$id]['excluido_em']=time();
+  $s[$id]['visto_admin']=true;
+  return rec_normalizar($s[$id]);
+ });
+}
 function rec_list(string $base,array $u,array $authors):array{
  $admin=pro_admin($u);$author=pro_author($u,$authors);
  pro_need($admin||$author!==null,'Acesso restrito a colunistas e ao administrador.');
@@ -296,7 +316,7 @@ function rec_mark_seen(string $base,string $id):bool{
 /* $previewForm: campos do formulário + csrf para a prévia (botão Visualizar
    ao lado do Gerar). Na prévia não há número, impressão nem compartilhar —
    só voltar a editar ou gerar direto com os mesmos dados. */
-function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?array $previewForm=null,?string $aviso=null):string{
+function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?array $previewForm=null,?string $aviso=null,?string $excluirCsrf=null):string{
  $r=rec_normalizar($r);
  $previa=$previewForm!==null;
  $emissao=(new DateTimeImmutable('@'.(int)$r['emissao']))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y');
@@ -354,6 +374,7 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
    .'<input type="hidden" name="action" value="create"><button type="submit">🧾 Gerar recibo</button></form></div>'
   :'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir</button>'
    .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'">↗ Compartilhar</button>':'')
+   .($excluirCsrf!==null?'<form method="post" action="/control-center/recibos.php" onsubmit="return confirm(\'Excluir (anular) o recibo '.rec_h($r['numero']??'').' de '.rec_h($r['patrocinador']).', '.rec_brl((int)$r['valor_centavos']).'? Ele sai da lista e das finanças na hora.\')"><input type="hidden" name="csrf" value="'.rec_h($excluirCsrf).'"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="'.rec_h($r['id']).'"><button type="submit" style="background:linear-gradient(180deg,#3a3f47,#22262d);box-shadow:0 6px 16px rgba(0,0,0,.3)">🗑 Excluir recibo</button></form>':'')
    .'</div>'
    .($shareCsrf!==null?'<div class="acoes" style="position:static;box-shadow:none;border:0;background:transparent;padding:0"><a class="sec" href="/control-center/recibos.php">Voltar aos recibos</a></div>':''))
  .($shareCsrf!==null?rec_share_js($shareCsrf):'')
