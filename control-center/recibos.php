@@ -93,6 +93,10 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'.valores span{display:block;text-align:center;padding:14px 10px;border:2px solid #c8ccd4;border-radius:12px;font-weight:800;font-size:17px;cursor:pointer;background:#fff}'
 .'.valores input:checked+span{border-color:#b10b19;background:#b10b19;color:#fff;box-shadow:0 6px 16px rgba(177,11,25,.35)}'
 .'.valores input:focus-visible+span{outline:3px solid #121722;outline-offset:2px}'
+.'.planos span{font-size:15px;line-height:1.35;padding:13px 10px}'
+.'.planos small{display:block;font-weight:600;font-size:13px;opacity:.85;margin-top:3px}'
+.'#descricao-plano{background:#f7f8fa;border:1px solid #d9dce2;border-left:5px solid #b10b19;border-radius:9px;padding:11px 14px;margin:10px 0;line-height:1.55}'
+.'#descricao-plano b{display:block;margin-bottom:2px}'
 .'.composicao{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}'
 .'.vazio{background:#f7f8fa;border:1px dashed #c8ccd4;border-radius:10px;padding:20px;text-align:center;color:#444}'
 .'button:disabled{background:#9aa0aa;cursor:not-allowed}'
@@ -109,14 +113,15 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'input[readonly]{background:#141922;color:#9aa5b5;border-color:#3a4250}.valores span{background:#1f2530;border-color:#3a4250;color:#eef1f6}'
 .'.valores input:checked+span{background:#b10b19;border-color:#ff6b76;color:#fff}.vazio{background:#1f2530;border-color:#3a4250;color:#c6cdd8}'
 .'input.invalido,select.invalido{background:#3a1420!important;border-color:#ff4757!important}.erro-campo{color:#ff8a94}'
-.'#btn-visualizar{background:#1f2530;color:#eef1f6;border-color:#eef1f6}}'
+.'#btn-visualizar{background:#1f2530;color:#eef1f6;border-color:#eef1f6}'
+.'#descricao-plano{background:#1f2530;border-color:#3a4250;border-left-color:#ff4757}}'
 .'@media(max-width:640px){main{padding:10px}section{padding:14px}.acoes-form{flex-direction:column}.acoes-form button{width:100%;min-width:0}'.'table.recibos thead{display:none}table.recibos,table.recibos tbody,table.recibos tr,table.recibos td{display:block;width:100%;box-sizing:border-box}'.'table.recibos tr{border:1px solid #d9dce2;border-radius:12px;padding:10px 12px;margin:0 0 12px}'.'table.recibos td{border-bottom:1px solid #e4e6ea;padding:7px 0;word-break:break-word}'.'table.recibos td:last-child{border-bottom:0}'.'table.recibos td::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#777;margin-bottom:2px}'.'table.recibos td .btn{margin:4px 6px 4px 0}}'.'@media(max-width:640px) and (prefers-color-scheme:dark){table.recibos tr{border-color:#2c333f}table.recibos td{border-bottom-color:#2c333f}table.recibos td::before{color:#9aa5b5}}'
 .'</style></head><body><header><h1>Recibos de patrocínio</h1>'.($admin?'Todos os recibos das colunas':'Recibos da sua coluna').'</header><main>'
 .'<p><a href="/conta.php">Minha conta</a> · <a href="/control-center/colunistas.php'.($admin?'':'?view=mine').'">'.($admin?'Control Center · Colunistas':'Minha coluna e financeiro').'</a> · <a href="/control-center/editorial.php">Escrever coluna</a></p>';
 if($error)echo '<p class="error">'.rec_h($error).'</p>';
 if((($_GET['excluido']??'')!==''))echo '<p style="background:#e7f7ee;border:1px solid #35d07f;color:#0d5c30;border-radius:10px;padding:12px 14px;font-weight:700">🗑 Recibo '.rec_h((string)$_GET['excluido']).' excluído (anulado). Ele já saiu da lista e das finanças.</p>';
 echo '<section><h2>Gerar recibo novo</h2>'
-.'<p class="muted">Escolha o patrocínio ativo já publicado na coluna, o valor e a composição do pagamento. Modelo padrão do Portal: vigência de 30 dias, vencimento calculado, divisão automática de 70% para o colunista e 30% para o Portal.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').'</p>';
+.'<p class="muted">Escolha o patrocínio ativo já publicado na coluna, o valor e a composição do pagamento. <strong>R$ 100,00 é patrocínio de rodapé + página simples; R$ 200,00 é patrocínio de rodapé, banner + página premium</strong> — a descrição do recibo muda automática com o valor. Modelo padrão do Portal: vigência de 30 dias, vencimento calculado, divisão automática de 70% para o colunista e 30% para o Portal.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').'</p>';
 if($admin){
  echo '<form method="get"><label>Colunista<select name="author" onchange="this.form.submit()">';
  foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($autorForm===$a['id']?' selected':'').'>'.rec_h(rec_nome_publico((string)$a['id'],(string)$a['name'])).'</option>';
@@ -143,7 +148,14 @@ if(!$clientes){
  .'<label><input type="radio" name="valor_opcao" value="200" checked><span>R$ 200,00</span></label>'
  .'<label><input type="radio" name="valor_opcao" value="personalizado"><span>Personalizado</span></label>'
  .'</div>'
- .'<div id="valor-personalizado" hidden><label>Valor personalizado (R$)<input name="valor" id="valor" inputmode="decimal" placeholder="Ex.: 350,00"><span class="erro-campo" id="erro-valor"></span></label></div>'
+ .'<div id="valor-personalizado" hidden><label>Valor personalizado (R$)<input name="valor" id="valor" inputmode="decimal" placeholder="Ex.: 350,00"><span class="erro-campo" id="erro-valor"></span></label>'
+ .'<label style="margin-bottom:2px">Descrição do patrocínio vendido</label>'
+ .'<div class="valores planos" role="radiogroup" aria-label="Descrição do patrocínio vendido">'
+ .'<label><input type="radio" name="plano" value="simples"><span>Rodapé + página simples<small>nome no rodapé da coluna e página simples do patrocinador</small></span></label>'
+ .'<label><input type="radio" name="plano" value="premium" checked><span>Rodapé, banner + página premium<small>banner na coluna e página premium com botão de contato e áudio</small></span></label>'
+ .'</div></div>'
+ .'<div id="descricao-plano" aria-live="polite"><b>⭐ Patrocínio de rodapé, banner + página premium</b>'
+ .'Descrição que vai no recibo: patrocínio de rodapé e banner na coluna, sinalizado como patrocínio, com página premium exclusiva do patrocinador, botão de pedidos/contato e áudio da propaganda.</div>'
  .'<div class="composicao">'
  .'<label>Parte do colunista em dinheiro (%)<input name="pct_dinheiro" id="pct-dinheiro" type="number" min="0" max="100" step="1" value="100" inputmode="numeric"><span class="erro-campo" id="erro-pct-dinheiro"></span></label>'
  .'<label>Parte do colunista em permuta (%) — automático<input id="pct-permuta" type="number" value="0" readonly tabindex="-1" aria-readonly="true" title="Calculado automático: 100% menos a parte em dinheiro"></label>'
@@ -177,4 +189,4 @@ else{
  echo '</tbody></table></div>';
 }
 echo '</section></main>'.rec_share_js($csrf)
-.'<script src="/portal-recibos-form-20261218-1610.js?v=20261218-1610"></script></body></html>';
+.'<script src="/portal-recibos-form-20261218-1615.js?v=20261218-1615"></script></body></html>';
