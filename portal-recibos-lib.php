@@ -126,11 +126,12 @@ function rec_mark_seen(string $base,string $id):bool{
   return true;
  },true);
 }
-function rec_render_html(array $r,bool $print=false):string{
+function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null):string{
  $emissao=(new DateTimeImmutable('@'.(int)$r['emissao']))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y');
  $pagina=($r['pagina']??'')!==''?' Página exclusiva do patrocinador: portal.livresom.com'.rec_h($r['pagina']).'.':'';
  $auto=$print?'<script>window.addEventListener("load",function(){setTimeout(function(){window.print()},300)});</script>':'';
  return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+ .'<meta name="robots" content="noindex,nofollow">'
  .'<title>Recibo '.rec_h($r['numero']??'').' — Portal LivreSom</title><style>'
  .'body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#16191f;background:#f4f5f7;margin:0;padding:20px}'
  .'.folha{max-width:760px;margin:auto;background:#fff;border:1px solid #d9dce2;border-radius:14px;padding:34px 38px;box-sizing:border-box}'
@@ -169,6 +170,182 @@ function rec_render_html(array $r,bool $print=false):string{
  .'<div class="assinatura"><div class="linha">Maikon Cristian Machado<br><span class="sub">Portal LivreSom</span></div></div>'
  .'</main>'
  .'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir recibo</button>'
- .'<a class="sec" href="/control-center/recibos.php">Voltar aos recibos</a></div>'
+ .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'" style="background:#128c4b">↗ Compartilhar recibo</button>':'')
+ .($shareCsrf!==null?'<a class="sec" href="/control-center/recibos.php">Voltar aos recibos</a>':'')
+ .'</div>'
+ .($shareCsrf!==null?rec_share_js($shareCsrf):'')
  .$auto.'</body></html>';
+}
+
+/* Gráfico de finanças do perfil (ordem do Maikon, 18/12/2026): reflete os
+   recibos de patrocínio reais do registro privado — total, parte do colunista
+   (70%), parte do Portal (30%), recibos por mês, patrocinadores e próximos
+   vencimentos. Sem recibo, estado vazio honesto, nunca dado de exemplo. */
+function rec_financeiro_html(array $rows,bool $admin):string{
+ $tz=new DateTimeZone('America/Sao_Paulo');
+ $css='<style>'
+ .'.rec-fin{font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#16191f;background:#fff;border:1px solid #d9dce2;border-radius:12px;padding:18px;margin:12px 0;box-sizing:border-box}'
+ .'.rec-fin h2{margin:0 0 4px;font-size:19px}.rec-fin .muted{color:#555;font-size:13.5px;margin:0 0 12px}'
+ .'.rec-fin .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}'
+ .'.rec-fin .card{background:#f7f8fa;border:1px solid #e4e6ea;border-radius:10px;padding:12px 14px}'
+ .'.rec-fin .card b{display:block;font-size:20px;line-height:1.2}.rec-fin .card span{color:#555;font-size:13px}'
+ .'.rec-fin .card.verde b{color:#0d7a3e}.rec-fin .card.vermelho b{color:#b10b19}'
+ .'.rec-fin .grafico{display:flex;align-items:flex-end;gap:8px;height:190px;border-bottom:2px solid #d9dce2;padding:26px 2px 0;margin:6px 0 0}'
+ .'.rec-fin .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}'
+ .'.rec-fin .barra{width:min(46px,80%);display:flex;flex-direction:column;justify-content:flex-end;border-radius:6px 6px 0 0;overflow:hidden;min-height:0}'
+ .'.rec-fin .seg-portal{background:#b10b19}.rec-fin .seg-colunista{background:#12a150}'
+ .'.rec-fin .valor-mes{font-size:12px;font-weight:800;white-space:nowrap;margin-bottom:4px}'
+ .'.rec-fin .rotulos{display:flex;gap:8px;padding:6px 2px 0}.rec-fin .rotulos span{flex:1;text-align:center;font-size:12.5px;color:#555;min-width:0}'
+ .'.rec-fin .legenda{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:10px 0 2px}'
+ .'.rec-fin .legenda i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}'
+ .'.rec-fin table{width:100%;border-collapse:collapse;margin:8px 0}.rec-fin td,.rec-fin th{padding:8px 6px;border-bottom:1px solid #e4e6ea;text-align:left;vertical-align:top}'
+ .'.rec-fin .scroll{overflow:auto}.rec-fin h3{margin:18px 0 6px;font-size:16px}'
+ .'.rec-fin .vazio{background:#f7f8fa;border:1px dashed #c8ccd4;border-radius:10px;padding:22px;text-align:center;color:#444}'
+ .'@media(max-width:560px){.rec-fin{padding:14px}.rec-fin .grafico{height:160px;gap:4px}.rec-fin .valor-mes{font-size:10.5px}.rec-fin .card b{font-size:17px}.rec-fin table{font-size:13px}.rec-fin td,.rec-fin th{padding:7px 4px}}'
+ .'@media(prefers-color-scheme:dark){.rec-fin{background:#171b23;color:#eef1f6;border-color:#2c333f}.rec-fin .muted,.rec-fin .card span,.rec-fin .rotulos span{color:#aab3c0}'
+ .'.rec-fin .card{background:#1f2530;border-color:#2c333f}.rec-fin .card.verde b{color:#35d07f}.rec-fin .card.vermelho b{color:#ff6b76}'
+ .'.rec-fin .grafico{border-bottom-color:#2c333f}.rec-fin td,.rec-fin th{border-bottom-color:#2c333f}.rec-fin .vazio{background:#1f2530;border-color:#3a4250;color:#c6cdd8}}'
+ .'</style>';
+ $titulo=$admin?'Finanças dos patrocínios · todos os colunistas':'Minhas finanças de patrocínio';
+ if(!$rows){
+  return $css.'<section class="rec-fin"><h2>'.$titulo.'</h2>'
+  .'<p class="muted">Valores reais dos recibos de patrocínio gerados, com divisão de 70% para o colunista e 30% para o Portal.</p>'
+  .'<div class="vazio">Nenhum patrocínio registrado ainda.<br>Quando um recibo for gerado, o gráfico aparece aqui com os valores de verdade.</div></section>';
+ }
+ $total=0;$portal=0;$colunista=0;$meses=[];$patrocinadores=[];$porAutor=[];
+ foreach($rows as $r){
+  $v=(int)($r['valor_centavos']??0);$p=(int)($r['portal_centavos']??0);$c=(int)($r['colunista_centavos']??0);
+  $total+=$v;$portal+=$p;$colunista+=$c;
+  $mes=(new DateTimeImmutable('@'.(int)($r['emissao']??0)))->setTimezone($tz)->format('Y-m');
+  $meses[$mes]??=['total'=>0,'portal'=>0,'colunista'=>0,'n'=>0];
+  $meses[$mes]['total']+=$v;$meses[$mes]['portal']+=$p;$meses[$mes]['colunista']+=$c;$meses[$mes]['n']++;
+  $nome=(string)($r['patrocinador']??'');
+  $patrocinadores[$nome]??=['total'=>0,'n'=>0,'vencimento'=>''];
+  $patrocinadores[$nome]['total']+=$v;$patrocinadores[$nome]['n']++;
+  if((string)($r['vencimento']??'')>$patrocinadores[$nome]['vencimento'])$patrocinadores[$nome]['vencimento']=(string)$r['vencimento'];
+  $autor=(string)($r['author_name']??$r['author']??'');
+  $porAutor[$autor]??=['total'=>0,'portal'=>0,'colunista'=>0,'n'=>0];
+  $porAutor[$autor]['total']+=$v;$porAutor[$autor]['portal']+=$p;$porAutor[$autor]['colunista']+=$c;$porAutor[$autor]['n']++;
+ }
+ /* Últimos 6 meses até o mês atual, incluindo meses sem recibo (barra zero honesta). */
+ $serie=[];$cursor=new DateTimeImmutable('first day of this month',$tz);
+ for($i=5;$i>=0;$i--){
+  $m=$cursor->modify('-'.$i.' months');$chave=$m->format('Y-m');
+  $serie[]=['chave'=>$chave,'rotulo'=>$m->format('m/Y'),'dados'=>$meses[$chave]??['total'=>0,'portal'=>0,'colunista'=>0,'n'=>0]];
+ }
+ $max=max(1,...array_map(fn($s)=>$s['dados']['total'],$serie));
+ $html=$css.'<section class="rec-fin"><h2>'.$titulo.'</h2>'
+ .'<p class="muted">Valores reais dos recibos de patrocínio gerados (divisão 70% colunista / 30% Portal). Gráfico dos últimos 6 meses, pelo mês de emissão do recibo.</p>'
+ .'<div class="cards">'
+ .'<div class="card"><span>Total em patrocínios ('.count($rows).' '.(count($rows)===1?'recibo':'recibos').')</span><b>'.rec_brl($total).'</b></div>'
+ .'<div class="card verde"><span>'.($admin?'Parte dos colunistas (70%)':'Minha parte (70%)').'</span><b>'.rec_brl($colunista).'</b></div>'
+ .'<div class="card vermelho"><span>Parte do Portal (30%)</span><b>'.rec_brl($portal).'</b></div>'
+ .'</div><div class="grafico" role="img" aria-label="Gráfico de barras dos patrocínios por mês, últimos 6 meses">';
+ foreach($serie as $s){
+  $d=$s['dados'];$altura=$d['total']>0?max(4,(int)round($d['total']/$max*100)):0;
+  $hPortal=$d['total']>0?(int)round($d['portal']/$d['total']*100):0;
+  $html.='<div class="col"><div class="valor-mes">'.($d['total']>0?rec_brl($d['total']):'').'</div>'
+  .'<div class="barra" style="height:'.$altura.'%" title="'.$s['rotulo'].': '.rec_brl($d['total']).' ('.$d['n'].' '.($d['n']===1?'recibo':'recibos').')">'
+  .'<div class="seg-portal" style="height:'.$hPortal.'%"></div>'
+  .'<div class="seg-colunista" style="height:'.(100-$hPortal).'%"></div>'
+  .'</div></div>';
+ }
+ $html.='</div><div class="rotulos">';
+ foreach($serie as $s)$html.='<span>'.$s['rotulo'].'</span>';
+ $html.='</div><div class="legenda"><span><i style="background:#12a150"></i>Colunista (70%)</span>'
+ .'<span><i style="background:#b10b19"></i>Portal LivreSom (30%)</span></div>';
+ if($admin&&count($porAutor)>1){
+  uasort($porAutor,fn($a,$b)=>$b['total']<=>$a['total']);
+  $html.='<h3>Por colunista</h3><div class="scroll"><table><tr><th>Colunista</th><th>Recibos</th><th>Total</th><th>Colunista (70%)</th><th>Portal (30%)</th></tr>';
+  foreach($porAutor as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_brl($d['colunista']).'</td><td>'.rec_brl($d['portal']).'</td></tr>';
+  $html.='</table></div>';
+ }
+ uasort($patrocinadores,fn($a,$b)=>$b['total']<=>$a['total']);
+ $html.='<h3>Patrocinadores</h3><div class="scroll"><table><tr><th>Patrocinador</th><th>Recibos</th><th>Total</th><th>Vencimento mais recente</th></tr>';
+ foreach($patrocinadores as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_data_br($d['vencimento']).'</td></tr>';
+ $html.='</table></div>';
+ $hoje=(new DateTimeImmutable('now',$tz))->format('Y-m-d');
+ $proximos=array_values(array_filter($rows,fn($r)=>(string)($r['vencimento']??'')>=$hoje));
+ usort($proximos,fn($a,$b)=>strcmp((string)$a['vencimento'],(string)$b['vencimento']));
+ $html.='<h3>Próximos vencimentos</h3>';
+ if(!$proximos)$html.='<p class="muted">Nenhum patrocínio vigente no momento.</p>';
+ else{
+  $html.='<div class="scroll"><table><tr><th>Vencimento</th><th>Patrocinador</th>'.($admin?'<th>Colunista</th>':'').'<th>Valor</th></tr>';
+  foreach(array_slice($proximos,0,5) as $r){
+   $dias=(int)(new DateTimeImmutable($hoje,$tz))->diff(new DateTimeImmutable((string)$r['vencimento'],$tz))->format('%a');
+   $quando=$dias===0?'hoje':($dias===1?'amanhã':'em '.$dias.' dias');
+   $html.='<tr><td>'.rec_data_br((string)$r['vencimento']).' ('.$quando.')</td><td>'.rec_h($r['patrocinador']).'</td>'
+   .($admin?'<td>'.rec_h($r['author_name']??'').'</td>':'').'<td>'.rec_brl((int)$r['valor_centavos']).'</td></tr>';
+  }
+  $html.='</table></div>';
+ }
+ return $html.'</section>';
+}
+
+/* Compartilhar recibo (ordem do Maikon, 18/12/2026): ação explícita de quem
+   está logado (colunista dono ou admin). O link compartilhado leva um token
+   aleatório só daquele recibo — quem recebe vê apenas esse recibo, sem login,
+   sem acesso à lista nem a outros recibos. O token nasce no primeiro clique
+   em Compartilhar e fica guardado no registro privado. */
+function rec_share_texto(array $r,string $url):string{
+ return '🧾 Recibo de patrocínio '.($r['numero']??'').' — Portal LivreSom'."\n"
+ .'Patrocinador: '.($r['patrocinador']??'').' · Valor: '.rec_brl((int)($r['valor_centavos']??0))
+ .' · Vencimento: '.rec_data_br((string)($r['vencimento']??''))."\n".$url;
+}
+function rec_share_link(string $base,array $u,array $authors,string $id):array{
+ $r=rec_get($base,$u,$authors,$id);
+ pro_need($r!==null,'Recibo não encontrado.');
+ if(empty($r['share_token'])){
+  $token=bin2hex(random_bytes(24));
+  $r=pro_store($base,'recibos-patrocinio',function(&$s)use($id,$token){
+   if(empty($s[$id]['share_token']))$s[$id]['share_token']=$token;
+   return $s[$id];
+  },true);
+ }
+ $url='https://portal.livresom.com/control-center/recibos.php?compartilhado='.$r['share_token'];
+ return ['url'=>$url,'texto'=>rec_share_texto($r,$url),'titulo'=>'Recibo de patrocínio '.($r['numero']??'').' — Portal LivreSom'];
+}
+function rec_by_token(string $base,string $token):?array{
+ if(preg_match('/^[a-f0-9]{48}$/D',$token)!==1)return null;
+ $rows=pro_store($base,'recibos-patrocinio',fn($s)=>array_values(array_filter($s,fn($r)=>isset($r['share_token'])&&hash_equals((string)$r['share_token'],$token))));
+ return $rows[0]??null;
+}
+/* JS do botão Compartilhar: compartilhamento nativo do aparelho quando existe;
+   sem ele, opções claras de WhatsApp e copiar link. O link só é criado no
+   clique, via POST autenticado com CSRF. */
+function rec_share_js(string $csrf):string{
+ return '<script>(function(){'
+ .'var csrf='.json_encode($csrf).';'
+ .'function opcoes(url,texto,btn){'
+ .'var antigo=document.getElementById("rec-share-opcoes");if(antigo)antigo.remove();'
+ .'var box=document.createElement("div");box.id="rec-share-opcoes";'
+ .'box.style.cssText="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:2147483000;width:min(380px,calc(100vw - 28px));box-sizing:border-box;background:#fff;color:#16191f;border:2px solid #b10b19;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.35);padding:16px;font:15px/1.45 system-ui,sans-serif";'
+ .'var titulo=document.createElement("div");titulo.textContent="Compartilhar recibo";titulo.style.cssText="font-size:17px;font-weight:900;margin-bottom:10px";box.append(titulo);'
+ .'var nota=document.createElement("div");nota.textContent="Quem receber o link vê só este recibo, sem precisar de login.";nota.style.cssText="color:#444;font-size:13.5px;margin-bottom:12px";box.append(nota);'
+ .'var acoes=document.createElement("div");acoes.style.cssText="display:flex;gap:8px;flex-wrap:wrap";'
+ .'var wa=document.createElement("a");wa.textContent="WhatsApp";wa.href="https://wa.me/?text="+encodeURIComponent(texto);wa.target="_blank";wa.rel="noopener";'
+ .'wa.style.cssText="display:inline-block;padding:11px 16px;border-radius:8px;background:#128c4b;color:#fff;font:700 15px system-ui;text-decoration:none";'
+ .'var copiar=document.createElement("button");copiar.type="button";copiar.textContent="Copiar link";'
+ .'copiar.style.cssText="padding:11px 16px;border-radius:8px;border:1px solid #b10b19;background:#fff;color:#b10b19;font:700 15px system-ui;cursor:pointer";'
+ .'copiar.addEventListener("click",function(){'
+ .'function feito(){copiar.textContent="Link copiado ✓"}'
+ .'if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(feito).catch(function(){prompt("Copie o link do recibo:",url)})}'
+ .'else prompt("Copie o link do recibo:",url);});'
+ .'var fechar=document.createElement("button");fechar.type="button";fechar.textContent="Fechar";'
+ .'fechar.style.cssText="padding:11px 16px;border-radius:8px;border:1px solid #bbb;background:#fff;color:#333;font:700 15px system-ui;cursor:pointer";'
+ .'fechar.addEventListener("click",function(){box.remove()});'
+ .'acoes.append(wa,copiar,fechar);box.append(acoes);document.body.append(box);}'
+ .'document.querySelectorAll(".rec-share-btn").forEach(function(btn){'
+ .'btn.addEventListener("click",async function(){'
+ .'btn.disabled=true;var rotulo=btn.textContent;btn.textContent="Gerando link…";'
+ .'try{'
+ .'var resp=await fetch("/control-center/recibos.php",{method:"POST",credentials:"same-origin",cache:"no-store",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({csrf:csrf,action:"share",id:btn.getAttribute("data-id")})});'
+ .'var j=await resp.json();'
+ .'if(!resp.ok||!j.url)throw new Error("falha");'
+ .'if(navigator.share){try{await navigator.share({title:j.titulo,text:j.texto,url:j.url})}catch(e){if(e&&e.name!=="AbortError")opcoes(j.url,j.texto,btn)}}'
+ .'else opcoes(j.url,j.texto,btn);'
+ .'}catch(e){alert("Não consegui gerar o link agora. Tente de novo.")}'
+ .'btn.disabled=false;btn.textContent=rotulo;'
+ .'});});'
+ .'})();</script>';
 }
