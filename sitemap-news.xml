@@ -229,6 +229,42 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota ganha nova farmácia na Avenida Interpraias, aberta nesta sexta (18)</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-acesso-sul-obra-retomada-300-metros-pavimentacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
+      <news:title>Arroio do Silva retoma obra do Acesso Sul; faltam cerca de 300 metros de pavimentação</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
+      <news:title>Turvo recolhe móveis velhos e entulhos até hoje (18); próximo recolhimento só em fevereiro</news:title>
+      <news:keywords>Turvo, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.html</loc>
     <news:news>
       <news:publication>
