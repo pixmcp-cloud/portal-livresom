@@ -542,7 +542,7 @@
         } else if (blocoPatr &&
                    blocoPatr.hasAttribute('data-patrocinio-anuncio')) {
           var nomeCol = blocoPatr.getAttribute('data-colunista-nome') ||
-            (slugPatr === 'pimentel' ? 'Jorge Luis Pimentel'
+            (slugPatr === 'pimentel' ? 'Jorge Pimentel'
              : slugPatr.charAt(0).toUpperCase() + slugPatr.slice(1));
           blocoPatr.removeAttribute('data-patrocinio-anuncio');
           blocoPatr.innerHTML =
