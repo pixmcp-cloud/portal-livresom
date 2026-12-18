@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:01:28 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:21:42 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres apreende frutas e verduras vendidas sem licença em sinaleiras e destina alimentos a creches</title>
+<link>https://portal.livresom.com/noticias/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.html</guid>
+<pubDate>Fri, 18 Dec 2026 20:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Torres</category>
+<description>Operação integrada da Fiscalização, Vigilância Sanitária, Guarda Municipal e Trânsito foi realizada na tarde desta sexta-feira (18); vendedores e produtos eram de São Leopoldo (RS). Quem passou pelas sinaleiras de Torres na tarde desta sexta-feira (18) viu equipes da Prefeitura recolhendo caixas de frutas e verduras vendidas sem licença. A operação integrada reuniu a Diretoria de Fiscalização, a Vigilância Sanitária, a Guarda Municipal e o Departamento de Trânsito, em pontos onde a comercialização ocorria sem autorização da Secretaria Municipal da Agricultura.</description>
+<enclosure url="https://portal.livresom.com/images/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.webp" length="112126" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Zé Milton e Tiago Zilli diplomados em Florianópolis; TRE-SC entregou o diploma aos 64 eleitos de SC</title>
 <link>https://portal.livresom.com/noticias/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.html</link>
@@ -21,7 +33,7 @@
 <category>Política</category>
 <category>Sombrio</category>
 <description>Cerimônia foi nesta sexta (18), às 17h, no CIC; ex-prefeito de Sombrio assume como deputado federal em 1º de fevereiro de 2027 e Zilli segue na Assembleia. ✅ Atualização das 19h55: a diplomação foi realizada nesta sexta-feira (18), às 17h, no Centro Integrado de Cultura (CIC), em Florianópolis. Zé Milton e Tiago Zilli receberam o diploma da Justiça Eleitoral, ao lado dos demais eleitos de Santa Catarina.</description>
-<enclosure url="https://portal.livresom.com/images/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.webp" length="78812" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -57,7 +69,7 @@
 <category>Saúde</category>
 <category>Balneário Gaivota</category>
 <description>Bolsa-formação de R$ 14.121,63 por mês, por 48 meses; candidato indica até dois municípios na plataforma oficial do programa. ⏳ Validade deste aviso: inscrições do 46º ciclo do Mais Médicos de 17 a 26 de dezembro de 2026, pela Plataforma de Gerenciamento de Programas de Provimento (Ministério da Saúde). Depois dessa data, considere o prazo encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp" length="87384" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -69,7 +81,7 @@
 <category>Trânsito</category>
 <category>Sombrio</category>
 <description>Motiva Costeira prevê pico de 240 mil veículos no sábado (26) e socorro 24 horas pelo 0800 255 5550 no trecho de Paulo Lopes a Passo de Torres. ⏳ Validade deste aviso: operação especial de fim de ano na BR-101 Sul de 23 de dezembro de 2026 a 4 de janeiro de 2027 (Motiva Costeira). Depois dessa data, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.webp" length="118462" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -81,7 +93,7 @@
 <category>Cidade</category>
 <category>Torres</category>
 <description>Plano Verão inclui 8 geradores, reforço de equipe e frota e monitoramento da balneabilidade por 15 semanas; reclamações pelo e-mail da Defensoria. Os recorrentes vazamentos de esgoto e de água em ruas de Torres, que afetam moradores e veranistas, são o alvo de um acordo firmado entre a Defensoria Pública do Estado do Rio Grande do Sul e a Corsan, divulgado nesta sexta-feira (18). A companhia se comprometeu a executar melhorias estruturais, ações preventivas e monitoramento contínuo nos serviços de água e esgoto da cidade, a partir deste mês.</description>
-<enclosure url="https://portal.livresom.com/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp" length="119588" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -93,7 +105,7 @@
 <category>Educação</category>
 <category>Araranguá</category>
 <description>Espaço na Escola Prof. Julieta Aguiar Bertoncini apoia autorregulação, concentração e autonomia de estudantes, incluindo alunos com TEA e deficiência. A rede municipal de ensino de Araranguá ganhou um espaço pensado para o bem-estar e a aprendizagem de quem precisa de estímulos sensoriais organizados. A Prefeitura, pela Secretaria de Educação, implantou uma Sala Sensorial na Escola de Tempo Integral Prof. Julieta Aguiar Bertoncini, com investimento total de R$ 235.964,00.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp" length="95196" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -105,7 +117,7 @@
 <category>Polícia</category>
 <category>Araranguá</category>
 <description>Expediente especial na Avenida Engenheiro Mesquita, nº 586, cobre retirada de veículos apreendidos, trânsito e boletins de ocorrência; emergências pelo 190 seguem a qualquer hora. ⏳ Validade deste aviso: atendimento especial de recesso nos dias 21, 23, 28 e 30 de dezembro de 2026, das 13h às 17h (19º Batalhão da Polícia Militar). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.webp" length="111734" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -117,7 +129,7 @@
 <category>Cidade</category>
 <category>Timbé do Sul</category>
 <description>Projeto de 609 m² terá três playgrounds, área de apoio coberta, bancos, iluminação e cercamento total, entre a Câmara de Vereadores e a antiga rodoviária. As famílias de Timbé do Sul já podem ver onde vai nascer o novo espaço de lazer das crianças. A Prefeitura informou nesta sexta-feira (18) que a área do novo parque infantil, na Rua Zelindo Savi, entre a Câmara de Vereadores e a antiga rodoviária, já está demarcada para o início das obras, previsto para 2027.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.webp" length="119986" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -129,7 +141,7 @@
 <category>Curiosidades</category>
 <category>Sombrio</category>
 <description>Última Superlua do ano, a Lua Fria, pode parecer até 14% maior e 30% mais brilhante; observação é gratuita, a olho nu, a partir do anoitecer olhando para o horizonte leste. ⏳ Validade desta informação: noite de quarta-feira, 23/12/2026, com pico da Lua cheia às 22h28 (horário de Brasília), segundo o Observatório Nacional. Na véspera de Natal, quinta-feira (24), o disco segue praticamente completo.</description>
-<enclosure url="https://portal.livresom.com/images/superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota.webp" length="114992" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -141,7 +153,7 @@
 <category>Educação</category>
 <category>Araranguá</category>
 <description>Portões fecham às 8h40 no turno da manhã e às 14h10 no turno da tarde; candidato precisa levar documento original, caneta preta de ponta grossa e o Cartão de Confirmação de Inscrição. ⏳ Validade deste aviso: provas neste domingo, 20/12/2026, na UFSC Campus Araranguá, conforme a Prefeitura de Araranguá. Depois do fechamento dos portões, não há entrada.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-provas-processo-seletivo-domingo-20-ufsc-horarios.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-provas-processo-seletivo-domingo-20-ufsc-horarios.webp" length="117418" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-provas-processo-seletivo-domingo-20-ufsc-horarios.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -153,7 +165,7 @@
 <category>Cidade</category>
 <category>Turvo</category>
 <description>No Minuto da Obra desta sexta (18), a Prefeitura mostra limpeza na Rua Rui Barbosa, passagem de cabeamento da rede subterrânea e avanço dos canteiros e bancos da praça. A revitalização do centro de Turvo mudou de fase. No Minuto da Obra divulgado nesta sexta-feira (18), a Prefeitura mostra o avanço dos trabalhos na Praça Frei Paulo e nas ruas Rui Barbosa e Nereu Ramos.</description>
-<enclosure url="https://portal.livresom.com/images/turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes.webp" length="119270" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -165,7 +177,7 @@
 <category>Cidade</category>
 <category>Sombrio</category>
 <description>Troca depende da política de cada loja; orientação é pedir cupom de troca, guardar a nota fiscal e conhecer os prazos — na internet, arrependimento vale em até 7 dias. ⏳ Validade desta orientação: compras de Natal de 2026, conforme o PROCON/SC. Os prazos de reclamação por defeito correm a partir da entrega do produto.</description>
-<enclosure url="https://portal.livresom.com/images/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.webp" length="106076" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -177,7 +189,7 @@
 <category>Saúde</category>
 <category>Sombrio</category>
 <description>Anúncio foi feito nesta sexta-feira (18) pela prefeita Gislaine Cunha; pacote inclui ainda um trator para corte de grama destinado ao esporte do município. Sombrio vai ganhar uma ambulância nova. A prefeita Gislaine Cunha anunciou nesta sexta-feira (18) a autorização para a compra do veículo com recurso do Governo do Estado, reforçando o transporte de pacientes da rede municipal de saúde.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp" length="118106" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -189,7 +201,7 @@
 <category>Cidade</category>
 <category>Torres</category>
 <description>Diretoria de Fiscalização e Vigilância Sanitária vistoriaram nesta sexta-feira (18) as normas tributárias e sanitárias dos estabelecimentos da orla. Quem for aproveitar a orla de Torres neste verão vai encontrar os quiosques do calçadão da Praia Grande fiscalizados. Nesta sexta-feira (18), equipes da Diretoria de Fiscalização e da Vigilância Sanitária do município realizaram uma ação conjunta e vistoriaram 15 estabelecimentos ao longo do calçadão.</description>
-<enclosure url="https://portal.livresom.com/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp" length="113338" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -201,7 +213,7 @@
 <category>Cultura</category>
 <category>Criciúma</category>
 <description>Espetáculo gratuito reúne corais da região por cerca de duas horas, com encerramento do Coral Show Criança Feliz; Rua da Neve segue até o dia 23. ⏳ Agenda do fim de semana: a Cantata de Natal encerra a programação do Natal da Gente de Criciúma neste domingo (20), às 18h, na Praça Nereu Ramos, no Centro. A entrada é gratuita e o espetáculo dura cerca de duas horas.</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.webp" length="116450" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -213,7 +225,7 @@
 <category>Clima</category>
 <category>Sombrio</category>
 <description>Estação começa na segunda-feira (21), às 17h50, e vai até 20 de março de 2027; no Litoral, pancadas de fim de tarde e noite, com risco de alagamentos e enxurradas pontuais. ⏳ Validade desta previsão: verão de segunda-feira, 21/12/2026, às 17h50, a 20/03/2027 (Defesa Civil de Santa Catarina). É previsão de estação, não de um dia específico — para temporais de curto prazo, valem os avisos diários da Defesa Civil.</description>
-<enclosure url="https://portal.livresom.com/images/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.webp" length="93084" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -225,7 +237,7 @@
 <category>Saúde</category>
 <category>Turvo</category>
 <description>Balanço divulgado nesta sexta-feira (18) pela Prefeitura soma ainda 5.923 consultas odontológicas e 74.837 exames laboratoriais nas UBS do município. A Atenção Primária de Turvo fecha 2026 com 55.814 consultas com clínico geral realizadas nas unidades básicas de saúde do município. O balanço do ano foi divulgado nesta sexta-feira (18) pela Prefeitura.</description>
-<enclosure url="https://portal.livresom.com/images/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.webp" length="96300" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -237,7 +249,7 @@
 <category>Cidade</category>
 <category>Balneário Gaivota</category>
 <description>Nova unidade das Farmácias Antonelli começou a atender às 7h desta sexta, entre a Avenida Santa Catarina e a Avenida Interpraias, em frente ao Super das Frutas. Balneário Gaivota ganhou nesta sexta-feira (18) uma nova farmácia na Avenida Interpraias. A nova unidade das Farmácias Antonelli começou a atender às 7h da manhã e, segundo a Gaiva TV, registrou movimento intenso já nas primeiras horas de funcionamento.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.webp" length="112100" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -249,7 +261,7 @@
 <category>Cidade</category>
 <category>Balneário Arroio do Silva</category>
 <description>Segunda etapa, no trecho em direção a Araranguá, voltou após a desapropriação dos terrenos do novo traçado; base fica liberada para circulação no fim de ano e conclusão é prevista para 2027. A obra da segunda etapa do Acesso Sul de Balneário Arroio do Silva foi retomada. Segundo a Prefeitura, os trabalhos voltaram no trecho em direção a Araranguá depois da conclusão da desapropriação dos terrenos do novo traçado, e faltam aproximadamente 300 metros para fechar a pavimentação.</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-acesso-sul-obra-retomada-300-metros-pavimentacao.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/arroio-do-silva-acesso-sul-obra-retomada-300-metros-pavimentacao.webp" length="110100" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/arroio-do-silva-acesso-sul-obra-retomada-300-metros-pavimentacao.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -261,7 +273,7 @@
 <category>Serviço</category>
 <category>Turvo</category>
 <description>Serviço da Prefeitura cobre todo o perímetro urbano nesta semana; material de construção, reforma ou demolição não é recolhido e a destinação é do morador. ⏳ Validade deste serviço: recolhimento até esta sexta-feira, 18/12/2026, em todo o perímetro urbano de Turvo (Prefeitura de Turvo). Depois disso, o próximo recolhimento será somente na primeira semana de fevereiro de 2027.</description>
-<enclosure url="https://portal.livresom.com/images/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.webp" length="119746" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -273,7 +285,7 @@
 <category>Educação</category>
 <category>Sombrio</category>
 <description>Ordem foi assinada na manhã desta sexta (18), no gabinete da prefeita Gislaine Cunha; são R$ 580 mil de recursos próprios do município e R$ 100 mil de emenda da deputada estadual Ana Campagnolo. Atualização — 18/12/2026 hr12:35: a ordem de serviço da reforma e ampliação do CEI Criança Feliz foi assinada na manhã desta sexta-feira (18), no gabinete da prefeita Gislaine Cunha, em Sombrio. O investimento é de R$ 680 mil — R$ 580 mil de recursos próprios do município e R$ 100 mil de emenda parlamentar da deputada estadual Ana Campagnolo.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.webp" length="122000" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -285,7 +297,7 @@
 <category>Cidade</category>
 <category>Sombrio</category>
 <description>Balanço divulgado nesta sexta-feira (18) pela Prefeitura reúne palestras com a Defesa Civil de SC, intervenções em bueiros, valas, sangas e córregos e reforço de equipamentos para emergências. A Defesa Civil de Sombrio divulgou nesta sexta-feira (18) o balanço das ações de 2026, com foco em prevenção de desastres, redução de riscos e preparação do município para eventos climáticos adversos, em trabalho conjunto com outros setores da administração municipal.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.webp" length="115590" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -297,7 +309,7 @@
 <category>Cidade</category>
 <category>Timbé do Sul</category>
 <description>Obras avançam na comunidade de Guarita com as lajes do térreo concluídas; residências terão dois quartos, sala, cozinha, banheiro, área de serviço e varanda em terrenos de cerca de 220 m². As obras do Programa Casa Catarina em Timbé do Sul entraram em nova etapa na comunidade de Guarita: começou a instalação das estruturas de cobertura dos telhados, com as lajes do térreo já concluídas, informou a Prefeitura nesta sexta-feira (18).</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.webp" length="114062" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -309,7 +321,7 @@
 <category>Serviço</category>
 <category>Araranguá</category>
 <description>Quem já concluiu o Ensino Médio pode se inscrever pelo Sistema de Ingresso do IFSC; metade das vagas é reservada a cotas de escola pública e a lista de inscrições válidas sai em 13 de janeiro. ⏳ Validade: inscrições abertas até 12 de janeiro de 2027, pelo Sistema de Ingresso do IFSC (Edital 27/Deing/2027/1). A seleção é por ordem de inscrição — quem se inscreve antes, sai na frente.</description>
-<enclosure url="https://portal.livresom.com/images/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.webp" length="111678" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -321,7 +333,7 @@
 <category>Cidade</category>
 <category>Criciúma</category>
 <description>Entrega oficial está marcada para as 10h; obra de quase R$ 30 milhões tem quatro faixas, ciclovia, rótulas, passeio acessível, LED e três passa-faunas entre Primeira Linha e Recanto Verde. ⏳ Validade: entrega oficial marcada para este sábado, 19 de dezembro de 2026, às 10h, conforme a Prefeitura de Criciúma.</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.webp" length="117072" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -333,7 +345,7 @@
 <category>Serviço</category>
 <category>Santa Catarina</category>
 <description>Programa mira as “zonas de sombra” sem cobertura — trechos de rodovia, comunidades rurais e localidades do interior; operadoras apresentam propostas até 29 de janeiro de 2027. ⏳ Validade deste serviço: propostas das operadoras de 14 de dezembro de 2026 a 29 de janeiro de 2027 (edital SEA nº 857/2026, do Governo de Santa Catarina). Depois disso, confira o resultado da licitação e o cronograma de instalação das antenas.</description>
-<enclosure url="https://portal.livresom.com/images/sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias.webp" length="117398" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -345,7 +357,7 @@
 <category>Saúde</category>
 <category>Balneário Gaivota</category>
 <description>Boletim epidemiológico semanal divulgado nesta sexta (18) também registra 1 notificação de chikungunya no ano, já descartada; Prefeitura reforça repelente e 10 minutos por dia contra criadouros. ⏳ Validade deste boletim: dados acumulados de 2026 divulgados em 18/12/2026 (Prefeitura de Balneário Gaivota). O próximo boletim semanal substitui estes números.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.webp" length="118024" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -357,7 +369,7 @@
 <category>Cidade</category>
 <category>Araranguá</category>
 <description>Comissão Especial se reuniu na quinta (17), no Espaço Multiuso, para definir regras, critérios e procedimentos; inscrições ainda não estão abertas e só começam após a publicação do edital. Araranguá deu mais um passo para tirar do papel as moradias do Programa Casa Catarina no município. Na quinta-feira (17), a Comissão Especial de Seleção de Famílias se reuniu no Espaço Multiuso para dar continuidade à elaboração do edital que vai regulamentar a escolha das famílias beneficiadas, com as regras, os critérios e os procedimentos do processo.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.webp" length="117596" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -369,7 +381,7 @@
 <category>Cultura</category>
 <category>Araranguá</category>
 <description>Abertura reuniu autoridades municipais e apresentação da Associação Coral; mostra é voltada à história, às lembranças e ao patrimônio cultural do município. ⏳ Validade: visitação aberta ao público a partir de 18/12/2026, no Museu Histórico de Araranguá (Prefeitura de Araranguá). O Museu Histórico de Araranguá abriu a exposição “Memórias que o Tempo Guardou”, voltada à história, às lembranças e ao patrimônio cultural do município. A abertura contou com a presença do chefe de Gabinete, Sandro Ramos, das secretárias Mariluce Rodrigues e Fernanda Rosso, do Planejamento, do secretário Rony da Silva e do diretor de Cultura, Jair Anastácio, com apresentação da Associação Coral, segundo a Prefeitura.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" length="97532" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -381,7 +393,7 @@
 <category>Serviço</category>
 <category>Passo de Torres</category>
 <description>Melhorias fazem parte do investimento de R$ 11,1 milhões da companhia no Litoral Sul para a temporada 2026/2027, com equipes de plantão reforçadas no Natal e no Ano-Novo. ⏳ Validade deste serviço: melhorias anunciadas em 17/12/2026 para a temporada de verão 2026/2027 (CASAN). Passo de Torres entra na temporada de verão com o sistema de abastecimento de água reforçado. A Companhia Catarinense de Águas e Saneamento, a CASAN, informou na quinta-feira (17), no lançamento da Estação Verão Santa Catarina 2027, em Itá, que a principal Estação de Tratamento de Água (ETA) do município passou por reforma, com modernização dos sistemas de bombeamento e das tubulações.</description>
-<enclosure url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" length="121414" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -393,7 +405,7 @@
 <category>Saúde</category>
 <category>Torres</category>
 <description>Repasse extraordinário em parcela única, previsto para dezembro, faz parte de investimento de R$ 7,28 milhões em 65 municípios gaúchos prioritários. ⏳ Validade deste serviço: repasse previsto para dezembro de 2026, com prazo de execução de 12 meses a partir da transferência (Portaria SES nº 977/2026). Depois disso, confira a prestação de contas do município.</description>
-<enclosure url="https://portal.livresom.com/images/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.webp" length="74940" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -405,7 +417,7 @@
 <category>Serviço</category>
 <category>Sombrio</category>
 <description>Defesa Civil mantém aviso de temporais de sexta ao meio-dia a sábado à noite; agenda de Sombrio e Balneário Gaivota, manchetes da madrugada e serviço do dia. Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta sexta-feira, 18 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-18.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-18.webp" length="40964" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-18.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -417,7 +429,7 @@
 <category>Serviço</category>
 <category>Maracajá</category>
 <description>Edital oferece 29 vagas imediatas e cadastro reserva em 62 funções, de alfabetização a nível superior, com salários de R$ 1.282,65 a R$ 9.807,87; prova objetiva em 16 de janeiro. ⏳ Validade deste serviço: inscrições de 17/12/2026 a 04/01/2027, até as 18h (edital nº 001/2026, Prefeitura de Maracajá). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro.webp" length="102766" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -429,7 +441,7 @@
 <category>Serviço</category>
 <category>Santa Catarina</category>
 <description>Cota única vence até o fim do mês do final da placa e o imposto pode ser dividido em três parcelas sem juros, com pagamento por Pix pelo QR Code do boleto. ⏳ Validade deste serviço: calendário do IPVA 2027, com vencimentos ao longo de 2027 conforme o final da placa (Secretaria de Estado da Fazenda). Depois disso, confira o calendário do ano seguinte.</description>
-<enclosure url="https://portal.livresom.com/images/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.webp" length="106182" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -441,7 +453,7 @@
 <category>Polícia</category>
 <category>Balneário Gaivota</category>
 <description>Policiamento reforçado vale até 21 de fevereiro de 2027 em 28 cidades balneárias, incluindo o litoral sul; entre os reforços, 976 policiais temporários recém-formados. ⏳ Validade desta operação: de 16/12/2026 a 21/02/2027 (Polícia Militar de Santa Catarina). Depois disso, considere encerrada e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/operacao-estacao-verao-pmsc-1500-policiais-reforco-litoral-sul.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/operacao-estacao-verao-pmsc-1500-policiais-reforco-litoral-sul.webp" length="121648" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/operacao-estacao-verao-pmsc-1500-policiais-reforco-litoral-sul.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -453,7 +465,7 @@
 <category>Polícia</category>
 <category>Araranguá</category>
 <description>Homem de 32 anos foi localizado no bairro Lagoão, na tarde de quarta-feira (16), e levado ao Presídio Regional; mandado foi expedido pela Comarca de Criciúma. Um homem de 32 anos, com condenação definitiva por estupro de vulnerável, foi localizado e preso pela Polícia Militar na tarde de quarta-feira (16), em Araranguá, segundo a Revista Única. Ele ainda tem 64 anos, 10 meses e sete dias de pena a cumprir.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-pm-prende-condenado-64-anos-estupro-vulneravel-lagoao.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-pm-prende-condenado-64-anos-estupro-vulneravel-lagoao.webp" length="121680" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-pm-prende-condenado-64-anos-estupro-vulneravel-lagoao.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -465,7 +477,7 @@
 <category>Clima</category>
 <category>Sombrio</category>
 <description>Sexta (18) começa firme em Sombrio e Balneário Gaivota, mas a instabilidade volta à tarde; no sábado (19), frente fria mantém chuva e temporais desde a madrugada. ⏳ Validade deste aviso: de sexta-feira, 18/12/2026, às 12h, a sábado, 19/12/2026, às 23h59 (Defesa Civil de Santa Catarina). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.webp" length="117216" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -477,7 +489,7 @@
 <category>Esporte</category>
 <category>Criciúma</category>
 <description>Dirigente chegou a Santa Catarina um dia após a saída do São Bernardo ser confirmada e assume a vaga de Júlio Rondinelli, que fechou com o Internacional. O Criciúma anunciou oficialmente nesta quinta-feira (17) a contratação de Marco Gama como novo executivo de futebol do clube, segundo o ge. Ele chegou a Santa Catarina para assinar com o Tigre um dia depois de ter a saída do São Bernardo confirmada, na noite de quarta-feira (16).</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-anuncia-marco-gama-executivo-futebol-2027.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/criciuma-anuncia-marco-gama-executivo-futebol-2027.webp" length="108046" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-anuncia-marco-gama-executivo-futebol-2027.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -489,7 +501,7 @@
 <category>Polícia</category>
 <category>Passo de Torres</category>
 <description>Ação da 2ª Companhia do 19º BPM teve apoio do Canil e do cão policial Argo; também foram apreendidas 132 porções de cocaína e 73 gramas de crack. Um homem de 18 anos foi preso por tráfico de drogas em Passo de Torres durante diligências da Polícia Militar, segundo divulgou a 2ª Companhia do 19º Batalhão de Polícia Militar (BPM) nesta quinta-feira (17). A ação contou com o apoio do Canil e do cão policial Argo.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-pm-prende-homem-18-anos-trafico-apreende-447-kg-maconha-cocaina-crack.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/sombrio-pm-prende-homem-18-anos-trafico-apreende-447-kg-maconha-cocaina-crack.webp" length="101852" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-pm-prende-homem-18-anos-trafico-apreende-447-kg-maconha-cocaina-crack.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -501,7 +513,7 @@
 <category>Serviço</category>
 <category>Timbé do Sul</category>
 <description>Unidades funcionam em 21, 22, 23, 28, 29 e 30 de dezembro; fechamento apenas em 24, 25 e 31 de dezembro e 1º de janeiro. ⏳ Validade deste aviso: recesso administrativo de 21 de dezembro de 2026 a 3 de janeiro de 2027, com retorno das atividades em 4 de janeiro de 2027, conforme a Prefeitura de Timbé do Sul. A Secretaria Municipal de Saúde fecha apenas em 24, 25 e 31 de dezembro de 2026 e 1º de janeiro de 2027.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.webp" length="113054" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -513,7 +525,7 @@
 <category>Cidade</category>
 <category>Praia Grande</category>
 <description>Equipamentos hidráulicos custaram cerca de R$ 50 mil e foram entregues nesta quinta-feira (17) à Secretaria Municipal de Limpeza Urbana. A Prefeitura de Praia Grande entregou nesta quinta-feira (17) duas carretas basculantes hidráulicas para a Secretaria Municipal de Limpeza Urbana. O investimento nos equipamentos foi de aproximadamente R$ 50 mil, com parte dos recursos de uma emenda parlamentar de R$ 120 mil do deputado estadual Rodrigo Minotto, segundo a administração municipal.</description>
-<enclosure url="https://portal.livresom.com/images/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.webp" length="112502" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -525,19 +537,19 @@
 <category>Saúde</category>
 <category>Santa Catarina</category>
 <description>Projeto do deputado Sergio Motta prevê fornecimento pela rede pública a pacientes com IMC igual ou superior a 40 e renda de até três salários mínimos. A Assembleia Legislativa de Santa Catarina aprovou na terça-feira (15) o Projeto de Lei 766/2025, do deputado Sergio Motta, do Republicanos, que cria a política de fornecimento gratuito de tirzepatida — princípio ativo do medicamento conhecido como Mounjaro — pela rede pública estadual a pacientes com obesidade grau III. A proposta ainda depende de sanção ou veto do governador Jorginho Mello, do PL: o medicamento ainda não está disponível gratuitamente.</description>
-<enclosure url="https://portal.livresom.com/images/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.webp" length="119670" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.webp" medium="image" type="image/webp"/>
 </item>
 <item>
-<title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</title>
+<title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será inaugurado na segunda-feira (21), às 10h, na Beira-Mar</title>
 <link>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</guid>
 <pubDate>Thu, 17 Dec 2026 21:20:00 -0300</pubDate>
 <dc:creator>Maikon Cristian</dc:creator>
 <category>Cidade</category>
 <category>Balneário Gaivota</category>
-<description>Entrega das chaves está marcada para as 10h, na Avenida Beira-Mar, no Centro; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e do mar. ⏳ Validade deste aviso: entrega das chaves marcada para terça-feira, 22/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura de Balneário Gaivota.</description>
-<enclosure url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-20261217.webp" length="0" type="image/webp"/>
+<description>Entrega das chaves está marcada para as 10h, na Avenida Beira-Mar, no Centro; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e do mar. ⏳ Validade deste aviso: inauguração do Posto de Guarda-Vidas Central de Balneário Gaivota marcada para segunda-feira, 21/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura. Depois do ato, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-20261217.webp" length="117082" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-20261217.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -549,7 +561,7 @@
 <category>Educação</category>
 <category>Praia Grande</category>
 <description>Davi Pauly Hayashida, do 7º ano da Escola Leonardo Pedro Thomaz, ficou em 9º lugar em Santa Catarina e recebeu homenagem da Educação nesta quinta-feira (17). Praia Grande tem um medalhista de ouro na matemática. Davi Pauly Hayashida, aluno do 7º ano A da Escola Básica Municipal Leonardo Pedro Thomaz, conquistou medalha de ouro na classificação estadual da 21ª Olimpíada Brasileira de Matemática das Escolas Públicas, a OBMEP, com o 9º lugar em Santa Catarina, segundo a Prefeitura de Praia Grande.</description>
-<enclosure url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" length="69570" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -561,7 +573,7 @@
 <category>Serviço</category>
 <category>Passo de Torres</category>
 <description>Serviços param no recesso de fim de ano e retomam na segunda-feira, 4 de janeiro de 2027; quem precisa de documento deve se programar. ⏳ Validade deste aviso: suspensão de 21 de dezembro de 2026 a 3 de janeiro de 2027, com retomada do atendimento na segunda-feira, 4 de janeiro de 2027, conforme a Prefeitura de Passo de Torres.</description>
-<enclosure url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" length="116000" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -573,7 +585,7 @@
 <category>Política</category>
 <category>Araranguá</category>
 <description>Economia de 2026 foi apresentada no Café com a Imprensa, no plenário, com termo simbólico assinado diante de vereadores e representantes do Executivo. A Câmara de Vereadores de Araranguá anunciou nesta quinta-feira (17), durante o Café com a Imprensa no plenário, a devolução de aproximadamente R$ 3,3 milhões aos cofres municipais. O valor, segundo o Legislativo, é fruto da economia de recursos ao longo de 2026 e foi formalizado com a assinatura de um termo simbólico, na presença de vereadores, da imprensa e de representantes do Executivo.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.webp" length="117426" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -585,7 +597,7 @@
 <category>Cultura</category>
 <category>Araranguá</category>
 <description>Famílias atenderam ao convite da Prefeitura e enfeitaram as residências com luzes por iniciativa própria; mobilização ganha adesão em outros bairros. O espírito de Natal tomou conta das ruas do Balneário Ilhas e do Jardim Cibele, em Araranguá. Moradores dos dois bairros decoraram dezenas de residências com luzes e enfeites natalinos, por iniciativa própria das famílias, atendendo ao convite da administração municipal.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-balneario-ilhas-jardim-cibele-casas-decoradas-natal.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/ararangua-balneario-ilhas-jardim-cibele-casas-decoradas-natal.webp" length="108306" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-balneario-ilhas-jardim-cibele-casas-decoradas-natal.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -597,20 +609,8 @@
 <category>Cultura</category>
 <category>Torres</category>
 <description>“Céu nos Olhos de um Balão” conta quase quatro décadas do Festival Internacional de Balonismo; sessão aberta ao público começa às 20h. ⏳ Validade desta agenda: exibição neste sábado, 19 de dezembro de 2026, às 20h, na Praça XV de Novembro, em Torres (RS). Por ser ao ar livre, acompanhe os canais oficiais para eventuais alterações por causa do tempo.</description>
-<enclosure url="https://portal.livresom.com/images/torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.webp" length="0" type="image/webp"/>
+<enclosure url="https://portal.livresom.com/images/torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.webp" length="114208" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-documentario-ceu-nos-olhos-de-um-balao-cinema-ao-ar-livre-sabado.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Telefone do Setor de Tributos de Passo de Torres está instável; veja os canais alternativos</title>
-<link>https://portal.livresom.com/noticias/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.html</guid>
-<pubDate>Thu, 17 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Passo de Torres</category>
-<description>Prefeitura orienta moradores a usar e-mail e WhatsApp enquanto a linha (48) 3548-0035 não completa as ligações. ⏳ Validade deste serviço: a partir desta quinta-feira, 17 de dezembro de 2026, enquanto durar a instabilidade informada pela Prefeitura de Passo de Torres. Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.webp" length="0" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
