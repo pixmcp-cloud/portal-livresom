@@ -54,6 +54,69 @@ function rec_pagina(string $v):string{
  pro_need(preg_match('~^/patrocinador/[a-z0-9][a-z0-9-]*\.html$~D',$v)===1,'Página do patrocinador inválida. Use o endereço da página dele no Portal, ex.: /patrocinador/nome.html.');
  return $v;
 }
+
+/* Clientes/patrocinadores ATIVOS já publicados na coluna do colunista
+   (ordem do Maikon, 18/12/2026): vêm da publicidade vigente cadastrada no
+   publicidade.json (patrocinador_coluna = slug do colunista, ativo e dentro
+   da validade). O recibo escolhe um cliente dessa lista — sem campo manual
+   de patrocinador nem de página; a página entra sozinha do cadastro. */
+function rec_slug_coluna(string $author):string{return $author==='maikon-cristian'?'maikon':$author;}
+function rec_clientes_ativos(string $author):array{
+ $arquivo=__DIR__.'/publicidade.json';
+ try{$d=json_decode((string)@file_get_contents($arquivo),true,512,JSON_THROW_ON_ERROR);}catch(Throwable $e){return [];}
+ $anuncios=is_array($d['anuncios']??null)?$d['anuncios']:[];
+ $slug=rec_slug_coluna($author);$agora=time();$clientes=[];
+ foreach($anuncios as $a){
+  if(!is_array($a)||rec_slug_coluna((string)($a['patrocinador_coluna']??''))!==$slug)continue;
+  if(($a['ativo']??true)===false)continue;
+  $de=isset($a['validade_de'])?strtotime((string)$a['validade_de']):false;
+  $ate=isset($a['validade_ate'])?strtotime((string)$a['validade_ate']):false;
+  if($de!==false&&$agora<$de)continue;
+  if($ate!==false&&$agora>$ate)continue;
+  $href=(string)($a['href']??'');
+  $clientes[]=[
+   'id'=>(string)($a['id']??''),
+   'nome'=>(string)($a['titulo']??''),
+   'pagina'=>preg_match('~^/patrocinador/[a-z0-9][a-z0-9-]*\.html$~D',$href)===1?$href:'',
+   'validade_ate'=>$ate!==false?gmdate('Y-m-d',$ate-10800):'',
+  ];
+ }
+ return array_values(array_filter($clientes,fn($c)=>$c['id']!==''&&$c['nome']!==''));
+}
+/* Composição do pagamento (ordens do Maikon, 18/12/2026): % em dinheiro e
+   % em permuta somando sempre 100% (ex.: 50% dinheiro / 50% permuta), mas
+   calculados FORA dos 30% do Portal — a parte do Portal é SEMPRE em
+   dinheiro; a permuta sai só dos 70% do colunista. Ex.: recibo de R$ 200
+   com 50% de permuta = Portal R$ 60 em dinheiro + colunista R$ 140
+   divididos em R$ 70 em dinheiro e R$ 70 em permuta. */
+function rec_composicao(array $in,int $valor,int $portal):array{
+ $pctPermuta=$in['pct_permuta']??0;
+ pro_need(is_numeric($pctPermuta)&&(int)$pctPermuta==(float)$pctPermuta,'Percentual de permuta inválido.');
+ $pctPermuta=(int)$pctPermuta;
+ pro_need($pctPermuta>=0&&$pctPermuta<=100,'O percentual de permuta vai de 0% a 100%.');
+ $colunista=$valor-$portal;
+ $permuta=(int)round($colunista*$pctPermuta/100);
+ return ['dinheiro_centavos'=>$valor-$permuta,'permuta_centavos'=>$permuta,
+  'colunista_dinheiro_centavos'=>$colunista-$permuta,'colunista_permuta_centavos'=>$permuta,
+  'pct_dinheiro'=>100-$pctPermuta,'pct_permuta'=>$pctPermuta];
+}
+function rec_comp(array $r):array{
+ $valor=(int)($r['valor_centavos']??0);
+ $permuta=(int)($r['permuta_centavos']??0);
+ $dinheiro=isset($r['dinheiro_centavos'])?(int)$r['dinheiro_centavos']:$valor-$permuta;
+ return ['dinheiro_centavos'=>$dinheiro,'permuta_centavos'=>$permuta,
+  'colunista_dinheiro_centavos'=>isset($r['colunista_dinheiro_centavos'])?(int)$r['colunista_dinheiro_centavos']:(int)($r['colunista_centavos']??0)-$permuta,
+  'colunista_permuta_centavos'=>$permuta,
+  'pct_dinheiro'=>(int)($r['pct_dinheiro']??($permuta>0?100-(int)($r['pct_permuta']??0):100)),
+  'pct_permuta'=>(int)($r['pct_permuta']??0)];
+}
+function rec_comp_texto(array $r):string{
+ $c=rec_comp($r);
+ if($c['permuta_centavos']<=0)return '';
+ return 'Portal (30%) sempre em dinheiro: '.rec_brl((int)($r['portal_centavos']??0))
+  .'. Parte do colunista: '.$c['pct_dinheiro'].'% em dinheiro ('.rec_brl($c['colunista_dinheiro_centavos']).') e '
+  .$c['pct_permuta'].'% em permuta ('.rec_brl($c['colunista_permuta_centavos']).')';
+}
 function rec_create(string $base,array $u,array $authors,array $in):array{
  $admin=pro_admin($u);
  $author=pro_author($u,$authors);
@@ -63,8 +126,16 @@ function rec_create(string $base,array $u,array $authors,array $in):array{
   $author=$escolhido;
  }
  pro_need($author!==null,'Conta sem coluna vinculada. Só colunista gera recibo da própria coluna.');
- $patrocinador=pro_text($in['patrocinador']??'',120);
- $valor=rec_parse_valor((string)($in['valor']??''));
+ $clienteId=trim((string)($in['cliente']??''));
+ $cliente=null;
+ foreach(rec_clientes_ativos($author) as $c)if($c['id']===$clienteId)$cliente=$c;
+ pro_need($cliente!==null,'Escolha um patrocínio ativo já publicado na sua coluna. Se o cliente não aparece na lista, o patrocínio ainda não está publicado/ativo.');
+ $patrocinador=$cliente['nome'];
+ $opcao=(string)($in['valor_opcao']??'personalizado');
+ pro_need(in_array($opcao,['100','200','personalizado'],true),'Escolha o valor: R$ 100,00, R$ 200,00 ou personalizado.');
+ $valor=$opcao==='100'?10000:($opcao==='200'?20000:rec_parse_valor((string)($in['valor']??'')));
+ $portal=(int)round($valor*0.30);
+ $composicao=rec_composicao($in,$valor,$portal);
  $hoje=(new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->format('Y-m-d');
  $inicio=rec_data(trim((string)($in['inicio']??''))?:$hoje,'início da vigência');
  $vencRaw=trim((string)($in['vencimento']??''));
@@ -76,14 +147,21 @@ function rec_create(string $base,array $u,array $authors,array $in):array{
   $dias=(int)(new DateTimeImmutable($inicio))->diff(new DateTimeImmutable($vencimento))->format('%a');
   pro_need($dias<=366,'Vigência longa demais. Confira as datas.');
  }
- $pagina=rec_pagina((string)($in['pagina']??''));
- $portal=(int)round($valor*0.30);
+ $pagina=$cliente['pagina'];
  $recibo=[
   'id'=>bin2hex(random_bytes(16)),
   'author'=>$author,
   'author_name'=>(string)($authors[$author]['name']??$author),
   'patrocinador'=>$patrocinador,
+  'cliente_id'=>$cliente['id'],
+  'valor_opcao'=>$opcao,
   'valor_centavos'=>$valor,
+  'dinheiro_centavos'=>$composicao['dinheiro_centavos'],
+  'permuta_centavos'=>$composicao['permuta_centavos'],
+  'colunista_dinheiro_centavos'=>$composicao['colunista_dinheiro_centavos'],
+  'colunista_permuta_centavos'=>$composicao['colunista_permuta_centavos'],
+  'pct_dinheiro'=>$composicao['pct_dinheiro'],
+  'pct_permuta'=>$composicao['pct_permuta'],
   'portal_centavos'=>$portal,
   'colunista_centavos'=>$valor-$portal,
   'inicio'=>$inicio,
@@ -159,6 +237,7 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null):str
  .'<tr><th>Coluna patrocinada</th><td>'.rec_h($r['author_name']).'</td></tr>'
  .'<tr><th>Vigência</th><td>'.rec_data_br((string)$r['inicio']).' a '.rec_data_br((string)$r['vencimento']).'</td></tr>'
  .'<tr><th>Data de vencimento</th><td><strong>'.rec_data_br((string)$r['vencimento']).'</strong> — renovação somente com pagamento confirmado.</td></tr>'
+ .(rec_comp($r)['permuta_centavos']>0?'<tr><th>Forma de pagamento</th><td>'.rec_h(rec_comp_texto($r)).'</td></tr>':'')
  .'<tr><th>Data de emissão</th><td>'.$emissao.'</td></tr>'
  .'</table>'
  .'<h2 style="font-size:17px">Descrição do patrocínio</h2>'
@@ -212,20 +291,23 @@ function rec_financeiro_html(array $rows,bool $admin):string{
   .'<p class="muted">Valores reais dos recibos de patrocínio gerados, com divisão de 70% para o colunista e 30% para o Portal.</p>'
   .'<div class="vazio">Nenhum patrocínio registrado ainda.<br>Quando um recibo for gerado, o gráfico aparece aqui com os valores de verdade.</div></section>';
  }
- $total=0;$portal=0;$colunista=0;$meses=[];$patrocinadores=[];$porAutor=[];
+ $total=0;$portal=0;$colunista=0;$dinheiro=0;$permuta=0;$meses=[];$patrocinadores=[];$porAutor=[];
  foreach($rows as $r){
   $v=(int)($r['valor_centavos']??0);$p=(int)($r['portal_centavos']??0);$c=(int)($r['colunista_centavos']??0);
   $total+=$v;$portal+=$p;$colunista+=$c;
+  $comp=rec_comp($r);$dinheiro+=$comp['dinheiro_centavos'];$permuta+=$comp['permuta_centavos'];
   $mes=(new DateTimeImmutable('@'.(int)($r['emissao']??0)))->setTimezone($tz)->format('Y-m');
   $meses[$mes]??=['total'=>0,'portal'=>0,'colunista'=>0,'n'=>0];
   $meses[$mes]['total']+=$v;$meses[$mes]['portal']+=$p;$meses[$mes]['colunista']+=$c;$meses[$mes]['n']++;
   $nome=(string)($r['patrocinador']??'');
-  $patrocinadores[$nome]??=['total'=>0,'n'=>0,'vencimento'=>''];
+  $patrocinadores[$nome]??=['total'=>0,'dinheiro'=>0,'permuta'=>0,'n'=>0,'vencimento'=>''];
   $patrocinadores[$nome]['total']+=$v;$patrocinadores[$nome]['n']++;
+  $patrocinadores[$nome]['dinheiro']+=$comp['dinheiro_centavos'];$patrocinadores[$nome]['permuta']+=$comp['permuta_centavos'];
   if((string)($r['vencimento']??'')>$patrocinadores[$nome]['vencimento'])$patrocinadores[$nome]['vencimento']=(string)$r['vencimento'];
   $autor=(string)($r['author_name']??$r['author']??'');
-  $porAutor[$autor]??=['total'=>0,'portal'=>0,'colunista'=>0,'n'=>0];
+  $porAutor[$autor]??=['total'=>0,'portal'=>0,'colunista'=>0,'dinheiro'=>0,'permuta'=>0,'n'=>0];
   $porAutor[$autor]['total']+=$v;$porAutor[$autor]['portal']+=$p;$porAutor[$autor]['colunista']+=$c;$porAutor[$autor]['n']++;
+  $porAutor[$autor]['dinheiro']+=$comp['dinheiro_centavos'];$porAutor[$autor]['permuta']+=$comp['permuta_centavos'];
  }
  /* Últimos 6 meses até o mês atual, incluindo meses sem recibo (barra zero honesta). */
  $serie=[];$cursor=new DateTimeImmutable('first day of this month',$tz);
@@ -240,7 +322,10 @@ function rec_financeiro_html(array $rows,bool $admin):string{
  .'<div class="card"><span>Total em patrocínios ('.count($rows).' '.(count($rows)===1?'recibo':'recibos').')</span><b>'.rec_brl($total).'</b></div>'
  .'<div class="card verde"><span>'.($admin?'Parte dos colunistas (70%)':'Minha parte (70%)').'</span><b>'.rec_brl($colunista).'</b></div>'
  .'<div class="card vermelho"><span>Parte do Portal (30%)</span><b>'.rec_brl($portal).'</b></div>'
- .'</div><div class="grafico" role="img" aria-label="Gráfico de barras dos patrocínios por mês, últimos 6 meses">';
+ .'<div class="card"><span>Em dinheiro</span><b>'.rec_brl($dinheiro).'</b></div>'
+ .'<div class="card"><span>Em permuta</span><b>'.rec_brl($permuta).'</b></div>'
+ .'</div>'
+ .($permuta>0?'<p class="muted">Permuta não é caixa e sai só da parte do colunista: os 30% do Portal são sempre em dinheiro, e o valor em permuta fica separado nos totais acima.</p>':'').'<div class="grafico" role="img" aria-label="Gráfico de barras dos patrocínios por mês, últimos 6 meses">';
  foreach($serie as $s){
   $d=$s['dados'];$altura=$d['total']>0?max(4,(int)round($d['total']/$max*100)):0;
   $hPortal=$d['total']>0?(int)round($d['portal']/$d['total']*100):0;
@@ -256,13 +341,13 @@ function rec_financeiro_html(array $rows,bool $admin):string{
  .'<span><i style="background:#b10b19"></i>Portal LivreSom (30%)</span></div>';
  if($admin&&count($porAutor)>1){
   uasort($porAutor,fn($a,$b)=>$b['total']<=>$a['total']);
-  $html.='<h3>Por colunista</h3><div class="scroll"><table><tr><th>Colunista</th><th>Recibos</th><th>Total</th><th>Colunista (70%)</th><th>Portal (30%)</th></tr>';
-  foreach($porAutor as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_brl($d['colunista']).'</td><td>'.rec_brl($d['portal']).'</td></tr>';
+  $html.='<h3>Por colunista</h3><div class="scroll"><table><tr><th>Colunista</th><th>Recibos</th><th>Total</th><th>Em dinheiro</th><th>Em permuta</th><th>Colunista (70%)</th><th>Portal (30%)</th></tr>';
+  foreach($porAutor as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_brl($d['dinheiro']).'</td><td>'.rec_brl($d['permuta']).'</td><td>'.rec_brl($d['colunista']).'</td><td>'.rec_brl($d['portal']).'</td></tr>';
   $html.='</table></div>';
  }
  uasort($patrocinadores,fn($a,$b)=>$b['total']<=>$a['total']);
- $html.='<h3>Patrocinadores</h3><div class="scroll"><table><tr><th>Patrocinador</th><th>Recibos</th><th>Total</th><th>Vencimento mais recente</th></tr>';
- foreach($patrocinadores as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_data_br($d['vencimento']).'</td></tr>';
+ $html.='<h3>Patrocinadores</h3><div class="scroll"><table><tr><th>Patrocinador</th><th>Recibos</th><th>Total</th><th>Em dinheiro</th><th>Em permuta</th><th>Vencimento mais recente</th></tr>';
+ foreach($patrocinadores as $nome=>$d)$html.='<tr><td>'.rec_h($nome).'</td><td>'.$d['n'].'</td><td>'.rec_brl($d['total']).'</td><td>'.rec_brl($d['dinheiro']).'</td><td>'.rec_brl($d['permuta']).'</td><td>'.rec_data_br($d['vencimento']).'</td></tr>';
  $html.='</table></div>';
  $hoje=(new DateTimeImmutable('now',$tz))->format('Y-m-d');
  $proximos=array_values(array_filter($rows,fn($r)=>(string)($r['vencimento']??'')>=$hoje));
@@ -275,7 +360,8 @@ function rec_financeiro_html(array $rows,bool $admin):string{
    $dias=(int)(new DateTimeImmutable($hoje,$tz))->diff(new DateTimeImmutable((string)$r['vencimento'],$tz))->format('%a');
    $quando=$dias===0?'hoje':($dias===1?'amanhã':'em '.$dias.' dias');
    $html.='<tr><td>'.rec_data_br((string)$r['vencimento']).' ('.$quando.')</td><td>'.rec_h($r['patrocinador']).'</td>'
-   .($admin?'<td>'.rec_h($r['author_name']??'').'</td>':'').'<td>'.rec_brl((int)$r['valor_centavos']).'</td></tr>';
+   .($admin?'<td>'.rec_h($r['author_name']??'').'</td>':'').'<td>'.rec_brl((int)$r['valor_centavos'])
+   .(rec_comp($r)['permuta_centavos']>0?'<br><span style="color:#555;font-size:12.5px">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td></tr>';
   }
   $html.='</table></div>';
  }
@@ -290,6 +376,7 @@ function rec_financeiro_html(array $rows,bool $admin):string{
 function rec_share_texto(array $r,string $url):string{
  return '🧾 Recibo de patrocínio '.($r['numero']??'').' — Portal LivreSom'."\n"
  .'Patrocinador: '.($r['patrocinador']??'').' · Valor: '.rec_brl((int)($r['valor_centavos']??0))
+ .(rec_comp($r)['permuta_centavos']>0?' ('.rec_comp_texto($r).')':'')
  .' · Vencimento: '.rec_data_br((string)($r['vencimento']??''))."\n".$url;
 }
 function rec_share_link(string $base,array $u,array $authors,string $id):array{
