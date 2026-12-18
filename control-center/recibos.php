@@ -5,6 +5,12 @@ declare(strict_types=1);
    Cada recibo novo de colunista gera pop-up de aviso para o Maikon
    (portal-recibos-aviso.js), visível em qualquer página, inclusive no feed. */
 try{$base='/home/u919125494/domains/livresom.com/livresom-login-qa-20261216';require $base.'/bootstrap.php';require $base.'/conta.php';headers_private();ls_session($cfg);define('LS_PRO_CONTEXT',true);require dirname(__DIR__).'/portal-profissional-lib.php';require dirname(__DIR__).'/portal-recibos-lib.php';$user=ls_current($cfg);$authors=$store->run(fn($s)=>$s['authors']);}catch(Throwable $e){http_response_code(503);exit('Área de recibos indisponível.');}
+if(isset($_GET['compartilhado'])){
+ $r=rec_by_token($base,(string)$_GET['compartilhado']);
+ if($r===null){http_response_code(404);exit('Recibo não encontrado.');}
+ header('Content-Type: text/html; charset=utf-8');header('X-Robots-Tag: noindex, nofollow');header('Cache-Control: no-store');
+ echo rec_render_html($r,($_GET['print']??'')==='1',(string)$_SESSION['csrf']);exit;
+}
 if(!$user){header('Location: /conta.php?action=login&next=%2Fcontrol-center%2Frecibos.php',true,303);exit;}
 $admin=pro_admin($user);$author=pro_author($user,$authors);
 if(!$admin&&$author===null){http_response_code(403);exit('Acesso restrito a colunistas e ao administrador.');}
@@ -12,6 +18,11 @@ $csrf=(string)$_SESSION['csrf'];$error='';
 try{
  if($_SERVER['REQUEST_METHOD']==='POST'){
   pro_need(hash_equals($csrf,(string)($_POST['csrf']??'')),'Sessão inválida.');
+  if(($_POST['action']??'')==='share'){
+   $link=rec_share_link($base,$user,$authors,(string)($_POST['id']??''));
+   header('Content-Type: application/json; charset=utf-8');header('Cache-Control: no-store');
+   echo json_encode($link,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);exit;
+  }
   pro_need(($_POST['action']??'')==='create','Ação inválida.');
   $r=rec_create($base,$user,$authors,$_POST);
   header('Location: /control-center/recibos.php?id='.rawurlencode($r['id']).'&novo=1',true,303);exit;
@@ -21,7 +32,7 @@ try{
   $r=rec_get($base,$user,$authors,$id);
   if($r===null){http_response_code(404);exit('Recibo não encontrado.');}
   header('Content-Type: text/html; charset=utf-8');
-  echo rec_render_html($r,($_GET['print']??'')==='1');exit;
+  echo rec_render_html($r,($_GET['print']??'')==='1',(string)$_SESSION['csrf']);exit;
  }
  $rows=rec_list($base,$user,$authors);
 }catch(DomainException $e){$error=$e->getMessage();$rows=rec_list($base,$user,$authors);}catch(Throwable $e){http_response_code(503);exit('Operação indisponível.');}
@@ -60,6 +71,7 @@ echo '<div class="grid">'
 .'<label>Página do patrocinador no Portal (opcional)<input name="pagina" maxlength="160" placeholder="/patrocinador/nome.html"></label>'
 .'<div id="divisao-preview" aria-live="polite">Informe o valor para ver a divisão 70/30.</div>'
 .'<button type="submit">🧾 Gerar recibo</button></form></section>';
+echo rec_financeiro_html($rows,$admin);
 echo '<section><h2>'.($admin?'Recibos gerados':'Meus recibos').'</h2>';
 if(!$rows)echo '<p class="muted">Nenhum recibo gerado ainda.</p>';
 else{
@@ -70,11 +82,12 @@ else{
   .'<td>'.rec_h($r['patrocinador']).'</td><td>'.rec_brl((int)$r['valor_centavos']).'</td><td>'.rec_brl((int)$r['portal_centavos']).'</td>'
   .'<td>'.rec_data_br((string)$r['vencimento']).'</td>'
   .'<td><a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'" target="_blank" rel="noopener">Visualizar</a> '
-  .'<a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'&amp;print=1" target="_blank" rel="noopener">Imprimir</a></td></tr>';
+  .'<a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'&amp;print=1" target="_blank" rel="noopener">Imprimir</a> '
+  .'<button type="button" class="btn sec rec-share-btn" data-id="'.rec_h($r['id']).'" style="background:#128c4b;color:#fff;border-color:#128c4b">↗ Compartilhar</button></td></tr>';
  }
  echo '</table></div>';
 }
-echo '</section></main><script>'
+echo '</section></main>'.rec_share_js($csrf).'<script>'
 .'(function(){var valor=document.getElementById("valor"),inicio=document.getElementById("inicio"),venc=document.getElementById("vencimento"),prev=document.getElementById("divisao-preview");'
 .'function brl(c){return "R$ "+(c/100).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})}'
 .'function parse(v){v=v.replace(/[^0-9.,]/g,"");if(v.indexOf(",")>=0)v=v.replace(/\\./g,"").replace(",",".");var n=parseFloat(v);return isNaN(n)?0:Math.round(n*100)}'
