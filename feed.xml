@@ -5,13 +5,37 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 11:40:46 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:07:23 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio: Defesa Civil fecha 2026 com programa em 7 escolas, limpeza de drenagem e retroescavadeira nova</title>
+<link>https://portal.livresom.com/noticias/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.html</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Sombrio</category>
+<description>Balanço divulgado nesta sexta-feira (18) pela Prefeitura reúne palestras com a Defesa Civil de SC, intervenções em bueiros, valas, sangas e córregos e reforço de equipamentos para emergências. A Defesa Civil de Sombrio divulgou nesta sexta-feira (18) o balanço das ações de 2026, com foco em prevenção de desastres, redução de riscos e preparação do município para eventos climáticos adversos, em trabalho conjunto com outros setores da administração municipal.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.webp" length="115590" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Timbé do Sul: casas do Casa Catarina na Gurita entram na etapa dos telhados; cada uma terá 56,56 m²</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.html</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Timbé do Sul</category>
+<description>Obras avançam na comunidade de Gurita com as lajes do térreo concluídas; residências terão dois quartos, sala, cozinha, banheiro, área de serviço e varanda em terrenos de cerca de 220 m². As obras do Programa Casa Catarina em Timbé do Sul entraram em nova etapa na comunidade de Gurita: começou a instalação das estruturas de cobertura dos telhados, com as lajes do térreo já concluídas, informou a Prefeitura nesta sexta-feira (18).</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.webp" length="114062" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Zé Milton e Tiago Zilli recebem hoje o diploma em Florianópolis; TRE-SC diploma os 64 eleitos de SC</title>
 <link>https://portal.livresom.com/noticias/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.html</link>
@@ -548,7 +572,7 @@
 <dc:creator>Maikon Cristian</dc:creator>
 <category>Comércio</category>
 <category>Balneário Gaivota</category>
-<description>Moacir Lenzi Sant'Ana conversa ao vivo no programa da Gaiva TV sobre o momento do comércio de Balneário Gaivota na abertura da temporada. ⏳ Validade desta agenda: programa nesta quinta-feira, 17 de dezembro de 2026, às 20h, com transmissão ao vivo pelo YouTube da Gaiva TV. O comércio de Balneário Gaivota entra em pauta nesta quinta-feira (17), às 20h, no programa Sem Marcação, da Gaiva TV. O convidado é Moacir Lenzi Sant'Ana, presidente da Associação Empresarial de Balneário Gaivota, a ACIBG.</description>
+<description>Moacir Lenzi Sant'Ana conversa ao vivo no programa da Gaiva TV sobre o momento do comércio de Balneário Gaivota na abertura da temporada. Atualização — 18/12/2026 hr12:00: no programa Sem Marcação de quinta-feira (17), o presidente da ACIBG, Moacir Lenzzi SantAnna, anunciou que a GAIVA TV é a 75ª associada da entidade. No corte divulgado nesta sexta-feira (18), a emissora contou como pretende conhecer de perto os negócios locais, e Moacir explicou o papel da cooperação entre os associados para fortalecer o comércio de Balneário Gaivota. Fonte: Gaiva TV.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h.webp" length="99362" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h.webp" medium="image" type="image/webp"/>
 </item>
@@ -587,30 +611,6 @@
 <description>Decreto da prefeita Gislane Dias da Cunha fixa os vencimentos do IPTU, da taxa de coleta de lixo, do alvará e do ISS; valor venal dos imóveis é atualizado em 4,82%. Quem tem imóvel em Sombrio já pode se programar para os tributos municipais de 2027. A prefeita Gislane Dias da Cunha assinou, na terça-feira (15), o Decreto nº 148/2026, que estabelece o calendário fiscal do município para o próximo ano, publicado no Diário Oficial dos Municípios de Santa Catarina.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-calendario-fiscal-2027-iptu-cota-unica-15-marco-desconto-20.webp" length="95994" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-calendario-fiscal-2027-iptu-cota-unica-15-marco-desconto-20.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Pronto-Socorro do Hospital Dom Joaquim terá gestão do Instituto Maria Schmitt, com R$ 4 milhões por oito meses</title>
-<link>https://portal.livresom.com/noticias/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.html</guid>
-<pubDate>Thu, 17 Dec 2026 07:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Sombrio</category>
-<description>Fundo Municipal de Saúde de Sombrio homologou a contratação para atendimento 24 horas dos pacientes classificados como Verde e Azul, pelo SUS. O Fundo Municipal de Saúde de Sombrio homologou a contratação do Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde para a gestão e a operacionalização do Hospital Dom Joaquim. O ato, da Inexigibilidade de Licitação nº 025/2026, foi publicado na terça-feira (15) no Diário Oficial dos Municípios de Santa Catarina, com valor homologado de 4 milhões de reais e vigência de oito meses.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.webp" length="113510" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres recebe jornalistas de turismo nesta quinta e sexta para mostrar a cidade além do verão</title>
-<link>https://portal.livresom.com/noticias/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.html</guid>
-<pubDate>Thu, 17 Dec 2026 07:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidades</category>
-<category>Torres</category>
-<description>Press trip “Viver Torres o Ano Inteiro!”, do Conselho de Entidades com a ABRAJET-RS, apresenta hotelaria, gastronomia, turismo náutico e empreendedorismo. Torres recebe, nesta quinta e sexta-feira (17 e 18), jornalistas de turismo de Porto Alegre e da Região Metropolitana para a press trip “Viver Torres o Ano Inteiro!”. A ação é do Conselho de Entidades de Torres, o CET, com a Associação Brasileira de Jornalistas de Turismo do Rio Grande do Sul, a ABRAJET-RS, que também abriu espaço para jornalistas convidados fora do seu quadro de associados.</description>
-<enclosure url="https://portal.livresom.com/images/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.webp" length="101854" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -188,8 +188,8 @@
     "src": "/audios/balneario-gaivota-saude-horarios-especiais-fim-de-ano.mp3"
   },
   "balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h": {
-    "seconds": 52.798,
-    "src": "/audios/balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h.mp3"
+    "seconds": 41.021,
+    "src": "/audios/balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h-v2.mp3"
   },
   "bom-dia-amesc-2026-12-13": {
     "seconds": 228.16,
@@ -1275,6 +1275,10 @@
     "seconds": 68.48,
     "src": "/audios/sombrio-creditos-suplementares-1-711-milhao-saude-125-mil.mp3"
   },
+  "sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira": {
+    "seconds": 55.15,
+    "src": "/audios/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.mp3"
+  },
   "sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt": {
     "seconds": 99.731,
     "src": "/audios/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.mp3"
@@ -1326,6 +1330,10 @@
   "tendencia-tempo-20-29-dezembro-chuva-temporais-litoral-sombrio-gaivota": {
     "seconds": 92.987,
     "src": "/audios/tendencia-tempo-20-29-dezembro-chuva-temporais-litoral-sombrio-gaivota.mp3"
+  },
+  "timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros": {
+    "seconds": 55.979,
+    "src": "/audios/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.mp3"
   },
   "timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico": {
     "seconds": 109.457,
