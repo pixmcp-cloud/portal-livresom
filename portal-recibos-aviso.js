@@ -16,6 +16,7 @@ function mostrar(r){
  const titulos={topo:'🏆 Venda de banner do topo',tempo:'🌦️ Venda de patrocínio Tempo',horoscopo:'🔮 Venda de patrocínio Horóscopo','brasil-mundo':'🌎 Venda de patrocínio Brasil e Mundo',feed:'📣 Venda de publicidade no feed',resumo:'🎬 Venda do pacote Resumo do Dia','bom-dia':'☀️ Venda do pacote Bom Dia AMESC',esporte:'⚽ Venda de patrocínio Esporte',videos:'📺 Venda de patrocínio Vídeos/TV AMESC'};
  box.append(el('div',titulos[r.frente]||'🧾 Recibo novo gerado','font-size:17px;font-weight:900;margin-bottom:6px'));
  box.append(el('div',r.patrocinador+' · '+r.valor,'font-weight:700'));
+ if(r.fundador)box.append(el('div','⭐ Patrocinador Fundador — preço travado por 6 meses da confirmação do pagamento, com prioridade de renovação.','color:#8a5a00;font-weight:800;margin:2px 0'));
  box.append(el('div',feed
   ?('Vendido por '+r.colunista+' · Portal fica com '+r.portal+' · comissão dele '+r.comissao+' · vencimento '+r.vencimento)
   :('Coluna de '+r.colunista+' · Portal fica com '+r.portal+' · vencimento '+r.vencimento),
