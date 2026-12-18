@@ -9,6 +9,7 @@ try{$base='/home/u919125494/domains/livresom.com/livresom-login-qa-20261216';req
    (permuta não atualizava e o resumo ficava vazio no celular, 18/12 15:59). */
 header("Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; connect-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'");
 header('Cache-Control: no-store');
+rec_limpeza_fantasmas($base);
 if(isset($_GET['compartilhado'])){
  $r=rec_by_token($base,(string)$_GET['compartilhado']);
  if($r===null){http_response_code(404);exit('Recibo não encontrado.');}
@@ -38,14 +39,17 @@ try{
   }
   pro_need(($_POST['action']??'')==='create','Ação inválida.');
   $r=rec_create($base,$user,$authors,$_POST);
-  header('Location: /control-center/recibos.php?id='.rawurlencode($r['id']).'&novo=1',true,303);exit;
+  header('Location: /control-center/recibos.php?id='.rawurlencode($r['id']).(!empty($r['_duplicado'])?'&duplicado=1':'&novo=1'),true,303);exit;
  }
  $id=(string)($_GET['id']??'');
  if($id!==''){
   $r=rec_get($base,$user,$authors,$id);
   if($r===null){http_response_code(404);exit('Recibo não encontrado.');}
   header('Content-Type: text/html; charset=utf-8');
-  echo rec_render_html($r,($_GET['print']??'')==='1',(string)$_SESSION['csrf']);exit;
+  $aviso=(($_GET['duplicado']??'')==='1')
+   ?'⚠️ Já existe o recibo '.($r['numero']??'').' deste cliente nesta vigência — nenhum recibo novo foi gerado. Este é o recibo já existente:'
+   :null;
+  echo rec_render_html($r,($_GET['print']??'')==='1',(string)$_SESSION['csrf'],null,$aviso);exit;
  }
  $rows=rec_list($base,$user,$authors);
 }catch(DomainException $e){$error=$e->getMessage();$rows=rec_list($base,$user,$authors);}catch(Throwable $e){http_response_code(503);exit('Operação indisponível.');}
@@ -100,7 +104,7 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'.valores input:checked+span{background:#b10b19;border-color:#ff6b76;color:#fff}.vazio{background:#1f2530;border-color:#3a4250;color:#c6cdd8}'
 .'input.invalido,select.invalido{background:#3a1420!important;border-color:#ff4757!important}.erro-campo{color:#ff8a94}'
 .'#btn-visualizar{background:#1f2530;color:#eef1f6;border-color:#eef1f6}}'
-.'@media(max-width:560px){main{padding:10px}section{padding:14px}.acoes-form{flex-direction:column}.acoes-form button{width:100%;min-width:0}}'
+.'@media(max-width:640px){main{padding:10px}section{padding:14px}.acoes-form{flex-direction:column}.acoes-form button{width:100%;min-width:0}'.'table.recibos thead{display:none}table.recibos,table.recibos tbody,table.recibos tr,table.recibos td{display:block;width:100%;box-sizing:border-box}'.'table.recibos tr{border:1px solid #d9dce2;border-radius:12px;padding:10px 12px;margin:0 0 12px}'.'table.recibos td{border-bottom:1px solid #e4e6ea;padding:7px 0;word-break:break-word}'.'table.recibos td:last-child{border-bottom:0}'.'table.recibos td::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#777;margin-bottom:2px}'.'table.recibos td .btn{margin:4px 6px 4px 0}}'.'@media(max-width:640px) and (prefers-color-scheme:dark){table.recibos tr{border-color:#2c333f}table.recibos td{border-bottom-color:#2c333f}table.recibos td::before{color:#9aa5b5}}'
 .'</style></head><body><header><h1>Recibos de patrocínio</h1>'.($admin?'Todos os recibos das colunas':'Recibos da sua coluna').'</header><main>'
 .'<p><a href="/conta.php">Minha conta</a> · <a href="/control-center/colunistas.php'.($admin?'':'?view=mine').'">'.($admin?'Control Center · Colunistas':'Minha coluna e financeiro').'</a> · <a href="/control-center/editorial.php">Escrever coluna</a></p>';
 if($error)echo '<p class="error">'.rec_h($error).'</p>';
@@ -108,14 +112,17 @@ echo '<section><h2>Gerar recibo novo</h2>'
 .'<p class="muted">Escolha o patrocínio ativo já publicado na coluna, o valor e a composição do pagamento. Modelo padrão do Portal: vigência de 30 dias, vencimento calculado, divisão automática de 70% para o colunista e 30% para o Portal.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').'</p>';
 if($admin){
  echo '<form method="get"><label>Colunista<select name="author" onchange="this.form.submit()">';
- foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($autorForm===$a['id']?' selected':'').'>'.rec_h($a['name']).'</option>';
+ foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($autorForm===$a['id']?' selected':'').'>'.rec_h(rec_nome_publico((string)$a['id'],(string)$a['name'])).'</option>';
  echo '</select></label></form>';
 }
 if(!$clientes){
  echo '<div class="vazio">Nenhum cliente ativo publicado nesta coluna ainda.<br>'
  .'O recibo só é gerado para patrocínio já publicado e ativo no Portal — quando o patrocínio entrar no ar, o cliente aparece aqui para selecionar.</div></section>';
 }else{
- echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" id="acao-form" value="create">'
+ /* Ação padrão é a prévia, nunca gerar: Enter no teclado ou reenvio do
+    formulário não cria recibo. Gerar só no clique explícito, com token
+    de idempotência deste formulário. */
+ echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" id="acao-form" value="preview"><input type="hidden" name="idem" value="'.bin2hex(random_bytes(16)).'">'
  .($admin?'<input type="hidden" name="author" value="'.rec_h($autorForm).'">':'')
  .'<label>Patrocínio (cliente ativo publicado na coluna)<select name="cliente" id="cliente" required>';
  foreach($clientes as $c){
@@ -141,24 +148,24 @@ if(!$clientes){
  .'<label>Vencimento<input name="vencimento" id="vencimento" type="date" required value="'.$venc.'"><span class="erro-campo" id="erro-vencimento"></span></label>'
  .'</div>'
  .'<div class="acoes-form"><button type="button" id="btn-visualizar">👁 Visualizar</button>'
- .'<button type="submit" id="btn-gerar">🧾 Gerar recibo</button></div></form></section>';
+ .'<button type="button" id="btn-gerar">🧾 Gerar recibo</button></div></form></section>';
 }
 echo rec_financeiro_html($rows,$admin);
 echo '<section><h2>'.($admin?'Recibos gerados':'Meus recibos').'</h2>';
 if(!$rows)echo '<p class="muted">Nenhum recibo gerado ainda.</p>';
 else{
- echo '<div class="scroll"><table><tr><th>Recibo</th>'.($admin?'<th>Colunista</th>':'').'<th>Patrocinador</th><th>Valor</th><th>Portal (30%)</th><th>Vencimento</th><th>Ações</th></tr>';
+ echo '<div class="scroll"><table class="recibos"><thead><tr><th>Recibo</th>'.($admin?'<th>Colunista</th>':'').'<th>Patrocinador</th><th>Valor</th><th>Portal (30%)</th><th>Vencimento</th><th>Ações</th></tr></thead><tbody>';
  foreach($rows as $r){
-  echo '<tr><td>'.rec_h($r['numero']??'').($admin&&empty($r['visto_admin'])?' <span class="novo">NOVO</span>':'').'<br><span class="muted">'.rec_data_br(gmdate('Y-m-d',(int)$r['emissao']-10800)).'</span></td>'
-  .($admin?'<td>'.rec_h($r['author_name']).'</td>':'')
-  .'<td>'.rec_h($r['patrocinador']).'</td><td>'.rec_brl((int)$r['valor_centavos'])
-  .(rec_comp($r)['permuta_centavos']>0?'<br><span class="muted">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td><td>'.rec_brl((int)$r['portal_centavos']).'</td>'
-  .'<td>'.rec_data_br((string)$r['vencimento']).'</td>'
-  .'<td><a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'" target="_blank" rel="noopener">Visualizar</a> '
+  echo '<tr><td data-label="Recibo">'.rec_h($r['numero']??'').($admin&&empty($r['visto_admin'])?' <span class="novo">NOVO</span>':'').'<br><span class="muted">'.rec_data_br(gmdate('Y-m-d',(int)$r['emissao']-10800)).'</span></td>'
+  .($admin?'<td data-label="Colunista">'.rec_h(rec_nome_publico((string)($r['author']??''),(string)$r['author_name'])).'</td>':'')
+  .'<td data-label="Patrocinador">'.rec_h($r['patrocinador']).'</td><td data-label="Valor">'.rec_brl((int)$r['valor_centavos'])
+  .(rec_comp($r)['permuta_centavos']>0?'<br><span class="muted">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td><td data-label="Portal (30%)">'.rec_brl((int)$r['portal_centavos']).'</td>'
+  .'<td data-label="Vencimento">'.rec_data_br((string)$r['vencimento']).'</td>'
+  .'<td data-label="Ações"><a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'" target="_blank" rel="noopener">Visualizar</a> '
   .'<a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'&amp;print=1" target="_blank" rel="noopener">Imprimir</a> '
   .'<button type="button" class="btn sec rec-share-btn" data-id="'.rec_h($r['id']).'" style="background:#128c4b;color:#fff;border-color:#128c4b">↗ Compartilhar</button></td></tr>';
  }
- echo '</table></div>';
+ echo '</tbody></table></div>';
 }
 echo '</section></main>'.rec_share_js($csrf)
-.'<script src="/portal-recibos-form-20261218-1600.js?v=20261218-1600"></script></body></html>';
+.'<script src="/portal-recibos-form-20261218-1610.js?v=20261218-1610"></script></body></html>';
