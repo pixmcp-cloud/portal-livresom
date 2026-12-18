@@ -25,6 +25,13 @@ try{
    header('Content-Type: application/json; charset=utf-8');header('Cache-Control: no-store');
    echo json_encode($link,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);exit;
   }
+  if(($_POST['action']??'')==='preview'){
+   /* Prévia (botão Visualizar ao lado do Gerar): valida e mostra o recibo
+      exatamente como vai sair, sem gravar, sem número e sem pop-up. */
+   $r=rec_montar($user,$authors,$_POST);
+   header('Content-Type: text/html; charset=utf-8');header('Cache-Control: no-store');
+   echo rec_render_html($r,false,null,array_merge($_POST,['csrf'=>$csrf]));exit;
+  }
   pro_need(($_POST['action']??'')==='create','Ação inválida.');
   $r=rec_create($base,$user,$authors,$_POST);
   header('Location: /control-center/recibos.php?id='.rawurlencode($r['id']).'&novo=1',true,303);exit;
@@ -71,6 +78,10 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'.composicao{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}'
 .'.vazio{background:#f7f8fa;border:1px dashed #c8ccd4;border-radius:10px;padding:20px;text-align:center;color:#444}'
 .'button:disabled{background:#9aa0aa;cursor:not-allowed}'
+.'.acoes-form{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}'
+.'.acoes-form button{flex:1;min-width:200px;min-height:54px;border-radius:12px;font-size:17px;font-weight:800}'
+.'#btn-gerar{background:linear-gradient(180deg,#d11425,#9c0a17);box-shadow:0 6px 16px rgba(177,11,25,.35)}'
+.'#btn-visualizar{background:#fff;color:#121722;border:2px solid #121722;box-shadow:0 6px 16px rgba(18,23,34,.15)}'
 .'input.invalido,select.invalido{border:2px solid #d11425!important;background:#fff1f2!important;box-shadow:0 0 0 3px rgba(209,20,37,.18)}'
 .'.erro-campo{display:none;color:#b10b19;font-size:13.5px;font-weight:700;margin-top:4px}'
 .'.erro-campo.mostrar{display:block}'
@@ -78,8 +89,9 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'input,select{background:#1f2530;color:#eef1f6;border-color:#3a4250}.muted{color:#aab3c0}td,th{border-bottom-color:#2c333f}'
 .'#divisao-preview{background:#241f16;border-color:#4a3f28}.valores span{background:#1f2530;border-color:#3a4250;color:#eef1f6}'
 .'.valores input:checked+span{background:#b10b19;border-color:#ff6b76;color:#fff}.vazio{background:#1f2530;border-color:#3a4250;color:#c6cdd8}'
-.'input.invalido,select.invalido{background:#3a1420!important;border-color:#ff4757!important}.erro-campo{color:#ff8a94}}'
-.'@media(max-width:560px){main{padding:10px}section{padding:14px}}'
+.'input.invalido,select.invalido{background:#3a1420!important;border-color:#ff4757!important}.erro-campo{color:#ff8a94}'
+.'#btn-visualizar{background:#1f2530;color:#eef1f6;border-color:#eef1f6}}'
+.'@media(max-width:560px){main{padding:10px}section{padding:14px}.acoes-form{flex-direction:column}.acoes-form button{width:100%;min-width:0}}'
 .'</style></head><body><header><h1>Recibos de patrocínio</h1>'.($admin?'Todos os recibos das colunas':'Recibos da sua coluna').'</header><main>'
 .'<p><a href="/conta.php">Minha conta</a> · <a href="/control-center/colunistas.php'.($admin?'':'?view=mine').'">'.($admin?'Control Center · Colunistas':'Minha coluna e financeiro').'</a> · <a href="/control-center/editorial.php">Escrever coluna</a></p>';
 if($error)echo '<p class="error">'.rec_h($error).'</p>';
@@ -94,7 +106,7 @@ if(!$clientes){
  echo '<div class="vazio">Nenhum cliente ativo publicado nesta coluna ainda.<br>'
  .'O recibo só é gerado para patrocínio já publicado e ativo no Portal — quando o patrocínio entrar no ar, o cliente aparece aqui para selecionar.</div></section>';
 }else{
- echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" value="create">'
+ echo '<form method="post" id="form-recibo" novalidate><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" id="acao-form" value="create">'
  .($admin?'<input type="hidden" name="author" value="'.rec_h($autorForm).'">':'')
  .'<label>Patrocínio (cliente ativo publicado na coluna)<select name="cliente" id="cliente" required>';
  foreach($clientes as $c){
@@ -119,7 +131,8 @@ if(!$clientes){
  .'<label>Vencimento<input name="vencimento" id="vencimento" type="date" required value="'.$venc.'"><span class="erro-campo" id="erro-vencimento"></span></label>'
  .'</div>'
  .'<div id="divisao-preview" aria-live="polite"></div>'
- .'<button type="submit">🧾 Gerar recibo</button></form></section>';
+ .'<div class="acoes-form"><button type="button" id="btn-visualizar">👁 Visualizar</button>'
+ .'<button type="submit" id="btn-gerar">🧾 Gerar recibo</button></div></form></section>';
 }
 echo rec_financeiro_html($rows,$admin);
 echo '<section><h2>'.($admin?'Recibos gerados':'Meus recibos').'</h2>';
@@ -178,9 +191,13 @@ echo '</section></main>'.rec_share_js($csrf).'<script>'
 .'campos.forEach(function(el){el.addEventListener("input",function(){if(el.classList.contains("invalido"))validaCampo(el)});'
 .'el.addEventListener("change",function(){if(el.classList.contains("invalido"))validaCampo(el)})});'
 .'document.querySelectorAll("input[name=valor_opcao]").forEach(function(r){r.addEventListener("change",function(){validaCampo(valorInput)})});'
-.'var form=document.getElementById("form-recibo");'
-.'if(form)form.addEventListener("submit",function(ev){var primeiro=null;'
+.'var form=document.getElementById("form-recibo"),acao=document.getElementById("acao-form");'
+.'function validaTudo(){var primeiro=null;'
 .'campos.forEach(function(el){if(!validaCampo(el)&&!primeiro)primeiro=el});'
-.'if(primeiro){ev.preventDefault();primeiro.focus();primeiro.scrollIntoView({behavior:"smooth",block:"center"})}});'
+.'if(primeiro){primeiro.focus();primeiro.scrollIntoView({behavior:"smooth",block:"center"});return false}'
+.'return true}'
+.'if(form)form.addEventListener("submit",function(ev){if(acao)acao.value="create";if(!validaTudo())ev.preventDefault()});'
+.'var btnVis=document.getElementById("btn-visualizar");'
+.'if(btnVis&&form)btnVis.addEventListener("click",function(){if(!validaTudo())return;if(acao)acao.value="preview";form.submit()});'
 .'atualiza();'
 .'})();</script></body></html>';
