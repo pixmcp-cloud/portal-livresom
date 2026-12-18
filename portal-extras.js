@@ -628,22 +628,17 @@
       });
       banner.appendChild(fechar);
       document.body.appendChild(banner);
-      var desktop=window.matchMedia('(min-width: 768px)');
+      /* Rodapé FIXO em todos os tamanhos (Maikon 18/12/2026 15:19):
+         no desktop ele era empurrado pro fim da página e sumia da
+         amostra; agora fica visível no rodapé da tela, centralizado,
+         com espaço reservado no fim da página pra não cobrir conteúdo. */
       function posicionarBanner(){
         if(!banner.isConnected)return;
-        if(desktop.matches){
-          Object.assign(banner.style,{position:'relative',left:'auto',right:'auto',bottom:'auto',margin:'16px auto',width:'min(728px, calc(100% - 32px))',boxSizing:'border-box'});
-          var footer=document.querySelector('footer.footer,footer');
-          if(footer&&banner.nextElementSibling!==footer)footer.before(banner);
-          document.body.style.paddingBottom='';
-        }else{
-          Object.assign(banner.style,{position:'',left:'',right:'',bottom:'',margin:'',width:'',boxSizing:''});
-          if(banner.parentElement!==document.body||banner!==document.body.lastElementChild)document.body.appendChild(banner);
-          document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';
-        }
+        if(banner.parentElement!==document.body||banner!==document.body.lastElementChild)document.body.appendChild(banner);
+        document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';
       }
-      desktop.addEventListener('change',posicionarBanner);posicionarBanner();
-      if(window.ResizeObserver)new ResizeObserver(function(){if(banner.isConnected&&!desktop.matches)document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';}).observe(banner);
+      posicionarBanner();
+      if(window.ResizeObserver)new ResizeObserver(function(){if(banner.isConnected)document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';}).observe(banner);
     }
   } catch (e) { /* banner é melhoria progressiva */ }
 
@@ -724,4 +719,176 @@
   obs.observe(document.body,{childList:true,subtree:true});
   setTimeout(function(){obs.disconnect();},15000);
  }
+})();
+
+/* ---------- Premium visual (ordem do Maikon 18/12/2026 15:19) ----------
+   Card de play melhorado em TODAS as notícias e links de ação como
+   botões premium, no padrão aprovado na coluna do Maikon: play verde
+   brilhante 3D, pause vermelho brilhante, ícone branco, tamanho
+   travado ~64px PC/tablet e 60px celular no card da matéria/coluna.
+   Só apresentação: não muda reprodução, sequência nem navegação. */
+(function () {
+  try {
+    var verde = 'radial-gradient(ellipse 70% 42% at 50% 12%,rgba(255,255,255,.95),rgba(255,255,255,.3) 50%,rgba(255,255,255,0) 72%),linear-gradient(180deg,#5fd97a,#22b14c 48%,#0a6e2c)';
+    var vermelho = 'radial-gradient(ellipse 70% 42% at 50% 12%,rgba(255,255,255,.95),rgba(255,255,255,.3) 50%,rgba(255,255,255,0) 72%),linear-gradient(180deg,#ff7a6e,#ee2a24 48%,#9c0b15)';
+    var st = document.createElement('style');
+    st.id = 'pl-premium-20261218';
+    st.textContent =
+      /* card de áudio da matéria/coluna: limpo e premium nos 3 temas */
+      '.pl-audio{background:linear-gradient(135deg,rgba(34,177,76,.08),rgba(200,16,46,.05))!important;' +
+      'border:1px solid rgba(120,130,140,.35)!important;border-left:5px solid #0a6e2c!important;' +
+      'border-radius:16px!important;box-shadow:0 6px 18px rgba(0,0,0,.12)!important;color:inherit!important}' +
+      '.pl-recorded-heading strong,.pl-audio-head strong{font-size:18px!important;font-weight:900!important}' +
+      '.pl-audio .pl-recorded-heading p,.pl-audio .pl-audio-head p{color:inherit!important;opacity:.75}' +
+      /* play 3D premium travado: 64px PC/tablet, 60px celular */
+      '.pl-audio .pl-round-play,.pl-audio .pl-audio-play{flex:0 0 64px!important;width:64px!important;' +
+      'height:64px!important;min-width:64px;max-width:64px;min-height:64px!important;max-height:64px;' +
+      'border-radius:50%!important;border:1px solid #0b6b2e!important;color:#fff!important;' +
+      'background:' + verde + '!important;' +
+      'box-shadow:inset 0 2px 3px rgba(255,255,255,.8),inset 0 -7px 12px rgba(0,60,20,.45),0 4px 0 #075c24,0 8px 16px rgba(10,110,44,.35)!important;' +
+      'transition:background .25s ease,transform .12s ease}' +
+      '.pl-audio .pl-round-play.is-playing,.pl-audio .pl-audio-play.is-playing{' +
+      'border-color:#8f0d16!important;background:' + vermelho + '!important;' +
+      'box-shadow:inset 0 2px 3px rgba(255,255,255,.8),inset 0 -7px 12px rgba(80,0,5,.45),0 4px 0 #7d0911,0 8px 16px rgba(180,16,28,.35)!important}' +
+      '.pl-audio .pl-round-play span,.pl-audio .pl-audio-play span{color:#fff!important;font-size:27px!important;' +
+      'text-shadow:0 1px 3px rgba(0,0,0,.45)!important}' +
+      '@media(max-width:640px){.pl-audio .pl-round-play,.pl-audio .pl-audio-play{flex-basis:60px!important;' +
+      'width:60px!important;height:60px!important;min-width:60px;max-width:60px;min-height:60px!important;max-height:60px}}' +
+      /* linha do tempo no verde do play */
+      '.pl-seek::-webkit-slider-runnable-track{background:linear-gradient(to right,#16a34a 0 var(--played),rgba(130,140,150,.35) var(--played) 100%)!important}' +
+      '.pl-seek::-webkit-slider-thumb{background:#0a6e2c!important}' +
+      '.pl-seek::-moz-range-progress{background:#16a34a!important}.pl-seek::-moz-range-thumb{background:#0a6e2c!important}' +
+      /* play dos cards (home e Brasil e Mundo) no mesmo padrão */
+      '.bm-card-play{width:52px!important;height:52px!important;min-width:52px;border-radius:50%!important;' +
+      'border:1px solid #0b6b2e!important;color:#fff!important;background:' + verde + '!important;' +
+      'box-shadow:inset 0 2px 3px rgba(255,255,255,.8),inset 0 -6px 10px rgba(0,60,20,.45),0 3px 0 #075c24,0 6px 12px rgba(10,110,44,.3)!important}' +
+      '.bm-card-play[aria-pressed="true"]{border-color:#8f0d16!important;background:' + vermelho + '!important;' +
+      'box-shadow:inset 0 2px 3px rgba(255,255,255,.8),inset 0 -6px 10px rgba(80,0,5,.45),0 3px 0 #7d0911,0 6px 12px rgba(180,16,28,.3)!important}' +
+      '#inicio .home-audio-button{border:1px solid #0b6b2e!important;color:#fff!important;background:' + verde + '!important;' +
+      'box-shadow:inset 0 2px 3px rgba(255,255,255,.8),inset 0 -6px 10px rgba(0,60,20,.45),0 3px 0 #075c24,0 6px 12px rgba(10,110,44,.3)!important;' +
+      'border-radius:12px!important;min-height:48px!important}' +
+      '#inicio .home-audio-button.is-playing{border-color:#8f0d16!important;background:' + vermelho + '!important;' +
+      'box-shadow:inset 0 2px 3px rgba(255,255,255,.8),inset 0 -6px 10px rgba(80,0,5,.45),0 3px 0 #7d0911,0 6px 12px rgba(180,16,28,.3)!important}' +
+      /* links de ação como botões premium (compartilhar, voltar, ler a
+         coluna, patrocinador, CTA) — toque confortável, contraste nos temas */
+      'main .fr-btn,main .pl-btn,main .pl-ler,.share-row a,.report-share,.report-back,' +
+      '.cl-patrocinio-acao a,.pl-recorded-controls button,.pl-audio-controls button{' +
+      'display:inline-flex!important;align-items:center;justify-content:center;gap:8px;' +
+      'min-height:48px;padding:11px 22px!important;border-radius:999px!important;' +
+      'font-weight:900!important;font-size:15px;line-height:1.2;text-decoration:none!important;' +
+      'border:1px solid #8f0d16!important;color:#fff!important;' +
+      'background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,255,255,.35),rgba(255,255,255,0) 60%),linear-gradient(180deg,#e51d29,#b90f19)!important;' +
+      'box-shadow:inset 0 1px 2px rgba(255,255,255,.55),inset 0 -3px 6px rgba(80,0,5,.4),0 3px 0 #8c0b14,0 6px 14px rgba(180,16,28,.28)!important;' +
+      'transition:transform .12s ease,filter .15s ease}' +
+      'main .fr-btn:hover,main .pl-btn:hover,main .pl-ler:hover,.share-row a:hover,' +
+      '.report-share:hover,.report-back:hover{filter:brightness(1.07)}' +
+      'main .fr-btn:active,main .pl-btn:active,main .pl-ler:active,.share-row a:active{' +
+      'transform:translateY(2px);box-shadow:inset 0 1px 2px rgba(255,255,255,.4),0 1px 0 #8c0b14!important}' +
+      /* WhatsApp: verde premium, só ícone quando já é só ícone */
+      '.share-row .whatsapp-share,main .cl-wpp-icone{border-color:#0b6b2e!important;' +
+      'background:' + verde + '!important;' +
+      'box-shadow:inset 0 1px 2px rgba(255,255,255,.55),inset 0 -3px 6px rgba(0,60,20,.4),0 3px 0 #075c24,0 6px 14px rgba(10,110,44,.3)!important}' +
+      'main .fr-btn-azul{border-color:#0a2a5e!important;' +
+      'background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,255,255,.35),rgba(255,255,255,0) 60%),linear-gradient(180deg,#1d5fd6,#0f3f96)!important;' +
+      'box-shadow:inset 0 1px 2px rgba(255,255,255,.55),inset 0 -3px 6px rgba(0,20,60,.4),0 3px 0 #0a2a5e,0 6px 14px rgba(15,63,150,.3)!important}' +
+      /* controles secundários do player: botão claro premium, sem competir com o play */
+      '.pl-recorded-controls button,.pl-audio-controls button{border:1px solid rgba(120,130,140,.55)!important;' +
+      'background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(235,238,242,.95))!important;color:#222!important;' +
+      'box-shadow:0 2px 0 rgba(90,100,110,.45),0 4px 10px rgba(0,0,0,.12)!important;min-height:44px}' +
+      '@media(prefers-reduced-motion:reduce){.pl-audio .pl-round-play,.bm-card-play,' +
+      'main .fr-btn,main .pl-btn{transition:none}}';
+    document.head.appendChild(st);
+
+    /* Título do card + duração visível sem apertar o play */
+    var ehColuna = !!document.querySelector('main[data-pl-column-audio]');
+    function ajustarCard() {
+      var titulo = document.querySelector('.pl-recorded-heading strong');
+      var textoTitulo = ehColuna ? '🎧 Ouça esta coluna' : '🎧 Ouça esta notícia';
+      if (titulo && titulo.textContent !== textoTitulo) titulo.textContent = textoTitulo;
+      var audio = document.querySelector('.pl-recorded audio');
+      if (audio && audio.preload !== 'metadata') {
+        audio.preload = 'metadata';
+        try { audio.load(); } catch (e) {}
+      }
+    }
+    ajustarCard();
+    if (window.MutationObserver) {
+      var obs = new MutationObserver(ajustarCard);
+      obs.observe(document.body, { childList: true, subtree: true });
+      setTimeout(function () { obs.disconnect(); }, 8000);
+    }
+
+    /* Coluna com áudio gravado mas sem player no DOM (o leitor só monta
+       em matéria com slug igual ao arquivo): monta o mesmo card premium
+       a partir do meta portal:audio, sem duplicar se o leitor montar. */
+    var meta = document.querySelectorAll('meta[name="portal:audio"]');
+    var caminho = meta.length === 1 ? (meta[0].content || '').trim() : '';
+    if (caminho && /^\/audios\/[a-z0-9-]+\.mp3$/.test(caminho) &&
+        !document.getElementById('pl-audio')) {
+      var ancora = document.querySelector('.cl-opiniao') ||
+                   document.querySelector('main h1');
+      if (ancora) {
+        var box = document.createElement('section');
+        box.id = 'pl-audio';
+        box.className = 'pl-audio';
+        box.setAttribute('aria-label', ehColuna ? 'Ouça esta coluna' : 'Ouça esta notícia');
+        box.innerHTML =
+          '<div class="pl-recorded-heading"><strong>' +
+          (ehColuna ? '🎧 Ouça esta coluna' : '🎧 Ouça esta notícia') +
+          '</strong><p>Narração: repórter do Portal LivreSom.</p></div>' +
+          '<div class="pl-player-row">' +
+          '<button type="button" class="pl-recorded-play pl-round-play" aria-label="Reproduzir">' +
+          '<span aria-hidden="true">▶</span></button>' +
+          '<div class="pl-timeline"><input class="pl-seek" type="range" min="0" max="1" ' +
+          'step="0.1" value="0" disabled aria-label="Posição da narração">' +
+          '<div class="pl-time" aria-hidden="true">0:00 / —:—</div></div></div>' +
+          '<p class="pl-recorded-status" role="status">Toque em reproduzir para ouvir.</p>';
+        ancora.insertAdjacentElement('afterend', box);
+        var som = new Audio();
+        som.preload = 'metadata';
+        som.src = caminho;
+        var botao = box.querySelector('.pl-round-play');
+        var barra = box.querySelector('.pl-seek');
+        var relogio = box.querySelector('.pl-time');
+        var estado = box.querySelector('.pl-recorded-status');
+        var fmt = function (n) {
+          return isFinite(n) ? Math.floor(n / 60) + ':' +
+            String(Math.floor(n % 60)).padStart(2, '0') : '—:—';
+        };
+        function atualizar() {
+          var ok = isFinite(som.duration) && som.duration > 0;
+          barra.disabled = !ok;
+          barra.max = ok ? som.duration : 1;
+          barra.value = ok ? Math.min(som.currentTime, som.duration) : 0;
+          barra.style.setProperty('--played',
+            ok ? (som.currentTime / som.duration * 100) + '%' : '0%');
+          relogio.textContent = fmt(som.currentTime) + ' / ' + fmt(som.duration);
+          var tocando = !som.paused && !som.ended;
+          botao.querySelector('span').textContent = tocando ? '❚❚' : '▶';
+          botao.classList.toggle('is-playing', tocando);
+          botao.setAttribute('aria-label', tocando ? 'Pausar' : 'Reproduzir');
+        }
+        botao.addEventListener('click', function () {
+          if (som.paused || som.ended) {
+            if (som.ended) som.currentTime = 0;
+            som.play().catch(function () {
+              estado.textContent = 'Não foi possível iniciar. Tente novamente.';
+            });
+          } else { som.pause(); }
+        });
+        barra.addEventListener('input', function () {
+          if (isFinite(som.duration)) { som.currentTime = Number(barra.value); atualizar(); }
+        });
+        ['loadedmetadata', 'durationchange', 'timeupdate', 'play', 'pause', 'ended']
+          .forEach(function (ev) { som.addEventListener(ev, atualizar); });
+        som.addEventListener('play', function () { estado.textContent = 'Reproduzindo a narração.'; });
+        som.addEventListener('pause', function () {
+          if (!som.ended) estado.textContent = 'Narração pausada.';
+        });
+        som.addEventListener('ended', function () { estado.textContent = 'Narração concluída.'; });
+        window.addEventListener('pagehide', function () { som.pause(); });
+        atualizar();
+      }
+    }
+  } catch (e) { /* premium é melhoria progressiva */ }
 })();
