@@ -88,29 +88,35 @@ function pro_area(string $path):string{
  if(in_array($path,['/colunistas.html'],true))return 'Colunistas';if($path==='/tempo.html')return 'Tempo';if($path==='/horoscopo.html')return 'Horóscopo';if($path==='/videos.html')return 'TV AMESC';if($path==='/cidades.html'||str_starts_with($path,'/cidades/'))return 'Cidades';if(substr_count($path,'/')===2)return 'Colunas e outras matérias';return 'Outras páginas';
 }
 function pro_metric(string $base,string $path,string $event,string $section,string $session,int $now):bool{
- pro_need(in_array($event,['view','share','filter'],true),'Evento inválido.');
+ pro_need(in_array($event,['view','share','filter','ad_banner','ad_rodape','ad_whatsapp'],true),'Evento inválido.');
+ // Cliques na publicidade de coluna (ordem Maikon 17/12/2026 22:52):
+ // section = slug do patrocinador; só agregado, sem dado pessoal.
+ if(str_starts_with($event,'ad_'))pro_need((bool)preg_match('/^[a-z0-9][a-z0-9-]{0,60}$/D',$section),'Patrocinador inválido.');
  pro_need((bool)preg_match('/^[a-f0-9]{32}$/D',$session),'Sessão de medição inválida.');
  $day=gmdate('Y-m-d',$now-10800);$bucket=intdiv($now,1800);$key='metric-'.$day;
  $areas=['politica'=>'Política','policia'=>'Polícia','esporte'=>'Esporte','todas'=>'Início'];
  if($event==='filter'){pro_need($path==='/'&&isset($areas[$section]),'Editoria inválida.');$area=$areas[$section];}else $area=pro_area($path);
- return pro_store($base,$key,function(&$s)use($path,$event,$area,$session,$bucket,$now){
-  $s+=['views'=>[],'shares'=>[],'areas'=>[],'seen'=>[],'rate'=>[]];
+ return pro_store($base,$key,function(&$s)use($path,$event,$area,$section,$session,$bucket,$now){
+  $s+=['views'=>[],'shares'=>[],'areas'=>[],'ads'=>[],'seen'=>[],'rate'=>[]];
   // Identificador aleatório por aba; hash diário, sem IP, e-mail ou Google ID.
-  $hash=hash('sha256',$session.'|'.$event.'|'.$path.'|'.$area.'|'.$bucket);
+  $hash=hash('sha256',$session.'|'.$event.'|'.$path.'|'.$area.'|'.$section.'|'.$bucket);
   if(isset($s['seen'][$hash]))return false;
   $rate=hash('sha256',$session.'|'.intdiv($now,60));if(($s['rate'][$rate]??0)>=30||count($s['seen'])>=80000)return false;
   $s['rate'][$rate]=($s['rate'][$rate]??0)+1;$s['seen'][$hash]=1;
   if($event==='view'){$s['views'][$path]=($s['views'][$path]??0)+1;$s['areas'][$area]=($s['areas'][$area]??0)+1;}
   elseif($event==='filter'){$s['areas'][$area]=($s['areas'][$area]??0)+1;}
+  elseif(str_starts_with($event,'ad_')){$s['ads'][$path][$event]=($s['ads'][$path][$event]??0)+1;$s['ads_sponsor'][$section][$event]=($s['ads_sponsor'][$section][$event]??0)+1;}
   else $s['shares'][$path]=($s['shares'][$path]??0)+1;
   return true;
  },true);
 }
 function pro_report(string $base,int $days,int $now):array{
- $days=max(1,min(90,$days));$out=['views'=>[],'shares'=>[],'areas'=>[],'daily'=>[],'days_with_data'=>0];
+ $days=max(1,min(90,$days));$out=['views'=>[],'shares'=>[],'areas'=>[],'ads'=>[],'ads_sponsor'=>[],'daily'=>[],'daily_detail'=>[],'days_with_data'=>0];
  $today=new DateTimeImmutable(gmdate('Y-m-d',$now-10800),new DateTimeZone('UTC'));
- for($i=$days-1;$i>=0;$i--){$day=$today->modify('-'.$i.' days')->format('Y-m-d');$p=pro_dir($base).'/metric-'.$day.'.json';$out['daily'][$day]=null;if(!is_file($p))continue;$s=pro_store($base,'metric-'.$day,fn($v)=>$v);$out['days_with_data']++;$out['daily'][$day]=array_sum($s['views']??[]);
- foreach(['views','shares','areas'] as $type)foreach($s[$type]??[] as $k=>$v)$out[$type][$k]=($out[$type][$k]??0)+(int)$v;}
+ for($i=$days-1;$i>=0;$i--){$day=$today->modify('-'.$i.' days')->format('Y-m-d');$p=pro_dir($base).'/metric-'.$day.'.json';$out['daily'][$day]=null;$out['daily_detail'][$day]=null;if(!is_file($p))continue;$s=pro_store($base,'metric-'.$day,fn($v)=>$v);$out['days_with_data']++;$out['daily'][$day]=array_sum($s['views']??[]);
+ $out['daily_detail'][$day]=['views'=>$s['views']??[],'ads'=>$s['ads']??[],'ads_sponsor'=>$s['ads_sponsor']??[]];
+ foreach(['views','shares','areas'] as $type)foreach($s[$type]??[] as $k=>$v)$out[$type][$k]=($out[$type][$k]??0)+(int)$v;
+ foreach(['ads','ads_sponsor'] as $type)foreach($s[$type]??[] as $k=>$events)foreach((array)$events as $ev=>$v)$out[$type][$k][$ev]=($out[$type][$k][$ev]??0)+(int)$v;}
  foreach(['views','shares','areas'] as $type)arsort($out[$type]);return $out;
 }
 function pro_favorites(array $cfg,string $base):array{
