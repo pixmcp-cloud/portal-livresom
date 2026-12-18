@@ -36,6 +36,12 @@ try{
  }
  $rows=rec_list($base,$user,$authors);
 }catch(DomainException $e){$error=$e->getMessage();$rows=rec_list($base,$user,$authors);}catch(Throwable $e){http_response_code(503);exit('Operação indisponível.');}
+$autorForm=$author;
+if($admin){
+ $pedido=(string)($_GET['author']??'');
+ $autorForm=isset($authors[$pedido])?$pedido:($author??array_key_first($authors));
+}
+$clientes=$autorForm!==null?rec_clientes_ativos($autorForm):[];
 $tz=new DateTimeZone('America/Sao_Paulo');
 $hoje=(new DateTimeImmutable('now',$tz))->format('Y-m-d');
 $venc=(new DateTimeImmutable('now',$tz))->modify('+30 days')->format('Y-m-d');
@@ -50,27 +56,61 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'.scroll{overflow:auto}.error{color:#9b1320;font-weight:700}.novo{background:#fff3cd;border:1px solid #e6c34a;color:#6b5200;border-radius:20px;padding:1px 9px;font-size:12px;font-weight:800}'
 .'.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 16px}.muted{color:#555;font-size:14px}'
 .'#divisao-preview{background:#faf7f2;border:1px solid #e8ddc8;border-radius:9px;padding:11px 14px;margin:12px 0}'
+.'.valores{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}'
+.'.valores label{margin:0;flex:1;min-width:130px;position:relative}'
+.'.valores input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;padding:0;margin:0}'
+.'.valores span{display:block;text-align:center;padding:14px 10px;border:2px solid #c8ccd4;border-radius:12px;font-weight:800;font-size:17px;cursor:pointer;background:#fff}'
+.'.valores input:checked+span{border-color:#b10b19;background:#b10b19;color:#fff;box-shadow:0 6px 16px rgba(177,11,25,.35)}'
+.'.valores input:focus-visible+span{outline:3px solid #121722;outline-offset:2px}'
+.'.composicao{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}'
+.'.vazio{background:#f7f8fa;border:1px dashed #c8ccd4;border-radius:10px;padding:20px;text-align:center;color:#444}'
+.'button:disabled{background:#9aa0aa;cursor:not-allowed}'
+.'@media(prefers-color-scheme:dark){body{background:#10131a;color:#eef1f6}section{background:#171b23;border-color:#2c333f}'
+.'input,select{background:#1f2530;color:#eef1f6;border-color:#3a4250}.muted{color:#aab3c0}td,th{border-bottom-color:#2c333f}'
+.'#divisao-preview{background:#241f16;border-color:#4a3f28}.valores span{background:#1f2530;border-color:#3a4250;color:#eef1f6}'
+.'.valores input:checked+span{background:#b10b19;border-color:#ff6b76;color:#fff}.vazio{background:#1f2530;border-color:#3a4250;color:#c6cdd8}}'
 .'@media(max-width:560px){main{padding:10px}section{padding:14px}}'
 .'</style></head><body><header><h1>Recibos de patrocínio</h1>'.($admin?'Todos os recibos das colunas':'Recibos da sua coluna').'</header><main>'
 .'<p><a href="/conta.php">Minha conta</a> · <a href="/control-center/colunistas.php'.($admin?'':'?view=mine').'">'.($admin?'Control Center · Colunistas':'Minha coluna e financeiro').'</a> · <a href="/control-center/editorial.php">Escrever coluna</a></p>';
 if($error)echo '<p class="error">'.rec_h($error).'</p>';
 echo '<section><h2>Gerar recibo novo</h2>'
-.'<p class="muted">Modelo padrão do Portal: vigência de 30 dias, vencimento calculado, divisão automática de 70% para o colunista e 30% para o Portal.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').'</p>'
-.'<form method="post"><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" value="create">';
+.'<p class="muted">Escolha o patrocínio ativo já publicado na coluna, o valor e a composição do pagamento. Modelo padrão do Portal: vigência de 30 dias, vencimento calculado, divisão automática de 70% para o colunista e 30% para o Portal.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').'</p>';
 if($admin){
- echo '<label>Colunista<select name="author" required>';
- foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($author===$a['id']?' selected':'').'>'.rec_h($a['name']).'</option>';
- echo '</select></label>';
+ echo '<form method="get"><label>Colunista<select name="author" onchange="this.form.submit()">';
+ foreach($authors as $a)echo '<option value="'.rec_h($a['id']).'"'.($autorForm===$a['id']?' selected':'').'>'.rec_h($a['name']).'</option>';
+ echo '</select></label></form>';
 }
-echo '<div class="grid">'
-.'<label>Patrocinador (quem pagou)<input name="patrocinador" maxlength="120" required placeholder="Ex.: Patrola Lanches"></label>'
-.'<label>Valor total (R$)<input name="valor" id="valor" inputmode="decimal" required placeholder="200,00"></label>'
-.'<label>Início da vigência<input name="inicio" id="inicio" type="date" required value="'.$hoje.'"></label>'
-.'<label>Vencimento<input name="vencimento" id="vencimento" type="date" required value="'.$venc.'"></label>'
-.'</div>'
-.'<label>Página do patrocinador no Portal (opcional)<input name="pagina" maxlength="160" placeholder="/patrocinador/nome.html"></label>'
-.'<div id="divisao-preview" aria-live="polite">Informe o valor para ver a divisão 70/30.</div>'
-.'<button type="submit">🧾 Gerar recibo</button></form></section>';
+if(!$clientes){
+ echo '<div class="vazio">Nenhum cliente ativo publicado nesta coluna ainda.<br>'
+ .'O recibo só é gerado para patrocínio já publicado e ativo no Portal — quando o patrocínio entrar no ar, o cliente aparece aqui para selecionar.</div></section>';
+}else{
+ echo '<form method="post"><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" value="create">'
+ .($admin?'<input type="hidden" name="author" value="'.rec_h($autorForm).'">':'')
+ .'<label>Patrocínio (cliente ativo publicado na coluna)<select name="cliente" required>';
+ foreach($clientes as $c){
+  echo '<option value="'.rec_h($c['id']).'">'.rec_h($c['nome'])
+  .($c['validade_ate']!==''?' · vigente até '.rec_data_br($c['validade_ate']):'').'</option>';
+ }
+ echo '</select></label>'
+ .'<label style="margin-bottom:2px">Valor do patrocínio</label>'
+ .'<div class="valores" role="radiogroup" aria-label="Valor do patrocínio">'
+ .'<label><input type="radio" name="valor_opcao" value="100"><span>R$ 100,00</span></label>'
+ .'<label><input type="radio" name="valor_opcao" value="200" checked><span>R$ 200,00</span></label>'
+ .'<label><input type="radio" name="valor_opcao" value="personalizado"><span>Personalizado</span></label>'
+ .'</div>'
+ .'<div id="valor-personalizado" hidden><label>Valor personalizado (R$)<input name="valor" id="valor" inputmode="decimal" placeholder="Ex.: 350,00"></label></div>'
+ .'<div class="composicao">'
+ .'<label>Parte do colunista em dinheiro (%)<input name="pct_dinheiro" id="pct-dinheiro" type="number" min="0" max="100" step="1" value="100" inputmode="numeric"></label>'
+ .'<label>Parte do colunista em permuta (%)<input name="pct_permuta" id="pct-permuta" type="number" min="0" max="100" step="1" value="0" inputmode="numeric"></label>'
+ .'</div>'
+ .'<p class="muted" style="margin-top:0"><strong>Os 30% do Portal são sempre em dinheiro</strong> — a permuta sai só da parte do colunista (70%), e dinheiro + permuta somam sempre 100% dessa parte. Exemplo: recibo de R$ 200,00 com 50% de permuta = Portal R$ 60,00 em dinheiro + colunista R$ 70,00 em dinheiro e R$ 70,00 em permuta.</p>'
+ .'<div class="grid">'
+ .'<label>Início da vigência<input name="inicio" id="inicio" type="date" required value="'.$hoje.'"></label>'
+ .'<label>Vencimento<input name="vencimento" id="vencimento" type="date" required value="'.$venc.'"></label>'
+ .'</div>'
+ .'<div id="divisao-preview" aria-live="polite"></div>'
+ .'<button type="submit">🧾 Gerar recibo</button></form></section>';
+}
 echo rec_financeiro_html($rows,$admin);
 echo '<section><h2>'.($admin?'Recibos gerados':'Meus recibos').'</h2>';
 if(!$rows)echo '<p class="muted">Nenhum recibo gerado ainda.</p>';
@@ -79,7 +119,8 @@ else{
  foreach($rows as $r){
   echo '<tr><td>'.rec_h($r['numero']??'').($admin&&empty($r['visto_admin'])?' <span class="novo">NOVO</span>':'').'<br><span class="muted">'.rec_data_br(gmdate('Y-m-d',(int)$r['emissao']-10800)).'</span></td>'
   .($admin?'<td>'.rec_h($r['author_name']).'</td>':'')
-  .'<td>'.rec_h($r['patrocinador']).'</td><td>'.rec_brl((int)$r['valor_centavos']).'</td><td>'.rec_brl((int)$r['portal_centavos']).'</td>'
+  .'<td>'.rec_h($r['patrocinador']).'</td><td>'.rec_brl((int)$r['valor_centavos'])
+  .(rec_comp($r)['permuta_centavos']>0?'<br><span class="muted">'.rec_h(rec_comp_texto($r)).'</span>':'').'</td><td>'.rec_brl((int)$r['portal_centavos']).'</td>'
   .'<td>'.rec_data_br((string)$r['vencimento']).'</td>'
   .'<td><a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'" target="_blank" rel="noopener">Visualizar</a> '
   .'<a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'&amp;print=1" target="_blank" rel="noopener">Imprimir</a> '
@@ -88,10 +129,23 @@ else{
  echo '</table></div>';
 }
 echo '</section></main>'.rec_share_js($csrf).'<script>'
-.'(function(){var valor=document.getElementById("valor"),inicio=document.getElementById("inicio"),venc=document.getElementById("vencimento"),prev=document.getElementById("divisao-preview");'
+.'(function(){var inicio=document.getElementById("inicio"),venc=document.getElementById("vencimento"),prev=document.getElementById("divisao-preview");'
+.'if(!prev)return;'
+.'var valorInput=document.getElementById("valor"),pers=document.getElementById("valor-personalizado");'
+.'var pctDin=document.getElementById("pct-dinheiro"),pctPerm=document.getElementById("pct-permuta");'
 .'function brl(c){return "R$ "+(c/100).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})}'
-.'function parse(v){v=v.replace(/[^0-9.,]/g,"");if(v.indexOf(",")>=0)v=v.replace(/\\./g,"").replace(",",".");var n=parseFloat(v);return isNaN(n)?0:Math.round(n*100)}'
-.'function atualiza(){var c=parse(valor.value);if(c>0){var p=Math.round(c*0.30);prev.textContent="Divisão: colunista "+brl(c-p)+" (70%) · Portal LivreSom "+brl(p)+" (30%)";}else prev.textContent="Informe o valor para ver a divisão 70/30."}'
-.'valor.addEventListener("input",atualiza);'
+.'function parse(v){v=(v||"").replace(/[^0-9.,]/g,"");if(v.indexOf(",")>=0)v=v.replace(/\\./g,"").replace(",",".");var n=parseFloat(v);return isNaN(n)?0:Math.round(n*100)}'
+.'function opcao(){var r=document.querySelector("input[name=valor_opcao]:checked");return r?r.value:"200"}'
+.'function total(){var o=opcao();return o==="100"?10000:(o==="200"?20000:parse(valorInput.value))}'
+.'function clampPct(el){var n=parseInt(el.value,10);if(isNaN(n))n=0;return Math.max(0,Math.min(100,n))}'
+.'function atualiza(){var o=opcao();pers.hidden=o!=="personalizado";valorInput.required=o==="personalizado";'
+.'var c=total(),pp=clampPct(pctPerm),p=Math.round(c*0.30),col=c-p,perm=Math.round(col*pp/100),colDin=col-perm;'
+.'if(c>0){prev.textContent="Total "+brl(c)+" — Portal LivreSom "+brl(p)+" (30%, sempre em dinheiro) · colunista "+brl(col)+" (70%): "+brl(colDin)+" em dinheiro ("+(100-pp)+"%) e "+brl(perm)+" em permuta ("+pp+"%)";}'
+.'else prev.textContent="Informe o valor personalizado para ver a composição e a divisão 70/30."}'
+.'document.querySelectorAll("input[name=valor_opcao]").forEach(function(r){r.addEventListener("change",atualiza)});'
+.'valorInput.addEventListener("input",atualiza);'
+.'pctPerm.addEventListener("input",function(){pctDin.value=100-clampPct(pctPerm);atualiza()});'
+.'pctDin.addEventListener("input",function(){pctPerm.value=100-clampPct(pctDin);atualiza()});'
 .'inicio.addEventListener("change",function(){if(!inicio.value)return;var d=new Date(inicio.value+"T12:00:00");d.setDate(d.getDate()+30);venc.value=d.toISOString().slice(0,10)});'
+.'atualiza();'
 .'})();</script></body></html>';
