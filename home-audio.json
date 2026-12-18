@@ -199,6 +199,10 @@
     "seconds": 196.566,
     "src": "/audios/bom-dia-amesc-2026-12-17.mp3"
   },
+  "bom-dia-amesc-2026-12-18": {
+    "seconds": 209.615,
+    "src": "/audios/bom-dia-amesc-2026-12-18.mp3"
+  },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
     "src": "/audios/bom-pastor-ararangua-reabre.mp3"
@@ -428,8 +432,8 @@
     "src": "/audios/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.mp3"
   },
   "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus": {
-    "seconds": 83.05,
-    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.mp3"
+    "seconds": 193.202,
+    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v2.mp3"
   },
   "defesa-civil-interdita-casa-prospera-criciuma-beiral": {
     "seconds": 51.68,
@@ -639,6 +643,10 @@
     "seconds": 126.84,
     "src": "/audios/inmet-aviso-laranja-tempestade-segunda-14-litoral-sul.mp3"
   },
+  "ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas": {
+    "seconds": 148.904,
+    "src": "/audios/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.mp3"
+  },
   "jacinto-machado-2-fejam-mais-80-criancas-adolescentes-voleibol-futsal": {
     "seconds": 57.304,
     "src": "/audios/jacinto-machado-2-fejam-mais-80-criancas-adolescentes-voleibol-futsal.mp3"
@@ -722,6 +730,10 @@
   "maracaja-leilao-prefeitura": {
     "seconds": 106.96,
     "src": "/audios/maracaja-leilao-prefeitura.mp3"
+  },
+  "maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro": {
+    "seconds": 147.256,
+    "src": "/audios/maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro.mp3"
   },
   "medicos-hospital-regional-ararangua-vitoria-judicial-fgts-multas-simesc": {
     "seconds": 119.488,
