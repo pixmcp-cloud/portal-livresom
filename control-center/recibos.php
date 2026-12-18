@@ -15,7 +15,7 @@ if(isset($_GET['compartilhado'])){
 }
 if(!$user){header('Location: /conta.php?action=login&next=%2Fcontrol-center%2Frecibos.php',true,303);exit;}
 $admin=pro_admin($user);$author=pro_author($user,$authors);
-if(!$admin&&$author===null){http_response_code(403);exit('Acesso restrito a colunistas e ao administrador.');}
+if(!$admin&&$author===null){http_response_code(403);header('Content-Type: text/html; charset=utf-8');echo '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recibos · Portal LivreSom</title><style>body{font:16px system-ui;max-width:560px;margin:auto;padding:24px}a.btn,button{display:inline-block;background:#b10b19;color:#fff;padding:12px 18px;border:0;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px;margin:6px 6px 0 0;cursor:pointer}</style><h1>Recibos são da área dos colunistas</h1><p>Você entrou como <strong>'.rec_h($user['email']??'').'</strong>, e essa conta não está vinculada a uma coluna do Portal.</p><p>Se você é colunista ou o administrador, saia e entre com a conta Google cadastrada no Portal.</p><form method="post" action="/conta.php?action=logout" style="display:inline"><input type="hidden" name="csrf" value="'.rec_h((string)$_SESSION['csrf']).'"><button type="submit">Sair e trocar de conta</button></form><a class="btn" href="/conta.php">Minha conta</a><a class="btn" href="/">Voltar ao Portal</a></html>';exit;}
 $csrf=(string)$_SESSION['csrf'];$error='';
 try{
  if($_SERVER['REQUEST_METHOD']==='POST'){
