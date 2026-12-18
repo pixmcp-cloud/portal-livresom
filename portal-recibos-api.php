@@ -24,7 +24,7 @@ try{
   'portal'=>rec_brl((int)$r['portal_centavos']),
   'comissao'=>rec_brl((int)$r['colunista_centavos']),
   'frente'=>rec_frente($r),
-  'status'=>rec_frente($r)!=='coluna'?(($r['status_publicacao']??'')==='liberado'?'liberado':(rec_topo_reserva_expirada($r)?'reserva_expirada':'aguardando_pagamento')):'publicado',
+  'status'=>rec_frente($r)!=='coluna'?(($r['status_publicacao']??'')==='liberado'?'liberado':(rec_reserva_expirada($r)?'reserva_expirada':'aguardando_pagamento')):'publicado',
   'vencimento'=>rec_data_br((string)$r['vencimento']),
   'composicao'=>rec_comp_texto($r),
  ],rec_unseen($base));
