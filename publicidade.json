@@ -350,11 +350,12 @@
    "imagem": "/banner-patrola-lanches-20261217-1200.webp",
    "pagina": {
     "audio_narracao": {
-     "src": "/audios/patrola-lanches-20261217-v2.mp3",
+     "src": "/audios/patrola-lanches-20261217-v3.mp3",
      "subtitulo": "Patrola Lanches · sabor que vicia",
      "titulo": "Ouça a propaganda"
     },
     "beneficios": [
+     "Carne artesanal e suculenta",
      "Xis Patrola, o famoso da casa",
      "Xis Patrola caramelizado",
      "Xis Calabresa",
@@ -369,7 +370,7 @@
       "src": "/patrola-lanches-peca-o-seu-20261217.webp"
      },
      {
-      "alt": "Xis com ovo e calabresa da Patrola Lanches",
+      "alt": "Xis com ovo e calabresa do Patrola Lanches",
       "legenda": "Noite de lanche",
       "src": "/patrola-lanches-noite-de-lanche-20261217.webp"
      },
@@ -379,9 +380,14 @@
       "src": "/patrola-lanches-xis-patrola-20261217.webp"
      },
      {
-      "alt": "Xis Calabresa da Patrola Lanches",
+      "alt": "Xis Calabresa do Patrola Lanches",
       "legenda": "Xis Calabresa",
       "src": "/patrola-lanches-xis-calabresa-20261217.webp"
+     },
+     {
+      "alt": "Xis do Patrola Lanches com carne artesanal e suculenta",
+      "legenda": "Carne artesanal e suculenta",
+      "src": "/patrola-lanches-carne-artesanal-20261217.webp"
      }
     ],
     "hero": "/banner-patrola-lanches-20261217-1200.webp",
@@ -409,7 +415,7 @@
     "instagram": "https://www.instagram.com/patrola_lanches/",
     "logo": "/patrola-lanches-logo-20261217.webp",
     "og": "https://portal.livresom.com/og-patrocinador-patrola-lanches-20261217-v1.jpg",
-    "texto": "Bateu aquela fome de noite em Balneário Gaivota? A Patrola Lanches entrega na sua casa o xis que a região já conhece pelo sabor que vicia: lanche grande, bem montado, com carne suculenta, ovo, salada fresquinha e aquele capricho que faz sorrir na primeira mordida. É só chamar no WhatsApp, escolher o seu — o famoso Xis Patrola, o caramelizado ou o de calabresa — e esperar a entrega chegar quentinha.",
+    "texto": "Bateu aquela fome de noite em Balneário Gaivota? O Patrola Lanches entrega na sua casa o xis que a região já conhece pelo sabor que vicia: lanche grande, bem montado, com carne artesanal e suculenta, ovo, salada fresquinha e aquele capricho que faz sorrir na primeira mordida. É só chamar no WhatsApp, escolher o seu — o famoso Xis Patrola, o caramelizado ou o de calabresa — e esperar a entrega chegar quentinha.",
     "wpp": "Olá! Vim pelo Portal LivreSom e quero pedir um lanche.",
     "wpp_icone": false,
     "wpp_numero": "5548996318213",
@@ -417,12 +423,12 @@
    },
    "rotulo": "Patrocínio da coluna",
    "srcset": "/banner-patrola-lanches-20261217-800.webp 800w, /banner-patrola-lanches-20261217-1200.webp 1200w, /banner-patrola-lanches-20261217.webp 1493w",
-   "sub": "O melhor xis da região, sabor que vicia — delivery em Balneário Gaivota, ter a dom das 18h30 às 23h30",
+   "sub": "O melhor xis da região, com carne artesanal e suculenta — delivery em Balneário Gaivota, ter a dom das 18h30 às 23h30",
    "tema": "claro",
    "titulo": "Patrola Lanches",
    "validade_ate": "2027-01-16T23:59:59-03:00",
    "validade_de": "2026-12-17T00:00:00-03:00"
   }
  ],
- "descricao": "Publicidade do Portal LivreSom em carrossel (ordem do Maikon, 14/12/2026 23:43): varios anuncios alternando no mesmo espaco, SEM LIMITE de quantidade. Para adicionar um anuncio, acrescente um item em \"anuncios\" com ativo=true e os espacos onde ele aparece: \"rodape\" (banner fixo), \"feed\" (abaixo da materia fixada), \"materia\" (dentro da materia) e \"colunista\" (rodape da area Colunistas). Anuncio com imagem: preencher imagem/srcset/alt. Sem imagem: titulo/sub/cta viram o cartao. duracao = segundos na tela (3 para todos, ordem do Maikon 14/12/2026 23:48; pausa ao interagir). Espaco \"coluna-pimentel\": patrocinador da coluna do Pimentel — aparece no banner fixo do rodape das paginas do Pimentel (/pimentel.html e /pimentel/*) e no bloco Patrocinio da coluna das colunas dele, clicando para a pagina exclusiva do patrocinador (Maikon 17/12/2026). TIMER DE VALIDADE (Maikon 17/12/2026): anuncio pode ter validade_de/validade_ate (ISO com fuso); fora da janela ele se esconde sozinho em todos os espacos, sem apagar a pagina do patrocinador. Patrola Lanches: no ar de 17/12/2026 ate 16/01/2027 23:59 (Brasilia); vencida, some do rodape do Pimentel (fica so o jingle) e o banner da coluna volta ao convite Patrocine esta coluna. Renovacao so manual, com confirmacao de pagamento do Maikon (atualizar validade_ate)."
+ "descricao": "Publicidade do Portal LivreSom em carrossel (ordem do Maikon, 14/12/2026 23:43): varios anuncios alternando no mesmo espaco, SEM LIMITE de quantidade. Para adicionar um anuncio, acrescente um item em \"anuncios\" com ativo=true e os espacos onde ele aparece: \"rodape\" (banner fixo), \"feed\" (abaixo da materia fixada), \"materia\" (dentro da materia) e \"colunista\" (rodape da area Colunistas). Anuncio com imagem: preencher imagem/srcset/alt. Sem imagem: titulo/sub/cta viram o cartao. duracao = segundos na tela (3 para todos, ordem do Maikon 14/12/2026 23:48; pausa ao interagir). Espaco \"coluna-pimentel\": patrocinador da coluna do Pimentel — aparece no banner fixo do rodape das paginas do Pimentel (/pimentel.html e /pimentel/*) e no bloco Patrocinio da coluna das colunas dele, clicando para a pagina exclusiva do patrocinador (Maikon 17/12/2026). TIMER DE VALIDADE (Maikon 17/12/2026): anuncio pode ter validade_de/validade_ate (ISO com fuso); fora da janela ele se esconde sozinho em todos os espacos, sem apagar a pagina do patrocinador. Patrola Lanches: no ar de 17/12/2026 ate 16/01/2027 23:59 (Brasilia); vencido, some do rodape do Pimentel (fica so o jingle) e o banner da coluna volta ao convite Patrocine esta coluna. Renovacao so manual, com confirmacao de pagamento do Maikon (atualizar validade_ate)."
 }
