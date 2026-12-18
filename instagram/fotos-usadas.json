@@ -2508,6 +2508,46 @@
       "slug": "santa-rosa-do-sul-entrega-distribuidor-adubo-sementes-plaina-agrisul",
       "origem": "propria",
       "usado_em": "2026-12-18T20:03:56"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp",
+      "sha256": "0aa6f7a1feafce747e6f1d07dd06f8118720645f5fb99884196b07b784213f65",
+      "dhash": "677175d85c5cd095",
+      "slug": "balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-18T21:10:10"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.webp",
+      "sha256": "5a0dc929a9c61787480bc85fdaa46b574bf51b572099a125a38643fc7d4f7d5e",
+      "dhash": "1f2f3f382f796f2f",
+      "slug": "br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios",
+      "origem": "propria",
+      "usado_em": "2026-12-18T21:10:10"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp",
+      "sha256": "be91428cd4c2dd740fc12a672106cdad010d512c119a14c402c87411da8bf4f4",
+      "dhash": "f80f0bb6396cf0f0",
+      "slug": "torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-18T21:10:10"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/terreno-baldio-mato-alto-fiscalizacao-20261216.webp",
+      "sha256": "a7bce4413292b864dc9d03a93640cd1a26cb927983aca03743fc61eb8c68abda",
+      "dhash": "53d69b43e1b6968f",
+      "slug": "timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias",
+      "origem": "propria",
+      "usado_em": "2026-12-18T21:10:10"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-praia-lotada-verao-aerea-20261216.webp",
+      "sha256": "e6327964b5cc3e9deff35690a4c0b1efa218fb391e65d5debf9faad6e1c7c8d8",
+      "dhash": "498d8e0c0c161616",
+      "slug": "balneario-gaivota-cidade-multiplica-verao-100-mil-inverno-15-mil",
+      "origem": "propria",
+      "usado_em": "2026-12-18T21:10:10"
     }
   ]
 }

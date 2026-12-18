@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 17:03:04 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:08:33 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Gaivota tem 1 vaga do Mais Médicos para Saúde da Família; inscrição vai até 26 de dezembro</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.html</guid>
+<pubDate>Fri, 18 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Balneário Gaivota</category>
+<description>Bolsa-formação de R$ 14.121,63 por mês, por 48 meses; candidato indica até dois municípios na plataforma oficial do programa. ⏳ Validade deste aviso: inscrições do 46º ciclo do Mais Médicos de 17 a 26 de dezembro de 2026, pela Plataforma de Gerenciamento de Programas de Provimento (Ministério da Saúde). Depois dessa data, considere o prazo encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp" length="87384" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>BR-101 Sul deve receber mais de 2,2 milhões de veículos entre Natal e Ano Novo; veja os melhores horários</title>
+<link>https://portal.livresom.com/noticias/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.html</guid>
+<pubDate>Fri, 18 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Sombrio</category>
+<description>Motiva Costeira prevê pico de 240 mil veículos no sábado (26) e socorro 24 horas pelo 0800 255 5550 no trecho de Paulo Lopes a Passo de Torres. ⏳ Validade deste aviso: operação especial de fim de ano na BR-101 Sul de 23 de dezembro de 2026 a 4 de janeiro de 2027 (Motiva Costeira). Depois dessa data, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.webp" length="118462" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Torres: acordo com a Corsan prevê obras contra vazamentos de esgoto até abril de 2027</title>
+<link>https://portal.livresom.com/noticias/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.html</guid>
+<pubDate>Fri, 18 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Torres</category>
+<description>Plano Verão inclui 8 geradores, reforço de equipe e frota e monitoramento da balneabilidade por 15 semanas; reclamações pelo e-mail da Defensoria. Os recorrentes vazamentos de esgoto e de água em ruas de Torres, que afetam moradores e veranistas, são o alvo de um acordo firmado entre a Defensoria Pública do Estado do Rio Grande do Sul e a Corsan, divulgado nesta sexta-feira (18). A companhia se comprometeu a executar melhorias estruturais, ações preventivas e monitoramento contínuo nos serviços de água e esgoto da cidade, a partir deste mês.</description>
+<enclosure url="https://portal.livresom.com/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp" length="119588" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Araranguá implanta Sala Sensorial de R$ 235,9 mil em escola de tempo integral e prevê expandir para outras unidades</title>
 <link>https://portal.livresom.com/noticias/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.html</link>
@@ -575,42 +611,6 @@
 <description>Prefeito Everaldo dos Santos anunciou a eleição nesta quinta-feira (17); prefeito de Ermo seguirá o rodízio na presidência da associação, segundo Jarbas Vieira. Atualização — 17/12/2026 hr21:00: a AMESC definiu por unanimidade a diretoria da gestão 2027. O prefeito de Ermo, Paulo Della Vecchia, presidirá a associação e o CIS-AMESC a partir de 1º de fevereiro de 2027, com o prefeito de Balneário Gaivota, Everaldo dos Santos, o Kekinha, como vice-presidente. A assembleia reconheceu o trabalho da gestão atual, do prefeito Alex Bianchin, com o Governo do Estado representado pelo assessor da Casa Civil André Fernandes, segundo a AMESC. O Portal LivreSom atualizará esta matéria assim que a associação divulgar a composição completa das diretorias.</description>
 <enclosure url="https://portal.livresom.com/images/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.webp" length="117344" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Crocheteiras de Balneário Gaivota se reúnem para criar guirlandas que vão decorar a Prefeitura</title>
-<link>https://portal.livresom.com/noticias/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.html</guid>
-<pubDate>Thu, 17 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>Balneário Gaivota</category>
-<description>Grupo do Projeto Crocheteiras Arte das Linhas, apoiado pela Secretaria de Cultura, trabalhou nas peças nesta quinta-feira (17). As crocheteiras de Balneário Gaivota se reuniram nesta quinta-feira (17) para criar guirlandas de crochê destinadas à decoração da Prefeitura, em clima de Natal. O encontro foi registrado pela Gaiva TV.</description>
-<enclosure url="https://portal.livresom.com/images/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.webp" length="117342" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Arroio do Silva anuncia recurso de mais de R$ 140 mil para a saúde</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira.html</guid>
-<pubDate>Thu, 17 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Balneário Arroio do Silva</category>
-<description>Segundo a Prefeitura, o valor foi viabilizado por articulação do vereador Clailton Oliveira e será aplicado na área da saúde do município. Atualização — 17/12/2026 hr18:00: segundo a Prefeitura, o recurso de mais de 140 mil reais para a saúde foi viabilizado por articulação do vereador Clailton Oliveira junto ao senador Jorge Seif. O anúncio foi feito no gabinete do prefeito Jorge Luiz Freitas, com a secretária de Saúde, Manoella Porto, e o secretário de Administração e Finanças, Amarante Jairo de Matos. O Portal LivreSom atualizará esta matéria assim que a Prefeitura confirmar o destino exato do valor na rede municipal e o prazo de liberação.</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira.webp" length="106662" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/arroio-do-silva-recurso-140-mil-saude-vereador-clailton-oliveira.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Timbé do Sul vai ganhar parque infantil de 609 m² no centro, com investimento de R$ 497 mil</title>
-<link>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.html</guid>
-<pubDate>Thu, 17 Dec 2026 16:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidades</category>
-<category>Timbé do Sul</category>
-<description>Ordem de serviço foi assinada na segunda-feira (14); espaço na Rua Zelindo Savi, ao lado da Câmara, terá três playgrounds, área coberta, bancos, iluminação e cercamento total. Timbé do Sul vai ganhar um novo espaço de lazer para as crianças e as famílias no centro da cidade. A ordem de serviço para a construção do parque infantil foi assinada na manhã de segunda-feira (14), na Prefeitura, e a obra deve começar nos próximos dias, segundo a administração municipal.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.webp" length="117978" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
