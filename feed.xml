@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 07:03:16 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 08:03:55 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>CASAN reforma a principal ETA de Passo de Torres e liga nova adutora do reservatório de 2,5 milhões de litros aos bairros centrais para o verão</title>
+<link>https://portal.livresom.com/noticias/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.html</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Passo de Torres</category>
+<description>Melhorias fazem parte do investimento de R$ 11,1 milhões da companhia no Litoral Sul para a temporada 2026/2027, com equipes de plantão reforçadas no Natal e no Ano-Novo. ⏳ Validade deste serviço: melhorias anunciadas em 17/12/2026 para a temporada de verão 2026/2027 (CASAN). Passo de Torres entra na temporada de verão com o sistema de abastecimento de água reforçado. A Companhia Catarinense de Águas e Saneamento, a CASAN, informou na quinta-feira (17), no lançamento da Estação Verão Santa Catarina 2027, em Itá, que a principal Estação de Tratamento de Água (ETA) do município passou por reforma, com modernização dos sistemas de bombeamento e das tubulações.</description>
+<enclosure url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" length="121414" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres receberá R$ 100 mil do Estado para ampliar prevenção, diagnóstico e tratamento do HIV/Aids</title>
 <link>https://portal.livresom.com/noticias/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.html</link>
@@ -599,18 +611,6 @@
 <description>Limpeza feita pela Defesa Civil municipal com a Fraga Construções libera o leito e melhora a segurança de quem frequenta o local para banho. O leito do rio no Recanto, em Praia Grande, está livre das estruturas da antiga ponte da Casa Nova. A Prefeitura, por meio da Coordenadoria Municipal de Defesa Civil, realizou a limpeza e a retirada do material que permanecia dentro da água e dificultava o acesso de banhistas ao local.</description>
 <enclosure url="https://portal.livresom.com/images/escavadeira-retira-vigas-ponte-rio-canyons-20261216.webp" length="115012" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/escavadeira-retira-vigas-ponte-rio-canyons-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Cine Mais Arte de Sombrio divulga a programação da semana de 17 a 23 de dezembro, com Vingadores em cartaz</title>
-<link>https://portal.livresom.com/noticias/cine-mais-arte-sombrio-programacao-semana-17-23-dezembro-vingadores.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/cine-mais-arte-sombrio-programacao-semana-17-23-dezembro-vingadores.html</guid>
-<pubDate>Wed, 16 Dec 2026 22:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>Sombrio</category>
-<description>Cinema do Shopping Outlet Japonês estreou nesta quarta (16) “Vingadores: Doutor Destino” e anunciou a nova grade, válida até a véspera de Natal; ingressos pelo site do cinema. ⏳ Validade deste aviso: programação da semana de 17/12/2026 a 23/12/2026, conforme o Cine Mais Arte de Sombrio. Depois disso, considere encerrado e confira a grade mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/sala-cinema-familias-pipoca-tela-azul-20261216.webp" length="97444" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sala-cinema-familias-pipoca-tela-azul-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
