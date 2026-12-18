@@ -2388,6 +2388,86 @@
       "slug": "praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida",
       "origem": "propria",
       "usado_em": "2026-12-18T17:10:13"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp",
+      "sha256": "b76cfea045447e6e244416eb6356ee1eb773736bf2b88c1ddeaf90a3ef241c66",
+      "dhash": "031d313b58983323",
+      "slug": "sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim",
+      "origem": "propria",
+      "usado_em": "2026-12-18T18:02:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp",
+      "sha256": "27d0699b88a6200c3a57398f464bd45ceccbae9b38662ff67f287463c3ac0846",
+      "dhash": "39ffea6c7e6b64f2",
+      "slug": "torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao",
+      "origem": "propria",
+      "usado_em": "2026-12-18T18:02:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.webp",
+      "sha256": "b95aae2b65e4d93353c73959feaf1b64a1101789c2bbc6fa7c869467a34f4ea2",
+      "dhash": "b9f91e4edc994179",
+      "slug": "criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito",
+      "origem": "propria",
+      "usado_em": "2026-12-18T18:02:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ninho-vespas-passarela-madeira-praia-20261216.webp",
+      "sha256": "6f904a54ba8719983e3be650d4a35181e90a69763ae5533adbc0ae3107a7d852",
+      "dhash": "ef5f4b656666c602",
+      "slug": "vespas-passarela-magia-da-sereia-balneario-gaivota-alerta",
+      "origem": "propria",
+      "usado_em": "2026-12-18T18:02:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/escavadeira-retira-vigas-ponte-rio-canyons-20261216.webp",
+      "sha256": "c871fd1030663d75c3f04fbd8ec7fb7631abd855eaa9947688c2709062c03337",
+      "dhash": "c73f1d0717876713",
+      "slug": "praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto",
+      "origem": "propria",
+      "usado_em": "2026-12-18T18:02:29"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota.webp",
+      "sha256": "39d62b92b34c82d083620cc4e74f4ad6d9ec908654b4d6d58393208378bc60d1",
+      "dhash": "0303034707417161",
+      "slug": "superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota",
+      "origem": "propria",
+      "usado_em": "2026-12-18T19:05:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-provas-processo-seletivo-domingo-20-ufsc-horarios.webp",
+      "sha256": "70787e599062481bc1c58d1f7b212ada600722dbdca9c717e8040eb747b5024d",
+      "dhash": "06061615359db7a7",
+      "slug": "ararangua-provas-processo-seletivo-domingo-20-ufsc-horarios",
+      "origem": "propria",
+      "usado_em": "2026-12-18T19:05:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes.webp",
+      "sha256": "82e833c27bc68ff5b196d578274c0b4e4a78023ef5990bbeaa995bd20a979dd1",
+      "dhash": "87078f0eeb492633",
+      "slug": "turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes",
+      "origem": "propria",
+      "usado_em": "2026-12-18T19:05:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.webp",
+      "sha256": "cdcd5dedb7aec1dac0fecb1349a2ebbf6339e510f6a6955328c94eae0bb22928",
+      "dhash": "2f9d9d3c3539c3c3",
+      "slug": "procon-sc-troca-presente-natal-loja-fisica-nao-obrigada",
+      "origem": "propria",
+      "usado_em": "2026-12-18T19:05:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/serra-canyons-siga-e-pare-fila-carros-20261216.webp",
+      "sha256": "278a8cb00a98f23521dffec3dab456cd00307dab9e18d907501a95d63bfa42df",
+      "dhash": "0c0483c3631d1f97",
+      "slug": "serra-do-faxinal-morro-dos-cabritos-siga-e-pare-18-dezembro-4-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-18T19:05:24"
     }
   ]
 }

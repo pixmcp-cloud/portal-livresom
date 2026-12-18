@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00-03:00</news:publication_date>
+      <news:title>Superlua antes do Natal: Lua cheia de quarta (23), às 22h28, será a maior de 2026 e dá para ver de Sombrio e da Gaivota</news:title>
+      <news:keywords>Sombrio, Curiosidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-provas-processo-seletivo-domingo-20-ufsc-horarios.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00-03:00</news:publication_date>
+      <news:title>Araranguá: provas do processo seletivo são domingo (20) na UFSC; veja horários e o que levar</news:title>
+      <news:keywords>Araranguá, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00-03:00</news:publication_date>
+      <news:title>Turvo: revitalização do centro avança com rede subterrânea e vigas da Praça Frei Paulo; investimento passa de R$ 15 milhões</news:title>
+      <news:keywords>Turvo, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00-03:00</news:publication_date>
+      <news:title>Presente de Natal sem defeito: loja física não é obrigada a trocar, alerta o Procon/SC</news:title>
+      <news:keywords>Sombrio, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.html</loc>
     <news:news>
       <news:publication>
