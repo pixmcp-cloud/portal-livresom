@@ -91,6 +91,30 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -351,12 +375,6 @@
   <url>
     <loc>https://portal.livresom.com/noticias/sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede.html</loc>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</loc>
-    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3604,10 +3622,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/congresso-derruba-17-vetos-reajustes-servidores-primeiro-emprego.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
@@ -3648,5 +3662,9 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
