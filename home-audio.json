@@ -668,8 +668,8 @@
     "src": "/audios/jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua.mp3"
   },
   "kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade": {
-    "seconds": 75.586,
-    "src": "/audios/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade.mp3"
+    "seconds": 105.73,
+    "src": "/audios/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade-v2.mp3"
   },
   "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva": {
     "seconds": 63.844,
@@ -1422,5 +1422,13 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
+  },
+  "praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida": {
+    "seconds": 90.27,
+    "src": "/audios/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.mp3"
+  },
+  "passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro": {
+    "seconds": 71.2,
+    "src": "/audios/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.mp3"
   }
 }
