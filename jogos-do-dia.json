@@ -1,33 +1,67 @@
 {
- "atualizado_em": "2026-12-17T07:48:00-03:00",
+ "atualizado_em": "2026-12-18T07:48:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
      "canal": "FPF TV, Canal GOL BR e Canal GOAT",
-     "detalhe": "Grupo B · 2ª rodada",
+     "detalhe": "Grupo A · rodada final da fase de grupos · vale vaga na semifinal",
      "estadio": "Ilha do Retiro · Recife (PE)",
      "horario": "15:00",
-     "mandante": "Piripiri-PI",
-     "visitante": "Vitória-BA"
-    },
-    {
-     "canal": "FPF TV, Canal GOL BR e Canal GOAT",
-     "detalhe": "Grupo C · 2ª rodada",
-     "estadio": "Ilha do Retiro · Recife (PE)",
-     "horario": "20:00",
-     "mandante": "Ceará-CE",
-     "visitante": "ABC/União-RN"
+     "mandante": "Mixto-PB",
+     "visitante": "Sport-PE"
     }
    ],
    "nome": "Copa Maria Bonita · Futebol Feminino"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino · portões fechados",
+     "estadio": "Bento de Abreu (Abreuzão) · Marília (SP)",
+     "horario": "10:00",
+     "mandante": "Marília",
+     "visitante": "Penapolense"
+    },
+    {
+     "canal": "",
+     "detalhe": "Semana de amistosos do Camboriú no RS · preparação para o Catarinense 2027",
+     "estadio": "Viamão (RS)",
+     "horario": "15:30",
+     "mandante": "Camboriú",
+     "visitante": "Caxias"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino · entrada gratuita · preparação para Gauchão e Catarinense 2027",
+     "estadio": "Colosso da Lagoa · Erechim (RS)",
+     "horario": "16:00",
+     "mandante": "Ypiranga-RS",
+     "visitante": "Concórdia"
+    }
+   ],
+   "nome": "Amistosos de pré-temporada 2027"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "",
+     "detalhe": "Final da Série B do Campeonato Municipal Amador",
+     "estadio": "Campo Nova Esperança · Balneário Camboriú (SC)",
+     "horario": "19:30",
+     "mandante": "Os Cria Damassa",
+     "visitante": "Alpha FC"
+    }
+   ],
+   "nome": "Amador catarinense · Balneário Camboriú"
   }
  ],
- "data": "2026-12-17",
+ "data": "2026-12-18",
  "destaques": [
   {
    "cor": "#f7c948",
-   "texto": "Tigre bateu na trave do acesso: perdeu o playoff da Série B para o Fortaleza e segue na Série B em 2027.",
+   "texto": "Tigre segue na Série B em 2027 após o playoff contra o Fortaleza. Estreia no Catarinense dia 10/01, em casa, contra o Concórdia.",
    "time": "Criciúma"
   },
   {
@@ -51,8 +85,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "Tabela oficial da Copa Maria Bonita Petrobras, UOL Esporte e agenda esportiva do dia",
- "fonte_url": "https://www.olimpiadatododia.com.br/agenda-esportiva/781620-agenda-esportiva-17-de-dezembro-2026/",
+ "fonte": "Sport Club do Recife, Ypiranga FC, Fundação Municipal de Esportes de Balneário Camboriú e agenda esportiva do dia",
+ "fonte_url": "https://sportrecife.com.br/futebol-feminino/mixto-pb-x-sport-onde-assistir-ingressos-e-todas-as-informacoes-do-duelo-pela-copa-maria-bonita/",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -91,16 +125,6 @@
   {
    "canal": "FPF TV, Canal GOL BR e Canal GOAT",
    "competicao": "Copa Maria Bonita · Feminino",
-   "data": "18/12",
-   "detalhe": "Grupo A · 3ª rodada",
-   "estadio": "Ilha do Retiro · Recife (PE)",
-   "horario": "15:00",
-   "mandante": "Mixto-PB",
-   "visitante": "Sport-PE"
-  },
-  {
-   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
-   "competicao": "Copa Maria Bonita · Feminino",
    "data": "19/12",
    "detalhe": "Grupo B · 3ª rodada",
    "estadio": "Ilha do Retiro · Recife (PE)",
@@ -117,6 +141,26 @@
    "horario": "20:00",
    "mandante": "Juventude-SE",
    "visitante": "Ceará-CE"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "19/12",
+   "detalhe": "Amistoso comemorativo dos 37 anos do Paraná Clube",
+   "estadio": "Vila Capanema · Curitiba (PR)",
+   "horario": "15:30",
+   "mandante": "Paraná Clube",
+   "visitante": "Hercílio Luz"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "19/12",
+   "detalhe": "Horário ainda não divulgado pelos clubes",
+   "estadio": "Natal (RN)",
+   "horario": "",
+   "mandante": "ABC",
+   "visitante": "Retrô"
   },
   {
    "canal": "Globo, sportv, Record News, HBO Max e CazéTV",
@@ -170,6 +214,24 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo C",
+   "data": "17/12",
+   "detalhe": "Ilha do Retiro",
+   "mandante": "Ceará-CE",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "ABC/União-RN"
+  },
+  {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo B",
+   "data": "17/12",
+   "detalhe": "Ilha do Retiro",
+   "mandante": "Piripiri-PI",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "Vitória-BA"
+  },
   {
    "competicao": "Campeonato Paulista Feminino · Final (ida)",
    "data": "16/12",
@@ -300,12 +362,12 @@
     [
      "B",
      "Piripiri-PI",
-     "3"
+     "4"
     ],
     [
      "B",
      "Vitória-BA",
-     "0"
+     "1"
     ],
     [
      "B",
@@ -315,12 +377,12 @@
     [
      "C",
      "ABC/União-RN",
-     "3"
+     "4"
     ],
     [
      "C",
      "Ceará-CE",
-     "0"
+     "1"
     ],
     [
      "C",
@@ -329,7 +391,7 @@
     ]
    ],
    "nome": "Copa Maria Bonita 2026 · pontos por grupo",
-   "nota": "Grupo A: Sport e Mixto-PB decidem a vaga sexta (18); CRB sem pontos. Piripiri-PI e ABC/União-RN lideram os grupos B e C e podem garantir a semifinal hoje."
+   "nota": "Piripiri-PI e ABC/União-RN lideram os grupos B e C com 4 pontos. Nesta sexta (18), Mixto-PB e Sport-PE decidem o Grupo A; sábado (19) fecham os grupos B e C. Líderes e o melhor 2º vão às semifinais de 21/12."
   },
   {
    "linhas": [
