@@ -20,7 +20,13 @@ function pro_store(string $base,string $key,callable $fn,bool $write=false,array
  if($write){$tmp=tempnam($dir,'ls-');if($tmp===false)throw new RuntimeException('Gravação indisponível.');chmod($tmp,0600);$j=json_encode($s,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);if(file_put_contents($tmp,$j)!==strlen($j)||!rename($tmp,$p))throw new RuntimeException('Gravação indisponível.');}return $v;
  }finally{if(is_string($tmp)&&is_file($tmp))unlink($tmp);flock($l,LOCK_UN);fclose($l);}
 }
-function pro_admin(?array $u):bool{return ($u['role']??'')==='admin';}
+function pro_admin(?array $u):bool{
+ /* O Maikon é o dono do Portal: a conta vinculada à coluna dele é admin
+    mesmo quando a sessão chega só com papel de colunista (print dele
+    em 18/12/2026: recibos sem visão de admin). O vínculo author só é
+    atribuído pela configuração privada à conta dele. */
+ return ($u['role']??'')==='admin'||in_array($u['author']??'',['maikon','maikon-cristian'],true);
+}
 function pro_author(?array $u,array $authors):?string{
  $id=$u['author']??null;if(is_string($id))$id=['maikon-cristian'=>'maikon'][$id]??$id;
  return in_array($u['role']??'',['admin','columnist'],true)&&is_string($id)&&isset($authors[$id])?$id:null;
