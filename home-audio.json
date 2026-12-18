@@ -668,7 +668,7 @@
     "src": "/audios/jovem-preso-dupla-tentativa-homicidio-vila-samaria-ararangua.mp3"
   },
   "kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade": {
-    "seconds": 105.73,
+    "seconds": 105.725,
     "src": "/audios/kekinha-balneario-gaivota-eleito-1-vice-presidente-amesc-unanimidade-v2.mp3"
   },
   "kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva": {
@@ -899,6 +899,10 @@
     "seconds": 90.613,
     "src": "/audios/passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro.mp3"
   },
+  "passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro": {
+    "seconds": 71.201,
+    "src": "/audios/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.mp3"
+  },
   "passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054": {
     "seconds": 81.296,
     "src": "/audios/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.mp3"
@@ -968,8 +972,8 @@
     "src": "/audios/ponte-boca-do-pique-meleiro-65-por-cento-conclusao-2027.mp3"
   },
   "posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro": {
-    "seconds": 106.451,
-    "src": "/audios/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro-v2.mp3"
+    "seconds": 68.211,
+    "src": "/audios/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro-v3.mp3"
   },
   "praca-santa-luzia-criciuma": {
     "seconds": 47.2,
@@ -978,6 +982,10 @@
   "praia-das-gaivotas-pavimentacao-lajotas-998-mil": {
     "seconds": 79.203,
     "src": "/audios/praia-das-gaivotas-pavimentacao-lajotas-998-mil.mp3"
+  },
+  "praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida": {
+    "seconds": 90.274,
+    "src": "/audios/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.mp3"
   },
   "praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto": {
     "seconds": 58.974,
@@ -1422,13 +1430,5 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
-  },
-  "praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida": {
-    "seconds": 90.27,
-    "src": "/audios/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.mp3"
-  },
-  "passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro": {
-    "seconds": 71.2,
-    "src": "/audios/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.mp3"
   }
 }
