@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 08:03:55 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:06:40 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Gaivota soma 59 notificações de dengue em 2026, com 1 caso confirmado no município e nenhum óbito</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.html</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Balneário Gaivota</category>
+<description>Boletim epidemiológico semanal divulgado nesta sexta (18) também registra 1 notificação de chikungunya no ano, já descartada; Prefeitura reforça repelente e 10 minutos por dia contra criadouros. ⏳ Validade deste boletim: dados acumulados de 2026 divulgados em 18/12/2026 (Prefeitura de Balneário Gaivota). O próximo boletim semanal substitui estes números.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.webp" length="118024" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Araranguá avança na elaboração do edital que vai selecionar as famílias do Programa Casa Catarina</title>
+<link>https://portal.livresom.com/noticias/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.html</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Araranguá</category>
+<description>Comissão Especial se reuniu na quinta (17), no Espaço Multiuso, para definir regras, critérios e procedimentos; inscrições ainda não estão abertas e só começam após a publicação do edital. Araranguá deu mais um passo para tirar do papel as moradias do Programa Casa Catarina no município. Na quinta-feira (17), a Comissão Especial de Seleção de Famílias se reuniu no Espaço Multiuso para dar continuidade à elaboração do edital que vai regulamentar a escolha das famílias beneficiadas, com as regras, os critérios e os procedimentos do processo.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.webp" length="117596" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Museu Histórico de Araranguá abre a exposição “Memórias que o Tempo Guardou”, com visitação aberta ao público</title>
+<link>https://portal.livresom.com/noticias/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.html</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cultura</category>
+<category>Araranguá</category>
+<description>Abertura reuniu autoridades municipais e apresentação da Associação Coral; mostra é voltada à história, às lembranças e ao patrimônio cultural do município. ⏳ Validade: visitação aberta ao público a partir de 18/12/2026, no Museu Histórico de Araranguá (Prefeitura de Araranguá). O Museu Histórico de Araranguá abriu a exposição “Memórias que o Tempo Guardou”, voltada à história, às lembranças e ao patrimônio cultural do município. A abertura contou com a presença do chefe de Gabinete, Sandro Ramos, das secretárias Mariluce Rodrigues e Fernanda Rosso, do Planejamento, do secretário Rony da Silva e do diretor de Cultura, Jair Anastácio, com apresentação da Associação Coral, segundo a Prefeitura.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" length="97532" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>CASAN reforma a principal ETA de Passo de Torres e liga nova adutora do reservatório de 2,5 milhões de litros aos bairros centrais para o verão</title>
 <link>https://portal.livresom.com/noticias/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.html</link>
@@ -575,42 +611,6 @@
 <description>Mirae-SC vale para os 295 municípios catarinenses, sem estrutura nem orçamento próprios; municípios terão 65% dos votos nas decisões e contratos atuais ficam preservados. O governador Jorginho Mello sancionou o Projeto de Lei Complementar 30/2026, que institui a Microrregião de Águas e Esgoto de Santa Catarina (Mirae-SC). A proposta, de autoria do Governo do Estado, foi aprovada pelo plenário da Assembleia Legislativa de Santa Catarina (Alesc) na terça-feira (15) e a regulamentação está prevista para o início de 2027. A nova estrutura vale para os 295 municípios catarinenses, incluindo Sombrio, Balneário Gaivota e os demais municípios da AMESC.</description>
 <enclosure url="https://portal.livresom.com/images/mirae-sc-estacao-tratamento-agua-20261217.webp" length="122328" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/mirae-sc-estacao-tratamento-agua-20261217.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Escolas da AMESC têm até sexta-feira (18) para se inscrever no Programa Defesa Civil na Escola 2027</title>
-<link>https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>AMESC</category>
-<description>Podem participar escolas com 6º e/ou 7º ano, turmas da EJA e instituições do terceiro setor com alunos de 10 a 15 anos; quem perder o prazo terá nova etapa de 1º a 28 de fevereiro de 2027. ⏳ Validade deste serviço: inscrições abertas até sexta-feira, 18/12/2026 (Defesa Civil de Santa Catarina). Depois disso, a nova etapa vai de 1º a 28 de fevereiro de 2027.</description>
-<enclosure url="https://portal.livresom.com/images/defesa-civil-na-escola-sala-aula-mapa-riscos-20261217.webp" length="112576" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/defesa-civil-na-escola-sala-aula-mapa-riscos-20261217.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Vespas são encontradas na Passarela Magia da Sereia, em Balneário Gaivota; orientação é manter distância</title>
-<link>https://portal.livresom.com/noticias/vespas-passarela-magia-da-sereia-balneario-gaivota-alerta.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/vespas-passarela-magia-da-sereia-balneario-gaivota-alerta.html</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Balneário Gaivota</category>
-<description>Colônia foi identificada na estrutura nesta quarta (16); quem passa pelo local deve evitar se aproximar ou tentar remover o ninho, principalmente com crianças. ⏳ Validade deste alerta: divulgado nesta quarta-feira, 16/12/2026. Mantenha distância da colônia até o manejo ser feito por profissionais capacitados.</description>
-<enclosure url="https://portal.livresom.com/images/ninho-vespas-passarela-madeira-praia-20261216.webp" length="109904" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ninho-vespas-passarela-madeira-praia-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Praia Grande retira estruturas da antiga ponte da Casa Nova de dentro do rio, no Recanto</title>
-<link>https://portal.livresom.com/noticias/praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto.html</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidades</category>
-<category>Praia Grande</category>
-<description>Limpeza feita pela Defesa Civil municipal com a Fraga Construções libera o leito e melhora a segurança de quem frequenta o local para banho. O leito do rio no Recanto, em Praia Grande, está livre das estruturas da antiga ponte da Casa Nova. A Prefeitura, por meio da Coordenadoria Municipal de Defesa Civil, realizou a limpeza e a retirada do material que permanecia dentro da água e dificultava o acesso de banhistas ao local.</description>
-<enclosure url="https://portal.livresom.com/images/escavadeira-retira-vigas-ponte-rio-canyons-20261216.webp" length="115012" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/escavadeira-retira-vigas-ponte-rio-canyons-20261216.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
