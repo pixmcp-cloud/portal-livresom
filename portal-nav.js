@@ -27,5 +27,8 @@ if(isHome)new MutationObserver(active).observe(nav,{subtree:true,attributes:true
 /* LivreSom: login unificado */
 (()=>{if(document.querySelector('script[src*="portal-conta.js"]'))return;const s=document.createElement('script');s.src='/portal-conta.js?v=20261216-bmplay1';s.defer=true;document.body.appendChild(s)})();
 
+/* LivreSom: pop-up de recibo novo para o admin, em qualquer página (inclusive feed). */
+(()=>{if(document.querySelector('script[src*="portal-recibos-aviso.js"]'))return;const s=document.createElement('script');s.src='/portal-recibos-aviso.js?v=20261218-recibos1';s.defer=true;document.body.appendChild(s)})();
+
 /* LivreSom: estatísticas agregadas, sem interferir na edição. */
 (()=>{if(document.querySelector('script[src*="portal-metricas.js"]'))return;const s=document.createElement('script');s.src='/portal-metricas.js?v=20261216-metricas1';s.defer=true;document.body.appendChild(s)})();
