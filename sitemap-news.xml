@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/operacao-estacao-verao-pmsc-1500-policiais-reforco-litoral-sul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:00:00-03:00</news:publication_date>
+      <news:title>Operação Estação Verão começa com 1.500 policiais militares de reforço nas praias catarinenses</news:title>
+      <news:keywords>Balneário Gaivota, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-pm-prende-condenado-64-anos-estupro-vulneravel-lagoao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:00:00-03:00</news:publication_date>
+      <news:title>Polícia Militar prende em Araranguá condenado a mais de 64 anos por estupro de vulnerável</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.html</loc>
     <news:news>
       <news:publication>
