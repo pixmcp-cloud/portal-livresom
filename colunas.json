@@ -2,6 +2,16 @@
  "artigos": [
   {
    "autor": "pimentel",
+   "numero": 3,
+   "slug": "coluna-ded4a8ab2cc2c3114061f2bf392c9abe",
+   "titulo": "Prefeito Kekinha assumirá a Vice-presidência na nova diretoria da AMESC em 2027",
+   "subtitulo": "Prefeito de Gaivota quer assumir lutar em favor da região",
+   "data": "2026-12-17",
+   "foto": "images/pimentel-coluna-ded4a8ab2cc2c3114061f2bf392c9abe.jpg",
+   "url": "https://portal.livresom.com/pimentel/coluna-ded4a8ab2cc2c3114061f2bf392c9abe.html"
+  },
+  {
+   "autor": "pimentel",
    "numero": 2,
    "slug": "coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota",
    "titulo": "Não houve crime ambiental na Lagoa do Caverá em Balneário Gaivota",
