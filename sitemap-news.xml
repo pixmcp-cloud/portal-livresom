@@ -229,6 +229,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:00:00-03:00</news:publication_date>
+      <news:title>Verão no Sul de SC deve ter chuva perto da média, mesmo com El Niño muito forte, prevê a Defesa Civil</news:title>
+      <news:keywords>Sombrio, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:00:00-03:00</news:publication_date>
+      <news:title>Turvo: Atenção Primária fecha 2026 com 55,8 mil consultas médicas e telemedicina com 480 atendimentos</news:title>
+      <news:keywords>Turvo, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.html</loc>
     <news:news>
       <news:publication>

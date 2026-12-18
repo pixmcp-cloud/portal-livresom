@@ -4483,4 +4483,16 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
