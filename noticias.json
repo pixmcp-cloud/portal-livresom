@@ -1129,19 +1129,21 @@
   "cidade_key": "sombrio",
   "categoria": "Serviço",
   "categoria_key": "servico",
-  "resumo": "Velório do policial civil Edevaldo Scheffer Ramos nesta quinta (17), das 13h às 17h, no Salão Paroquial da Guarita, em Sombrio",
+  "resumo": "Colegas da Polícia Civil homenagearam Edevaldo Scheffer Ramos, o Deva, com cortejo de viaturas durante a despedida nesta quinta (17), em Sombrio",
   "corpo": [
    "⏳ Validade deste serviço: velório nesta quinta-feira, 17 de dezembro de 2026, das 13h às 17h, no Salão Paroquial da Guarita, em Sombrio.",
    "Sombrio se despede nesta quinta-feira (17) do policial civil Edevaldo Scheffer Ramos, lotado na Delegacia de Polícia do município. Ele morreu na quarta-feira (16), e a 19ª Delegacia Regional de Polícia de Araranguá divulgou nota de pesar pela perda do colega.",
    "O velório acontece das 13h às 17h, no Salão Paroquial da Guarita, onde familiares, amigos e colegas de farda podem prestar as últimas homenagens. A Polícia Civil manifestou solidariedade à família neste momento de luto.",
+   "Atualização — 18/12/2026, 04h: durante as cerimônias de despedida, nesta quinta-feira (17), colegas da Polícia Civil da região prestaram homenagem a Edevaldo Scheffer Ramos, conhecido como Deva. Viaturas da Polícia Civil acompanharam o cortejo fúnebre com as sirenes ligadas, em reconhecimento aos anos de serviço do agente, que atuou em Sombrio e em Balneário Gaivota, segundo o 2linhas.com.",
    "O Portal LivreSom se solidariza com familiares, amigos e colegas de trabalho de Edevaldo Scheffer Ramos.",
-   "Por Máikon Cristian — Portal LivreSom, com informações da Polícia Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
+   "Por Máikon Cristian — Portal LivreSom, com informações da Polícia Civil de Santa Catarina e do 2linhas.com. Narração: repórter do Portal LivreSom."
   ],
-  "fonte_nome": "Polícia Civil de Santa Catarina (@pcsc.ararangua)",
-  "fonte_url": "https://www.instagram.com/p/DhDOl_-psfW/",
+  "fonte_nome": "Polícia Civil de Santa Catarina e 2linhas.com",
+  "fonte_url": "",
   "ordem": 216,
   "img_alt": "Pessoas de roupa escura chegando a salão paroquial com flores brancas na entrada para um velório",
-  "label": "Serviço · Sombrio · 17/12, 11:00"
+  "label": "Serviço · Sombrio · 17/12, 11:00",
+  "audio": "sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita-v2.mp3"
  },
  {
   "slug": "balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h",
@@ -6311,14 +6313,14 @@
  {
   "slug": "abertura-verao-torres-parque-guarita-19-dezembro",
   "titulo": "Abertura do Verão de Torres será no sábado (19), às 10h, no Parque da Guarita, com programação musical",
-  "subtitulo": "Governador Eduardo Leite e vice Gabriel Souza lançam a Operação Verão Total 2026/2027 no ato de sábado (19), às 10h, na praia da Guarita",
+  "subtitulo": "Prefeitura divulgou a programação completa: Banda da Brigada Militar às 9h, cerimônia oficial às 10h, DJ, aulão de ritmos e shows de Claus e Vanessa e Go Back Trio",
   "cidade": "Torres",
   "cidade_key": "torres",
   "categoria": "Eventos",
   "categoria_key": "eventos",
   "data": "2026-12-13",
   "hora": "09:00",
-  "resumo": "Abertura do Verão de Torres, sábado (19) às 10h na Guarita, terá o lançamento da Operação Verão Total com o governador Eduardo Leite",
+  "resumo": "Operação Verão Total 2026/2027 é lançada neste sábado (19) na Praia da Guarita, em Torres, com programação das 9h às 16h, shows e atividades para a família",
   "imagem": "abertura-verao-torres-parque-guarita-v2.webp",
   "img_w": 1200,
   "img_h": 800,
@@ -6330,10 +6332,12 @@
    "O credenciamento de expositores e entidades interessados em participar do lançamento ficou aberto até o dia 12 de dezembro e já se encerrou — não há mais inscrição aberta para expositores. A Prefeitura não divulgou, na nota oficial, as atrações musicais nem o horário de encerramento da programação; quem pretende ir deve acompanhar os canais oficiais do município nos próximos dias.",
    "Atualização — 17/12/2026, 13h: o ato de sábado (19), às 10h, na praia da Guarita, também marca o lançamento da Operação Verão Total 2026/2027 do governo do Rio Grande do Sul, com a presença do governador Eduardo Leite e do vice-governador Gabriel Souza, conforme o Portal do Estado do Rio Grande do Sul.",
    "A operação mobiliza dezenas de órgãos estaduais para reforçar os serviços públicos, a segurança e a oferta de atividades aos veranistas durante a temporada de calor, com estrutura ampliada de atendimento ao público e parceria da Prefeitura de Torres. O secretário-chefe da Casa Civil, Ranolfo Vieira Júnior, que coordena a Operação Verão neste ano, e outros secretários também participam do lançamento.",
+   "Atualização — 18/12/2026, 04h: a Prefeitura de Torres divulgou a programação completa do lançamento da Operação Verão Total 2026/2027, neste sábado (19), na Praia da Guarita. As atividades começam às 9h, com apresentação da Banda da Brigada Militar, seguida pelo sobrevoo de aeronaves das forças de segurança às 9h30 — em caso de chuva, o sobrevoo será cancelado — e pela cerimônia oficial de lançamento às 10h.",
+   "A partir do meio-dia, a programação segue com DJ Jeff Dubs, aulão de ritmos do Sesc às 12h30, nova apresentação do DJ às 13h15, show de Claus e Vanessa às 14h e show do Go Back Trio às 16h. Para as famílias, haverá brinquedos infláveis gratuitos para as crianças, Escolinha de Trânsito e Feira da Agricultura Familiar de Torres. A programação é aberta ao público.",
    "Por Máikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres e do Portal do Estado do Rio Grande do Sul. Narração: repórter do Portal LivreSom."
   ],
-  "fonte_nome": "Prefeitura de Torres (oficial)",
-  "fonte_url": "https://torres.rs.gov.br/2026/12/07/secretaria-de-turismo-abre-credenciamento-para-expositores-e-entidades-na-abertura-do-verao/",
+  "fonte_nome": "Prefeitura de Torres e Portal do Estado do Rio Grande do Sul",
+  "fonte_url": "",
   "destaque": false,
   "secao": "grid",
   "ordem": 75,
@@ -6344,7 +6348,7 @@
   "label": "Eventos · Torres · 13/12, 09:00",
   "data_cat": "",
   "data_city": "",
-  "audio": "abertura-verao-torres-parque-guarita-19-dezembro-v3.mp3"
+  "audio": "abertura-verao-torres-parque-guarita-19-dezembro-v4.mp3"
  },
  {
   "slug": "jacinto-machado-formaturas-9o-ano-maos-que-criam",
