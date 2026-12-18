@@ -169,6 +169,44 @@ function rec_comp_texto(array $r):string{
     aparece na tela de preenchimento e nos controles internos). */
  return rec_brl($c['dinheiro_centavos']).' em dinheiro e '.rec_brl($c['permuta_centavos']).' em permuta';
 }
+/* Planos do patrocínio de coluna (padrão comercial vigente, ordem do
+   Maikon, 18/12/2026 16:14): R$ 100,00 = patrocínio de rodapé + página
+   simples; R$ 200,00 = patrocínio de rodapé, banner + página premium.
+   No valor personalizado, quem gera escolhe o plano. A descrição muda
+   automática no formulário, na prévia, no recibo, no PDF e no
+   compartilhado, sem prometer o que o plano não entrega. */
+function rec_planos():array{
+ return [
+  'simples'=>['titulo'=>'Patrocínio de rodapé + página simples'],
+  'premium'=>['titulo'=>'Patrocínio de rodapé, banner + página premium'],
+ ];
+}
+function rec_plano_titulo(string $plano):string{
+ return rec_planos()[$plano]['titulo']??rec_planos()['premium']['titulo'];
+}
+function rec_descricao_plano(string $plano,string $authorName,string $pagina):string{
+ if($plano==='simples'){
+  $txt='Patrocínio de rodapé na coluna do colunista '.$authorName.' no Portal LivreSom, '
+  .'sinalizado como patrocínio e separado do texto de opinião: nome do patrocinador no rodapé '
+  .'das páginas da coluna, clicando para a página simples do patrocinador no Portal, '
+  .'com as informações do negócio e botão de contato.';
+  if($pagina!=='')$txt.=' Página simples do patrocinador: portal.livresom.com'.$pagina.'.';
+  return $txt;
+ }
+ $txt='Patrocínio de rodapé e banner na coluna do colunista '.$authorName.' no Portal LivreSom, '
+ .'sinalizado como patrocínio e separado do texto de opinião: banner fixo no rodapé das páginas '
+ .'da coluna, rodapé alternando, página premium exclusiva do patrocinador com botão de '
+ .'pedidos/contato e áudio da propaganda.';
+ if($pagina!=='')$txt.=' Página premium do patrocinador: portal.livresom.com'.$pagina.'.';
+ return $txt;
+}
+/* Descrição gravada no recibo; recibo antigo sem plano cai na descrição
+   premium que já era a vigente, sem mudar o que foi vendido. */
+function rec_descricao(array $r):string{
+ if(!empty($r['descricao']))return (string)$r['descricao'];
+ return rec_descricao_plano((string)($r['plano']??'premium'),
+  (string)($r['author_name']??''),(string)($r['pagina']??''));
+}
 /* Monta o recibo a partir do formulário, validando tudo, SEM gravar nada.
    Usado pela prévia (botão Visualizar ao lado do Gerar, ordem do Maikon
    18/12/2026 15:47) e pelo gerar de verdade — a prévia sai exatamente como
@@ -190,6 +228,10 @@ function rec_montar(array $u,array $authors,array $in):array{
  $opcao=(string)($in['valor_opcao']??'personalizado');
  pro_need(in_array($opcao,['100','200','personalizado'],true),'Escolha o valor: R$ 100,00, R$ 200,00 ou personalizado.');
  $valor=$opcao==='100'?10000:($opcao==='200'?20000:rec_parse_valor((string)($in['valor']??'')));
+ /* Plano pela descrição vendida: 100 = rodapé + página simples;
+    200 = rodapé, banner + página premium; personalizado escolhe. */
+ $plano=$opcao==='100'?'simples':($opcao==='200'?'premium':(string)($in['plano']??'premium'));
+ pro_need(isset(rec_planos()[$plano]),'Escolha a descrição do patrocínio: rodapé + página simples ou rodapé, banner + página premium.');
  $portal=(int)round($valor*0.30);
  $composicao=rec_composicao($in,$valor,$portal);
  $hoje=(new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->format('Y-m-d');
@@ -223,6 +265,10 @@ function rec_montar(array $u,array $authors,array $in):array{
   'inicio'=>$inicio,
   'vencimento'=>$vencimento,
   'pagina'=>$pagina,
+  'plano'=>$plano,
+  'plano_titulo'=>rec_plano_titulo($plano),
+  'descricao'=>rec_descricao_plano($plano,
+   rec_nome_publico($author,(string)($authors[$author]['name']??$author)),$pagina),
   'emissao'=>time(),
   'criado_por'=>(string)($u['name']??''),
   'criado_por_admin'=>$admin,
@@ -320,7 +366,7 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  $r=rec_normalizar($r);
  $previa=$previewForm!==null;
  $emissao=(new DateTimeImmutable('@'.(int)$r['emissao']))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y');
- $pagina=($r['pagina']??'')!==''?' Página exclusiva do patrocinador: portal.livresom.com'.rec_h($r['pagina']).'.':'';
+ $planoTitulo=rec_plano_titulo((string)($r['plano']??'premium'));
  $auto=$print?'<script>window.addEventListener("load",function(){setTimeout(function(){window.print()},300)});</script>':'';
  return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
  .'<meta name="robots" content="noindex,nofollow">'
@@ -356,13 +402,14 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .'<tr><th>Emitente</th><td>Portal LivreSom — Maikon Cristian Machado, Sombrio/SC</td></tr>'
  .'<tr><th>Pagador</th><td>'.rec_h($r['patrocinador']).'</td></tr>'
  .'<tr><th>Coluna patrocinada</th><td>'.rec_h($r['author_name']).'</td></tr>'
+ .'<tr><th>Plano</th><td>'.rec_h($planoTitulo).'</td></tr>'
  .'<tr><th>Vigência</th><td>'.rec_data_br((string)$r['inicio']).' a '.rec_data_br((string)$r['vencimento']).'</td></tr>'
  .'<tr><th>Data de vencimento</th><td><strong>'.rec_data_br((string)$r['vencimento']).'</strong> — renovação somente com pagamento confirmado.</td></tr>'
  .(rec_comp($r)['permuta_centavos']>0?'<tr><th>Forma de pagamento</th><td>'.rec_h(rec_comp_texto($r)).'</td></tr>':'')
  .'<tr><th>Data de emissão</th><td>'.$emissao.'</td></tr>'
  .'</table>'
  .'<h2 style="font-size:17px">Descrição do patrocínio</h2>'
- .'<p>Patrocínio na coluna do colunista '.rec_h($r['author_name']).' no Portal LivreSom, sinalizado como patrocínio e separado do texto de opinião: banner fixo no rodapé das páginas da coluna, rodapé alternando, página exclusiva do patrocinador com botão de pedidos/contato e áudio da propaganda.'.$pagina.'</p>'
+ .'<p>'.rec_h(rec_descricao($r)).'</p>'
  .'<p>Sombrio/SC, '.$emissao.'.</p>'
  .'<div class="assinatura"><div class="linha">Maikon Cristian Machado<br><span class="sub">Portal LivreSom</span></div></div>'
  .'</main>'
@@ -370,7 +417,7 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
   ?'<div class="acoes"><a class="sec" href="/control-center/recibos.php'.(($previewForm['author']??'')!==''?'?author='.rawurlencode((string)$previewForm['author']):'').'" onclick="if(history.length>1){history.back();return false}">✏️ Voltar a editar</a>'
    .'<form method="post" action="/control-center/recibos.php" onsubmit="var b=this.querySelector(\'button[type=submit]\');if(b){if(b.disabled)return false;b.disabled=true;b.textContent=\'Gerando…\'}">'
    .implode('',array_map(fn($k)=>'<input type="hidden" name="'.rec_h($k).'" value="'.rec_h((string)($previewForm[$k]??'')).'">',
-     ['csrf','author','cliente','valor_opcao','valor','pct_dinheiro','pct_permuta','inicio','vencimento','idem']))
+     ['csrf','author','cliente','valor_opcao','valor','plano','pct_dinheiro','pct_permuta','inicio','vencimento','idem']))
    .'<input type="hidden" name="action" value="create"><button type="submit">🧾 Gerar recibo</button></form></div>'
   :'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir</button>'
    .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'">↗ Compartilhar</button>':'')
