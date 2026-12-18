@@ -55,6 +55,10 @@
     "seconds": 132.626,
     "src": "/audios/alesc-aprova-pl-ze-milton-hospitais-cnd-2027-amesc.mp3"
   },
+  "alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao": {
+    "seconds": 130.143,
+    "src": "/audios/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.mp3"
+  },
   "alesc-praia-grande-capital-canyons-balonismo-morro-grande-paleotocas": {
     "seconds": 121.719,
     "src": "/audios/alesc-praia-grande-capital-canyons-balonismo-morro-grande-paleotocas.mp3"
@@ -987,6 +991,10 @@
     "seconds": 90.274,
     "src": "/audios/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.mp3"
   },
+  "praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto": {
+    "seconds": 74.499,
+    "src": "/audios/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.mp3"
+  },
   "praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto": {
     "seconds": 58.974,
     "src": "/audios/praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto.mp3"
@@ -1231,6 +1239,10 @@
     "seconds": 54.967,
     "src": "/audios/sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita.mp3"
   },
+  "sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira": {
+    "seconds": 52.708,
+    "src": "/audios/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.mp3"
+  },
   "stjd-multa-criciuma-10-mil-suspende-tres-profissionais": {
     "seconds": 76.48,
     "src": "/audios/stjd-multa-criciuma-10-mil-suspende-tres-profissionais.mp3"
@@ -1270,6 +1282,10 @@
   "timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico": {
     "seconds": 112.11,
     "src": "/audios/timbe-do-sul-parque-infantil-centro-609-metros-497-mil-ordem-servico.mp3"
+  },
+  "timbe-do-sul-saude-recesso-fim-ano-fecha-feriados": {
+    "seconds": 80.563,
+    "src": "/audios/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.mp3"
   },
   "timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias": {
     "seconds": 95.348,
@@ -1430,17 +1446,5 @@
   "workshop-ufsc-ararangua-agua-clima-termina-domingo": {
     "seconds": 79.0,
     "src": "/audios/workshop-ufsc-ararangua-agua-clima-termina-domingo.mp3"
-  },
-  "timbe-do-sul-saude-recesso-fim-ano-fecha-feriados": {
-    "seconds": 80.56,
-    "src": "/audios/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.mp3"
-  },
-  "praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto": {
-    "seconds": 74.5,
-    "src": "/audios/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.mp3"
-  },
-  "alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao": {
-    "seconds": 130.14,
-    "src": "/audios/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.mp3"
   }
 }
