@@ -10,7 +10,7 @@ header('Cache-Control: no-store');
 if(!$user){header('Location: /conta.php?action=login&next=%2Fcontrol-center%2Fvendas.php',true,303);exit;}
 $admin=pro_admin($user);$author=pro_author($user,$authors);
 if(!$admin&&$author===null){http_response_code(403);header('Content-Type: text/html; charset=utf-8');echo '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vendas · Portal LivreSom</title><style>body{font:16px system-ui;max-width:560px;margin:auto;padding:24px}a.btn,button{display:inline-block;background:#b10b19;color:#fff;padding:12px 18px;border:0;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px;margin:6px 6px 0 0;cursor:pointer}</style><h1>Vendas é da área dos colunistas</h1><p>Você entrou como <strong>'.rec_h($user['email']??'').'</strong>, e essa conta não está vinculada a uma coluna do Portal.</p><p>Se você é colunista ou o administrador, saia e entre com a conta Google cadastrada no Portal.</p><form method="post" action="/conta.php?action=logout" style="display:inline"><input type="hidden" name="csrf" value="'.rec_h((string)$_SESSION['csrf']).'"><button type="submit">Sair e trocar de conta</button></form><a class="btn" href="/conta.php">Minha conta</a><a class="btn" href="/">Voltar ao Portal</a></html>';exit;}
-$inventarioTopo=rec_topo_inventario_global($base);
+$inventarioTopo=rec_inventario_global($base);
 header('Content-Type: text/html; charset=utf-8');
 echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vendas · Kit de Vendas — Portal LivreSom</title><style>'
 .'body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:#f5f5f5;color:#181818}'
@@ -43,6 +43,10 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'<a class="btn verde" href="/control-center/recibos.php">🧾 Registrar venda / gerar recibo</a>'
 .'</div>'
 .'<div class="grade">'
+.'<div class="card destaque"><h2>🎬 Pacote Resumo do Dia</h2><div class="preco">R$ 1.000,00</div><p><strong>Exclusivo, um patrocinador por vez:</strong> banner de rodapé em <strong>todos os vídeos e divulgações do Resumo do Dia</strong>, em todos os canais, página premium com áudio e <strong>banner no rotativo do topo incluído</strong>.</p><p class="comissao">Tua comissão: R$ 300,00 (30%)</p><p><strong>Vaga agora:</strong> '.($inventarioTopo['resumo-pacote']['livres']>0?'✅ livre':'⛔ vendida nesta vigência').' · rotativo do topo '.$inventarioTopo['topo-rotativo']['ocupadas'].' de 3 ocupadas.</p></div>'
+.'<div class="card destaque"><h2>☀️ Pacote Bom Dia AMESC</h2><div class="preco">R$ 1.000,00</div><p><strong>Exclusivo, um patrocinador por vez:</strong> banner de rodapé em <strong>todos os vídeos e divulgações do Bom Dia AMESC</strong>, em todos os canais, página premium com áudio e <strong>banner no rotativo do topo incluído</strong>.</p><p class="comissao">Tua comissão: R$ 300,00 (30%)</p><p><strong>Vaga agora:</strong> '.($inventarioTopo['bomdia-pacote']['livres']>0?'✅ livre':'⛔ vendida nesta vigência').' · rotativo do topo '.$inventarioTopo['topo-rotativo']['ocupadas'].' de 3 ocupadas.</p></div>'
+.'<div class="card"><h2>⚽ Esporte / Jogos de hoje</h2><div class="preco">R$ 200 / R$ 400</div><p>R$ 200 rodapé da seção + página simples · R$ 400 banner na seção, rodapé + página premium com áudio.</p><p class="comissao">Tua comissão: R$ 60 / R$ 120 (30%)</p></div>'
+.'<div class="card"><h2>📺 Vídeos/TV AMESC</h2><div class="preco">R$ 300,00</div><p><strong>Exclusivo, um patrocinador por vez:</strong> banner de rodapé nos vídeos da TV AMESC + página premium com áudio.</p><p class="comissao">Tua comissão: R$ 90,00 (30%)</p><p><strong>Vaga agora:</strong> '.($inventarioTopo['videos-premium']['livres']>0?'✅ livre':'⛔ vendida nesta vigência').'</p></div>'
 .'<div class="card"><h2>🌎 Brasil e Mundo</h2><div class="preco">R$ 70,00</div><p>Rodapé da seção, sem página — clique direto para o link do cliente.</p><p class="comissao">Tua comissão: R$ 21,00 (30%)</p></div>'
 .'<div class="card"><h2>🔮 Horóscopo</h2><div class="preco">R$ 70 / R$ 100</div><p>R$ 70 só rodapé, sem página · R$ 100 rodapé + página simples.</p><p class="comissao">Tua comissão: R$ 21 / R$ 30 (30%)</p></div>'
 .'<div class="card"><h2>🌦️ Tempo</h2><div class="preco">R$ 100,00</div><p>Rodapé da página do Tempo + página simples.</p><p class="comissao">Tua comissão: R$ 30,00 (30%)</p></div>'
@@ -56,7 +60,7 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .$inventarioTopo['topo-rotativo']['ocupadas'].' de 3 ocupadas.</p></div>'
 .'</div>'
 .'<p class="aviso">Todos os produtos valem <strong>30 dias</strong>, preço fechado e só em dinheiro (na coluna, a permuta pode compor '
-.'a tua parte de 70%). A venda aguardando confirmação de pagamento reserva a vaga do topo por <strong>72 horas</strong>; '
+.'a tua parte de 70%). A venda aguardando confirmação de pagamento reserva a vaga (topo, Resumo do Dia, Bom Dia AMESC e Vídeos/TV AMESC) por <strong>72 horas</strong>; os pacotes Resumo e Bom Dia consomem uma das até 3 vagas do rotativo do topo enquanto ativos e pagos; '
 .'vencida sem confirmação, a vaga libera. Ao vencer sem renovação paga, o anúncio sai sozinho do ar.</p>'
 .'<div class="acoes"><a class="btn verde" href="/control-center/recibos.php">🧾 Registrar venda / gerar recibo</a>'
 .'<a class="btn sec" href="/anuncie.html" target="_blank" rel="noopener">Ver a tabela pública no Anuncie</a></div>'
