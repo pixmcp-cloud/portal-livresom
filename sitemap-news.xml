@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00-03:00</news:publication_date>
+      <news:title>Timbé do Sul demarca área do novo parque infantil na Rua Zelindo Savi; obra de R$ 497 mil começa em 2027</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00-03:00</news:publication_date>
+      <news:title>Araranguá: 19º BPM atende o público no recesso nos dias 21, 23, 28 e 30 de dezembro, das 13h às 17h</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00-03:00</news:publication_date>
+      <news:title>Araranguá implanta Sala Sensorial de R$ 235,9 mil em escola de tempo integral e prevê expandir para outras unidades</news:title>
+      <news:keywords>Araranguá, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota.html</loc>
     <news:news>
       <news:publication>

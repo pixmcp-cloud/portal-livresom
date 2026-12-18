@@ -2468,6 +2468,46 @@
       "slug": "serra-do-faxinal-morro-dos-cabritos-siga-e-pare-18-dezembro-4-janeiro",
       "origem": "propria",
       "usado_em": "2026-12-18T19:05:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp",
+      "sha256": "fd3fc15e8748054dbfba164cc52b78f1e0dfb1747109390f602d3893f4f79990",
+      "dhash": "e76c726a1432ea7f",
+      "slug": "ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil",
+      "origem": "propria",
+      "usado_em": "2026-12-18T20:03:56"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.webp",
+      "sha256": "25e631b079b4d46f4f5d264b7de39059eff30628c6af860e4ba6d2fe23fbe538",
+      "dhash": "6551b3e96a168c17",
+      "slug": "ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-18T20:03:56"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.webp",
+      "sha256": "564427586c7ed03ed1bf3a76cdfc1996de0977b79e88e32f17dd8755ab300667",
+      "dhash": "0d0d0b494d070d0c",
+      "slug": "timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-18T20:03:56"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sala-cinema-familias-pipoca-tela-azul-20261216.webp",
+      "sha256": "601fe2d4e6c8032a2d10db986c660c70633c09b27b5672f3b35dcd75bd4343bf",
+      "dhash": "337173311b915556",
+      "slug": "cine-mais-arte-sombrio-programacao-semana-17-23-dezembro-vingadores",
+      "origem": "propria",
+      "usado_em": "2026-12-18T20:03:56"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/trator-distribuidor-adubo-plaina-entrega-20261216.webp",
+      "sha256": "fa748a575b5de2cfbe338c0bc654a488599202bbc56af3e7ac6d5a28ff552047",
+      "dhash": "e476b4cca0a47c15",
+      "slug": "santa-rosa-do-sul-entrega-distribuidor-adubo-sementes-plaina-agrisul",
+      "origem": "propria",
+      "usado_em": "2026-12-18T20:03:56"
     }
   ]
 }
