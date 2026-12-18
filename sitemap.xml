@@ -4267,4 +4267,16 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

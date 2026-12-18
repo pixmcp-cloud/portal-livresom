@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:00:00-03:00</news:publication_date>
+      <news:title>Criciúma entrega neste sábado (19) a Avenida Antônio Scotti, nova ligação de 3,5 km entre a Luiz Rosso e a Jorge Lacerda</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:00:00-03:00</news:publication_date>
+      <news:title>IFSC Araranguá e Criciúma: 274 vagas em cursos técnicos gratuitos, inscrição por ordem de chegada até 12 de janeiro</news:title>
+      <news:keywords>Araranguá, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.html</loc>
     <news:news>
       <news:publication>
