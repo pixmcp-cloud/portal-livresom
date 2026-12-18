@@ -116,6 +116,23 @@
       'background:rgba(127,127,127,.55);transition:all .3s}' +
       '.pl-ad-ponto[aria-current="true"]{background:#c8102e;width:20px;border-radius:99px}' +
       '.pl-banner-rodape .pl-ad-carrossel{flex:1;min-width:0;border-radius:0;overflow:hidden;padding-bottom:12px}' +
+      /* Banners do topo (Maikon 18/12/2026 16:30): fixo exclusivo e
+         rotativo até 3, logo ABAIXO da Alpha — nunca acima, nunca no
+         lugar dela. Altura controlada pra não empurrar a notícia. */
+      '.pl-ad-topo{grid-column:1/-1;display:grid;gap:10px}' +
+      '.pl-ad-topo .pl-ad-box{display:flex;flex-direction:column;gap:2px;align-items:flex-start;' +
+      'text-decoration:none;border-radius:12px;padding:16px 18px;box-sizing:border-box}' +
+      '.pl-ad-topo .pl-ad-titulo{font-size:20px;font-weight:900;line-height:1.25}' +
+      '.pl-ad-topo .pl-ad-sub{font-size:14px;line-height:1.35}' +
+      '.pl-ad-topo .pl-ad-rotulo{font-size:11px;text-transform:uppercase}' +
+      '.pl-ad-topo img.pl-ad-img{border-radius:12px;max-height:180px;object-fit:cover;width:100%}' +
+      '.pl-ad-topo-convite{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;' +
+      'border:1.5px dashed rgba(200,16,46,.55);border-radius:12px;padding:12px 16px;text-decoration:none;' +
+      'color:inherit;font-weight:800;font-size:14.5px;line-height:1.35}' +
+      '.pl-ad-topo-convite small{display:block;font-weight:600;opacity:.75;font-size:12.5px}' +
+      '.pl-ad-topo-convite .pl-ad-cta{margin-top:0;white-space:nowrap}' +
+      '@media(max-width:560px){.pl-ad-topo .pl-ad-box{padding:13px 14px}' +
+      '.pl-ad-topo .pl-ad-titulo{font-size:17px}.pl-ad-topo img.pl-ad-img{max-height:120px}}' +
       /* Rodapé (Maikon 15/12/2026 01:03): push lateral, sem sobrepor —
          o anúncio novo entra pela direita empurrando o atual pra fora.
          Banner geral mantém a virada de placa de cima pra baixo. */
@@ -152,7 +169,7 @@
       a.target = '_blank'; a.rel = 'noopener sponsored';
     } else { a.rel = 'sponsored'; }
     a.setAttribute('aria-label', (ad.rotulo || 'Publicidade') + ': ' + (ad.titulo || ad.alt || 'anúncio'));
-    if (ad.imagem && (espaco === 'colunista' || espaco === 'feed')) {
+    if (ad.imagem && (espaco === 'colunista' || espaco === 'feed' || espaco === 'topo-fixo' || espaco === 'topo-rotativo')) {
       var img = document.createElement('img');
       img.className = 'pl-ad-img'; img.src = ad.imagem;
       if (ad.srcset) img.srcset = ad.srcset;
@@ -225,6 +242,18 @@
         }
       } else {
         ads = lista.filter(function (a) { return a.espacos.indexOf(espaco) >= 0; });
+      }
+      if (espaco === 'topo-fixo' || espaco === 'topo-rotativo') {
+        /* inventário do topo: fixo 1 patrocinador, rotativo até 3 —
+           mesmo que o cadastro traga mais, só os primeiros entram */
+        ads = ads.slice(0, espaco === 'topo-fixo' ? 1 : 3);
+        if (!ads.length) {
+          /* sem patrocinador vendido: nada de anúncio inventado; quem
+             chamou decide convite discreto ou esconder o espaço */
+          caixa.dataset.plAdVazio = '1';
+          if (aoTrocar) aoTrocar(null);
+          return;
+        }
       }
       if (!ads.length) ads = PL_ADS_PADRAO;
       var trilho = document.createElement('div');
@@ -410,23 +439,65 @@
   var grade = document.getElementById('news-grid');
   if (grade) {
     var inserindo = false;
+    /* Banners do topo (Maikon 18/12/2026 16:30): fixo exclusivo
+       (R$ 800) e rotativo até 3 (R$ 600), logo ABAIXO da matéria
+       fixada da Alpha — nunca acima dela, nunca no lugar dela.
+       Sem patrocinador vendido, um convite discreto só; espaço
+       rotativo vazio some em vez de mostrar caixa vazia. */
+    function inserirTopo(ancora) {
+      var topo = grade.querySelector('.pl-ad-topo');
+      if (topo) {
+        if (topo.previousElementSibling !== ancora) ancora.after(topo);
+        return topo;
+      }
+      topo = document.createElement('div');
+      topo.className = 'pl-ad-topo';
+      topo.dataset.adSlot = 'home-topo';
+      var slotFixo = document.createElement('div');
+      slotFixo.className = 'pl-ad pl-ad-topo-fixo';
+      slotFixo.dataset.adSlot = 'topo-fixo';
+      slotFixo.appendChild(caixaAnuncio('topo-fixo', 0));
+      var slotRot = document.createElement('div');
+      slotRot.className = 'pl-ad pl-ad-topo-rotativo';
+      slotRot.dataset.adSlot = 'topo-rotativo';
+      slotRot.appendChild(caixaAnuncio('topo-rotativo', 0));
+      topo.appendChild(slotFixo);
+      topo.appendChild(slotRot);
+      ancora.after(topo);
+      plAds().then(function (lista) {
+        var temFixo = lista.some(function (a) { return a.espacos.indexOf('topo-fixo') >= 0; });
+        var temRot = lista.some(function (a) { return a.espacos.indexOf('topo-rotativo') >= 0; });
+        if (!temRot) slotRot.remove();
+        if (!temFixo) {
+          var convite = document.createElement('a');
+          convite.className = 'pl-ad-topo-convite';
+          convite.href = '/anuncie.html';
+          convite.rel = 'sponsored';
+          convite.innerHTML = '<span>🏆 Banner do topo do Portal LivreSom' +
+            '<small>Fixo exclusivo R$ 800,00 · rotativo R$ 600,00 — 30 dias, página premium com áudio</small></span>' +
+            '<span class="pl-ad-cta">Anuncie aqui</span>';
+          slotFixo.replaceChildren(convite);
+        }
+      });
+      return topo;
+    }
     function inserirNoFeed() {
-      var existente = grade.querySelector('.pl-ad-feed');
       var cards0 = grade.querySelectorAll(':scope > .news-card');
+      if (cards0.length < 2) return; /* grade curta: sem anúncio */
+      var topo = inserirTopo(cards0[0]);
+      var existente = grade.querySelector('.pl-ad-feed');
       if (existente) {
-        if (cards0.length && existente.previousElementSibling !== cards0[0]) cards0[0].after(existente);
+        if (existente.previousElementSibling !== topo) topo.after(existente);
         return;
       }
       if (inserindo) return;
-      var cards = grade.querySelectorAll(':scope > .news-card');
-      if (cards.length < 2) return; /* grade curta: sem anúncio */
       inserindo = true;
       var slot = document.createElement('div');
       slot.className = 'pl-ad pl-ad-feed';
       slot.dataset.adSlot = 'home-feed';
       slot.dataset.plAdPreenchido = '1';
       slot.appendChild(caixaAnuncio('feed', 0));
-      cards[0].after(slot); /* imediatamente abaixo da fixada (1º card) */
+      topo.after(slot); /* abaixo da fixada e dos banners do topo */
       inserindo = false;
     }
     inserirNoFeed();
