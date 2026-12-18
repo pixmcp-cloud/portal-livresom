@@ -37,6 +37,12 @@ try{
    header('Content-Type: text/html; charset=utf-8');header('Cache-Control: no-store');
    echo rec_render_html($r,false,null,array_merge($_POST,['csrf'=>$csrf]));exit;
   }
+  if(($_POST['action']??'')==='delete'){
+   /* Excluir recibo: só admin (rec_delete barra colunista), anula e as
+      finanças atualizam na hora porque lista/gráfico ignoram anulados. */
+   $excluido=rec_delete($base,$user,$authors,(string)($_POST['id']??''));
+   header('Location: /control-center/recibos.php?excluido='.rawurlencode((string)($excluido['numero']??'')),true,303);exit;
+  }
   pro_need(($_POST['action']??'')==='create','Ação inválida.');
   $r=rec_create($base,$user,$authors,$_POST);
   header('Location: /control-center/recibos.php?id='.rawurlencode($r['id']).(!empty($r['_duplicado'])?'&duplicado=1':'&novo=1'),true,303);exit;
@@ -49,7 +55,7 @@ try{
   $aviso=(($_GET['duplicado']??'')==='1')
    ?'⚠️ Já existe o recibo '.($r['numero']??'').' deste cliente nesta vigência — nenhum recibo novo foi gerado. Este é o recibo já existente:'
    :null;
-  echo rec_render_html($r,($_GET['print']??'')==='1',(string)$_SESSION['csrf'],null,$aviso);exit;
+  echo rec_render_html($r,($_GET['print']??'')==='1',(string)$_SESSION['csrf'],null,$aviso,$admin?(string)$_SESSION['csrf']:null);exit;
  }
  $rows=rec_list($base,$user,$authors);
 }catch(DomainException $e){$error=$e->getMessage();$rows=rec_list($base,$user,$authors);}catch(Throwable $e){http_response_code(503);exit('Operação indisponível.');}
@@ -108,6 +114,7 @@ echo '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="
 .'</style></head><body><header><h1>Recibos de patrocínio</h1>'.($admin?'Todos os recibos das colunas':'Recibos da sua coluna').'</header><main>'
 .'<p><a href="/conta.php">Minha conta</a> · <a href="/control-center/colunistas.php'.($admin?'':'?view=mine').'">'.($admin?'Control Center · Colunistas':'Minha coluna e financeiro').'</a> · <a href="/control-center/editorial.php">Escrever coluna</a></p>';
 if($error)echo '<p class="error">'.rec_h($error).'</p>';
+if((($_GET['excluido']??'')!==''))echo '<p style="background:#e7f7ee;border:1px solid #35d07f;color:#0d5c30;border-radius:10px;padding:12px 14px;font-weight:700">🗑 Recibo '.rec_h((string)$_GET['excluido']).' excluído (anulado). Ele já saiu da lista e das finanças.</p>';
 echo '<section><h2>Gerar recibo novo</h2>'
 .'<p class="muted">Escolha o patrocínio ativo já publicado na coluna, o valor e a composição do pagamento. Modelo padrão do Portal: vigência de 30 dias, vencimento calculado, divisão automática de 70% para o colunista e 30% para o Portal.'.($admin?'':' Ao gerar, o Maikon recebe o aviso na hora.').'</p>';
 if($admin){
@@ -163,7 +170,9 @@ else{
   .'<td data-label="Vencimento">'.rec_data_br((string)$r['vencimento']).'</td>'
   .'<td data-label="Ações"><a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'" target="_blank" rel="noopener">Visualizar</a> '
   .'<a class="btn sec" href="/control-center/recibos.php?id='.rec_h($r['id']).'&amp;print=1" target="_blank" rel="noopener">Imprimir</a> '
-  .'<button type="button" class="btn sec rec-share-btn" data-id="'.rec_h($r['id']).'" style="background:#128c4b;color:#fff;border-color:#128c4b">↗ Compartilhar</button></td></tr>';
+  .'<button type="button" class="btn sec rec-share-btn" data-id="'.rec_h($r['id']).'" style="background:#128c4b;color:#fff;border-color:#128c4b">↗ Compartilhar</button>'
+  .($admin?' <form method="post" style="display:inline" onsubmit="return confirm(\'Excluir (anular) o recibo '.rec_h($r['numero']??'').' de '.rec_h($r['patrocinador']).', '.rec_brl((int)$r['valor_centavos']).'? Ele sai da lista e das finanças na hora.\')"><input type="hidden" name="csrf" value="'.rec_h($csrf).'"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="'.rec_h($r['id']).'"><button type="submit" class="btn sec" style="background:#22262d;color:#fff;border-color:#22262d">🗑 Excluir</button></form>':'')
+  .'</td></tr>';
  }
  echo '</tbody></table></div>';
 }
