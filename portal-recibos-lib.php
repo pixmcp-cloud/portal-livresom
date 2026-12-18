@@ -90,15 +90,19 @@ function rec_clientes_ativos(string $author):array{
    com 50% de permuta = Portal R$ 60 em dinheiro + colunista R$ 140
    divididos em R$ 70 em dinheiro e R$ 70 em permuta. */
 function rec_composicao(array $in,int $valor,int $portal):array{
- $pctPermuta=$in['pct_permuta']??0;
- pro_need(is_numeric($pctPermuta)&&(int)$pctPermuta==(float)$pctPermuta,'Percentual de permuta inválido.');
- $pctPermuta=(int)$pctPermuta;
- pro_need($pctPermuta>=0&&$pctPermuta<=100,'O percentual de permuta vai de 0% a 100%.');
+ /* Só o % em dinheiro é digitável (ordem do Maikon, 18/12/2026 15:53):
+    a permuta é DERIVADA (100 − dinheiro) e nunca vem do formulário —
+    qualquer pct_permuta enviado é ignorado aqui. */
+ $pctDinheiro=$in['pct_dinheiro']??100;
+ pro_need(is_numeric($pctDinheiro)&&(int)$pctDinheiro==(float)$pctDinheiro,'Percentual em dinheiro inválido.');
+ $pctDinheiro=(int)$pctDinheiro;
+ pro_need($pctDinheiro>=0&&$pctDinheiro<=100,'O percentual em dinheiro vai de 0% a 100%.');
+ $pctPermuta=100-$pctDinheiro;
  $colunista=$valor-$portal;
  $permuta=(int)round($colunista*$pctPermuta/100);
  return ['dinheiro_centavos'=>$valor-$permuta,'permuta_centavos'=>$permuta,
   'colunista_dinheiro_centavos'=>$colunista-$permuta,'colunista_permuta_centavos'=>$permuta,
-  'pct_dinheiro'=>100-$pctPermuta,'pct_permuta'=>$pctPermuta];
+  'pct_dinheiro'=>$pctDinheiro,'pct_permuta'=>$pctPermuta];
 }
 function rec_comp(array $r):array{
  $valor=(int)($r['valor_centavos']??0);
