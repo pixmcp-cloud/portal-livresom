@@ -7,6 +7,53 @@ if(!defined('LS_PRO_CONTEXT')){http_response_code(404);exit;}
    pagamento confirmado. Registros privados na mesma infraestrutura
    professional-v1 (pro_store), fora da pasta pública. */
 function rec_h(mixed $v):string{return htmlspecialchars((string)$v,ENT_QUOTES,'UTF-8');}
+/* Nome público do colunista: Jorge Pimentel, sem "Luis" (regra do Portal).
+   A configuração privada traz o nome completo; recibo, lista, gráfico e
+   pop-up mostram só o nome público. */
+function rec_nome_publico(string $author,string $name):string{
+ return $author==='pimentel'?'Jorge Pimentel':$name;
+}
+function rec_normalizar(array $r):array{
+ if(isset($r['author_name']))$r['author_name']=rec_nome_publico((string)($r['author']??''),(string)$r['author_name']);
+ return $r;
+}
+function rec_cancelado(array $r):bool{return !empty($r['cancelado']);}
+/* Limpeza auditável dos recibos fantasma REC-2026-0001 e REC-2026-0002
+   (18/12/2026): o Maikon só visualizou a prévia e o sistema registrou os
+   dois sem ordem dele. Cancela só registros que batem exatamente com os
+   fantasma conhecidos; nenhum recibo legítimo é tocado. O registro fica
+   guardado com cancelado/motivo, fora de lista, gráfico e pop-up. */
+function rec_limpar_fantasmas(array &$s):bool{
+ $mudou=false;
+ foreach($s as $id=>$r){
+  if(!is_array($r)||rec_cancelado($r))continue;
+  $fantasma=in_array((string)($r['numero']??''),['REC-2026-0001','REC-2026-0002'],true)
+   &&($r['author']??'')==='pimentel'
+   &&($r['patrocinador']??'')==='Patrola Lanches'
+   &&(int)($r['valor_centavos']??0)===20000
+   &&(string)($r['inicio']??'')==='2026-12-18'
+   &&(string)($r['vencimento']??'')==='2027-01-17'
+   &&gmdate('Y-m-d',(int)($r['emissao']??0)-10800)==='2026-12-18';
+  if(!$fantasma)continue;
+  $s[$id]['cancelado']=true;
+  $s[$id]['cancelado_em']=time();
+  $s[$id]['cancelado_motivo']='Recibo fantasma: gerado sem ordem do Maikon ao visualizar a prévia (18/12/2026). Limpeza registrada no Log Mestre.';
+  $s[$id]['visto_admin']=true;
+  $mudou=true;
+ }
+ return $mudou;
+}
+/* Acesso ao registro sempre passando pela limpeza dos fantasma e gravando
+   se ela cancelar algo. */
+function rec_store(string $base,callable $fn):mixed{
+ return pro_store($base,'recibos-patrocinio',function(&$s)use($fn){
+  rec_limpar_fantasmas($s);
+  return $fn($s);
+ },true);
+}
+function rec_limpeza_fantasmas(string $base):void{
+ try{rec_store($base,fn($s)=>null);}catch(Throwable $e){}
+}
 function rec_brl(int $centavos):string{return 'R$ '.number_format($centavos/100,2,',','.');}
 function rec_extenso(int $centavos):string{
  $u=['','um','dois','três','quatro','cinco','seis','sete','oito','nove','dez','onze','doze','treze','catorze','quinze','dezesseis','dezessete','dezoito','dezenove'];
@@ -160,7 +207,7 @@ function rec_montar(array $u,array $authors,array $in):array{
  $recibo=[
   'id'=>bin2hex(random_bytes(16)),
   'author'=>$author,
-  'author_name'=>(string)($authors[$author]['name']??$author),
+  'author_name'=>rec_nome_publico($author,(string)($authors[$author]['name']??$author)),
   'patrocinador'=>$patrocinador,
   'cliente_id'=>$cliente['id'],
   'valor_opcao'=>$opcao,
@@ -180,6 +227,9 @@ function rec_montar(array $u,array $authors,array $in):array{
   'criado_por'=>(string)($u['name']??''),
   'criado_por_admin'=>$admin,
   /* Recibo gerado pelo próprio Maikon não gera pop-up para ele mesmo. */
+  /* Token de idempotência do formulário: reenvio/refresh/clique duplo com
+     o mesmo token devolve o recibo já criado, nunca cria outro. */
+  'idem'=>preg_match('/^[a-f0-9]{32}$/D',(string)($in['idem']??''))===1?(string)$in['idem']:'',
   'visto_admin'=>$admin,
   'visto_em'=>$admin?time():null,
  ];
@@ -187,17 +237,42 @@ function rec_montar(array $u,array $authors,array $in):array{
 }
 function rec_create(string $base,array $u,array $authors,array $in):array{
  $recibo=rec_montar($u,$authors,$in);
- return pro_store($base,'recibos-patrocinio',function(&$s)use($recibo){
+ return rec_store($base,function(&$s)use($recibo){
+  /* Idempotência: mesmo formulário reenviado (refresh, voltar, clique
+     duplo) devolve o recibo já criado, sem registrar outro. */
+  if($recibo['idem']!=='')foreach($s as $r){
+   if(is_array($r)&&!rec_cancelado($r)&&($r['idem']??'')===$recibo['idem']){
+    $r['_duplicado']=true;return rec_normalizar($r);
+   }
+  }
+  /* Trava anti-duplicado (ordem do Maikon, 18/12/2026): não pode gerar 2x
+     o mesmo recibo do mesmo cliente. Se já existe recibo ativo do mesmo
+     patrocinador para o mesmo colunista com vigência sobreposta, bloqueia
+     e devolve o existente para a tela mostrar o número e abrir ele.
+     Renovação de período novo (sem sobreposição) continua permitida. */
+  foreach($s as $r){
+   if(!is_array($r)||rec_cancelado($r))continue;
+   if(($r['author']??'')!==$recibo['author'])continue;
+   $mesmoCliente=($r['cliente_id']??'')!==''&&($r['cliente_id']??'')===$recibo['cliente_id']
+    ||($r['patrocinador']??'')===$recibo['patrocinador'];
+   if(!$mesmoCliente)continue;
+   $sobrepoe=(string)($r['inicio']??'')<=$recibo['vencimento']
+    &&(string)($r['vencimento']??'')>=$recibo['inicio'];
+   if($sobrepoe){$r['_duplicado']=true;return rec_normalizar($r);}
+  }
   pro_need(count($s)<5000,'Limite de recibos registrados atingido. Fale com o Maikon.');
-  $recibo['numero']='REC-'.gmdate('Y',$recibo['emissao']-10800).'-'.str_pad((string)(count($s)+1),4,'0',STR_PAD_LEFT);
+  $maior=0;
+  foreach($s as $r)if(is_array($r)&&preg_match('/-(\d+)$/',(string)($r['numero']??''),$m))$maior=max($maior,(int)$m[1]);
+  $recibo['numero']='REC-'.gmdate('Y',$recibo['emissao']-10800).'-'.str_pad((string)($maior+1),4,'0',STR_PAD_LEFT);
   $s[$recibo['id']]=$recibo;
   return $recibo;
- },true);
+ });
 }
 function rec_list(string $base,array $u,array $authors):array{
  $admin=pro_admin($u);$author=pro_author($u,$authors);
  pro_need($admin||$author!==null,'Acesso restrito a colunistas e ao administrador.');
- $rows=pro_store($base,'recibos-patrocinio',fn($s)=>array_values(array_filter($s,fn($r)=>$admin||($r['author']??'')===$author)));
+ $rows=rec_store($base,fn($s)=>array_values(array_filter($s,fn($r)=>is_array($r)&&!rec_cancelado($r)&&($admin||($r['author']??'')===$author))));
+ $rows=array_map('rec_normalizar',$rows);
  usort($rows,fn($a,$b)=>($b['emissao']??0)<=>($a['emissao']??0));
  return $rows;
 }
@@ -206,21 +281,23 @@ function rec_get(string $base,array $u,array $authors,string $id):?array{
  return null;
 }
 function rec_unseen(string $base):array{
- $rows=pro_store($base,'recibos-patrocinio',fn($s)=>array_values(array_filter($s,fn($r)=>empty($r['visto_admin']))));
+ $rows=rec_store($base,fn($s)=>array_values(array_filter($s,fn($r)=>is_array($r)&&!rec_cancelado($r)&&empty($r['visto_admin']))));
+ $rows=array_map('rec_normalizar',$rows);
  usort($rows,fn($a,$b)=>($a['emissao']??0)<=>($b['emissao']??0));
  return $rows;
 }
 function rec_mark_seen(string $base,string $id):bool{
- return pro_store($base,'recibos-patrocinio',function(&$s)use($id){
+ return rec_store($base,function(&$s)use($id){
   if(!isset($s[$id]))return false;
   $s[$id]['visto_admin']=true;$s[$id]['visto_em']=time();
   return true;
- },true);
+ });
 }
 /* $previewForm: campos do formulário + csrf para a prévia (botão Visualizar
    ao lado do Gerar). Na prévia não há número, impressão nem compartilhar —
    só voltar a editar ou gerar direto com os mesmos dados. */
-function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?array $previewForm=null):string{
+function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?array $previewForm=null,?string $aviso=null):string{
+ $r=rec_normalizar($r);
  $previa=$previewForm!==null;
  $emissao=(new DateTimeImmutable('@'.(int)$r['emissao']))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y');
  $pagina=($r['pagina']??'')!==''?' Página exclusiva do patrocinador: portal.livresom.com'.rec_h($r['pagina']).'.':'';
@@ -247,6 +324,7 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .'@media(max-width:560px){body{padding:10px}.folha{padding:22px 18px}th{width:130px}.valor{font-size:25px}}'
  .'@page{size:A4;margin:16mm}@media print{body{background:#fff;color:#16191f;padding:0}.folha{background:#fff;color:#16191f;border:0;border-radius:0;max-width:none;padding:0}.acoes,.previa-aviso{display:none}}'
  .'</style></head><body>'
+ .($aviso!==null&&$aviso!==''?'<div class="previa-aviso">'.rec_h($aviso).'</div>':'')
  .($previa?'<div class="previa-aviso">👁 Prévia — este recibo ainda NÃO foi gerado. Confira os dados: nada foi gravado e nenhum aviso foi enviado.</div>':'')
  .'<main class="folha">'
  .'<div class="topo"><div class="marca">PORTAL <span>LIVRESOM</span></div><div class="sub">portal.livresom.com · O jornal do sul de Santa Catarina — região da AMESC</div></div>'
@@ -270,9 +348,9 @@ function rec_render_html(array $r,bool $print=false,?string $shareCsrf=null,?arr
  .'</main>'
  .($previa
   ?'<div class="acoes"><a class="sec" href="/control-center/recibos.php'.(($previewForm['author']??'')!==''?'?author='.rawurlencode((string)$previewForm['author']):'').'" onclick="if(history.length>1){history.back();return false}">✏️ Voltar a editar</a>'
-   .'<form method="post" action="/control-center/recibos.php">'
+   .'<form method="post" action="/control-center/recibos.php" onsubmit="var b=this.querySelector(\'button[type=submit]\');if(b){if(b.disabled)return false;b.disabled=true;b.textContent=\'Gerando…\'}">'
    .implode('',array_map(fn($k)=>'<input type="hidden" name="'.rec_h($k).'" value="'.rec_h((string)($previewForm[$k]??'')).'">',
-     ['csrf','author','cliente','valor_opcao','valor','pct_dinheiro','pct_permuta','inicio','vencimento']))
+     ['csrf','author','cliente','valor_opcao','valor','pct_dinheiro','pct_permuta','inicio','vencimento','idem']))
    .'<input type="hidden" name="action" value="create"><button type="submit">🧾 Gerar recibo</button></form></div>'
   :'<div class="acoes"><button type="button" onclick="window.print()">🖨 Imprimir</button>'
    .($shareCsrf!==null?'<button type="button" class="rec-share-btn" data-id="'.rec_h($r['id']).'">↗ Compartilhar</button>':'')
@@ -318,7 +396,7 @@ function rec_financeiro_html(array $rows,bool $admin):string{
   .'<div class="vazio">Nenhum patrocínio registrado ainda.<br>Quando um recibo for gerado, o gráfico aparece aqui com os valores de verdade.</div></section>';
  }
  $total=0;$portal=0;$colunista=0;$dinheiro=0;$permuta=0;$meses=[];$patrocinadores=[];$porAutor=[];
- foreach($rows as $r){
+ foreach($rows as $r){$r=rec_normalizar($r);
   $v=(int)($r['valor_centavos']??0);$p=(int)($r['portal_centavos']??0);$c=(int)($r['colunista_centavos']??0);
   $total+=$v;$portal+=$p;$colunista+=$c;
   $comp=rec_comp($r);$dinheiro+=$comp['dinheiro_centavos'];$permuta+=$comp['permuta_centavos'];
@@ -382,7 +460,7 @@ function rec_financeiro_html(array $rows,bool $admin):string{
  if(!$proximos)$html.='<p class="muted">Nenhum patrocínio vigente no momento.</p>';
  else{
   $html.='<div class="scroll"><table><tr><th>Vencimento</th><th>Patrocinador</th>'.($admin?'<th>Colunista</th>':'').'<th>Valor</th></tr>';
-  foreach(array_slice($proximos,0,5) as $r){
+  foreach(array_slice($proximos,0,5) as $r){$r=rec_normalizar($r);
    $dias=(int)(new DateTimeImmutable($hoje,$tz))->diff(new DateTimeImmutable((string)$r['vencimento'],$tz))->format('%a');
    $quando=$dias===0?'hoje':($dias===1?'amanhã':'em '.$dias.' dias');
    $html.='<tr><td>'.rec_data_br((string)$r['vencimento']).' ('.$quando.')</td><td>'.rec_h($r['patrocinador']).'</td>'
@@ -410,18 +488,18 @@ function rec_share_link(string $base,array $u,array $authors,string $id):array{
  pro_need($r!==null,'Recibo não encontrado.');
  if(empty($r['share_token'])){
   $token=bin2hex(random_bytes(24));
-  $r=pro_store($base,'recibos-patrocinio',function(&$s)use($id,$token){
+  $r=rec_store($base,function(&$s)use($id,$token){
    if(empty($s[$id]['share_token']))$s[$id]['share_token']=$token;
    return $s[$id];
-  },true);
+  });
  }
  $url='https://portal.livresom.com/control-center/recibos.php?compartilhado='.$r['share_token'];
  return ['url'=>$url,'texto'=>rec_share_texto($r,$url),'titulo'=>'Recibo de patrocínio '.($r['numero']??'').' — Portal LivreSom'];
 }
 function rec_by_token(string $base,string $token):?array{
  if(preg_match('/^[a-f0-9]{48}$/D',$token)!==1)return null;
- $rows=pro_store($base,'recibos-patrocinio',fn($s)=>array_values(array_filter($s,fn($r)=>isset($r['share_token'])&&hash_equals((string)$r['share_token'],$token))));
- return $rows[0]??null;
+ $rows=rec_store($base,fn($s)=>array_values(array_filter($s,fn($r)=>is_array($r)&&!rec_cancelado($r)&&isset($r['share_token'])&&hash_equals((string)$r['share_token'],$token))));
+ return isset($rows[0])?rec_normalizar($rows[0]):null;
 }
 /* JS do botão Compartilhar: compartilhamento nativo do aparelho quando existe;
    sem ele, opções claras de WhatsApp e copiar link. O link só é criado no
