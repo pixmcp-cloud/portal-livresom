@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:00:00-03:00</news:publication_date>
+      <news:title>Criciúma: Cantata de Natal encerra o Natal da Gente neste domingo (20), às 18h, na Praça Nereu Ramos</news:title>
+      <news:keywords>Criciúma, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:00:00-03:00</news:publication_date>
+      <news:title>Torres fiscaliza 15 quiosques do calçadão da Praia Grande antes da temporada de verão</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:00:00-03:00</news:publication_date>
+      <news:title>Sombrio anuncia ambulância nova e R$ 4 milhões do Estado para o pronto-socorro do Hospital Dom Joaquim</news:title>
+      <news:keywords>Sombrio, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.html</loc>
     <news:news>
       <news:publication>

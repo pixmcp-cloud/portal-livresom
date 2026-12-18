@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 14:09:19 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:01:45 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio anuncia ambulância nova e R$ 4 milhões do Estado para o pronto-socorro do Hospital Dom Joaquim</title>
+<link>https://portal.livresom.com/noticias/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.html</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Sombrio</category>
+<description>Anúncio foi feito nesta sexta-feira (18) pela prefeita Gislaine Cunha; pacote inclui ainda um trator para corte de grama destinado ao esporte do município. Sombrio vai ganhar uma ambulância nova. A prefeita Gislaine Cunha anunciou nesta sexta-feira (18) a autorização para a compra do veículo com recurso do Governo do Estado, reforçando o transporte de pacientes da rede municipal de saúde.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp" length="118106" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Torres fiscaliza 15 quiosques do calçadão da Praia Grande antes da temporada de verão</title>
+<link>https://portal.livresom.com/noticias/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.html</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Torres</category>
+<description>Diretoria de Fiscalização e Vigilância Sanitária vistoriaram nesta sexta-feira (18) as normas tributárias e sanitárias dos estabelecimentos da orla. Quem for aproveitar a orla de Torres neste verão vai encontrar os quiosques do calçadão da Praia Grande fiscalizados. Nesta sexta-feira (18), equipes da Diretoria de Fiscalização e da Vigilância Sanitária do município realizaram uma ação conjunta e vistoriaram 15 estabelecimentos ao longo do calçadão.</description>
+<enclosure url="https://portal.livresom.com/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp" length="113338" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Criciúma: Cantata de Natal encerra o Natal da Gente neste domingo (20), às 18h, na Praça Nereu Ramos</title>
+<link>https://portal.livresom.com/noticias/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.html</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cultura</category>
+<category>Criciúma</category>
+<description>Espetáculo gratuito reúne corais da região por cerca de duas horas, com encerramento do Coral Show Criança Feliz; Rua da Neve segue até o dia 23. ⏳ Agenda do fim de semana: a Cantata de Natal encerra a programação do Natal da Gente de Criciúma neste domingo (20), às 18h, na Praça Nereu Ramos, no Centro. A entrada é gratuita e o espetáculo dura cerca de duas horas.</description>
+<enclosure url="https://portal.livresom.com/images/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.webp" length="116450" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Verão no Sul de SC deve ter chuva perto da média, mesmo com El Niño muito forte, prevê a Defesa Civil</title>
 <link>https://portal.livresom.com/noticias/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.html</link>
@@ -575,42 +611,6 @@
 <description>Comemoração preparada pelos profissionais do Centro de Atenção Psicossocial teve decoração temática e um par de tênis de presente. Um aniversário com bolo, decoração de rock e discos de vinil marcou a rotina do Centro de Atenção Psicossocial, o CAPS, de Sombrio. A equipe do serviço organizou a comemoração para um dos pacientes acompanhados há mais tempo pela unidade, que ainda recebeu um par de tênis de presente.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-caps-aniversario-paciente-rock-vinil-cuidado.webp" length="88900" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-caps-aniversario-paciente-rock-vinil-cuidado.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Ambulantes do Arroio do Silva devem regularizar a atuação para a temporada de verão; licença é pedida na Prefeitura</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-ambulantes-regularizar-temporada-verao-decreto-188.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-ambulantes-regularizar-temporada-verao-decreto-188.html</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Balneário Arroio do Silva</category>
-<description>Decreto nº 188/2026 vale até 28 de fevereiro de 2027, exige crachá de identificação e proíbe a atividade na área central da orla. ⏳ Validade deste serviço: regras da temporada de verão 2026/2027, válidas até 28 de fevereiro de 2027, conforme o Decreto nº 188/2026 da Prefeitura de Balneário Arroio do Silva.</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-ambulantes-regularizar-temporada-verao-decreto-188.webp" length="108854" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/arroio-do-silva-ambulantes-regularizar-temporada-verao-decreto-188.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Prefeitura do Arroio do Silva terá horários diferenciados no fim de ano; veja os dias de expediente e feriado</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-prefeitura-horarios-fim-de-ano-natal-aniversario.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-prefeitura-horarios-fim-de-ano-natal-aniversario.html</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Balneário Arroio do Silva</category>
-<description>Atendimento fecha mais cedo na véspera de Natal e no dia 31, e não há expediente no Natal, no ponto facultativo e no aniversário do município. ⏳ Validade deste serviço: horários de fim de ano da Prefeitura de Balneário Arroio do Silva, de 24 a 31 de dezembro de 2026. A Prefeitura de Balneário Arroio do Silva divulgou os horários de atendimento ao público no período de fim de ano, com alterações por causa do Natal e do aniversário do município. Quem precisa resolver algum serviço municipal deve se programar.</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-prefeitura-horarios-fim-de-ano-natal-aniversario.webp" length="118612" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/arroio-do-silva-prefeitura-horarios-fim-de-ano-natal-aniversario.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota recebe o 2º Hard Roía nos dias 19 e 20 de dezembro no Estádio Domingos da Silva</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.html</guid>
-<pubDate>Thu, 17 Dec 2026 11:37:00 -0300</pubDate>
-<dc:creator>Jorge Pimentel</dc:creator>
-<category>Esporte</category>
-<category>Balneário Gaivota</category>
-<description>Enduro para trilheiros reúne pilotos de várias cidades da região no sábado e no domingo, com Circuito Kids, show à noite e competições a partir das 9h30 de domingo. ⏳ Validade desta agenda: 2º Hard Roía no sábado e no domingo, 19 e 20 de dezembro de 2026, no Estádio Municipal Domingos da Silva, em Balneário Gaivota.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.webp" length="104306" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
