@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 17 Dec 2026 21:04:36 -0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:21:52 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</title>
+<link>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</guid>
+<pubDate>Thu, 17 Dec 2026 21:20:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Balneário Gaivota</category>
+<description>Entrega das chaves está marcada para as 10h, na Avenida Beira-Mar, no Centro; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e do mar. ⏳ Validade deste aviso: entrega das chaves marcada para terça-feira, 22/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura de Balneário Gaivota.</description>
+<enclosure url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-20261217.webp" length="117082" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-20261217.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Aluno de Praia Grande conquista medalha de ouro estadual e nacional na OBMEP</title>
 <link>https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</link>
@@ -539,18 +551,6 @@
 <description>Melhorias na rede de distribuição reduzem a pressão a partir das 18h de quinta (17), com possibilidade de falta de água a partir das 23h; normalização prevista até as 8h de sexta (18). ⏳ Validade deste aviso: das 18h de quinta-feira (17/12/2026) às 8h de sexta-feira (18/12/2026), conforme a Sombrio Saneamento. Depois disso, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/equipe-saneamento-obra-noturna-rede-agua-20261216.webp" length="112228" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/equipe-saneamento-obra-noturna-rede-agua-20261216.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</title>
-<link>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</guid>
-<pubDate>Wed, 16 Dec 2026 20:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Gaivota</category>
-<description>Entrega das chaves está marcada para as 10h, na Avenida Beira-Mar, no Centro; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e do mar. ⏳ Validade deste aviso: entrega marcada para terça-feira, 22/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura de Balneário Gaivota.</description>
-<enclosure url="https://portal.livresom.com/images/posto-guarda-vidas-beira-mar-amanhecer-20261216.webp" length="112546" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/posto-guarda-vidas-beira-mar-amanhecer-20261216.webp" medium="image" type="image/webp"/>
 </item>
 <item>
 <title>Esquema de falsos roubos contra bancos e seguradoras passaria de R$ 500 mil, aponta investigação da DIC de Araranguá</title>
