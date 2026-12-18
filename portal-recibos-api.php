@@ -22,6 +22,9 @@ try{
   'colunista'=>rec_nome_publico((string)($r['author']??''),(string)$r['author_name']),
   'valor'=>rec_brl((int)$r['valor_centavos']),
   'portal'=>rec_brl((int)$r['portal_centavos']),
+  'comissao'=>rec_brl((int)$r['colunista_centavos']),
+  'frente'=>rec_frente($r),
+  'status'=>rec_frente($r)!=='coluna'?(($r['status_publicacao']??'')==='liberado'?'liberado':'aguardando_pagamento'):'publicado',
   'vencimento'=>rec_data_br((string)$r['vencimento']),
   'composicao'=>rec_comp_texto($r),
  ],rec_unseen($base));
