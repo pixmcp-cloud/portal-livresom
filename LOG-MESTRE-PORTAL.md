@@ -5353,3 +5353,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 19:34 (Brasília) — Tarjas grandes de cancelamento e adiamento nos ingressos (LIA)
 - Por pedido de Maikon, o gerador de Shows desenha no topo do PNG uma tarja larga para CANCELADO (vermelha) ou ADIADO (âmbar), sem cobrir artista, motivo, nova data ou link. A mudança se aplica também aos futuros cards com esses avisos. Os confirmados, o botão “Bora?”, os dados, os três controles, o player, a capa, o feed e o rodapé permanecem iguais. QA em quatro larguras e validações oficiais antes da publicação.
+
+
+## 2026-12-19 19:40 (Brasília) — Carimbo central nos ingressos com aviso (LIA)
+- A pedido de Maikon, a tarja superior foi substituída por carimbo grande, inclinado e de borda dupla sobre o centro do PNG. CANCELADO e ESGOTADO em vermelho, ADIADO em âmbar. O aviso pode cobrir os dados na imagem; a descrição no portal e o link do evento permanecem. ESGOTADO exige marca ou rótulo editorial explícito: não foi atribuído a nenhum evento atual.
+- Validado em 320, 390, 768 e 1366 px, incluindo eventos cancelado e adiado reais, esgotado simulado e confirmados sem carimbo. Não modifica programação, capa, feed, rodapé, player, nem os três botões da prévia.

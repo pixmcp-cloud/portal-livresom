@@ -19,7 +19,11 @@
     const extra = clean(card.querySelector('.pl-free, .pl-paid'));
     const actual = card.querySelector('img');
     const source = clean(card.querySelector('.pl-fonte'));
-    const state = card.classList.contains('adiado-card') ? 'ADIADO' : card.classList.contains('pl-cancel') ? 'CANCELADO' : '';
+    const marker = (card.dataset.plEventStatus || '').trim().toUpperCase();
+    const sold = /^(?:ingressos?\s+)?esgotados?[.!]?$/i.test(extra);
+    const explicit = ['CANCELADO','ADIADO','ESGOTADO'].includes(marker) ? marker : '';
+    const state = card.classList.contains('adiado-card') ? 'ADIADO' :
+      card.classList.contains('pl-cancel') ? 'CANCELADO' : explicit || (sold ? 'ESGOTADO' : '');
     if (!heading || !date || !detail) return null;
     let anchor = card.id;
     if (!anchor) {
@@ -88,6 +92,38 @@
     const sw = w/s, sh = h/s;
     c.drawImage(img, (img.naturalWidth-sw)/2, (img.naturalHeight-sh)*.44, sw, sh, x, y, w, h);
   }
+  function paintStamp(c, state) {
+    const plate = document.createElement('canvas');
+    plate.width = 920;
+    plate.height = 244;
+    const ink = plate.getContext('2d');
+    if (!ink) return;
+    const color = state === 'ADIADO' ? '#8d470d' : state === 'CANCELADO' ? '#b31230' : '#d01834';
+    ink.fillStyle = '#fff6e8';
+    ink.fillRect(0,0,920,244);
+    ink.strokeStyle = color;
+    ink.lineWidth = 14;
+    rounded(ink,10,10,900,224,21);
+    ink.stroke();
+    ink.lineWidth = 4;
+    rounded(ink,29,29,862,186,13);
+    ink.stroke();
+    ink.textAlign = 'center';
+    write(ink,state,460,168,812,131,'Impact, Arial Black, sans-serif',color,900);
+    // A little uneven ink, without sacrificing legibility at thumbnail size.
+    ink.fillStyle = '#fff6e8';
+    for (let i=0;i<103;i++) {
+      const x=(i*89+11)%882+19, y=(i*47+5)%206+19;
+      ink.fillRect(x,y,2+i%6,1+i%3);
+    }
+    c.save();
+    c.translate(W/2,H/2);
+    c.rotate(-.205);
+    c.shadowColor='#060408aa'; c.shadowBlur=30; c.shadowOffsetY=8;
+    c.drawImage(plate,-460,-122);
+    c.restore();
+  }
+
   function render(event, img) {
     const canvas = document.createElement('canvas');
     canvas.width = W; canvas.height = H;
@@ -122,18 +158,7 @@
     c.strokeStyle='#e7bc8163';c.lineWidth=1;rounded(c,54,54,1172,612,22);c.stroke();
     write(c,'P O R T A L',104,111,110,22,sans,ivory,800);
     write(c,'L I V R E S O M',224,111,160,22,sans,'#ff6b64',800);
-    if (event.state) {
-      const canceled = event.state === 'CANCELADO';
-      c.fillStyle = canceled ? '#b51d3b' : '#ffce76';
-      rounded(c,104,128,840,50,9);
-      c.fill();
-      c.save();
-      c.textAlign = 'center';
-      write(c,event.state,524,163,810,32,sans,canceled?'#ffffff':'#291826',800);
-      c.restore();
-    } else {
-      write(c,'E V E N T O S  E  S H O W S',104,164,355,21,sans,gold,800);
-    }
+    write(c,'E V E N T O S  E  S H O W S',104,164,355,21,sans,gold,800);
     c.font='700 78px '+serif;
     const short=c.measureText(event.heading).width<855;
     const ht=short?[event.heading]:wrap(c,event.heading,850,2);
@@ -180,6 +205,7 @@
     for (const y of [39,681]) {c.beginPath();c.arc(985,y,22,0,Math.PI*2);c.fillStyle=outer;c.fill();c.strokeStyle='#b58d58';c.stroke();}
     c.restore();
     c.strokeStyle='#c79a64';rounded(c,40,40,1200,640,33);c.stroke();
+    if (event.state) paintStamp(c,event.state);
     return canvas;
   }
   function png(event, img) {
