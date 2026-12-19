@@ -1,53 +1,53 @@
 {
- "edition": "2026-12-18",
+ "edition": "2026-12-19",
  "signs": {
   "aries": {
-   "src": "/audios/horoscopo/2026-12-18/aries.mp3",
-   "seconds": 64.04
+   "src": "/audios/horoscopo/2026-12-19/aries.mp3",
+   "seconds": 57.26
   },
   "touro": {
-   "src": "/audios/horoscopo/2026-12-18/touro.mp3",
-   "seconds": 60.05
+   "src": "/audios/horoscopo/2026-12-19/touro.mp3",
+   "seconds": 59.08
   },
   "gemeos": {
-   "src": "/audios/horoscopo/2026-12-18/gemeos.mp3",
-   "seconds": 56.74
+   "src": "/audios/horoscopo/2026-12-19/gemeos.mp3",
+   "seconds": 51.28
   },
   "cancer": {
-   "src": "/audios/horoscopo/2026-12-18/cancer.mp3",
-   "seconds": 57.27
+   "src": "/audios/horoscopo/2026-12-19/cancer.mp3",
+   "seconds": 54.97
   },
   "leao": {
-   "src": "/audios/horoscopo/2026-12-18/leao.mp3",
-   "seconds": 71.91
+   "src": "/audios/horoscopo/2026-12-19/leao.mp3",
+   "seconds": 60.68
   },
   "virgem": {
-   "src": "/audios/horoscopo/2026-12-18/virgem.mp3",
-   "seconds": 58.42
+   "src": "/audios/horoscopo/2026-12-19/virgem.mp3",
+   "seconds": 63.04
   },
   "libra": {
-   "src": "/audios/horoscopo/2026-12-18/libra.mp3",
-   "seconds": 59.52
+   "src": "/audios/horoscopo/2026-12-19/libra.mp3",
+   "seconds": 60.71
   },
   "escorpiao": {
-   "src": "/audios/horoscopo/2026-12-18/escorpiao.mp3",
-   "seconds": 58.14
+   "src": "/audios/horoscopo/2026-12-19/escorpiao.mp3",
+   "seconds": 59.42
   },
   "sagitario": {
-   "src": "/audios/horoscopo/2026-12-18/sagitario.mp3",
-   "seconds": 68.12
+   "src": "/audios/horoscopo/2026-12-19/sagitario.mp3",
+   "seconds": 58.45
   },
   "capricornio": {
-   "src": "/audios/horoscopo/2026-12-18/capricornio.mp3",
-   "seconds": 59.28
+   "src": "/audios/horoscopo/2026-12-19/capricornio.mp3",
+   "seconds": 57.22
   },
   "aquario": {
-   "src": "/audios/horoscopo/2026-12-18/aquario.mp3",
-   "seconds": 60.53
+   "src": "/audios/horoscopo/2026-12-19/aquario.mp3",
+   "seconds": 49.83
   },
   "peixes": {
-   "src": "/audios/horoscopo/2026-12-18/peixes.mp3",
-   "seconds": 59.21
+   "src": "/audios/horoscopo/2026-12-19/peixes.mp3",
+   "seconds": 60.42
   }
  }
 }
