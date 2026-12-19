@@ -4956,3 +4956,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Print do Maikon circulando linha de texto de contatos acima da seção Redes sociais: linha "WhatsApp · Instagram · E-mail · Site" removida de internet-globo-on.html, mantidos só os botões com logos.
 - Varredura da página: demais repetições são intencionais (botões Ligar/WhatsApp no hero e fechamento, flutuante arrastável, cidades no hero/stats/seção) — sem outra redundância do mesmo tipo.
 - Commit c67f3d0 na main.
+
+## 2026-12-19 14:29 (Brasília) — Globo On: título Redes sociais sem emoticon (Muse)
+- Correção do Maikon às 14:28 ("tire o emoticon de telefone pra não quebrar a palavra globo on q o on ficou em baixo"): removido o 📱 do título "Redes sociais da Globo On" em internet-globo-on.html e "Globo On" protegido com white-space:nowrap para não quebrar no mobile.
+- Varredura dos demais títulos da página: "O que a Globo On oferece" recebeu a mesma proteção nowrap em "Globo On"; títulos de seção com text-wrap:balance para quebra bonita. Demais títulos quebram em fronteira de palavra, sem isolar palavra.
+- Commit 7b2b0e3 na main.
