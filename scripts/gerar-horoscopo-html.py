@@ -52,8 +52,8 @@ def build_section(data):
         parts.append("    </article>")
     parts.append("  </div>")
     parts.append(
-        '  <p class="source">Fonte: <a href="https://joaobidu.com.br/horoscopo-do-dia/" '
-        'target="_blank" rel="noopener">João Bidu — Horóscopo do dia</a> · '
+        '  <p class="source">Previsão da taróloga do Portal LivreSom, a partir do '
+        'céu do dia (referência: Astrolink) · '
         f"atualizado em {htmlmod.escape(data_txt)}</p>"
     )
     parts.append("</section>")
