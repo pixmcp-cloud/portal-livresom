@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 19 Dec 2026 09:05:28 -0300</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:03:05 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Timbé do Sul: Os Compadres vencem o União FC por 2 a 1 e conquistam o Campeonato Municipal de Futebol Suíço</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico.html</guid>
+<pubDate>Sat, 19 Dec 2026 10:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Esporte</category>
+<category>Timbé do Sul</category>
+<description>Eduardo, camisa 3, marcou os dois gols do título ainda no primeiro tempo da final no Clube 27; Deivid diminuiu para o União no segundo tempo. A equipe Os Compadres é a campeã do Campeonato Municipal de Futebol Suíço Masculino 2026 de Timbé do Sul. Na final disputada no Clube 27, o time venceu o União FC por 2 a 1, segundo a Prefeitura, que divulgou o resultado na manhã deste sábado (19).</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico.webp" length="119642" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: sábado de chuva e temporais em Sombrio e Balneário Gaivota, com melhora no domingo — 19/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-19.html</link>
@@ -599,18 +611,6 @@
 <description>Entrega das chaves está marcada para as 10h, na Avenida Beira-Mar, no Centro; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e do mar. ⏳ Validade deste aviso: inauguração do Posto de Guarda-Vidas Central de Balneário Gaivota marcada para segunda-feira, 21/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura. Depois do ato, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-20261217.webp" length="117082" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-20261217.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Aluno de Praia Grande conquista medalha de ouro estadual e nacional na OBMEP</title>
-<link>https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.html</guid>
-<pubDate>Thu, 17 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Educação</category>
-<category>Praia Grande</category>
-<description>Davi Pauly Hayashida, do 7º ano da Escola Leonardo Pedro Thomaz, ficou em 9º lugar em Santa Catarina e recebeu homenagem da Educação nesta quinta-feira (17). Praia Grande tem um medalhista de ouro na matemática. Davi Pauly Hayashida, aluno do 7º ano A da Escola Básica Municipal Leonardo Pedro Thomaz, conquistou medalha de ouro na classificação estadual da 21ª Olimpíada Brasileira de Matemática das Escolas Públicas, a OBMEP, com o 9º lugar em Santa Catarina, segundo a Prefeitura de Praia Grande.</description>
-<enclosure url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" length="69570" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

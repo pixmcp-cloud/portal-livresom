@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico",
+    "titulo": "Timbé do Sul: Os Compadres vencem o União FC por 2 a 1 e conquistam o Campeonato Municipal de Futebol Suíço",
+    "subtitulo": "Eduardo, camisa 3, marcou os dois gols do título ainda no primeiro tempo da final no Clube 27; Deivid diminuiu para o União no segundo tempo",
+    "resumo": "Os Compadres venceram o União FC por 2 a 1 na final do Clube 27 e conquistaram o Campeonato Municipal de Futebol Suíço Masculino 2026 de Timbé do Sul, segundo a Prefeitura",
+    "cidade": "Timbé do Sul",
+    "cidade_key": "timbe-do-sul",
+    "cidades_keys": [
+      "timbe-do-sul"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "data": "2026-12-19",
+    "hora": "10:00",
+    "imagem": "timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Time amador comemorando com troféu erguido em gramado sintético à noite, com torcida atrás do alambrado",
+    "fonte_nome": "Prefeitura de Timbé do Sul",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 295,
+    "label": "Esporte · Timbé do Sul · 19/12, 10:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "A equipe Os Compadres é a campeã do Campeonato Municipal de Futebol Suíço Masculino 2026 de Timbé do Sul. Na final disputada no Clube 27, o time venceu o União FC por 2 a 1, segundo a Prefeitura, que divulgou o resultado na manhã deste sábado (19).",
+      "O título foi construído ainda no primeiro tempo: Eduardo, camisa 3 d'Os Compadres, marcou os dois gols da equipe. No segundo tempo, Deivid, camisa 3 do União FC, diminuiu o placar, mas não foi suficiente para tirar a taça dos campeões.",
+      "A competição foi promovida pela Prefeitura, por meio da Secretaria Municipal de Turismo, Esporte e Cultura, e levou o nome de Ederaldo Iduino Mondardo, o \"Delo\", em homenagem à contribuição dele ao esporte e à educação do município.",
+      "Nas premiações individuais, Ismael Maffiolette, d'Os Compadres, foi o goleiro menos vazado do campeonato, e Angio Grigio, do Molha Coco, terminou como artilheiro. Prestigiaram a final o prefeito Vilmar Maffiolette, o vice-prefeito Gilberto Moro, vereadores e o secretário Edemilson Mondardo, irmão do homenageado.",
+      "Serviço — o quê: final do Campeonato Municipal de Futebol Suíço Masculino 2026 de Timbé do Sul. Onde: Clube 27, em Timbé do Sul. Resultado: Os Compadres 2 a 1 União FC, com dois gols de Eduardo e um de Deivid."
+    ]
+  },
+  {
     "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
     "titulo": "Sombrio e Balneário Gaivota entram em alerta laranja de tempestade neste sábado (19), até 23h59",
     "subtitulo": "Aviso de perigo do INMET inclui Sombrio, Gaivota e Arroio do Silva, com chuva de até 100 mm no dia, ventos de 60 a 100 km/h e risco de granizo; melhora vem no domingo (20)",
