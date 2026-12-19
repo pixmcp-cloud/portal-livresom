@@ -155,3 +155,8 @@ não são autorização permanente.
 - **Confirmação Google/Meta:** passar o número exato ao Maikon assim que aparecer, antes de ele perguntar; nunca disparar o prompt sem já ter o número.
 - **Bom Dia AMESC:** data em tamanho normal/bem legível (não menor), um pouco acima da linha da curva da Terra, inteira na área segura e legível na miniatura.
 - **Não ficar citando as palavras do Maikon de volta** nas respostas; aplicar a regra sem repetir a frase dele.
+
+## 2026-12-19 18:24 (Brasília) — Feed GPT conferido intacto e base local antiga eliminada (Muse)
+- Prova: comparação GitHub entre o commit anterior ao destaque de shows (8e48e5c) e a main atual mostra diferença SOMENTE no LOG-MESTRE-PORTAL.md (+9 linhas); index.html, feed, capa e identidade idênticos ao estado anterior às 18:21. Ao vivo: home HTTP 200 sem portal-destaque-shows (0 ocorrências), JS do destaque 404, scripts do feed GPT presentes (portal-capa-editorial, portal-capa-campanha, portal-destaque-coluna), Alpha/coluna/botões de serviços presentes. Mudanças do GPT NÃO foram eliminadas.
+- Regra permanente (ordem do Maikon): eliminar feed/cópias antigas da base local para nunca restaurar velho; a estrutura correta atual da main é a referência única. Cópias locais antigas de 10-12/12 removidas da base de trabalho (lixeira recuperável): portal-livresom-backup-20261210-2049, portal-livresom-backup-imagens-20261212, portal-livresom-repo-20261210, portal-livresom-sync-20261210, portal-livresom-git e portal-livresom.zip. Histórico Git e Log Mestre preservados, nada apagado do repositório.
+- Comentário do Maikon sobre algo estar apagado/fraco NÃO é ordem de mudar site/feed; mudança estrutural/visual só com ordem direta dele.
