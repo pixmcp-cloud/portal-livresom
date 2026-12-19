@@ -339,7 +339,7 @@
   },
   {
    "alt": "Globo On INTERNET — ligue grátis 0800 042 0474",
-   "ativo": false,
+   "ativo": true,
    "cta": "Conhecer",
    "duracao": 3,
    "espacos": [
@@ -348,9 +348,9 @@
    ],
    "href": "/internet-globo-on.html",
    "id": "globo-on-internet",
-   "imagem": "/banner-globo-on-internet-3d-20261219-1200.webp",
+   "imagem": "/banner-globo-on-internet-gigante-1200.webp",
    "rotulo": "Internet da região",
-   "srcset": "/banner-globo-on-internet-3d-20261219-800.webp 800w, /banner-globo-on-internet-3d-20261219-1200.webp 1200w, /banner-globo-on-internet-3d-20261219.webp 1600w",
+   "srcset": "/banner-globo-on-internet-gigante-800.webp 800w, /banner-globo-on-internet-gigante-1200.webp 1200w, /banner-globo-on-internet-gigante.webp 1493w",
    "sub": "Fibra óptica em Sombrio, Gaivota, Araranguá e Arroio do Silva — ligue grátis 0800 042 0474",
    "tema": "verde",
    "titulo": "Globo On INTERNET"
