@@ -4999,3 +4999,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 14:55 (Brasília) — Correção visual confirmada no Portal (LIA)
 - Commit `fab7e4b11dd3147c72d100ffd3b3f39ac597d4b9` servido no endereço oficial. HTML público aponta para as versões `20261219-cards1`; os arquivos CSS/JS no ar têm o mesmo conteúdo da cópia aprovada em 320/390/768/1366. Links de utilidade, espaço da Coluna 02 e conteúdo mantidos. Checagem somente leitura agendada após a próxima edição para detectar nova regressão.
+
+
+## 2026-12-19 14:56 (Brasília) — Congelamento do padrão do feed (LIA)
+- Ordem de Maikon às 14h55: estabelecer regras para não alterar mais o feed. Nova Regra 02 no Log de Regras e apontamento no AGENTS.md. Edições e correções factuais seguem permitidas; estrutura, visual, comportamentos e dependências compartilhadas que afetem a capa exigem autorização expressa e específica. Capa de referência: fab7e4b, conferida às 14h55. Somente documentação, sem mudar site, código, configuração ou automação editorial.

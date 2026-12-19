@@ -17,6 +17,35 @@ regra por si só.
 - **Escopo técnico:** usar a base oficial mais recente, preservar publicações
   simultâneas da Muse e restringir cada alteração ao escopo autorizado.
 
+## Regra 02 · Feed congelado; edições continuam
+
+**Ordem de Maikon, 19/12/2026 às 14h55 (Brasília).** A regra vale para a Muse, a
+LIA e qualquer agente ou automação. A referência é a capa oficial conferida
+às 14h55, com a correção [`fab7e4b`](https://github.com/pixmcp-cloud/portal-livresom/commit/fab7e4b11dd3147c72d100ffd3b3f39ac597d4b9).
+O commit serve para comparar, **não** para restaurar a home inteira.
+
+- **Pode:** publicar e corrigir matérias, capas, narração, horários e demais dados
+  editoriais pelos fluxos existentes. Atualizar catálogos, RSS, sitemaps e os blocos
+  de conteúdo do gerador, sem alterar HTML estrutural, apresentação ou comportamento.
+- **Não pode:** redesenhar, reordenar ou substituir a capa; trocar estilos, versões,
+  artes institucionais, scripts ou elementos necessários aos componentes do feed.
+  A trava inclui o carrossel de manchetes, os quatro atalhos de serviços, os botões
+  de leitura e áudio, filtros, rádio, arquivo, publicidade e o padrão dos cards.
+  Preservar Alpha em primeiro, a coluna destacada logo depois e Brasil e Mundo
+  separado do feed regional e do RSS. Uma mudança em arquivo compartilhado também
+  está bloqueada se afetar o feed, mesmo quando a tarefa for outra página.
+- **Ao publicar uma edição:** sincronizar com a `main`, conferir que o diff da home
+  contém só os blocos editoriais permitidos e executar as verificações oficiais.
+  Não copiar `index.html` antigo, puxar CSS/JS de prévia, retirar a trava nem alterar
+  o manifesto para aceitar uma divergência. Se o fluxo tentar modificar estrutura,
+  não publicar esse diff e registrar o ponto exato no Log Mestre.
+- **Exceção:** só com autorização expressa e específica de Maikon para a mudança
+  pretendida. A autorização para publicar notícias não serve para mexer no feed.
+  Preparar isoladamente; preservar a edição atual; testar celular, tablet e PC,
+  incluindo o carrossel, os atalhos, a Alpha e a coluna; conferir no endereço
+  oficial assim que publicar. Em caso de regressão, registrar e avisar Maikon,
+  sem fazer uma nova mudança estrutural por conta própria.
+
 ## Ordem permanente de registro e publicação
 
 - Antes de atuar, sincronizar com a main, consultar as regras, ler o histórico pertinente e verificar a versão publicada. Não repetir etapas homologadas.
