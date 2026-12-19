@@ -9,4 +9,10 @@
   <Files "sw.js">
     Header set Cache-Control "no-cache, must-revalidate"
   </Files>
+  <!-- portal-extras.js muda sem trocar o ?v= de 1.700+ páginas antigas:
+       sem revalidar, o celular serve a versão velha do cache e o banner
+       do rodapé volta a ser só texto (Maikon, 19/12/2026 16:58). -->
+  <Files "portal-extras.js">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </Files>
 </IfModule>
