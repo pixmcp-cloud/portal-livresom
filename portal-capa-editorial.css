@@ -228,3 +228,20 @@ html.pl-capa-publicidade-aguarda #inicio .pl-banner-rodape{display:none!importan
 #inicio #news-grid > article.news-card:not(.card-fixado,.pl-coluna-destaque) .ls-favorite {
   grid-column:3;grid-row:4;min-width:44px;min-height:44px;justify-self:center;align-self:center;
 }
+
+/* Atalhos de serviços aprovados em 19/12: mantém a grade 2×2 e o áudio separado. */
+#pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho:is([href="/shows.html"],[href="/agenda.html"],[href="/praias-mares-transito.html"],[href="/utilidade.html"]){
+  flex-direction:column;gap:.18rem;padding:.3rem .35rem;color:#fff;
+  background:radial-gradient(ellipse at 28% 0%,#ffffff35,transparent 56%),linear-gradient(160deg,var(--pl-atalho-topo),var(--pl-atalho-base) 78%);
+  border:1px solid var(--pl-atalho-acento);box-shadow:inset 0 1px #ffffff55,inset 0 -3px #0005,0 3px 5px #071e2966;
+  overflow-wrap:normal;text-shadow:0 1px 2px #0005;
+}
+#pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho::before{
+  content:"";width:1.15rem;height:1.15rem;flex:none;background:var(--pl-atalho-acento);
+  -webkit-mask:var(--pl-atalho-icone) center/contain no-repeat;mask:var(--pl-atalho-icone) center/contain no-repeat;
+}
+#pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho:active{box-shadow:inset 0 2px 6px #0007;}
+#pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/shows.html"]{--pl-atalho-topo:#b51c34;--pl-atalho-base:#660719;--pl-atalho-acento:#ffe39a;--pl-atalho-icone:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M3%208V5h18v3a4%204%200%200%200%200%208v3H3v-3a4%204%200%200%200%200-8Zm11-3v2m0%203v4m0%203v2'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E")}
+#pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/agenda.html"]{--pl-atalho-topo:#5c328f;--pl-atalho-base:#331653;--pl-atalho-acento:#ead2ff;--pl-atalho-icone:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M4%206h16v14H4zM8%204v4m8-4v4M4%2010h16m-12%204h2m4%200h2m-8%203h2'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E")}
+#pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/praias-mares-transito.html"]{--pl-atalho-topo:#006979;--pl-atalho-base:#053945;--pl-atalho-acento:#b4eff7;--pl-atalho-icone:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M3%208c3%200%203-2%206-2s3%202%206%202%203-2%206-2M3%2013c3%200%203-2%206-2s3%202%206%202%203-2%206-2M3%2018c3%200%203-2%206-2s3%202%206%202%203-2%206-2'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E")}
+#pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/utilidade.html"]{--pl-atalho-topo:#1e694d;--pl-atalho-base:#103c2c;--pl-atalho-acento:#c1f3d7;--pl-atalho-icone:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M12%2022s8-4%208-11V5l-8-3-8%203v6c0%207%208%2011%208%2011Zm0-14v8m-4-4h8'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E")}
