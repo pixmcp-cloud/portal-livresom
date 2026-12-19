@@ -29,15 +29,20 @@
 .pl-tels b{display:block;font-size:30px;line-height:1.15;color:#cc0000;white-space:nowrap;margin:6px 0 2px}
 .pl-tels b.long{font-size:clamp(16.5px,4.55vw,23px);letter-spacing:-.01em}
 .pl-tels span{display:block;font-size:13px;font-weight:600;opacity:.85;margin-top:auto;padding-top:6px;line-height:1.35}
-.pl-globo{grid-template-columns:1fr;gap:16px}
-.pl-globo a{border-radius:14px;padding:20px 18px 22px;border:1px solid #0b6e35;background:linear-gradient(180deg,#ffffff,#eef7f0);box-shadow:0 7px 0 #0b6e35,0 16px 28px rgba(0,0,0,.22);transition:transform .08s,box-shadow .08s}
-.pl-globo a:active{transform:translateY(5px);box-shadow:0 2px 0 #0b6e35,0 8px 16px rgba(0,0,0,.2)}
-.pl-globo .nome{font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#0b6e35}
-.pl-globo b.long{font-size:clamp(27px,7.6vw,36px);color:#0a5c2c;margin:8px 0 4px}
-.pl-globo a.wa{background:linear-gradient(180deg,#2ee06f,#1db954);border-color:#0e7a3d;box-shadow:0 7px 0 #0e7a3d,0 16px 28px rgba(0,0,0,.22)}
-.pl-globo a.wa:active{box-shadow:0 2px 0 #0e7a3d,0 8px 16px rgba(0,0,0,.2)}
+.pl-globo{grid-template-columns:1fr;gap:12px}
+.pl-globo a{border-radius:14px;padding:12px 16px 14px;border:1px solid #0b6e35;background:linear-gradient(180deg,#ffffff,#eef7f0);box-shadow:0 6px 0 #0b6e35,0 12px 22px rgba(0,0,0,.2);transition:transform .08s,box-shadow .08s;gap:2px;justify-content:center}
+.pl-globo a:active{transform:translateY(4px);box-shadow:0 2px 0 #0b6e35,0 6px 14px rgba(0,0,0,.18)}
+.pl-globo .nome{margin-top:0;padding-top:0;font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:#0b6e35;line-height:1.2}
+.pl-globo .linha{display:flex;align-items:center;justify-content:center;gap:8px;margin:0;padding:0;opacity:1}
+.pl-globo .linha .nome{margin:0;padding:0}
+.pl-globo .linha svg{width:22px;height:22px;flex:none}
+.pl-globo b.long{font-size:clamp(25px,7vw,32px);color:#0a5c2c;margin:2px 0 0;line-height:1.1}
+.pl-globo a>span:last-child{margin-top:2px;padding-top:0;font-size:12.5px;line-height:1.3}
+.pl-globo a.wa{background:linear-gradient(180deg,#2ee06f,#1db954);border-color:#0e7a3d;box-shadow:0 6px 0 #0e7a3d,0 12px 22px rgba(0,0,0,.2)}
+.pl-globo a.wa:active{box-shadow:0 2px 0 #0e7a3d,0 6px 14px rgba(0,0,0,.18)}
 .pl-globo a.wa .nome{color:#fff}
-.pl-globo a.wa b.long{color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.25)}.pl-grupo{font-family:Georgia,serif;font-size:clamp(19px,3.4vw,25px);margin:26px 0 2px}
+.pl-globo a.wa b.long{color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.25)}
+.pl-grupo{font-family:Georgia,serif;font-size:clamp(19px,3.4vw,25px);margin:26px 0 2px}
 .pl-show{display:grid;grid-template-columns:92px 1fr;gap:16px;border:1px solid #8886;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 8px 22px rgba(0,0,0,.12)}
 .pl-date{background:#111827;color:#fff;border-radius:14px;text-align:center;padding:12px 6px;height:fit-content}
 .pl-date b{display:block;font-size:30px;line-height:1}.pl-date span{font-size:12px;text-transform:uppercase;letter-spacing:.08em}
@@ -61,7 +66,7 @@
 <h3 class="pl-grupo">🏥 Saúde e apoio</h3>
 <div class="pl-tels"><a href="tel:08006435252"><span class="nome">CIATox/SC · intoxicação</span><b class="long">0800 643 5252</b><span>Envenenamento e acidente com animal peçonhento · plantão 24h, gratuito</span></a><a href="tel:136"><span class="nome">Ouvidoria do SUS</span><b>136</b><span>Reclamação e informação sobre atendimento do SUS · seg–sex 8h–20h, sáb 8h–18h</span></a><a href="tel:151"><span class="nome">Procon SC</span><b>151</b><span>Dúvida e orientação do consumidor · ligação gratuita</span></a></div>
 <h3 class="pl-grupo">🌐 Internet e serviços da região</h3>
-<div class="pl-tels pl-globo"><a href="/internet-globo-on.html"><span class="nome">Internet · <span class="nb">GLOBO ON</span></span><b class="long">0800 042 0474</b><span>Fibra óptica no Arroio, Araranguá, Gaivota e Sombrio · toque para ver planos, cobertura e ligar grátis</span></a><a href="https://wa.me/5548998663377?text=Ol%C3%A1%2C%20Globo%20On%21%20Vi%20no%20Portal%20LivreSom%20e%20quero%20consultar%20planos%20e%20cobertura%20de%20internet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener" aria-label="Chamar a Globo On no WhatsApp (48) 99866-3377" class="wa" style="color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span class="nome">WhatsApp · <span class="nb">GLOBO ON</span></span><b class="long" style="color:#fff">(48) 99866-3377</b><span style="opacity:1">Toque para consultar planos e cobertura no seu endereço</span></a></div>
+<div class="pl-tels pl-globo"><a href="/internet-globo-on.html"><span class="nome">Internet · <span class="nb">GLOBO ON</span></span><b class="long">0800 042 0474</b><span>Fibra óptica no Arroio, Araranguá, Gaivota e Sombrio · toque para ver planos, cobertura e ligar grátis</span></a><a href="https://wa.me/5548998663377?text=Ol%C3%A1%2C%20Globo%20On%21%20Vi%20no%20Portal%20LivreSom%20e%20quero%20consultar%20planos%20e%20cobertura%20de%20internet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener" aria-label="Chamar a Globo On no WhatsApp (48) 99866-3377" class="wa" style="color:#fff"><span class="linha"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span class="nome">WhatsApp · <span class="nb">GLOBO ON</span></span></span><b class="long" style="color:#fff">(48) 99866-3377</b><span style="opacity:1">Toque para consultar planos e cobertura no seu endereço</span></a></div>
 <p class="pl-fonte">Números conferidos pela redação em fontes oficiais: Ministério da Saúde, Ministério dos Direitos Humanos e da Cidadania, Polícia Civil de SC, CIATox/SC, Celesc, CASAN, Motiva Costeira, Procon SC e prefeituras de Sombrio e Balneário Gaivota. Maus-tratos a animais: denuncie pelo 181 ou, em flagrante, pelo 190.</p>
 
 <h2 class="pl-sec">💊 Farmácia de plantão — Sombrio e Balneário Gaivota</h2>
