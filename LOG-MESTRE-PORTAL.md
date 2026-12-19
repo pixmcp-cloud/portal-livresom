@@ -4951,3 +4951,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 14:28 (Brasília) — Globo On: ícone flutuante mais pra cima e arrastável (Muse)
 - Ordem do Maikon às 14:26 ("coloca o ícone flutuante mais pra cima.. e ele deve ser movido ao arrastar").
 - internet-globo-on.html: botão flutuante de WhatsApp sobe (bottom 196px desktop / 184px mobile + safe-area, acima do banner de rodapé, sem cobrir o card de patrocínio) e vira arrastável com dedo e mouse (pointer events + touch-action:none, preso dentro da tela); toque/clique sem arrastar abre o wa.me normalmente, arrastar não abre o link. Layout mobile intacto.
+
+## 2026-12-19 14:28 — Globo On: redundância removida
+- Print do Maikon circulando linha de texto de contatos acima da seção Redes sociais: linha "WhatsApp · Instagram · E-mail · Site" removida de internet-globo-on.html, mantidos só os botões com logos.
+- Varredura da página: demais repetições são intencionais (botões Ligar/WhatsApp no hero e fechamento, flutuante arrastável, cidades no hero/stats/seção) — sem outra redundância do mesmo tipo.
+- Commit c67f3d0 na main.
