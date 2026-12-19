@@ -1058,9 +1058,10 @@
 
     /* Título do card + duração visível sem apertar o play */
     var ehColuna = !!document.querySelector('main[data-pl-column-audio]');
+    var ehServico = !!document.querySelector('main[data-pl-service-audio]');
     function ajustarCard() {
       var titulo = document.querySelector('.pl-recorded-heading strong');
-      var textoTitulo = ehColuna ? '🎧 Ouça esta coluna' : '🎧 Ouça esta notícia';
+      var textoTitulo = ehColuna ? '🎧 Ouça esta coluna' : (ehServico ? '🎧 Ouça o resumo' : '🎧 Ouça esta notícia');
       if (titulo && titulo.textContent !== textoTitulo) titulo.textContent = textoTitulo;
       var audio = document.querySelector('.pl-recorded audio');
       if (audio && audio.preload !== 'metadata') {
@@ -1088,11 +1089,11 @@
         var box = document.createElement('section');
         box.id = 'pl-audio';
         box.className = 'pl-audio';
-        box.setAttribute('aria-label', ehColuna ? 'Ouça esta coluna' : 'Ouça esta notícia');
+        box.setAttribute('aria-label', ehColuna ? 'Ouça esta coluna' : (ehServico ? 'Ouça o resumo' : 'Ouça esta notícia'));
         box.innerHTML =
           '<div class="pl-recorded-heading"><strong>' +
-          (ehColuna ? '🎧 Ouça esta coluna' : '🎧 Ouça esta notícia') +
-          '</strong><p>Narração: repórter do Portal LivreSom.</p></div>' +
+          (ehColuna ? '🎧 Ouça esta coluna' : (ehServico ? '🎧 Ouça o resumo' : '🎧 Ouça esta notícia')) +
+          '</strong>' + (ehServico ? '' : '<p>Narração: repórter do Portal LivreSom.</p>') + '</div>' +
           '<div class="pl-player-row">' +
           '<button type="button" class="pl-recorded-play pl-round-play" aria-label="Reproduzir">' +
           '<span aria-hidden="true">▶</span></button>' +
