@@ -4961,3 +4961,10 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Correção do Maikon às 14:28 ("tire o emoticon de telefone pra não quebrar a palavra globo on q o on ficou em baixo"): removido o 📱 do título "Redes sociais da Globo On" em internet-globo-on.html e "Globo On" protegido com white-space:nowrap para não quebrar no mobile.
 - Varredura dos demais títulos da página: "O que a Globo On oferece" recebeu a mesma proteção nowrap em "Globo On"; títulos de seção com text-wrap:balance para quebra bonita. Demais títulos quebram em fronteira de palavra, sem isolar palavra.
 - Commit 7b2b0e3 na main.
+
+## 2026-12-19 14:33 (Brasília) — Globo On: narração única, sem botões de utilidade (Muse)
+- Correções do Maikon às 14:33: narração duplicada na página da Globo On, remover o play de baixo da locução "Narração: repórter", áudio terminando com "entre em contato com a empresa e consulte disponibilidade" e tirar os botões de utilidades (Praias/Utilidade/Agenda/Eventos) que não pertencem à página da empresa.
+- internet-globo-on.html: removidos o player embutido duplicado e a navegação "Serviços da região"; fica só o player premium do meta portal:audio, agora rotulado "Ouça o resumo" sem linha de repórter (portal-extras.js: marcador data-pl-service-audio, cache-bust v=20261219-audio-servico1).
+- Áudio novo audios/internet-globo-on-20261219-v2.mp3 (26,9s, sino 3s + 1.15x, voz Stalwart Gong), sem fechamento de repórter, terminando "Entre em contato com a empresa e consulte disponibilidade."
+- Varredura das páginas de serviço criadas hoje: shows.html tinha a mesma duplicação (meta + player embutido) — player embutido removido, mesmo marcador/rótulo; praias-mares-transito, utilidade e agenda sem player duplicado (sem áudio).
+- Validações portal_identity/editorial_municipal só com as divergências pré-existentes conhecidas (GA4 em páginas de serviço/municipais, praias ausente no local, assets protegidos), sem piora; node --check ok.
