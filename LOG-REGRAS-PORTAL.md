@@ -46,6 +46,8 @@ O commit serve para comparar, **não** para restaurar a home inteira.
   oficial assim que publicar. Em caso de regressão, registrar e avisar Maikon,
   sem fazer uma nova mudança estrutural por conta própria.
 
+**Complemento autorizado e conferido às 15h06 (Brasília):** a referência atual inclui [`669ad57`](https://github.com/pixmcp-cloud/portal-livresom/commit/669ad57ef1658bfbc58724caa5dbc73a1155116c): grade com foto no topo e dois cards por linha no celular, sem oferta avulsa com preços. Pop-up de entrada dos três colunistas, sete banners aprovados, carrossel, rodapé e as quatro páginas de serviços criadas pela Muse continuam protegidos. Esta exceção não reabre o feed para novas mudanças.
+
 ## Ordem permanente de registro e publicação
 
 - Antes de atuar, sincronizar com a main, consultar as regras, ler o histórico pertinente e verificar a versão publicada. Não repetir etapas homologadas.

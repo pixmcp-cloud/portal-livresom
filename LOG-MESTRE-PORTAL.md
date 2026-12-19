@@ -5014,3 +5014,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 15:10 (Brasília) — Conferência da edição das 15h (Muse)
 - Publicação na main (commits 66351ff áudio -v2, 8f05b61 página, d05200a noticias.json, 7d143b6 feed.xml, 6447be9 sitemap.xml, 7502ce4 sitemap-news.xml, 1545e76 home-audio.json, dc5b1d6 Log Mestre). Conferência ao vivo: página da Avenida Antônio Scotti com título no passado e bloco de atualização das 15h (entrega, placa a Dilza Scotti, autorização do prolongamento da Nicolau Destri Napoleão e redutores sem data), feed.xml ao vivo regenerado às 15:01 com a matéria atualizada e a de Torres das 14h como primeira entrada.
 - IndexNow da URL atualizada: HTTP 200, 1 URL enviada (tools/indexnow-ping.py).
+
+
+## 2026-12-19 15:06 (Brasília) — Grade da prévia e páginas da Muse confirmadas no ar (LIA)
+- Commit `669ad57ef1658bfbc58724caa5dbc73a1155116c` servido no domínio oficial com HTML e arquivos `20261219-grade2` idênticos à cópia testada. Dois cards por linha, sem legendas ilustrativas nos cards e sem oferta avulsa com preços; carrossel e rodapé preservados.
+- Teste de entrada em sessão nova: pop-up dos três colunistas abriu, imagens carregaram, link correto para /colunistas.html e fechamento sem reaparecer no mesmo dia. Sete artes com vínculos corretos no carrossel e todas as variantes móveis testadas retornaram 200 no domínio oficial. Conferidos os atalhos e títulos Praias, marés e trânsito, Utilidade Pública, Agenda da Região e Eventos e Shows; mantidos os telefones e o link para Globo On. Nenhuma página da Muse foi editada neste ajuste.
