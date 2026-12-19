@@ -5377,3 +5377,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 19:52 (Brasília) — Logo oficial discreta no ingresso (LIA)
 - O cabeçalho da arte gerada usa a marca oficial do Portal no canto superior esquerdo, preservando tipografia, cores e símbolo. O fundo escuro do arquivo não é desenhado no PNG. A imagem original, o cabeçalho do site, as informações do ingresso, os controles, os carimbos, a capa e o feed não mudaram. Alteração reaplicada sobre a edição simultânea de Brasil e Mundo, sem sobrescrever a publicação.
+
+
+## 2026-12-19 19:59 (Brasília) — Convite de no ingresso de Shows (LIA)
+- Maikon definiu que a personalização é opcional, escolhida ao compartilhar. A prévia apresenta “Convite de” apenas a leitores identificados, desmarcado toda vez que o diálogo é aberto. Só ao ativar são solicitados nome e foto do perfil Google, sem e-mail, papéis ou IDs no PNG. Desmarcar substitui imediatamente a imagem por uma versão sem dados pessoais; visitantes mantêm o fluxo anterior. Se o Google não fornecer a foto, o PNG usa iniciais; nada é publicado nem salvo pelo portal. Criação do PNG permanece no aparelho.
+- Consulta de conta exclusiva, GET de mesma origem, sem cache, sem alteração de permissão, favorito, conta ou redirecionamento. A foto é obtida apenas de URL Google reconhecida da sessão validada; sem URL arbitrária, redirecionamento ou envio de token. Foram testados no navegador fluxo anônimo, escolha, foto/nome, desmarcar, nova abertura e quatro larguras; PHP lint e testes de projeção, cabeçalhos e negativa a terceiros. Conta real não foi usada em QA.
+- Liberação do verificador: removidas somente as duas URLs que ultrapassaram 48h em sitemap-news.xml pelo procedimento incremental já autorizado. Sem remover matérias, feed ou sitemap geral; preservados carimbos, template, créditos no site e rodapé.

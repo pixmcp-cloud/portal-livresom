@@ -155,7 +155,56 @@
     c.restore();
   }
 
-  function render(event, img, brand) {
+  function inviteRequest(mode) {
+    return fetch('/conta.php?action=invite&mode='+mode,{
+      mode:'same-origin',credentials:'same-origin',cache:'no-store',
+      headers:{'X-LivreSom-Invite':'1'},signal:typeof AbortSignal?.timeout==='function'?AbortSignal.timeout(3200):undefined
+    });
+  }
+  async function inviteProfile() {
+    const response = await inviteRequest('identity');
+    if (!response.ok) throw new Error('Perfil indisponível');
+    const data = await response.json();
+    const name = typeof data.name==='string' ? clean({textContent:data.name}).slice(0,100) : '';
+    if (!name || name.includes('@')) throw new Error('Nome indisponível');
+    let photo=null;
+    if (data.photo === true) {
+      let tmp;
+      try {
+        const r = await inviteRequest('photo');
+        if (r.ok) {
+          const blob=await r.blob();
+          if (['image/png','image/jpeg','image/webp'].includes(blob.type) && blob.size<=600000) {
+            tmp=URL.createObjectURL(blob);
+            const img=new Image();img.src=tmp;await img.decode();
+            if (img.naturalWidth>0) photo=img;
+          }
+        }
+      } catch { /* A profile without a usable photo keeps its initials. */ }
+      finally {if(tmp) URL.revokeObjectURL(tmp);}
+    }
+    return {name,photo};
+  }
+  function paintInvite(c, profile) {
+    const {name,photo}=profile;
+    c.save();
+    c.fillStyle='#241e32ee';c.strokeStyle='#be98665f';c.lineWidth=1;
+    rounded(c,103,569,600,60,11);c.fill();c.stroke();
+    c.save();
+    c.beginPath();c.arc(135,599,21,0,Math.PI*2);c.clip();
+    if(photo) cover(c,photo,114,578,42,42);
+    else {
+      c.fillStyle='#7a5239';c.fillRect(114,578,42,42);c.textAlign='center';
+      const initials=name.split(/\s+/).slice(0,2).map(s=>Array.from(s)[0]).join('').toUpperCase();
+      write(c,initials,135,605,37,15,'Arial,sans-serif','#fff5df',800);
+    }
+    c.restore();
+    write(c,'Convite de:',172,590,280,15,'Arial,sans-serif','#f1cb91',700);
+    write(c,name,172,615,506,25,'Arial,sans-serif','#fff9ee',700);
+    c.restore();
+  }
+
+  function render(event, img, brand, profile) {
     const canvas = document.createElement('canvas');
     canvas.width = W; canvas.height = H;
     const c = canvas.getContext('2d', {alpha:false});
@@ -240,39 +289,61 @@
     c.restore();
     c.strokeStyle='#c79a64';rounded(c,40,40,1200,640,33);c.stroke();
     if (event.state) paintStamp(c,event.state);
+    if (profile) paintInvite(c,profile);
     return canvas;
   }
-  function png(event, img, brand) {
-    return new Promise(resolve=>render(event,img,brand).toBlob(resolve,'image/png'));
+  function png(event, img, brand, profile) {
+    return new Promise(resolve=>render(event,img,brand,profile).toBlob(resolve,'image/png'));
   }
 
   const panel=document.createElement('dialog');
   panel.className='pl-ticket-dialog';
   panel.setAttribute('aria-labelledby','pl-ticket-heading');
-  panel.innerHTML='<div class="pl-ticket-dialog-top"><h2 id="pl-ticket-heading">Compartilhar evento</h2><button class="pl-ticket-close" type="button" aria-label="Fechar prévia">×</button></div><p class="pl-ticket-status" role="status"></p><img class="pl-ticket-preview" hidden><p class="pl-ticket-note">Se o aplicativo não levar o link junto com a imagem, use “COPIAR LINK” e cole na mensagem.</p><div class="pl-ticket-options"><button class="pl-ticket-share-file" type="button" hidden>COMPARTILHAR</button><a class="pl-ticket-download" hidden>BAIXAR</a><button class="pl-ticket-copy" type="button">COPIAR LINK</button></div><label class="pl-ticket-manual" hidden>Link do evento<input type="text" readonly></label>';
+  panel.innerHTML='<div class="pl-ticket-dialog-top"><h2 id="pl-ticket-heading">Compartilhar evento</h2><button class="pl-ticket-close" type="button" aria-label="Fechar prévia">×</button></div><p class="pl-ticket-status" role="status"></p><img class="pl-ticket-preview" hidden><label class="pl-ticket-invite" hidden><input type="checkbox"><span>Convite de: incluir meu nome e foto do perfil na imagem</span></label><p class="pl-ticket-note">Se o aplicativo não levar o link junto com a imagem, use “COPIAR LINK” e cole na mensagem.</p><div class="pl-ticket-options"><button class="pl-ticket-share-file" type="button" hidden>COMPARTILHAR</button><a class="pl-ticket-download" hidden>BAIXAR</a><button class="pl-ticket-copy" type="button">COPIAR LINK</button></div><label class="pl-ticket-manual" hidden>Link do evento<input type="text" readonly></label>';
   document.body.append(panel);
   const pick=s=>panel.querySelector(s);
   const status=pick('.pl-ticket-status'), preview=pick('.pl-ticket-preview'), download=pick('.pl-ticket-download'), share=pick('.pl-ticket-share-file'), manual=pick('.pl-ticket-manual');
-  let ticket=null, file=null, blobURL='', version=0, opener=null;
+  const inviteChoice=pick('.pl-ticket-invite'), inviteCheck=inviteChoice.querySelector('input');
+  let ticket=null, file=null, blobURL='', version=0, opener=null, dialogId=0, inputs=null;
   function dispose() {
     if(blobURL) URL.revokeObjectURL(blobURL);
     blobURL='';file=null;share.hidden=true;download.hidden=true;preview.hidden=true;preview.removeAttribute('src');
   }
   pick('.pl-ticket-close').addEventListener('click',()=>panel.close());
-  panel.addEventListener('close',()=>{if(panel.open) return; version++; dispose(); if(opener?.isConnected) opener.focus({preventScroll:true}); opener=null;});
-  async function launch(data, button) {
-    const current=++version;
+  panel.addEventListener('close',()=>{if(panel.open) return; version++; dialogId++; dispose(); inputs=null; ticket=null; inviteCheck.checked=false; inviteChoice.hidden=true; if(opener?.isConnected) opener.focus({preventScroll:true}); opener=null;});
+  function launch(data, button) {
+    const opening=++dialogId;
     dispose();ticket=data;opener=button;manual.hidden=true;
-    status.textContent='Gerando a imagem do evento…';
+    inviteCheck.checked=false;inviteChoice.hidden=true;
+    inputs=Promise.all([photoFor(data.actual),ticketBrand()]);
     pick('#pl-ticket-heading').textContent=data.heading;
     panel.showModal();
+    inviteRequest('presence').then(r=>r.ok?r.json():null).then(result=>{
+      if(opening===dialogId && panel.open && result?.available===true) inviteChoice.hidden=false;
+    }).catch(()=>{});
+    generate(false);
+  }
+  inviteCheck.addEventListener('change',()=>generate(inviteCheck.checked));
+  async function generate(personalize) {
+    if(!ticket || !inputs) return;
+    const data=ticket, current=++version;
+    // Invalidate the old image immediately; it cannot be shared while switching modes.
+    dispose();
+    status.textContent='Gerando a imagem do evento…';
+    let profile=null;
     try {
-      const [source, brand]=await Promise.all([photoFor(data.actual), ticketBrand()]);
+      if(personalize) profile=await inviteProfile();
+    } catch {
+      if(current!==version) return;
+      inviteCheck.checked=false;
+    }
+    try {
+      const [source, brand]=await inputs;
       if(current!==version) return;
       let blob;
-      try { blob=await png(data,source,brand); }
-      catch (error) { if (!source) throw error; blob=await png(data,null,brand); }
-      if(!blob && source) blob=await png(data,null,brand);
+      try { blob=await png(data,source,brand,profile); }
+      catch (error) { if (!source) throw error; blob=await png(data,null,brand,profile); }
+      if(!blob && source) blob=await png(data,null,brand,profile);
       if(current!==version) return;
       if(!blob) throw new Error('PNG indisponível');
       const name=(slug(data.heading).slice(0,65)||'evento')+'-portal-livresom.png';
@@ -281,7 +352,7 @@
       preview.src=blobURL;preview.alt='Ingresso digital de divulgação: '+data.heading;preview.hidden=false;
       download.href=blobURL; download.download=name; download.hidden=false;
       try {share.hidden=typeof navigator.share!=='function' || !navigator.canShare?.({files:[file]});} catch {share.hidden=true;}
-      status.textContent=share.hidden?'Imagem pronta para baixar.':'Imagem pronta para compartilhar.';
+      status.textContent=personalize && !profile?'Perfil indisponível. A imagem foi gerada sem nome e foto.':share.hidden?'Imagem pronta para baixar.':'Imagem pronta para compartilhar.';
     } catch {if(current===version) status.textContent='Não foi possível gerar a imagem neste navegador. O link do evento continua disponível.';}
   }
   share.addEventListener('click',async()=>{

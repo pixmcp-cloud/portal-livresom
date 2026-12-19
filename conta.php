@@ -4,6 +4,14 @@ try{$base='/home/u919125494/domains/livresom.com/livresom-login-qa-20261216';req
 try{define('LS_PROFILE_CONTEXT',true);require __DIR__.'/portal-perfil-lib.php';}catch(Throwable $e){http_response_code(503);exit('Área de perfil temporariamente indisponível.');}
 $action=(string)($_GET['action']??'');$user=ls_current($cfg);$error='';$gis=null;$gisMode=(ls_config($cfg)['google_mode']??'gis')==='gis';
 function ls_json(mixed $v,int $status=200):never{http_response_code($status);header('Content-Type: application/json; charset=utf-8');echo json_encode($v,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);exit;}
+if (in_array($action,['invite','gis'],true) && is_file(__DIR__.'/portal-ingresso-perfil.php')) {
+ define('LS_INVITE_CONTEXT',true);
+ require __DIR__.'/portal-ingresso-perfil.php';
+}
+if ($action==='invite') {
+ if (!function_exists('ls_invite_send')) ls_json(['available'=>false],503);
+ ls_invite_send($user,(string)($_GET['mode']??'presence'));
+}
 /* Colunas publicadas usam o catálogo editorial, não o cadastro privado de autores. */
 function ls_published_column_favorite(string $root,string $path):?array{
  if(!preg_match('~^/[a-z0-9][a-z0-9-]*/coluna-[a-z0-9][a-z0-9-]*\\.html$~D',$path))return null;
@@ -25,7 +33,7 @@ try{
  if($action==='photo'){if(!$user||!isset($profile['photo'])){http_response_code(404);exit;} $raw=base64_decode($profile['photo']['data']??'',true);if($raw===false){http_response_code(404);exit;} $img=ls_profile_image($raw);header('Content-Type: '.$img['mime']);header('Content-Disposition: inline');echo $raw;exit;}
  if($action==='login'&&$user){header('Location: '.ls_return((string)($_GET['next']??'/conta.php')),true,303);exit;}
  if($action==='login'){if($gisMode){$gis=ls_gis_begin($cfg,(string)($_GET['next']??'/'));}else{header('Location: '.ls_oauth_begin($cfg,(string)($_GET['next']??'/')),true,303);exit;}}
- if($action==='callback'||$action==='gis'){if($action==='gis'){need($gisMode&&$_SERVER['REQUEST_METHOD']==='POST','Ação inválida');[$u,$next]=ls_gis_finish($cfg,(string)($_POST['credential']??''),(string)($_POST['csrf']??''));}else{need(!$gisMode,'Ação inválida');[$u,$next]=ls_oauth_finish($cfg,(string)($_GET['state']??''),(string)($_GET['code']??''));}$accounts->upsert($u);session_regenerate_id(true);$_SESSION['ls_user']=$u;$_SESSION['ls_until']=time()+28800;$_SESSION['csrf']=bin2hex(random_bytes(32));header('Location: '.$next,true,303);exit;}
+ if($action==='callback'||$action==='gis'){if($action==='gis'){need($gisMode&&$_SERVER['REQUEST_METHOD']==='POST','Ação inválida');[$u,$next]=ls_gis_finish($cfg,(string)($_POST['credential']??''),(string)($_POST['csrf']??''));}else{need(!$gisMode,'Ação inválida');[$u,$next]=ls_oauth_finish($cfg,(string)($_GET['state']??''),(string)($_GET['code']??''));}$accounts->upsert($u);session_regenerate_id(true);unset($_SESSION['ls_invite_picture']);if($action==='gis'&&function_exists('ls_invite_verified_google_picture')){$_SESSION['ls_invite_picture']=ls_invite_verified_google_picture((string)($_POST['credential']??''),$u);}$_SESSION['ls_user']=$u;$_SESSION['ls_until']=time()+28800;$_SESSION['csrf']=bin2hex(random_bytes(32));header('Location: '.$next,true,303);exit;}
  if($action==='status'){$favorites=[];$available=true;if($user){try{$favorites=array_column($accounts->favorites($user['sub']),'path');}catch(Throwable $e){$available=false;}}ls_json(['logged_in'=>$user!==null,'role'=>$user['role']??null,'csrf'=>$user?$_SESSION['csrf']:null,'theme'=>$user?($profile['theme']??null):null,'favorites_available'=>$available,'favorites'=>$favorites]);}
  if($_SERVER['REQUEST_METHOD']==='POST'){
   need($user!==null&&hash_equals($_SESSION['csrf'],(string)($_POST['csrf']??'')),'Sessão inválida');
