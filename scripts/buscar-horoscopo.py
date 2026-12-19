@@ -20,7 +20,7 @@ Padrão de qualidade (ordens do Maikon, 19/12/2026 15:36, 15:49 e 15:50):
 
 Uso: python3 buscar-horoscopo.py [--out horoscopo.json] [--data AAAA-MM-DD]
 VOZ OFICIAL: Homespun Basket (avocado_v2:myrtle), fechamento
-"Narração: taróloga do Portal LivreSom.".
+"Narração: Madame Astra, taróloga do Portal LivreSom." (nome dado pelo Maikon em 19/12/2026 16:33).
 """
 import hashlib
 import json
