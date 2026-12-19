@@ -4778,3 +4778,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 12:10 (Brasília) — Conferência da edição das 12h (Muse)
 - Commits na main até e928d9e9b529; conferência ao vivo: página de Torres HTTP 200 com bloco de atualização das 12h (960 guarda-vidas), MP3 -v7 HTTP 200 audio/mpeg com 2.516.973 bytes (igual ao local), utilidade.html com os cinco pontos de Torres próprios para banho (FEPAM 18/12), agenda.html sem o card duplicado "Hard Hoia", feed.xml HTTP 200 regenerado às 12:04.
 - IndexNow das URLs atualizadas registrado na execução.
+- IndexNow: conexão encerrada pelo servidor sem resposta (RemoteDisconnected), mesma falha recorrente de hoje — registrada, edição mantida ao vivo.
