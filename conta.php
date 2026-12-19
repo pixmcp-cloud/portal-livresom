@@ -4,6 +4,22 @@ try{$base='/home/u919125494/domains/livresom.com/livresom-login-qa-20261216';req
 try{define('LS_PROFILE_CONTEXT',true);require __DIR__.'/portal-perfil-lib.php';}catch(Throwable $e){http_response_code(503);exit('Área de perfil temporariamente indisponível.');}
 $action=(string)($_GET['action']??'');$user=ls_current($cfg);$error='';$gis=null;$gisMode=(ls_config($cfg)['google_mode']??'gis')==='gis';
 function ls_json(mixed $v,int $status=200):never{http_response_code($status);header('Content-Type: application/json; charset=utf-8');echo json_encode($v,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);exit;}
+/* Colunas publicadas usam o catálogo editorial, não o cadastro privado de autores. */
+function ls_published_column_favorite(string $root,string $path):?array{
+ if(!preg_match('~^/[a-z0-9][a-z0-9-]*/coluna-[a-z0-9][a-z0-9-]*\\.html$~D',$path))return null;
+ $expected='https://portal.livresom.com'.$path;
+ $raw=file_get_contents($root.'/colunas.json');
+ if($raw===false)throw new RuntimeException('Catálogo indisponível.');
+ $catalog=json_decode($raw,true,512,JSON_THROW_ON_ERROR);
+ foreach(($catalog['artigos']??[]) as $item){
+  if(!is_array($item)||(($item['url']??'')!==$expected&&($item['url']??'')!==$path))continue;
+  $title=is_string($item['titulo']??null)?trim($item['titulo']):'';
+  $dir=realpath($root);$file=realpath($root.$path);
+  need($title!==''&&$dir!==false&&$file===$dir.$path&&is_file($file),'Coluna indisponível.');
+  return ['path'=>$path,'title'=>$title];
+ }
+ return null;
+}
 $profile=[];if($user){try{$profile=ls_profile_read($base,$user['sub']);}catch(Throwable $e){$profile=[];}}
 try{
  if($action==='photo'){if(!$user||!isset($profile['photo'])){http_response_code(404);exit;} $raw=base64_decode($profile['photo']['data']??'',true);if($raw===false){http_response_code(404);exit;} $img=ls_profile_image($raw);header('Content-Type: '.$img['mime']);header('Content-Disposition: inline');echo $raw;exit;}
@@ -16,7 +32,12 @@ try{
   if($action==='logout'){$_SESSION=[];session_destroy();setcookie(session_name(),'',time()-3600,'/');header('Location: /',true,303);exit;}
   if($action==='profile'){ $profile=ls_profile_update($base,$user['sub'],$_POST,ls_profile_upload($_POST,$_FILES));header('Location: /conta.php?saved=1',true,303);exit;}
   if($action==='unfavorite'){ $path=(string)($_POST['path']??'');need(preg_match('~^/[a-z0-9-]+/[a-z0-9-]+\.html$~D',$path)===1,'Matéria inválida');$accounts->save($user['sub'],['path'=>$path],false);header('Location: /conta.php#favoritos',true,303);exit;}
-  if($action==='favorite'){ $path=(string)($_POST['path']??'');$on=($_POST['on']??'')==='1';$a=$on?$store->run(fn($s)=>ls_article($root,$path,$s['authors'])):['path'=>$path];$accounts->save($user['sub'],$a,$on);ls_json(['saved'=>$on]);}
+  if($action==='favorite'){
+    $path=(string)($_POST['path']??'');$on=($_POST['on']??'')==='1';
+    need(preg_match('~^/[a-z0-9-]+/[a-z0-9-]+\\.html$~D',$path)===1,'Matéria inválida');
+    $a=$on?(ls_published_column_favorite(__DIR__,$path)??$store->run(fn($s)=>ls_article($root,$path,$s['authors']))):['path'=>$path];
+    $accounts->save($user['sub'],$a,$on);ls_json(['saved'=>$on]);
+  }
   throw new DomainException('Ação inválida');
  }
 }catch(Throwable $e){if($action==='photo'){http_response_code(404);exit;}if($action==='status'||$action==='favorite')ls_json(['error'=>'Operação indisponível'],($e instanceof DomainException)?403:503);$error=$e instanceof DomainException?$e->getMessage():'Não foi possível concluir a conexão. Tente novamente.';}

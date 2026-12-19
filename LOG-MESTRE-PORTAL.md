@@ -5031,3 +5031,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - 19/12/2026, 15h14 (Brasília): HTML, CSS e JS da Alpha confirmados em produção. O cache adiantou uma cópia antiga no endereço da primeira versão do JS do pop-up, embora o arquivo certo já estivesse no servidor. Trocada somente a referência para `20261219-popupreload2`, com verificador oficial aprovado; nenhum outro comportamento mudou.
 
 - 19/12/2026, 15h15 (Brasília): domínio oficial conferido depois da sincronização. HTML e três arquivos servidos (campanha `popupreload2`, capa JS/CSS `alphaacoes1`) idênticos aos testados. A recarga foi exercitada no navegador em QA a 320/390/768/1366 px; card Alpha com três ações na mesma fila, coração no alto e texto “Compartilhar”. Produtos e edições não foram alterados. Commits `60471cc` e `5e9d59b`.
+
+
+## 2026-12-19 15:19 (Brasília) — Favoritos de colunas (LIA)
+- Relato reproduzido na sessão autenticada: o coração desta coluna permaneceu vazio e informou falha de gravação. A correção valida as colunas pelo catálogo editorial publicado e pela existência da página, preservando conta, sessão, proteção de formulário e fluxo de matérias comuns. Sem mudança visual no feed nem alteração nos dados de publicações.
+- PHP lint, teste de reconhecimento da coluna e exclusão de rotas não publicadas, além do verificador oficial do Portal, aprovados. Conferência de gravação persistente em produção após sincronização.
