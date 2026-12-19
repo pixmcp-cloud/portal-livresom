@@ -1,53 +1,53 @@
 {
  "edition": "2026-12-19",
  "signs": {
-  "aquario": {
-   "src": "/audios/horoscopo/2026-12-19/aquario-v2.mp3",
-   "seconds": 51.91
-  },
   "aries": {
-   "src": "/audios/horoscopo/2026-12-19/aries-v2.mp3",
-   "seconds": 53.93
-  },
-  "cancer": {
-   "src": "/audios/horoscopo/2026-12-19/cancer-v2.mp3",
-   "seconds": 52.46
-  },
-  "capricornio": {
-   "src": "/audios/horoscopo/2026-12-19/capricornio-v2.mp3",
-   "seconds": 52.25
-  },
-  "escorpiao": {
-   "src": "/audios/horoscopo/2026-12-19/escorpiao-v2.mp3",
-   "seconds": 51.79
-  },
-  "gemeos": {
-   "src": "/audios/horoscopo/2026-12-19/gemeos-v2.mp3",
-   "seconds": 50.66
-  },
-  "leao": {
-   "src": "/audios/horoscopo/2026-12-19/leao-v2.mp3",
-   "seconds": 55.04
-  },
-  "libra": {
-   "src": "/audios/horoscopo/2026-12-19/libra-v2.mp3",
-   "seconds": 49.68
-  },
-  "peixes": {
-   "src": "/audios/horoscopo/2026-12-19/peixes-v2.mp3",
-   "seconds": 53.02
-  },
-  "sagitario": {
-   "src": "/audios/horoscopo/2026-12-19/sagitario-v2.mp3",
-   "seconds": 53.06
+   "src": "/audios/horoscopo/2026-12-19/aries-v3.mp3",
+   "seconds": 126.28
   },
   "touro": {
-   "src": "/audios/horoscopo/2026-12-19/touro-v2.mp3",
-   "seconds": 50.31
+   "src": "/audios/horoscopo/2026-12-19/touro-v3.mp3",
+   "seconds": 125.62
+  },
+  "gemeos": {
+   "src": "/audios/horoscopo/2026-12-19/gemeos-v3.mp3",
+   "seconds": 122.55
+  },
+  "cancer": {
+   "src": "/audios/horoscopo/2026-12-19/cancer-v3.mp3",
+   "seconds": 121.53
+  },
+  "leao": {
+   "src": "/audios/horoscopo/2026-12-19/leao-v3.mp3",
+   "seconds": 125.79
   },
   "virgem": {
-   "src": "/audios/horoscopo/2026-12-19/virgem-v2.mp3",
-   "seconds": 51.62
+   "src": "/audios/horoscopo/2026-12-19/virgem-v3.mp3",
+   "seconds": 125.33
+  },
+  "libra": {
+   "src": "/audios/horoscopo/2026-12-19/libra-v3.mp3",
+   "seconds": 121.3
+  },
+  "escorpiao": {
+   "src": "/audios/horoscopo/2026-12-19/escorpiao-v3.mp3",
+   "seconds": 127.05
+  },
+  "sagitario": {
+   "src": "/audios/horoscopo/2026-12-19/sagitario-v3.mp3",
+   "seconds": 121.01
+  },
+  "capricornio": {
+   "src": "/audios/horoscopo/2026-12-19/capricornio-v3.mp3",
+   "seconds": 128.53
+  },
+  "aquario": {
+   "src": "/audios/horoscopo/2026-12-19/aquario-v3.mp3",
+   "seconds": 131.56
+  },
+  "peixes": {
+   "src": "/audios/horoscopo/2026-12-19/peixes-v3.mp3",
+   "seconds": 117.87
   }
  }
 }
