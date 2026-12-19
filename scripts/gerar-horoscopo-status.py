@@ -56,16 +56,21 @@ def card(sign, date_br, part, total):
     return img
 
 def main():
+    # Uso: gerar-horoscopo-status.py [--amanha]
+    # --amanha gera os vídeos da edição de amanhã (horoscopo-amanha.json +
+    # campo "amanha" do horoscopo-audio.json), reaproveitados no dia seguinte.
+    amanha = "--amanha" in sys.argv
     audio = json.loads((ROOT / "horoscopo-audio.json").read_text())
-    horo = json.loads((ROOT / "horoscopo.json").read_text())
-    edition = audio["edition"]
+    horo = json.loads((ROOT / ("horoscopo-amanha.json" if amanha else "horoscopo.json")).read_text())
+    bloco = audio["amanha"] if amanha else audio
+    edition = bloco["edition"]
     assert horo["data"] == edition, (horo["data"], edition)
     date_br = "/".join(reversed(edition.split("-")))
     outdir = ROOT / "videos" / "horoscopo-status" / edition
     outdir.mkdir(parents=True, exist_ok=True)
     tmp = outdir / "_cards"; tmp.mkdir(exist_ok=True)
     for sign in horo["signos"]:
-        slug = sign["slug"]; rec = audio["signs"][slug]
+        slug = sign["slug"]; rec = bloco["signs"][slug]
         mp3 = ROOT / rec["src"].lstrip("/")
         total = math.ceil(rec["seconds"] / PART)
         paths = []
