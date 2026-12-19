@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:02:42 -0300</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:01:07 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres alinha instalação de 10 totens de reconhecimento facial para reforçar a segurança no verão</title>
+<link>https://portal.livresom.com/noticias/torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.html</guid>
+<pubDate>Sat, 19 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Segurança</category>
+<category>Torres</category>
+<description>Prefeitura e equipe do programa estadual RS Atento trataram dos detalhes técnicos e operacionais dos equipamentos, que vão ampliar o monitoramento urbano na cidade. Torres vai reforçar o monitoramento urbano com tecnologia: a Prefeitura alinhou a instalação de 10 totens de reconhecimento facial no município, pelo programa estadual RS Atento. O alinhamento foi feito em reunião no gabinete do prefeito Delci Dimer, na quarta-feira (16), com o diretor de Gestão Integrada e Segurança Pública, Milton Pacheco, e os assessores técnicos do programa, Northon Souza Filho e Rafael Borges, segundo a Prefeitura de Torres.</description>
+<enclosure url="https://portal.livresom.com/images/torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.webp" length="0" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Criciúma entrega Praça Domênico Sônego revitalizada no Centro, com quadras, playground e espaço pet</title>
 <link>https://portal.livresom.com/noticias/criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground.html</link>
@@ -599,18 +611,6 @@
 <description>Observação da Defesa Civil de SC das 11h40 deste sábado (19) indica temporais isolados e chuva pontualmente intensa na tarde de domingo, com risco moderado; aviso vale até domingo às 21h. ⏳ Validade deste alerta: aviso laranja de tempestade do INMET neste sábado, 19/12/2026, das 8h45 às 23h59, incluindo Sombrio, Balneário Gaivota e Balneário Arroio do Silva; observação da Defesa Civil de SC para temporais isolados na tarde de domingo, 20/12/2026, válida até domingo às 21h. Depois disso, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.webp" length="117216" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Criciúma anuncia Marco Gama como novo executivo de futebol para a temporada 2027</title>
-<link>https://portal.livresom.com/noticias/criciuma-anuncia-marco-gama-executivo-futebol-2027.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-anuncia-marco-gama-executivo-futebol-2027.html</guid>
-<pubDate>Fri, 18 Dec 2026 02:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Criciúma</category>
-<description>Dirigente chegou a Santa Catarina um dia após a saída do São Bernardo ser confirmada e assume a vaga de Júlio Rondinelli, que fechou com o Internacional. O Criciúma anunciou oficialmente nesta quinta-feira (17) a contratação de Marco Gama como novo executivo de futebol do clube, segundo o ge. Ele chegou a Santa Catarina para assinar com o Tigre um dia depois de ter a saída do São Bernardo confirmada, na noite de quarta-feira (16).</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-anuncia-marco-gama-executivo-futebol-2027.webp" length="108046" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/criciuma-anuncia-marco-gama-executivo-futebol-2027.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
