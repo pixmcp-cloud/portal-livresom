@@ -18,6 +18,18 @@
            7 dias na hospedagem; sem isto o celular fica preso num
            service worker velho e não vê banner/página nova (cobrança
            do Maikon em 17/12/2026 16:55). */
+        /* 19/12/2026 18:26: celular do Maikon preso na home antiga, sem a
+           capa do GPT. Quando um SW novo assume, recarrega UMA vez (trava
+           em sessionStorage) para o aparelho pegar HTML/assets atuais. */
+        var jaControlado = !!navigator.serviceWorker.controller;
+        navigator.serviceWorker.addEventListener('controllerchange', function () {
+          if (!jaControlado) return;
+          try {
+            if (sessionStorage.getItem('pl-sw-recarregou')) return;
+            sessionStorage.setItem('pl-sw-recarregou', '1');
+          } catch (e) { return; }
+          location.reload();
+        });
         navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' })
           .then(function (reg) { if (reg && reg.update) reg.update().catch(function () {}); })
           .catch(function () { /* PWA é melhoria progressiva: falha não quebra nada */ });
