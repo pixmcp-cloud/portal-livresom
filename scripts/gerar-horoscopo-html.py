@@ -9,39 +9,79 @@ Uso: python3 gerar-horoscopo-html.py [--json horoscopo.json]
      [--amanha horoscopo-amanha.json] [--index horoscopo.html]
 """
 import html as htmlmod
+import re
 import json
 import sys
 import urllib.parse
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-def card(s, data_txt):
+SECOES = [("Amor", "❤️", "amor"), ("Trabalho e dinheiro", "💼", "trabalho"),
+          ("Saúde e sorte", "🍀", "saude")]
+
+def frases(texto):
+    return [f.strip() for f in re.split(r"(?<=[.!?])\s+", texto.strip()) if f.strip()]
+
+def abertura_curta(texto):
+    """Personalidade do signo + orientação do dia, sem o bloco comprido."""
+    fs = frases(texto)
+    if not fs:
+        return ""
+    out = fs[0]
+    if len(fs) > 1 and ": " in fs[1]:
+        orient = fs[1].split(": ", 1)[1].split(" — ")[0].strip().rstrip(".")
+        if orient:
+            out += " Hoje: " + orient[0].lower() + orient[1:] + "."
+    return out
+
+def texto_curto(texto, limite=200):
+    """Primeiras frases até o limite: seção enxuta, sem cansar."""
+    out = ""
+    for f in frases(texto):
+        if out and len(out) + 1 + len(f) > limite:
+            break
+        out = (out + " " + f).strip()
+    return out or texto.strip()
+
+def card(s, data_txt, painel='hoje'):
+    abertura = abertura_curta(s.get("abertura", ""))
     share = urllib.parse.quote(
-        f"♈ Horóscopo de {s['nome']} — {data_txt} no Portal LivreSom\n"
-        f"{s.get('abertura','')}\nhttps://portal.livresom.com/horoscopo.html")
-    parts = ['    <article class="horo-card">',
-             f'      <div class="horo-icon" aria-hidden="true">{htmlmod.escape(s["simbolo"])}</div>',
-             f'      <h3>{htmlmod.escape(s["nome"])}</h3>',
-             f'      <p class="horo-dates">{htmlmod.escape(s["datas"])} · {htmlmod.escape(s["elemento"])}</p>']
-    if s.get("abertura"):
-        parts.append(f'      <p class="horo-abertura">{htmlmod.escape(s["abertura"])}</p>')
-    for t in s.get("topicos", []):
-        parts.append(f'      <p class="horo-topic"><strong>{htmlmod.escape(t["rotulo"])}:</strong> '
-                     f'{htmlmod.escape(t["texto"])}</p>')
+        f"{s['simbolo']} Horóscopo de {s['nome']} — {data_txt} no Portal LivreSom\n"
+        f"{abertura}\nhttps://portal.livresom.com/horoscopo.html")
+    parts = [f'    <article class="horo-card" id="signo-{painel}-{s["slug"]}">',
+             '      <div class="horo-head">',
+             f'        <div class="horo-icon" aria-hidden="true">{htmlmod.escape(s["simbolo"])}</div>',
+             '        <div>',
+             f'          <h3>{htmlmod.escape(s["nome"])}</h3>',
+             f'          <p class="horo-dates">{htmlmod.escape(s["datas"])} · {htmlmod.escape(s["elemento"])}</p>',
+             '        </div>',
+             '      </div>',
+             '      <div class="horo-audio-slot"></div>']
+    if abertura:
+        parts.append(f'      <p class="horo-abertura">{htmlmod.escape(abertura)}</p>')
+    topicos = {t["rotulo"].split(" e ")[0]: t["texto"] for t in s.get("topicos", [])}
+    for titulo, icone, classe in SECOES:
+        texto = topicos.get(titulo.split(" e ")[0])
+        if not texto:
+            continue
+        parts.append(f'      <section class="horo-sec horo-sec-{classe}">')
+        parts.append(f'        <h4><span aria-hidden="true">{icone}</span> {titulo}</h4>')
+        parts.append(f'        <p>{htmlmod.escape(texto_curto(texto))}</p>')
+        parts.append('      </section>')
     if s.get("cor") and s.get("bicho"):
-        parts.append('      <p class="horo-topic"><strong>Cor do dia:</strong> '
-                     f'{htmlmod.escape(s["cor"])} · <strong>Número da sorte:</strong> '
-                     f'{s["numero_sorte"]} · <strong>Bicho do dia:</strong> '
-                     f'{htmlmod.escape(s["bicho"])}</p>')
+        parts.append('      <p class="horo-sorte">'
+                     f'<span>🎨 {htmlmod.escape(s["cor"])}</span>'
+                     f'<span>🔢 {s["numero_sorte"]}</span>'
+                     f'<span>🐾 {htmlmod.escape(s["bicho"])}</span></p>')
     parts.append(f'      <a class="horo-share" href="https://wa.me/?text={share}" '
-                 f'target="_blank" rel="noopener">Compartilhar</a>')
+                 f'target="_blank" rel="noopener">Compartilhar no WhatsApp</a>')
     parts.append("    </article>")
     return parts
 
-def grid(data, data_txt):
+def grid(data, data_txt, painel='hoje'):
     parts = ['  <div class="horo-grid">']
     for s in data["signos"]:
-        parts += card(s, data_txt)
+        parts += card(s, data_txt, painel)
     parts.append("  </div>")
     return parts
 
@@ -52,9 +92,14 @@ def build_section(data, amanha=None):
              '<section id="horoscopo" class="horoscope-section">',
              '  <h2 class="section-title"><span>Horóscopo do dia</span> '
              f'<span class="horo-date">{data_txt}</span></h2>']
-    ceu = data.get("ceu_do_dia", {}).get("resumo")
+    ceu = data.get("ceu_do_dia", {}).get("lua")
     if ceu:
-        parts.append(f'  <p class="horo-ceu">{htmlmod.escape(ceu)}</p>')
+        parts.append(f'  <p class="horo-ceu">🌙 {htmlmod.escape(ceu)}</p>')
+    nav = ['  <nav class="horo-nav" aria-label="Escolha seu signo">']
+    for s in data["signos"]:
+        nav.append(f'    <a href="#signo-hoje-{s["slug"]}"><span aria-hidden="true">{htmlmod.escape(s["simbolo"])}</span>{htmlmod.escape(s["nome"])}</a>')
+    nav.append('  </nav>')
+    parts += nav
     if amanha:
         parts.append('  <div class="horo-tabs" role="tablist">'
                      '<button type="button" role="tab" aria-selected="true" data-horo-tab="hoje">HOJE</button>'
@@ -64,16 +109,21 @@ def build_section(data, amanha=None):
         parts.append('  </div>')
         amanha_txt = (hoje + timedelta(days=1)).strftime("%d/%m/%Y")
         parts.append('  <div data-horo-panel="amanha" hidden>')
-        ceu_a = amanha.get("ceu_do_dia", {}).get("resumo")
+        ceu_a = amanha.get("ceu_do_dia", {}).get("lua")
         if ceu_a:
-            parts.append(f'  <p class="horo-ceu">{htmlmod.escape(ceu_a)}</p>')
-        parts += grid(amanha, amanha_txt)
+            parts.append(f'  <p class="horo-ceu">🌙 {htmlmod.escape(ceu_a)}</p>')
+        parts += grid(amanha, amanha_txt, 'amanha')
         parts.append('  </div>')
         parts.append("""  <script>
   document.querySelectorAll('[data-horo-tab]').forEach(function(b){
     b.addEventListener('click',function(){
       document.querySelectorAll('[data-horo-tab]').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
       document.querySelectorAll('[data-horo-panel]').forEach(function(p){p.hidden=p.dataset.horoPanel!==b.dataset.horoTab});
+    });
+  });
+  document.querySelectorAll('.horo-nav a').forEach(function(a){
+    a.addEventListener('click',function(){
+      document.querySelector('[data-horo-tab="hoje"]').click();
     });
   });
   </script>""")
