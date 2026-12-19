@@ -10,7 +10,7 @@ if (in_array($action,['invite','gis'],true) && is_file(__DIR__.'/portal-ingresso
 }
 if ($action==='invite') {
  if (!function_exists('ls_invite_send')) ls_json(['available'=>false],503);
- ls_invite_send($user,(string)($_GET['mode']??'presence'));
+ ls_invite_send($user,(string)($_GET['mode']??'presence'),$base);
 }
 /* Colunas publicadas usam o catálogo editorial, não o cadastro privado de autores. */
 function ls_published_column_favorite(string $root,string $path):?array{

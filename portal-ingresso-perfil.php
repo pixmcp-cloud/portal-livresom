@@ -22,7 +22,22 @@ function ls_invite_verified_google_picture(string $credential, array $user): ?st
     return ls_invite_google_photo($data['picture']??null);
 }
 
-function ls_invite_send(?array $user, string $mode): never {
+function ls_invite_name(mixed $value): string {
+    return is_string($value) && !str_contains($value,'@') ? trim($value) : '';
+}
+
+function ls_invite_portal_photo(array $profile): ?array {
+    $encoded=$profile['photo']['data']??null;
+    if (!is_string($encoded) || strlen($encoded)>700000) return null;
+    $buf=base64_decode($encoded,true);
+    if ($buf===false) return null;
+    try {
+        $image=ls_profile_image($buf);
+        return ['bytes'=>$buf,'mime'=>$image['mime']];
+    } catch (Throwable $e) {return null;}
+}
+
+function ls_invite_send(?array $user, string $mode, string $base): never {
     header('Cache-Control: private, no-store, max-age=0');
     header('Cross-Origin-Resource-Policy: same-origin');
     header('X-Content-Type-Options: nosniff');
@@ -30,20 +45,33 @@ function ls_invite_send(?array $user, string $mode): never {
         || !in_array($_SERVER['HTTP_SEC_FETCH_SITE']??'', ['', 'same-origin'], true)) {
         ls_json(['available'=>false],403);
     }
-    $name=is_string($user['name']??null)?trim($user['name']):'';
-    if ($name==='' || str_contains($name,'@')) $name='';
-    if ($mode==='presence') ls_json(['available'=>$user!==null && $name!=='']);
-    if (!$user || $name==='') ls_json(['available'=>false],401);
-    $photo=ls_invite_google_photo($user['picture']??$user['google_picture']??null)
+    if ($mode==='presence') ls_json(['available'=>$user!==null]);
+    if (!$user) ls_json(['available'=>false],401);
+    if (!in_array($mode,['identity','photo'],true)) {http_response_code(404);exit;}
+    $profile=[];
+    try {
+        if (is_string($user['sub']??null)) $profile=ls_profile_read($base,$user['sub']);
+    } catch (Throwable $e) { /* Use the authenticated Google profile if the Portal profile is unavailable. */ }
+    $name=ls_invite_name($profile['name']??null);
+    if ($name==='') $name=ls_invite_name($user['name']??null);
+    if ($name==='') ls_json(['available'=>false],404);
+    $portalPhoto=ls_invite_portal_photo($profile);
+    $googlePhoto=ls_invite_google_photo($user['picture']??$user['google_picture']??null)
         ?? ls_invite_google_photo($_SESSION['ls_invite_picture']??null);
-    $canReadPhoto=$photo!==null && function_exists('curl_init');
-    if ($mode==='identity') ls_json(['name'=>$name,'photo'=>$canReadPhoto]);
-    if ($mode!=='photo' || !$canReadPhoto) {http_response_code(404);exit;}
+    $canReadGoogle=$googlePhoto!==null && function_exists('curl_init');
+    if ($mode==='identity') ls_json(['name'=>$name,'photo'=>$portalPhoto!==null || $canReadGoogle]);
+    if ($portalPhoto!==null) {
+        header('Content-Type: '.$portalPhoto['mime']);
+        header('Content-Length: '.strlen($portalPhoto['bytes']));
+        echo $portalPhoto['bytes'];
+        exit;
+    }
+    if (!$canReadGoogle) {http_response_code(404);exit;}
     // The URL comes only from a verified session. No caller-supplied URLs, redirects,
     // cookies or referrer, and bounded transfer size/time.
     if (session_status()===PHP_SESSION_ACTIVE) session_write_close();
     $buf='';
-    $curl=curl_init($photo);
+    $curl=curl_init($googlePhoto);
     if (!$curl) {http_response_code(404);exit;}
     curl_setopt_array($curl,[
         CURLOPT_PROTOCOLS=>CURLPROTO_HTTPS,

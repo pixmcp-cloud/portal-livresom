@@ -5391,3 +5391,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 20:07 (Brasília) — Alinhamento da faixa direita do ingresso (LIA)
 - Após conferir a captura enviada por Maikon, barras, aviso, endereço curto e assinatura passaram ao mesmo eixo central da faixa direita, com mais respiro entre os elementos. Removida a barra final do endereço impresso: `portal.livresom.com`. O link enviado na mensagem, o convite à esquerda e suas opções não mudaram.
+
+
+## 2026-12-19 20:11 (Brasília) — Perfil do Portal tem prioridade no convite (LIA)
+- Maikon mostrou foto e nome salvos em Meu perfil. A versão inicial do convite buscava apenas o Google. A consulta agora lê o mesmo perfil privado já usado pelo Portal e prioriza, separadamente, nome e foto salvos. Usa o dado da conta Google apenas se o correspondente estiver ausente; sem foto disponível, mantém iniciais. A foto do Portal é servida da mesma origem, com confirmação da sessão, sem cache e sem ida ao Google se a foto local estiver disponível. Nenhum nome ou imagem é incluído até a marcação voluntária da opção; e-mail não entra no convite.
+- Sem alterações no perfil salvo, na autenticação, na capa, no feed, no gerador visual ou no compartilhamento padrão. Testes de prioridade, alternativa Google em ambiente isolado, diagnóstico de sessão anônima e negativa a origem externa.
