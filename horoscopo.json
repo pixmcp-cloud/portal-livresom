@@ -1,5 +1,6 @@
 {
-  "fonte": "João Bidu",
+  "fonte": "Portal LivreSom (céu do dia, referência Astrolink)",
+  "data": "2026-12-19",
   "signos": [
     {
       "slug": "aries",
@@ -9,16 +10,16 @@
       "simbolo": "♈",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Sua sorte fica no grau à tarde e pode trazer uma bela surpresa. Boa hora pra fazer uma fezinha, Áries! No fim da tarde, a Lua entra na Casa da Bufunfa e tende a colocar rédeas curtas nos seus impulsivos gastões."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Boa energia para vender, divulgar e apresentar seu trabalho. Só não prometa além do que pode entregar; palavra cumprida é seu melhor cartão."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Seu poder de sedução tá no modo turbo e promete deixar corações de quatro, especialmente do crush! Se tem um mô, podem rolar uns pega fogoso. Mas, ó, tende a ser um dia pra refletir sobre como vive seus romances."
+          "rotulo": "Amor e família",
+          "texto": "Dia de fortalecer raízes: ligue para quem você ama, visite quem faz falta. Para casais, planejar algo simples a dois reacende a parceria; para quem está só, a família é o melhor programa."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
+          "rotulo": "Saúde e sorte",
+          "texto": "Equilíbrio é a palavra: nem excesso de esforço, nem moleza demais. Boas vibrações para jogos e sorteios simbólicos, sempre com alegria e limite."
         }
       ],
       "cor": "turquesa",
@@ -33,16 +34,16 @@
       "simbolo": "♉",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Questões financeiras tendem a exigir negociações, decisões mais firmes e muita cautela. Mas seu lado dinâmico pode render uma ideia rentável. No fim da tarde, a Lua entra no seu signo e ativa a vontade de se mimar."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Uma ideia simples pode destravar um problema antigo: anote, teste e compartilhe. No bolso, pequenas economias de hoje viram folga amanhã."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Pode iniciar o dia na retranca, mas o jogo tende a ir avançando e ficar quente no meio do dia. Tem tudo pra colocar seus desejos em campo e marcar golaços! Mais tarde, sua sensualidade promete aflorar, assim como o ciúme."
+          "rotulo": "Amor e família",
+          "texto": "Dia bom para cuidar de quem caminha com você: uma conversa sem pressa, em casa ou a dois, aproxima mais que qualquer plano mirabolante. Quem está só também ganha com o clima de acolhimento entre amigos e família."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Dia de virada leve: o que parecia travado começa a andar com um empurrão seu."
+          "rotulo": "Saúde e sorte",
+          "texto": "Mexa o corpo do jeito que der: dançar, caminhar, cuidar do jardim. Um encontro casual pode render oportunidade — e boas risadas."
         }
       ],
       "cor": "roxo",
@@ -57,16 +58,16 @@
       "simbolo": "♊",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Dia de caprichar nos detalhes e entregar o que ficou pendente; reconhecimento vem de quem observa seu esforço."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Dia de arrumar a casa também no profissional: mesa, agenda e contas em ordem liberam a cabeça para o que realmente importa."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Preste atenção à sua volta, pois o amor pode estar mais perto do que imagina. Amizade tem chance de virar romance. Já a relação tende a ficar bem feliz. Mais tarde, é na privacidade que o bicho pega, no bom sentido, claro!"
+          "rotulo": "Amor e família",
+          "texto": "O dia favorece a cumplicidade: dividir uma tarefa, um café ou um plano com quem você gosta fortalece o vínculo. Quem está só encontra leveza no convívio com gente querida."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
+          "rotulo": "Saúde e sorte",
+          "texto": "Alongue-se, respire fundo e não carregue tensão à toa. Energia favorável para tentar algo novo em pequena escala, com moderação."
         }
       ],
       "cor": "laranja",
@@ -81,16 +82,16 @@
       "simbolo": "♋",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Tá na escala do sabadão? Nada de chororô, pois os astros trabalham a seu favor, te dando força pra resolver as bagacinhas e abrindo o caminho pra melhorar os ganhos. As chances de subir na vida são boas!"
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Atenção a prazos e documentos: conferir duas vezes evita retrabalho. Nas finanças, priorize o essencial e deixe o supérfluo para depois."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Quer romance? Prepara a agenda e o look, pois seu lado sociável e sensual pode render match e um date delicinha. Se já tem um momô, até um programa rotineiro tende a ser top. Só não deixe a ciumeira estragar o clima, tá?"
+          "rotulo": "Amor e família",
+          "texto": "Dia de fortalecer raízes: ligue para quem você ama, visite quem faz falta. Para casais, planejar algo simples a dois reacende a parceria; para quem está só, a família é o melhor programa."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Dia de virada leve: o que parecia travado começa a andar com um empurrão seu."
+          "rotulo": "Saúde e sorte",
+          "texto": "Sono em dia é remédio: desacelere à noite e evite tela até tarde. A sorte sorri nas coincidências boas de quem está presente."
         }
       ],
       "cor": "verde",
@@ -105,16 +106,16 @@
       "simbolo": "♌",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Organize as prioridades logo cedo e avance uma tarefa de cada vez; conversa boa com colega pode abrir caminho."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Uma ideia simples pode destravar um problema antigo: anote, teste e compartilhe. No bolso, pequenas economias de hoje viram folga amanhã."
         },
         {
-          "rotulo": "Amor",
-          "texto": "O coração pode ganhar uns excelentes motivos pra bater mais forte! Se tá na pista, rolê, viagem ou até um curso promete virar cenário de um match de milhões! Se já se amarrou, tem tudo pra curtir altas aventuras a dois."
+          "rotulo": "Amor e família",
+          "texto": "Dia bom para cuidar de quem caminha com você: uma conversa sem pressa, em casa ou a dois, aproxima mais que qualquer plano mirabolante. Quem está só também ganha com o clima de acolhimento entre amigos e família."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "O Sol no seu paraíso astral já deixa a maré favorável, e o trígono com a Lua à tarde tende a aumentar seu poder de atrair coisas positivas. Diversões, sorteios ou até sua fezinha contam com aquela força extra pra vingar."
+          "rotulo": "Saúde e sorte",
+          "texto": "Cuide do descanso: corpo cansado não rende nem no trabalho nem em casa. A sorte favorece quem se movimenta com calma; uma caminhada ajuda a clarear as ideias."
         }
       ],
       "cor": "lilás",
@@ -129,16 +130,16 @@
       "simbolo": "♍",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Bora ficar de olho nas oportunidades que podem render graninha extra, especialmente à tarde. Uma ideia ou iniciativa tende a ser um sucesso. E tem chance de desenrolar assunto ligado a dindin ou patrimônio familiar."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Organize as prioridades logo cedo e avance uma tarefa de cada vez. No dinheiro, dia de conferir contas e evitar gasto por impulso."
         },
         {
-          "rotulo": "Amor",
-          "texto": "A Lua em Áries traz mais espontaneidade, te impulsionando a sair da mesmice e até ousar um bocadinho. Prepara, pois tem sinal de gostosas emoções, sobretudo à tarde. Date com o flerte ou amô pode rolar numa boa à noite."
+          "rotulo": "Amor e família",
+          "texto": "Carinho e paciência andam juntos hoje. Em casa, um clima de parceria ajuda a resolver o que estava pendente; no coração livre, o momento é de se conhecer melhor, sem pressa de nada."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
+          "rotulo": "Saúde e sorte",
+          "texto": "Alongue-se, respire fundo e não carregue tensão à toa. Energia favorável para tentar algo novo em pequena escala, com moderação."
         }
       ],
       "cor": "prata",
@@ -153,16 +154,16 @@
       "simbolo": "♎",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "A Casa 8 é braba, mas a Lua em Touro tem tudo pra descomplicar as finanças, ativar seu lado prático e te levar a descobrir maneiras de fazer seu rico dinheirinho render mais. Vejo aqui que pode ser feliz no simples!"
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Boa energia para vender, divulgar e apresentar seu trabalho. Só não prometa além do que pode entregar; palavra cumprida é seu melhor cartão."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Os astros dão aquela força pra você desencalhar ou, se já tem um amor, dar uma apimentada na relação. Contatinho ou amigo(a) tem tudo pra virar seu tudão! À noite, pode fechar a porta e se entregar aos prazeres da vida."
+          "rotulo": "Amor e família",
+          "texto": "A ternura fala mais alto que a razão hoje. Um abraço demorado, uma palavra de apoio: é disso que os vínculos precisam. Coração livre também merece esse cuidado consigo mesmo."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Aposte na sua intuição nas escolhas rápidas; o acaso trabalha a seu favor hoje."
+          "rotulo": "Saúde e sorte",
+          "texto": "Alimentação leve e água ao longo do dia fazem diferença. Na sorte, um recado ou convite inesperado pode trazer boa notícia — fique de olho."
         }
       ],
       "cor": "azul",
@@ -177,16 +178,16 @@
       "simbolo": "♏",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Tende a enxergar boas chances de melhorar a bufunfa e a danada pode entrar, ainda mais à tarde. Mas você vai precisar fazer a sua parte. Então, nada de ficar esperando o pix cair do céu e bora dar seus pulos!"
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Uma ideia simples pode destravar um problema antigo: anote, teste e compartilhe. No bolso, pequenas economias de hoje viram folga amanhã."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Até o fim da tarde, a Lua em Áries deixa seu signo apressadinho e cheio de atitude. Ou seja, direto, reto e certeiro! Depois, a energia taurina toma conta e atiça a vontade de se amarrar, mas sua possessividade também."
+          "rotulo": "Amor e família",
+          "texto": "Conversa sincera resolve o que o silêncio só adiava. Vale para casais, para a família e também para quem está conhecendo alguém com calma e respeito."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Aposte na sua intuição nas escolhas rápidas; o acaso trabalha a seu favor hoje."
+          "rotulo": "Saúde e sorte",
+          "texto": "Hidrate-se e pegue um solzinho da manhã se puder. A virada que você espera pode começar com um empurrão seu, hoje mesmo."
         }
       ],
       "cor": "verde",
@@ -201,16 +202,16 @@
       "simbolo": "♐",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Uma ideia simples pode destravar um problema antigo; anote, teste e compartilhe com quem decide."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Bom momento para fechar pendências e arrumar papéis, prazos e contas. Quem negocia com calma e palavra clara sai na frente."
         },
         {
-          "rotulo": "Amor",
-          "texto": "O crush pode cair feito patinho no seu jogo de atração. Se não tem um alvo, rolê ou viagem tende a colocar alguém especial no seu caminho. Se tem um xodó, o dia promete começar quente e terminar firme, forte e sensual."
+          "rotulo": "Amor e família",
+          "texto": "A ternura fala mais alto que a razão hoje. Um abraço demorado, uma palavra de apoio: é disso que os vínculos precisam. Coração livre também merece esse cuidado consigo mesmo."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "A Lua no paraíso astral até o fim da tarde pode fazer valer a fama de sortudo que seu signo tem, sagita. E os aspectos positivos com Sol e Júpiter prometem ótimas surpresas em viagem, lazer ou divertimento."
+          "rotulo": "Saúde e sorte",
+          "texto": "Alongue-se, respire fundo e não carregue tensão à toa. Energia favorável para tentar algo novo em pequena escala, com moderação."
         }
       ],
       "cor": "prata",
@@ -225,16 +226,16 @@
       "simbolo": "♑",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Dia pra rever assuntos de grana que envolvem outras pessoas, como finanças conjuntas ou empréstimo. O bom é que um familiar pode te fazer um pix abençoado. À noite, ventos sortudos sopram na sua direção!"
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Uma ideia simples pode destravar um problema antigo: anote, teste e compartilhe. No bolso, pequenas economias de hoje viram folga amanhã."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Se tem um mozinho, o clima esquenta, mas também tendem a rolar conversas profundas. Rolou arrancarabo? Tudo indica que vai fazer as pazes na cama! Se tá free, pode se surpreender com uma aproximação inesperada."
+          "rotulo": "Amor e família",
+          "texto": "Boa hora para perdoar miudezas e recomeçar a conversa do zero, em casa ou a dois. Quem busca alguém encontra gente boa em ambiente familiar e conhecido."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Energia favorável para tentar algo novo em pequena escala; confie no primeiro passo."
+          "rotulo": "Saúde e sorte",
+          "texto": "Alimentação leve e água ao longo do dia fazem diferença. Na sorte, um recado ou convite inesperado pode trazer boa notícia — fique de olho."
         }
       ],
       "cor": "roxo",
@@ -249,16 +250,16 @@
       "simbolo": "♒",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Negociação pede calma e palavra clara; quem ouve antes de responder sai na frente."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Organize as prioridades logo cedo e avance uma tarefa de cada vez. No dinheiro, dia de conferir contas e evitar gasto por impulso."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Contando com mais impulsividade e ousadia, pode chegar chegando e mandando a real pro flerte ou love. Sinal de ótimo entendimento à tarde. Depois, tende a pintar vontade de curtir um programinha caseiro e quente."
+          "rotulo": "Amor e família",
+          "texto": "A ternura fala mais alto que a razão hoje. Um abraço demorado, uma palavra de apoio: é disso que os vínculos precisam. Coração livre também merece esse cuidado consigo mesmo."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Dia de virada leve: o que parecia travado começa a andar com um empurrão seu."
+          "rotulo": "Saúde e sorte",
+          "texto": "Mente tranquila, corpo agradece: evite notícia pesada antes de dormir. Um gesto de generosidade volta em forma de sorte."
         }
       ],
       "cor": "turquesa",
@@ -273,16 +274,16 @@
       "simbolo": "♓",
       "topicos": [
         {
-          "rotulo": "Trabalho",
-          "texto": "Sabadou com a conta bancária respirando mais aliviada, Peixes. A Lua na Casa da Bufunfa e bem aspectada à tarde favorece ganhos ligados a serviços e tarefas extras, além de te ajudar a enxergar boas oportunidades."
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Organize as prioridades logo cedo e avance uma tarefa de cada vez. No dinheiro, dia de conferir contas e evitar gasto por impulso."
         },
         {
-          "rotulo": "Amor",
-          "texto": "Pode contar com mais coragem pra ir atrás do que quer do mozão ou de quem deseja conquistar. No fim da tarde, as coisas tendem a se estabilizar. Só segure o ciúme, pois promete vir com uma carga explosiva e teimosa."
+          "rotulo": "Amor e família",
+          "texto": "O afeto pede presença, não espetáculo. Um gesto simples de atenção com quem você ama — ou com a família — vale ouro hoje. Se o coração está livre, aproveite a própria companhia sem cobrança."
         },
         {
-          "rotulo": "Sorte",
-          "texto": "Um encontro casual pode trazer oportunidade; fique de olho nas coincidências do dia."
+          "rotulo": "Saúde e sorte",
+          "texto": "Sono em dia é remédio: desacelere à noite e evite tela até tarde. A sorte sorri nas coincidências boas de quem está presente."
         }
       ],
       "cor": "verde",
