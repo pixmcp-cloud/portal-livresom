@@ -851,9 +851,9 @@
   } catch (e) { /* banner é melhoria progressiva */ }
 
 
-  /* ---------- 4b) Redes sociais do Portal nos rodapés (ordem Maikon
-     19/12/2026 14:20): logos clicáveis no rodapé da página e, em
-     versão compacta, no banner fixo do rodapé. Só redes oficiais
+  /* ---------- 4b) Redes sociais do Portal no RODAPÉ DA PÁGINA
+     (ordem Maikon 19/12/2026 14:20; correção 14:24: no rodapé da
+     página, NUNCA dentro do banner/propaganda de rodapé). Só redes oficiais
      existentes: Instagram, Facebook, YouTube e WhatsApp da redação.
      TikTok/Threads do Portal ainda não existem — não inventar. */
   try {
@@ -869,10 +869,7 @@
       '.pl-redes-rodape .pl-redes-titulo{flex:1 1 100%;font-weight:900;font-size:15px;margin:0}' +
       '.pl-rede-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;color:#fff!important;font-weight:800;text-decoration:none;font-size:14px;box-shadow:0 3px 10px rgba(0,0,0,.18)}' +
       '.pl-rede-btn svg{flex:none}.pl-rede-btn small{display:block;font-weight:600;font-size:11px;opacity:.92;text-align:left}' +
-      '.pl-redes-fixo{display:flex;gap:6px;flex:none;align-items:center}' +
-      '.pl-rede-fixo{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:#fff!important;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.2)}' +
-      '.pl-rede-fixo svg{flex:none}' +
-      '@media(max-width:560px){.pl-redes-fixo{gap:4px}.pl-rede-fixo{width:30px;height:30px}.pl-banner-rodape{gap:6px;padding-right:32px}.pl-banner-rodape .pl-br-btn{padding:7px 10px;font-size:12px}}';
+      '@media(max-width:560px){.pl-rede-btn{padding:8px 12px;font-size:13px}}';
     document.head.appendChild(estiloRedes);
     function plRedeLink(rede, classe, comTexto) {
       var a = document.createElement('a');
@@ -899,16 +896,6 @@
       PL_REDES.forEach(function (rede) { caixa.appendChild(plRedeLink(rede, 'pl-rede-btn', true)); });
       var alvo = rodape.querySelector('.footer-inner') || rodape;
       alvo.appendChild(caixa);
-    }
-    var bannerFixo = document.querySelector('.pl-banner-rodape');
-    if (bannerFixo && !bannerFixo.querySelector('.pl-redes-fixo')) {
-      var fixo = document.createElement('nav');
-      fixo.className = 'pl-redes-fixo';
-      fixo.setAttribute('aria-label', 'Redes sociais do Portal LivreSom');
-      PL_REDES.forEach(function (rede) { fixo.appendChild(plRedeLink(rede, 'pl-rede-fixo', false)); });
-      var btnFixo = bannerFixo.querySelector('.pl-br-btn');
-      if (btnFixo) bannerFixo.insertBefore(fixo, btnFixo);
-      else bannerFixo.appendChild(fixo);
     }
   } catch (e) { /* redes são melhoria progressiva */ }
 
