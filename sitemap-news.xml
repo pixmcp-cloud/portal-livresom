@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:00:00-03:00</news:publication_date>
+      <news:title>Torres entrega caminhonete de R$ 118 mil para a Defesa Civil reforçar atendimentos nos bairros</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.html</loc>
     <news:news>
       <news:publication>
