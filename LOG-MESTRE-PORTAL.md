@@ -5029,3 +5029,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - QA em navegador com 320, 390, 768 e 1366 px: abertura, fechamento, recarga, navegação, ordem e altura dos três botões, coração, links da Muse, galeria e coluna conferidos. Base `e79ce0d`; sem restauração, force push ou alterações nos catálogos/editorial.
 
 - 19/12/2026, 15h14 (Brasília): HTML, CSS e JS da Alpha confirmados em produção. O cache adiantou uma cópia antiga no endereço da primeira versão do JS do pop-up, embora o arquivo certo já estivesse no servidor. Trocada somente a referência para `20261219-popupreload2`, com verificador oficial aprovado; nenhum outro comportamento mudou.
+
+- 19/12/2026, 15h15 (Brasília): domínio oficial conferido depois da sincronização. HTML e três arquivos servidos (campanha `popupreload2`, capa JS/CSS `alphaacoes1`) idênticos aos testados. A recarga foi exercitada no navegador em QA a 320/390/768/1366 px; card Alpha com três ações na mesma fila, coração no alto e texto “Compartilhar”. Produtos e edições não foram alterados. Commits `60471cc` e `5e9d59b`.
