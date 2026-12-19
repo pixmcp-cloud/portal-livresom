@@ -43,6 +43,79 @@
       sub:'Sua marca nas notícias do Sul de Santa Catarina — saiba como anunciar',
       cta:'Saiba como', href:'/anuncie.html', tema:'claro', duracao:3 }
   ];
+  // Artes homologadas da capa: não alteram anúncios contratados nem rodapé.
+  var PL_CAPA_BANNERS = [
+  {
+    "id": "capa-jingle",
+    "titulo": "Jingle grátis este mês",
+    "href": "/patrocinador/jingle-livresom.html",
+    "rotulo": "Publicidade",
+    "vitrineEditorial": false,
+    "imagem": "/images/capa-banners/jingle-1440.webp",
+    "srcset": "/images/capa-banners/jingle-720.webp 720w, /images/capa-banners/jingle-1440.webp 1344w",
+    "duracao": 7
+  },
+  {
+    "id": "capa-anuncie",
+    "titulo": "Anuncie aqui",
+    "href": "/anuncie.html",
+    "rotulo": "Publicidade",
+    "vitrineEditorial": false,
+    "imagem": "/images/capa-banners/anuncie-1440.webp",
+    "srcset": "/images/capa-banners/anuncie-720.webp 720w, /images/capa-banners/anuncie-1440.webp 1440w",
+    "duracao": 7
+  },
+  {
+    "id": "capa-horoscopo",
+    "titulo": "Horóscopo",
+    "href": "/horoscopo.html",
+    "rotulo": "CLICK NO BANNER E DESCUBRA MAIS",
+    "vitrineEditorial": true,
+    "imagem": "/images/capa-banners/horoscopo-1440.webp",
+    "srcset": "/images/capa-banners/horoscopo-720.webp 720w, /images/capa-banners/horoscopo-1440.webp 1440w",
+    "duracao": 7
+  },
+  {
+    "id": "capa-policia",
+    "titulo": "Polícia",
+    "href": "/?categoria=policia",
+    "rotulo": "CLICK NO BANNER E DESCUBRA MAIS",
+    "vitrineEditorial": true,
+    "imagem": "/images/capa-banners/policia-1440.webp",
+    "srcset": "/images/capa-banners/policia-720.webp 720w, /images/capa-banners/policia-1440.webp 1440w",
+    "duracao": 7
+  },
+  {
+    "id": "capa-esporte",
+    "titulo": "Esporte",
+    "href": "/?categoria=esporte",
+    "rotulo": "CLICK NO BANNER E DESCUBRA MAIS",
+    "vitrineEditorial": true,
+    "imagem": "/images/capa-banners/esporte-1440.webp",
+    "srcset": "/images/capa-banners/esporte-720.webp 720w, /images/capa-banners/esporte-1440.webp 1440w",
+    "duracao": 7
+  },
+  {
+    "id": "capa-colunistas",
+    "titulo": "Colunistas",
+    "href": "/colunistas.html",
+    "rotulo": "CLICK NO BANNER E DESCUBRA MAIS",
+    "vitrineEditorial": true,
+    "imagem": "/images/capa-banners/colunistas-1440.webp",
+    "srcset": "/images/capa-banners/colunistas-720.webp 720w, /images/capa-banners/colunistas-1440.webp 1440w",
+    "duracao": 7
+  },
+  {
+    "id": "capa-brasil-e-mundo",
+    "titulo": "Brasil e Mundo",
+    "href": "/brasil-e-mundo.html",
+    "rotulo": "CLICK NO BANNER E DESCUBRA MAIS",
+    "vitrineEditorial": true,
+    "imagem": "/images/capa-banners/brasil-e-mundo-1440.webp",
+    "srcset": "/images/capa-banners/brasil-e-mundo-720.webp 720w, /images/capa-banners/brasil-e-mundo-1440.webp 1440w",
+    "duracao": 7
+  }
+];
   var plAdsPromise = null;
   function plAds() {
     if (!plAdsPromise) {
@@ -177,6 +250,13 @@
       img.alt = ad.alt || ad.titulo || ''; img.loading = 'lazy';
       a.style.padding = '0'; a.style.border = '0'; a.style.background = 'transparent';
       a.appendChild(img);
+      if (ad.vitrineEditorial) {
+        a.rel = '';
+        var convite = document.createElement('span');
+        convite.className = 'pl-capa-banner-convite';
+        convite.textContent = ad.rotulo;
+        a.appendChild(convite);
+      }
       return a;
     }
     var rotulo = document.createElement('span');
@@ -260,6 +340,21 @@
         }
       }
       if (!ads.length) ads = PL_ADS_PADRAO;
+      if (espaco === 'feed' && document.getElementById('pl-capa-galeria')) {
+        // Reaproveita um compromisso existente (inclusive validade) quando
+        // a mesma campanha já consta da lista. Nunca troca criativo contratado.
+        var jingle = lista.find(function (a) { return a.id === 'jingle-livresom'; });
+        var vitrine = PL_CAPA_BANNERS.filter(function (b) {
+          if(b.id !== 'capa-jingle') return true;
+          var campanha = lista.some(function (a) { return a.href === b.href; });
+          return campanha || jingle;
+        });
+        var padrao = ['jingle-livresom','anuncie-portal'];
+        ads = ads.filter(function (a) {
+          return padrao.indexOf(a.id) < 0 ||
+            (a.id === 'jingle-livresom' && !vitrine.some(function (b) {return b.id === 'capa-jingle';}));
+        }).concat(vitrine);
+      }
       var trilho = document.createElement('div');
       trilho.className = 'pl-ad-trilho';
       ads.forEach(function (ad, i) {
@@ -489,9 +584,16 @@
       var cards0 = grade.querySelectorAll(':scope > .news-card');
       if (cards0.length < 2) return; /* grade curta: sem anúncio */
       var topo = inserirTopo(cards0[0]);
+      // Na capa editorial, o anúncio rotativo existente vem depois de duas notícias.
+      // Os espaços comerciais contratados ficam imediatamente abaixo da Alpha.
+      var capa = document.getElementById('pl-capa-galeria');
+      var itens = capa && !capa.hidden ? Array.prototype.filter.call(cards0, function (card) {
+        return !card.classList.contains('card-fixado') && !card.hasAttribute('data-coluna-destaque') && !card.hidden && !card.classList.contains('hidden');
+      }) : [];
+      var ancora = itens.length >= 2 ? itens[1] : topo;
       var existente = grade.querySelector('.pl-ad-feed');
       if (existente) {
-        if (existente.previousElementSibling !== topo) topo.after(existente);
+        if (existente.previousElementSibling !== ancora) ancora.after(existente);
         return;
       }
       if (inserindo) return;
@@ -501,7 +603,7 @@
       slot.dataset.adSlot = 'home-feed';
       slot.dataset.plAdPreenchido = '1';
       slot.appendChild(caixaAnuncio('feed', 0));
-      topo.after(slot); /* abaixo da fixada e dos banners do topo */
+      ancora.after(slot);
       inserindo = false;
     }
     inserirNoFeed();

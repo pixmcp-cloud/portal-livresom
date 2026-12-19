@@ -1,0 +1,13 @@
+#ls-welcome-gift h2{margin:0 0 .35rem}
+#ls-welcome-gift .lede{margin:.45rem 0 1.2rem;line-height:1.45}
+#ls-welcome-gift .cart{box-sizing:border-box;display:block;position:relative;isolation:isolate;margin:auto;text-decoration:none;max-width:29rem;min-width:0;color:#fff;padding:1.2rem clamp(1rem,6vw,2.5rem) 2rem;border:1px solid #565766;border-radius:13% 13% 7% 7% / 17% 17% 10% 10%;background:linear-gradient(165deg,#d0d1d6,#a5a6b3 51%,#898a98);box-shadow:inset 0 2px 0 #ffffffc0,inset 0 -6px 0 #696a7c,0 6px 10px #0004;transform:translateY(0)}
+#ls-welcome-gift .cart:active{transform:translateY(2px);box-shadow:inset 0 2px 0 #ffffffc0,inset 0 -3px 0 #696a7c,0 2px 3px #0004}.cart:focus-visible{outline:3px solid #558fff;outline-offset:4px}
+#ls-welcome-gift .cart:after{content:"";position:absolute;border:1px solid #5c5d6d;border-radius:4px 4px 0 0;bottom:0;height:.73rem;left:25%;right:25%;background:linear-gradient(#777787,#a0a1ae);box-shadow:inset 0 2px 4px #30313d55}
+#ls-welcome-gift .label{display:block;position:relative;overflow:hidden;border:1px solid #e5caa0;border-radius:.55rem;padding:1rem .8rem .85rem;text-align:center;background:radial-gradient(ellipse at top,#7e215b,transparent 66%),linear-gradient(145deg,#2c174c,#181636 70%);box-shadow:0 0 0 2px #5e576faa,inset 0 0 14px #160e30}
+#ls-welcome-gift .label:after{content:"";pointer-events:none;position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 3px,#fff1 3px 4px);opacity:.3}
+#ls-welcome-gift .series{display:block;color:#f8d1db;letter-spacing:.19em;font-size:.64rem;font-weight:800}
+#ls-welcome-gift .game{display:block;margin:.35rem 0 .06rem;font-size:clamp(1.6rem,7.6vw,2.65rem);font-weight:1000;line-height:.98;letter-spacing:-.045em;transform:skew(-5deg);text-shadow:2px 2px #12142f,3px 3px #12142f}
+#ls-welcome-gift .game b:nth-child(1){color:#ff7676}.game b:nth-child(2){color:#7bdbff}.game b:nth-child(3){color:#ffd964}.game b:nth-child(4){color:#94e873}.game b:nth-child(5){color:#ff86de}
+#ls-welcome-gift .stars{display:block;color:#ffe7a1;font:900 clamp(.95rem,4.2vw,1.6rem)/1.2 system-ui,sans-serif;letter-spacing:.11em;margin:.35rem 0 .65rem}
+#ls-welcome-gift .play{display:inline-block;padding:.38rem .8rem;background:#ffdd88;color:#281629;border-radius:.35rem;box-shadow:0 2px 0 #ae7226;font-size:.85rem;font-weight:850}
+#ls-welcome-gift .disclosure{display:block;margin:.85rem 0 0;text-align:center;color:var(--sub);font-size:.78rem}

@@ -220,6 +220,8 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-RJLD45385F');
 </script>
+<link rel="stylesheet" href="/portal-capa-editorial.css?v=20261219-qa2">
+<link rel="stylesheet" href="/portal-capa-campanha.css?v=20261219-qa2">
 </head>
 <body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
@@ -324,6 +326,29 @@ gtag('config', 'G-RJLD45385F');
   <!-- ============ COLUNA PRINCIPAL ============ -->
   <div class="content">
 
+    <section id="pl-capa-galeria" aria-label="Manchetes em destaque" aria-roledescription="carrossel" hidden>
+      <div class="pl-capa-item" aria-live="off" tabindex="0"></div>
+      <div class="pl-capa-controles">
+        <button type="button" data-capa-nav="prev" aria-label="Destaque anterior">‹</button>
+        <span class="pl-capa-pos"></span>
+        <button type="button" data-capa-nav="pause">Pausar</button>
+        <button type="button" data-capa-nav="next" aria-label="Próximo destaque">›</button>
+      </div>
+    </section>
+    <section id="pl-capa-servicos" aria-labelledby="pl-capa-servicos-titulo">
+      <h2 id="pl-capa-servicos-titulo">Serviços da região</h2>
+      <div class="pl-capa-paineis">
+        <a class="pl-capa-atalho" href="/utilidade.html">Praias, marés e trânsito</a>
+        <button class="pl-capa-atalho" id="pl-capa-telefones" type="button" aria-controls="pl-capa-emergencias" aria-expanded="false">Utilidade pública <span aria-hidden="true">⌄</span></button>
+        <a class="pl-capa-atalho" href="/agenda.html">Agenda da região</a>
+        <a class="pl-capa-atalho" href="/agenda.html#:~:text=Agenda%20%E2%80%94%20pr%C3%B3ximos%20eventos">Eventos e shows</a>
+        <div id="pl-capa-emergencias" hidden>
+          <a href="tel:192">SAMU <strong>192</strong></a><a href="tel:190">Polícia Militar <strong>190</strong></a>
+          <a href="tel:193">Bombeiros <strong>193</strong></a><a href="tel:199">Defesa Civil <strong>199</strong></a>
+          <a href="tel:191">PRF <strong>191</strong></a>
+        </div>
+      </div>
+    </section>
     <!-- MANCHETE PRINCIPAL -->
     <!-- GERADOR:INICIO:MANCHETE -->
 <article class="headline" data-city="regiao">
@@ -982,12 +1007,13 @@ gtag('config', 'G-RJLD45385F');
 
 </main>
 
+<div class="pl-capa-arquivo-box"><button id="pl-capa-arquivo" type="button">Matérias anteriores</button></div>
 <!-- ============ RODAPÉ ============ -->
 <footer class="footer">
   <div class="footer-inner">
     <p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p>
     <p>Portal LivreSom — Sombrio/SC · As principais notícias do sul de Santa Catarina, região da AMESC.</p>
-    <p>Contato: (48) 99995-1729 · Todas as matérias citam a fonte original. Conteúdo atualizado em 17/12/2026.</p>
+    <p>Contato: (48) 99995-1729 · Todas as matérias citam a fonte original. Conteúdo atualizado em 19/12/2026.</p>
     <style>.pl-reporter-home{border:2px dashed #22c55e;border-radius:14px;padding:14px 16px;margin:16px auto 6px;max-width:760px;text-align:center}.pl-reporter-home p{margin:6px 0}.pl-reporter-home .pl-btn-home{display:inline-block;background:#1faa55;color:#fff!important;font-weight:800;text-decoration:none;padding:10px 18px;border-radius:999px;margin-top:4px}.pl-links-home{text-align:center;font-weight:700;margin:12px 0 2px}</style>
     <section class="pl-reporter-home" aria-label="Repórter Cidadão">
       <p><strong>📸 Repórter Cidadão</strong></p>
@@ -999,7 +1025,7 @@ gtag('config', 'G-RJLD45385F');
   </div>
 </footer>
 
-<script src="/home-audio.js?v=20261214-radio2"></script>
+<script src="/home-audio.js?v=20261219-audio-coexistencia"></script>
 <script src="/portal-municipios.js?v=20261213-a03qa1"></script>
 <style>
 /* Separador de dia do feed infinito (ordem Maikon 15/12/2026 23:13):
@@ -1173,7 +1199,9 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
 </script>
 <script src="/portal-cards.js?v=20261214-hora1" defer></script>
 <script src="/portal-busca.js?v=20261214-fixada-so-feed1" defer></script>
-<script src="/portal-extras.js?v=20261218-contraste2" defer></script>
+<script src="/portal-extras.js?v=20261219-capaqa3" defer></script>
+<script src="/portal-capa-editorial.js?v=20261219-qa2" defer></script>
+<script src="/portal-capa-campanha.js?v=20261219-qa2" defer></script>
 <script src="/portal-destaque-coluna.js?v=20261219-coluna02" defer></script>
 </body>
 </html>

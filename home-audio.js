@@ -1,7 +1,9 @@
 /* Single home player; recordings are never generated here. A Rádio 100,7 é do portal-radio.js (persistente entre páginas); tocar notícia aqui pausa a rádio e vice-versa. */
 (()=>{
 'use strict';
-const audio=new Audio();audio.preload='none';
+const audio=new Audio();audio.preload='none';audio.hidden=true;
+// The radio's capture listener and pauseOthers must see the same single player.
+document.documentElement.appendChild(audio);
 let catalog={},current=null,serial=0,catalogPromise=null;
 const valid=(slug,x)=>x&&typeof x.src==='string'&&new RegExp('^/audios/'+slug+'(?:-v(?:[2-9]|[1-9][0-9]+))?\\.mp3$').test(x.src);
 const fmt=s=>Number.isFinite(s)&&s>0?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'';

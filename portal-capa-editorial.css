@@ -1,0 +1,62 @@
+#pl-capa-galeria[hidden],#pl-capa-emergencias[hidden]{display:none}
+#pl-capa-galeria,#pl-capa-servicos{margin-block:.75rem 1rem}
+.pl-capa-paineis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+#pl-capa-servicos{color:white;background:linear-gradient(140deg,#184b5b,#102f3c);border-radius:1rem;padding:.85rem}
+#pl-capa-servicos h2{font:700 1.2rem/1.2 Georgia,serif;margin:0 0 .6rem}
+.pl-capa-paineis>.pl-capa-atalho{box-sizing:border-box;min-width:0;min-height:3.8rem;height:3.8rem;padding:.35rem;display:flex;align-items:center;justify-content:center;text-align:center;gap:.25rem;cursor:pointer;font-family:inherit;font-size:.9rem;font-weight:750;line-height:1.15;overflow-wrap:anywhere;color:#941827;background:linear-gradient(#fff,#fafbfc 55%,#e4ecf0);border:1px solid #a9b6c3;border-radius:.7rem;box-shadow:inset 0 1px 0 white,inset 0 -3px #becbd4,0 3px 5px #071e2966;text-decoration:none}
+.pl-capa-paineis>.pl-capa-atalho:active{box-shadow:inset 0 2px 5px #22323b55}
+#pl-capa-servicos #pl-play-all{width:100%;grid-column:1/-1;margin:0;min-height:44px;color:white;background:linear-gradient(#d82e42,#930719 57%,#6b0010);border:1px solid #6f0d19;border-radius:.7rem;box-shadow:inset 0 1px 0 #ffd4d4,inset 0 -3px #53000d,0 3px 5px #10101055}
+#pl-capa-emergencias{grid-column:1/-1;padding:.55rem .65rem;background:#11182580;border-radius:.6rem;display:grid;gap:.32rem}
+#pl-capa-emergencias a{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:.25rem .55rem;background:#fff;color:#213544;border-radius:.45rem;text-decoration:none}
+#pl-capa-galeria{border:1px solid #83747d55;border-radius:1rem;overflow:hidden;background:var(--card,#fff);color:inherit}
+.pl-capa-item{display:grid;min-width:0;touch-action:pan-y}
+.pl-capa-item img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.pl-capa-item-texto{padding:clamp(.8rem,2vw,1.4rem)}
+.pl-capa-item h2{margin:.4rem 0 .8rem;font:700 clamp(1.38rem,3vw,2.45rem)/1.12 Georgia,serif;overflow-wrap:anywhere}
+.pl-capa-item h2 a{color:inherit;text-decoration:none}
+.pl-capa-editoria{font-size:.8rem;letter-spacing:.05em;font-weight:800;text-transform:uppercase}
+.pl-capa-acoes,.pl-capa-controles{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap}
+.pl-capa-acoes a,.pl-capa-acoes button,.pl-capa-controles button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.35rem .65rem;background:#fff;color:#7c192d;border:1px solid #8a243a;border-radius:.55rem;font:700 .88rem/1.2 system-ui;text-decoration:none}
+.pl-capa-controles{padding:.35rem .65rem;border-top:1px solid #83747d55}
+.pl-capa-controles .pl-capa-pos{margin-inline:auto;font-size:.78rem}
+#pl-capa-galeria :focus-visible,#pl-capa-servicos :focus-visible{outline:3px solid #579de6;outline-offset:2px}
+#inicio #news-grid .card-fixado{border-radius:1rem;overflow:hidden}
+#inicio #news-grid .card-fixado .home-card-media img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+#inicio #news-grid .card-fixado .home-actions a{border:1px solid currentColor;border-radius:.6rem}
+[data-portal-theme=diversity] #pl-capa-servicos{background:linear-gradient(140deg,#3e2363,#76284e)}
+[data-portal-theme=diversity] .pl-capa-item-texto{background:linear-gradient(120deg,#fff0a6,#ffd3eb);color:#342041}
+@media (min-width:900px){.pl-capa-item{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}.pl-capa-item img{height:100%;min-height:15rem}}
+html.pl-capa-publicidade-aguarda #inicio .pl-banner-rodape{display:none!important}
+#pl-capa-servicos #pl-sequence-status{color:#fff!important}
+.pl-capa-arquivo-box{margin:1rem auto;text-align:center;max-width:66rem;padding:.5rem 1rem}
+.pl-capa-arquivo-box button{min-height:44px;border:1px solid #314153;border-radius:.75rem;padding:.4rem 1.2rem;color:#fff;background:linear-gradient(#41536c,#182338);box-shadow:inset 0 1px #ffffff70,inset 0 -3px #0d1624}
+#inicio .masthead .main-nav.pl-nav-ready .pl-capa-extra{display:none}
+[data-portal-theme=diversity] #inicio .masthead .main-nav [data-capa-icon]::before{content:"";width:30px;height:30px;flex:none;background:var(--pl-capa-icon) center/contain no-repeat}
+[data-portal-theme=diversity] #inicio .masthead .main-nav [data-capa-icon]>svg{display:none}
+[data-portal-theme=diversity] #inicio .masthead .main-nav .pl-nav-more[aria-expanded=true]::before{content:none}
+[data-portal-theme=diversity] #inicio .masthead .main-nav .pl-nav-more[aria-expanded=true]>svg{display:block}
+@media(max-width:768px){
+ [data-portal-theme=diversity] #inicio .masthead .main-nav.pl-nav-ready.pl-nav-open .pl-capa-extra{display:flex}
+}
+[data-capa-icon="agenda"]{--pl-capa-icon:url('/images/capa-icones/agenda.webp')}
+[data-capa-icon="brasil-e-mundo"]{--pl-capa-icon:url('/images/capa-icones/brasil-e-mundo.webp')}
+[data-capa-icon="cidades"]{--pl-capa-icon:url('/images/capa-icones/cidades.webp')}
+[data-capa-icon="colunistas"]{--pl-capa-icon:url('/images/capa-icones/colunistas.webp')}
+[data-capa-icon="esporte"]{--pl-capa-icon:url('/images/capa-icones/esporte.webp')}
+[data-capa-icon="horoscopo"]{--pl-capa-icon:url('/images/capa-icones/horoscopo.webp')}
+[data-capa-icon="inicio"]{--pl-capa-icon:url('/images/capa-icones/inicio.webp')}
+[data-capa-icon="mais"]{--pl-capa-icon:url('/images/capa-icones/mais.webp')}
+[data-capa-icon="policia"]{--pl-capa-icon:url('/images/capa-icones/policia.webp')}
+[data-capa-icon="politica"]{--pl-capa-icon:url('/images/capa-icones/politica.webp')}
+[data-capa-icon="praias"]{--pl-capa-icon:url('/images/capa-icones/praias.webp')}
+[data-capa-icon="shows"]{--pl-capa-icon:url('/images/capa-icones/shows.webp')}
+[data-capa-icon="tempo"]{--pl-capa-icon:url('/images/capa-icones/tempo.webp')}
+[data-capa-icon="transito"]{--pl-capa-icon:url('/images/capa-icones/transito.webp')}
+[data-capa-icon="tv-amesc"]{--pl-capa-icon:url('/images/capa-icones/tv-amesc.webp')}
+[data-portal-theme=dark] #pl-capa-galeria{background:#191820;color:#f9f4ff}
+[data-portal-theme=light] #pl-capa-galeria{background:#fff;color:#17141b}
+#inicio #news-grid .pl-ad-feed .pl-ad-trilho{height:clamp(10.5rem,29vw,19rem)!important;background:#180f18;transition:none}
+#inicio #news-grid .pl-ad-feed .pl-ad-slide{min-height:100%;height:100%}
+#inicio #news-grid .pl-ad-feed .pl-ad-slide>a{display:grid;height:100%;align-content:center;overflow-wrap:anywhere}
+#inicio #news-grid .pl-ad-feed img.pl-ad-img{width:100%;height:100%;max-height:clamp(10.5rem,29vw,19rem);object-fit:contain}
+#inicio .pl-capa-banner-convite{position:absolute;right:.6rem;bottom:.5rem;z-index:1;padding:.28rem .5rem;border-radius:.35rem;background:#150c19;color:#fff;font-size:.68rem;font-weight:800;letter-spacing:.02em}

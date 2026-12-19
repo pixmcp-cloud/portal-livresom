@@ -1,0 +1,72 @@
+/* Escopo exclusivo do anúncio de entrada; não modifica os anúncios existentes. */
+#lv-capa-campanha:not([open]){display:none}
+#lv-capa-campanha{
+ box-sizing:border-box;position:fixed;inset:0;margin:auto;z-index:auto;overflow:auto;
+ width:min(calc(100% - 24px),580px);max-width:none;max-height:calc(100% - 28px);
+ max-height:calc(100dvh - 28px);padding:.5rem;
+ border:1px solid #88545d;border-top:4px solid #c8102e;border-radius:16px;
+ background:#180f1c;color:#fff;box-shadow:0 24px 72px #0008;color-scheme:only dark;
+}
+#lv-capa-campanha::backdrop{background:#110c19b3}
+html:has(#lv-capa-campanha[open]){overflow:hidden}
+#lv-capa-campanha .lv-capa-campanha-topo{
+ min-height:44px;display:flex;align-items:center;justify-content:space-between;
+ gap:8px;padding-inline:.3rem .02rem
+}
+#lv-capa-campanha .lv-capa-campanha-topo p{
+ margin:0;font:850 .75rem/1.15 system-ui,sans-serif;
+ text-transform:uppercase;letter-spacing:.13em;color:#efbda5
+}
+#lv-capa-campanha .lv-capa-campanha-topo form{margin:0}
+#lv-capa-campanha .lv-capa-campanha-topo button{
+ display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;
+ margin:0;padding:0;border:0;border-radius:0;background:none;color:#fff;box-shadow:none;
+ font:500 1.65rem/1 system-ui,sans-serif;cursor:pointer
+}
+#lv-capa-campanha .lv-capa-campanha-topo p:focus{outline:none}
+#lv-capa-campanha .lv-capa-campanha-topo button:focus-visible,
+#lv-capa-campanha .lv-capa-campanha-arte:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+#lv-capa-campanha .lv-capa-campanha-arte{
+ display:block;position:relative;isolation:isolate;overflow:hidden;
+ border:1px solid #a776586f;border-radius:11px;text-align:center;color:#fff9ec;text-decoration:none;
+ background:radial-gradient(ellipse at 50% 0%,#753637,transparent 65%),linear-gradient(145deg,#301b2c,#160e1a 75%);
+ padding:clamp(.64rem,2.5vw,1.35rem) clamp(.55rem,2vw,1rem)
+}
+#lv-capa-campanha .lv-capa-campanha-titulo{display:grid;gap:.35rem;margin:0 auto .85rem}
+#lv-capa-campanha .lv-capa-campanha-titulo span:first-child{
+ font:800 .63rem/1.12 system-ui,sans-serif;letter-spacing:.17em;color:#ffd59a
+}
+#lv-capa-campanha .lv-capa-campanha-titulo strong{
+ font:700 clamp(1.55rem,6.9vw,2.75rem)/1.05 Georgia,serif;letter-spacing:-.036em;
+ text-wrap:balance
+}
+#lv-capa-campanha .lv-capa-campanha-titulo em{font-style:normal;color:#ffd18d}
+#lv-capa-campanha .lv-capa-campanha-titulo span:last-child{
+ font:.84rem/1.25 system-ui,sans-serif;color:#f6e3da
+}
+#lv-capa-campanha .lv-capa-campanha-retratos{
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr) minmax(0,1fr);
+ align-items:end;gap:clamp(.28rem,1.6vw,.63rem)
+}
+#lv-capa-campanha .lv-capa-campanha-retratos figure{
+ margin:0;display:flex;flex-direction:column;min-width:0;overflow:hidden;
+ border:1px solid #dcab716f;border-radius:9px;background:#261928
+}
+#lv-capa-campanha .lv-capa-campanha-retratos figure:nth-child(2){
+ border-color:#e1b575;box-shadow:0 0 12px #ffd18442
+}
+#lv-capa-campanha .lv-capa-campanha-retratos img{
+ display:block;inline-size:100%;max-inline-size:100%;height:auto;aspect-ratio:4/4.55;
+ object-fit:contain;object-position:center bottom;
+ background:radial-gradient(ellipse at 50% 30%,#6d3946,#271726 83%)
+}
+#lv-capa-campanha .lv-capa-campanha-retratos figcaption{
+ display:grid;place-items:center;flex:1;padding:.38rem .14rem;min-height:2.5em;
+ overflow-wrap:anywhere;font:750 clamp(.66rem,2.7vw,.86rem)/1.16 system-ui,sans-serif;color:#fff6e9
+}
+#lv-capa-campanha .lv-capa-campanha-cta{
+ display:inline-flex;align-items:center;gap:.5em;min-height:44px;margin-top:.8rem;
+ padding:.3rem .9rem;border-radius:999px;background:linear-gradient(#ffe2a2,#efb967);
+ color:#32191d;font:850 .85rem/1.15 system-ui,sans-serif
+}
+#lv-capa-campanha .lv-capa-campanha-arte:hover .lv-capa-campanha-cta{background:#ffe4ac}
