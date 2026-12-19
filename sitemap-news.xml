@@ -721,4 +721,12 @@
       <news:keywords>Araranguá, Cultura</news:keywords>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-balanco-obras-2026-pavimentacao-ubs-boa-esperanca-casa-catarina.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-19T19:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: balanço de Obras de 2026 tem quase 6 km de pavimentação, UBS de R$ 2,25 milhões e 28 casas do Casa Catarina</news:title>
+    </news:news>
+  </url>
 </urlset>

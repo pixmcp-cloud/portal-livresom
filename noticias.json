@@ -35,6 +35,44 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-balanco-obras-2026-pavimentacao-ubs-boa-esperanca-casa-catarina",
+    "titulo": "Sombrio: balanço de Obras de 2026 tem quase 6 km de pavimentação, UBS de R$ 2,25 milhões e 28 casas do Casa Catarina",
+    "subtitulo": "Prefeitura divulgou neste sábado o balanço do ano da Secretaria de Obras, com frentes na Januária, Guarita, São Luiz e outros bairros, além de drenagem no Rio da Laje",
+    "resumo": "Balanço 2026 da Secretaria de Obras de Sombrio: 3.140 metros na Avenida Luiz Carlos Coelho, 2.759 metros em nove ruas do São Luiz, UBS de Boa Esperança de R$ 2,25 milhões, 28 casas do Casa Catarina e creche da Guarita",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "data": "2026-12-19",
+    "hora": "19:00",
+    "imagem": "sombrio-balanco-obras-2026-pavimentacao-ubs-boa-esperanca-casa-catarina.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Rua de bairro recém-pavimentada com asfalto novo, pavimentadora e rolo compactador trabalhando ao fundo entre casas",
+    "fonte_nome": "Prefeitura de Sombrio",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 302,
+    "label": "Cidade · Sombrio · 19/12, 19:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "A Prefeitura de Sombrio divulgou neste sábado (19) o balanço de 2026 da Secretaria Municipal de Obras. O levantamento reúne pavimentação em vários bairros, drenagem para prevenir alagamentos e obras de saúde, habitação e educação infantil em andamento no município, segundo a Prefeitura.",
+      "Serviço — onde: bairros Januária, Guarita, São Luiz, Centro, Parque das Avenidas, Nova Brasília, São José, Boa Esperança e Morro do Cipó, em Sombrio. Quando: balanço das frentes de 2026, divulgado neste sábado, 19 de dezembro. Quanto: a UBS de Boa Esperança soma R$ 2,25 milhões e a primeira etapa da nova creche da Guarita passa de R$ 2 milhões, conforme a Prefeitura. Como afeta o morador: ruas pavimentadas nos bairros, drenagem reforçada nos pontos de alagamento e novas estruturas de saúde, moradia e creche para as famílias sombrienses.",
+      "Na pavimentação, as duas etapas da Avenida Luiz Carlos Coelho, entre a Januária e a Guarita, somam 3.140 metros. No bairro São Luiz, nove ruas totalizam 2.759 metros de intervenções. O balanço também cita obras no Centro, no Parque das Avenidas, em Nova Brasília, no São José, em Boa Esperança e no Morro do Cipó.",
+      "Na drenagem, o desassoreamento de cerca de 6 quilômetros do Rio da Laje mobilizou mais de 400 horas de máquinas, em parceria com as áreas de Agricultura e Defesa Civil. Também houve intervenções em São Francisco, Raizeira, Boa Esperança, Campo d'Água, São Pedro e Rio Garuva, localidades que sofrem com o escoamento da água em períodos de chuva intensa.",
+      "Na infraestrutura social, o balanço lista a construção da UBS de Boa Esperança, com investimento de R$ 2,25 milhões, as 28 unidades habitacionais do Programa Casa Catarina e a primeira etapa da nova creche da Guarita, com mais de R$ 2 milhões. O Portal LivreSom atualizará esta matéria assim que a Prefeitura confirmar os prazos de entrega da UBS, da creche e das casas, e como será a seleção das famílias do Casa Catarina em Sombrio.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Sombrio. Narração: repórter do Portal LivreSom."
+    ],
+    "audio": "sombrio-balanco-obras-2026-pavimentacao-ubs-boa-esperanca-casa-catarina.mp3"
+  },
+  {
     "slug": "torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao",
     "titulo": "Torres alinha instalação de 10 totens de reconhecimento facial para reforçar a segurança no verão",
     "subtitulo": "Prefeitura e equipe do programa estadual RS Atento trataram dos detalhes técnicos e operacionais dos equipamentos, que vão ampliar o monitoramento urbano na cidade",
