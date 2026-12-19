@@ -5308,3 +5308,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - QA em 15 combinações com HTML real de coluna, notícia regional e Brasil e Mundo, MP3s da publicação, celular/tablet/PC em Claro/Escuro/Colorido; conferidos layout, coração presente, play/pausa, velocidade, volume e abertura de leitura nativa. Sem gravação de favorito em conta de produção. Testes unitários do auxiliar e do gerador de colunas e três verificações oficiais aprovados.
 
 - Ordem complementar às 18h49: removidas das instruções ativas as referências concorrentes ao modelo anterior e aos números antigos de versão. Regra, repasse e manuais agora apontam para o mesmo padrão e geradores na main; dependências ainda necessárias ao acervo ficam intactas. Nenhuma alteração no feed.
+
+- Os arquivos do player já estavam na Hostinger, mas o CDN cacheou 404 nas primeiras consultas da versão ref1. Atualizadas somente as referências de CSS/JS dos players internos para uma nova chave após confirmar os dois arquivos na origem; sem alterações de código, conteúdo ou feed.
