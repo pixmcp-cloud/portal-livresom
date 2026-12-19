@@ -2,7 +2,7 @@
 """Gera vídeos verticais 9:16 do horóscopo para o Status do WhatsApp.
 
 O Status não aceita MP3 puro (só foto/vídeo/texto/voz gravada) e corta
-vídeo em 60s; a narração da taróloga tem ~2min, então cada signo vira
+vídeo em 60s; a narração de Madame Astra, taróloga do Portal, tem ~2min, então cada signo vira
 partes de até 58s: card vertical (720x1280) + trecho do áudio.
 Saída: videos/horoscopo-status/<data>/<signo>-pN.mp4 e campo "status"
 em horoscopo-audio.json. Rodar depois de gerar os MP3s do dia.
@@ -50,7 +50,8 @@ def card(sign, date_br, part, total):
     for line in textwrap.wrap(abertura, 34)[:5]:
         y = center(d, y, line, font(SANS_R, 33), (245, 242, 255)) + 8
     if total > 1:
-        center(d, H - 210, f"PARTE {part} DE {total}", font(SANS, 40), (212, 175, 55))
+        center(d, H - 265, f"PARTE {part} DE {total}", font(SANS, 40), (212, 175, 55))
+    center(d, H - 195, "Madame Astra, taróloga do Portal", font(SANS, 26), (255, 215, 120))
     center(d, H - 140, "portal.livresom.com", font(SANS, 30), (255, 255, 255))
     return img
 
