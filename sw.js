@@ -7,14 +7,18 @@
      garante que arquivo novo nunca é confundido com o antigo).
    - Restante: network-first com reserva de cache.
    - POST, outra origem, PHP e pedidos com Range (áudio/vídeo): fora do SW. */
-var CACHE = 'portal-livresom-v20261219-rodapeimg1';
+var CACHE = 'portal-livresom-v20261219-capa1';
 var PRE_CACHE = [
   '/',
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png',
   '/portal-extras.css?v=20261212-extras1',
-  '/portal-extras.js?v=20261219-rodapeimg1'
+  '/portal-extras.js?v=20261219-capa1',
+  '/portal-capa-editorial.css?v=20261219-capa1',
+  '/portal-capa-campanha.css?v=20261219-capa1',
+  '/portal-capa-editorial.js?v=20261219-capa1',
+  '/portal-capa-campanha.js?v=20261219-capa1'
 ];
 
 self.addEventListener('install', function (event) {
@@ -78,10 +82,10 @@ self.addEventListener('fetch', function (event) {
   var ehDocumento = request.mode === 'navigate' ||
     /\.(?:html?|json|xml|txt)$/i.test(url.pathname) ||
     url.pathname === '/';
-  if (ehDocumento) { event.respondWith(networkFirst(request)); return; }
+  if (ehDocumento) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
 
   // LivreSom: revalidar assets compartilhados do menu e da conta, sem cache de versões antigas.
-  if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js','/portal-recibos-aviso.js','/portal-metricas.js','/portal-perfil.js','/portal-identidade.js','/portal-extras.js','/app.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
+  if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js','/portal-recibos-aviso.js','/portal-metricas.js','/portal-perfil.js','/portal-identidade.js','/portal-extras.js','/app.js','/portal-capa-editorial.js','/portal-capa-campanha.js','/portal-capa-editorial.css','/portal-capa-campanha.css','/portal-destaque-coluna.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
 
   var versionado = /[?&]v=/.test(url.search);
   var estatico = /\.(?:css|js|png|jpe?g|webp|gif|svg|ico|woff2?)$/i.test(url.pathname);
