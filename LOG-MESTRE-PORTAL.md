@@ -5126,3 +5126,4 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Facebook Portal.Livresom: post publicado com link da página: https://facebook.com/100063761340760/posts/pfbid0253vheD5dBijDHN57Gct3cjoFGX2oFSCooR3n2D71MjrD1Z19qtHLs7GiiZVJ2K3wl/
 - Threads: sem conta do Portal conectada (só telemensagemalpha, maikon_cristian e flasombrio) — não publicado.
 - Texto de WhatsApp entregue separado no reporte para o Maikon postar pelo celular.
+- Nota de registro: a primeira gravação desta entrada via Contents API retornou conteúdo vazio (arquivo >1 MB) e substituiu o Log por instantes; restaurado integralmente do blob anterior 62baaf7 + esta entrada no commit seguinte, conferido com 5.128 linhas. Nenhuma entrada perdida.
