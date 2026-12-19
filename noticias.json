@@ -35,6 +35,47 @@
   "fixado": true
  },
  {
+  "slug": "bom-dia-amesc-2026-12-19",
+  "titulo": "Bom dia, AMESC: sábado de chuva e temporais em Sombrio e Balneário Gaivota, com melhora no domingo — 19/12",
+  "subtitulo": "Aviso da Defesa Civil vale até as 23h59 de hoje; agenda de Sombrio e Balneário Gaivota, abertura do verão em Torres, manchetes da madrugada e serviço do dia",
+  "resumo": "Sábado instável em Sombrio e Balneário Gaivota, com temporais isolados e chuva forte; domingo nublado e mais firme. Agenda da casa e serviço",
+  "cidade": "Sombrio",
+  "cidade_key": "sombrio",
+  "cidades_keys": [
+   "sombrio",
+   "gaivota"
+  ],
+  "categoria": "Serviço",
+  "categoria_key": "servico",
+  "data": "2026-12-19",
+  "hora": "06:00",
+  "imagem": "bom-dia-amesc-2026-12-19.webp",
+  "img_w": 1200,
+  "img_h": 800,
+  "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+  "imagem_tipo": "arte-programa",
+  "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de sábado, 19 de dezembro de 2026, às 6h",
+  "fonte_nome": "Defesa Civil de Santa Catarina, INMET, MET Norway e Epagri/Ciram",
+  "fonte_url": "",
+  "destaque": false,
+  "secao": "grid",
+  "ordem": 292,
+  "label": "Serviço · Sombrio · 19/12, 06:00",
+  "data_cat": "",
+  "data_city": "",
+  "corpo": [
+   "⏳ Validade deste serviço: sábado, 19/12/2026, com aviso de temporais até as 23h59 (Defesa Civil de Santa Catarina). Depois disso, confira a atualização mais recente.",
+   "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para este sábado, 19 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+   "TEMPO: o sábado segue instável em Sombrio e Balneário Gaivota, com temporais isolados e chuva pontualmente intensa desde a madrugada, na passagem de uma frente fria, segundo a Defesa Civil de Santa Catarina. O aviso meteorológico vale até as 23h59 de hoje, com risco baixo a moderado para destelhamentos, queda de galhos, danos na rede elétrica e alagamentos pontuais no Litoral Sul. O aviso amarelo de tempestade do INMET inclui nominalmente Balneário Gaivota neste sábado, das 0h às 23h59, com chuva de 20 a 30 milímetros por hora ou até 50 milímetros no dia, ventos de 40 a 60 quilômetros por hora e possibilidade de granizo. A Epagri/Ciram indica máximas de 23 a 27 graus, com sensação de abafamento pela umidade. O modelo da MET Norway para Balneário Gaivota aponta chuva forte hoje, cerca de 25 milímetros, entre 22 e 23 graus, e domingo nublado e mais firme, entre 22 e 26 graus. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros.",
+   "BR-101 E ESTRADAS: até o fechamento desta edição, às 6h, não havia interdição nem acidente grave novo confirmado no trecho sul da BR-101, entre Criciúma e Passo de Torres. Para o fim de ano, a concessionária projeta mais de 2,2 milhões de veículos no trecho sul entre 23 de dezembro e 4 de janeiro — quem vai pegar a estrada deve programar os melhores horários, como detalha a matéria completa no Portal LivreSom.",
+   "AGENDA DE HOJE — SOMBRIO E BALNEÁRIO GAIVOTA: em Balneário Gaivota, começa hoje o 2º Hard Roía, no Estádio Domingos da Silva, com enduro, Circuito Kids e show, seguindo também no domingo. Na região, Torres abre a Operação Verão Total 2026/2027 na Praia da Guarita, das 9h às 16h, com Tudo Fácil e Procon estadual das 10h às 16h, vacina contra a gripe, cadastro de doadores de sangue e cadeira anfíbia; no Balneário Arroio do Silva, o Papai Noel estará na Praia da Caçamba das 13h às 17h; em Passo de Torres, a Camerata di Venezia se apresenta às 18h30, com entrada gratuita; e em Criciúma, a Avenida Antônio Scotti é entregue às 10h. Em Sombrio, seguem abertas as inscrições dos dois processos seletivos da Educação e da Saúde, até 6 de janeiro, e das 40 vagas do IFC para EJA e assistente administrativo, até 30 de janeiro.",
+   "FINANCEIRO: no fechamento de sexta-feira, o dólar terminou a R$ 5,66, em queda de 1,59% na semana, o Ibovespa ficou estável e o petróleo passou dos 90 dólares. O financeiro completo do dia sai às 19h, aqui no Portal LivreSom.",
+   "MANCHETES DA MADRUGADA: Sombrio abriu dois processos seletivos, para a Educação e para a Saúde, com inscrições até 6 de janeiro; em Passo de Torres, a Polícia Militar detalhou a prisão de um homem de 18 anos por tráfico no bairro Lindomar, com apreensão de 4,47 quilos de maconha; e a Praça da Santa Luzia, em Criciúma, foi entregue revitalizada na noite de sexta-feira, com desfile de Natal. As matérias completas estão no Portal LivreSom.",
+   "HORÓSCOPO: a previsão deste sábado, 19 de dezembro, para os 12 signos está na página do Horóscopo do Portal LivreSom, com trabalho, amor, sorte, cor do dia, número da sorte e bicho do dia.",
+   "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET, da MET Norway, da Epagri/Ciram e das prefeituras da região. Narração: repórter do Portal LivreSom."
+  ]
+ },
+ {
   "slug": "sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro",
   "titulo": "Sombrio abre dois processos seletivos da Prefeitura com salários de até R$ 23.448,40; inscrição até 6 de janeiro",
   "subtitulo": "Editais formam cadastro reserva para Educação, Cultura e Esportes e para Saúde e Administração; inscrição só pela internet, com isenção da taxa até segunda-feira (21)",
@@ -13526,6 +13567,7 @@
   "cidade": "Criciúma",
   "cidade_key": "criciuma",
   "corpo": [
+   "Atualização — 19/12/2026 hr06:00: a Praça da Santa Luzia, a Praça da Resistência Democrática, na Grande Santa Luzia, foi entregue revitalizada à comunidade na noite de sexta-feira (18), em programação que uniu o desfile temático do Natal da Gente, com estudantes das escolas municipais, e a entrega da obra, segundo a Prefeitura de Criciúma e o Antena Crítica. O investimento superior a R$ 1,7 milhão, do programa Criciúma Entrega, com apoio do deputado estadual Júlio Garcia, renovou 6.358,42 metros quadrados em cinco quadras, em cerca de 450 metros entre a Avenida Monte Negro e a Rua Ana Mafioletti Lima, com calçadas, mobiliário urbano, iluminação, playground e canteiros com arborização. O espaço de lazer e convivência já está aberto à comunidade. O Portal LivreSom atualizará esta matéria com a foto oficial da entrega assim que a prefeitura divulgá-la.",
    "A Prefeitura de Criciúma entrega nesta sexta-feira (11), às 20h, a revitalização da Praça da Santa Luzia — também chamada de Praça da Resistência Democrática —, com investimento superior a R$ 1,7 milhão. O espaço de 6.358 m² ganhou calçadão central, passeios acessíveis, bancos, luminárias, paisagismo, playground, mesas de xadrez e vagas de estacionamento, em um trecho de cerca de 450 metros entre a Avenida Monte Negro e a Rua Ana Mafioletti Lima. A entrega acontece após o desfile natalino no bairro, protagonizado por estudantes das escolas municipais."
   ],
   "data": "2026-12-10",
@@ -13547,7 +13589,8 @@
   "img_alt": "Praça da Santa Luzia revitalizada em Criciúma",
   "label": "AMESC · Criciúma · 10/12, 16:00",
   "data_cat": "",
-  "data_city": ""
+  "data_city": "",
+  "audio": "praca-santa-luzia-criciuma-v2.mp3"
  },
  {
   "categoria": "Cultura",
