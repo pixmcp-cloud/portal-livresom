@@ -5044,3 +5044,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - QA real do MP3 e controles em navegador de 320/390/768/1366 px, com Claro, Escuro e Colorido. Verificadores oficiais passaram: 411 matérias, 473 páginas de identidade. URL, canonicals e conteúdo editorial preservados. Conferência no domínio oficial depois da sincronização.
 
 - 19/12/2026, 15h22 (Brasília): player editorial `4807459` confirmado em produção na coluna da Tarifa Hora Certa. HTML, CSS e JS idênticos ao QA; no navegador, botão plano verde de 48 px, sem gradiente, áudio de 5:23 e coração vermelho persistente. Nenhuma alteração no feed, na rádio ou nas demais páginas.
+
+
+## 2026-12-19 15:23 (Brasília) — Player editorial como padrão oficial das notícias (LIA)
+- Ordem de Maikon: registrar o player editorial validado na coluna da Tarifa Hora Certa (`4807459`) como padrão nas páginas das notícias regionais e Brasil e Mundo. Regra registrada no Log de Regras, com os controles reais preservados e sem estender à capa, aos cards do feed ou à rádio. Esta ação é documental: não migra matérias existentes, não altera geradores nem modifica o site.

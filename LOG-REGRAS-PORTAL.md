@@ -50,6 +50,15 @@ O commit serve para comparar, **não** para restaurar a home inteira.
 
 **Exceções pontuais autorizadas em 19/12 às 15h09–15h11 (Brasília):** atualizar a capa volta a mostrar o pop-up dos colunistas; a limitação diária permanece para visitas sem recarga. Somente no card Alpha, coração ao lado do título no canto superior direito e os três botões (Ler matéria, Ouvir notícia, Compartilhar) lado a lado, em verde mais claro. O restante segue congelado.
 
+
+## Padrão oficial · Player nas páginas das notícias
+
+**Ordem de Maikon, 19/12/2026 às 15h23 (Brasília).** Usar como referência o [player editorial da coluna Tarifa Hora Certa](https://portal.livresom.com/maikon/coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa.html), homologado no commit [`4807459`](https://github.com/pixmcp-cloud/portal-livresom/commit/48074593427e2bbe125202a757c860bc4c9085d3). Este é o padrão para o player **dentro da página** de todas as notícias (regionais e Brasil e Mundo), não para os botões de áudio dos cards, do feed, da capa, da rádio ou dos banners. Substitui o visual brilhante 3D dentro desse escopo.
+
+- Superfície editorial neutra, borda fina, tipografia legível; botão circular plano de 48 px, verde em repouso e vermelho ao pausar; barra com área de toque e tempos separados; velocidade compacta e coração no topo, vermelho somente quando salvo.
+- Preservar áudio original, posição, pausa, volume, voltar 15 s, reiniciar e leitura do aparelho quando disponível. Partir dos controles reais e manter a lógica e a acessibilidade; não inserir barra ou botões fictícios. Usar título de reportagem/notícia dentro da notícia, sem chamá-la de coluna.
+- Nas próximas adoções do padrão, preservar URL, datas e conteúdo, validar Claro/Escuro/Colorido em celular, tablet e PC e manter o feed congelado. O registro desta decisão **não é** uma migração em massa do acervo nem mexe na capa.
+
 ## Ordem permanente de registro e publicação
 
 - Antes de atuar, sincronizar com a main, consultar as regras, ler o histórico pertinente e verificar a versão publicada. Não repetir etapas homologadas.
