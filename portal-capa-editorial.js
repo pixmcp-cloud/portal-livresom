@@ -21,8 +21,8 @@
     const more=nav.querySelector('.pl-nav-more');if(more)more.dataset.capaIcon='mais';
     for(const [text,icon,href] of [
       ['Shows','shows','/agenda.html#:~:text=Agenda%20%E2%80%94%20pr%C3%B3ximos%20eventos'],
-      ['Agenda','agenda','/agenda.html'],['Praias','praias','/utilidade.html#:~:text=Balneabilidade%20das%20praias'],
-      ['Trânsito','transito','/utilidade.html#:~:text=BR%2D101%20%E2%80%94%20trecho%20sul']
+      ['Agenda','agenda','/agenda.html'],['Praias','praias','/praias-mares-transito.html'],
+      ['Trânsito','transito','/praias-mares-transito.html']
     ]){
       const a=document.createElement('a');a.textContent=text;a.href=href;a.className='nav-link pl-nav-item pl-nav-extra pl-capa-extra';a.dataset.capaIcon=icon;nav.append(a);
     }
