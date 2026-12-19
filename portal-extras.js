@@ -224,6 +224,7 @@
       '.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700;color:#222!important}' +
       '.pl-banner-rodape .pl-ad-rotulo{display:block;color:#c8102e!important;font-size:11px;text-transform:uppercase;margin-bottom:1px}' +
       '.pl-banner-rodape .pl-ad-titulo{display:block}' +
+      '.pl-banner-rodape img.pl-ad-img{display:block;width:100%;height:auto;border-radius:8px}' +
       '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
       '.pl-banner-rodape .pl-ad-ponto{background:rgba(5,5,5,.28)}' +
       '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#c8102e}' +
@@ -242,7 +243,10 @@
       a.target = '_blank'; a.rel = 'noopener sponsored';
     } else { a.rel = 'sponsored'; }
     a.setAttribute('aria-label', (ad.rotulo || 'Publicidade') + ': ' + (ad.titulo || ad.alt || 'anúncio'));
-    if (ad.imagem && (espaco === 'colunista' || espaco === 'feed' || espaco === 'topo-fixo' || espaco === 'topo-rotativo')) {
+    /* Rodapé também exibe a IMAGEM do banner (Maikon 19/12/2026 15:31:
+       "não foi a imagem so letras") — anúncio com imagem aprovada entra
+       como imagem no rodapé, não só título/sub em texto. */
+    if (ad.imagem && (espaco === 'colunista' || espaco === 'feed' || espaco === 'rodape' || espaco === 'topo-fixo' || espaco === 'topo-rotativo')) {
       var img = document.createElement('img');
       img.className = 'pl-ad-img'; img.src = ad.imagem;
       if (ad.srcset) img.srcset = ad.srcset;
