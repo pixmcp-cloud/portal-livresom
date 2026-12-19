@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 19 Dec 2026 04:00:44 -0300</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:12:11 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: sábado de chuva e temporais em Sombrio e Balneário Gaivota, com melhora no domingo — 19/12</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-19.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-19.html</guid>
+<pubDate>Sat, 19 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Aviso da Defesa Civil vale até as 23h59 de hoje; agenda de Sombrio e Balneário Gaivota, abertura do verão em Torres, manchetes da madrugada e serviço do dia. ⏳ Validade deste serviço: sábado, 19/12/2026, com aviso de temporais até as 23h59 (Defesa Civil de Santa Catarina). Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-19.webp" length="41506" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-19.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio abre dois processos seletivos da Prefeitura com salários de até R$ 23.448,40; inscrição até 6 de janeiro</title>
 <link>https://portal.livresom.com/noticias/sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Davi Pauly Hayashida, do 7º ano da Escola Leonardo Pedro Thomaz, ficou em 9º lugar em Santa Catarina e recebeu homenagem da Educação nesta quinta-feira (17). Praia Grande tem um medalhista de ouro na matemática. Davi Pauly Hayashida, aluno do 7º ano A da Escola Básica Municipal Leonardo Pedro Thomaz, conquistou medalha de ouro na classificação estadual da 21ª Olimpíada Brasileira de Matemática das Escolas Públicas, a OBMEP, com o 9º lugar em Santa Catarina, segundo a Prefeitura de Praia Grande.</description>
 <enclosure url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" length="69570" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/praia-grande-aluno-ouro-obmep-estadual-nacional-davi-pauly-hayashida.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>SINE, Carteira de Identidade e Junta Militar de Passo de Torres suspendem atendimento de 21 de dezembro a 3 de janeiro</title>
-<link>https://portal.livresom.com/noticias/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.html</guid>
-<pubDate>Thu, 17 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Passo de Torres</category>
-<description>Serviços param no recesso de fim de ano e retomam na segunda-feira, 4 de janeiro de 2027; quem precisa de documento deve se programar. ⏳ Validade deste aviso: suspensão de 21 de dezembro de 2026 a 3 de janeiro de 2027, com retomada do atendimento na segunda-feira, 4 de janeiro de 2027, conforme a Prefeitura de Passo de Torres.</description>
-<enclosure url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" length="116000" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
