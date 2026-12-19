@@ -567,16 +567,7 @@
         var temFixo = lista.some(function (a) { return a.espacos.indexOf('topo-fixo') >= 0; });
         var temRot = lista.some(function (a) { return a.espacos.indexOf('topo-rotativo') >= 0; });
         if (!temRot) slotRot.remove();
-        if (!temFixo) {
-          var convite = document.createElement('a');
-          convite.className = 'pl-ad-topo-convite';
-          convite.href = '/anuncie.html';
-          convite.rel = 'sponsored';
-          convite.innerHTML = '<span>🏆 Banner do topo do Portal LivreSom' +
-            '<small>Fixo exclusivo R$ 800,00 · rotativo R$ 600,00 — 30 dias, página premium com áudio</small></span>' +
-            '<span class="pl-ad-cta">Anuncie aqui</span>';
-          slotFixo.replaceChildren(convite);
-        }
+        if (!temFixo) slotFixo.remove();
       });
       return topo;
     }
