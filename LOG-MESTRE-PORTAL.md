@@ -5243,3 +5243,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 18:05 (Brasília) — Conferência da edição das 18h de 19/12 (Muse)
 - Conferência ao vivo: página, imagem WebP (105.488 bytes) e MP3 (audio/mpeg, 834.285 bytes, tamanho igual ao local) HTTP 200; noticias.json ao vivo com 413 registros, Alpha fixada em primeiro e a matéria das 18h logo depois; feed.xml ao vivo com a matéria nova como primeira entrada. IndexNow HTTP 200 para a URL nova.
+
+## 2026-12-19 18:09 (Brasília) — Janela de 48 horas do sitemap de notícias (LIA)
+- Base oficial `ca9aeeef7303c766c3b6e5b9183c30d6f14efbbf`. A conferência pública detectou 6 entradas com mais de 48h no XML; o gerador oficial já filtrava a data, mas a edição que acrescentou linhas diretamente não executou essa etapa. Retiradas as 6 entradas somente de `sitemap-news.xml`, mantidas as 61 recentes com conteúdo e datas intactos. Nenhuma matéria removida.
+- Adicionado `python3 tools/editorial_freshness.py --prune-news-sitemap` para o fluxo incremental e documentado na Ordem Mestre. Preserva entradas válidas e metadados, recusa data inválida sem escrever e não muda o restante do portal. Adoção na publicação direta deve ser conferida na próxima edição; não foi criada outra rotina concorrente.
+- Finalização municipal identificou somente `cidades/torres.html` atrás da edição das 18h. Regenerada a listagem oficial (63→64 reportagens), incluindo a matéria já publicada, sem mudar layout ou sitemap principal. Capa, feed/RSS, identidade, textos, mídia, player e regras da Muse preservados.
+- QA: quatro testes unitários de atualidade/compatibilidade; `verify_portal.py` PASS (413 registros, 415 HTMLs), `editorial_municipal.py --check` PASS, `portal_identity.py --check` PASS (496 páginas), `git diff --check` PASS. Validação pública após sincronização GitHub → Hostinger.

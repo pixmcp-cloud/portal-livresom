@@ -29,6 +29,40 @@ def sitemap(records,now):
         if r.get('cidade'):ET.SubElement(n,NEWS+'keywords').text=r['cidade']+', '+r.get('categoria','')
     ET.indent(root,space='  ')
     return '<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(root,encoding='unicode')+'\n'
+def prune_news_sitemap(path, now=None):
+    """Expire dated News entries in place without regenerating the catalog."""
+    now = now or datetime.now(BRT)
+    source = path.read_bytes()
+    parser = ET.XMLParser(target=ET.TreeBuilder(insert_comments=True, insert_pis=True))
+    root = ET.fromstring(source, parser=parser)
+    if root.tag != NS+'urlset':
+        raise ValueError('Formato inválido no sitemap de notícias')
+    removed = []
+    for row in root.findall(NS+'url'):
+        news = row.find(NEWS+'news')
+        if news is None:
+            continue
+        try:
+            published = datetime.fromisoformat(news.findtext(NEWS+'publication_date') or '')
+            if published.utcoffset() is None:
+                raise ValueError('data sem fuso')
+        except ValueError as exc:
+            raise ValueError('Data inválida no sitemap: '+str(row.findtext(NS+'loc'))) from exc
+        if not now-timedelta(hours=48) <= published <= now:
+            removed.append(row)
+    if removed:
+        for row in removed:
+            root.remove(row)
+        if len(root) and not (root[-1].tail or '').strip():
+            root[-1].tail = '\n'
+        ET.register_namespace('', NS[1:-1])
+        ET.register_namespace('news', NEWS[1:-1])
+        # Fail rather than overwrite a concurrently updated editorial sitemap.
+        if path.read_bytes() != source:
+            raise RuntimeError('Sitemap mudou durante a leitura; sincronize e tente novamente')
+        path.write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(root, encoding='utf-8')+b'\n')
+    return len(removed)
+
 def clean_bm(source):
     seen=set()
     def one(m):
@@ -86,3 +120,17 @@ def check(root,now=None):
     for n in ('franco','pimentel'):
         if not (root/n/'.htaccess').is_file():raise ValueError('Redirecionamento canônico ausente: '+n)
     print('PASS validade editorial, rodapé, deduplicação e publicidade')
+
+
+if __name__ == '__main__':
+    import argparse
+    from pathlib import Path
+
+    cli = argparse.ArgumentParser(description='Remove entradas fora da janela de 48h apenas de sitemap-news.xml.')
+    cli.add_argument('--prune-news-sitemap', required=True, action='store_true')
+    cli.parse_args()
+    path = Path(__file__).resolve().parents[1]/'sitemap-news.xml'
+    try:
+        print(f'PASS sitemap de notícias: {prune_news_sitemap(path)} entradas fora da janela removidas')
+    except (OSError, RuntimeError, ValueError, ET.ParseError) as exc:
+        cli.exit(1, f'BLOQUEADO: {exc}\n')
