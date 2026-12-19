@@ -188,7 +188,7 @@
     "src": "/audios/balneario-gaivota-cidade-multiplica-verao-100-mil-inverno-15-mil.mp3"
   },
   "balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias": {
-    "seconds": 61.128,
+    "seconds": 42.5,
     "src": "/audios/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.mp3"
   },
   "balneario-gaivota-furgao-adaptado-transporte-animais-contrato-23-2026": {
@@ -480,8 +480,8 @@
     "src": "/audios/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.mp3"
   },
   "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus": {
-    "seconds": 234.051,
-    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v3.mp3"
+    "seconds": 89.152,
+    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v4.mp3"
   },
   "defesa-civil-interdita-casa-prospera-criciuma-beiral": {
     "seconds": 51.68,
@@ -1426,6 +1426,10 @@
   "torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes": {
     "seconds": 137.253,
     "src": "/audios/torres-cremers-plantoes-96-horas-maternidade-hospital-navegantes.mp3"
+  },
+  "torres-defesa-civil-caminhonete-saveiro-118-mil-convenio": {
+    "seconds": 81.468,
+    "src": "/audios/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.mp3"
   },
   "torres-desafio-da-costa-travessia-natacao-molhes-guarita-sabado": {
     "seconds": 82.031,
