@@ -2,6 +2,22 @@
   "version": 1,
   "items": [
     {
+      "platform": "youtube",
+      "id": "xmmuaviYksU",
+      "title": "Post Notícias | DIA 18 DE DEZEMBRO DE 2026",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-19T02:12:20+00:00",
+      "url": "https://www.youtube.com/watch?v=xmmuaviYksU",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "thumbnail": "/images/capa-video-yt-xmmuaviYksU.jpg",
+      "available": true
+    },
+    {
       "platform": "instagram",
       "id": "DhG4sABsOlT",
       "title": "“É a terceira vez”: loja Maria Bonita é furtada de novo no centro de Balneário Gaivota e desabafo da proprietária viraliza",
@@ -32,6 +48,22 @@
       "thumbnail": "/images/capa-original-utilidade-bicicleta-eletrica-arroio-20261218.jpg",
       "video_local": "/video/utilidade-bicicleta-eletrica-arroio-silva-19bpm-20261218.mp4",
       "video_vertical": true
+    },
+    {
+      "platform": "youtube",
+      "id": "hPc9EIUS5AM",
+      "title": "Post Notícias | DIA 17 DE DEZEMBRO DE 2026",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-18T02:17:35+00:00",
+      "url": "https://www.youtube.com/watch?v=hPc9EIUS5AM",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "thumbnail": "/images/capa-video-yt-hPc9EIUS5AM.jpg",
+      "available": true
     },
     {
       "platform": "instagram",
@@ -417,7 +449,7 @@
       "thumbnail": "/images/capa-video-yt-e9MeCYhnihs.jpg"
     }
   ],
-  "checked_at": "2026-12-16T17:46:29.500014+00:00",
+  "checked_at": "2026-12-19T18:04:24.361686+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -425,5 +457,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 2
 }
