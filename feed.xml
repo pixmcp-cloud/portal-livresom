@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:13:10 -0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:39:56 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio: IFC abre 40 vagas gratuitas de EJA com qualificação em Assistente Administrativo; inscrição até 30 de janeiro</title>
+<link>https://portal.livresom.com/noticias/sombrio-ifc-40-vagas-eja-assistente-administrativo-inscricao-30-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-ifc-40-vagas-eja-assistente-administrativo-inscricao-30-janeiro.html</guid>
+<pubDate>Fri, 18 Dec 2026 22:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Sombrio</category>
+<description>Curso noturno no Campus Sombrio une Ensino Médio e qualificação profissional de 200 horas; inscrição gratuita pela internet, com conta GOV.BR, e seleção por sorteio público. ⏳ Validade deste aviso: inscrições abertas até 30/01/2027 (Instituto Federal Catarinense). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-ifc-40-vagas-eja-assistente-administrativo-inscricao-30-janeiro.webp" length="103676" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-ifc-40-vagas-eja-assistente-administrativo-inscricao-30-janeiro.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres entrega caminhonete de R$ 118 mil para a Defesa Civil reforçar atendimentos nos bairros</title>
 <link>https://portal.livresom.com/noticias/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.html</link>
@@ -599,18 +611,6 @@
 <description>Economia de 2026 foi apresentada no Café com a Imprensa, no plenário, com termo simbólico assinado diante de vereadores e representantes do Executivo. A Câmara de Vereadores de Araranguá anunciou nesta quinta-feira (17), durante o Café com a Imprensa no plenário, a devolução de aproximadamente R$ 3,3 milhões aos cofres municipais. O valor, segundo o Legislativo, é fruto da economia de recursos ao longo de 2026 e foi formalizado com a assinatura de um termo simbólico, na presença de vereadores, da imprensa e de representantes do Executivo.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.webp" length="117426" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Moradores do Balneário Ilhas e do Jardim Cibele decoram dezenas de casas para o Natal em Araranguá</title>
-<link>https://portal.livresom.com/noticias/ararangua-balneario-ilhas-jardim-cibele-casas-decoradas-natal.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-balneario-ilhas-jardim-cibele-casas-decoradas-natal.html</guid>
-<pubDate>Thu, 17 Dec 2026 20:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>Araranguá</category>
-<description>Famílias atenderam ao convite da Prefeitura e enfeitaram as residências com luzes por iniciativa própria; mobilização ganha adesão em outros bairros. O espírito de Natal tomou conta das ruas do Balneário Ilhas e do Jardim Cibele, em Araranguá. Moradores dos dois bairros decoraram dezenas de residências com luzes e enfeites natalinos, por iniciativa própria das famílias, atendendo ao convite da administração municipal.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-balneario-ilhas-jardim-cibele-casas-decoradas-natal.webp" length="108306" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-balneario-ilhas-jardim-cibele-casas-decoradas-natal.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
