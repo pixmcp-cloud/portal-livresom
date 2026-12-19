@@ -1,6 +1,6 @@
-# Portal LivreSom — base oficial reconciliada
+# Portal LivreSom
 
-O GitHub é a origem oficial de publicação. A versão homologada na Hostinger foi incorporada em 10/12/2026, preservando os 40 registros anteriores e recuperando Salvetti (41 registros, 43 elementos na home, 17 filtros por cidade).
+A única base de trabalho para a capa e o feed é o `index.html` e os arquivos que ele usa na `main` oficial recém-sincronizada. A única referência visual é a [capa publicada do Portal LivreSom](https://portal.livresom.com/), conferida com essa mesma `main`. Se houver divergência, bloqueie a publicação e siga a [Regra 02 do Log de Regras](LOG-REGRAS-PORTAL.md#regra-02--feed-congelado-edições-continuam).
 
 ## Regra permanente para Muse e demais agentes
 
@@ -8,11 +8,7 @@ Antes de editar, sincronizar com a branch main atual e conferir a versão public
 
 Antes de publicar, executar `python tools/verify_portal.py` na raiz. Se falhar, bloquear publicação. Não alterar o manifesto para contornar a validação. Comparar o diff e testar desktop, celular e compartilhamento. Publicar apenas os arquivos necessários; preservar histórico e backups. Após publicação, validar o site e registrar o commit. O manifesto é referência mínima: notícias adicionadas posteriormente também devem permanecer preservadas.
 
-Se houver um gerador ou automação fora deste repositório, incorporar esta versão a seus templates e executar o verificador sobre a saída antes de publicar. O script não intercepta publicações externas por si só.
-
-## Checkpoint
-
-Base anterior: ab578a8. Correções provenientes da restauração homologada V2, em 10/12/2026. Mantidos os registros anteriores sem alteração e as imagens já versionadas; adicionados arquivos oficiais e a reportagem recuperada. Sitemaps incluem a URL canônica Salvetti. Nenhum novo repositório ou reescrita de histórico.
+Geradores e automações externos devem sincronizar com a `main` a cada execução; não podem manter uma cópia fixa da capa como template. Execute o verificador sobre a saída antes de publicar. O script não intercepta publicações externas por si só.
 
 ## Aba Tempo — teste autorizado
 Tempo abre /tempo.html. Preserve os quatro arquivos tempo.html, tempo.css, tempo.js e tempo-api.php; a verificacao protege seus hashes. Modo demonstracao sinalizado, 16 cidades, 10 animacoes, 24 horas e 7 dias simulados. A fonte real MET Norway esta preparada, mas desativada ate o titular ler e aceitar os termos em https://docs.api.met.no/doc/TermsOfService . A ativacao requer PORTAL_MET_ENABLED=1 no ambiente PHP e homologacao da consulta e cache. Nao habilite por iniciativa editorial. A pagina de teste tem noindex. O menu e as noticias existentes permanecem intactos.
@@ -39,7 +35,7 @@ Consulta do catálogo NOAA pela Hostinger retornou 503; substituída pelo MP4 of
 Aba /cidades.html com 17 municípios, tabelas oficiais SIDRA 4714 (Censo, área e densidade 2022), 202 (Censo 2010), 6579 (última estimativa anual, 2026). Snapshot cidades.json versionado. Atualizar apenas em QA com python tools/fetch_cidades.py, validar fonte, ano, 17 IDs e diff, atualizar manifesto autorizado e Log Mestre. Não confundir estimativa com Censo nem atribuir área/densidade de 2022 a ano posterior.
 
 ## Edições diárias e diagramação editorial
-A home abre na data corrente de America/Sao_Paulo, filtra manchete, cards, lateral e breaking pelo campo data de noticias.json (data editorial). À meia-noite troca automaticamente somente se o leitor estiver na edição atual; arquivo por data mantém todas as URLs. Muse: preservar app.js, editorial.css, controles ed-* e o manifesto. Não recolocar horóscopo ou previsão completa na home. Atualizar horoscopo.html somente dentro dos marcadores HOROSCOPO-INICIO/FIM, manter 12 signos e data real, não regenerar o layout. Atualizar noticias.json e páginas individuais juntas; não excluir registros nem inventar datas.
+Use o fluxo de edição diária da `main` e preserve navegação, arquivo por data e URLs. Use a [Regra 02 do Log de Regras](LOG-REGRAS-PORTAL.md#regra-02--feed-congelado-edições-continuam) para qualquer dúvida de layout e siga o padrão vigente do Horóscopo no Log de Regras.
 
 Vídeos e TV AMESC agora residem em /videos.html; preservar as duas seções e seus links. O LED permanece apenas na edição corrente se a data de atualização corresponder ao dia atual.
 
@@ -55,8 +51,8 @@ Previsão, métricas, link Defesa Civil, 24 horas e sete dias antes do monitoram
 ## Leitura acessível
 Cada nova página jornalística deve manter /leitor-noticias.css e /leitor-noticias.js. O leitor usa Web Speech API do navegador, prioriza voz pt-BR, sem API comercial. O texto do título e corpo é narrado em trechos, sem anúncios ou matérias relacionadas. Pausa repete o trecho ao continuar. Disponibilidade da voz depende do dispositivo; não alterar os textos ou links de compartilhamento.
 
-## Home editorial compacta
-Preservar home-desk.css, identidade e marcadores GERADOR. Resumos compactados apenas na apresentação, links Ler/Ouvir para páginas completas. Arquivo com rótulo de data e aviso em manchete histórica; sem notícias antigas inseridas automaticamente. Espaços data-ad-slot permanecem ocultos até contratação e implantação do sistema comercial. Não ativar anúncios sem autorização.
+## Capa e feed
+Preservar o comportamento e os componentes já publicados na `main`; siga a [Regra 02 do Log de Regras](LOG-REGRAS-PORTAL.md#regra-02--feed-congelado-edições-continuam). Não ativar ou mover anúncios sem autorização.
 
 ## Narração editorial do Muse
 Siga [o contrato de publicação de áudio](docs/MUSE-AUDIO.md). Cada matéria pode declarar um MP3 próprio por meta portal:audio; o player prioriza essa narração e mantém a voz nativa como alternativa, sem buscar arquivos quando a declaração não existe. Não remover os assets compartilhados nem gerar narrações pelo portal.
@@ -71,11 +67,11 @@ Primeira categoria jornalística após Início; cobertura estadual, federal e re
 ## Áudio direto nos cartões da home
 Preservar home-audio.js, home-desk.css e o catálogo home-audio.json. Após publicar novas narrações, atualizar o catálogo com python tools/build_home_audio.py (ffprobe) ou durações efetivamente verificadas dos MP3, conforme docs/MUSE-AUDIO.md. Não inventar duração. Se o catálogo ainda não contiver uma matéria, o botão consulta seu metadado ao tocar; se não houver MP3 válido, abre o leitor individual. Apenas uma narração toca por vez.
 
-## Menu e locutores por editoria
-Preservar os assets /portal-nav.css?v=1 e /portal-nav.js?v=7 nas páginas com navegação superior. As 11 abas mantêm seus destinos; no celular, Início, POLÍTICA e Tempo aparecem com Mais para abrir o conjunto completo. O titular escolheu locutores distintos por editoria (Política, Esporte e demais seções). Muse deve usar a voz designada pelo titular para cada seção e conservar a identidade de cada locutor; não substituir ou inventar atribuições. Para Horóscopo, preservar os 12 cartões, os marcadores HOROSCOPO-INICIO/FIM e os scripts do player. Atualizar horoscopo-audio.json com edition igual à data DD/MM/AAAA do título convertida para AAAA-MM-DD e signs contendo as chaves aries, touro, gemeos, cancer, leao, virgem, libra, escorpiao, sagitario, capricornio, aquario, peixes. Cada entrada tem src /audios/horoscopo/AAAA-MM-DD/signo.mp3 e seconds da duração medida; incluir somente MP3 reais do signo e data corretos. Sem entrada válida, leitura nativa do aparelho; nunca tocar gravação de edição anterior. Publicar texto, manifesto e áudios coerentes, sem alterar scripts protegidos. Sem gastos.
+## Navegação e locutores
+Preserve a navegação e as versões dos arquivos usadas pela `main`. Locutores e formatos de áudio seguem o [contrato de áudio](docs/MUSE-AUDIO.md) e o [Log de Regras](LOG-REGRAS-PORTAL.md). Não trocar vozes nem reaproveitar gravações de outro dia.
 
-## Referência consolidada — 11/12/2026
-Consultar [Estado oficial do Portal LivreSom](docs/ESTADO-OFICIAL-PORTAL.md) antes de intervir. Preservar o menu com nuvem e raio, radar ampliável, player aprovado e locutores por editoria. O catálogo de áudio deve acompanhar toda renarração, inclusive substituição do mesmo MP3. A data do horóscopo deve ser DD/MM/AAAA. Não alterar funcionalidades sem autorização.
+## Ponto de partida
+Use [Estado oficial do Portal](docs/ESTADO-OFICIAL-PORTAL.md) para chegar à base única, sem recuperar versões antigas.
 
 ## Ampliação de cobertura — Maracajá (11/12/2026)
 Maracajá integra os 15 municípios da AMESC; cobertura total: 17 municípios (AMESC + Criciúma e Torres), 18 opções no filtro contando Todas. Slug maracaja, código IBGE 4210407. Muse deve incluir a prefeitura, Câmara, comunidade e fontes locais na pesquisa diária, classificar cidade_key/data_city como maracaja quando pertinente, sem inventar matérias ou alterar as antigas. Cobertura comercial municipal disponível nas mesmas condições existentes, sem mudança de preços. Indicadores SIDRA oficiais de 2010, 2022 e estimativa 2026; radar e MET usam ponto municipal aproximado -28.8475, -49.4539. Não atribuir previsão a estação local. Preservar os demais municípios.

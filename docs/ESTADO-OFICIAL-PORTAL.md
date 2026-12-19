@@ -1,8 +1,6 @@
-# Portal LivreSom — Dossiê de referência e continuidade
+# Portal LivreSom — referência oficial de trabalho
 
-**Consolidação:** 2026-12-11T02:51:18-03:00 (Brasília)
-**Base conferida:** ee825eb21539e3021deb28f3ec8069f245c79e3f
-**Status:** versão aprovada pelo titular; registro documental, sem alteração funcional.
+A base única da capa e do feed está na `main` oficial recém-sincronizada. Compare com [portal.livresom.com](https://portal.livresom.com/) e siga a [Regra 02](../LOG-REGRAS-PORTAL.md#regra-02--feed-congelado-edições-continuam). Não use este documento como um retrato para reconstruir o site.
 
 ## 1. Ambiente oficial e regras
 - Portal: https://portal.livresom.com/
@@ -14,21 +12,14 @@
 - Trabalhar em cópia isolada; validar diff, rodar python tools/verify_portal.py; para mudanças estruturais autorizadas, python tools/test_guard.py e testes direcionados. Atualizar manifesto de proteção apenas por mudança autorizada. Publicar seletivamente e verificar a versão pública; registrar evidência e limitações no Log Mestre, com data/hora de Brasília.
 
 ## 2. Inventário atual
-- 51 registros em noticias.json; 53 páginas HTML jornalísticas verificadas pelo guard; 16 municípios e 17 opções de filtro.
-- 51 entradas de áudio jornalístico em home-audio.json; 12 entradas de signo na edição 2026-12-11; 63 arquivos MP3 em audios/.
-- Estes números representam a base acima, não uma meta fixa que impeça futuras edições.
+Consulte os catálogos e execute os verificadores na `main`; contagens não ficam fixadas neste documento.
 
 ## 3. Identidade, menu e home
-- Logomarca, favicon, cabeçalho, rodapé, tipografia, paleta e links oficiais preservados.
-- Menu responsivo com 11 destinos: Início, POLÍTICA, Tempo, Polícia, Esporte, Escolas, AMESC, Cidades, Horóscopo, Vídeos, TV AMESC. No celular: Início, POLÍTICA, Tempo (SVG nuvem com raio) e Mais; AMESC acessível no menu expandido. O menu mantém os destinos e filtros originais. Arquivos: portal-nav.js?v=3, portal-nav.css?v=1.
-- Home compacta, manchetes em destaque, resumos, miniaturas e cartões com botão vermelho 3D. Áudio direto sem abrir reportagem, duração do catálogo, progresso e uma narração por vez; compartilhamento individual. Arquivos: index.html, app.js, home-desk.css, home-audio.js, home-audio.json.
-- Arquivo diário por America/Sao_Paulo, troca de edição à meia-noite, seleção de data, anterior/próxima/hoje, categoria e município. Não apagar notícias antigas ou mudar datas para reaproveitar matérias.
-- POLÍTICA é a primeira editoria jornalística: política regional, Santa Catarina e Governo Federal com relevância pública; categoria_key politica, URL /?categoria=politica. Preservar imparcialidade, fontes, contraditório quando pertinente e distinção entre proposta, aprovação e execução.
-- Vídeos e TV AMESC permanecem em videos.html, separados do feed.
+A estrutura de referência é [index.html na main](https://github.com/pixmcp-cloud/portal-livresom/blob/main/index.html) com os CSS e JS que ela usa. Não use prévias, listas de menu, cópias de arquivos ou checkpoints anteriores como modelo.
 
 ## 4. Publicação jornalística e áudio
 - Cada notícia: registro em noticias.json, página individual noticias/<slug>.html, metadados SEO e Open Graph, fonte, créditos, imagem autorizada, WhatsApp para URL individual, sitemaps coerentes. Não inventar dados, fontes ou imagens documentais.
-- Player individual aprovado pelo titular: botão circular vermelho 3D, reprodução, pausa, progresso e busca, som, velocidade, reinício e opção de voz nativa. Assets atuais leitor-noticias.js?v=4 e leitor-noticias.css?v=4; manter versão vigente. Não inserir outro player.
+- Para o player individual, siga o [padrão oficial do Log de Regras](../LOG-REGRAS-PORTAL.md#padrão-oficial--player-nas-páginas-das-notícias), sem migração de acervo ou alteração dos botões da capa.
 - Muse produz os MP3 profissionais; não utilizar Kokoro/Qwen para o portal (testes abortados por decisão do titular). Não gerar voz nova por iniciativa da infraestrutura. Sem MP3 válido, manter leitor nativo; depende do dispositivo.
 - Meta portal:audio com caminho local /audios/<slug>.mp3; para revisão, preferir caminho versionado conforme contrato. MP3 até 20 MiB, conferir decodificação e duração real, recomendação mono 24/44,1 kHz e 48–96 kbps.
 - Atualizar home-audio.json a cada inclusão **ou substituição de MP3**, usando python tools/build_home_audio.py com ffprobe ou medição equivalente. Nunca copiar duração de outro áudio. Publicar texto, arquivo e metadados coerentes. Nenhuma reprodução automática.
@@ -101,30 +92,8 @@ Conferência somente leitura: 63 entradas medidas/tentadas, 45 divergências aci
 - Espaços publicitários preparados e ocultos; nenhuma ativação sem autorização. Não inventar métricas de audiência, nem confundir proposta comercial com venda realizada.
 - Preservar o site principal livresom.com e a estrutura existente da hospedagem.
 
-## 8. Histórico de checkpoints (índice do Log Mestre)
-| Frente | Referência |
-|---|---|
-| MET, radar INPE, satélite e avisos | 9b0db72, c15895a, b211016 |
-| Cidades e arquivo diário | 9691c42, 95e4fd0 |
-| WeatherScope e 12 clipes | 60bfb8a, 955f446 |
-| Comercial privado e simulador separado | fd06546, dabc18f |
-| Central Tempo mobile-first | 149b45f |
-| Home compacta e leitura acessível | db5270a |
-| Contrato de áudio Muse e Ordem Mestre | 7e59622, 7229386 |
-| Player vermelho 3D | ca9d4f0, b6e82a0 |
-| Política | 6e344e4 |
-| Cartões com áudio direto | d6d8173 |
-| Menu e 12 players de signos | 7b89db8 |
-| Tempo priorizado no menu | 7467b7d |
-| Radar ampliável e ícone de tempestade | abc6c02 |
-| Horóscopo Homespun Basket, data corrigida | 2ec9372, b318f43 |
-| Trânsito Dynamic Sparkler | ee825eb |
-
-## 9. Validação e continuidade
-- Guard atual aprovado (51 registros, 53 páginas, 17 opções). Evidências anteriores no Log Mestre: quatro resoluções Chrome 320/390/768/1440, testes de reprodução real de MP3, arquivo e filtros, menu, expansão do radar e onze regressões bloqueadas. Esses são resultados históricos; não representam novos testes físicos nesta consolidação.
-- Titular aprovou o resultado visual mais recente. Não repetir etapas homologadas nem alterar design sem nova autorização.
-- Limitações: teste em navegador não equivale a teste em aparelho físico; disponibilidade dos dados meteorológicos externos varia; qualidade das vozes nativas varia. SEO/Google Notícias, sistema comercial operacional e métricas reais não são declarados concluídos neste documento.
-- Esta consolidação altera apenas documentação. Nenhuma página, script, notícia, áudio, imagem, configuração ou credencial é modificada. Sem gastos adicionais.
+## 8. Validação e continuidade
+O [Log Mestre](../LOG-MESTRE-PORTAL.md) conserva a história; não fornece versões alternativas de trabalho. Confira a edição, o layout e os controles ativos na `main` e no domínio oficial, sem habilitar novos recursos ou custos.
 
 ## Ampliação de cobertura — Maracajá (11/12/2026)
 Maracajá integra os 15 municípios da AMESC; cobertura total: 17 municípios (AMESC + Criciúma e Torres), 18 opções no filtro contando Todas. Slug maracaja, código IBGE 4210407. Muse deve incluir a prefeitura, Câmara, comunidade e fontes locais na pesquisa diária, classificar cidade_key/data_city como maracaja quando pertinente, sem inventar matérias ou alterar as antigas. Cobertura comercial municipal disponível nas mesmas condições existentes, sem mudança de preços. Indicadores SIDRA oficiais de 2010, 2022 e estimativa 2026; radar e MET usam ponto municipal aproximado -28.8475, -49.4539. Não atribuir previsão a estação local. Preservar os demais municípios.

@@ -19,7 +19,7 @@ Não é sua função reconstruir, redesenhar ou modificar a infraestrutura do po
 - Log Mestre: LOG-MESTRE-PORTAL.md
 - Instruções de áudio: docs/MUSE-AUDIO.md
 - Verificador de integridade: tools/verify_portal.py
-- Último checkpoint de referência da integração de áudio: 7e59622
+- Base da capa e do feed: `main` sincronizada; visual oficial em https://portal.livresom.com/.
 
 Antes de iniciar qualquer atualização:
 
@@ -493,32 +493,18 @@ A editoria POLÍTICA é a primeira categoria jornalística, imediatamente após 
 ## Adendo — áudio direto na home
 Manter home-audio.json atualizado com caminho e duração real dos MP3 (python tools/build_home_audio.py ou medição efetiva equivalente). Não alterar os cartões nem o player aprovado. Preservar todas as entradas anteriores.
 
-## Menu e locutores por editoria
-Preservar os assets /portal-nav.css?v=1 e /portal-nav.js?v=7 nas páginas com navegação superior. As 11 abas mantêm seus destinos; no celular, Início, POLÍTICA e Tempo aparecem com Mais para abrir o conjunto completo. O titular escolheu locutores distintos por editoria (Política, Esporte e demais seções). Muse deve usar a voz designada pelo titular para cada seção e conservar a identidade de cada locutor; não substituir ou inventar atribuições. Para Horóscopo, preservar os 12 cartões, os marcadores HOROSCOPO-INICIO/FIM e os scripts do player. Atualizar horoscopo-audio.json com edition igual à data DD/MM/AAAA do título convertida para AAAA-MM-DD e signs contendo as chaves aries, touro, gemeos, cancer, leao, virgem, libra, escorpiao, sagitario, capricornio, aquario, peixes. Cada entrada tem src /audios/horoscopo/AAAA-MM-DD/signo.mp3 e seconds da duração medida; incluir somente MP3 reais do signo e data corretos. Sem entrada válida, leitura nativa do aparelho; nunca tocar gravação de edição anterior. Publicar texto, manifesto e áudios coerentes, sem alterar scripts protegidos. Sem gastos.
+## Navegação e locutores
+Preserve a navegação usada pela `main`. Use a voz designada para cada editoria e o padrão atual do Horóscopo no [Log de Regras](LOG-REGRAS-PORTAL.md).
 
 - Padrão sonoro (ordem Maikon 14/12/2026 20:13): matérias individuais, horóscopo e sessão Brasil e Mundo = sino cristalino 3s + locução imediata sem silêncio (ordem 14/12/2026 20:14) + narração 1.15x, via `~/workspace/scripts/prefixar-sinal-portal.py`; Reel de resumo sem sino; áudios já publicados não regenerar.
-
-## Referência consolidada — 11/12/2026
-Consultar [Estado oficial do Portal LivreSom](docs/ESTADO-OFICIAL-PORTAL.md) antes de intervir. Preservar o menu com nuvem e raio, radar ampliável, player aprovado e locutores por editoria. O catálogo de áudio deve acompanhar toda renarração, inclusive substituição do mesmo MP3. A data do horóscopo deve ser DD/MM/AAAA. Não alterar funcionalidades sem autorização.
 
 ## Ampliação de cobertura — Maracajá (11/12/2026)
 Maracajá integra os 15 municípios da AMESC; cobertura total: 17 municípios (AMESC + Criciúma e Torres), 18 opções no filtro contando Todas. Slug maracaja, código IBGE 4210407. Muse deve incluir a prefeitura, Câmara, comunidade e fontes locais na pesquisa diária, classificar cidade_key/data_city como maracaja quando pertinente, sem inventar matérias ou alterar as antigas. Cobertura comercial municipal disponível nas mesmas condições existentes, sem mudança de preços. Indicadores SIDRA oficiais de 2010, 2022 e estimativa 2026; radar e MET usam ponto municipal aproximado -28.8475, -49.4539. Não atribuir previsão a estação local. Preservar os demais municípios.
 
 
-## Layout oficial protegido — aprovação Maikon, 12/12/2026
-Preservar a logomarca original fornecida pelo titular (PORTAL branco, LIVRESOM vermelho, mapa de Santa Catarina sobre globo vermelho, fundo grafite). Não recriar por IA, deformar ou substituir. Home mobile compacta: data/atualização/local/tempo somente no topo; busca e cidade lado a lado quando couber; Página anterior à esquerda e Play todas as notícias à direita; card retangular Web Rádio LivreSom (Em breve até sinal real); letreiro ÚLTIMAS na mesma faixa de MAIS NOTÍCIAS; Alpha fixada com selo e moldura verde; único anúncio imediatamente abaixo da Alpha. Preservar controles de arquivo, acessibilidade, MP3, matérias e demais funções. Muse mantém operação editorial; alterações visuais somente mediante autorização expressa do Maikon. Não publicar candidato QA sem homologação. Esta regra está registrada nesta branch QA; produção permanece inalterada.
-
-## Ajuste oficial autorizado — 12/12/2026
-Cabeçalho da home: uma única linha com data, atualização e AMESC, sem temperatura e sem nome de cidade; seção Tempo preservada. Card da Web Rádio utiliza a arte recortada da prévia aprovada (images/banner-web-radio-oficial.webp), sem redesenho; indicação Em breve enquanto não houver sinal. Muse não deve substituir a imagem, restaurar temperatura ou mudar posição sem autorização do Maikon.
-
-Selos de editoria oficiais: usar a categoria real da matéria, com selo compacto colorido nos cards, sem alterar as categorias editoriais, preservar data/hora e a fixação. Não alterar o padrão visual sem autorização.
-
-- Autorização Maikon 13/12/2026: capa/logomarca da home e banner Web Rádio apontam para https://www.instagram.com/portal.livresom/; preferir aplicativo no celular e manter fallback HTTPS. Início restaura filtros. Rádio permanece Em breve. Preservar os links e a arte; não alterar sem autorização.
-
-- Autorização 13/12/2026: botão Play circular 3D sobre banner Web Rádio, independente do clique Instagram. Transmissão externa identificada Som Maior 100,7 FM, fonte oficial https://www.sommaiorfm.com.br/mobile/ e streaming https://cast2.youngtech.radio.br:8320/radio. Não chamar de rádio própria; preservar arte, Instagram e exclusividade com MP3 das notícias. Não restaurar selo Em breve sobre o controle. Sem autoplay.
-
-- Atualização visual autorizada em 13/12/2026: preservar a faixa Em Breve da Web Rádio LivreSom e o botão azul/laranja da Som Maior (images/som-maior-play.webp), sem sobreposição duplicada de símbolos. Manter link Instagram no restante do banner, áudio externo identificado e controles independentes.
-
+## Capa e feed: base única
+A única base de trabalho para a capa e o feed é o `index.html` e os arquivos que ele usa na `main` oficial recém-sincronizada. A única referência visual é a [capa publicada do Portal LivreSom](https://portal.livresom.com/), conferida com essa mesma `main`. Se houver divergência, bloqueie a publicação e siga a [Regra 02 do Log de Regras](LOG-REGRAS-PORTAL.md#regra-02--feed-congelado-edições-continuam).
+Preserve logo, rádio, acessibilidade, arquivo e todos os destinos homologados. Uma alteração editorial de página interna não autoriza alterar a capa.
 
 ### Finalização municipal obrigatória (A03.3/A05.3)
 
@@ -534,19 +520,7 @@ Para pauta envolvendo mais de um município, manter um único slug e URL, cidade
 
 - Ordem do titular de 13/12: Esporte (bola) ocupa a antiga posição de Vídeos na parte superior do menu expandido; Vídeos (play) ocupa a antiga posição de Esporte, antes de TV AMESC. Preservar posições, rótulos, destinos e portal-nav.js?v=7.
 
-- Correção visual 13/12: CSS oficial mobile promove Esporte (data-filter="esporte") à primeira linha, não Vídeos. Preservar versão portal-layout-oficial.css?v=20261213-nav8 e ordem v7 do JS. Vídeos fica no menu expandido, antes de TV AMESC.
-
-- Ordem visual do titular: no menu móvel da home, quando Esporte está ativo, não mostrar linha vermelha ou fundo ativo na aba Esporte; manter indicação vermelha exclusivamente em Mais. Preservar posição, filtro, acessibilidade e demais estados; CSS nav9.
-
-- Ordem do titular: primeira linha do menu móvel da home = Início, POLÍTICA, Esporte, Tempo, Mais. Manter o destaque vermelho da seleção Esporte somente em Mais. CSS oficial nav10; demais itens intactos.
-
-- Ordem do titular: tema claro fixo na home (fundo branco, texto escuro, menu claro, detalhes vermelhos). Preservar a arte original do logotipo, rádio, publicidade, moldura Alpha, ordem Início/POLÍTICA/Esporte/Tempo/Mais e destaque em Mais. Versão CSS portal-layout-oficial.css?v=20261213-light1. Não reintroduzir tema escuro na home. Não modificar serviços especializados.
-
-- Ordem mais recente do titular: substitui tema claro fixo por seletor claro/escuro na home, padrão claro, escolha local persistida, botão lua/sol entre Próximo e Play todas as notícias. Preservar id pl-theme-toggle, script de tema no head, CSS theme2, grid de quatro controles, marca, Alpha e funções. Não forçar tema na edição editorial. Serviços especializados não alterados.
-
-- Ordem do titular: Modo Diversidade (terceiro tema opcional da home), seletor único lua → arco-íris → sol, ciclo claro → escuro → diversidade → claro, padrão claro e preferência local persistida. CSS theme3; manter paletas anteriores, identidade, Alpha, menus, notícias, rádio e publicidade. Não substituir nem forçar preferências; serviços especializados inalterados.
-
-- Ordem global do titular 13/12: preservar home theme3 e identidade compartilhada nas páginas internas. Toda página pública de matéria, município, serviço e institucional deve carregar /portal-identidade.css?v=20261214-cabecalho1 e /portal-identidade.js?v=20261214-cabecalho1 no head, além de /portal-nav.css?v=1 e /portal-nav.js?v=7 (uma vez). Preferência local única portal-livresom-theme; tema claro padrão, escuro e diversidade. Menu móvel Início/POLÍTICA/Esporte/Tempo/Mais; arte oficial e geometria unificadas. Guard exige inclusão em novos artigos; gerador municipal atualizado. Não alterar conteúdo, funções ou área privada.
+- Menu, tema e cabeçalho seguem os arquivos vigentes da `main`. Para páginas internas, preserve o contrato de identidade pública e confira a inclusão dos arquivos compartilhados com o verificador, sem reaproveitar versões fixadas em guias antigos.
 
 ## TRAVA DE CAPAS — reforço (reclamação do Maikon 13/12/2026 22:38: capa repetida no Instagram e capa de desenho no Reel Bom dia AMESC)
 Vale para matéria, carrossel, story, Reel de resumo, Bom dia AMESC e edição da madrugada — sem exceção, mesmo após conversa anterior sobre o tema:

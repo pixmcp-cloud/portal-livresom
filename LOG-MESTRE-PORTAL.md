@@ -5289,3 +5289,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - QA isolado: 12 combinações (320, 390, 768, 1366 px × Claro, Escuro e Colorido) com quatro botões iguais, ordem e destinos preservados, carrossel com imagem decodificada, Alpha e coluna; clique de Shows e quatro destinos públicos conferidos. Nenhum card de Shows injetado no feed.
 
 - Conferência de produção: capa/CSS já sincronizados. Hostinger entregou a imagem original recuperada com os bytes corretos na URL versionada; a URL sem versão ainda devolvia um 404 antigo do CDN. O carrossel passou a usar o identificador somente nesta imagem, sem trocar outras fotos nem alterar dados e ordem de manchetes. Verificações oficiais (portal, identidade e editorial municipal) aprovadas.
+
+
+## 2026-12-19 18h38 (Brasília) — Base única do feed vigente (LIA)
+- Por ordem direta de Maikon, retiradas das instruções operacionais ativas as referências a checkpoints, menu, tema e layout antigos que podiam ser confundidos com a base aprovada. Padronizados AGENTS, README, Log de Regras, Ordem Editorial, manual da Muse, repasse e dossiê: sempre sincronizar a main oficial, conferir a capa do domínio oficial e bloquear publicação se houver divergência. Sem previews, arquivos ou clones antigos como entrada de trabalho.
+- Também retirados da árvore ativa 10 scripts avulsos de 14/12 que reaplicavam versões antigas de feed, menu, rádio, carrossel, contraste ou capa e responsivo de Brasil e Mundo. Conferidos os workflows versionados: nenhum referencia esses scripts; geradores ativos e arquivos de produção intocados. Os scripts permanecem recuperáveis no histórico, não no fluxo de trabalho atual.
+- Histórico do Git, entradas anteriores deste Log, backups de segurança, guard, feed publicado, páginas, mídia e edições preservados.

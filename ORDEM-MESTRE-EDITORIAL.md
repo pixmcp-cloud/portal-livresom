@@ -20,7 +20,7 @@ notícias diariamente. NÃO reconstruir, redesenhar ou modificar a infraestrutur
 - Log de Registros: [LOG-MESTRE-PORTAL.md](LOG-MESTRE-PORTAL.md)
 - Instruções de áudio: docs/MUSE-AUDIO.md
 - Verificador: tools/verify_portal.py
-- Último checkpoint de referência da integração de áudio: 7e59622
+- Base da capa e do feed: `main` sincronizada; visual oficial em https://portal.livresom.com/.
 
 Antes de qualquer atualização: (1) sincronizar a main e consultar o Log de Regras,
 (2) ler integralmente o Log Mestre, (3) consultar README e instruções
@@ -235,8 +235,8 @@ Stories estavam cortando imagem e manchete nas laterais. Padrão novo do gerar-p
 ## Reel resumo a cada 4h (ordem Maikon 13/12/2026 12:13)
 Reel de resumo das notícias no feed do @portal.livresom a cada 4h: 06h, 10h, 14h, 18h, 22h. Capa inédita foto-realista, narração DIRETA sem sino/silêncio inicial a 1.15x (ordem Maikon 13/12 16:55; sino 3s+2s continua só nas matérias individuais), texto com safe area sem corte. Respeitar limite diário Instagram (429 = fila).
 
-## Layout homologado GPT (Maikon 13/12/2026 14:43–14:46)
-Referência oficial protegida, commit documental cb3b3f9768efbc15c78caabcc193dbfc649f4b3b: Esporte acima de Vídeos; menu móvel Início/POLÍTICA/Esporte/Tempo/Mais, Vídeos no menu expandido; destaque vermelho só em Mais quando Esporte selecionado; tema claro padrão; seletor lua/sol entre Próximo e Play todas as notícias (lua = escuro, sol = claro), preferência salva; Play reduzido. Não modificar seletor de tema, player ou menu sem autorização expressa do Maikon; não restaurar versões antigas nem sobrescrever o ChatGPT; sincronizar main antes de qualquer intervenção.
+## Capa e feed: base única
+A única base de trabalho para a capa e o feed é o `index.html` e os arquivos que ele usa na `main` oficial recém-sincronizada. A única referência visual é a [capa publicada do Portal LivreSom](https://portal.livresom.com/), conferida com essa mesma `main`. Se houver divergência, bloqueie a publicação e siga a [Regra 02 do Log de Regras](LOG-REGRAS-PORTAL.md#regra-02--feed-congelado-edições-continuam).
 
 ## Vinheta final em todos os vídeos (ordem Maikon 13/12/2026 16:31)
 A vinheta oficial `video/vinheta-final-portal.mp4` (cópia em ~/workspace/portal-livresom/video/vinheta-final-portal.mp4, 7,04s, 360×640) entra no INÍCIO de TODOS os vídeos (ordem Maikon 13/12 16:50; antes era no final) do Portal LivreSom — Reels de resumo e qualquer vídeo futuro produzido pelo portal. Concatenar ANTES do conteúdo/narração. No FINAL entra a vinheta oficial `video/vinheta-final-portal-v3.mp4` (5,33s, 720×1280, ordem Maikon 13/12 16:54; a v2 foi excluída), reescalando para o formato do vídeo (9:16) sem cortar o logo. Não republicar vídeo antigo só para adicionar a vinheta; vale para os próximos.
