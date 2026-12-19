@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao",
+    "titulo": "Torres alinha instalação de 10 totens de reconhecimento facial para reforçar a segurança no verão",
+    "subtitulo": "Prefeitura e equipe do programa estadual RS Atento trataram dos detalhes técnicos e operacionais dos equipamentos, que vão ampliar o monitoramento urbano na cidade",
+    "resumo": "Torres vai receber 10 totens de reconhecimento facial pelo programa estadual RS Atento; prefeitura e equipe técnica do programa alinharam a integração dos equipamentos ao monitoramento da cidade",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "data": "2026-12-19",
+    "hora": "18:00",
+    "imagem": "torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Totem de segurança com câmeras de monitoramento em calçadão à beira-mar ao entardecer, com pessoas caminhando e a praia ao fundo",
+    "fonte_nome": "Prefeitura de Torres",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 301,
+    "label": "Segurança · Torres · 19/12, 18:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "Torres vai reforçar o monitoramento urbano com tecnologia: a Prefeitura alinhou a instalação de 10 totens de reconhecimento facial no município, pelo programa estadual RS Atento. O alinhamento foi feito em reunião no gabinete do prefeito Delci Dimer, na quarta-feira (16), com o diretor de Gestão Integrada e Segurança Pública, Milton Pacheco, e os assessores técnicos do programa, Northon Souza Filho e Rafael Borges, segundo a Prefeitura de Torres.",
+      "Serviço — onde: espaços públicos de Torres, com os equipamentos integrados ao programa RS Atento. Quando: o alinhamento técnico e operacional foi feito na quarta-feira, 16 de dezembro de 2026, e a instalação segue a partir dessa definição. Quanto custa: o investimento é do programa estadual em parceria com o município, sem custo direto para o morador. Como isso afeta quem vive e visita a cidade: os totens ampliam o monitoramento urbano e a capacidade de resposta das forças de segurança, justamente no período de maior movimento do verão, com moradores, veranistas e turistas circulando pela orla e pelo Centro.",
+      "Na reunião, as equipes trataram dos aspectos técnicos e operacionais necessários para viabilizar a instalação e garantir que o sistema opere de forma integrada e eficiente. A iniciativa soma a tecnologia ao trabalho diário das forças de segurança que atuam no município, na parceria entre a Prefeitura e o Governo do Estado.",
+      "O Portal LivreSom acompanha a implantação e atualizará esta matéria quando os pontos de instalação dos totens forem divulgados pela Prefeitura.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
+    ],
+    "audio": "torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.mp3"
+  },
+  {
     "slug": "criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground",
     "titulo": "Criciúma entrega Praça Domênico Sônego revitalizada no Centro, com quadras, playground e espaço pet",
     "subtitulo": "Obra de mais de 2,2 mil metros quadrados foi feita com investimento da iniciativa privada, em parceria com a Construtora Corbetta e a Associação de Moradores; praça já está aberta ao público",
