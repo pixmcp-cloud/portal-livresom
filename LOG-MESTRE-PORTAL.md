@@ -5362,3 +5362,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 19:45 (Brasília) — Assinatura curta nos ingressos de Shows (LIA)
 - O rodapé da arte passou a exibir `portal.livresom.com/` e `By: Maikon Cristian`, sem “Confira”, URL longa nem créditos repetidos. Créditos e fontes continuam publicados na página de cada evento. “Bora?” foi mantido em outro ponto nos ingressos sem aviso. Os carimbos foram preservados, assim como link direto nas ações, botões, conteúdo dos cards, capa, feed e rodapé do site.
+
+
+## 2026-12-19 19:48 (Brasília) — Alinhamento do rodapé do ingresso (LIA)
+- Por pedido de Maikon, `portal.livresom.com/` foi alinhado à borda esquerda e `By: Maikon Cristian` à borda direita, na mesma linha do rodapé do PNG, com margens iguais. Créditos continuam apenas no site. Sem mudança nos carimbos, links, programação ou controles de compartilhamento.
