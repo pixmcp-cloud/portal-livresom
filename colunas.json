@@ -1,84 +1,85 @@
 {
- "artigos": [
-  {
-   "autor": "maikon",
-   "numero": 2,
-   "slug": "coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa",
-   "titulo": "Conta de luz com pedágio de horário: quem trabalha o dia todo vai pagar a conta",
-   "subtitulo": "A Tarifa Hora Certa cobra mais caro justamente no começo da noite, quando a família chega em casa. Para mim, é punir a vida normal de quem trabalha.",
-   "data": "2026-12-19",
-   "foto": "images/maikon-coluna-02-tarifa-hora-certa-20261219.webp",
-   "url": "https://portal.livresom.com/maikon/coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa.html"
-  },
-  {
-   "autor": "franco",
-   "numero": 1,
-   "slug": "coluna-0e0d8f59a0baa42515722455410f0d33",
-   "titulo": "É muito frio!",
-   "subtitulo": "A vida é breve demais para adiarmos o amor, e envelhecer é um privilégio que nem todos recebem.",
-   "data": "2026-12-18",
-   "foto": "images/franco-coluna-0e0d8f59a0baa42515722455410f0d33.jpg",
-   "url": "https://portal.livresom.com/franco/coluna-0e0d8f59a0baa42515722455410f0d33.html"
-  },
-  {
-   "autor": "pimentel",
-   "numero": 3,
-   "slug": "coluna-ded4a8ab2cc2c3114061f2bf392c9abe",
-   "titulo": "Prefeito Kekinha assumirá a Vice-presidência na nova diretoria da AMESC em 2027",
-   "subtitulo": "Prefeito de Gaivota quer lutar em favor da região",
-   "data": "2026-12-17",
-   "foto": "images/pimentel-coluna-ded4a8ab2cc2c3114061f2bf392c9abe.jpg",
-   "url": "https://portal.livresom.com/pimentel/coluna-ded4a8ab2cc2c3114061f2bf392c9abe.html"
-  },
-  {
-   "autor": "pimentel",
-   "numero": 2,
-   "slug": "coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota",
-   "titulo": "Não houve crime ambiental na Lagoa do Caverá em Balneário Gaivota",
-   "subtitulo": "Pimentel traz à luz da verdade o assunto que foi alvo de críticas e do denuncismo nos últimos dias.",
-   "data": "2026-12-17",
-   "foto": "images/coluna-pimentel-02-lagoa-cavera-equipe-20261216.webp",
-   "url": "https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html"
-  },
-  {
-   "autor": "maikon",
-   "numero": 1,
-   "slug": "coluna-38badce73be5b6eabc2d791df875414e",
-   "titulo": "Village Dunas: cuidar da Gaivota é cuidar da nossa casa",
-   "subtitulo": "Fiscalizar obra em área de preservação não é travar o progresso. É proteger o lugar onde a gente vive.",
-   "data": "2026-12-16",
-   "foto": "images/maikon-coluna-38badce73be5b6eabc2d791df875414e.jpg",
-   "url": "https://portal.livresom.com/maikon/coluna-38badce73be5b6eabc2d791df875414e.html"
-  },
-  {
-   "autor": "pimentel",
-   "data": "2026-12-15",
-   "foto": "images/coluna-pimentel-01-presidente-camara-gaivota-20261215.webp",
-   "numero": 1,
-   "slug": "coluna-01-presidente-camara-balneario-gaivota",
-   "subtitulo": "Paulinho (PRD), Ita Trajano (PL) ou Jussara Mattos (MDB)? Pimentel analisa a disputa pela mesa diretora na última sessão do ano.",
-   "titulo": "Quem será o presidente da Câmara de Balneário Gaivota?",
-   "url": "https://portal.livresom.com/pimentel/coluna-01-presidente-camara-balneario-gaivota.html"
+  "artigos": [
+    {
+      "autor": "maikon",
+      "numero": 2,
+      "slug": "coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa",
+      "titulo": "Conta de luz com pedágio de horário: quem trabalha o dia todo vai pagar a conta",
+      "subtitulo": "A Tarifa Hora Certa cobra mais caro justamente no começo da noite, quando a família chega em casa. Para mim, é punir a vida normal de quem trabalha.",
+      "data": "2026-12-19",
+      "foto": "images/maikon-coluna-02-tarifa-hora-certa-20261219.webp",
+      "url": "https://portal.livresom.com/maikon/coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa.html",
+      "destaque_feed": true
+    },
+    {
+      "autor": "franco",
+      "numero": 1,
+      "slug": "coluna-0e0d8f59a0baa42515722455410f0d33",
+      "titulo": "É muito frio!",
+      "subtitulo": "A vida é breve demais para adiarmos o amor, e envelhecer é um privilégio que nem todos recebem.",
+      "data": "2026-12-18",
+      "foto": "images/franco-coluna-0e0d8f59a0baa42515722455410f0d33.jpg",
+      "url": "https://portal.livresom.com/franco/coluna-0e0d8f59a0baa42515722455410f0d33.html"
+    },
+    {
+      "autor": "pimentel",
+      "numero": 3,
+      "slug": "coluna-ded4a8ab2cc2c3114061f2bf392c9abe",
+      "titulo": "Prefeito Kekinha assumirá a Vice-presidência na nova diretoria da AMESC em 2027",
+      "subtitulo": "Prefeito de Gaivota quer lutar em favor da região",
+      "data": "2026-12-17",
+      "foto": "images/pimentel-coluna-ded4a8ab2cc2c3114061f2bf392c9abe.jpg",
+      "url": "https://portal.livresom.com/pimentel/coluna-ded4a8ab2cc2c3114061f2bf392c9abe.html"
+    },
+    {
+      "autor": "pimentel",
+      "numero": 2,
+      "slug": "coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota",
+      "titulo": "Não houve crime ambiental na Lagoa do Caverá em Balneário Gaivota",
+      "subtitulo": "Pimentel traz à luz da verdade o assunto que foi alvo de críticas e do denuncismo nos últimos dias.",
+      "data": "2026-12-17",
+      "foto": "images/coluna-pimentel-02-lagoa-cavera-equipe-20261216.webp",
+      "url": "https://portal.livresom.com/pimentel/coluna-02-nao-houve-crime-ambiental-lagoa-do-cavera-gaivota.html"
+    },
+    {
+      "autor": "maikon",
+      "numero": 1,
+      "slug": "coluna-38badce73be5b6eabc2d791df875414e",
+      "titulo": "Village Dunas: cuidar da Gaivota é cuidar da nossa casa",
+      "subtitulo": "Fiscalizar obra em área de preservação não é travar o progresso. É proteger o lugar onde a gente vive.",
+      "data": "2026-12-16",
+      "foto": "images/maikon-coluna-38badce73be5b6eabc2d791df875414e.jpg",
+      "url": "https://portal.livresom.com/maikon/coluna-38badce73be5b6eabc2d791df875414e.html"
+    },
+    {
+      "autor": "pimentel",
+      "data": "2026-12-15",
+      "foto": "images/coluna-pimentel-01-presidente-camara-gaivota-20261215.webp",
+      "numero": 1,
+      "slug": "coluna-01-presidente-camara-balneario-gaivota",
+      "subtitulo": "Paulinho (PRD), Ita Trajano (PL) ou Jussara Mattos (MDB)? Pimentel analisa a disputa pela mesa diretora na última sessão do ano.",
+      "titulo": "Quem será o presidente da Câmara de Balneário Gaivota?",
+      "url": "https://portal.livresom.com/pimentel/coluna-01-presidente-camara-balneario-gaivota.html"
+    }
+  ],
+  "colunistas": {
+    "franco": {
+      "coluna": "Coluna do Franco",
+      "foto": "franco-vasconcellos-colunista-20261215-480.webp",
+      "nome": "Franco Vasconcellos e Souza",
+      "pagina": "franco.html"
+    },
+    "maikon": {
+      "coluna": "Opinião Crítica",
+      "foto": "maikon-cristian-colunista-20261216-480.webp",
+      "nome": "Maikon Cristian",
+      "pagina": "maikon.html"
+    },
+    "pimentel": {
+      "coluna": "Bastidores da Política, Gente e Eventos",
+      "foto": "jorge-pimentel-colunista-20261215-480.webp",
+      "nome": "Jorge Pimentel",
+      "pagina": "pimentel.html"
+    }
   }
- ],
- "colunistas": {
-  "franco": {
-   "coluna": "Coluna do Franco",
-   "foto": "franco-vasconcellos-colunista-20261215-480.webp",
-   "nome": "Franco Vasconcellos e Souza",
-   "pagina": "franco.html"
-  },
-  "maikon": {
-   "coluna": "Opinião Crítica",
-   "foto": "maikon-cristian-colunista-20261216-480.webp",
-   "nome": "Maikon Cristian",
-   "pagina": "maikon.html"
-  },
-  "pimentel": {
-   "coluna": "Bastidores da Política, Gente e Eventos",
-   "foto": "jorge-pimentel-colunista-20261215-480.webp",
-   "nome": "Jorge Pimentel",
-   "pagina": "pimentel.html"
-  }
- }
 }
