@@ -5068,3 +5068,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Ordem do Maikon: botão "Ver preço" na página Anuncie levando ao WhatsApp da redação (48) 99995-1729, preço continua fora da página.
 - 18 pacotes/formatos ganharam botão verde bem visível, largura total do card, com ícone do WhatsApp. Mensagem pré-preenchida por formato com nome e descrição do local/formato (ex.: "Olá! Quero saber o preço do formato Topo rotativo no Portal LivreSom (Banner rotativo no topo do feed + página premium.) Pode me passar a proposta?").
 - Página segue sem nenhum valor (zero R$). Sincronizado com a versão ao vivo antes de editar (arquivo idêntico).
+
+## 2026-12-19 15:36 (Brasília) — Kit de vendas público sem preços (Muse)
+- Decisão de Maikon: gerar versão sem preços do kit público. Substituído /kit-de-vendas-portal-livresom.pdf (mesma URL) por versão de 2 páginas só com formatos/espaços, o que cada um entrega, condição Patrocinador Fundador sem valor e proposta pelo WhatsApp (48) 99995-1729. Zero R$, zero comissão/divisão interna no PDF público; tabela comercial segue só nos arquivos internos.
+- Sincronizado com a main antes (Log Mestre local idêntico ao da main). Commit 02bee5f do PDF. Conferência ao vivo após sincronização da Hostinger.
