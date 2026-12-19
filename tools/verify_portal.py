@@ -29,6 +29,27 @@ def validate_audio(p,h):
  if not f.is_file() or not 0<f.stat().st_size<=20*1024*1024:return False
  with f.open('rb') as a:head=a.read(3)
  return head.startswith(b'ID3') or (len(head)>=2 and head[0]==255 and head[1]&224==224)
+HOROSCOPE_SIGNS=set('aries touro gemeos cancer leao virgem libra escorpiao sagitario capricornio aquario peixes'.split())
+class HoroscopeCards(HTMLParser):
+ def __init__(self):
+  super().__init__();self.divs=[];self.cards={'hoje':[],'amanha':[]};self.panels=[];self.total=0
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=='div':
+   day=a.get('data-horo-panel')
+   self.divs.append(day if day in self.cards else None)
+   if day in self.cards:self.panels.append(day)
+  elif tag=='article':
+   self.total+=1
+   day=next((d for d in reversed(self.divs) if d is not None),None)
+   if day and 'horo-card' in (a.get('class') or '').split():self.cards[day].append(a.get('id') or '')
+ def handle_endtag(self,tag):
+  if tag=='div' and self.divs:self.divs.pop()
+def validate_horoscope_cards(h):
+ parser=HoroscopeCards();parser.feed(h);parser.close()
+ return (parser.total==24 and sorted(parser.panels)==['amanha','hoje']
+         and all(len(ids)==12 and set(ids)=={f'signo-{day}-{sign}' for sign in HOROSCOPE_SIGNS}
+                 for day,ids in parser.cards.items()))
 def check():
  manifest=json.loads(text(ROOT/'tools'/'portal-baseline.json'))
  errors=[]
@@ -64,7 +85,9 @@ def check():
  hp=ROOT/'horoscopo.html'
  expect('/portal-nav.js' in h and '/portal-nav.css' in h,'Shared navigation missing')
  expect(hp.is_file() and '/horoscopo-audio.js' in text(hp) and '/horoscopo-audio.css' in text(hp),'Horoscope audio missing')
- expect(hp.is_file() and len(re.findall(r'<article\b',text(hp)))==12 and 'HOROSCOPO-INICIO' in text(hp) and '/logo-portal.webp' in text(hp),'Horoscope page incomplete')
+ horoscope=text(hp) if hp.is_file() else ''
+ expect('HOROSCOPO-INICIO' in horoscope and '/logo-portal.webp' in horoscope,'Horoscope page incomplete')
+ expect(validate_horoscope_cards(horoscope),'Horoscope needs 12 unique cards in Hoje and 12 in Amanha')
  for slug in slugs:
   expect((ROOT/'noticias'/f'{slug}.html').is_file(),'Missing page '+slug)
  pages=[ROOT/'index.html',ROOT/'salvetti-gaivota.html']+sorted((ROOT/'noticias').glob('*.html'))
