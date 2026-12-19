@@ -5225,3 +5225,6 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 17:16 (Brasília) — SEO: termos-chave associados (Muse)
 - Ordem do Maikon: associar portal, Sombrio, Gaivota, balneários, notícias e AMESC ao SEO, sem keyword stuffing. Home: description/OG/Twitter/JSON-LD agora "Portal de notícias de Sombrio, Balneário Gaivota, dos balneários do litoral sul e de toda a AMESC"; JSON-LD ganhou areaServed/knowsAbout e sameAs com Facebook e YouTube além do Instagram. Título da home já trazia os termos e foi mantido.
 - Páginas municipais: gerador oficial atualizado, description de cada cidade cita balneários do litoral sul e AMESC; títulos "Notícias de <cidade> | Portal LivreSom" mantidos. Regeneração com --check PASS.
+
+## 2026-12-19 17:17 (Brasília) — SEO: balneário no singular (Muse)
+- Correção do Maikon: o termo-chave é "balneário", singular, não "balneários". Home (description/OG/Twitter/JSON-LD e knowsAbout) e description das 17 páginas municipais (gerador oficial tools/gerar-seo-municipal.cjs) ajustados para "balneário do litoral sul" / "balneário do sul catarinense", mantidos Balneário Gaivota e Balneário Arroio do Silva. Regeneração municipal com --check PASS; plural legítimo dentro de matérias jornalísticas não foi alterado.
