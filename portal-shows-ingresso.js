@@ -58,6 +58,37 @@
     } catch { return Promise.resolve(null); }
   }
 
+  let brandLayer;
+  function ticketBrand() {
+    if (brandLayer) return brandLayer;
+    const img = new Image();
+    img.src = '/images/logo-portal.png';
+    // Composite only the white and red ink of the official asset into the
+    // ticket, with transparency for its charcoal background and letter gaps.
+    brandLayer = photoFor(img).then(source => {
+      if (!source) return null;
+      try {
+        const layer = document.createElement('canvas');
+        layer.width = source.naturalWidth; layer.height = source.naturalHeight;
+        const ink = layer.getContext('2d', {willReadFrequently:true});
+        if (!ink) return null;
+        ink.drawImage(source,0,0);
+        const pix = ink.getImageData(0,0,layer.width,layer.height);
+        const data = pix.data;
+        for (let i=0; i<data.length; i+=4) {
+          const r=data[i], g=data[i+1], b=data[i+2];
+          const red = r-Math.max(g,b) > 20;
+          const amount = red ? (r-44)/153 : (Math.min(r,g,b)-46)/176;
+          data[i+3] = Math.round(data[i+3]*Math.max(0,Math.min(1,amount)));
+          data[i] = 255; data[i+1] = red ? 24 : 255; data[i+2] = red ? 34 : 255;
+        }
+        ink.putImageData(pix,0,0);
+        return layer;
+      } catch { return null; }
+    });
+    return brandLayer;
+  }
+
   function rounded(c, x, y, w, h, r) {
     c.beginPath();
     c.moveTo(x+r,y);
@@ -124,7 +155,7 @@
     c.restore();
   }
 
-  function render(event, img) {
+  function render(event, img, brand) {
     const canvas = document.createElement('canvas');
     canvas.width = W; canvas.height = H;
     const c = canvas.getContext('2d', {alpha:false});
@@ -156,8 +187,11 @@
     stub.addColorStop(0,'#15151aee');stub.addColorStop(.50,'#15141c94');stub.addColorStop(1,'#15141c');
     c.fillStyle=stub;c.fillRect(985,40,255,640);
     c.strokeStyle='#e7bc8163';c.lineWidth=1;rounded(c,54,54,1172,612,22);c.stroke();
-    write(c,'P O R T A L',104,111,110,22,sans,ivory,800);
-    write(c,'L I V R E S O M',224,111,160,22,sans,'#ff6b64',800);
+    if (brand) c.drawImage(brand,101,61,170,170*brand.height/brand.width);
+    else {
+      write(c,'P O R T A L',104,111,110,22,sans,ivory,800);
+      write(c,'L I V R E S O M',224,111,160,22,sans,'#ff6b64',800);
+    }
     write(c,'E V E N T O S  E  S H O W S',104,164,355,21,sans,gold,800);
     c.font='700 78px '+serif;
     const short=c.measureText(event.heading).width<855;
@@ -208,8 +242,8 @@
     if (event.state) paintStamp(c,event.state);
     return canvas;
   }
-  function png(event, img) {
-    return new Promise(resolve=>render(event,img).toBlob(resolve,'image/png'));
+  function png(event, img, brand) {
+    return new Promise(resolve=>render(event,img,brand).toBlob(resolve,'image/png'));
   }
 
   const panel=document.createElement('dialog');
@@ -233,12 +267,12 @@
     pick('#pl-ticket-heading').textContent=data.heading;
     panel.showModal();
     try {
-      const source=await photoFor(data.actual);
+      const [source, brand]=await Promise.all([photoFor(data.actual), ticketBrand()]);
       if(current!==version) return;
       let blob;
-      try { blob=await png(data,source); }
-      catch (error) { if (!source) throw error; blob=await png(data,null); }
-      if(!blob && source) blob=await png(data,null);
+      try { blob=await png(data,source,brand); }
+      catch (error) { if (!source) throw error; blob=await png(data,null,brand); }
+      if(!blob && source) blob=await png(data,null,brand);
       if(current!==version) return;
       if(!blob) throw new Error('PNG indisponível');
       const name=(slug(data.heading).slice(0,65)||'evento')+'-portal-livresom.png';
