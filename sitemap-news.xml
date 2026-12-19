@@ -804,40 +804,4 @@
       <news:keywords>Turvo, Educação</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-muda-programacao-fim-de-semana-centro-comunitario-frei-adercide.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:00:00-03:00</news:publication_date>
-      <news:title>São João do Sul muda programação de sábado e domingo para o Centro Comunitário Frei Adercide</news:title>
-      <news:keywords>São João do Sul, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-formatura-eja-45-estudantes-ensino-fundamental-medio.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:00:00-03:00</news:publication_date>
-      <news:title>Formatura da EJA de Turvo celebra 45 estudantes que concluíram o Ensino Fundamental e o Médio</news:title>
-      <news:keywords>Turvo, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-2-fejam-mais-80-criancas-adolescentes-voleibol-futsal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:00:00-03:00</news:publication_date>
-      <news:title>2ª FEJAM reúne mais de 80 crianças e adolescentes em voleibol e futsal em Jacinto Machado</news:title>
-      <news:keywords>Jacinto Machado, Esporte</news:keywords>
-    </news:news>
-  </url>
 </urlset>

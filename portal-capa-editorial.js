@@ -10,7 +10,7 @@
   if(play)play.textContent='▶ Ouvir Todas as Notícias';
   const radio = document.querySelector('.pl-web-radio.pl-radio-banner');
   if(radio)service.after(radio, ...[get('pl-radio-feedback'),get('pl-radio-fallback')].filter(Boolean));
-  utility.addEventListener('click', () => {
+  if (utility && terms) utility.addEventListener('click', () => {
     terms.hidden = !terms.hidden;
     utility.setAttribute('aria-expanded', String(!terms.hidden));
   });
@@ -34,8 +34,21 @@
     picker?.focus();
   });
   const renameAlpha = () => {
-    const a=document.querySelector('#news-grid .card-fixado h3 a[href*="telemensagem-alpha"]');
-    if(a && a.textContent!=='Telemensagem Alpha: homenagens ao vivo')a.textContent='Telemensagem Alpha: homenagens ao vivo';
+    const title=document.querySelector('#news-grid .card-fixado h3 a[href*="telemensagem-alpha"]');
+    const card=title?.closest('.card-fixado');
+    if(!card) return;
+    card.classList.add('pl-alpha-editorial');
+    if(title.textContent!=='Telemensagem Alpha: homenagens ao vivo')title.textContent='Telemensagem Alpha: homenagens ao vivo';
+    const summary=card.querySelector('.home-summary');
+    const intro='Em Sombrio e Balneário Gaivota, a equipe faz homenagens com música personalizada e carro decorado.';
+    if(summary && summary.textContent!==intro)summary.textContent=intro;
+    const actions=card.querySelector('.home-actions'), listen=card.querySelector('.home-audio-button');
+    const read=actions?.querySelector('a:not(.home-share):not(.home-audio-button)');
+    if(read?.textContent==='Ler notícia')read.textContent='Ler matéria';
+    if(actions && listen && listen.parentElement!==actions){
+      const share=actions.querySelector('.home-share');
+      actions.insertBefore(listen, share);
+    }
   };
   const zone = 'America/Sao_Paulo';
   const dateAt = date => {

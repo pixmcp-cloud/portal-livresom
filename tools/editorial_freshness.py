@@ -69,8 +69,20 @@ def check(root,now=None):
     ads=json.loads((root/'publicidade.json').read_text(encoding='utf-8'))
     for a in ads['anuncios']:
         if re.fullmatch(r'(fulano|ciclano|beltrano)-exemplo',a['id']) and set(a['espacos'])-{'anuncie'}:raise ValueError('Exemplo comercial no feed')
-    u=(root/'utilidade.html').read_text(encoding='utf-8')
-    if 'data-pl-valid-until' not in u or 'Sem informação atual' not in u:raise ValueError('Proteção de validade dos serviços ausente')
+    # Após a separação de Utilidade pública, o boletim fica na rota de praias.
+    service=(root/'praias-mares-transito.html').read_text(encoding='utf-8')
+    matches=re.findall(r'<section data-pl-service="([^"]+)">([\s\S]*?)</section>',service)
+    expected={'balneabilidade-sc','balneabilidade-rs','mares-imbituba','br101'}
+    if len(matches)!=4 or {key for key,_ in matches}!=expected:
+        raise ValueError('Proteção de validade dos serviços ausente em Praias, marés e trânsito')
+    for key,block in matches:
+        periods=re.findall(r'<template data-pl-valid-from="([^"]+)" data-pl-valid-until="([^"]+)">',block)
+        if ('data-pl-current hidden' not in block or 'data-pl-unavailable' not in block
+                or 'Sem informação atual' not in block or not periods
+                or any(datetime.fromisoformat(a)>=datetime.fromisoformat(b) for a,b in periods)):
+            raise ValueError('Janela ou aviso de serviço inválido: '+key)
+    if "querySelectorAll('[data-pl-service]')" not in service or "target.replaceChildren" not in service:
+        raise ValueError('Filtro de validade de serviços ausente')
     for n in ('franco','pimentel'):
         if not (root/n/'.htaccess').is_file():raise ValueError('Redirecionamento canônico ausente: '+n)
     print('PASS validade editorial, rodapé, deduplicação e publicidade')
