@@ -40,6 +40,11 @@
 .go-hero p{font-size:clamp(17px,2.6vw,22px);max-width:760px;margin:0 auto 22px}
 .go-call{display:block;background:#16a34a;color:#fff!important;text-decoration:none;font-weight:900;border-radius:22px;padding:22px 16px;font-size:clamp(24px,5.4vw,42px);line-height:1.15;box-shadow:0 14px 34px rgba(22,163,74,.45);border:3px solid #bbf7d0}
 .go-call small{display:block;font-size:clamp(15px,2.4vw,19px);font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.go-ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:stretch}
+.go-ctas .go-call{flex:1.35 1 300px;display:flex;flex-direction:column;justify-content:center}
+.go-whats{flex:1 1 280px;display:flex;align-items:center;justify-content:center;gap:14px;background:#25d366;color:#fff!important;text-decoration:none;font-weight:900;border-radius:22px;padding:20px 16px;font-size:clamp(22px,4.6vw,34px);line-height:1.15;box-shadow:0 14px 34px rgba(37,211,102,.45);border:3px solid #bbf7d0;text-align:left}
+.go-whats small{display:block;font-size:clamp(14px,2.2vw,17px);font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.go-whats:active,.go-call:active{transform:scale(.99)}
 .go-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
 .go-stat{border:1px solid #8886;border-radius:18px;padding:18px;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.10)}
 .go-stat b{display:block;font-size:clamp(24px,4vw,36px);color:#15803d;line-height:1.1}
@@ -52,8 +57,8 @@
 <section class="go-hero">
 <h1>Internet Globo On</h1>
 <p>Fibra óptica, telefonia fixa e câmeras de segurança para a nossa região — Balneário Arroio do Silva, Araranguá, Balneário Gaivota e Sombrio.</p>
-<a class="go-call" href="tel:08000420474"><small>📞 Ligar grátis agora</small>0800 042 0474</a>
-<p style="margin:16px auto 0;font-size:16px">Toque no botão para ligar sem custo e consultar a cobertura no seu endereço, planos e instalação.</p>
+<div class="go-ctas"><a class="go-call" href="tel:08000420474"><small>📞 Ligar grátis agora</small>0800 042 0474</a><a class="go-whats" href="https://wa.me/5548998663377?text=Ol%C3%A1%2C%20Globo%20On%21%20Vi%20no%20Portal%20LivreSom%20e%20quero%20consultar%20planos%20e%20cobertura%20de%20internet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener" aria-label="Chamar a Globo On no WhatsApp (48) 99866-3377"><svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span><small>Chamar no WhatsApp</small>(48) 99866-3377</span></a></div>
+<p style="margin:16px auto 0;font-size:16px">Toque para ligar sem custo ou chamar no WhatsApp e consultar a cobertura no seu endereço, planos e instalação.</p>
 </section>
 <nav class="pl-nav" aria-label="Serviços da região"><a href="/praias-mares-transito.html">🏖️ Praias, marés e trânsito</a><a href="/utilidade.html">☎️ Utilidade pública</a><a href="/agenda.html">📅 Agenda da região</a><a href="/shows.html">🎤 Eventos e shows</a></nav>
 <figure class="pl-hero"><img src="/images/internet-globo-on-sede-arroio-20261219.webp" alt="Sede da Globo On Net em Balneário Arroio do Silva, com a frota de vans de instalação"><figcaption><strong>Sede da Globo On Net, Balneário Arroio do Silva</strong>Foto: Globo On Net / divulgação.</figcaption></figure>
@@ -92,7 +97,7 @@
 <article class="pl-card"><div class="in"><span class="pl-tag blue">Loja</span><h3>Araranguá</h3><p>Rua Ascendino Vieira Maciel, 774, sala 02, Lagoão<br>Araranguá — SC</p></div></article>
 <article class="pl-card"><div class="in"><span class="pl-tag gold">Loja</span><h3>Balneário Gaivota</h3><p>Avenida Santa Catarina, 1040, sala 05, Centro<br>Balneário Gaivota — SC</p><p>Loja com equipe própria e instalações diárias, segundo a empresa.</p></div></article>
 </div>
-<p><strong>WhatsApp:</strong> <a href="tel:+5548998663377">(48) 99866-3377</a> · <strong>Instagram:</strong> @globooninternet · <strong>E-mail:</strong> globoon@globoon.net · <strong>Site:</strong> globoon.net</p>
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/5548998663377?text=Ol%C3%A1%2C%20Globo%20On%21%20Vi%20no%20Portal%20LivreSom%20e%20quero%20consultar%20planos%20e%20cobertura%20de%20internet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener">(48) 99866-3377</a> · <strong>Instagram:</strong> @globooninternet · <strong>E-mail:</strong> globoon@globoon.net · <strong>Site:</strong> globoon.net</p>
 
 <h2 class="pl-sec">💬 O que dizem os clientes</h2>
 <p class="pl-sub">Depoimentos publicados no site oficial da empresa.</p>
@@ -111,7 +116,7 @@
 <article class="pl-card"><div class="in"><h3>Tem suporte técnico?</h3><p>Sim, suporte humanizado é um dos diferenciais declarados pela empresa, que anuncia compromisso de atendimento contínuo aos clientes.</p></div></article>
 </div>
 
-<a class="go-call" href="tel:08000420474"><small>📞 Ligar grátis agora</small>0800 042 0474</a>
+<div class="go-ctas"><a class="go-call" href="tel:08000420474"><small>📞 Ligar grátis agora</small>0800 042 0474</a><a class="go-whats" href="https://wa.me/5548998663377?text=Ol%C3%A1%2C%20Globo%20On%21%20Vi%20no%20Portal%20LivreSom%20e%20quero%20consultar%20planos%20e%20cobertura%20de%20internet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener" aria-label="Chamar a Globo On no WhatsApp (48) 99866-3377"><svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span><small>Chamar no WhatsApp</small>(48) 99866-3377</span></a></div>
 <p class="pl-fonte" style="margin-top:22px">Fontes: site oficial e redes oficiais da Globo On Net (@globooninternet), consultados em 19/12/2026; cadastros públicos da empresa (Globo On Net Ltda, fundada em 2015). Valores de planos não são publicados no site oficial e devem ser confirmados no atendimento. Página de utilidade do Portal LivreSom, atualizada em 19/12/2026.</p>
 <p class="pl-links"><a href="/utilidade.html">← Voltar à Utilidade pública</a></p>
 </main>
