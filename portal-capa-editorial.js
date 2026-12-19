@@ -73,7 +73,11 @@
   };
   const article = /^\/(?:noticias|brasil-e-mundo)\/[a-z0-9-]+\.html$/;
   const sections = /^\/(?:images\/)?[a-z0-9.-]+\.(?:webp|jpe?g|png)$/i;
-  const imgPath = name => same(name?.startsWith?.('/') ? name : '/images/'+name, sections);
+  const imgPath = name => {
+    const path = same(name?.startsWith?.('/') ? name : '/images/'+name, sections);
+    // Evita a resposta 404 ainda armazenada pelo CDN para esta capa recuperada.
+    return path === '/images/torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.webp' ? path + '?v=20261219-servicos1' : path;
+  };
   const edition = () => get('ed-picker')?.value;
   const active = () => {
     const u = new URL(location.href);
