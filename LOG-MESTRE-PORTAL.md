@@ -5053,3 +5053,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Maikon aprovou a prévia ("coloque la") do banner Globo On INTERNET com informações gigantes (marca e 0800 042 0474 enormes, selo "Clique Aqui" sobre o globo, legível no tamanho pequeno do rodapé), formato exato do rodapé/feed 1493x300 com variantes 1200x241 e 800x160.
 - Cadastro globo-on-internet em publicidade.json: ativo=true, imagem/srcset trocados para banner-globo-on-internet-gigante*.webp, espaços rodape+feed mantidos, clique para /internet-globo-on.html. Nenhum patrocinador removido; rotação e feed do GPT/LIA intactos.
 - Sincronizado antes: publicidade.json local idêntico ao publicado; Log Mestre tomado da versão oficial ao vivo (com entradas LIA das 15:06–15:23) antes de acrescentar esta entrada. Conferência ao vivo da rotação após sincronização.
+
+## 2026-12-19 15:31 (Brasília) — Anuncie sem preços públicos (Muse)
+- Decisão de Maikon: clicar em Anuncie não abre preços; valores são apresentados só pela equipe ao cliente. Removidos todos os valores (R$) e menções a preço da página /anuncie.html, que virou apresentação dos formatos/espaços e pacotes, com botão de WhatsApp "Pedir proposta". Pacotes repetidos diferenciados pelo formato (Rodapé / Banner + Premium). Condição Patrocinador Fundador mantida sem valor. Tabela interna permanece só nos arquivos internos.
+- Conferência: mídia kit PDF linkado na página não contém valores; demais páginas públicas (colunistas, patrocine uma coluna, seções) sem preço de publicidade. O kit-de-vendas-portal-livresom.pdf (não linkado na Anuncie) ainda contém a tabela e aguarda decisão dele.
+- Commit ef0bff0 na main; conferência ao vivo após sincronização da Hostinger.
