@@ -4974,3 +4974,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Nomes dos cards com quebra equilibrada (text-wrap:balance) e "GLOBO ON" protegido sem quebrar; cards em flex coluna com descrição alinhada embaixo, alturas equilibradas no grid.
 - Conferido em largura mobile 390px por cálculo de largura do texto (número mais largo ≈132px dentro de ≈149px úteis do card); sem renderizador local para screenshot. Validação portal_identity só com divergências pré-existentes conhecidas (GA4 páginas de serviço), sem piora.
 - Ajuste Maikon 14:38 (mesma correção): cards Globo On da Utilidade viraram botões retangulares 3D decentes, um em cima do outro em largura total no mobile (classe .pl-globo), gradiente + borda inferior grossa/sombra 3D e efeito de apertar no toque, número grande em uma linha só.
+
+## 2026-12-19 14:41 — Utilidade: botões Globo On compactos (correção Maikon)
+- Print do Maikon: botão WhatsApp Globo On ainda grotesco, bloco verde altíssimo com espaço vazio (margin-top:auto dos spans esticando o botão).
+- utilidade.html .pl-globo: padding enxuto (12px 16px 14px), ícone+WHATSAPP GLOBO ON numa linha só, número logo abaixo, descrição curta, 3D mantido; botão 0800 na mesma altura equilibrada.
