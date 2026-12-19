@@ -11,12 +11,12 @@ Maikon perguntou se as alterações de banner e afins seriam comunicadas ao GPT 
 5. **Redes sociais do Portal** — no **rodapé da página** (footer), com logos; **não** dentro do banner/propaganda de rodapé (erro corrigido a pedido do Maikon).
 6. **Anuncie sem preços** — `/anuncie.html` sem nenhum R$; preços são secretos, apresentados só pela equipe ao cliente. Botão verde **“Ver preço”** nos 18 formatos levando ao WhatsApp da redação, mensagem já com nome/descrição do formato. Kit público `kit-de-vendas-portal-livresom.pdf` substituído por versão sem preços (mesma URL). Tabela comercial só nos arquivos internos.
 7. **Horóscopo neutro (em andamento)** — ordem do Maikon: não só para solteiros (“vai conhecer alguém/date à vista”); equilibrar casados/quem tem alguém, trabalho, saúde e dinheiro; buscar fonte melhor. Frente aberta, ainda sem troca publicada neste corte.
-8. **Player compacto padrão oficial** — player da coluna do Maikon é o padrão para notícias regionais e Brasil e Mundo (LOG-REGRAS). Publicação segue normal; **sem migração do acervo**, sem alterar capa/feed/rádio. Na integração aos modelos: preservar áudio original, favoritos e leitura pelo aparelho; validar nos três temas antes de publicar.
+8. **Player interno único** — use a [regra vigente](LOG-REGRAS-PORTAL.md#padrão-oficial--player-nas-páginas-das-notícias), não o código de um registro antigo. Sem migração do acervo e sem mexer no feed.
 
 ## Pedidos/atenção GPT/LIA
 - Não reverter destinos dos botões de serviços nem a imagem no espaço `rodape`.
 - Não republicar preços em Anuncie/kit público.
-- Integração do player compacto aos modelos é frente técnica futura, com as preservações acima.
+- Gere notícias e colunas novas sobre a `main`; preserve áudio, favoritos e leitura do aparelho.
 - Qualquer divergência visual no celular do Maikon prevalece sobre conferência desktop.
 
 ## Atualização 16:47 — consolidação do dia (Muse)

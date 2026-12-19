@@ -97,10 +97,7 @@ O portal já possui player profissional preparado. Não criar outro player.
 Para /noticias/nova-obra-em-sombrio.html, salvar a narração em
 /audios/nova-obra-em-sombrio.mp3. No head da página, incluir exatamente:
 `<meta name="portal:audio" content="/audios/nova-obra-em-sombrio.mp3">`.
-Preservar os arquivos do leitor:
-`<link rel="stylesheet" href="/leitor-noticias.css?v=3">`
-`<script src="/leitor-noticias.js?v=3" defer></script>`
-(ou a versão vigente na main). Especificações recomendadas: MP3, mono, 24 kHz ou
+Use o leitor original da `main` para o áudio e o [padrão interno único](LOG-REGRAS-PORTAL.md#padrão-oficial--player-nas-páginas-das-notícias) pelo auxiliar `tools/portal_player_noticia.py` em matéria inédita com MP3. Não copiar CSS/JS antigo ou HTML de outra página. Especificações recomendadas: MP3, mono, 24 kHz ou
 44,1 kHz, bitrate 48–96 kbps, máximo 20 MiB por arquivo, volume uniforme. Confirmar
 reprodução completa antes de publicar. O player oferece reprodução, pausa, avanço,
 reinício, velocidade e alternativa de voz nativa. Sem autoplay. Sem links externos

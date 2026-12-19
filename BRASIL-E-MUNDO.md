@@ -102,7 +102,9 @@ aos dias com matérias; filtro de categoria e playlist respeitam o
 dia selecionado). NÃO é navegação entre matérias — matéria não tem
 botão anterior/próxima.
 
-## Player compacto nas próximas matérias
+## Player interno único nas próximas matérias
+
+A referência de trabalho é a [regra vigente](LOG-REGRAS-PORTAL.md#padrão-oficial--player-nas-páginas-das-notícias); não reutilizar código de edições antigas para montar o player.
 
 O player compacto é padrão dentro da página da notícia, não na lista,
 nos cards, na capa ou na rádio. Depois de conferir que o slug não existe

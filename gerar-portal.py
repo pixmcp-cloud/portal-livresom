@@ -609,7 +609,7 @@ def render_artigo(a, artigos):
     from tools.portal_player_noticia import compact_news_player
     pagina = ensure_identity(tpl)
     destino = BASE / url_artigo(a).removeprefix(SITE_URL).lstrip("/")
-    if not destino.is_file() or "/portal-player-noticia.js?" in destino.read_text(encoding="utf-8"):
+    if not destino.is_file() or "/portal-player-editorial.js?" in destino.read_text(encoding="utf-8"):
         return compact_news_player(pagina)
     return pagina
 

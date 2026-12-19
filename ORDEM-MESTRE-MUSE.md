@@ -234,14 +234,7 @@ Dentro do head da página da reportagem, inclua exatamente:
 <meta name="portal:audio" content="/audios/nova-obra-em-sombrio.mp3">
 ```
 
-Preserve também os arquivos compartilhados do leitor:
-
-```html
-<link rel="stylesheet" href="/leitor-noticias.css?v=3">
-<script src="/leitor-noticias.js?v=3" defer></script>
-```
-
-Caso esses arquivos tenham recebido uma versão mais recente na branch main, utilize a versão vigente.
+Use o leitor vigente da `main`, sem trocar a base de áudio, e aplique o [padrão interno único](LOG-REGRAS-PORTAL.md#padrão-oficial--player-nas-páginas-das-notícias) pelo auxiliar `tools/portal_player_noticia.py` nas notícias novas. O gerador de colunas já usa esse padrão. Sem copiar player anterior ou mudar o feed.
 
 Especificações recomendadas:
 
