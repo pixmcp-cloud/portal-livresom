@@ -16,3 +16,11 @@
     Header set Cache-Control "no-cache, must-revalidate"
   </Files>
 </IfModule>
+# Versões antigas do portal-extras.js ficam presas no cache da hospedagem
+# por ?v= (cada versão serve o arquivo da época dela). Redireciona qualquer
+# ?v= antigo para a versão atual, sem tocar nas 1.700+ páginas.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{QUERY_STRING} ^v=(?!20261219-rodapeimg1$).+
+  RewriteRule ^portal-extras\.js$ /portal-extras.js?v=20261219-rodapeimg1 [R=302,L]
+</IfModule>
