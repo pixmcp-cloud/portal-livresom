@@ -45,10 +45,9 @@
     const actions=card.querySelector('.home-actions'), listen=card.querySelector('.home-audio-button');
     const read=actions?.querySelector('a:not(.home-share):not(.home-audio-button)');
     if(read?.textContent==='Ler notícia')read.textContent='Ler matéria';
-    if(actions && listen && listen.parentElement!==actions){
-      const share=actions.querySelector('.home-share');
-      actions.insertBefore(listen, share);
-    }
+    const share=actions?.querySelector('.home-share');
+    if (share?.textContent === 'Compartilhar notícia') share.textContent = 'Compartilhar';
+    if (actions && listen && listen.parentElement !== actions) actions.insertBefore(listen, share);
   };
   const zone = 'America/Sao_Paulo';
   const dateAt = date => {

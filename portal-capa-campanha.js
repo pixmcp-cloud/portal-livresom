@@ -11,6 +11,9 @@
   if (['busca', 'categoria', 'cidade', 'city', 'dia'].some(key => params.has(key))) return;
   // Não apresentar outra caixa modal sobre um aviso ativo da capa.
   if (document.querySelector('dialog[open]')) return;
+  // Uma atualização explícita da capa pode mostrar a campanha novamente.
+  const navigation = window.performance?.getEntriesByType?.('navigation')?.[0];
+  const reloading = navigation ? navigation.type === 'reload' : window.performance?.navigation?.type === 1;
   const key = 'lv-capa-colunistas-dia-v1';
   let today;
   try {
@@ -19,8 +22,8 @@
     }).formatToParts(new Date());
     today = ['year', 'month', 'day']
       .map(type => dateParts.find(part => part.type === type).value).join('-');
-    if (localStorage.getItem(key) === today) return;
-  } catch (_) { return; } // Sem persistência, não insistir em cada carregamento.
+    if (!reloading && localStorage.getItem(key) === today) return;
+  } catch (_) { if (!reloading) return; } // Sem persistência, só no recarregamento explícito.
   const dialog = document.createElement('dialog');
   dialog.id = 'lv-capa-campanha';
   dialog.setAttribute('aria-labelledby', 'lv-capa-campanha-chamada');
@@ -44,11 +47,7 @@
       <span class="lv-capa-campanha-cta">Ver colunistas <span aria-hidden="true">›</span></span>
     </a>`;
   document.body.appendChild(dialog);
-  try {
-    // Gravar antes da exibição: repetir a cada visita com cookies/storage
-    // indisponíveis seria mais intrusivo que não mostrar a campanha.
-    localStorage.setItem(key, today);
-    dialog.showModal();
-  } catch (_) { dialog.remove(); return; }
+  try { localStorage.setItem(key, today); } catch (_) { if (!reloading) { dialog.remove(); return; } }
+  try { dialog.showModal(); } catch (_) { dialog.remove(); return; }
   dialog.addEventListener('close', () => dialog.remove(), { once: true });
 })();

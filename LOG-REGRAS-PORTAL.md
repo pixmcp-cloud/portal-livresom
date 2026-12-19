@@ -48,6 +48,8 @@ O commit serve para comparar, **não** para restaurar a home inteira.
 
 **Complemento autorizado e conferido às 15h06 (Brasília):** a referência atual inclui [`669ad57`](https://github.com/pixmcp-cloud/portal-livresom/commit/669ad57ef1658bfbc58724caa5dbc73a1155116c): grade com foto no topo e dois cards por linha no celular, sem oferta avulsa com preços. Pop-up de entrada dos três colunistas, sete banners aprovados, carrossel, rodapé e as quatro páginas de serviços criadas pela Muse continuam protegidos. Esta exceção não reabre o feed para novas mudanças.
 
+**Exceções pontuais autorizadas em 19/12 às 15h09–15h11 (Brasília):** atualizar a capa volta a mostrar o pop-up dos colunistas; a limitação diária permanece para visitas sem recarga. Somente no card Alpha, coração ao lado do título no canto superior direito e os três botões (Ler matéria, Ouvir notícia, Compartilhar) lado a lado, em verde mais claro. O restante segue congelado.
+
 ## Ordem permanente de registro e publicação
 
 - Antes de atuar, sincronizar com a main, consultar as regras, ler o histórico pertinente e verificar a versão publicada. Não repetir etapas homologadas.

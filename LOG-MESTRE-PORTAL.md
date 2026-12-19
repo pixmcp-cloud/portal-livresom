@@ -5021,3 +5021,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Teste de entrada em sessão nova: pop-up dos três colunistas abriu, imagens carregaram, link correto para /colunistas.html e fechamento sem reaparecer no mesmo dia. Sete artes com vínculos corretos no carrossel e todas as variantes móveis testadas retornaram 200 no domínio oficial. Conferidos os atalhos e títulos Praias, marés e trânsito, Utilidade Pública, Agenda da Região e Eventos e Shows; mantidos os telefones e o link para Globo On. Nenhuma página da Muse foi editada neste ajuste.
 
 - 19/12/2026 15:06:22 BRT — TV AMESC automático: 0 novos vídeos; 29 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+
+## 2026-12-19 15:13 (Brasília) — Recarga da capa e ações da Alpha (LIA)
+- Autorizações específicas de Maikon às 15h09, 15h11 e 15h11: ao atualizar a capa, reabrir “Conheça nossos colunistas”, mesmo depois de fechado; no card fixado da Alpha, coração ao lado do título no alto à direita e Ler matéria, Ouvir notícia e Compartilhar em uma fila, em verde mais claro; rótulo final “Compartilhar”.
+- O modal preserva as três fotos, link oficial e X/Esc. Recarga ignora a trava diária; em novas navegações comuns, o limite diário permanece. Busca, filtros, atalhos, anúncios e demais cards intactos.
+- QA em navegador com 320, 390, 768 e 1366 px: abertura, fechamento, recarga, navegação, ordem e altura dos três botões, coração, links da Muse, galeria e coluna conferidos. Base `e79ce0d`; sem restauração, force push ou alterações nos catálogos/editorial.
