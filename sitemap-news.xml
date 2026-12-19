@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:00:00-03:00</news:publication_date>
+      <news:title>Bombeiros de Araranguá e do extremo sul entram em recesso administrativo de 21 de dezembro a 1º de janeiro; emergência 193 segue normal</news:title>
+      <news:keywords>Araranguá, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:00:00-03:00</news:publication_date>
+      <news:title>Cinema de Sombrio exibe &quot;Duna: Parte Três&quot; neste sábado às 18h; veja a programação</news:title>
+      <news:keywords>Sombrio, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/passo-de-torres-saude-88440-atendimentos-98228-exames-2026.html</loc>
     <news:news>
       <news:publication>

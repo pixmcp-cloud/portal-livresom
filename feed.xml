@@ -5,13 +5,37 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:04:58 -0300</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:04:01 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Cinema de Sombrio exibe "Duna: Parte Três" neste sábado às 18h; veja a programação</title>
+<link>https://portal.livresom.com/noticias/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.html</guid>
+<pubDate>Sat, 19 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cultura</category>
+<category>Sombrio</category>
+<description>Sessão dublada na Sala 2 do Cine + Arte, no Shopping Outlet Japonês; "Vingadores: Doutor Destino" tem cinco sessões hoje, incluindo 3D às 20h45. ⏳ Validade desta agenda: programação deste sábado, 19/12/2026, no Cine + Arte Sombrio. A grade muda a cada semana; confira os horários do dia antes de sair de casa.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.webp" length="77176" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Bombeiros de Araranguá e do extremo sul entram em recesso administrativo de 21 de dezembro a 1º de janeiro; emergência 193 segue normal</title>
+<link>https://portal.livresom.com/noticias/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.html</guid>
+<pubDate>Sat, 19 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Araranguá</category>
+<description>Aviso do 17º Batalhão, que atende Araranguá, Sombrio e o extremo sul, vale para o expediente administrativo; atendimento de emergência pelo 193 continua normalmente. ⏳ Validade deste aviso: recesso administrativo de 21/12/2026 a 01/01/2027 (17º Batalhão de Bombeiros Militar). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.webp" length="103564" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Passo de Torres registra 88.440 atendimentos de saúde e 98.228 exames em 2026, diz Prefeitura</title>
 <link>https://portal.livresom.com/noticias/passo-de-torres-saude-88440-atendimentos-98228-exames-2026.html</link>
@@ -587,30 +611,6 @@
 <description>Unidades funcionam em 21, 22, 23, 28, 29 e 30 de dezembro; fechamento apenas em 24, 25 e 31 de dezembro e 1º de janeiro. ⏳ Validade deste aviso: recesso administrativo de 21 de dezembro de 2026 a 3 de janeiro de 2027, com retorno das atividades em 4 de janeiro de 2027, conforme a Prefeitura de Timbé do Sul. A Secretaria Municipal de Saúde fecha apenas em 24, 25 e 31 de dezembro de 2026 e 1º de janeiro de 2027.</description>
 <enclosure url="https://portal.livresom.com/images/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.webp" length="113054" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Praia Grande entrega duas carretas basculantes para a limpeza urbana, com parte de emenda de R$ 120 mil</title>
-<link>https://portal.livresom.com/noticias/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.html</guid>
-<pubDate>Thu, 17 Dec 2026 22:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Praia Grande</category>
-<description>Equipamentos hidráulicos custaram cerca de R$ 50 mil e foram entregues nesta quinta-feira (17) à Secretaria Municipal de Limpeza Urbana. A Prefeitura de Praia Grande entregou nesta quinta-feira (17) duas carretas basculantes hidráulicas para a Secretaria Municipal de Limpeza Urbana. O investimento nos equipamentos foi de aproximadamente R$ 50 mil, com parte dos recursos de uma emenda parlamentar de R$ 120 mil do deputado estadual Rodrigo Minotto, segundo a administração municipal.</description>
-<enclosure url="https://portal.livresom.com/images/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.webp" length="112502" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/praia-grande-duas-carretas-basculantes-limpeza-urbana-emenda-minotto.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Alesc aprova tirzepatida gratuita para obesidade grau III em SC; texto aguarda sanção do governador</title>
-<link>https://portal.livresom.com/noticias/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.html</guid>
-<pubDate>Thu, 17 Dec 2026 22:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Santa Catarina</category>
-<description>Projeto do deputado Sergio Motta prevê fornecimento pela rede pública a pacientes com IMC igual ou superior a 40 e renda de até três salários mínimos. A Assembleia Legislativa de Santa Catarina aprovou na terça-feira (15) o Projeto de Lei 766/2025, do deputado Sergio Motta, do Republicanos, que cria a política de fornecimento gratuito de tirzepatida — princípio ativo do medicamento conhecido como Mounjaro — pela rede pública estadual a pacientes com obesidade grau III. A proposta ainda depende de sanção ou veto do governador Jorginho Mello, do PL: o medicamento ainda não está disponível gratuitamente.</description>
-<enclosure url="https://portal.livresom.com/images/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.webp" length="119670" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/alesc-aprova-tirzepatida-gratuita-obesidade-grau-3-sc-sancao.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
