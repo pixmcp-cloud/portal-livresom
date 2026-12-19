@@ -4779,3 +4779,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Commits na main até e928d9e9b529; conferência ao vivo: página de Torres HTTP 200 com bloco de atualização das 12h (960 guarda-vidas), MP3 -v7 HTTP 200 audio/mpeg com 2.516.973 bytes (igual ao local), utilidade.html com os cinco pontos de Torres próprios para banho (FEPAM 18/12), agenda.html sem o card duplicado "Hard Hoia", feed.xml HTTP 200 regenerado às 12:04.
 - IndexNow das URLs atualizadas registrado na execução.
 - IndexNow: conexão encerrada pelo servidor sem resposta (RemoteDisconnected), mesma falha recorrente de hoje — registrada, edição mantida ao vivo.
+
+## 2026-12-19 12:16 (Brasília) — Artes aprovadas na candidata e checagem de acesso (LIA)
+- Base ce9984d, checkpoint de QA fc327da: recuperadas da versão 38 da prévia as sete artes com duas larguras WebP por banner. Aplicadas no carrossel existente do feed, sem remover os espaços contratados do topo ou o rodapé original. Os sete destinos no Portal retornaram HTTP 200. Altura fixa, carrossel e demais controles testados em 390, 768 e 1366 px sem rolagem horizontal.
+- Conta oficial: página de entrada abriu e o botão do Google apareceu; não havia sessão do Portal nem a conta de teste administrativa selecionada. Nenhum acesso de outro perfil foi iniciado. Login real e proteção de arquivos seguem em aberto; sem publicar a capa nem alterar a autenticação.
