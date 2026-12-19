@@ -4978,3 +4978,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 14:41 — Utilidade: botões Globo On compactos (correção Maikon)
 - Print do Maikon: botão WhatsApp Globo On ainda grotesco, bloco verde altíssimo com espaço vazio (margin-top:auto dos spans esticando o botão).
 - utilidade.html .pl-globo: padding enxuto (12px 16px 14px), ícone+WHATSAPP GLOBO ON numa linha só, número logo abaixo, descrição curta, 3D mantido; botão 0800 na mesma altura equilibrada.
+
+## 2026-12-19 14:44 — Utilidade: botões Globo On no desenho enviado pelo Maikon
+- Maikon enviou HTML pronto dos botões Globo On; desenho aplicado na seção "Internet e serviços da região" de utilidade.html, adaptado ao Portal: cards horizontais um em cima do outro, ícone circular à esquerda, kicker + número + subtítulo, chevron à direita; 0800 branco limpo, WhatsApp verde gradiente.
+- Sem fonte externa nova (nada de Google Fonts/Inter): usa as fontes do Portal. Link WhatsApp quebrado do HTML ("https://wa.me.") corrigido para wa.me/5548998663377 com mensagem de consulta de planos/cobertura.
+- Comportamento mantido: card 0800 abre a página dedicada /internet-globo-on.html (toque para ver planos, cobertura e ligar grátis); card WhatsApp abre a conversa.
+- Sincronizado antes: utilidade.html e Log Mestre locais idênticos à main (blob SHA conferido). Commit 4742dee. portal_identity só com divergências pré-existentes conhecidas de GA4 em páginas de serviço, sem piora. Conferência mobile 390px por cálculo: conteúdo ≈230px úteis, número 22px em uma linha.
