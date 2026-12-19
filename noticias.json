@@ -1644,9 +1644,9 @@
   },
   {
     "slug": "criciuma-avenida-antonio-scotti-entrega-sabado-19-10h",
-    "titulo": "Criciúma entrega neste sábado (19) a Avenida Antônio Scotti, nova ligação de 3,5 km entre a Luiz Rosso e a Jorge Lacerda",
-    "subtitulo": "Entrega oficial está marcada para as 10h; obra de quase R$ 30 milhões tem quatro faixas, ciclovia, rótulas, passeio acessível, LED e três passa-faunas entre Primeira Linha e Recanto Verde",
-    "resumo": "Prefeitura de Criciúma entrega sábado (19), às 10h, a Avenida Antônio Scotti: 3,5 km, quase R$ 30 milhões, ligando as rodovias Luiz Rosso e Jorge Lacerda",
+    "titulo": "Criciúma entrega a Avenida Antônio Scotti, nova ligação de 3,5 km entre a Luiz Rosso e a Jorge Lacerda",
+    "subtitulo": "Via entre Primeira Linha e Recanto Verde foi entregue na manhã deste sábado (19); obra de quase R$ 30 milhões tem quatro faixas, ciclovia, rótulas, passeio acessível, LED e três passa-faunas",
+    "resumo": "Prefeitura de Criciúma entregou neste sábado (19) a Avenida Antônio Scotti: 3,5 km, quase R$ 30 milhões, ligando as rodovias Luiz Rosso e Jorge Lacerda; prefeitura também autorizou licitar o prolongamento da Avenida Nicolau Destri Napoleão",
     "cidade": "Criciúma",
     "cidade_key": "criciuma",
     "cidades_keys": [
@@ -1662,7 +1662,7 @@
     "imagem_credito": "Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "img_alt": "Vista aérea de avenida urbana nova com quatro faixas, ciclovia vermelha, rótula e mata verde nas margens",
-    "fonte_nome": "Prefeitura de Criciúma",
+    "fonte_nome": "Prefeitura de Criciúma, via Portal Litoral Sul",
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
@@ -1671,14 +1671,15 @@
     "data_cat": "",
     "data_city": "",
     "corpo": [
-      "⏳ Validade: entrega oficial marcada para este sábado, 19 de dezembro de 2026, às 10h, conforme a Prefeitura de Criciúma.",
+      "⏳ Validade: entrega oficial realizada na manhã de sábado, 19 de dezembro de 2026, conforme a Prefeitura de Criciúma.",
+      "Atualização — 19/12/2026 hr15:00: a Avenida Antônio Scotti foi entregue na manhã deste sábado (19), entre os bairros Primeira Linha e Recanto Verde, ligando a Rodovia Luiz Rosso à Rodovia Governador Jorge Lacerda, segundo material da Prefeitura de Criciúma publicado pelo Portal Litoral Sul. Na cerimônia, Dilza Scotti, filha do homenageado, recebeu uma placa em reconhecimento ao legado do pai, agricultor e imigrante italiano nascido em 1909 que viveu na Primeira Linha. Durante o evento, a prefeitura também assinou a autorização para licitar o prolongamento da Avenida Professor Nicolau Destri Napoleão, no Jardim Angélica, que vai ligar a nova Antônio Scotti, a Rodovia Jorge Lacerda e o cruzamento com a futura Avenida Ruy Hülse, a chamada Rua da SATC, com mudança prevista na circulação da região do Pinheirinho. Os redutores de velocidade anunciados pelo prefeito na sexta-feira (18) para depois da inauguração, segundo o SCTODODIA, ainda não têm data de instalação divulgada no material da entrega. Serviço — onde: Avenida Antônio Scotti, entre Primeira Linha e Recanto Verde, em Criciúma, ligando as rodovias Luiz Rosso e Jorge Lacerda. Quando: entregue na manhã de sábado, 19/12/2026. Quanto custou: quase R$ 30 milhões, com financiamento do Fonplata e recursos próprios do município. Como usar: via pública com quatro faixas, ciclovia exclusiva, rótulas e passeio acessível; motoristas devem respeitar a sinalização e ficar atentos aos redutores que serão instalados.",
       "Criciúma ganha neste sábado (19), às 10h, um novo eixo de mobilidade: a Prefeitura entrega oficialmente a Avenida Antônio Scotti, entre os bairros Primeira Linha e Recanto Verde, ligando diretamente as rodovias Luiz Rosso e Governador Jorge Lacerda ao longo de aproximadamente 3,5 quilômetros.",
       "O investimento é de quase R$ 30 milhões, viabilizado por financiamento do Fonplata (Fundo Financeiro para o Desenvolvimento da Bacia do Prata) e recursos municipais, dentro do programa Criciúma Entrega. O pacote incluiu ainda cerca de 400 metros de intervenções complementares na própria Rodovia Luiz Rosso.",
       "A avenida tem quatro faixas para veículos, ciclovia exclusiva, rótulas, passeio público acessível, sinalização vertical completa, iluminação em LED com rede subterrânea e macrodrenagem em toda a extensão. Às margens de áreas de mata nativa, foram instaladas três passa-faunas de 1,5 metro de diâmetro, estruturas subterrâneas para a travessia segura de animais silvestres.",
       "Para o prefeito Vagner Espindola, depois da Avenida Centenário, a Antônio Scotti será a obra de maior relevância para a mobilidade urbana de Criciúma, reduzindo distâncias e tempo de deslocamento entre as duas rodovias. A via homenageia Antônio Scotti, agricultor de origem simples que contribuiu para o desenvolvimento inicial da localidade.",
-      "O Portal LivreSom atualizará esta matéria após a entrega de sábado, com a confirmação da abertura ao tráfego e dos redutores de velocidade anunciados para a avenida.",
-      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Criciúma. Narração: repórter do Portal LivreSom."
-    ]
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Criciúma, via Portal Litoral Sul, e do SCTODODIA. Narração: repórter do Portal LivreSom."
+    ],
+    "audio": "criciuma-avenida-antonio-scotti-entrega-sabado-19-10h-v2.mp3"
   },
   {
     "slug": "sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias",
