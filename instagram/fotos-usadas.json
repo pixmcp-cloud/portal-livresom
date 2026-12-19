@@ -2548,6 +2548,94 @@
       "slug": "balneario-gaivota-cidade-multiplica-verao-100-mil-inverno-15-mil",
       "origem": "propria",
       "usado_em": "2026-12-18T21:10:10"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h.webp",
+      "sha256": "e4fb8ea65c81049e3b446f3563861b51a7d11de2951250b9c17e1a2a6776d571",
+      "dhash": "32307177d25b0f07",
+      "slug": "torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h",
+      "origem": "propria",
+      "usado_em": "2026-12-18T22:54:30"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.webp",
+      "sha256": "ca15fa4ef2f9a38cd3152f0370c2c265a18fedee904f31e5c60389949b035e27",
+      "dhash": "c57d1c590d73474c",
+      "slug": "santa-catarina-emerson-fernandes-mantido-comando-policia-militar",
+      "origem": "propria",
+      "usado_em": "2026-12-18T22:54:30"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/familia-acolhedora-casa-bairro-entardecer-20261216.webp",
+      "sha256": "12a3ad527974960cd20cf2fcd68f0b714448ed53ca9130f02e7f5cda6ed7ba90",
+      "dhash": "88c09a2a4444152d",
+      "slug": "balneario-gaivota-inaugura-familia-acolhedora-sexta-turimar",
+      "origem": "propria",
+      "usado_em": "2026-12-18T22:54:30"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/plenario-camara-votacao-mesa-diretora-20261216.webp",
+      "sha256": "77ff1fe2ff0f332ab837aa1493802b1163b6c730d836f144008cbd52b83916e0",
+      "dhash": "0646049aa38f3f3b",
+      "slug": "paulinho-souza-reconduzido-presidencia-camara-ararangua-2027-2028",
+      "origem": "propria",
+      "usado_em": "2026-12-18T22:54:30"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/rua-coberta-decoracao-natal-enfeites-reaproveitados-20261216.webp",
+      "sha256": "5543c1a977e840a5ea9ca3b0a1109f6af7eb5805fbd10f1cc0bc9f848fb45064",
+      "dhash": "87e565096393594b",
+      "slug": "natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara",
+      "origem": "propria",
+      "usado_em": "2026-12-18T22:54:30"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.webp",
+      "sha256": "a562a8b00650038a2e1149d589f3264d37e711c21becf53df7c9ea1725817347",
+      "dhash": "9127622c2d35b697",
+      "slug": "torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches",
+      "origem": "propria",
+      "usado_em": "2026-12-18T23:32:53"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/equipe-saneamento-obra-noturna-rede-agua-20261216.webp",
+      "sha256": "b8a95f8b1c1ec99cfb2684d953062ca80820cd90272e8afa1a5af91da9918564",
+      "dhash": "13a3b30d0919180c",
+      "slug": "sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede",
+      "origem": "propria",
+      "usado_em": "2026-12-18T23:32:53"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/operacao-policial-busca-rua-residencial-20261216.webp",
+      "sha256": "3c137a326ea85b95da5a92661157b1690d3f022ec28b1d629ab86dec7c9b6dc5",
+      "dhash": "c36b39b199b39bb9",
+      "slug": "dic-ararangua-falsos-roubos-fraudes-bancos-seguradoras-arroio-do-silva",
+      "origem": "propria",
+      "usado_em": "2026-12-18T23:32:53"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/incineracao-drogas-forno-ceramica-policia-20261216.webp",
+      "sha256": "5164e46bdcd4656b2e911e662ff66a07c0d5ae7897408869728a6719b5cc1c1f",
+      "dhash": "63cd2b3e8abadada",
+      "slug": "policia-civil-ararangua-incinera-1-5-tonelada-drogas-sangao",
+      "origem": "propria",
+      "usado_em": "2026-12-18T23:32:53"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/canion-balao-amanhecer-praia-grande-20261216.webp",
+      "sha256": "7e227c312ad28dad49b338106a4a3906c7769349bcab7b55bf953d3066a71b6a",
+      "dhash": "c000044264623033",
+      "slug": "alesc-praia-grande-capital-canyons-balonismo-morro-grande-paleotocas",
+      "origem": "propria",
+      "usado_em": "2026-12-18T23:32:53"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.webp",
+      "sha256": "c1f668875d9614a179c554523f4602435a39b2f776c970507ce697deced1bcaf",
+      "dhash": "e9e1094c6819d8d0",
+      "slug": "torres-defesa-civil-caminhonete-saveiro-118-mil-convenio",
+      "origem": "propria",
+      "usado_em": "2026-12-19T00:25:37"
     }
   ]
 }
