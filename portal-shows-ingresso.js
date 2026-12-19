@@ -269,10 +269,10 @@
       const lines=wrap(c,body,812,event.city?4:5);
       lines.forEach((line,i)=>write(c,line,104,yy+(event.city?121:83)+i*30,817,23,sans,soft));
     }
-    write(c,'portal.livresom.com/',76,648,300,22,sans,'#f8d7a6',700);
     c.save();
     c.textAlign='right';
-    write(c,'By: Maikon Cristian',1204,648,280,21,sans,ivory,600);
+    write(c,'portal.livresom.com/',1204,630,207,18,sans,'#f8d7a6',700);
+    write(c,'By: Maikon Cristian',1204,654,210,19,sans,ivory,600);
     c.restore();
     c.textAlign='center';
     write(c,event.state ? 'AVISO DA PROGRAMAÇÃO' : (edition?'EDIÇÃO DE VERÃO':'AGENDA DA REGIÃO'),1112,127,220,17,sans,'#ffe4b8',800);
@@ -282,7 +282,7 @@
     if (!event.state) write(c,'Bora?',1112,513,195,35,serif,'#ffda98',700);
     c.fillStyle='#d1ac7599';
     [2,4,1,3,2,1,3,4,1,2,4,2,3,1,2,4,3,1,2,2,3,4].reduce((x,w)=>{c.fillRect(x,553,w,42);return x+w+3;},1052);
-    write(c,'NÃO VALE COMO INGRESSO',1112,620,220,13,sans,'#e6ccab',600);
+    write(c,'NÃO VALE COMO INGRESSO',1112,606,220,13,sans,'#e6ccab',600);
     c.textAlign='left';
     c.strokeStyle='#d8ac6c94';c.setLineDash([5,5]);c.beginPath();c.moveTo(985,40);c.lineTo(985,680);c.stroke();c.setLineDash([]);
     for (const y of [39,681]) {c.beginPath();c.arc(985,y,22,0,Math.PI*2);c.fillStyle=outer;c.fill();c.strokeStyle='#b58d58';c.stroke();}
@@ -299,7 +299,7 @@
   const panel=document.createElement('dialog');
   panel.className='pl-ticket-dialog';
   panel.setAttribute('aria-labelledby','pl-ticket-heading');
-  panel.innerHTML='<div class="pl-ticket-dialog-top"><h2 id="pl-ticket-heading">Compartilhar evento</h2><button class="pl-ticket-close" type="button" aria-label="Fechar prévia">×</button></div><p class="pl-ticket-status" role="status"></p><img class="pl-ticket-preview" hidden><label class="pl-ticket-invite" hidden><input type="checkbox"><span>Convite de: incluir meu nome e foto do perfil na imagem</span></label><p class="pl-ticket-note">Se o aplicativo não levar o link junto com a imagem, use “COPIAR LINK” e cole na mensagem.</p><div class="pl-ticket-options"><button class="pl-ticket-share-file" type="button" hidden>COMPARTILHAR</button><a class="pl-ticket-download" hidden>BAIXAR</a><button class="pl-ticket-copy" type="button">COPIAR LINK</button></div><label class="pl-ticket-manual" hidden>Link do evento<input type="text" readonly></label>';
+  panel.innerHTML='<div class="pl-ticket-dialog-top"><h2 id="pl-ticket-heading">Compartilhar evento</h2><button class="pl-ticket-close" type="button" aria-label="Fechar prévia">×</button></div><p class="pl-ticket-status" role="status"></p><label class="pl-ticket-invite" hidden><input type="checkbox"><span>Convite de: incluir meu nome e foto do perfil na imagem</span></label><img class="pl-ticket-preview" hidden><p class="pl-ticket-note">Se o aplicativo não levar o link junto com a imagem, use “COPIAR LINK” e cole na mensagem.</p><div class="pl-ticket-options"><button class="pl-ticket-share-file" type="button" hidden>COMPARTILHAR</button><a class="pl-ticket-download" hidden>BAIXAR</a><button class="pl-ticket-copy" type="button">COPIAR LINK</button></div><label class="pl-ticket-manual" hidden>Link do evento<input type="text" readonly></label>';
   document.body.append(panel);
   const pick=s=>panel.querySelector(s);
   const status=pick('.pl-ticket-status'), preview=pick('.pl-ticket-preview'), download=pick('.pl-ticket-download'), share=pick('.pl-ticket-share-file'), manual=pick('.pl-ticket-manual');
