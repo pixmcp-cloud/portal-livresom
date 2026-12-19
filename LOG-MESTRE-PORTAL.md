@@ -4846,3 +4846,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 13:33 (Brasília) — Novo feed confirmado no domínio oficial (LIA)
 - Commit `2e35b3098ae7454f8a3c2b6f748977b2da176f09` sincronizado e conferido na página pública sem parâmetro de cache. Pop-up de colunistas fechou normalmente; carrossel de manchetes, Serviços da Região, Alpha com título aprovado, Coluna 02 em seguida e Matérias Anteriores no fim visíveis. Scripts de capa/campanha/áudio/publicidade, amostras de artes, cidades de Sombrio e Gaivota, catálogo e RSS responderam 200. URL canônica preservada.
 - Sessão administrativa real permaneceu ativa após a atualização. Perfil, área profissional, editor, favoritos e cartão de Super Mario All-Stars apareceram; destino efetivo conferido, sem mudar dados da conta. Sem reversão, gasto ou mudanças de DNS. SEO da capa é frente separada.
+
+
+## 2026-12-19 13:37 (Brasília) — SEO local na capa do Portal LivreSom (LIA)
+- Ordem do titular às 13h09. Reconciliado o ajuste isolado do PR #41 com a main `ed9e7d8943e81ca48a19bb1f2a4d788e7be56a42` após a capa nova. Título em HTML, Open Graph e Twitter: “Portal LivreSom | Notícias da AMESC: Sombrio e Balneário Gaivota”. Descrição curta sobre Sombrio, Gaivota e a AMESC no extremo sul de SC, também no WebSite. Nome do site, URL canônica, corpo e todos os scripts da nova capa permaneceram idênticos. Sem alteração de catálogo, RSS, sitemap, dados de acesso ou publicidade.
+- Passaram finalização municipal sem derivados alterados, identidade em 455 páginas e verificador integral (410 notícias, 412 páginas HTML). Pronto para conferir conteúdo real no domínio oficial antes de solicitar rastreamento da home.
