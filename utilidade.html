@@ -29,19 +29,29 @@
 .pl-tels b{display:block;font-size:30px;line-height:1.15;color:#cc0000;white-space:nowrap;margin:6px 0 2px}
 .pl-tels b.long{font-size:clamp(16.5px,4.55vw,23px);letter-spacing:-.01em}
 .pl-tels span{display:block;font-size:13px;font-weight:600;opacity:.85;margin-top:auto;padding-top:6px;line-height:1.35}
-.pl-globo{grid-template-columns:1fr;gap:12px}
-.pl-globo a{border-radius:14px;padding:12px 16px 14px;border:1px solid #0b6e35;background:linear-gradient(180deg,#ffffff,#eef7f0);box-shadow:0 6px 0 #0b6e35,0 12px 22px rgba(0,0,0,.2);transition:transform .08s,box-shadow .08s;gap:2px;justify-content:center}
-.pl-globo a:active{transform:translateY(4px);box-shadow:0 2px 0 #0b6e35,0 6px 14px rgba(0,0,0,.18)}
-.pl-globo .nome{margin-top:0;padding-top:0;font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:#0b6e35;line-height:1.2}
-.pl-globo .linha{display:flex;align-items:center;justify-content:center;gap:8px;margin:0;padding:0;opacity:1}
-.pl-globo .linha .nome{margin:0;padding:0}
-.pl-globo .linha svg{width:22px;height:22px;flex:none}
-.pl-globo b.long{font-size:clamp(25px,7vw,32px);color:#0a5c2c;margin:2px 0 0;line-height:1.1}
-.pl-globo a>span:last-child{margin-top:2px;padding-top:0;font-size:12.5px;line-height:1.3}
-.pl-globo a.wa{background:linear-gradient(180deg,#2ee06f,#1db954);border-color:#0e7a3d;box-shadow:0 6px 0 #0e7a3d,0 12px 22px rgba(0,0,0,.2)}
-.pl-globo a.wa:active{box-shadow:0 2px 0 #0e7a3d,0 6px 14px rgba(0,0,0,.18)}
-.pl-globo a.wa .nome{color:#fff}
-.pl-globo a.wa b.long{color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.25)}
+.pl-globo{grid-template-columns:1fr;gap:14px;max-width:560px}
+.pl-globo a{flex-direction:row;align-items:center;justify-content:space-between;text-align:left;gap:14px;padding:18px 16px;border-radius:16px;-webkit-tap-highlight-color:transparent;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.pl-globo a:active{transform:scale(.985)}
+.pl-globo a.phone{background:#fff;border:1px solid #d1e7dd;box-shadow:0 4px 14px rgba(15,23,42,.05);color:#0f172a}
+.pl-globo a.phone:hover{border-color:#16a34a;box-shadow:0 6px 20px rgba(22,163,74,.1)}
+.pl-globo a.wa{background:linear-gradient(135deg,#16a34a,#15803d);border:1px solid #15803d;box-shadow:0 6px 18px rgba(21,128,61,.22);color:#fff}
+.pl-globo a.wa:hover{box-shadow:0 8px 24px rgba(21,128,61,.3)}
+.pl-globo .badge{flex:none;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0;padding:0;opacity:1}
+.pl-globo a.phone .badge{background:#ecfdf5;color:#15803d}
+.pl-globo a.wa .badge{background:rgba(255,255,255,.18);color:#fff}
+.pl-globo .conteudo{flex:1;display:flex;flex-direction:column;min-width:0;margin:0;padding:0;opacity:1}
+.pl-globo .kicker{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:0 0 3px;padding:0;opacity:1;line-height:1.3}
+.pl-globo a.phone .kicker{color:#15803d}
+.pl-globo a.wa .kicker{color:#dcfce7}
+.pl-globo b.numero{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0 0 5px;white-space:nowrap}
+.pl-globo a.phone b.numero{color:#0f172a}
+.pl-globo a.wa b.numero{color:#fff}
+.pl-globo .sub{font-size:13px;font-weight:400;line-height:1.38;margin:0;padding:0;opacity:1}
+.pl-globo a.phone .sub{color:#475569}
+.pl-globo a.wa .sub{color:rgba(255,255,255,.92)}
+.pl-globo .chev{flex:none;display:flex;align-items:center;margin:0;padding:0;opacity:1}
+.pl-globo a.phone .chev{color:#94a3b8}
+.pl-globo a.wa .chev{color:rgba(255,255,255,.85)}
 .pl-grupo{font-family:Georgia,serif;font-size:clamp(19px,3.4vw,25px);margin:26px 0 2px}
 .pl-show{display:grid;grid-template-columns:92px 1fr;gap:16px;border:1px solid #8886;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 8px 22px rgba(0,0,0,.12)}
 .pl-date{background:#111827;color:#fff;border-radius:14px;text-align:center;padding:12px 6px;height:fit-content}
@@ -66,7 +76,7 @@
 <h3 class="pl-grupo">🏥 Saúde e apoio</h3>
 <div class="pl-tels"><a href="tel:08006435252"><span class="nome">CIATox/SC · intoxicação</span><b class="long">0800 643 5252</b><span>Envenenamento e acidente com animal peçonhento · plantão 24h, gratuito</span></a><a href="tel:136"><span class="nome">Ouvidoria do SUS</span><b>136</b><span>Reclamação e informação sobre atendimento do SUS · seg–sex 8h–20h, sáb 8h–18h</span></a><a href="tel:151"><span class="nome">Procon SC</span><b>151</b><span>Dúvida e orientação do consumidor · ligação gratuita</span></a></div>
 <h3 class="pl-grupo">🌐 Internet e serviços da região</h3>
-<div class="pl-tels pl-globo"><a href="/internet-globo-on.html"><span class="nome">Internet · <span class="nb">GLOBO ON</span></span><b class="long">0800 042 0474</b><span>Fibra óptica no Arroio, Araranguá, Gaivota e Sombrio · toque para ver planos, cobertura e ligar grátis</span></a><a href="https://wa.me/5548998663377?text=Ol%C3%A1%2C%20Globo%20On%21%20Vi%20no%20Portal%20LivreSom%20e%20quero%20consultar%20planos%20e%20cobertura%20de%20internet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener" aria-label="Chamar a Globo On no WhatsApp (48) 99866-3377" class="wa" style="color:#fff"><span class="linha"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span class="nome">WhatsApp · <span class="nb">GLOBO ON</span></span></span><b class="long" style="color:#fff">(48) 99866-3377</b><span style="opacity:1">Toque para consultar planos e cobertura no seu endereço</span></a></div>
+<div class="pl-tels pl-globo"><a href="/internet-globo-on.html" class="phone" aria-label="Ver planos e cobertura da Globo On e ligar grátis 0800 042 0474"><span class="badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="conteudo"><span class="kicker">Internet · Globo On</span><b class="numero">0800 042 0474</b><span class="sub">Fibra óptica no Arroio, Araranguá, Gaivota e Sombrio · toque para ver planos, cobertura e ligar grátis</span></span><span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span></a><a href="https://wa.me/5548998663377?text=Ol%C3%A1%2C%20Globo%20On%21%20Vi%20no%20Portal%20LivreSom%20e%20quero%20consultar%20planos%20e%20cobertura%20de%20internet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener" class="wa" aria-label="Conversar no WhatsApp com a Globo On (48) 99866-3377"><span class="badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg></span><span class="conteudo"><span class="kicker">WhatsApp · Globo On</span><b class="numero">(48) 99866-3377</b><span class="sub">Toque para consultar planos e cobertura no seu endereço</span></span><span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span></a></div>
 <p class="pl-fonte">Números conferidos pela redação em fontes oficiais: Ministério da Saúde, Ministério dos Direitos Humanos e da Cidadania, Polícia Civil de SC, CIATox/SC, Celesc, CASAN, Motiva Costeira, Procon SC e prefeituras de Sombrio e Balneário Gaivota. Maus-tratos a animais: denuncie pelo 181 ou, em flagrante, pelo 190.</p>
 
 <h2 class="pl-sec">💊 Farmácia de plantão — Sombrio e Balneário Gaivota</h2>
