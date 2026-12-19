@@ -5072,3 +5072,13 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 15:36 (Brasília) — Kit de vendas público sem preços (Muse)
 - Decisão de Maikon: gerar versão sem preços do kit público. Substituído /kit-de-vendas-portal-livresom.pdf (mesma URL) por versão de 2 páginas só com formatos/espaços, o que cada um entrega, condição Patrocinador Fundador sem valor e proposta pelo WhatsApp (48) 99995-1729. Zero R$, zero comissão/divisão interna no PDF público; tabela comercial segue só nos arquivos internos.
 - Sincronizado com a main antes (Log Mestre local idêntico ao da main). Commit 02bee5f do PDF. Conferência ao vivo após sincronização da Hostinger.
+
+## 2026-12-19 15:41 (Brasília) — Repasse Muse → GPT/LIA: alterações do dia comunicadas (Muse)
+- Maikon perguntou se as alterações de banner e afins seriam comunicadas ao GPT ou se ele acharia sozinho. Fica comunicado formalmente aqui e em REPASSE-GPT-LIA-2026-12-19.md, sem depender de descoberta. Feed/capa do GPT/LIA não alterados por estas frentes; congelamento do padrão do feed (Regra 02) respeitado.
+- Botões "Serviços da região" com destinos próprios: Praias, marés e trânsito (/praias-mares-transito.html), Utilidade pública (/utilidade.html), Agenda da região (/agenda.html), Eventos e shows (/shows.html), Play mantido. Páginas shows (com Cancelados/adiados tarja vermelha, divulgação diária 16h), praias, utilidade (emergências incl. CVV 188/180/Disque 100) e agenda criadas/reformatadas com imagens reais e áudio.
+- Globo On: página dedicada /internet-globo-on.html (Ligar grátis gigante, WhatsApp ícone + flutuante arrastável, redes deles, um play só, sem botões de utilidade); banner imagem gigante "Globo On INTERNET" + "Clique Aqui" ativo rodapé+feed; portal-extras.js passou a renderizar imagem no espaço rodape (antes só letras).
+- Redes do Portal no rodapé da página com logos, não dentro do banner de propaganda.
+- Anuncie sem preços públicos (preço secreto, só equipe→cliente): botão "Ver preço" nos 18 formatos → WhatsApp com descrição do formato; kit PDF público sem preços, mesma URL.
+- Horóscopo neutro em andamento (não só solteiros; equilibrar casados/trabalho/saúde/dinheiro; fonte melhor em pesquisa), ainda sem troca publicada neste corte.
+- Player compacto da coluna do Maikon = padrão oficial regional/Brasil e Mundo; publicação normal, sem migração de acervo, sem alterar capa/feed/rádio; integração futura preserva áudio original, favoritos e leitura pelo aparelho, validando nos três temas.
+- Pedido ao GPT/LIA: não reverter destinos dos serviços, imagem no rodape, nem republicar preços públicos.
