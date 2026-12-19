@@ -5387,3 +5387,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 20:03 (Brasília) — Convite à esquerda e marca à direita (LIA)
 - Rodapé do PNG com a área inferior esquerda reservada para o convite opcional. Endereço do Portal e assinatura de Maikon alinhados à direita. A opção “Convite de” agora fica acima da imagem para quem estiver conectado, desmarcada por padrão. Nenhuma mudança no acesso à conta ou nos carimbos, créditos, links ou botões do ingresso.
+
+
+## 2026-12-19 20:07 (Brasília) — Alinhamento da faixa direita do ingresso (LIA)
+- Após conferir a captura enviada por Maikon, barras, aviso, endereço curto e assinatura passaram ao mesmo eixo central da faixa direita, com mais respiro entre os elementos. Removida a barra final do endereço impresso: `portal.livresom.com`. O link enviado na mensagem, o convite à esquerda e suas opções não mudaram.
