@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:00:00-03:00</news:publication_date>
+      <news:title>Torres alinha instalação de 10 totens de reconhecimento facial para reforçar a segurança no verão</news:title>
+      <news:keywords>Torres, Segurança</news:keywords>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://portal.livresom.com/noticias/criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground.html</loc>
     <news:news>
       <news:publication>
