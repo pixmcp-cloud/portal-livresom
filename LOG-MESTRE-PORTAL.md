@@ -4968,3 +4968,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Áudio novo audios/internet-globo-on-20261219-v2.mp3 (26,9s, sino 3s + 1.15x, voz Stalwart Gong), sem fechamento de repórter, terminando "Entre em contato com a empresa e consulte disponibilidade."
 - Varredura das páginas de serviço criadas hoje: shows.html tinha a mesma duplicação (meta + player embutido) — player embutido removido, mesmo marcador/rótulo; praias-mares-transito, utilidade e agenda sem player duplicado (sem áudio).
 - Validações portal_identity/editorial_municipal só com as divergências pré-existentes conhecidas (GA4 em páginas de serviço/municipais, praias ausente no local, assets protegidos), sem piora; node --check ok.
+
+## 2026-12-19 14:38 — Utilidade: cards reformatados (correção Maikon "q grotesco")
+- utilidade.html: números longos (0800 e telefones com DDD, incl. Globo On 0800 042 0474 e WhatsApp (48) 99866-3377) agora em uma linha só — classe .long com fonte clamp(16.5px,4.55vw,23px) e white-space:nowrap; números curtos de emergência mantêm 30px.
+- Nomes dos cards com quebra equilibrada (text-wrap:balance) e "GLOBO ON" protegido sem quebrar; cards em flex coluna com descrição alinhada embaixo, alturas equilibradas no grid.
+- Conferido em largura mobile 390px por cálculo de largura do texto (número mais largo ≈132px dentro de ≈149px úteis do card); sem renderizador local para screenshot. Validação portal_identity só com divergências pré-existentes conhecidas (GA4 páginas de serviço), sem piora.
