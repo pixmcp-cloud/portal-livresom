@@ -5063,3 +5063,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Maikon apontou: no rodapé o banner Globo On aparecia só em letras, sem a imagem gigante aprovada. Causa: em portal-extras.js, plAdSlide() só renderizava ad.imagem nos espaços colunista/feed/topo-fixo/topo-rotativo; o espaço rodape caía sempre no título/sub em texto, mesmo com imagem cadastrada.
 - Correção: 'rodape' incluído nos espaços que exibem imagem + CSS .pl-banner-rodape img.pl-ad-img (largura total do slide, cantos arredondados). Vale pra Globo On e pros demais anúncios do rodapé com imagem (jingle, patrocine uma coluna); anúncios sem imagem seguem em texto. Rotação, patrocinadores e feed do GPT/LIA intactos.
 - Publicado sobre a versão ao vivo do portal-extras.js (commit 8148397), sem sobrescrever alteração simultânea local de outra frente; service worker busca portal-extras.js networkFirst/no-cache, então a correção chega sem trocar versão nas páginas. Conferido ao vivo: JS novo servido com a correção e imagem banner-globo-on-internet-gigante-800.webp HTTP 200.
+
+## 2026-12-19 15:34 (Brasília) — Anuncie: botão "Ver preço" por formato levando ao WhatsApp (Muse)
+- Ordem do Maikon: botão "Ver preço" na página Anuncie levando ao WhatsApp da redação (48) 99995-1729, preço continua fora da página.
+- 18 pacotes/formatos ganharam botão verde bem visível, largura total do card, com ícone do WhatsApp. Mensagem pré-preenchida por formato com nome e descrição do local/formato (ex.: "Olá! Quero saber o preço do formato Topo rotativo no Portal LivreSom (Banner rotativo no topo do feed + página premium.) Pode me passar a proposta?").
+- Página segue sem nenhum valor (zero R$). Sincronizado com a versão ao vivo antes de editar (arquivo idêntico).
