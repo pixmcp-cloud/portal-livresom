@@ -5036,3 +5036,9 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 15:19 (Brasília) — Favoritos de colunas (LIA)
 - Relato reproduzido na sessão autenticada: o coração desta coluna permaneceu vazio e informou falha de gravação. A correção valida as colunas pelo catálogo editorial publicado e pela existência da página, preservando conta, sessão, proteção de formulário e fluxo de matérias comuns. Sem mudança visual no feed nem alteração nos dados de publicações.
 - PHP lint, teste de reconhecimento da coluna e exclusão de rotas não publicadas, além do verificador oficial do Portal, aprovados. Conferência de gravação persistente em produção após sincronização.
+
+
+## 2026-12-19 15:22 (Brasília) — Player editorial discreto na coluna do Maikon (LIA)
+- Favoritos confirmado no domínio oficial após sincronização de `0266ef0`: sessão autenticada, coração preenchido e estado mantido após recarregar a coluna. Sem alteração de sessão, papéis ou visual da capa.
+- Referência enviada por Maikon às 15h18 aplicada somente à coluna da Tarifa Hora Certa: superfície neutra, botão plano de 48 px, barra com os tempos separados, velocidade compacta, coração no topo, voltar 15 s e reiniciar. Áudio original, busca de posição, mudo e leitura do aparelho preservados. Os novos arquivos são exclusivos desta coluna; sem mudanças nas matérias, feed, rádio ou templates da Muse.
+- QA real do MP3 e controles em navegador de 320/390/768/1366 px, com Claro, Escuro e Colorido. Verificadores oficiais passaram: 411 matérias, 473 páginas de identidade. URL, canonicals e conteúdo editorial preservados. Conferência no domínio oficial depois da sincronização.
