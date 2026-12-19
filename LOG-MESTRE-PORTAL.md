@@ -4947,3 +4947,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Correção do Maikon às 14:24 (print do celular): "vc colocou na propaganda de rodapé e eu pedi no rodapé da página .. nao no banner .. arrume".
 - portal-extras.js: removidos os ícones compactos de redes sociais de dentro do banner/propaganda de rodapé fixo (card Patrocínio/Anuncie volta ao estado anterior, rotação intacta); redes sociais do Portal com logos (Instagram @portal.livresom, Facebook Portal.Livresom, YouTube @portallivresom, WhatsApp da redação) ficam só no RODAPÉ DA PÁGINA (footer, fim da página), botões com logo+nome/@ "Siga o Portal LivreSom", em todas as páginas que carregam portal-extras.js. Botões das redes da Globo On na página deles mantidos.
 - Cache-bust v=20261219-redes2 na home e na página Globo On; SW já busca portal-extras.js network-first. node --check ok.
+
+## 2026-12-19 14:28 (Brasília) — Globo On: ícone flutuante mais pra cima e arrastável (Muse)
+- Ordem do Maikon às 14:26 ("coloca o ícone flutuante mais pra cima.. e ele deve ser movido ao arrastar").
+- internet-globo-on.html: botão flutuante de WhatsApp sobe (bottom 196px desktop / 184px mobile + safe-area, acima do banner de rodapé, sem cobrir o card de patrocínio) e vira arrastável com dedo e mouse (pointer events + touch-action:none, preso dentro da tela); toque/clique sem arrastar abre o wa.me normalmente, arrastar não abre o link. Layout mobile intacto.
