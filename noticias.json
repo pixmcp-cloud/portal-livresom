@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "passo-de-torres-saude-88440-atendimentos-98228-exames-2026",
+    "titulo": "Passo de Torres registra 88.440 atendimentos de saúde e 98.228 exames em 2026, diz Prefeitura",
+    "subtitulo": "Balanço da Secretaria Municipal de Saúde soma os atendimentos de 1º de janeiro a 16 de dezembro; Estratégia Saúde da Família responde pela maior demanda, com 29.808 atendimentos",
+    "resumo": "A rede municipal de saúde de Passo de Torres fez 88.440 atendimentos e 98.228 exames laboratoriais entre 1º de janeiro e 16 de dezembro de 2026, segundo balanço da Prefeitura",
+    "cidade": "Passo de Torres",
+    "cidade_key": "passo-de-torres",
+    "cidades_keys": [
+      "passo-de-torres"
+    ],
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-19",
+    "hora": "11:00",
+    "imagem": "passo-de-torres-saude-88440-atendimentos-98228-exames-2026.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Sala de espera de unidade de saúde com pacientes aguardando atendimento e equipe no balcão de recepção",
+    "fonte_nome": "Prefeitura de Passo de Torres",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 296,
+    "label": "Saúde · Passo de Torres · 19/12, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "A rede municipal de saúde de Passo de Torres realizou 88.440 atendimentos e 98.228 exames laboratoriais entre 1º de janeiro e 16 de dezembro de 2026. Os números são do balanço divulgado pela Prefeitura neste sábado (19), a partir dos registros da Secretaria Municipal de Saúde.",
+      "A maior demanda foi da Estratégia Saúde da Família (ESF), com 29.808 atendimentos no período, seguida pelos médicos clínicos, com 26.556. A fisioterapia somou 7.603 atendimentos e a odontologia da ESF, 5.647.",
+      "Segundo a secretária municipal de Saúde, Joice Vitorino Peres, os números refletem o trabalho das equipes e a oferta de serviços à população ao longo do ano.",
+      "Para o morador, o balanço mostra o volume de consultas, procedimentos e exames que a rede pública do município entregou em 2026 — é por essa rede, nas unidades de saúde da família e nos serviços municipais, que o passo-torrense acessa o atendimento do SUS na cidade.",
+      "Serviço — o quê: balanço de atendimentos da saúde municipal de Passo de Torres em 2026. Onde: rede municipal de saúde. Quando: 1º de janeiro a 16 de dezembro de 2026. Números: 88.440 atendimentos e 98.228 exames laboratoriais, segundo a Prefeitura."
+    ]
+  },
+  {
     "slug": "timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico",
     "titulo": "Timbé do Sul: Os Compadres vencem o União FC por 2 a 1 e conquistam o Campeonato Municipal de Futebol Suíço",
     "subtitulo": "Eduardo, camisa 3, marcou os dois gols do título ainda no primeiro tempo da final no Clube 27; Deivid diminuiu para o União no segundo tempo",
