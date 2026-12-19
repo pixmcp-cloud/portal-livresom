@@ -5019,3 +5019,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 15:06 (Brasília) — Grade da prévia e páginas da Muse confirmadas no ar (LIA)
 - Commit `669ad57ef1658bfbc58724caa5dbc73a1155116c` servido no domínio oficial com HTML e arquivos `20261219-grade2` idênticos à cópia testada. Dois cards por linha, sem legendas ilustrativas nos cards e sem oferta avulsa com preços; carrossel e rodapé preservados.
 - Teste de entrada em sessão nova: pop-up dos três colunistas abriu, imagens carregaram, link correto para /colunistas.html e fechamento sem reaparecer no mesmo dia. Sete artes com vínculos corretos no carrossel e todas as variantes móveis testadas retornaram 200 no domínio oficial. Conferidos os atalhos e títulos Praias, marés e trânsito, Utilidade Pública, Agenda da Região e Eventos e Shows; mantidos os telefones e o link para Globo On. Nenhuma página da Muse foi editada neste ajuste.
+
+- 19/12/2026 15:06:22 BRT — TV AMESC automático: 0 novos vídeos; 29 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
