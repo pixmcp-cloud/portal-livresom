@@ -122,7 +122,18 @@
     c.strokeStyle='#e7bc8163';c.lineWidth=1;rounded(c,54,54,1172,612,22);c.stroke();
     write(c,'P O R T A L',104,111,110,22,sans,ivory,800);
     write(c,'L I V R E S O M',224,111,160,22,sans,'#ff6b64',800);
-    write(c,'E V E N T O S  E  S H O W S',104,164,355,21,sans,gold,800);
+    if (event.state) {
+      const canceled = event.state === 'CANCELADO';
+      c.fillStyle = canceled ? '#b51d3b' : '#ffce76';
+      rounded(c,104,128,840,50,9);
+      c.fill();
+      c.save();
+      c.textAlign = 'center';
+      write(c,event.state,524,163,810,32,sans,canceled?'#ffffff':'#291826',800);
+      c.restore();
+    } else {
+      write(c,'E V E N T O S  E  S H O W S',104,164,355,21,sans,gold,800);
+    }
     c.font='700 78px '+serif;
     const short=c.measureText(event.heading).width<855;
     const ht=short?[event.heading]:wrap(c,event.heading,850,2);
@@ -157,7 +168,7 @@
       write(c,credit,104,646,810,14,sans,'#dfd1bb');
     } else if (event.source) write(c,event.source,104,646,810,14,sans,'#dfd1bb');
     c.textAlign='center';
-    write(c,event.state || (edition?'EDIÇÃO DE VERÃO':'AGENDA DA REGIÃO'),1112,127,220,17,sans,event.state?'#ffaaa0':'#ffe4b8',800);
+    write(c,event.state ? 'AVISO DA PROGRAMAÇÃO' : (edition?'EDIÇÃO DE VERÃO':'AGENDA DA REGIÃO'),1112,127,220,17,sans,'#ffe4b8',800);
     write(c,edition || 'LIVRESOM',1112,210,207,53,serif,'#ffe6b7',700);
     c.strokeStyle='#e3be88';c.beginPath();c.moveTo(1081,248);c.lineTo(1143,248);c.stroke();
     write(c,'SUL DE',1112,290,198,20,sans,soft);write(c,'SANTA CATARINA',1112,317,220,20,sans,soft);

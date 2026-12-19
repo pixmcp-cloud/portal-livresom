@@ -5349,3 +5349,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 19:30 (Brasília) — Ações compactas do ingresso de Shows (LIA)
 - Por pedido de Maikon, os botões da prévia ficam na mesma linha com os rótulos COMPARTILHAR, BAIXAR e COPIAR LINK. Mantidos 44 px mínimos para toque e a regra de exibir Compartilhar só onde o navegador recebe arquivos. Arte, dados, links, player, capa, feed e rodapé intactos. Conferência em 320, 390, 768 e 1366 px e verificadores oficiais antes do fluxo GitHub → Hostinger.
+
+
+## 2026-12-19 19:34 (Brasília) — Tarjas grandes de cancelamento e adiamento nos ingressos (LIA)
+- Por pedido de Maikon, o gerador de Shows desenha no topo do PNG uma tarja larga para CANCELADO (vermelha) ou ADIADO (âmbar), sem cobrir artista, motivo, nova data ou link. A mudança se aplica também aos futuros cards com esses avisos. Os confirmados, o botão “Bora?”, os dados, os três controles, o player, a capa, o feed e o rodapé permanecem iguais. QA em quatro larguras e validações oficiais antes da publicação.
