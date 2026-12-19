@@ -5310,3 +5310,12 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Ordem complementar às 18h49: removidas das instruções ativas as referências concorrentes ao modelo anterior e aos números antigos de versão. Regra, repasse e manuais agora apontam para o mesmo padrão e geradores na main; dependências ainda necessárias ao acervo ficam intactas. Nenhuma alteração no feed.
 
 - Os arquivos do player já estavam na Hostinger, mas o CDN cacheou 404 nas primeiras consultas da versão ref1. Atualizadas somente as referências de CSS/JS dos players internos para uma nova chave após confirmar os dois arquivos na origem; sem alterações de código, conteúdo ou feed.
+
+
+## 2026-12-19 18h57 (Brasília) — Padrão aplicado às quatro páginas de serviço (LIA)
+- Autorização de Maikon após o mapa visual. Shows, Agenda, Praias e Utilidade agora consomem o mesmo componente interno de quatro atalhos 3D e mesma altura, com Shows primeiro, ícones/cores da capa e indicação acessível da página atual. Mantidos todos os destinos, telefones, WhatsApp, conteúdo e marcadores de vigência.
+- Resumo de Shows recebeu variante visual compacta do padrão, com o MP3, botão, busca, tempos e eventos existentes. Nenhuma narração inventada, nenhuma função de conta adicionada. Sem alterações em capa, feed, artigos, Globo On, rádio, horóscopo ou anúncios.
+- Retiradas da árvore ativa duas capturas HTML antigas de teste de rádio, remanescentes da capa anterior e sem consumidores encontrados nos testes/workflows. Histórico Git preservado; nenhum URL oficial alterado.
+- QA: quatro rotas em 320/390/768/1366, temas Claro/Escuro/Colorido; mesmo tamanho, ordem, foco, links e contraste, e teste de reprodução/pausa/busca do MP3 existente em Shows. Verificadores oficiais e validação pública pelo fluxo GitHub → Hostinger.
+
+- Antes da liberação, o verificador detectou uma URL de Torres que acabou de sair da janela de 48 horas. Aplicado o procedimento incremental já autorizado, apenas em sitemap-news.xml; o artigo, o RSS e a edição foram preservados. Gates oficiais aprovados após a limpeza.
