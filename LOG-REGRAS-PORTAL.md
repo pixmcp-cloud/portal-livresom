@@ -178,3 +178,5 @@ não são autorização permanente.
 - Use apenas a foto vinculada ao próprio evento e o crédito publicado; sem foto do evento, use o fundo gráfico do Portal, não a foto de outro artista. Nos avisos, manter CANCELADO/ADIADO, motivo, fonte e data nova quando confirmada; a arte não é entrada válida. Manter as alternativas “Baixar ingresso” e “Copiar link”, pois nem todo aplicativo recebe imagem e texto juntos. Não tocar em agenda, feed, capa, anúncios, player ou rodapé ao atualizar este motor.
 
 - Quando houver confirmação de ingressos esgotados, mantenha o status visível nos dados editoriais e marque o card com `data-pl-event-status="esgotado"` ou com o rótulo explícito “Ingressos esgotados” no campo de entrada `.pl-paid`. Não inferir esgotamento do preço ou da falta de informação. As artes de eventos cancelados, adiados ou esgotados exibem carimbo central; não aplicar a eventos confirmados sem aviso.
+
+- Por decisão de Maikon, o rodapé impresso no PNG exibe apenas `portal.livresom.com/` e `By: Maikon Cristian`; fontes e créditos de fotos permanecem no card publicado, não na arte. O link específico continua no texto de compartilhamento e na opção COPIAR LINK.

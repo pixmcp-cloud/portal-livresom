@@ -186,17 +186,14 @@
       const lines=wrap(c,body,812,event.city?4:5);
       lines.forEach((line,i)=>write(c,line,104,yy+(event.city?121:83)+i*30,817,23,sans,soft));
     }
-    write(c,event.state?'Confira':'Bora?',104,604,103,35,serif,'#ffda98',700);
-    write(c,event.url.replace(/^https?:\/\//,''),213,600,744,19,sans,'#f8d7a6');
-    if (img && event.source) {
-      const credit = event.source.split(/\s+Fontes?:/i)[0];
-      write(c,credit,104,646,810,14,sans,'#dfd1bb');
-    } else if (event.source) write(c,event.source,104,646,810,14,sans,'#dfd1bb');
+    write(c,'portal.livresom.com/',104,605,225,22,sans,'#f8d7a6',700);
+    write(c,'By: Maikon Cristian',353,605,280,21,sans,ivory,600);
     c.textAlign='center';
     write(c,event.state ? 'AVISO DA PROGRAMAÇÃO' : (edition?'EDIÇÃO DE VERÃO':'AGENDA DA REGIÃO'),1112,127,220,17,sans,'#ffe4b8',800);
     write(c,edition || 'LIVRESOM',1112,210,207,53,serif,'#ffe6b7',700);
     c.strokeStyle='#e3be88';c.beginPath();c.moveTo(1081,248);c.lineTo(1143,248);c.stroke();
     write(c,'SUL DE',1112,290,198,20,sans,soft);write(c,'SANTA CATARINA',1112,317,220,20,sans,soft);
+    if (!event.state) write(c,'Bora?',1112,513,195,35,serif,'#ffda98',700);
     c.fillStyle='#d1ac7599';
     [2,4,1,3,2,1,3,4,1,2,4,2,3,1,2,4,3,1,2,2,3,4].reduce((x,w)=>{c.fillRect(x,553,w,42);return x+w+3;},1052);
     write(c,'NÃO VALE COMO INGRESSO',1112,628,220,13,sans,'#e6ccab',600);

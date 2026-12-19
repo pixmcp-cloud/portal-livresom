@@ -5358,3 +5358,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 19:40 (Brasília) — Carimbo central nos ingressos com aviso (LIA)
 - A pedido de Maikon, a tarja superior foi substituída por carimbo grande, inclinado e de borda dupla sobre o centro do PNG. CANCELADO e ESGOTADO em vermelho, ADIADO em âmbar. O aviso pode cobrir os dados na imagem; a descrição no portal e o link do evento permanecem. ESGOTADO exige marca ou rótulo editorial explícito: não foi atribuído a nenhum evento atual.
 - Validado em 320, 390, 768 e 1366 px, incluindo eventos cancelado e adiado reais, esgotado simulado e confirmados sem carimbo. Não modifica programação, capa, feed, rodapé, player, nem os três botões da prévia.
+
+
+## 2026-12-19 19:45 (Brasília) — Assinatura curta nos ingressos de Shows (LIA)
+- O rodapé da arte passou a exibir `portal.livresom.com/` e `By: Maikon Cristian`, sem “Confira”, URL longa nem créditos repetidos. Créditos e fontes continuam publicados na página de cada evento. “Bora?” foi mantido em outro ponto nos ingressos sem aviso. Os carimbos foram preservados, assim como link direto nas ações, botões, conteúdo dos cards, capa, feed e rodapé do site.
