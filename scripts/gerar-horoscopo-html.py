@@ -129,7 +129,7 @@ def build_section(data, amanha=None):
   </script>""")
     else:
         parts += grid(data, data_txt)
-    parts.append('  <p class="source">Previsão da taróloga do Portal LivreSom, a partir do '
+    parts.append('  <p class="source">Previsão de Madame Astra, taróloga do Portal LivreSom, a partir do '
                  'céu do dia calculado por efeméride e conferido em fontes do dia · '
                  f'atualizado em {data_txt}</p>')
     parts.append("</section>")
