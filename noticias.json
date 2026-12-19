@@ -1343,15 +1343,15 @@
   },
   {
     "slug": "abertura-verao-torres-parque-guarita-19-dezembro",
-    "titulo": "Abertura do Verão de Torres será no sábado (19), às 10h, no Parque da Guarita, com programação musical",
-    "subtitulo": "Prefeitura divulgou a programação completa: Banda da Brigada Militar às 9h, cerimônia oficial às 10h, DJ, aulão de ritmos e shows de Klaus e Vanessa e Go Back Trio",
+    "titulo": "Torres: Operação Verão Total terá 960 guarda-vidas em 257 guaritas e cadeiras anfíbias nas guaritas 3, 7 e 17",
+    "subtitulo": "Operação foi lançada neste sábado (19) na Praia da Guarita; banho assistido gratuito para pessoas com deficiência ou mobilidade reduzida nas guaritas 3, 7 e 17 de Torres",
     "cidade": "Torres",
     "cidade_key": "torres",
     "categoria": "Eventos",
     "categoria_key": "eventos",
     "data": "2026-12-13",
     "hora": "09:00",
-    "resumo": "Operação Verão Total 2026/2027 é lançada neste sábado (19) na Praia da Guarita, em Torres, das 9h às 16h, com shows, Tudo Fácil, Procon e vacina contra a gripe",
+    "resumo": "Operação Verão Total 2026/2027 terá 960 guarda-vidas em 257 guaritas; em Torres, cadeiras anfíbias para banho assistido ficam nas guaritas 3, 7 e 17",
     "imagem": "abertura-verao-torres-parque-guarita-v2.webp",
     "img_w": 1200,
     "img_h": 800,
@@ -1359,6 +1359,7 @@
     "imagem_tipo": "ilustrativa",
     "corpo": [
       "⏳ Validade: evento no sábado, 19/12/2026, a partir das 10h, no Parque da Guarita, em Torres (Prefeitura de Torres). Depois dessa data, considere o aviso encerrado.",
+      "Atualização — 19/12/2026 hr12:00: a Operação Verão Total 2026/2027, lançada neste sábado (19) na Praia da Guarita, em Torres, terá 960 guarda-vidas coordenados pelo Corpo de Bombeiros Militar do Rio Grande do Sul — 675 militares, entre bombeiros e policiais, e 285 civis temporários — atuando em 257 guaritas do litoral e de águas internas. Em Torres, quem precisa de cadeira anfíbia para banho assistido encontra o serviço gratuito nas guaritas 3, 7 e 17, pelo programa Rede Praia Acessível, coordenado pela Faders e executado pelos guarda-vidas: é só procurar a equipe da guarita. Em emergência na água, ligue 193. Segundo o Governo do Rio Grande do Sul, o Corpo de Bombeiros Militar e a Faders.",
       "Atualização — 19/12/2026 hr04:00: quem for à abertura da Operação Verão Total 2026/2027, neste sábado (19), na Praia da Guarita, em Torres, também encontra serviços públicos no local. A unidade móvel Tudo Fácil, da Secretaria de Planejamento, Governança e Gestão, atende das 10h às 16h com Carteira de Identidade Nacional, Balcão GOV.BR e serviços da plataforma rs.gov.br. No mesmo horário, o micro-ônibus do Procon estadual orienta consumidores e distribui o Código de Defesa do Consumidor e cartilhas. A Secretaria da Saúde aplica vacina contra a gripe em crianças e adultos, cadastra interessados em doar sangue pelo Hemorgs e apresenta o funcionamento do Samu 192. A Faders oferece ações de inclusão e cadeira anfíbia para acesso ao mar. Para os atendimentos de identidade e serviços, basta comparecer ao local no horário com documento. A programação do dia vai das 9h às 16h, com cerimônia oficial às 10h; o sobrevoo das 9h30 será cancelado se chover, segundo o Governo do Rio Grande do Sul.",
       "Atualização — 18/12/2026 hr13:00: a abertura da Operação Verão Total em Torres, neste sábado (19), também terá atendimento da unidade FGTAS Móvel na Praia da Guarita, das 10h às 13h. No local, a população terá encaminhamento para vagas de emprego, orientações sobre o seguro-desemprego, informações sobre a Carteira de Trabalho Digital e ações do Programa Gaúcho de Artesanato. Para se candidatar às vagas, basta comparecer com documento que contenha CPF e foto; também é possível se candidatar pelo portal Emprega Brasil e pelo aplicativo Carteira de Trabalho Digital, segundo a Fundação Gaúcha do Trabalho e Ação Social (FGTAS).",
       "A Secretaria de Turismo de Torres realiza no sábado (19) o lançamento da Abertura do Verão, no Parque da Guarita. O evento é aberto ao público, com início às 10h, e contará com programação musical e atividades para marcar a chegada da temporada de verão no município, um dos destinos mais procurados do litoral gaúcho e vizinho do Extremo Sul catarinense.",
@@ -1369,7 +1370,7 @@
       "A partir do meio-dia, a programação segue com DJ Jeff Dubs, aulão de ritmos do Sesc às 12h30, nova apresentação do DJ às 13h15, show de Klaus e Vanessa às 14h e show do Go Back Trio às 16h. Para as famílias, haverá brinquedos infláveis gratuitos para as crianças, Escolinha de Trânsito e Feira da Agricultura Familiar de Torres. A programação é aberta ao público.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres e do Portal do Estado do Rio Grande do Sul. Narração: repórter do Portal LivreSom."
     ],
-    "fonte_nome": "Prefeitura de Torres, Governo do Rio Grande do Sul e Fundação Gaúcha do Trabalho e Ação Social (FGTAS)",
+    "fonte_nome": "Prefeitura de Torres, Governo do Rio Grande do Sul, Corpo de Bombeiros Militar do RS e Faders",
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
@@ -1381,7 +1382,7 @@
     "label": "Eventos · Torres · 13/12, 09:00",
     "data_cat": "",
     "data_city": "",
-    "audio": "abertura-verao-torres-parque-guarita-19-dezembro-v6.mp3"
+    "audio": "abertura-verao-torres-parque-guarita-19-dezembro-v7.mp3"
   },
   {
     "slug": "sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira",
