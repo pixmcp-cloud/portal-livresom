@@ -3,7 +3,7 @@
 
 Visual limpo (referência do Maikon, 19/12/2026): ícone do signo em
 círculo, nome, datas, abas HOJE/AMANHÃ, texto nosso e botão
-Compartilhar no WhatsApp por signo. Sem widget nem marca de terceiro.
+Compartilhar no Status em destaque (horoscopo-audio.js) e Enviar link discreto por signo. Sem widget nem marca de terceiro.
 
 Uso: python3 gerar-horoscopo-html.py [--json horoscopo.json]
      [--amanha horoscopo-amanha.json] [--index horoscopo.html]
@@ -74,7 +74,7 @@ def card(s, data_txt, painel='hoje'):
                      f'<span>🔢 {s["numero_sorte"]}</span>'
                      f'<span>🐾 {htmlmod.escape(s["bicho"])}</span></p>')
     parts.append(f'      <a class="horo-share" href="https://wa.me/?text={share}" '
-                 f'target="_blank" rel="noopener">Compartilhar no WhatsApp</a>')
+                 f'target="_blank" rel="noopener">🔗 Enviar link</a>')
     parts.append("    </article>")
     return parts
 
