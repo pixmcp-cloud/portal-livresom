@@ -4851,3 +4851,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-19 13:37 (Brasília) — SEO local na capa do Portal LivreSom (LIA)
 - Ordem do titular às 13h09. Reconciliado o ajuste isolado do PR #41 com a main `ed9e7d8943e81ca48a19bb1f2a4d788e7be56a42` após a capa nova. Título em HTML, Open Graph e Twitter: “Portal LivreSom | Notícias da AMESC: Sombrio e Balneário Gaivota”. Descrição curta sobre Sombrio, Gaivota e a AMESC no extremo sul de SC, também no WebSite. Nome do site, URL canônica, corpo e todos os scripts da nova capa permaneceram idênticos. Sem alteração de catálogo, RSS, sitemap, dados de acesso ou publicidade.
 - Passaram finalização municipal sem derivados alterados, identidade em 455 páginas e verificador integral (410 notícias, 412 páginas HTML). Pronto para conferir conteúdo real no domínio oficial antes de solicitar rastreamento da home.
+
+
+## 2026-12-19 13:38 (Brasília) — SEO local confirmado e rastreamento solicitado (LIA)
+- Commit `f45af4e381b11450311d05bd804f867ea45e9576` servido no endereço oficial: HTML coincide com a versão homologada, incluindo título com AMESC, Sombrio e Balneário Gaivota e descrição do extremo sul de SC. Nova capa, canônica e conteúdo editorial preservados.
+- Search Console na propriedade do Portal: a URL já estava indexada. Depois da conferência pública, foi solicitada indexação somente de https://portal.livresom.com/. Recibo exibido: “Indexação solicitada”, incluída na fila de rastreamento prioritário. Não indica novo rastreamento concluído nem posição garantida. Conferência posterior já agendada; não repetir a solicitação.
