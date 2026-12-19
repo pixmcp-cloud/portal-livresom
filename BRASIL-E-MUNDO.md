@@ -101,3 +101,27 @@ abas e do Ouvir tudo; Próximo desabilitado em hoje; Anterior volta
 aos dias com matérias; filtro de categoria e playlist respeitam o
 dia selecionado). NÃO é navegação entre matérias — matéria não tem
 botão anterior/próxima.
+
+## Player compacto nas próximas matérias
+
+O player compacto é padrão dentro da página da notícia, não na lista,
+nos cards, na capa ou na rádio. Depois de conferir que o slug não existe
+no catálogo nem no checkout sincronizado, aplique a função abaixo ao
+HTML da **nova** matéria antes de gravá-lo. Não rode em matérias antigas,
+não substitua o leitor compartilhado e não altere a voz da seção.
+
+```python
+from tools.portal_player_noticia import compact_news_player
+
+destino = BASE / "brasil-e-mundo" / f"{a['slug']}.html"
+if destino.exists():
+    raise ValueError(f"Publicação nova recusada: o slug já existe ({destino.name})")
+destino.write_text(compact_news_player(pagina(a, outros)), encoding="utf-8")
+```
+
+A página precisa manter a meta `portal:audio` com o MP3 próprio e o script
+já existente `leitor-noticias.js` com `defer`. A função só acrescenta os
+dois assets da apresentação compacta; tempo, velocidade, pausa, favorito
+e leitura do aparelho continuam no leitor original. Ao corrigir notícia
+antiga, preserve o player que aquela página já usa. Confira MP3, controles
+e o layout da matéria em celular, tablet e PC antes de enviar.

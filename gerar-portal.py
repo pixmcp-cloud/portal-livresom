@@ -606,7 +606,12 @@ def render_artigo(a, artigos):
             "</body>", 1)
     # Contrato compartilhado: nenhuma matéria nova sai sem tema/menu oficiais.
     from tools.portal_identity import ensure_identity
-    return ensure_identity(tpl)
+    from tools.portal_player_noticia import compact_news_player
+    pagina = ensure_identity(tpl)
+    destino = BASE / url_artigo(a).removeprefix(SITE_URL).lstrip("/")
+    if not destino.is_file() or "/portal-player-noticia.js?" in destino.read_text(encoding="utf-8"):
+        return compact_news_player(pagina)
+    return pagina
 
 
 # ------------------------------------------------------------ sitemaps / app.js
