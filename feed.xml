@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:02:23 -0300</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:03:48 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio abre dois processos seletivos da Prefeitura com salários de até R$ 23.448,40; inscrição até 6 de janeiro</title>
+<link>https://portal.livresom.com/noticias/sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro.html</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Editais formam cadastro reserva para Educação, Cultura e Esportes e para Saúde e Administração; inscrição só pela internet, com isenção da taxa até segunda-feira (21). ⏳ Validade deste aviso: inscrições abertas até 06/01/2027 (Prefeitura de Sombrio). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro.webp" length="107340" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio: IFC abre 40 vagas gratuitas de EJA com qualificação em Assistente Administrativo; inscrição até 30 de janeiro</title>
 <link>https://portal.livresom.com/noticias/sombrio-ifc-40-vagas-eja-assistente-administrativo-inscricao-30-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Serviços param no recesso de fim de ano e retomam na segunda-feira, 4 de janeiro de 2027; quem precisa de documento deve se programar. ⏳ Validade deste aviso: suspensão de 21 de dezembro de 2026 a 3 de janeiro de 2027, com retomada do atendimento na segunda-feira, 4 de janeiro de 2027, conforme a Prefeitura de Passo de Torres.</description>
 <enclosure url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" length="116000" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/passo-de-torres-sine-identidade-junta-militar-suspensos-21-dezembro-3-janeiro.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Câmara de Araranguá anuncia devolução de cerca de R$ 3,3 milhões e corte de 15% no duodécimo a partir de 2027</title>
-<link>https://portal.livresom.com/noticias/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.html</guid>
-<pubDate>Thu, 17 Dec 2026 20:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Política</category>
-<category>Araranguá</category>
-<description>Economia de 2026 foi apresentada no Café com a Imprensa, no plenário, com termo simbólico assinado diante de vereadores e representantes do Executivo. A Câmara de Vereadores de Araranguá anunciou nesta quinta-feira (17), durante o Café com a Imprensa no plenário, a devolução de aproximadamente R$ 3,3 milhões aos cofres municipais. O valor, segundo o Legislativo, é fruto da economia de recursos ao longo de 2026 e foi formalizado com a assinatura de um termo simbólico, na presença de vereadores, da imprensa e de representantes do Executivo.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.webp" length="117426" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-camara-devolve-3-3-milhoes-reduz-duodecimo-15-2027.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
