@@ -5048,3 +5048,8 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 
 ## 2026-12-19 15:23 (Brasília) — Player editorial como padrão oficial das notícias (LIA)
 - Ordem de Maikon: registrar o player editorial validado na coluna da Tarifa Hora Certa (`4807459`) como padrão nas páginas das notícias regionais e Brasil e Mundo. Regra registrada no Log de Regras, com os controles reais preservados e sem estender à capa, aos cards do feed ou à rádio. Esta ação é documental: não migra matérias existentes, não altera geradores nem modifica o site.
+
+## 2026-12-19 15:26 (Brasília) — Banner Globo On gigante ativado na rotação (Muse)
+- Maikon aprovou a prévia ("coloque la") do banner Globo On INTERNET com informações gigantes (marca e 0800 042 0474 enormes, selo "Clique Aqui" sobre o globo, legível no tamanho pequeno do rodapé), formato exato do rodapé/feed 1493x300 com variantes 1200x241 e 800x160.
+- Cadastro globo-on-internet em publicidade.json: ativo=true, imagem/srcset trocados para banner-globo-on-internet-gigante*.webp, espaços rodape+feed mantidos, clique para /internet-globo-on.html. Nenhum patrocinador removido; rotação e feed do GPT/LIA intactos.
+- Sincronizado antes: publicidade.json local idêntico ao publicado; Log Mestre tomado da versão oficial ao vivo (com entradas LIA das 15:06–15:23) antes de acrescentar esta entrada. Conferência ao vivo da rotação após sincronização.
