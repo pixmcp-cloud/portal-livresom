@@ -5082,3 +5082,10 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Horóscopo neutro em andamento (não só solteiros; equilibrar casados/trabalho/saúde/dinheiro; fonte melhor em pesquisa), ainda sem troca publicada neste corte.
 - Player compacto da coluna do Maikon = padrão oficial regional/Brasil e Mundo; publicação normal, sem migração de acervo, sem alterar capa/feed/rádio; integração futura preserva áudio original, favoritos e leitura pelo aparelho, validando nos três temas.
 - Pedido ao GPT/LIA: não reverter destinos dos serviços, imagem no rodape, nem republicar preços públicos.
+
+## 2026-12-19 15:42 (Brasília) — Horóscopo neutro: fora a gíria de solteiro (Muse)
+- Ordem do Maikon (15:36): horóscopo falava só com quem está solteiro ("vai conhecer alguém", "date à vista"); casados e quem tem alguém ficavam de fora. Pediu texto mais neutro e equilibrado e fonte melhor.
+- Fonte antiga (João Bidu) aposentada: gíria de conquista em quase todo signo. Nova referência do céu do dia: Astrolink, que lê Lua/planetas em tom neutro. Textos publicados são próprios do Portal, sem cópia: scripts/buscar-horoscopo.py reescrito com repertório editorial neutro por data+signo e trava que rejeita termo de conquista (crush/date/match/desencalhar/contatinho/mozão etc.).
+- Áreas equilibradas em todo signo: Trabalho e dinheiro, Amor e família (vale para casados, quem tem alguém, quem está só e família, sem presumir estado civil), Saúde e sorte, mais cor/número/bicho.
+- Horóscopo de hoje 19/12/2026 regenerado na mesma URL horoscopo.html (cabeçalho 19/12/2026) + horoscopo.json + 12 MP3s novos audios/horoscopo/2026-12-19/<signo>-v2.mp3 na voz oficial Homespun Basket (avocado_v2:myrtle conferida no retorno dos 12), sino 3s + locução imediata 1,15x, fechamento "Narração: taróloga do Portal LivreSom.", horoscopo-audio.json apontando para os -v2 com durações medidas.
+- Rotina diária atualizada (cron monitoramento horário): horóscopo neutro permanente, nunca voltar à fonte/gíria antiga.
