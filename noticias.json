@@ -35,6 +35,43 @@
     "fixado": true
   },
   {
+    "slug": "criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground",
+    "titulo": "Criciúma entrega Praça Domênico Sônego revitalizada no Centro, com quadras, playground e espaço pet",
+    "subtitulo": "Obra de mais de 2,2 mil metros quadrados foi feita com investimento da iniciativa privada, em parceria com a Construtora Corbetta e a Associação de Moradores; praça já está aberta ao público",
+    "resumo": "A Prefeitura de Criciúma entregou na noite de quinta-feira (17) a revitalização da Praça Domênico Sônego, no Centro, com quadra de areia, campo de grama sintética, basquete, playground, espaço pet e academia ao ar livre",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "data": "2026-12-19",
+    "hora": "17:00",
+    "imagem": "criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Praça pública revitalizada ao entardecer com quadra de areia, campo de grama sintética, quadra de basquete, playground infantil, espaço pet, academia ao ar livre e famílias usando o espaço",
+    "fonte_nome": "Prefeitura de Criciúma",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 300,
+    "label": "Cidade · Criciúma · 19/12, 17:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "A Praça Domênico Sônego, no Centro de Criciúma, está de cara nova e aberta ao público. A Prefeitura inaugurou a revitalização do espaço na noite de quinta-feira (17), dentro do programa Criciúma Entrega, com investimento da iniciativa privada: a obra foi realizada em parceria com a Construtora Corbetta e a Associação de Moradores da Praça, por meio do Programa de Adoção de Logradouros Públicos.",
+      "A reforma contemplou mais de 2,2 mil metros quadrados da praça, com postes de iluminação em LED, drenagem pluvial e uma série de equipamentos de esporte e lazer: quadra de areia poliesportiva, campo de grama sintética, quadra de basquete, palco para eventos, playground infantil, espaço pet, academia ao ar livre e áreas de descanso.",
+      "O playground ganhou nome próprio: passa a se chamar Leonor, em homenagem a Leonor Bergler Corbetta, mãe do fundador da construtora, o engenheiro Paulo César Corbetta. Na inauguração, o prefeito Vagner Espindola destacou que a obra se diferencia por ser um investimento proveniente da iniciativa privada, e o vice-prefeito Salésio Lima afirmou que a nova estrutura traz mais segurança e amplia as possibilidades de atividades para famílias, crianças e praticantes de esportes.",
+      "Para quem mora nos arredores, a mudança é sentida no dia a dia. A presidente da Associação de Moradores da Praça Domênico Sônego e Arredores, Gisele Cecconi, relatou que durante muitas noites os moradores lidavam com barulho e bagunça de quem saía das baladas e parava na praça, e que famílias tinham medo de passar pelo local abandonado. Com a revitalização, a praça voltou a ser usada por crianças e famílias já na noite da entrega.",
+      "O Programa de Adoção de Logradouros Públicos, regulamentado pela Lei Municipal nº 5.265/2009, permite que empresas, entidades e associações assumam a manutenção e a revitalização de praças, parques, canteiros, rótulas e outros espaços públicos, mediante autorização do Município, com acompanhamento da Diretoria de Meio Ambiente de Criciúma.",
+      "Serviço — onde: Praça Domênico Sônego, no Centro de Criciúma. O que tem: quadra de areia poliesportiva, campo de grama sintética, quadra de basquete, palco para eventos, playground infantil Leonor, espaço pet, academia ao ar livre, áreas de descanso e iluminação em LED. Acesso: espaço público, aberto à comunidade, sem custo para usar os equipamentos."
+    ]
+  },
+  {
     "slug": "torres-praias-proprias-banho-balneabilidade-fepam-verao",
     "titulo": "Torres começa o verão com 100% das praias próprias para banho, diz boletim da Fepam",
     "subtitulo": "Molhes, Praia Grande, Prainha, Praia da Cal e Itapeva estão próprias para banho no boletim divulgado na sexta-feira (18); veja como consultar a qualidade da água",
