@@ -12,15 +12,19 @@
   <!-- portal-extras.js muda sem trocar o ?v= de 1.700+ páginas antigas:
        sem revalidar, o celular serve a versão velha do cache e o banner
        do rodapé volta a ser só texto (Maikon, 19/12/2026 16:58). -->
-  <Files "portal-extras.js">
+  <FilesMatch "^(portal-extras|portal-capa-editorial|portal-capa-campanha|portal-destaque-coluna)\.(js|css)$">
     Header set Cache-Control "no-cache, must-revalidate"
-  </Files>
+  </FilesMatch>
+  <FilesMatch "\.(html?|json|xml)$">
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+  </FilesMatch>
 </IfModule>
 # Versões antigas do portal-extras.js ficam presas no cache da hospedagem
 # por ?v= (cada versão serve o arquivo da época dela). Redireciona qualquer
 # ?v= antigo para a versão atual, sem tocar nas 1.700+ páginas.
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteCond %{QUERY_STRING} ^v=(?!20261219-rodapeimg1$).+
-  RewriteRule ^portal-extras\.js$ /portal-extras.js?v=20261219-rodapeimg1 [R=302,L]
+  RewriteCond %{QUERY_STRING} ^v=(?!20261219-capa1$).+
+  RewriteRule ^portal-extras\.js$ /portal-extras.js?v=20261219-capa1 [R=302,L]
 </IfModule>
