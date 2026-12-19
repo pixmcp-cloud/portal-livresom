@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-saude-88440-atendimentos-98228-exames-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T11:00:00-03:00</news:publication_date>
+      <news:title>Passo de Torres registra 88.440 atendimentos de saúde e 98.228 exames em 2026, diz Prefeitura</news:title>
+      <news:keywords>Passo de Torres, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-compadres-vencem-uniao-2-a-1-campeonato-suico.html</loc>
     <news:news>
       <news:publication>
@@ -73,27 +85,39 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.html</loc>
+    <loc>https://portal.livresom.com/noticias/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T18:00:00-03:00</news:publication_date>
-      <news:title>Torres: acordo com a Corsan prevê obras contra vazamentos de esgoto até abril de 2027</news:title>
+      <news:publication_date>2026-12-18T19:55:00-03:00</news:publication_date>
+      <news:title>Zé Milton e Tiago Zilli diplomados em Florianópolis; TRE-SC entregou o diploma aos 64 eleitos de SC</news:title>
+      <news:keywords>Sombrio, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T19:00:00-03:00</news:publication_date>
+      <news:title>Torres: Prefeitura atende das 7h às 13h nos dias 23 e 30 de dezembro e fecha nos dias 24 e 31</news:title>
       <news:keywords>Torres, Cidade</news:keywords>
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.html</loc>
+    <loc>https://portal.livresom.com/noticias/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T18:00:00-03:00</news:publication_date>
-      <news:title>BR-101 Sul deve receber mais de 2,2 milhões de veículos entre Natal e Ano Novo; veja os melhores horários</news:title>
-      <news:keywords>Sombrio, Trânsito</news:keywords>
+      <news:publication_date>2026-12-18T19:00:00-03:00</news:publication_date>
+      <news:title>Santa Catarina: coronel Emerson Fernandes é mantido no comando da Polícia Militar</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
     </news:news>
   </url>
   <url>
@@ -109,15 +133,39 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.html</loc>
+    <loc>https://portal.livresom.com/noticias/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:00:00-03:00</news:publication_date>
+      <news:title>BR-101 Sul deve receber mais de 2,2 milhões de veículos entre Natal e Ano Novo; veja os melhores horários</news:title>
+      <news:keywords>Sombrio, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:00:00-03:00</news:publication_date>
+      <news:title>Torres: acordo com a Corsan prevê obras contra vazamentos de esgoto até abril de 2027</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-18T17:00:00-03:00</news:publication_date>
-      <news:title>Timbé do Sul demarca área do novo parque infantil na Rua Zelindo Savi; obra de R$ 497 mil começa em 2027</news:title>
-      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+      <news:title>Araranguá implanta Sala Sensorial de R$ 235,9 mil em escola de tempo integral e prevê expandir para outras unidades</news:title>
+      <news:keywords>Araranguá, Educação</news:keywords>
     </news:news>
   </url>
   <url>
@@ -133,15 +181,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.html</loc>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-18T17:00:00-03:00</news:publication_date>
-      <news:title>Araranguá implanta Sala Sensorial de R$ 235,9 mil em escola de tempo integral e prevê expandir para outras unidades</news:title>
-      <news:keywords>Araranguá, Educação</news:keywords>
+      <news:title>Timbé do Sul demarca área do novo parque infantil na Rua Zelindo Savi; obra de R$ 497 mil começa em 2027</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
     </news:news>
   </url>
   <url>
@@ -193,15 +241,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.html</loc>
+    <loc>https://portal.livresom.com/noticias/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-18T15:00:00-03:00</news:publication_date>
-      <news:title>Criciúma: Cantata de Natal encerra o Natal da Gente neste domingo (20), às 18h, na Praça Nereu Ramos</news:title>
-      <news:keywords>Criciúma, Cultura</news:keywords>
+      <news:title>Sombrio anuncia ambulância nova e R$ 4 milhões do Estado para o pronto-socorro do Hospital Dom Joaquim</news:title>
+      <news:keywords>Sombrio, Saúde</news:keywords>
     </news:news>
   </url>
   <url>
@@ -217,27 +265,87 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.html</loc>
+    <loc>https://portal.livresom.com/noticias/criciuma-cantata-natal-domingo-praca-nereu-ramos-gratuito.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-18T15:00:00-03:00</news:publication_date>
-      <news:title>Sombrio anuncia ambulância nova e R$ 4 milhões do Estado para o pronto-socorro do Hospital Dom Joaquim</news:title>
-      <news:keywords>Sombrio, Saúde</news:keywords>
+      <news:title>Criciúma: Cantata de Natal encerra o Natal da Gente neste domingo (20), às 18h, na Praça Nereu Ramos</news:title>
+      <news:keywords>Criciúma, Cultura</news:keywords>
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.html</loc>
+    <loc>https://portal.livresom.com/noticias/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T12:00:00-03:00</news:publication_date>
-      <news:title>Timbé do Sul: casas do Casa Catarina na Guarita entram na etapa dos telhados; cada uma terá 56,56 m²</news:title>
-      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+      <news:publication_date>2026-12-18T14:00:00-03:00</news:publication_date>
+      <news:title>Verão no Sul de SC deve ter chuva perto da média, mesmo com El Niño muito forte, prevê a Defesa Civil</news:title>
+      <news:keywords>Sombrio, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:00:00-03:00</news:publication_date>
+      <news:title>Turvo: Atenção Primária fecha 2026 com 55,8 mil consultas médicas e telemedicina com 480 atendimentos</news:title>
+      <news:keywords>Turvo, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota ganha nova farmácia na Avenida Interpraias, aberta nesta sexta (18)</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-acesso-sul-obra-retomada-300-metros-pavimentacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
+      <news:title>Arroio do Silva retoma obra do Acesso Sul; faltam cerca de 300 metros de pavimentação</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
+      <news:title>Turvo recolhe móveis velhos e entulhos até hoje (18); próximo recolhimento só em fevereiro</news:title>
+      <news:keywords>Turvo, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:35:00-03:00</news:publication_date>
+      <news:title>Sombrio assina ordem de serviço da reforma do CEI Criança Feliz, na Raizeira, com investimento de R$ 680 mil</news:title>
+      <news:keywords>Sombrio, Educação</news:keywords>
     </news:news>
   </url>
   <url>
@@ -253,27 +361,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.html</loc>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T11:40:00-03:00</news:publication_date>
-      <news:title>Zé Milton e Tiago Zilli diplomados em Florianópolis; TRE-SC entregou o diploma aos 64 eleitos de SC</news:title>
-      <news:keywords>Sombrio, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:00:00-03:00</news:publication_date>
-      <news:title>Criciúma entrega neste sábado (19) a Avenida Antônio Scotti, nova ligação de 3,5 km entre a Luiz Rosso e a Jorge Lacerda</news:title>
-      <news:keywords>Criciúma, Cidade</news:keywords>
+      <news:publication_date>2026-12-18T12:00:00-03:00</news:publication_date>
+      <news:title>Timbé do Sul: casas do Casa Catarina na Guarita entram na etapa dos telhados; cada uma terá 56,56 m²</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
     </news:news>
   </url>
   <url>
@@ -289,27 +385,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.html</loc>
+    <loc>https://portal.livresom.com/noticias/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T09:00:00-03:00</news:publication_date>
-      <news:title>Museu Histórico de Araranguá abre a exposição “Memórias que o Tempo Guardou”, com visitação aberta ao público</news:title>
-      <news:keywords>Araranguá, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:00:00-03:00</news:publication_date>
-      <news:title>Araranguá avança na elaboração do edital que vai selecionar as famílias do Programa Casa Catarina</news:title>
-      <news:keywords>Araranguá, Cidade</news:keywords>
+      <news:publication_date>2026-12-18T11:00:00-03:00</news:publication_date>
+      <news:title>Criciúma entrega neste sábado (19) a Avenida Antônio Scotti, nova ligação de 3,5 km entre a Luiz Rosso e a Jorge Lacerda</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
     </news:news>
   </url>
   <url>
@@ -334,6 +418,30 @@
       <news:publication_date>2026-12-18T09:00:00-03:00</news:publication_date>
       <news:title>Balneário Gaivota soma 59 notificações de dengue em 2026, com 1 caso confirmado no município e nenhum óbito</news:title>
       <news:keywords>Balneário Gaivota, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:00:00-03:00</news:publication_date>
+      <news:title>Araranguá avança na elaboração do edital que vai selecionar as famílias do Programa Casa Catarina</news:title>
+      <news:keywords>Araranguá, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:00:00-03:00</news:publication_date>
+      <news:title>Museu Histórico de Araranguá abre a exposição “Memórias que o Tempo Guardou”, com visitação aberta ao público</news:title>
+      <news:keywords>Araranguá, Cultura</news:keywords>
     </news:news>
   </url>
   <url>
@@ -428,7 +536,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-18T02:00:00-03:00</news:publication_date>
-      <news:title>Defesa Civil emite aviso de temporais para sexta e sábado no Litoral Sul, com calor de até 35°C</news:title>
+      <news:title>Sombrio e Balneário Gaivota entram em alerta laranja de tempestade neste sábado (19), até 23h59</news:title>
       <news:keywords>Sombrio, Clima</news:keywords>
     </news:news>
   </url>
@@ -452,80 +560,8 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-18T00:00:00-03:00</news:publication_date>
-      <news:title>PM de Sombrio prende homem de 18 anos por tráfico e apreende 4,47 kg de maconha, cocaína e crack</news:title>
-      <news:keywords>Sombrio, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/verao-sul-sc-chuva-perto-media-el-nino-defesa-civil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:00:00-03:00</news:publication_date>
-      <news:title>Verão no Sul de SC deve ter chuva perto da média, mesmo com El Niño muito forte, prevê a Defesa Civil</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:00:00-03:00</news:publication_date>
-      <news:title>Turvo: Atenção Primária fecha 2026 com 55,8 mil consultas médicas e telemedicina com 480 atendimentos</news:title>
-      <news:keywords>Turvo, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota ganha nova farmácia na Avenida Interpraias, aberta nesta sexta (18)</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/arroio-do-silva-acesso-sul-obra-retomada-300-metros-pavimentacao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
-      <news:title>Arroio do Silva retoma obra do Acesso Sul; faltam cerca de 300 metros de pavimentação</news:title>
-      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T13:00:00-03:00</news:publication_date>
-      <news:title>Turvo recolhe móveis velhos e entulhos até hoje (18); próximo recolhimento só em fevereiro</news:title>
-      <news:keywords>Turvo, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:35:00-03:00</news:publication_date>
-      <news:title>Sombrio assina ordem de serviço da reforma do CEI Criança Feliz, na Raizeira, com investimento de R$ 680 mil</news:title>
-      <news:keywords>Sombrio, Educação</news:keywords>
+      <news:title>PM prende homem de 18 anos por tráfico em Passo de Torres e apreende 4,47 kg de maconha, cocaína e crack</news:title>
+      <news:keywords>Passo de Torres, Polícia</news:keywords>
     </news:news>
   </url>
   <url>
@@ -572,7 +608,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-17T21:20:00-03:00</news:publication_date>
-      <news:title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será entregue no dia 22 de dezembro</news:title>
+      <news:title>Novo Posto de Guarda-Vidas Central de Balneário Gaivota será inaugurado na segunda-feira (21), às 10h, na Beira-Mar</news:title>
       <news:keywords>Balneário Gaivota, Cidade</news:keywords>
     </news:news>
   </url>
@@ -826,702 +862,6 @@
       <news:publication_date>2026-12-17T11:37:00-03:00</news:publication_date>
       <news:title>Balneário Gaivota recebe o 2º Hard Roía nos dias 19 e 20 de dezembro no Estádio Domingos da Silva</news:title>
       <news:keywords>Balneário Gaivota, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-luto-policial-civil-edevaldo-scheffer-ramos-velorio-guarita.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:00:00-03:00</news:publication_date>
-      <news:title>Sombrio se despede do policial civil Edevaldo Scheffer Ramos; velório é nesta quinta, das 13h às 17h, na Guarita</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:00:00-03:00</news:publication_date>
-      <news:title>Comércio e associativismo em pauta: presidente da ACIBG é o convidado do Sem Marcação nesta quinta, às 20h, na Gaivota</news:title>
-      <news:keywords>Balneário Gaivota, Comércio</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ermo-calendario-fim-de-ano-reparticoes-18-dezembro-4-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:00:00-03:00</news:publication_date>
-      <news:title>Ermo define o calendário de fim de ano: repartições fecham no Natal e no Ano Novo e essenciais seguem de plantão</news:title>
-      <news:keywords>Ermo, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-credito-suplementar-2-8-milhoes-educacao-turismo-decreto-149.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:00:00-03:00</news:publication_date>
-      <news:title>Sombrio abre crédito de R$ 2,8 milhões: R$ 2,7 milhões vão para o Ensino Fundamental e R$ 100 mil para o Turismo</news:title>
-      <news:keywords>Sombrio, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-calendario-fiscal-2027-iptu-cota-unica-15-marco-desconto-20.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:00:00-03:00</news:publication_date>
-      <news:title>Sombrio define o calendário fiscal de 2027: IPTU em cota única com 20% de desconto vence em 15 de março</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-hospital-dom-joaquim-pronto-socorro-4-milhoes-instituto-maria-schmitt.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:00:00-03:00</news:publication_date>
-      <news:title>Pronto-Socorro do Hospital Dom Joaquim terá gestão do Instituto Maria Schmitt, com R$ 4 milhões por oito meses</news:title>
-      <news:keywords>Sombrio, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-press-trip-viver-torres-ano-inteiro-jornalistas-turismo-quinta-sexta.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:00:00-03:00</news:publication_date>
-      <news:title>Torres recebe jornalistas de turismo nesta quinta e sexta para mostrar a cidade além do verão</news:title>
-      <news:keywords>Torres, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-17.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: quinta firme e de sol no litoral, sexta com calor de até 35°C e temporais — quinta-feira, 17/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/alesc-aprova-pl-ze-milton-hospitais-cnd-2027-amesc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:00:00-03:00</news:publication_date>
-      <news:title>Alesc aprova projeto de Zé Milton que prorroga até 2027 a dispensa de certidão negativa para hospitais receberem recursos do Estado</news:title>
-      <news:keywords>AMESC, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-vale-uniforme-2027-cartao-lojas-cidade.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:00:00-03:00</news:publication_date>
-      <news:title>Turvo implanta o Vale-Uniforme em 2027: pais compram o uniforme escolar com cartão nas lojas da cidade</news:title>
-      <news:keywords>Turvo, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/mirae-sc-lei-microrregiao-agua-esgoto-amesc-recursos-federais.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T02:00:00-03:00</news:publication_date>
-      <news:title>Lei sancionada cria microrregião única de água e esgoto e destrava recursos federais para os municípios da AMESC</news:title>
-      <news:keywords>AMESC, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/defesa-civil-na-escola-2027-inscricoes-terminam-sexta-18-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:00:00-03:00</news:publication_date>
-      <news:title>Escolas da AMESC têm até sexta-feira (18) para se inscrever no Programa Defesa Civil na Escola 2027</news:title>
-      <news:keywords>AMESC, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/vespas-passarela-magia-da-sereia-balneario-gaivota-alerta.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:00:00-03:00</news:publication_date>
-      <news:title>Vespas são encontradas na Passarela Magia da Sereia, em Balneário Gaivota; orientação é manter distância</news:title>
-      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/praia-grande-retira-estruturas-antiga-ponte-casa-nova-recanto.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:00:00-03:00</news:publication_date>
-      <news:title>Praia Grande retira estruturas da antiga ponte da Casa Nova de dentro do rio, no Recanto</news:title>
-      <news:keywords>Praia Grande, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/cine-mais-arte-sombrio-programacao-semana-17-23-dezembro-vingadores.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:00:00-03:00</news:publication_date>
-      <news:title>Cine Mais Arte de Sombrio divulga a programação da semana de 17 a 23 de dezembro, com Vingadores em cartaz</news:title>
-      <news:keywords>Sombrio, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-entrega-distribuidor-adubo-sementes-plaina-agrisul.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:00:00-03:00</news:publication_date>
-      <news:title>Santa Rosa do Sul entrega distribuidor de adubo e sementes e plaina agrícola à Agrisul</news:title>
-      <news:keywords>Santa Rosa do Sul, Agricultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:00:00-03:00</news:publication_date>
-      <news:title>Vigilância Sanitária de Timbé do Sul intensifica a fiscalização de terrenos com mato alto, com prazo de 30 dias para limpar</news:title>
-      <news:keywords>Timbé do Sul, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-cidade-multiplica-verao-100-mil-inverno-15-mil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:20:00-03:00</news:publication_date>
-      <news:title>A cidade que multiplica no verão: Gaivota passa de 100 mil pessoas na temporada e volta a 15,6 mil moradores</news:title>
-      <news:keywords>Balneário Gaivota, Curiosidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-inaugura-familia-acolhedora-sexta-turimar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota inaugura o Serviço de Acolhimento em Família Acolhedora nesta sexta, no Turimar</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/paulinho-souza-reconduzido-presidencia-camara-ararangua-2027-2028.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:00:00-03:00</news:publication_date>
-      <news:title>Paulinho Souza é reconduzido à presidência da Câmara de Araranguá para o biênio 2027/2028</news:title>
-      <news:keywords>Araranguá, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/serra-do-faxinal-morro-dos-cabritos-siga-e-pare-18-dezembro-4-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:00:00-03:00</news:publication_date>
-      <news:title>Travessia do Morro dos Cabritos, na Serra do Faxinal, abre de 18 de dezembro a 4 de janeiro em sistema Siga e Pare</news:title>
-      <news:keywords>Praia Grande, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:20:00-03:00</news:publication_date>
-      <news:title>Natal de Sombrio e Gaivota: contratos de shows passam de R$ 573 mil em Sombrio; Gaivota registrou teto de R$ 515 mil para enfeites</news:title>
-      <news:keywords>Sombrio, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
-      <news:title>Moradores de quatro bairros de Sombrio podem ficar sem água entre quinta à noite e sexta de manhã</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/dic-ararangua-falsos-roubos-fraudes-bancos-seguradoras-arroio-do-silva.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
-      <news:title>Esquema de falsos roubos contra bancos e seguradoras passaria de R$ 500 mil, aponta investigação da DIC de Araranguá</news:title>
-      <news:keywords>Balneário Arroio do Silva, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/policia-civil-ararangua-incinera-1-5-tonelada-drogas-sangao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-03:00</news:publication_date>
-      <news:title>Polícia Civil de Araranguá incinera uma tonelada e meia de drogas apreendidas</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/secretario-meio-ambiente-gaivota-registra-bo-ameacas-notificacao-dunas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:19:00-03:00</news:publication_date>
-      <news:title>Secretário de Meio Ambiente de Balneário Gaivota registra boletim de ocorrência após relatar ameaças por notificação em área de dunas</news:title>
-      <news:keywords>Balneário Gaivota, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/tres-presos-descumprir-medidas-protetivas-ararangua-jacinto-machado.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:00:00-03:00</news:publication_date>
-      <news:title>Três homens são presos preventivamente por descumprir medidas protetivas no Sul de SC</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-cidade-das-avenidas-historia-sctraz-gaivota-sexta-sombrio-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:00:00-03:00</news:publication_date>
-      <news:title>Araranguá, a Cidade das Avenidas que já foi mãe de Criciúma, ganha capítulo em série de histórias do Sul</news:title>
-      <news:keywords>Araranguá, Curiosidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/alalunga-v-sete-dias-15-desaparecidos-familias-ato-quinta-itajai.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:00:00-03:00</news:publication_date>
-      <news:title>Alalunga V: Marinha suspende as buscas pelos 15 desaparecidos após sete dias; famílias fazem ato nesta quinta em Itajaí</news:title>
-      <news:keywords>Sul de SC, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-roubos-caem-53-por-cento-2026-balanco-9-bpm.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:00:00-03:00</news:publication_date>
-      <news:title>Criciúma registra queda de 53% nos roubos em 2026, segundo balanço do 9º Batalhão da Polícia Militar</news:title>
-      <news:keywords>Criciúma, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/alesc-praia-grande-capital-canyons-balonismo-morro-grande-paleotocas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:00:00-03:00</news:publication_date>
-      <news:title>Alesc aprova Praia Grande como Capital dos Canyons e do Balonismo e Morro Grande como Capital das Paleotocas</news:title>
-      <news:keywords>Praia Grande, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/direito-ulbra-torres-21-por-cento-melhores-enade-2025-18-rs.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:00:00-03:00</news:publication_date>
-      <news:title>Direito da Ulbra Torres fica entre os 21% mais bem avaliados do país no Enade 2025</news:title>
-      <news:keywords>Torres, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-ponto-facultativo-24-31-dezembro-decreto-188.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:00:00-03:00</news:publication_date>
-      <news:title>Santa Rosa do Sul decreta ponto facultativo nas repartições municipais em 24 e 31 de dezembro</news:title>
-      <news:keywords>Santa Rosa do Sul, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/casa-da-cultura-sombrio-850-alunos-21-oficinas-balanco-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00-03:00</news:publication_date>
-      <news:title>Casa da Cultura de Sombrio atende mais de 850 alunos em 21 oficinas em 2026</news:title>
-      <news:keywords>Sombrio, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ponte-boca-do-pique-meleiro-65-por-cento-conclusao-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00-03:00</news:publication_date>
-      <news:title>Ponte de Boca do Pique, em Meleiro, chega a 65% de execução e tem conclusão prevista para 2027</news:title>
-      <news:keywords>Meleiro, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/br-101-laguna-bloqueio-total-quinta-17-noite-icamento-vigas-passarela.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00-03:00</news:publication_date>
-      <news:title>BR-101 Sul terá bloqueio total em Laguna na noite de quinta (17) para içamento de vigas de passarela</news:title>
-      <news:keywords>Região, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/angel-dennis-emociona-seminario-internacional-desporto-escolar-meleiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:19:00-03:00</news:publication_date>
-      <news:title>Angel Dennis emociona público em Seminário Internacional do Desporto Escolar</news:title>
-      <news:keywords>Meleiro, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/celesc-reforca-rede-litoral-sul-verao-viaturas-gaivota-arroio-silva.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:00-03:00</news:publication_date>
-      <news:title>Celesc reforça rede elétrica do litoral Sul para o verão, com viaturas novas para Gaivota e Arroio do Silva</news:title>
-      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-sede-etapa-wsl-circuito-banco-brasil-surfe-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:00-03:00</news:publication_date>
-      <news:title>Torres vai sediar etapa da WSL no Circuito Banco do Brasil de Surfe 2027</news:title>
-      <news:keywords>Torres, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sc-monitoramento-alerta-vitima-violencia-domestica-tornozeleira.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:22:00-03:00</news:publication_date>
-      <news:title>Tecnologia que protege vidas: SC implanta monitoramento que alerta vítima e polícia em tempo real</news:title>
-      <news:keywords>Santa Catarina, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/operacao-bel-vivere-buscas-torres-afasta-prefeito-canoas-corrupcao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:00:00-03:00</news:publication_date>
-      <news:title>Operação Bel Vivere cumpre buscas em Torres e afasta prefeito de Canoas e outros dez agentes por 180 dias</news:title>
-      <news:keywords>Torres, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/cinfra-amesc-aprova-orcamento-20-milhoes-2027-assembleia-ermo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:00:00-03:00</news:publication_date>
-      <news:title>Consórcio rodoviário da AMESC aprova orçamento de R$ 20 milhões para 2027 em assembleia em Ermo</news:title>
-      <news:keywords>Ermo, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/morro-grande-sanciona-orcamento-47-milhoes-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:00:00-03:00</news:publication_date>
-      <news:title>Morro Grande sanciona orçamento de R$ 47 milhões para 2027</news:title>
-      <news:keywords>Morro Grande, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/alesc-aprova-aumento-37-subsidios-governador-vice-secretarios-sc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:25:00-03:00</news:publication_date>
-      <news:title>Alesc aprova aumento de 37% nos subsídios do governador, vice e secretários de SC</news:title>
-      <news:keywords>Santa Catarina, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/super-el-nino-james-hansen-alerta-2026-ano-mais-quente-metsul.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:00:00-03:00</news:publication_date>
-      <news:title>Super El Niño não é só natural e 2026 pode ser o ano mais quente já registrado, alerta James Hansen</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/medicos-hospital-regional-ararangua-vitoria-judicial-fgts-multas-simesc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:00:00-03:00</news:publication_date>
-      <news:title>Médicos do Hospital Regional de Araranguá garantem na Justiça indenização de 40% do FGTS e multas trabalhistas</news:title>
-      <news:keywords>Araranguá, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/geovana-benedet-zanette-presidente-camara-criciuma-2027-mesa-diretora.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:00:00-03:00</news:publication_date>
-      <news:title>Geovana Benedet Zanette é eleita presidente da Câmara de Criciúma para 2027</news:title>
-      <news:keywords>Criciúma, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-rede-municipal-selo-petronilha-mec-segunda-vez-educacao-antirracista.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:00:00-03:00</news:publication_date>
-      <news:title>Rede municipal de Criciúma recebe pela segunda vez o Selo Petronilha do MEC</news:title>
-      <news:keywords>Criciúma, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-de-torres-suspende-prazos-administrativos-20-dezembro-6-janeiro-decreto-1054.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres suspende prazos dos processos administrativos de 20 de dezembro a 6 de janeiro</news:title>
-      <news:keywords>Passo de Torres, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-de-torres-projeto-dragagem-desassoreamento-rio-mampituba-11-hectares.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres contrata projeto de desassoreamento e dragagem de 11 hectares do Rio Mampituba</news:title>
-      <news:keywords>Passo de Torres, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/seara-100-vagas-operador-producao-feiroes-gaivota-arroio-meleiro-ararangua-criciuma.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:00:00-03:00</news:publication_date>
-      <news:title>Seara abre 100 vagas de operador de produção e faz feirões de recrutamento na Gaivota, Arroio, Meleiro, Araranguá e Criciúma até sexta</news:title>
-      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-16.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C — quarta-feira, 16/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/defesa-civil-quarta-nuvens-chuva-intermitente-quinta-firme-sexta-temporais-35-graus-litoral-sul.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:00:00-03:00</news:publication_date>
-      <news:title>Defesa Civil prevê quarta de nuvens e chuva intermitente no litoral, quinta firme e sexta com temporais e até 35°C no Litoral Sul</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/tendencia-tempo-20-29-dezembro-chuva-temporais-litoral-sombrio-gaivota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T04:00:00-03:00</news:publication_date>
-      <news:title>Tendência de 20 a 29 de dezembro indica chuva e temporais isolados frequentes no litoral de Sombrio e Gaivota</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/camara-criciuma-aprova-multas-descarte-irregular-residuos-pl-84-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:00:00-03:00</news:publication_date>
-      <news:title>Câmara de Criciúma aprova multas de até 1.800 UFMs por descarte irregular de resíduos</news:title>
-      <news:keywords>Criciúma, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/uti-neonatal-hospital-materno-infantil-criciuma-reforma-1-8-milhao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T01:00:00-03:00</news:publication_date>
-      <news:title>UTI Neonatal do Hospital Materno Infantil Santa Catarina, em Criciúma, passa por reforma de R$ 1,8 milhão</news:title>
-      <news:keywords>Criciúma, Saúde</news:keywords>
-    </news:news>
-  </url>
-<url>
-    <loc>https://portal.livresom.com/noticias/torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:00:00-03:00</news:publication_date>
-      <news:title>Torres: Prefeitura atende das 7h às 13h nos dias 23 e 30 de dezembro e fecha nos dias 24 e 31</news:title>
-      <news:keywords>Torres, Cidade</news:keywords>
-    </news:news>
-  </url>
-<url>
-    <loc>https://portal.livresom.com/noticias/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:00:00-03:00</news:publication_date>
-      <news:title>Santa Catarina: coronel Emerson Fernandes é mantido no comando da Polícia Militar</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
     </news:news>
   </url>
 </urlset>
