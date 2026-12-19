@@ -1,0 +1,328 @@
+{
+  "fonte": "Portal LivreSom (céu calculado por efeméride)",
+  "data": "2026-12-20",
+  "ceu_do_dia": {
+    "lua": "Lua crescente gibosa em Touro (84% iluminada)",
+    "posicoes": {
+      "Sol": "Sol em Sagitário (28°)",
+      "Lua": "Lua em Touro (11°)",
+      "Mercúrio": "Mercúrio em Sagitário (22°)",
+      "Vênus": "Vênus em Escorpião (12°)",
+      "Marte": "Marte em Virgem (8°)",
+      "Júpiter": "Júpiter em Leão (27°)",
+      "Saturno": "Saturno em Áries (8°)",
+      "Urano": "Urano em Gêmeos (2°)",
+      "Netuno": "Netuno em Áries (1°)",
+      "Plutão": "Plutão em Aquário (5°)"
+    },
+    "aspectos": [
+      "Urano em sextil com Netuno",
+      "Lua em oposição com Vênus",
+      "Sol em trígono com Júpiter",
+      "Saturno em sextil com Plutão"
+    ],
+    "resumo": "Céu de 20/12/2026: Lua crescente gibosa em Touro, Sol em Sagitário (28°), Mercúrio em Sagitário (22°), Vênus em Escorpião (12°), Marte em Virgem (8°), Júpiter em Leão (27°), Saturno em Áries (8°). Aspectos fortes: Urano em sextil com Netuno; Lua em oposição com Vênus; Sol em trígono com Júpiter; Saturno em sextil com Plutão."
+  },
+  "signos": [
+    {
+      "slug": "aries",
+      "nome": "Áries",
+      "datas": "21/03 a 20/04",
+      "elemento": "Fogo",
+      "simbolo": "♈",
+      "abertura": "Áries é pioneiro, direto e dono de uma coragem que abre caminho onde os outros ainda estão pensando. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 2 (dinheiro e valores), seu regente Marte transita por Virgem: use a iniciativa para começar, mas conte até dez antes de responder no impulso — e cuidado com a pressa de resolver tudo na hora, que às vezes atropela quem está do lado.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa dos horizontes abrem cabeça e caminho: curso, viagem e plano para 2027 ganham forma se você escrever o primeiro passo. Júpiter na sua casa do prazer aumenta alegria, romance e sorte em criação: aproveite, sem apostar o que faz falta."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa da intimidade aprofunda o desejo e a confiança a dois: conversa sobre dinheiro e planos em comum aproxima mais que presente. Ciúme, hoje, só atrapalha."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente acende sua casa do dinheiro: vontade de comprar conforto e segurança. Confira o saldo antes do impulso e transforme a vontade em plano — guardar um pouco hoje rende tranquilidade na virada do ano. Marte na sua casa da rotina e da saúde pede movimento e método: arrume a agenda, cuide de inflamação e dor repetida e não trabalhe no automático até se esgotar."
+        }
+      ],
+      "cor": "laranja",
+      "numero_sorte": 61,
+      "bicho": "tigre"
+    },
+    {
+      "slug": "touro",
+      "nome": "Touro",
+      "datas": "21/04 a 20/05",
+      "elemento": "Terra",
+      "simbolo": "♉",
+      "abertura": "Touro é firme, paciente e construtor: quando decide, ninguém tira você do rumo, e seu gosto pelo conforto é levado a sério. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 1 (identidade e corpo), seu regente Vênus transita por Escorpião: segure o que é sólido, mas aceite ajustar a rota sem sentir que perdeu — e cuidado com a teimosia de não mudar de ideia nem quando o cenário já mudou.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa da intimidade pedem conversa franca sobre dinheiro a dois, herança ou dívida: clareza hoje evita ressentimento depois. Júpiter na sua casa da família traz expansão em casa — visita, reforma ou boa notícia de parente. Acolha sem virar banco da família."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa das parcerias favorece casamento, sociedade e acordo: quem tem alguém colhe cumplicidade; quem negocia, fecha trato bom. Só não prometa o que não vai cumprir."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente passa pelo seu signo e deixa as emoções à flor da pele: você sente tudo mais forte e reage mais rápido. Aja a seu favor cuidando da imagem e do corpo logo cedo, sem decidir nada importante no calor do momento. Marte na sua casa do prazer põe fogo na diversão e no romance: energia boa para esporte e criação, ruim para aposta e exagero. Divirta-se sem se machucar."
+        }
+      ],
+      "cor": "roxo",
+      "numero_sorte": 9,
+      "bicho": "jacaré"
+    },
+    {
+      "slug": "gemeos",
+      "nome": "Gêmeos",
+      "datas": "21/05 a 20/06",
+      "elemento": "Ar",
+      "simbolo": "♊",
+      "abertura": "Gêmeos é curioso, rápido de raciocínio e com uma conversa que prende qualquer roda. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 12 (descanso e bastidores), seu regente Mercúrio transita por Sagitário: escolha duas frentes do dia e feche essas antes de abrir outra — e cuidado com a dispersão de querer abraçar dez assuntos e terminar nenhum.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa das parcerias põem o diálogo a dois e os contratos em destaque: ouça o outro lado antes de fechar questão. Júpiter na sua casa das conversas multiplica contatos e aprendizado: uma conversa de hoje pode virar renda ou parceria."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa da rotina pede prazer no cotidiano: um almoço caprichado, roupa bonita para trabalhar e gentileza com colegas. Amor também se faz de cuidado repetido todo dia."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente pede recolhimento na sua casa dos bastidores: cansaço acumulado e assunto não dito pesam. Descanse sem culpa, evite multidão e guarde energia — amanhã você rende o dobro. Marte na sua casa da família pode esquentar discussão doméstica antiga: conserte o que está quebrado em casa e escolha a conversa, não o grito, com quem mora com você."
+        }
+      ],
+      "cor": "roxo",
+      "numero_sorte": 41,
+      "bicho": "jacaré"
+    },
+    {
+      "slug": "cancer",
+      "nome": "Câncer",
+      "datas": "21/06 a 21/07",
+      "elemento": "Água",
+      "simbolo": "♋",
+      "abertura": "Câncer é protetor, intuitivo e com memória afetiva que guarda cada detalhe de quem ama. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 11 (amizades e projetos), seu regente Lua transita por Touro: diga o que sente com palavras simples em vez de esperar que adivinhem — e cuidado com o recolhimento quando se sente magoado, que vira silêncio difícil de decifrar.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa da rotina pedem método: lista, horário e exame em dia. Quem organiza o dia não é engolido por ele. Júpiter na sua casa do dinheiro abre chance de ganho, com risco de gastar como se já tivesse recebido: receba primeiro, comemore depois."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa do prazer acende o romance e a vontade de celebrar: para quem tem alguém, é dia de namorar dentro da rotina; para quem está só, de se divertir sem cobrança e deixar a vida surpreender."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente agita sua casa das amizades e dos projetos: convite de grupo e ideia coletiva ganham força. Some com gente que soma, mas não assuma compromisso só para agradar a turma. Marte na sua casa das conversas afia a língua: defenda seu ponto com firmeza e sem ironia, e cuidado redobrado no trânsito e nas mensagens enviadas com raiva."
+        }
+      ],
+      "cor": "turquesa",
+      "numero_sorte": 42,
+      "bicho": "águia"
+    },
+    {
+      "slug": "leao",
+      "nome": "Leão",
+      "datas": "22/07 a 22/08",
+      "elemento": "Fogo",
+      "simbolo": "♌",
+      "abertura": "Leão é orgulhoso no melhor sentido, líder nato, generoso e feito para brilhar sem pedir licença. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 10 (carreira e imagem pública), seu regente Sol transita por Sagitário: lidere pelo exemplo e divida o palco: reconhecimento dividido volta dobrado — e cuidado com a vaidade ferida, que transforma crítica pequena em questão de honra.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa do prazer favorecem apresentação, criação e conversa leve com filhos e com quem você ama: mostre o que sabe fazer. Júpiter na sua casa da identidade amplia confiança e presença: assuma o protagonismo sem arrogância."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa da família enche o lar de aconchego: receber gente querida, cozinhar junto ou arrumar a casa a dois fortalece o vínculo mais que qualquer programa caro."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente sobe à sua casa da carreira: chefia, cliente e público enxergam você com mais nitidez. Entregue o prometido, apareça sem arrogância e deixe o resultado falar por você. Marte na sua casa do dinheiro acelera ganhos e gastos na mesma medida: trabalhe pelo extra, mas trave o cartão antes da compra por impulso."
+        }
+      ],
+      "cor": "prata",
+      "numero_sorte": 76,
+      "bicho": "veado"
+    },
+    {
+      "slug": "virgem",
+      "nome": "Virgem",
+      "datas": "23/08 a 22/09",
+      "elemento": "Terra",
+      "simbolo": "♍",
+      "abertura": "Virgem é preciso, observador e dono de um senso prático que arruma o que os outros nem viram bagunçado. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 9 (estudos e horizontes), seu regente Mercúrio transita por Sagitário: capriche no essencial e deixe o detalhe imperfeito passar hoje — e cuidado com a autocrítica dura e a mania de corrigir todo mundo.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa da família trazem conversa importante para dentro de casa: documento, imóvel ou decisão doméstica pede atenção e diálogo. Júpiter na sua casa dos bastidores protege em silêncio: ajuda inesperada e fé renovada chegam sem alarde."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa das conversas deixa sua palavra macia e convincente: declaração, pedido de desculpa ou conversa com quem você ama flui melhor hoje. Escreva o que sente, nem que seja num bilhete."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente abre sua casa dos horizontes: vontade de viajar, estudar ou mudar de ares. Planeje a escapada de fim de ano com pé no chão e aproveite para aprender algo que abra porta em 2027. Marte na sua casa da identidade dá gás e coragem, mas também pavio curto: gaste a energia em exercício e tarefa física antes de discutir com alguém."
+        }
+      ],
+      "cor": "laranja",
+      "numero_sorte": 97,
+      "bicho": "águia"
+    },
+    {
+      "slug": "libra",
+      "nome": "Libra",
+      "datas": "23/09 a 22/10",
+      "elemento": "Ar",
+      "simbolo": "♎",
+      "abertura": "Libra é diplomata, elegante e com senso de justiça que busca equilíbrio em qualquer relação. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 8 (intimidade e dinheiro a dois), seu regente Vênus transita por Escorpião: decida com o coração e sustente a escolha sem pedir votação — e cuidado com a indecisão de pesar tanto os lados que o momento passa.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa das conversas deixam sua mente rápida e sua palavra certeira: bom dia para vender ideia, estudar e resolver papelada. Júpiter na sua casa das amizades traz apoio de grupo e projeto coletivo com futuro: some forças."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa do dinheiro adoça as finanças e o paladar: bom dia para negociar preço e para um prazer simples a dois ou em família, sem estourar o orçamento das festas."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente toca sua casa da intimidade e do dinheiro a dois: conta compartilhada, dívida ou assunto guardado pede conversa franca. Transparência hoje evita desconfiança amanhã; no afeto, profundidade vale mais que quantidade. Marte na sua casa dos bastidores trabalha escondido: irritação sem motivo aparente pede sono, água e pausa. Não desconte em quem não tem nada com isso."
+        }
+      ],
+      "cor": "azul",
+      "numero_sorte": 68,
+      "bicho": "jacaré"
+    },
+    {
+      "slug": "escorpiao",
+      "nome": "Escorpião",
+      "datas": "23/10 a 21/11",
+      "elemento": "Água",
+      "simbolo": "♏",
+      "abertura": "Escorpião é intenso, estratégico e dono de uma força silenciosa que renasce de qualquer queda. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 7 (parcerias e casamento), seu regente Marte transita por Virgem: use a intensidade para transformar, não para controlar — e cuidado com o ciúme e a desconfiança que guardam mágoa por tempo demais.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa do dinheiro iluminam orçamento e preço: renegocie, compare e coloque no papel quanto entra e quanto sai nas festas. Júpiter na sua casa da carreira projeta seu nome: aceite o desafio visível e entregue com capricho."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa da identidade deixa você mais atraente e magnético, casado ou não: cuide da aparência por prazer, não por obrigação, e receba o carinho de quem está ao seu lado sem desconfiar."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente cai na sua casa das parcerias: o outro — cônjuge, sócio ou cliente — vira espelho do seu humor. Negocie com calma, cumpra o combinado e não transforme divergência pequena em disputa de ego. Marte na sua casa das amizades agita o grupo e pode gerar atrito por liderança: proponha o plano, ouça a turma e não transforme projeto coletivo em palco solo."
+        }
+      ],
+      "cor": "roxo",
+      "numero_sorte": 73,
+      "bicho": "borboleta"
+    },
+    {
+      "slug": "sagitario",
+      "nome": "Sagitário",
+      "datas": "22/11 a 21/12",
+      "elemento": "Fogo",
+      "simbolo": "♐",
+      "abertura": "Sagitário é otimista, franco e aventureiro, com uma fé na vida que contagia quem está perto. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 6 (rotina e saúde), seu regente Júpiter transita por Leão: mire longe, mas entregue o combinado de hoje antes de mirar o próximo — e cuidado com o exagero de prometer mais do que o dia comporta.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa da identidade põem você no centro das decisões: fale de si com clareza e assine só o que leu. Júpiter na sua casa dos horizontes é convite aberto a viajar, estudar e pensar grande para 2027."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa dos bastidores pede amor em voz baixa: gesto discreto, perdão silencioso e tempo a sós com quem você ama valem mais que exposição. Cuide também do seu coração cansado."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente cobra sua casa da rotina e da saúde: corpo pede ritmo, comida de verdade e sono. Organize a agenda do dia em blocos curtos e não pule refeição por causa de correria dos outros. Marte na sua casa da carreira empurra você para a frente: assuma a tarefa difícil e mostre serviço, sem passar por cima de colega para aparecer."
+        }
+      ],
+      "cor": "prata",
+      "numero_sorte": 56,
+      "bicho": "borboleta"
+    },
+    {
+      "slug": "capricornio",
+      "nome": "Capricórnio",
+      "datas": "22/12 a 20/01",
+      "elemento": "Terra",
+      "simbolo": "♑",
+      "abertura": "Capricórnio é disciplinado, ambicioso e construtor de longo prazo: você sobe a montanha sem fazer barulho. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 5 (prazer, filhos e criação), seu regente Saturno transita por Áries: trabalhe firme e permita-se uma pausa sem culpa — e cuidado com a dureza consigo mesmo, que cobra resultado até no descanso.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa dos bastidores pedem silêncio produtivo: revise, planeje longe do barulho e guarde a novidade até ela estar pronta. Júpiter na sua casa da intimidade e do dinheiro a dois pode trazer recurso compartilhado ou alívio de dívida: trate com transparência."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa das amizades aquece o convívio: reencontro, festa de grupo e apoio de amigo antigo. Quem tem alguém, inclua a pessoa na turma; quem está só, aceite o convite."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente ilumina sua casa do prazer e da criação: vontade de se divertir, namorar o momento e mostrar o que você sabe fazer. Brinque com os filhos, crie alguma coisa e aceite o elogio sem se encolher. Marte na sua casa dos horizontes dá vontade de ir longe e defender ideia com unhas e dentes: viaje com revisão feita e debata sem virar dono da verdade."
+        }
+      ],
+      "cor": "rosa",
+      "numero_sorte": 54,
+      "bicho": "cobra"
+    },
+    {
+      "slug": "aquario",
+      "nome": "Aquário",
+      "datas": "21/01 a 19/02",
+      "elemento": "Ar",
+      "simbolo": "♒",
+      "abertura": "Aquário é original, humanitário e à frente do seu tempo, com ideias que ninguém mais teve. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 4 (casa e família), seu regente Saturno transita por Áries: defenda sua ideia, mas escute quem vive o problema de perto — e cuidado com o distanciamento frio quando o assunto pede coração, não só lógica.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa das amizades e projetos favorecem ideia em grupo e contato que vira oportunidade: compartilhe o plano com gente certa. Júpiter na sua casa das parcerias favorece casamento, sociedade e cliente grande: compromisso assumido hoje tem fôlego longo."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa da carreira melhora sua imagem diante de chefia e clientes: simpatia abre porta que currículo sozinho não abre. Em casa, compartilhe a conquista com quem torce por você."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente mexe com sua casa e sua família: assunto doméstico pede atenção e acolhimento. Arrume um canto, ligue para quem faz falta e não deixe mágoa antiga ditar o clima do fim de semana. Marte na sua casa da intimidade e das dívidas pede coragem para encarar conta e assunto espinhoso: pague, negocie e fale a verdade, sem transformar ciúme em controle."
+        }
+      ],
+      "cor": "turquesa",
+      "numero_sorte": 50,
+      "bicho": "touro"
+    },
+    {
+      "slug": "peixes",
+      "nome": "Peixes",
+      "datas": "20/02 a 20/03",
+      "elemento": "Água",
+      "simbolo": "♓",
+      "abertura": "Peixes é sensível, compassivo e dono de uma imaginação que enxerga o que não foi dito. Hoje, com a Lua crescente gibosa em Touro (84% iluminada) na sua casa 3 (conversas e deslocamentos), seu regente Júpiter transita por Leão: sonhe, mas ancore o dia em uma tarefa concreta terminada — e cuidado com a fuga para o mundo da lua quando a realidade aperta.",
+      "topicos": [
+        {
+          "rotulo": "Trabalho e dinheiro",
+          "texto": "Sol e Mercúrio na sua casa da carreira deixam sua competência visível: apresente resultado, peça o que merece e cuide da reputação nas redes. Júpiter na sua casa da rotina melhora trabalho e saúde se você não exagerar na carga: oportunidade vem para quem está organizado."
+        },
+        {
+          "rotulo": "Amor e família",
+          "texto": "Vênus na sua casa dos horizontes traz encanto por gente e cultura de longe: planejar viagem a dois ou em família, ou estudar algo bonito, alimenta o coração e a relação."
+        },
+        {
+          "rotulo": "Saúde e sorte",
+          "texto": "A Lua crescente movimenta sua casa das conversas: recado, visita curta e notícia de irmão ou vizinho pedem resposta. Fale claro e ouça até o fim; uma conversa de hoje resolve o que mensagens soltas não resolveram. Marte na sua casa das parcerias testa a paciência com cônjuge, sócio ou cliente: divergência se resolve com regra clara, não com queda de braço."
+        }
+      ],
+      "cor": "lilás",
+      "numero_sorte": 11,
+      "bicho": "vaca"
+    }
+  ]
+}
