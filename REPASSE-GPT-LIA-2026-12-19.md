@@ -18,3 +18,10 @@ Maikon perguntou se as alterações de banner e afins seriam comunicadas ao GPT 
 - Não republicar preços em Anuncie/kit público.
 - Integração do player compacto aos modelos é frente técnica futura, com as preservações acima.
 - Qualquer divergência visual no celular do Maikon prevalece sobre conferência desktop.
+
+## Atualização 16:47 — consolidação do dia (Muse)
+
+- **Horóscopo concluído** no padrão novo (item 7 acima já não é “em andamento”): céu real por efeméride + fontes reais só como referência, personalidade de cada signo + orientação, amor neutro casados/solteiros, card clean curto com seções ❤️ Amor / 💼 Trabalho e dinheiro / 🍀 Saúde e sorte, botão de áudio visível, HOJE/AMANHÃ, compartilhar no Status por vídeo vertical do signo (logo + endereço do Portal, partes ≤58s; sem botão de compartilhar áudio). Taróloga nomeada pelo Maikon: **Madame Astra** — assinatura, fechamento de áudio e rotina nesse nome. Botão de amanhã só “Ouvir”, com a voz de amanhã gravada já hoje e reaproveitada amanhã.
+- **YouTube:** CTA de inscrição no ponto de retenção/duração média (provisório ~1/3), promessa de futuro, tela final/card; padrão e cron 20h30 atualizados. Vídeo publicado intocado.
+- **Regras:** LOG-REGRAS-PORTAL.md atualizado (horóscopo Madame Astra + seção de regras permanentes de 19/12). Log Mestre consolidado sem duplicar entradas do dia.
+- **Pedidos adicionais:** não voltar horóscopo para fonte de gíria de conquista nem texto genérico; não remover botão de áudio/seções do card; não republicar preços públicos; manter imagem no rodapé e redes fora do banner.
