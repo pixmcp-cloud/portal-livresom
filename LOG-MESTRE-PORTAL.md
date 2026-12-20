@@ -5720,3 +5720,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Não publicado. Verificador oficial acusa falhas preexistentes de identidade e acessibilidade na matéria de Criciúma sobre a Praça da Resistência Democrática. Confirmado no estado-base e na versão candidata; não incluída correção alheia ao escopo.
 
 - Refinamento solicitado às 16h19: remova moldura externa e botão grande; o card abre Colunistas, e o X fica sobre a arte. No teste móvel em 390 px, a altura passou de 319 para 218 px, com clique no retrato abrindo Colunistas, X sem navegação e intervalo de 60 minutos preservado. QA isolado, não publicado.
+
+- Complemento da ordem às 16h23: toque ou clique fora da arte fecha o pop-up, sem navegar nem acionar o conteúdo por baixo; continuam valendo o X, Escape, clique na arte e limite de uma hora. Em QA isolado, sem publicação.

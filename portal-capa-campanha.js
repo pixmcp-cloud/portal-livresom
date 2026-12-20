@@ -44,5 +44,26 @@
     dialog.showModal();
     localStorage.setItem(key, String(Date.now()));
   } catch (_) { if (dialog.open) dialog.close(); dialog.remove(); return; }
+  // O fundo do dialog retargeta o evento para o próprio dialog.
+  // Exija que o gesto comece e termine fora; arrastar a partir da arte não fecha.
+  const isBackdrop = event => {
+    if (event.target !== dialog) return false;
+    const {left, top, right, bottom} = dialog.getBoundingClientRect();
+    return event.clientX < left || event.clientX >= right ||
+           event.clientY < top || event.clientY >= bottom;
+  };
+  let pressedOutside = false;
+  dialog.addEventListener('pointerdown', event => {
+    pressedOutside = event.isPrimary && event.button === 0 && isBackdrop(event);
+  });
+  dialog.addEventListener('pointercancel', () => { pressedOutside = false; });
+  dialog.addEventListener('click', event => {
+    const dismiss = pressedOutside && isBackdrop(event);
+    pressedOutside = false;
+    if (!dismiss || !dialog.open) return;
+    event.preventDefault();
+    event.stopPropagation();
+    dialog.close();
+  });
   dialog.addEventListener('close', () => dialog.remove(), { once: true });
 })();
