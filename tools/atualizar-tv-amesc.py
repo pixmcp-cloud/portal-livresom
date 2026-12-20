@@ -15,6 +15,7 @@ def key(x): return x['platform'],x['id']
 def link(p,i):
     if p=='youtube' and re.fullmatch(r'[A-Za-z0-9_-]{11}',i): return 'https://www.youtube.com/watch?v='+i
     if p=='instagram' and re.fullmatch(r'[A-Za-z0-9_-]{5,32}',i): return 'https://www.instagram.com/reel/'+i+'/'
+    if p=='facebook' and re.fullmatch(r'\d{5,25}',i): return 'https://www.facebook.com/reel/'+i+'/'
     raise ValueError('identificador inválido')
 def thumbnail(x):
     # Capa sempre (ordem Maikon 14/12/2026): YouTube usa a thumbnail real do vídeo;
@@ -28,7 +29,7 @@ def validate(x,now):
         if not isinstance(x.get(k),str) or not x[k].strip(): raise ValueError('campo inválido '+k)
     link(*key(x))
     if date(x['published'])>now: raise ValueError('data futura')
-    if not isinstance(x.get('embed'),bool) or (x['platform']=='instagram' and x['embed']): raise ValueError('embed inválido')
+    if not isinstance(x.get('embed'),bool) or (x['platform'] in ('instagram','facebook') and x['embed']): raise ValueError('embed inválido')
 def get(url):
     req=urllib.request.Request(url,headers={'User-Agent':'PortalLivreSom-TV/1.0'})
     with urllib.request.urlopen(req,timeout=8) as r:
