@@ -11,19 +11,13 @@
   if (['busca', 'categoria', 'cidade', 'city', 'dia'].some(key => params.has(key))) return;
   // Não apresentar outra caixa modal sobre um aviso ativo da capa.
   if (document.querySelector('dialog[open]')) return;
-  // Uma atualização explícita da capa pode mostrar a campanha novamente.
-  const navigation = window.performance?.getEntriesByType?.('navigation')?.[0];
-  const reloading = navigation ? navigation.type === 'reload' : window.performance?.navigation?.type === 1;
-  const key = 'lv-capa-colunistas-dia-v1';
-  let today;
+  // Uma exibição por hora neste navegador, inclusive após recarregar.
+  // Sem armazenamento persistente, não arriscar reabrir a cada visita.
+  const key = 'lv-capa-colunistas-visto-v2', hour = 60 * 60 * 1000;
   try {
-    const dateParts = new Intl.DateTimeFormat('pt-BR', {
-      timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit'
-    }).formatToParts(new Date());
-    today = ['year', 'month', 'day']
-      .map(type => dateParts.find(part => part.type === type).value).join('-');
-    if (!reloading && localStorage.getItem(key) === today) return;
-  } catch (_) { if (!reloading) return; } // Sem persistência, só no recarregamento explícito.
+    const last = Number(localStorage.getItem(key));
+    if (last > 0 && Date.now() - last < hour) return;
+  } catch (_) { return; }
   const dialog = document.createElement('dialog');
   dialog.id = 'lv-capa-campanha';
   dialog.setAttribute('aria-labelledby', 'lv-capa-campanha-chamada');
@@ -47,7 +41,9 @@
       <span class="lv-capa-campanha-cta">Ver colunistas <span aria-hidden="true">›</span></span>
     </a>`;
   document.body.appendChild(dialog);
-  try { localStorage.setItem(key, today); } catch (_) { if (!reloading) { dialog.remove(); return; } }
-  try { dialog.showModal(); } catch (_) { dialog.remove(); return; }
+  try {
+    dialog.showModal();
+    localStorage.setItem(key, String(Date.now()));
+  } catch (_) { if (dialog.open) dialog.close(); dialog.remove(); return; }
   dialog.addEventListener('close', () => dialog.remove(), { once: true });
 })();

@@ -52,8 +52,10 @@ A conferência visual ocorre no [Portal LivreSom publicado](https://portal.livre
 
 **Elementos protegidos da capa vigente:** grade de notícias em duas colunas no celular com foto no topo, sem oferta avulsa com preços; pop-up dos colunistas, banners, carrossel, quatro atalhos de serviços e rodapé. Preserve a disposição e as versões da `main`; não reconstrua por descrição.
 
-**Exceções pontuais autorizadas em 19/12 às 15h09–15h11 (Brasília):** atualizar a capa volta a mostrar o pop-up dos colunistas; a limitação diária permanece para visitas sem recarga. Somente no card Alpha, coração ao lado do título no canto superior direito e os três botões (Ler matéria, Ouvir notícia, Compartilhar) lado a lado, em verde mais claro. O restante segue congelado.
+**Exceções pontuais autorizadas em 19/12 às 15h09–15h11 (Brasília):** a regra de recarga do pop-up foi substituída pela ordem de 20/12 descrita abaixo. Somente no card Alpha, coração ao lado do título no canto superior direito e os três botões (Ler matéria, Ouvir notícia, Compartilhar) lado a lado, em verde mais claro. O restante segue congelado.
 
+
+**Ordem pontual do Maikon, 20/12 às 16h11 (Brasília):** pop-up dos colunistas mais compacto na abertura da capa, no máximo uma vez a cada 60 minutos por navegador; recarregar não reinicia o intervalo. Aviso vencido não pode continuar como destaque fixo; preservar artigo e URL no arquivo. Encurtar apenas títulos de exibição aprovados na grade, sem mexer em matérias, links, carrossel, áudio ou publicidade. Os cartões dinâmicos são montados na edição exibida, mantendo o catálogo e o arquivo.
 
 ## Padrão oficial · Player nas páginas das notícias
 
