@@ -701,4 +701,12 @@
       <news:title>Meleiro: Proerd forma 77 alunos das escolas municipais; veja como foi a formatura</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-20T00:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva: princípio de incêndio em sistema de energia solar mobiliza bombeiros no Jardim Atlântico</news:title>
+    </news:news>
+  </url>
 </urlset>

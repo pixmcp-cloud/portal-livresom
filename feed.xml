@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 19 Dec 2026 23:00:58 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 00:03:38 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Arroio do Silva: princípio de incêndio em sistema de energia solar mobiliza bombeiros no Jardim Atlântico</title>
+<link>https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Segurança</category>
+<category>Balneário Arroio do Silva</category>
+<description>Fogo começou na caixa de disjuntores de galpão em construção na Rua Agenor Joaquim Matos, na sexta-feira (18); trabalhadores e vizinhos controlaram as chamas e ninguém ficou ferido. Um princípio de incêndio em um galpão em construção mobilizou o Corpo de Bombeiros Militar de Araranguá na sexta-feira (18), por volta das 12h09, na Rua Agenor Joaquim Matos, no bairro Jardim Atlântico, em Balneário Arroio do Silva. As chamas atingiram a caixa de disjuntores e a fiação do quadro elétrico do sistema de energia solar do imóvel, de aproximadamente 700 metros quadrados.</description>
+<enclosure url="https://portal.livresom.com/images/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.webp" length="116696" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Meleiro: Novo Paraíso vence o Guarani de Torres nos pênaltis e é tetracampeão do Regional da LAVM</title>
 <link>https://portal.livresom.com/noticias/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.html</link>
@@ -599,18 +611,6 @@
 <description>Repasse extraordinário em parcela única, previsto para dezembro, faz parte de investimento de R$ 7,28 milhões em 65 municípios gaúchos prioritários. ⏳ Validade deste serviço: repasse previsto para dezembro de 2026, com prazo de execução de 12 meses a partir da transferência (Portaria SES nº 977/2026). Depois disso, confira a prestação de contas do município.</description>
 <enclosure url="https://portal.livresom.com/images/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.webp" length="74940" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bom dia, AMESC: sexta de calor de até 35°C e temporais à tarde no Litoral Sul — sexta-feira, 18/12</title>
-<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-18.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-18.html</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Defesa Civil mantém aviso de temporais de sexta ao meio-dia a sábado à noite; agenda de Sombrio e Balneário Gaivota, manchetes da madrugada e serviço do dia. Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta sexta-feira, 18 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-18.webp" length="40964" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-18.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

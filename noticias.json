@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros",
+    "titulo": "Balneário Arroio do Silva: princípio de incêndio em sistema de energia solar mobiliza bombeiros no Jardim Atlântico",
+    "subtitulo": "Fogo começou na caixa de disjuntores de galpão em construção na Rua Agenor Joaquim Matos, na sexta-feira (18); trabalhadores e vizinhos controlaram as chamas e ninguém ficou ferido",
+    "resumo": "Princípio de incêndio no quadro elétrico de energia solar de um galpão em construção mobilizou os bombeiros de Araranguá no Jardim Atlântico, em Balneário Arroio do Silva; ninguém ficou ferido",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "data": "2026-12-20",
+    "hora": "00:00",
+    "ordem": 307,
+    "img_alt": "Quadro elétrico com disjuntores e fiação chamuscada dentro de galpão em construção, com extintor vermelho ao lado",
+    "fonte_nome": "Corpo de Bombeiros Militar de Santa Catarina",
+    "label": "Segurança · Balneário Arroio do Silva · 20/12, 00:00",
+    "corpo": [
+      "Um princípio de incêndio em um galpão em construção mobilizou o Corpo de Bombeiros Militar de Araranguá na sexta-feira (18), por volta das 12h09, na Rua Agenor Joaquim Matos, no bairro Jardim Atlântico, em Balneário Arroio do Silva. As chamas atingiram a caixa de disjuntores e a fiação do quadro elétrico do sistema de energia solar do imóvel, de aproximadamente 700 metros quadrados.",
+      "Segundo o Corpo de Bombeiros, o sistema de energia solar havia sido instalado recentemente e conectado à rede poucas horas antes do incêndio, conforme relatou o responsável pela obra. Quando a guarnição chegou ao local, trabalhadores e vizinhos já haviam controlado o fogo com baldes de água. Ninguém ficou ferido, e o imóvel estava desocupado por ainda estar em construção.",
+      "Os bombeiros avaliaram o local, orientaram o responsável e deixaram a área em segurança. O caso serve de alerta para quem instala energia solar em casa ou na empresa: quadro elétrico, disjuntores e fiação precisam ser dimensionados e conferidos por profissional habilitado antes da ligação à rede, e qualquer cheiro de queimado, faísca ou aquecimento no quadro deve ser tratado como emergência, com acionamento imediato pelo telefone 193.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Corpo de Bombeiros Militar de Santa Catarina e do 2Linhas. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.mp3"
+  },
+  {
     "slug": "meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis",
     "titulo": "Meleiro: Novo Paraíso vence o Guarani de Torres nos pênaltis e é tetracampeão do Regional da LAVM",
     "subtitulo": "Final de volta terminou empatada em 1 a 1 neste sábado (19), no Estádio Ézio Pelegrini, e o título foi decidido nas penalidades, com festa da torcida do Novo Paraíso",
@@ -9101,25 +9137,27 @@
   },
   {
     "slug": "natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta",
-    "titulo": "Natal Encantado de Sombrio terá show do Dazaranha no dia 20 de dezembro, na Rua Coberta",
-    "subtitulo": "Atração nacional restante da programação natalina do município; abertura foi em 27 de novembro e Guilherme e Benuto se apresentaram em 6 de dezembro",
+    "titulo": "Sombrio: Natal Encantado fecha neste domingo (20) na Rua Coberta, com Dazaranha às 22h; veja os horários",
+    "subtitulo": "Programação do último dia tem Som Bateras às 11h, Helinho e Banda às 20h e o show do Dazaranha às 22h, na Rua Coberta, no Centro de Sombrio",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "categoria": "Cultura",
     "categoria_key": "cultura",
     "data": "2026-12-12",
     "hora": "21:00",
-    "resumo": "Atração nacional restante da programação natalina do município; abertura foi em 27 de novembro e Guilherme e Benuto se apresentaram em 6 de dezembro",
+    "resumo": "O Natal Encantado de Sombrio termina neste domingo (20), na Rua Coberta: Som Bateras às 11h, Helinho e Banda às 20h e Dazaranha às 22h",
     "imagem": "natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta-v2.webp",
     "img_w": 1200,
     "img_h": 800,
     "imagem_credito": "Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "corpo": [
-      "⏳ Validade deste aviso: show previsto para 20 de dezembro de 2026, na Rua Coberta, em Sombrio (Jornal do Mar). O horário da apresentação não foi informado na divulgação; depois dessa data, considere o aviso encerrado e confira a programação mais recente.",
+      "⏳ Validade deste aviso: programação de domingo, 20 de dezembro de 2026, na Rua Coberta, em Sombrio (programação oficial do Natal Encantado). Depois dessa data, considere o aviso encerrado e confira a programação mais recente.",
+      "Atualização — 20/12/2026 hr00:00: a programação oficial do encerramento do Natal Encantado, neste domingo (20), na Rua Coberta, no Centro de Sombrio, tem Som Bateras às 11h, Helinho e Banda às 20h e o show da banda Dazaranha às 22h. É o último dia da programação natalina do município, aberta em 27 de novembro. O Portal LivreSom atualizará esta matéria se houver mudança de horário ou de local por causa do tempo.",
       "O Natal Encantado 2026 de Sombrio terá como atração nacional o show da banda Dazaranha, marcado para o dia 20 de dezembro, na Rua Coberta. A informação consta da programação natalina divulgada pelo Jornal do Mar no fim de novembro.",
       "A programação foi aberta em 27 de novembro, na Avenida Getúlio Vargas, com a chegada do Papai Noel, desfile e show de Nanda Virtuoso. No dia 6 de dezembro, a dupla Guilherme e Benuto se apresentou no Espaço Multiuso Deldi Garcia.",
-      "Além dos shows nacionais, a agenda natalina do município prevê apresentações de corais, espetáculos natalinos, mostra de dança, corrida noturna e shows de artistas regionais. O Portal LivreSom recomenda confirmar o horário do show do dia 20 nos canais oficiais da Prefeitura de Sombrio antes de sair de casa."
+      "Além dos shows nacionais, a agenda natalina do município prevê apresentações de corais, espetáculos natalinos, mostra de dança, corrida noturna e shows de artistas regionais. O Portal LivreSom recomenda confirmar o horário do show do dia 20 nos canais oficiais da Prefeitura de Sombrio antes de sair de casa.",
+      "Por Maikon Cristian — Portal LivreSom. Narração: repórter do Portal LivreSom."
     ],
     "fonte_nome": "Jornal do Mar",
     "fonte_url": "https://jornaldomar.com.br/noticias/cidades-da-regiao-anunciam-programacao-de-natal-enquanto-torres-aguarda-definicao-sobre-decoracao",
@@ -9129,7 +9167,8 @@
     "img_alt": "Show ao ar livre em rua coberta decorada de Natal, com palco e público de costas",
     "label": "Cultura · Sombrio · 12/12, 21:00",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "audio": "natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta-v2.mp3"
   },
   {
     "slug": "prefeitura-sombrio-turno-unico-ate-31-janeiro-2027",
