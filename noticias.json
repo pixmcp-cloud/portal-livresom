@@ -35,6 +35,41 @@
     "fixado": true
   },
   {
+    "slug": "criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue",
+    "titulo": "Criciúma: HEMOSC abre nas vésperas de Natal e Ano Novo; veja o horário para doar sangue",
+    "subtitulo": "Unidade da Avenida Centenário, na Santa Bárbara, atende doadores agendados das 7h30 às 12h nos dias 24 e 31 de dezembro",
+    "resumo": "O HEMOSC de Criciúma abre nas manhãs de 24 e 31 de dezembro, das 7h30 às 12h, para doadores agendados; agendamento pelo site do HEMOSC ou pelo telefone (48) 3444-7410",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-20",
+    "hora": "11:00",
+    "ordem": 314,
+    "img_alt": "Doadora de sangue em cadeira de coleta de hemocentro decorado para o Natal, acompanhada por profissional de saúde",
+    "fonte_nome": "Governo de Santa Catarina / HEMOSC e Prefeitura de Criciúma",
+    "label": "Saúde · Criciúma · 20/12, 11:00",
+    "corpo": [
+      "⏳ Validade deste aviso: atendimento nas vésperas de Natal e de Ano Novo, dias 24 e 31 de dezembro de 2026, das 7h30 às 12h, no HEMOSC de Criciúma (Governo de Santa Catarina/HEMOSC). Depois dessas datas, considere o aviso encerrado e confira o horário mais recente.",
+      "Serviço — onde: HEMOSC de Criciúma, na Avenida Centenário, bairro Santa Bárbara. Quando: dias 24 e 31 de dezembro, das 7h30 às 12h, só para pessoas agendadas. Quanto custa: a doação é gratuita. Como o morador acessa: agendando pelo site hemosc.org.br, na área de agendamento de doação, ou pelo telefone (48) 3444-7410.",
+      "Quem mora em Criciúma e na região da AMESC e quer doar sangue nas festas de fim de ano terá duas manhãs para isso. As unidades do Centro de Hematologia e Hemoterapia de Santa Catarina, o HEMOSC, estarão abertas nas vésperas de Natal e de Ano Novo, nos dias 24 e 31 de dezembro, no período da manhã, para as pessoas agendadas para doação.",
+      "Em Criciúma, o atendimento nos dois dias será das 7h30 às 12h. Segundo o HEMOSC, o objetivo é convidar os doadores para evitar a queda dos estoques de sangue no fim do ano, comum com as festas, as viagens e as férias.",
+      "Para doar, é preciso ter entre 16 e 69 anos, com menores acompanhados pelo responsável legal, pesar mais de 50 quilos e estar em boas condições de saúde. O HEMOSC é um órgão da Secretaria de Estado da Saúde, administrado pela FAHECE, e responde pela coleta e distribuição de sangue em Santa Catarina.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Governo de Santa Catarina, do HEMOSC e da Prefeitura de Criciúma. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.mp3"
+  },
+  {
     "slug": "ceia-natal-sombrio-balneario-gaivota-cidasc-comprar-peru-carne-suina-seguranca",
     "titulo": "Ceia de Natal em Sombrio e Balneário Gaivota: Cidasc orienta como comprar peru e carne suína com segurança",
     "subtitulo": "Selo de inspeção SIF, SIE ou SIM na embalagem, temperatura certa e embalagem íntegra são os cuidados indicados para as compras de Natal e Ano Novo",
@@ -9352,6 +9387,7 @@
     "imagem_tipo": "ilustrativa",
     "corpo": [
       "⏳ Validade deste aviso: programação de domingo, 20 de dezembro de 2026, na Rua Coberta, em Sombrio (programação oficial do Natal Encantado). Depois dessa data, considere o aviso encerrado e confira a programação mais recente.",
+      "Atualização — 20/12/2026 hr11:00: antes do encerramento deste domingo (20), o Natal Encantado de Sombrio teve duas noites de fé, louvor e união, com a Orquestra Harmonia Angelical, a Santa Missa e o espetáculo Cantando com Jesus. O registro foi feito neste domingo pela prefeita de Sombrio, Gislaine Cunha, que agradeceu às igrejas e às famílias participantes. A programação de hoje segue na Rua Coberta, no Centro: Som Bateras às 11h, Helinho e Banda às 20h e o show do Dazaranha às 22h.",
       "Atualização — 20/12/2026 hr00:00: a programação oficial do encerramento do Natal Encantado, neste domingo (20), na Rua Coberta, no Centro de Sombrio, tem Som Bateras às 11h, Helinho e Banda às 20h e o show da banda Dazaranha às 22h. É o último dia da programação natalina do município, aberta em 27 de novembro. O Portal LivreSom atualizará esta matéria se houver mudança de horário ou de local por causa do tempo.",
       "O Natal Encantado 2026 de Sombrio terá como atração nacional o show da banda Dazaranha, marcado para o dia 20 de dezembro, na Rua Coberta. A informação consta da programação natalina divulgada pelo Jornal do Mar no fim de novembro.",
       "A programação foi aberta em 27 de novembro, na Avenida Getúlio Vargas, com a chegada do Papai Noel, desfile e show de Nanda Virtuoso. No dia 6 de dezembro, a dupla Guilherme e Benuto se apresentou no Espaço Multiuso Deldi Garcia.",
@@ -9367,7 +9403,7 @@
     "label": "Cultura · Sombrio · 12/12, 21:00",
     "data_cat": "",
     "data_city": "",
-    "audio": "natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta-v2.mp3"
+    "audio": "natal-encantado-sombrio-dazaranha-20-dezembro-rua-coberta-v3.mp3"
   },
   {
     "slug": "prefeitura-sombrio-turno-unico-ate-31-janeiro-2027",

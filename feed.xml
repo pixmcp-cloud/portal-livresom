@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 10:01:39 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 11:03:51 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Criciúma: HEMOSC abre nas vésperas de Natal e Ano Novo; veja o horário para doar sangue</title>
+<link>https://portal.livresom.com/noticias/criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.html</guid>
+<pubDate>Sun, 20 Dec 2026 11:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Criciúma</category>
+<description>Unidade da Avenida Centenário, na Santa Bárbara, atende doadores agendados das 7h30 às 12h nos dias 24 e 31 de dezembro. ⏳ Validade deste aviso: atendimento nas vésperas de Natal e de Ano Novo, dias 24 e 31 de dezembro de 2026, das 7h30 às 12h, no HEMOSC de Criciúma (Governo de Santa Catarina/HEMOSC). Depois dessas datas, considere o aviso encerrado e confira o horário mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.webp" length="85488" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Ceia de Natal em Sombrio e Balneário Gaivota: Cidasc orienta como comprar peru e carne suína com segurança</title>
 <link>https://portal.livresom.com/noticias/ceia-natal-sombrio-balneario-gaivota-cidasc-comprar-peru-carne-suina-seguranca.html</link>
@@ -599,18 +611,6 @@
 <description>Via entre Primeira Linha e Recanto Verde foi entregue na manhã deste sábado (19); obra de quase R$ 30 milhões tem quatro faixas, ciclovia, rótulas, passeio acessível, LED e três passa-faunas. ⏳ Validade: entrega oficial realizada na manhã de sábado, 19 de dezembro de 2026, conforme a Prefeitura de Criciúma.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.webp" length="117072" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-avenida-antonio-scotti-entrega-sabado-19-10h.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sinal Bom: SC abre edital de R$ 578 milhões para 688 antenas 4G no interior e nas rodovias</title>
-<link>https://portal.livresom.com/noticias/sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias.html</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Santa Catarina</category>
-<description>Programa mira as “zonas de sombra” sem cobertura — trechos de rodovia, comunidades rurais e localidades do interior; operadoras apresentam propostas até 29 de janeiro de 2027. ⏳ Validade deste serviço: propostas das operadoras de 14 de dezembro de 2026 a 29 de janeiro de 2027 (edital SEA nº 857/2026, do Governo de Santa Catarina). Depois disso, confira o resultado da licitação e o cronograma de instalação das antenas.</description>
-<enclosure url="https://portal.livresom.com/images/sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias.webp" length="117398" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sinal-bom-sc-edital-578-milhoes-688-antenas-4g-interior-rodovias.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
