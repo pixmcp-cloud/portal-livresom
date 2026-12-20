@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:01:33 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:02:44 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>São João do Sul celebra 65 anos neste domingo (20) com missa, Festival Raízes e show da Banda Evam às 16h</title>
+<link>https://portal.livresom.com/noticias/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.html</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cultura</category>
+<category>São João do Sul</category>
+<description>Aniversário da emancipação fecha a programação de fim de ano no Centro Comunitário Frei Adercide, depois do sábado de apresentações das escolas, Papai Noel e lançamento do livro comemorativo. ⏳ Validade deste serviço: programação dos 65 anos de São João do Sul neste domingo, 20 de dezembro de 2026 — missa em ação de graças às 8h, Festival Raízes durante o dia e show da Banda Evam às 16h (Prefeitura de São João do Sul). Depois de domingo, considere a programação encerrada.</description>
+<enclosure url="https://portal.livresom.com/images/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.webp" length="110704" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: domingo de sol entre nuvens e temporais isolados à tarde em Sombrio e Balneário Gaivota — 20/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-20.html</link>
@@ -599,18 +611,6 @@
 <description>Comissão Especial se reuniu na quinta (17), no Espaço Multiuso, para definir regras, critérios e procedimentos; inscrições ainda não estão abertas e só começam após a publicação do edital. Araranguá deu mais um passo para tirar do papel as moradias do Programa Casa Catarina no município. Na quinta-feira (17), a Comissão Especial de Seleção de Famílias se reuniu no Espaço Multiuso para dar continuidade à elaboração do edital que vai regulamentar a escolha das famílias beneficiadas, com as regras, os critérios e os procedimentos do processo.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.webp" length="117596" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-casa-catarina-comissao-avanca-edital-selecao-familias.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Museu Histórico de Araranguá abre a exposição “Memórias que o Tempo Guardou”, com visitação aberta ao público</title>
-<link>https://portal.livresom.com/noticias/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.html</guid>
-<pubDate>Fri, 18 Dec 2026 09:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>Araranguá</category>
-<description>Abertura reuniu autoridades municipais e apresentação da Associação Coral; mostra é voltada à história, às lembranças e ao patrimônio cultural do município. ⏳ Validade: visitação aberta ao público a partir de 18/12/2026, no Museu Histórico de Araranguá (Prefeitura de Araranguá). O Museu Histórico de Araranguá abriu a exposição “Memórias que o Tempo Guardou”, voltada à história, às lembranças e ao patrimônio cultural do município. A abertura contou com a presença do chefe de Gabinete, Sandro Ramos, das secretárias Mariluce Rodrigues e Fernanda Rosso, do Planejamento, do secretário Rony da Silva e do diretor de Cultura, Jair Anastácio, com apresentação da Associação Coral, segundo a Prefeitura.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" length="97532" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

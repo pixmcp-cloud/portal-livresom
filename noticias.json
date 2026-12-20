@@ -35,6 +35,44 @@
     "fixado": true
   },
   {
+    "slug": "sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam",
+    "titulo": "São João do Sul celebra 65 anos neste domingo (20) com missa, Festival Raízes e show da Banda Evam às 16h",
+    "subtitulo": "Aniversário da emancipação fecha a programação de fim de ano no Centro Comunitário Frei Adercide, depois do sábado de apresentações das escolas, Papai Noel e lançamento do livro comemorativo",
+    "resumo": "São João do Sul completa 65 anos de emancipação neste domingo (20), com missa em ação de graças às 8h, Festival Raízes durante o dia no Centro Comunitário Frei Adercide e show da Banda Evam às 16h",
+    "cidade": "São João do Sul",
+    "cidade_key": "sao-joao-do-sul",
+    "cidades_keys": [
+      "sao-joao-do-sul"
+    ],
+    "categoria": "Cultura",
+    "categoria_key": "cultura",
+    "data": "2026-12-20",
+    "hora": "08:00",
+    "ordem": 311,
+    "img_alt": "Famílias assistindo a apresentação cultural de crianças em salão comunitário decorado para o Natal, com artesanato local ao lado do palco",
+    "fonte_nome": "Prefeitura de São João do Sul",
+    "label": "Cultura · São João do Sul · 20/12, 08:00",
+    "corpo": [
+      "⏳ Validade deste serviço: programação dos 65 anos de São João do Sul neste domingo, 20 de dezembro de 2026 — missa em ação de graças às 8h, Festival Raízes durante o dia e show da Banda Evam às 16h (Prefeitura de São João do Sul). Depois de domingo, considere a programação encerrada.",
+      "Serviço — onde: a programação de fim de semana acontece no Centro Comunitário Frei Adercide, para onde a Prefeitura transferiu as atividades de sábado e domingo por causa da previsão do tempo. Quando: neste domingo (20), data do aniversário do município, com missa em ação de graças pelos 65 anos às 8h, Festival Raízes ao longo do dia e encerramento com show da Banda Evam às 16h. Como participar: a Prefeitura convida toda a comunidade para as comemorações, que unem o aniversário da cidade às celebrações de Natal.",
+      "São João do Sul foi emancipado em 20 de dezembro de 1961 e completa 65 anos neste domingo. A Associação dos Municípios do Extremo Sul Catarinense, a AMESC, parabenizou o município pela data logo no começo da manhã. O Festival Raízes, em sua primeira edição, valoriza a história, a arte, o artesanato e a gastronomia locais, com apoio da Política Nacional Aldir Blanc de Fomento à Cultura.",
+      "A programação começou na sexta-feira (18), com a 2ª Copa Cidade de Corrida de Rua e apresentação do grupo Dança e Movimento. No sábado (19), o festival reuniu apresentações culturais das escolas, a chegada do Papai Noel, história do Terno de Reis, o Coral Vila Santa Catarina, a abertura oficial, o lançamento da edição especial do livro “De Passo do Sertão a São João do Sul” e show do Buteco dos Brutos à noite, já no Centro Comunitário Frei Adercide.",
+      "O Portal LivreSom atualizará esta matéria com o desfecho das comemorações assim que a Prefeitura divulgar o balanço do domingo.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de São João do Sul e da AMESC. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.mp3"
+  },
+  {
     "slug": "bom-dia-amesc-2026-12-20",
     "titulo": "Bom dia, AMESC: domingo de sol entre nuvens e temporais isolados à tarde em Sombrio e Balneário Gaivota — 20/12",
     "subtitulo": "Aviso amarelo do INMET vale até as 23h59 de hoje; Hard Roía decide na Gaivota, Natal Encantado se despede em Sombrio com Dazaranha e o serviço completo do dia",
