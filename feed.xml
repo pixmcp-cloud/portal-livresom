@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 19 Dec 2026 21:01:15 -0300</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:01:21 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Criciúma: Praça da Resistência Democrática, na Santa Luzia, é entregue revitalizada com calçadão e playground</title>
+<link>https://portal.livresom.com/noticias/criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.html</guid>
+<pubDate>Sat, 19 Dec 2026 22:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Criciúma</category>
+<description>Obra de mais de R$ 1,7 milhão renovou 6,3 mil metros quadrados ao longo de cinco quadras, com calçadão central, nova iluminação, mesas de xadrez e passeios acessíveis; espaço já está aberto à comunidade. A Grande Santa Luzia, em Criciúma, ganhou a praça renovada para o fim de ano. A Prefeitura entregou na noite de sexta-feira (18) a revitalização da Praça da Resistência Democrática, conhecida como Praça da Santa Luzia, depois do desfile temático do Natal da Gente, com estudantes das escolas municipais. O espaço já está aberto para lazer, circulação e convivência das famílias do bairro.</description>
+<enclosure url="https://portal.livresom.com/images/criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.webp" length="114154" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio: PM cumpre mandado de prisão por receptação na tarde deste sábado (19)</title>
 <link>https://portal.livresom.com/noticias/sombrio-pm-cumpre-mandado-prisao-receptacao-sabado-19-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Edital oferece 29 vagas imediatas e cadastro reserva em 62 funções, de alfabetização a nível superior, com salários de R$ 1.282,65 a R$ 9.807,87; prova objetiva em 16 de janeiro. ⏳ Validade deste serviço: inscrições de 17/12/2026 a 04/01/2027, até as 18h (edital nº 001/2026, Prefeitura de Maracajá). Depois disso, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro.webp" length="102766" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Fazenda divulga calendário do IPVA 2027 em SC, com alíquotas mantidas em 2% e 1%</title>
-<link>https://portal.livresom.com/noticias/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.html</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Santa Catarina</category>
-<description>Cota única vence até o fim do mês do final da placa e o imposto pode ser dividido em três parcelas sem juros, com pagamento por Pix pelo QR Code do boleto. ⏳ Validade deste serviço: calendário do IPVA 2027, com vencimentos ao longo de 2027 conforme o final da placa (Secretaria de Estado da Fazenda). Depois disso, confira o calendário do ano seguinte.</description>
-<enclosure url="https://portal.livresom.com/images/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.webp" length="106182" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ipva-2027-sc-calendario-aliquotas-cota-unica-parcelas.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

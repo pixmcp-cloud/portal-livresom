@@ -35,6 +35,44 @@
     "fixado": true
   },
   {
+    "slug": "criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue",
+    "titulo": "Criciúma: Praça da Resistência Democrática, na Santa Luzia, é entregue revitalizada com calçadão e playground",
+    "subtitulo": "Obra de mais de R$ 1,7 milhão renovou 6,3 mil metros quadrados ao longo de cinco quadras, com calçadão central, nova iluminação, mesas de xadrez e passeios acessíveis; espaço já está aberto à comunidade",
+    "resumo": "A Prefeitura de Criciúma entregou na noite de sexta-feira (18) a revitalização da Praça da Resistência Democrática, na Grande Santa Luzia: mais de R$ 1,7 milhão, 6,3 mil metros quadrados, calçadão central, playground, mesas de xadrez e nova iluminação",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "data": "2026-12-19",
+    "hora": "22:00",
+    "ordem": 305,
+    "img_alt": "Calçadão central de praça revitalizada ao entardecer, com bancos, mesas de xadrez, playground, iluminação nova e famílias caminhando",
+    "fonte_nome": "Prefeitura de Criciúma",
+    "label": "Cidade · Criciúma · 19/12, 22:00",
+    "corpo": [
+      "A Grande Santa Luzia, em Criciúma, ganhou a praça renovada para o fim de ano. A Prefeitura entregou na noite de sexta-feira (18) a revitalização da Praça da Resistência Democrática, conhecida como Praça da Santa Luzia, depois do desfile temático do Natal da Gente, com estudantes das escolas municipais. O espaço já está aberto para lazer, circulação e convivência das famílias do bairro.",
+      "Onde fica e o que mudou: a praça ocupa 6.358,42 metros quadrados distribuídos ao longo de cinco quadras, num trecho de aproximadamente 450 metros entre a Avenida Monte Negro e a Rua Ana Mafioletti Lima. A obra implantou calçadão central, passeios acessíveis, bancos, lixeiras, nova iluminação, paisagismo, playground, mesas de xadrez e vagas de estacionamento reorganizadas.",
+      "O investimento passou de R$ 1,7 milhão e faz parte do programa Criciúma Entrega, com recursos viabilizados com o apoio do deputado estadual Julio Garcia, presidente da Assembleia Legislativa de Santa Catarina e deputado federal eleito.",
+      "Para o prefeito Vagner Espindola, a praça acompanha o movimento de uma região com comunidade atuante e muitos comércios. O vice-prefeito Salésio Lima, morador da Santa Luzia, destacou que a estrutura beneficia a comunidade e ajuda a fortalecer o comércio local. Segundo o secretário de Infraestrutura e Obras, João Paulo Casagrande, a intervenção passou por passeios, drenagem, iluminação e novos equipamentos, para deixar o espaço mais acessível e funcional no dia a dia.",
+      "O monumento aos Desaparecidos Políticos, que faz parte da história da praça, também foi restaurado na revitalização. Para o morador, o serviço é direto: praça pública, aberta e gratuita, com área de lazer para crianças, mesas para jogos, bancos e iluminação nova para aproveitar no fim da tarde e à noite.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Criciúma. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.mp3"
+  },
+  {
     "slug": "sombrio-pm-cumpre-mandado-prisao-receptacao-sabado-19-dezembro",
     "titulo": "Sombrio: PM cumpre mandado de prisão por receptação na tarde deste sábado (19)",
     "subtitulo": "Homem foi abordado durante rondas preventivas, tinha mandado de prisão preventiva ativo e foi encaminhado ao Presídio Regional de Araranguá, segundo a Polícia Militar",

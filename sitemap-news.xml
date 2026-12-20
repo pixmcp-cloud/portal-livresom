@@ -685,4 +685,12 @@
       <news:title>Araranguá: Polícia Civil alerta para golpe do falso gerente de banco; veja como se proteger</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-19T22:00:00-03:00</news:publication_date>
+      <news:title>Criciúma: Praça da Resistência Democrática, na Santa Luzia, é entregue revitalizada com calçadão e playground</news:title>
+    </news:news>
+  </url>
 </urlset>
