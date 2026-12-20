@@ -705,4 +705,20 @@
       <news:title>Sombrio: balanço de Obras de 2026 tem quase 6 km de pavimentação, UBS de R$ 2,25 milhões e 28 casas do Casa Catarina</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-pm-cumpre-mandado-prisao-receptacao-sabado-19-dezembro.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-19T21:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: PM cumpre mandado de prisão por receptação na tarde deste sábado (19)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-policia-civil-alerta-golpe-falso-gerente-banco-como-se-proteger.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-19T21:00:00-03:00</news:publication_date>
+      <news:title>Araranguá: Polícia Civil alerta para golpe do falso gerente de banco; veja como se proteger</news:title>
+    </news:news>
+  </url>
 </urlset>
