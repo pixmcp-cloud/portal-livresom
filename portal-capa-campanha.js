@@ -23,11 +23,11 @@
   dialog.setAttribute('aria-labelledby', 'lv-capa-campanha-chamada');
   // Conteúdo estático: nada é interpolado de um parâmetro, perfil ou catálogo.
   dialog.innerHTML = `
-    <div class="lv-capa-campanha-topo">
-      <p tabindex="-1" autofocus>Publicidade</p>
-      <form method="dialog"><button type="submit" aria-label="Fechar anúncio de abertura">×</button></form>
-    </div>
+    <form class="lv-capa-campanha-fechar" method="dialog">
+      <button type="submit" aria-label="Fechar anúncio de abertura" autofocus>×</button>
+    </form>
     <a class="lv-capa-campanha-arte" href="/colunistas.html" aria-labelledby="lv-capa-campanha-chamada">
+      <span class="lv-capa-campanha-selo">Publicidade</span>
       <div class="lv-capa-campanha-titulo">
         <span>PORTAL LIVRESOM</span>
         <strong id="lv-capa-campanha-chamada">Conheça nossos <em>colunistas</em></strong>
@@ -38,7 +38,6 @@
         <figure><img src="/images/capa-campanha/maikon-sem-fundo.webp" width="620" height="620" alt="" decoding="async"><figcaption>Maikon Cristian</figcaption></figure>
         <figure><img src="/images/capa-campanha/jorge-sem-fundo.webp" width="496" height="620" alt="" decoding="async"><figcaption>Jorge Pimentel</figcaption></figure>
       </div>
-      <span class="lv-capa-campanha-cta">Ver colunistas <span aria-hidden="true">›</span></span>
     </a>`;
   document.body.appendChild(dialog);
   try {
