@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 00:03:38 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 01:01:38 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Araranguá abre pregão de quase R$ 4,95 milhões para pavimentação e recapeamento de ruas; propostas até 8 de janeiro</title>
+<link>https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</guid>
+<pubDate>Sun, 20 Dec 2026 01:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Araranguá</category>
+<description>Registro de preços do Pregão Eletrônico 217/2026 prevê empresa de engenharia para asfalto com CBUQ e base em diversas ruas do município, sob demanda. ⏳ Validade deste aviso: propostas do Pregão Eletrônico 217/2026 até 8 de janeiro de 2027, às 8h45 (Portal Nacional de Contratações Públicas). Depois dessa data, considere o prazo encerrado e confira o resultado da licitação.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.webp" length="117212" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Arroio do Silva: princípio de incêndio em sistema de energia solar mobiliza bombeiros no Jardim Atlântico</title>
 <link>https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</link>
@@ -599,18 +611,6 @@
 <description>Melhorias fazem parte do investimento de R$ 11,1 milhões da companhia no Litoral Sul para a temporada 2026/2027, com equipes de plantão reforçadas no Natal e no Ano-Novo. ⏳ Validade deste serviço: melhorias anunciadas em 17/12/2026 para a temporada de verão 2026/2027 (CASAN). Passo de Torres entra na temporada de verão com o sistema de abastecimento de água reforçado. A Companhia Catarinense de Águas e Saneamento, a CASAN, informou na quinta-feira (17), no lançamento da Estação Verão Santa Catarina 2027, em Itá, que a principal Estação de Tratamento de Água (ETA) do município passou por reforma, com modernização dos sistemas de bombeamento e das tubulações.</description>
 <enclosure url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" length="121414" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres receberá R$ 100 mil do Estado para ampliar prevenção, diagnóstico e tratamento do HIV/Aids</title>
-<link>https://portal.livresom.com/noticias/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.html</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Torres</category>
-<description>Repasse extraordinário em parcela única, previsto para dezembro, faz parte de investimento de R$ 7,28 milhões em 65 municípios gaúchos prioritários. ⏳ Validade deste serviço: repasse previsto para dezembro de 2026, com prazo de execução de 12 meses a partir da transferência (Portaria SES nº 977/2026). Depois disso, confira a prestação de contas do município.</description>
-<enclosure url="https://portal.livresom.com/images/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.webp" length="74940" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-recebe-100-mil-estado-prevencao-tratamento-hiv-aids.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
