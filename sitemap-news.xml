@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-793-castracoes-2026-ultimo-mutirao-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva registra cerca de 793 castrações de animais em 2026</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-ubs-horarios-fim-de-ano-medicamentos-uso-continuo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Praia Grande: UBS têm horário especial no fim de ano; quem usa medicamento contínuo deve se organizar</news:title>
+      <news:keywords>Praia Grande, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/jacinto-machado-coleta-lixo-suspensa-natal-ano-novo-antecipacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Jacinto Machado: sem coleta de lixo no Natal e no Ano-Novo em quatro comunidades; veja a antecipação</news:title>
+      <news:keywords>Jacinto Machado, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-novo-trator-promaq-emenda-jorge-seif-agricultura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Meleiro recebe novo trator pelo PROMAQ para reforçar o atendimento aos agricultores</news:title>
+      <news:keywords>Meleiro, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-prefeitura-expediente-7h-13h-ate-9-fevereiro-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Prefeitura de Meleiro atende das 7h às 13h até 9 de fevereiro de 2027</news:title>
+      <news:keywords>Meleiro, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ermo-conselho-tutelar-escolha-suplementar-2-vagas-inscricoes-31-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Ermo abre escolha suplementar do Conselho Tutelar: 2 vagas, R$ 3.348,45 e inscrições até 31 de dezembro</news:title>
+      <news:keywords>Ermo, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/patrick-teixeira-sombrio-volta-ringue-domingo-binho-de-jesus-mercadao-sp.html</loc>
     <news:news>
       <news:publication>
