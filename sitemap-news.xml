@@ -789,4 +789,12 @@
       <news:title>Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-20T14:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas</news:title>
+    </news:news>
+  </url>
 </urlset>

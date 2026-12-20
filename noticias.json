@@ -35,6 +35,46 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027",
+    "titulo": "Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas",
+    "subtitulo": "Conselho Curador do FGTS aprovou taxas diferenciadas nas faixas 3 e 4 e reajuste médio de 6% no teto dos imóveis das faixas 1 e 2, valendo a partir de 2027",
+    "resumo": "Famílias de Balneário Gaivota, Sombrio e da AMESC que financiam imóvel pelo Minha Casa, Minha Vida terão juros menores nas faixas 3 e 4 e teto maior nas faixas 1 e 2 a partir de 2027",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota",
+      "sombrio"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-20",
+    "hora": "14:00",
+    "ordem": 318,
+    "img_alt": "Casas novas de conjunto habitacional popular em rua pavimentada no litoral sul catarinense, sob céu azul",
+    "fonte_nome": "Ministério das Cidades",
+    "label": "Serviço · Balneário Gaivota · 20/12, 14:00",
+    "corpo": [
+      "Serviço — onde: famílias de Balneário Gaivota, Sombrio e de toda a AMESC que financiam ou pretendem financiar imóvel pelo Minha Casa, Minha Vida. Quando: as regras novas valem a partir de 2027; contratos fechados ainda em dezembro seguem as condições atuais. Quanto: juros de 9% ao ano na faixa 4 para renda de até 11 mil e 600 reais e de 7% ao ano na nova subfaixa da faixa 3, para renda de até 7 mil e 600 reais; o teto dos imóveis das faixas 1 e 2 sobe em média 6%, alcançando até 290 mil reais conforme a cidade. Como o morador acessa: nas modalidades de financiamento, procurar uma instituição habilitada, como a Caixa Econômica Federal ou o Banco do Brasil, para simulação e análise de crédito; nas modalidades subsidiadas da faixa 1, o cadastro é feito pela prefeitura ou por entidade organizadora, com o CadÚnico atualizado — o cadastro é gratuito.",
+      "Quem sonha com a casa própria em Balneário Gaivota, Sombrio e na região da AMESC ganhou uma notícia importante para o planejamento de 2027. O Conselho Curador do FGTS aprovou, na quinta-feira (17), as mudanças do Minha Casa, Minha Vida que passam a valer no novo ciclo do programa, com juros menores para parte das famílias e teto maior para os imóveis das faixas mais baixas.",
+      "Na faixa 4, destinada a famílias com renda de 9.600 reais e um centavo a 13 mil reais, os juros eram de 10% ao ano. Com a mudança, quem ganha até 11 mil e 600 reais passa a pagar 9% ao ano. Na faixa 3, de renda familiar entre 5 mil e 9 mil e 600 reais, surge uma subfaixa para quem ganha de 5.000 reais e um centavo a 7 mil e 600 reais, com juros de 7% ao ano, abaixo dos 7,66% atuais.",
+      "Os valores máximos dos imóveis nas faixas 1 e 2 também serão reajustados, em média 6%, alcançando até 290 mil reais no país. O teto exato varia de cidade para cidade, e o Portal LivreSom atualizará esta matéria assim que a tabela com o valor de Balneário Gaivota e de Sombrio for publicada.",
+      "Segundo o secretário Nacional de Habitação, Augusto Rabelo, o programa é dinâmico e passa por ajustes anuais; o aumento do teto busca adequar os valores ao crescimento dos custos e dos financiamentos. Para o ministro das Cidades, Vladimir Lima, os ajustes mantêm o ritmo do programa, que respondeu por cerca de 60% dos lançamentos imobiliários do país em 2026.",
+      "Para o morador da região, o recado prático é simples: quem pretende financiar em 2027 pode encontrar parcela menor nas faixas 3 e 4 e mais opções de imóveis dentro do teto nas faixas 1 e 2. Vale simular nas instituições habilitadas e manter o CadÚnico atualizado para não ficar de fora das modalidades subsidiadas.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Ministério das Cidades. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.mp3"
+  },
+  {
     "slug": "torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao",
     "titulo": "Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento",
     "subtitulo": "Faixa de areia amanheceu tomada por guarda-sóis e famílias; alerta amarelo de tempestade do INMET segue válido até as 23h59",
