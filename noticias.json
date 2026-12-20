@@ -35,6 +35,46 @@
     "fixado": true
   },
   {
+    "slug": "ceia-natal-sombrio-balneario-gaivota-cidasc-comprar-peru-carne-suina-seguranca",
+    "titulo": "Ceia de Natal em Sombrio e Balneário Gaivota: Cidasc orienta como comprar peru e carne suína com segurança",
+    "subtitulo": "Selo de inspeção SIF, SIE ou SIM na embalagem, temperatura certa e embalagem íntegra são os cuidados indicados para as compras de Natal e Ano Novo",
+    "resumo": "A Cidasc orienta conferir o selo de inspeção sanitária, a validade e a temperatura de aves e carne suína nas compras para as festas de fim de ano em Sombrio, Balneário Gaivota e toda a AMESC",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-20",
+    "hora": "10:00",
+    "ordem": 313,
+    "img_alt": "Balcão refrigerado de supermercado em época de Natal, com peru embalado e bandejas de carne suína, enquanto uma consumidora confere a embalagem",
+    "fonte_nome": "Governo de Santa Catarina / Cidasc",
+    "label": "Saúde · Sombrio e Balneário Gaivota · 20/12, 10:00",
+    "corpo": [
+      "Serviço — onde: nos mercados e açougues de Sombrio, Balneário Gaivota e dos demais municípios da AMESC. Quando: nas compras para a ceia de Natal, no dia 25 de dezembro, e para o Ano Novo. Como o morador confere: olhando o selo de inspeção sanitária na embalagem, a data de validade, a integridade da embalagem e a temperatura do produto no balcão refrigerado, antes de levar para casa.",
+      "Quem for comprar as carnes das festas de fim de ano deve conferir se o produto tem selo de inspeção sanitária. A orientação é do Governo de Santa Catarina, por meio da Cidasc, e vale para qualquer carne ou produto de origem animal vendido para a ceia.",
+      "A embalagem precisa trazer o carimbo do serviço de inspeção, que pode ser federal, com a sigla SIF, estadual, com a sigla SIE, ou municipal, com a sigla SIM. Segundo a médica-veterinária da Cidasc Mônica Pohlod, esse selo é a garantia de segurança sanitária do produto.",
+      "Nas aves, como o peru da ceia, a embalagem deve estar íntegra e trazer informações como peso e data de validade. O produto resfriado deve estar a no máximo 4 graus, e o congelado, abaixo de 12 graus negativos. Depois de abrir a embalagem, a carne deve estar firme, aderida aos ossos, com coloração entre o amarelo pálido e tons rosados.",
+      "Na carne suína, o cuidado começa pela procedência e pelo selo de inspeção. A carne resfriada deve estar em até 7 graus, e a congelada, a 12 graus negativos ou menos. A cor deve ser uniforme, entre rosada e avermelhada, e a peça deve estar sem pelos.",
+      "Se faltar o selo ou a identificação, o consumidor pode pedir a comprovação da origem do produto, pela rotulagem original, pela etiqueta lacre ou pelos selos e carimbos de inspeção nas carnes. É um cuidado simples, feito ainda no mercado, que ajuda a garantir uma ceia segura para a família.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Governo de Santa Catarina e da Cidasc. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "ceia-natal-sombrio-balneario-gaivota-cidasc-comprar-peru-carne-suina-seguranca.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "ceia-natal-sombrio-balneario-gaivota-cidasc-comprar-peru-carne-suina-seguranca.mp3"
+  },
+  {
     "slug": "sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc",
     "titulo": "Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos de 20 de dezembro a 20 de janeiro; urgências seguem em plantão",
     "subtitulo": "Recesso forense do TJSC vai de 21 de dezembro a 6 de janeiro, sem expediente regular nos fóruns; casos de réus presos, Lei Maria da Penha e medidas urgentes continuam sendo analisados",
