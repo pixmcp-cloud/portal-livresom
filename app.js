@@ -137,10 +137,7 @@ plTemperaturaHora(v=>{if(!el){el=document.createElement('span');el.className='pl
  el.textContent='🌡 '+v+'°C · ';el.title='Temperatura atual em Sombrio (MET Norway)';plLetreiroData();});})();
 
 
-// Feed infinito com data sempre à mostra (ordem Maikon 15/12/2026 23:13):
-// no feed principal as matérias de todos os dias aparecem em ordem, com faixa
-// ordem cronológica contínua, sem separadores de data (ordem Maikon 16/12).
-// Idempotente: somente reordena quando a assinatura da grade muda.
+// Mantém a ordem editorial sem misturar datas na grade visível.
 let plFeedAssinatura='';
 function plSeparadoresFeed(ativo){
  if(!grid)return;
@@ -161,32 +158,48 @@ function plSeparadoresFeed(ativo){
  for(const el of ordenados)grid.append(el);
 }
 
-function render(){const dateEl=$('data-hoje');if(dateEl){dateEl.textContent=plLinhaData(+day.slice(0,4),+day.slice(5,7),+day.slice(8,10)).replace('AMESC · ','');dateEl.title=label(day);}$('ed-date').textContent=(day===current?'Hoje · ':'Arquivo · ')+label(day);$('ed-picker').max=current;$('ed-picker').value=day;$('ed-next').disabled=day>=current;$('ed-today').disabled=day===current;
+function render(){const dateEl=$('data-hoje');if(dateEl){dateEl.textContent=plLinhaData(+day.slice(0,4),+day.slice(5,7),+day.slice(8,10)).replace('AMESC · ','');dateEl.title=label(day);}$('ed-date').textContent=(day===current?'Hoje · ':'Arquivo · ')+label(day);$('ed-picker').max=current;$('ed-picker').value=day;const previous=editionNeighbor(-1),next=editionNeighbor(1);
+$('ed-prev').disabled=!previous;$('ed-next').hidden=day>=current;$('ed-next').disabled=!next;
 // Banner Web Rádio só na página inicial (ordem Maikon 14/12/2026 21:12):
 // some em editoria, cidade, arquivo e busca; mini-player continua tocando.
 const plRadioBanner=document.querySelector('#inicio .pl-web-radio.pl-radio-banner');if(plRadioBanner){const buscaAtiva=!!($('pl-busca-input')?.value||'').trim();plRadioBanner.hidden=!(cat==='todas'&&city==='todas'&&day===current&&!buscaAtiva)}
 const plCapa=$('pl-editoria-capa');if(plCapa){const capas={policia:['capa-policia-oficial-maikon-20261214','Portal LivreSom — Polícia: segurança, investigação, ocorrências e operações'],politica:['capa-politica-oficial-maikon-20261214','Portal LivreSom — Política: cobertura, análises, bastidores e debates'],esporte:['capa-esporte-oficial-maikon-20261214-v4','Portal LivreSom — Esporte profissional e amador: futebol, campeonatos, bastidores e informação']};const c=capas[cat];if(c){const im=$('pl-editoria-capa-img');im.src='/'+c[0]+'-1200.webp';im.srcset='/'+c[0]+'-800.webp 800w, /'+c[0]+'-1200.webp 1200w, /'+c[0]+'.webp 1752w';im.sizes='(max-width:768px) 100vw, (max-width:1024px) 992px, 1200px';im.alt=c[1];plCapa.hidden=false;const og=document.querySelector('meta[property="og:image"]');if(og)og.content='https://portal.livresom.com/'+c[0]+'-og.jpg'}else plCapa.hidden=true}window.PLJogos?.toggle(cat==='esporte')
-syncLed();if(!loaded)return;const main=[...document.querySelectorAll('.headline,#news-grid .news-card,#escolas .news-card')];const plFeedPrincipal=cat==='todas'&&city==='todas'&&day===current&&!($('pl-busca-input')?.value||'').trim();for(const el of main){const rec=bySlug.get(slug(el));const naGrade=!!el.closest('#news-grid');hide(el,rec?.fixado?!plFeedPrincipal:(plFeedPrincipal&&naGrade?!rec:!matches(rec,el)))}plSeparadoresFeed(plFeedPrincipal);if(schools)hide(schools,!schools.querySelector('.news-card:not(.hidden)'));if(latest){for(const item of latest.querySelectorAll('.latest-list li'))hide(item,!matches(bySlug.get(slug(item)),item));hide(latest,!latest.querySelector('.latest-list li:not(.hidden)'))}
-decorate(main);const count=records.filter(r=>matches(r,main.find(el=>slug(el)===r.slug)));window.PortalHomeAudio?.setSelection?.([day,cat,city].join('|'),count.map(r=>r.slug));window.PortalHomeAudio?.reconcile();const stamp=$('pl-last-update');if(stamp){const latestHour=records.filter(r=>r.data===day&&typeof r.hora==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(r.hora)).map(r=>r.hora).sort().pop();stamp.textContent=latestHour?'atualizado às '+latestHour:''}$('ed-count').textContent=plFeedPrincipal?(count.length?count.length+' notícias de hoje — role para ver as notícias anteriores.':'Role para ver as notícias dos dias anteriores.'):(count.length?count.length+' notícias nesta edição.':'Nenhuma notícia nesta edição com os filtros selecionados. Veja o dia anterior ou altere a data.');if(latest){const t=latest.querySelector('.section-title span');if(t)t.textContent=day===current?'Últimas notícias':'Notícias do arquivo'}if(note){note.textContent=(cat==='politica'?'POLÍTICA · Santa Catarina, Governo Federal e decisões relevantes para a região. ':'')+(count.length?'':'Nenhuma notícia para esta seleção.');note.hidden=!note.textContent.trim()}
-const empty=$('home-empty');if(empty){empty.hidden=!!count.length;$('home-empty-title').textContent=day===current?'Ainda não há notícias nesta seleção':'Nenhuma notícia nesta seleção';$('home-empty-text').textContent='Escolha outra cidade ou consulte as edições anteriores.';}
+syncLed();if(!loaded)return;const main=[...document.querySelectorAll('.headline,#news-grid .news-card,#escolas .news-card')];const plFeedPrincipal=cat==='todas'&&city==='todas'&&day===current&&!($('pl-busca-input')?.value||'').trim();for(const el of main){const rec=bySlug.get(slug(el));hide(el,rec?.fixado?!plFeedPrincipal:!matches(rec,el))}plSeparadoresFeed(plFeedPrincipal);if(schools)hide(schools,!schools.querySelector('.news-card:not(.hidden)'));if(latest){for(const item of latest.querySelectorAll('.latest-list li'))hide(item,!matches(bySlug.get(slug(item)),item));hide(latest,!latest.querySelector('.latest-list li:not(.hidden)'))}
+decorate(main);const rendered=new Map(main.map(el=>[slug(el),el]));const count=records.filter(r=>!r.fixado&&matches(r,rendered.get(r.slug)));window.PortalHomeAudio?.setSelection?.([day,cat,city].join('|'),count.map(r=>r.slug));window.PortalHomeAudio?.reconcile();const stamp=$('pl-last-update');if(stamp){const latestHour=records.filter(r=>r.data===day&&typeof r.hora==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(r.hora)).map(r=>r.hora).sort().pop();stamp.textContent=latestHour?'atualizado às '+latestHour:''}$('ed-count').textContent=count.length?count.length+' notícias nesta edição.':'Nenhuma notícia nesta edição. Consulte Anterior no fim da página.';if(latest){const t=latest.querySelector('.section-title span');if(t)t.textContent=day===current?'Últimas notícias':'Notícias do arquivo'}if(note){note.textContent=(cat==='politica'?'POLÍTICA · Santa Catarina, Governo Federal e decisões relevantes para a região. ':'')+(count.length?'':'Nenhuma notícia para esta seleção.');note.hidden=!note.textContent.trim()}
+const empty=$('home-empty');if(empty){empty.hidden=!!count.length;$('home-empty-title').textContent=day===current?'Ainda não há notícias nesta edição':'Nenhuma notícia nesta seleção';$('home-empty-text').textContent='Escolha outra cidade ou use Anterior no fim da página.';}
  const bar=breaking?.closest('.breaking');if(bar){bar.hidden=!count.length;const lab=bar.querySelector('.breaking-label');if(lab)lab.textContent=day===current?'ÚLTIMAS':'ARQUIVO';}
- if(grid)hide(grid,!grid.querySelector('.news-card:not(.hidden)'));ticker=count.map(r=>r.titulo);idx=0;if(breaking)breaking.textContent=ticker[0]||'Nenhuma notícia nesta edição';document.documentElement.dataset.edReady='1';nav.forEach(b=>{const a=b.dataset.filter===cat;b.classList.toggle('active',a);b.setAttribute('aria-pressed',String(a))});document.querySelector('.main-nav a[href="#escolas"]')?.classList.toggle('active',cat==='escolas');if(select)select.value=city;plLetreiroData();
+ if(grid)hide(grid,!grid.querySelector('.news-card:not(.hidden)'));ticker=count.map(r=>r.titulo);idx=0;if(breaking)breaking.textContent=ticker[0]||'Nenhuma notícia nesta edição';document.documentElement.dataset.edReady='1';nav.forEach(b=>{const a=b.dataset.filter===cat;b.classList.toggle('active',a);b.setAttribute('aria-pressed',String(a))});document.querySelector('.main-nav a[href="#escolas"]')?.classList.toggle('active',cat==='escolas');if(select)select.value=city;renderMaisLidas();plLetreiroData();
 }
-function setDay(d){if(!validDate(d)||d>current)return;day=d;const u=new URL(location.href);if(d===current)u.searchParams.delete('dia');else u.searchParams.set('dia',d);history.replaceState(null,'',u);render()}
-let plMaisLidasFeito=false;
-function plMaisLidas(){if(plMaisLidasFeito)return;const bloco=$('pl-mais-lidas'),lista=$('pl-mais-lidas-lista');if(!bloco||!lista)return;plMaisLidasFeito=true;
-fetch('/mais-lidas-api.php',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
- const itens=(d&&Array.isArray(d.itens)?d.itens:[]).filter(i=>bySlug.has(i.slug)&&i.leituras>0).slice(0,5);
- if(itens.length<3)return; // sem medição suficiente, bloco continua oculto
+function editionNeighbor(delta){
+ const days=[...new Set(records.filter(r=>!r.fixado&&r.data<=current).map(r=>r.data).concat(current))].sort();
+ return delta<0?days.filter(d=>d<day).pop():days.find(d=>d>day);
+}
+function setDay(d){
+ if(!validDate(d)||d>current)return;
+ day=d;const u=new URL(location.href);
+ if(d===current)u.searchParams.delete('dia');else u.searchParams.set('dia',d);
+ history.replaceState(null,'',u);render();
+ document.dispatchEvent(new Event('portal:edition-change'));
+}
+function navigateEdition(delta){
+ const target=editionNeighbor(delta);if(!target)return;
+ setDay(target);
+ const heading=$('pl-busca-resultados')?.hidden===false?$('pl-busca-resultados'):$('home-content');
+ heading?.scrollIntoView({block:'start'});
+}
+let plMaisLidasFeito=false,plMaisLidasItens=[];
+function renderMaisLidas(){
+ const bloco=$('pl-mais-lidas'),lista=$('pl-mais-lidas-lista');if(!bloco||!lista)return;
+ const itens=plMaisLidasItens.filter(i=>bySlug.get(i.slug)?.data===day&&!bySlug.get(i.slug)?.fixado&&i.leituras>0).slice(0,5);
+ bloco.hidden=itens.length<3;
  lista.replaceChildren(...itens.map(i=>{const li=create('li'),a=create('a',bySlug.get(i.slug).titulo);a.href='/noticias/'+i.slug+'.html';li.append(a,create('span',' · '+i.leituras+(i.leituras===1?' leitura':' leituras'),'pl-mais-lidas-n'));return li}));
- bloco.hidden=false;
-}).catch(()=>{})}
+}
+function plMaisLidas(){if(plMaisLidasFeito)return;plMaisLidasFeito=true;
+fetch('/mais-lidas-api.php',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{plMaisLidasItens=d&&Array.isArray(d.itens)?d.itens:[];renderMaisLidas()}).catch(()=>{})}
 async function fetchNews(){if(loading)return;loading=true;try{const r=await fetch('/noticias.json',{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();const d=await r.json();if(!Array.isArray(d)||!d.length||d.some(x=>!validDate(x.data)||!/^[a-z0-9-]+$/.test(x.slug)||typeof x.titulo!=='string')||new Set(d.map(x=>x.slug)).size!==d.length)throw Error();window.PortalHomeAudio?.refresh();records=d;bySlug=new Map(d.map(x=>[x.slug,x]));
-// Nunca tela vazia (plano 14/12/2026 23:17): se hoje ainda não tem edição
-// (madrugada/virada), abre na última edição com notícias.
-if(!new URLSearchParams(location.search).get('dia')&&day===current&&!records.some(r=>r.data===current&&!r.fixado)){const ultima=records.filter(r=>!r.fixado).map(r=>r.data).sort().pop();if(ultima&&ultima<current)day=ultima}document.querySelectorAll('.ed-extra').forEach(e=>e.remove());addMissing();loaded=true;render();plMaisLidas();document.querySelectorAll('#pl-busca-grade .news-card').forEach(refreshTheme)}catch(e){if(!loaded){$('ed-count').textContent='Não foi possível carregar o arquivo. Atualize a página para tentar novamente.';if(breaking)breaking.textContent='Arquivo temporariamente indisponível'}}finally{loading=false}}
+document.querySelectorAll('.ed-extra').forEach(e=>e.remove());addMissing();loaded=true;render();plMaisLidas();document.querySelectorAll('#pl-busca-grade .news-card').forEach(refreshTheme)}catch(e){if(!loaded){$('ed-count').textContent='Não foi possível carregar o arquivo. Atualize a página para tentar novamente.';if(breaking)breaking.textContent='Arquivo temporariamente indisponível'}}finally{loading=false}}
 function clock(){const t=today();if(t!==current){const follow=day===current;current=t;if(follow)setDay(t);else render();fetchNews()}}
-$('ed-prev').addEventListener('click',()=>setDay(shift(day,-1)));$('ed-next').addEventListener('click',()=>setDay(shift(day,1)));$('ed-today').addEventListener('click',()=>setDay(current));$('ed-picker').addEventListener('change',e=>setDay(e.target.value));
+$('ed-prev').addEventListener('click',()=>navigateEdition(-1));$('ed-next').addEventListener('click',()=>navigateEdition(1));
 document.querySelector('.main-nav a[href="#escolas"]')?.addEventListener('click',e=>{e.preventDefault();cat='escolas';city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
 function syncCategoryURL(){const u=new URL(location.href);if(cat!=='todas')u.searchParams.set('categoria',cat);else u.searchParams.delete('categoria');history.replaceState(null,'',u)}
 function resetHome(e){
@@ -208,10 +221,7 @@ for(const a of document.querySelectorAll('[data-pl-instagram]'))a.addEventListen
  }
 });
 select?.addEventListener('change',()=>{city=select.value;cat='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
-$('home-previous')?.addEventListener('click',()=>setDay(shift(day,-1)));
-$('home-latest')?.addEventListener('click',()=>{cat='todas';city='todas';syncCategoryURL();const ultima=records.filter(r=>!r.fixado).map(r=>r.data).sort().pop();if(ultima)day=ultima<=current?ultima:current;render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
-const archiveToggle=$('pl-date-toggle'),archiveControls=$('pl-archive-controls');
-archiveToggle?.addEventListener('click',()=>{if(!archiveControls)return;archiveControls.hidden=!archiveControls.hidden;archiveToggle.setAttribute('aria-expanded',String(!archiveControls.hidden));if(!archiveControls.hidden)$('ed-picker')?.focus()});
+$('home-latest')?.addEventListener('click',()=>{cat='todas';city='todas';syncCategoryURL();render();$('noticias')?.scrollIntoView({behavior:'smooth'})});
  let tickerPaused=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const br=breaking?.closest('.breaking');if(br){const b=create('button',tickerPaused?'▶':'Ⅱ','breaking-toggle');b.type='button';b.setAttribute('aria-label',tickerPaused?'Retomar manchetes':'Pausar manchetes');b.addEventListener('click',()=>{tickerPaused=!tickerPaused;b.textContent=tickerPaused?'▶':'Ⅱ';b.setAttribute('aria-label',tickerPaused?'Retomar manchetes':'Pausar manchetes')});br.append(b)}
  const led=$('led-track');if(led)led.innerHTML+=led.innerHTML;

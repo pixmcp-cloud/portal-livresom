@@ -27,12 +27,6 @@
       const a=document.createElement('a');a.textContent=text;a.href=href;a.className='nav-link pl-nav-item pl-nav-extra pl-capa-extra';a.dataset.capaIcon=icon;nav.append(a);
     }
   }
-  const archive = get('pl-capa-arquivo');
-  archive?.addEventListener('click',()=>{
-    const button=get('pl-date-toggle'), picker=get('ed-picker');
-    if(button?.getAttribute('aria-expanded')!=='true')button?.click();
-    picker?.focus();
-  });
   const renameAlpha = () => {
     const title=document.querySelector('#news-grid .card-fixado h3 a[href*="telemensagem-alpha"]');
     const card=title?.closest('.card-fixado');
@@ -99,7 +93,7 @@
     regional=fresh.filter(x=>typeof x.slug==='string'&&/^[a-z0-9-]+$/.test(x.slug)&&!seen.has(x.slug)&&seen.add(x.slug))
       .map(x=>({url:'/noticias/'+x.slug+'.html',title:x.titulo,image:imgPath(x.imagem),meta:[x.cidade,x.hora].filter(Boolean).join(' · ')}))
       .filter(x=>typeof x.title==='string'&&x.title.trim());
-    cards=regional.length?[...regional,banner,...world]:[];
+    cards=regional.length?[...regional,banner,...world.filter(x=>x.day===day)]:[];
     const found=cards.findIndex(x=>x.url===before);
     index=found<0?0:found;
     root.hidden=!cards.length;
@@ -120,7 +114,7 @@
     pause.textContent=automatic?'Pausar':'Retomar';
     pos.textContent=item?.divider?'Brasil e Mundo':index<regional.length?
       (index+1)+' de '+regional.length+' · Deslize para os lados':
-      (index-regional.length)+' de '+world.length+' · Brasil e Mundo';
+      (index-regional.length)+' de '+(cards.length-regional.length-1)+' · Brasil e Mundo';
     schedule();
   }
   function paint() {
@@ -151,8 +145,8 @@
         .then(r=>r.ok?r.json():[]).then(arr=>{
           const seen=new Set();
           const list=Array.isArray(arr)?arr.filter(x=>typeof x?.data==='string'):[];
-          const day=edition(), use=list.some(x=>x.data.slice(0,10)===day)?day:list[0]?.data.slice(0,10);
-          world=list.filter(x=>x.data.slice(0,10)===use).map(x=>({
+          world=list.map(x=>({
+            day:x.data.slice(0,10),
             url:same(x.url,article), title:x.titulo, image:imgPath(x.imagem), meta:'Brasil e Mundo'
           })).filter(x=>x.url&&x.title&&!seen.has(x.url)&&seen.add(x.url));
           update();

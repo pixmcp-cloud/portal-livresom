@@ -46,6 +46,8 @@ A conferência visual ocorre no [Portal LivreSom publicado](https://portal.livre
   oficial assim que publicar. Em caso de regressão, registrar e avisar Maikon,
   sem fazer uma nova mudança estrutural por conta própria.
 
+**Ordem específica do Maikon, 19/12 às 21h23 (Brasília):** a grade inicial exibe apenas as notícias da data vigente em `America/Sao_Paulo`, sem carregar outra edição automaticamente na madrugada. O arquivo fica no fim da página: **Anterior** à esquerda e **Próximo** à direita apenas ao navegar no arquivo. Cada etapa lista uma única edição e ignora datas sem notícias; Próximo pode voltar para hoje mesmo se ainda não houver matéria. Busca e lista de mais lidas respeitam a edição exibida. Preservar o acervo e seus links, a Alpha patrocinada e a coluna destacada como destaques fixos, além do carrossel, atalhos, publicidade, áudio e identidade.
+
 **Elementos protegidos da capa vigente:** grade de notícias em duas colunas no celular com foto no topo, sem oferta avulsa com preços; pop-up dos colunistas, banners, carrossel, quatro atalhos de serviços e rodapé. Preserve a disposição e as versões da `main`; não reconstrua por descrição.
 
 **Exceções pontuais autorizadas em 19/12 às 15h09–15h11 (Brasília):** atualizar a capa volta a mostrar o pop-up dos colunistas; a limitação diária permanece para visitas sem recarga. Somente no card Alpha, coração ao lado do título no canto superior direito e os três botões (Ler matéria, Ouvir notícia, Compartilhar) lado a lado, em verde mais claro. O restante segue congelado.

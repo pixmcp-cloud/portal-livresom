@@ -227,6 +227,15 @@ gtag('config', 'G-RJLD45385F');
 </script>
 <link rel="stylesheet" href="/portal-capa-editorial.css?v=20261219-servicos1">
 <link rel="stylesheet" href="/portal-capa-campanha.css?v=20261219-capa1">
+<style>
+html:not([data-ed-ready="1"]) #inicio :is(.headline,#news-grid .news-card,#escolas .news-card,.sidebar .latest){display:none!important}
+#inicio .pl-capa-arquivo-box{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#inicio .pl-edition-stamp{padding:4px 0;font:inherit;text-align:center}
+#inicio .pl-capa-arquivo-box button:disabled{opacity:.55;cursor:default}
+#inicio .pl-capa-arquivo-box button[hidden]{display:none!important}
+#inicio #ed-prev{grid-column:1;justify-self:start}
+#inicio #ed-next{grid-column:2;justify-self:end}
+</style>
 </head>
 <body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
@@ -235,7 +244,7 @@ gtag('config', 'G-RJLD45385F');
   <div class="masthead-top">
     <div class="masthead-date">
       <span class="pl-date-track"><span class="masthead-place">AMESC</span>
-      <button type="button" id="pl-date-toggle" aria-controls="pl-archive-controls" aria-expanded="false" title="Escolher edição"><span id="data-hoje">Data da edição</span><span id="pl-last-update"></span></button></span>
+      <span class="pl-edition-stamp"><span id="data-hoje">Data da edição</span><span id="pl-last-update"></span></span></span>
     </div>
   </div>
 
@@ -319,8 +328,8 @@ gtag('config', 'G-RJLD45385F');
 
 <section class="ed-day pl-compact-controls" aria-label="Edição diária">
 <div class="pl-sr-only"><h2 id="ed-date">Carregando edição…</h2><p id="ed-count" role="status">Consultando arquivo de notícias.</p></div>
-<div class="ed-day-actions pl-ed-navigation"><button type="button" id="ed-prev" aria-label="Edição anterior">‹ Anterior</button><button type="button" id="ed-next" aria-label="Próxima edição" disabled>Próximo ›</button><button type="button" id="pl-theme-toggle" aria-label="Ativar tema escuro" title="Ativar tema escuro"><svg class="pl-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg><svg class="pl-theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="pl-theme-rainbow" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#e44853" d="M2 18a10 10 0 0 1 20 0"/><path stroke="#e88a24" d="M5 18a7 7 0 0 1 14 0"/><path stroke="#c69b00" d="M8 18a4 4 0 0 1 8 0"/><path stroke="#238649" d="M11 18a1 1 0 0 1 2 0"/><path stroke="#3975cc" d="M3 21h8"/><path stroke="#8d42bd" d="M13 21h8"/></svg></button><button type="button" id="pl-play-all" disabled aria-pressed="false">▶ Play todas as notícias</button></div>
-<div class="ed-day-actions" id="pl-archive-controls" hidden><label for="ed-picker">Escolher data<input type="date" id="ed-picker"></label><button type="button" id="ed-today">Voltar a hoje</button></div>
+<div class="ed-day-actions pl-ed-navigation"><button type="button" id="pl-theme-toggle" aria-label="Ativar tema escuro" title="Ativar tema escuro"><svg class="pl-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg><svg class="pl-theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="pl-theme-rainbow" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#e44853" d="M2 18a10 10 0 0 1 20 0"/><path stroke="#e88a24" d="M5 18a7 7 0 0 1 14 0"/><path stroke="#c69b00" d="M8 18a4 4 0 0 1 8 0"/><path stroke="#238649" d="M11 18a1 1 0 0 1 2 0"/><path stroke="#3975cc" d="M3 21h8"/><path stroke="#8d42bd" d="M13 21h8"/></svg></button><button type="button" id="pl-play-all" disabled aria-pressed="false">▶ Play todas as notícias</button></div>
+<input type="date" id="ed-picker" hidden>
 <p id="pl-sequence-status" role="status" aria-live="polite" hidden></p>
 </section>
 <section class="pl-web-radio pl-radio-banner" aria-label="Web Rádio LivreSom — estreia em breve"><a class="pl-radio-instagram" href="https://www.instagram.com/portal.livresom/" data-pl-instagram aria-label="Web Rádio em breve — abrir Instagram do Portal LivreSom"><img src="/images/banner-web-radio-oficial-maikon-20261214.webp" srcset="/images/banner-web-radio-oficial-maikon-20261214-800.webp 800w, /images/banner-web-radio-oficial-maikon-20261214-1200.webp 1200w, /images/banner-web-radio-oficial-maikon-20261214.webp 1752w" sizes="(max-width:768px) 100vw, (max-width:1024px) 992px, 1200px" width="1752" height="544" alt="Web Rádio LivreSom — Em Breve. Rádio 100,7 FM Som Maior"><span class="pl-radio-coming">Em Breve</span><span class="pl-radio-status" aria-hidden="true">Som Maior 100,7 FM</span></a><button type="button" id="pl-radio-play" aria-label="Ouvir Som Maior 100,7 FM" aria-pressed="false"><span aria-hidden="true">▶</span></button></section><p id="pl-radio-feedback" role="status" hidden></p><a id="pl-radio-fallback" href="https://www.sommaiorfm.com.br/aovivo/" target="_blank" rel="noopener noreferrer" hidden>Ouvir no site oficial da Som Maior ↗</a>
@@ -378,7 +387,7 @@ gtag('config', 'G-RJLD45385F');
       </div>
     </article>
 <!-- GERADOR:FIM:MANCHETE -->
-    <div class="home-empty" id="home-empty" hidden><h2 id="home-empty-title">Nenhuma notícia nesta seleção</h2><p id="home-empty-text">Veja as últimas notícias do portal.</p><button type="button" id="home-latest">Ver últimas notícias</button> <button type="button" id="home-previous">Ver dia anterior</button></div>
+    <div class="home-empty" id="home-empty" hidden><h2 id="home-empty-title">Nenhuma notícia nesta seleção</h2><p id="home-empty-text">Veja as últimas notícias do portal.</p><button type="button" id="home-latest">Limpar filtros</button></div>
 
     <!-- GRADE DE NOTÍCIAS -->
     <section id="noticias" class="news-section">
@@ -1012,7 +1021,10 @@ gtag('config', 'G-RJLD45385F');
 
 </main>
 
-<div class="pl-capa-arquivo-box"><button id="pl-capa-arquivo" type="button">Matérias anteriores</button></div>
+<nav class="pl-capa-arquivo-box" aria-label="Navegação entre edições">
+  <button id="ed-prev" type="button" aria-label="Anterior, edição anterior" disabled>Anterior</button>
+  <button id="ed-next" type="button" aria-label="Próximo, próxima edição" hidden disabled>Próximo</button>
+</nav>
 <!-- ============ RODAPÉ ============ -->
 <footer class="footer">
   <div class="footer-inner">
@@ -1040,7 +1052,7 @@ html:not([data-portal-theme="dark"]) #inicio .news-grid>.pl-dia-sep{background:#
 html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left:5px solid transparent;border-image:linear-gradient(180deg,#e62430,#f59e0b,#22c55e,#2563eb,#9333ea) 1}
 @media(max-width:768px){#inicio .news-grid>.pl-dia-sep{font-size:14px;padding:9px 12px}}
 </style>
-<script src="app.js?v=20261216-feed-limpo1"></script>
+<script src="app.js?v=20261219-edicao-dia1"></script>
 <script src="/jogos-esporte.js?v=20261214-jogos-dia1" defer></script>
 <script src="/portal-radio.js?v=20261214-radio2" defer></script>
 <script src="/portal-nav.js?v=15" defer></script>
@@ -1203,9 +1215,9 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
 })();
 </script>
 <script src="/portal-cards.js?v=20261214-hora1" defer></script>
-<script src="/portal-busca.js?v=20261214-fixada-so-feed1" defer></script>
+<script src="/portal-busca.js?v=20261219-edicao-dia1" defer></script>
 <script src="/portal-extras.js?v=20261219-capa1" defer></script>
-<script src="/portal-capa-editorial.js?v=20261219-capa-foto1" defer></script>
+<script src="/portal-capa-editorial.js?v=20261219-edicao-dia1" defer></script>
 <script src="/portal-capa-campanha.js?v=20261219-capa1" defer></script>
 <script src="/portal-destaque-coluna.js?v=20261219-capa1" defer></script>
 </body>

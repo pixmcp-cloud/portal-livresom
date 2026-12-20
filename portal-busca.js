@@ -15,14 +15,17 @@
   // Banner Web Rádio só na página inicial (ordem Maikon 14/12/2026 21:12).
   var radioBanner = document.querySelector('#inicio .pl-web-radio.pl-radio-banner');
   function mostrarFeed() {
-    if (radioBanner && !new URLSearchParams(location.search).get('categoria')) radioBanner.hidden = false;
+    if (radioBanner) radioBanner.hidden = new URLSearchParams(location.search).has('dia') ||
+        new URLSearchParams(location.search).has('categoria') || (document.getElementById('city-select')?.value || 'todas') !== 'todas';
     secao.hidden = true;
     grade.replaceChildren();
     if (status) status.textContent = '';
     if (limpar) limpar.hidden = true;
     if (main) main.classList.remove('pl-busca-oculto');
   }
+  var request = 0;
   function executar(consulta) {
+    var revision = ++request;
     if (!consulta.trim()) { mostrarFeed(); return; }
     if (radioBanner) radioBanner.hidden = true;
     if (limpar) limpar.hidden = false;
@@ -30,8 +33,9 @@
     if (main) main.classList.add('pl-busca-oculto');
     if (status) status.textContent = 'Buscando…';
     window.PortalCards.carregarNoticias().then(function (records) {
-      if (input.value.trim() !== consulta.trim()) return;
-      var achados = window.PortalCards.buscar(records, consulta).filter(function (r) { return !r.fixado; }); // fixada só no feed principal (Maikon 14/12/2026 21:17)
+      if (revision !== request || input.value.trim() !== consulta.trim()) return;
+      var day = document.getElementById('ed-picker')?.value;
+      var achados = window.PortalCards.buscar(records, consulta).filter(function (r) { return !r.fixado && r.data === day; }); // fixada só no feed principal (Maikon 14/12/2026 21:17)
       grade.replaceChildren.apply(grade, achados.map(window.PortalCards.criarCard));
       if (status) {
         status.textContent = achados.length
@@ -42,6 +46,7 @@
       if (status) status.textContent = 'Busca indisponível no momento. Atualize a página e tente de novo.';
     });
   }
+  document.addEventListener('portal:edition-change', function () { if (input.value.trim()) executar(input.value); });
   var timer = null;
   input.addEventListener('input', function () {
     clearTimeout(timer);
