@@ -1,5 +1,89 @@
 [
   {
+    "slug": "houthis-atacam-pier-porto-industrial-jazan-arabia-saudita-coalizao",
+    "categoria": "mundo",
+    "titulo": "Houthis atacam píer de porto industrial de Jazan, na Arábia Saudita, diz coalizão liderada pelos sauditas",
+    "subtitulo": "Novo ataque amplia a escalada no Mar Vermelho depois do drone que atingiu empresa de gás em Jeddah neste domingo; grupo iemenita reivindicou três operações contra alvos sauditas",
+    "imagem": "/images/brasil-mundo-porto-jazan-mar-vermelho-noite-fumaca-20261220-2035.webp",
+    "url": "/brasil-e-mundo/houthis-atacam-pier-porto-industrial-jazan-arabia-saudita-coalizao.html",
+    "audio": "/audios/houthis-atacam-pier-porto-industrial-jazan-arabia-saudita-coalizao.mp3",
+    "data": "2026-12-20T20:35:00-03:00",
+    "fonte": "Reuters, com informações da coalizão liderada pela Arábia Saudita",
+    "fonte_url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/"
+  },
+  {
+    "slug": "vacina-brasileira-malaria-vivax-vivaxin-teste-humanos-janeiro-2027",
+    "categoria": "brasil",
+    "titulo": "Vacina brasileira contra a malária vivax entra em teste em humanos em janeiro, com 48 voluntários",
+    "subtitulo": "Vivaxin, da USP e da UFMG, foi autorizada pela Anvisa para estudo de segurança; hoje não existe vacina aprovada contra o Plasmodium vivax, espécie que causa mais de 80% dos casos no Brasil",
+    "imagem": "/images/brasil-mundo-pesquisadora-laboratorio-vacina-frasco-20261220-2035.webp",
+    "url": "/brasil-e-mundo/vacina-brasileira-malaria-vivax-vivaxin-teste-humanos-janeiro-2027.html",
+    "audio": "/audios/vacina-brasileira-malaria-vivax-vivaxin-teste-humanos-janeiro-2027.mp3",
+    "data": "2026-12-20T20:35:00-03:00",
+    "fonte": "Agência Fapesp e Ministério da Saúde",
+    "fonte_url": "https://www.fis.org.br/news/vacina-brasileira-contra-a-malaria-vivax-a-mais-comum-no-pais-entra-em-teste-em-humanos-em-janeiro"
+  },
+  {
+    "slug": "unicamp-cria-candidata-vacina-dengue-fusao-bacteria-virus-tetravalente",
+    "categoria": "brasil",
+    "titulo": "Unicamp cria candidata a vacina contra a dengue a partir da fusão de bactéria com vírus",
+    "subtitulo": "Tecnologia junta vesículas de bactérias aos quatro sorotipos do vírus em uma única estrutura; testes em animais mostraram anticorpos neutralizantes e pedido de patente já foi depositado",
+    "imagem": "/images/brasil-mundo-mosquito-aedes-aegypti-macro-entardecer-20261220-2035.webp",
+    "url": "/brasil-e-mundo/unicamp-cria-candidata-vacina-dengue-fusao-bacteria-virus-tetravalente.html",
+    "audio": "/audios/unicamp-cria-candidata-vacina-dengue-fusao-bacteria-virus-tetravalente.mp3",
+    "data": "2026-12-20T20:35:00-03:00",
+    "fonte": "Agência de Inovação Inova Unicamp",
+    "fonte_url": "https://www.inova.unicamp.br/2026/12/labnetwork-fusao-entre-bacteria-e-virus-cria-candidata-a-vacina-contra-dengue/"
+  },
+  {
+    "slug": "el-nino-equador-75-mortos-306-mil-afetados-chuvas-balanco-oficial",
+    "categoria": "mundo",
+    "titulo": "El Niño já matou 75 pessoas e afetou mais de 306 mil no Equador, diz balanço oficial",
+    "subtitulo": "Chuvas desde o fim de agosto destruíram 310 casas e afetaram quase 79 mil moradias; províncias de Los Ríos, Guayas, Manabí e Esmeraldas concentram o maior impacto",
+    "imagem": "/images/brasil-mundo-rua-alagada-barco-resgate-equador-20261220-2035.webp",
+    "url": "/brasil-e-mundo/el-nino-equador-75-mortos-306-mil-afetados-chuvas-balanco-oficial.html",
+    "audio": "/audios/el-nino-equador-75-mortos-306-mil-afetados-chuvas-balanco-oficial.mp3",
+    "data": "2026-12-20T20:35:00-03:00",
+    "fonte": "Agência EFE, com dados da Secretaria Nacional de Gestão de Riscos do Equador",
+    "fonte_url": "https://efeverde.com/fallecidos-por-el-nino-en-ecuador/"
+  },
+  {
+    "slug": "eurostar-alerta-passageiros-vazamento-dados-aplicativo-fornecedor",
+    "categoria": "economia",
+    "titulo": "Eurostar alerta passageiros sobre vazamento de dados em aplicativo de fornecedor",
+    "subtitulo": "Incidente de 17 de dezembro pode ter exposto nomes, contatos, datas de nascimento e referências de reserva; empresa diz que pagamentos, passaportes e senhas não foram atingidos",
+    "imagem": "/images/brasil-mundo-trem-alta-velocidade-estacao-europeia-noite-20261220-2035.webp",
+    "url": "/brasil-e-mundo/eurostar-alerta-passageiros-vazamento-dados-aplicativo-fornecedor.html",
+    "audio": "/audios/eurostar-alerta-passageiros-vazamento-dados-aplicativo-fornecedor.mp3",
+    "data": "2026-12-20T20:35:00-03:00",
+    "fonte": "Reuters e agência AFP, com informações da Eurostar",
+    "fonte_url": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/"
+  },
+  {
+    "slug": "pernod-ricard-india-protocola-ipo-confidencial-ate-us-1-bilhao",
+    "categoria": "economia",
+    "titulo": "Pernod Ricard protocola oferta de ações da filial da Índia, que pode chegar a US$ 1 bilhão",
+    "subtitulo": "Grupo francês de destilados apresentou os papéis preliminares ao regulador indiano pela via confidencial; Índia é o segundo maior mercado da companhia em valor e o maior em volume",
+    "imagem": "/images/brasil-mundo-destilaria-garrafas-esteira-producao-20261220-2035.webp",
+    "url": "/brasil-e-mundo/pernod-ricard-india-protocola-ipo-confidencial-ate-us-1-bilhao.html",
+    "audio": "/audios/pernod-ricard-india-protocola-ipo-confidencial-ate-us-1-bilhao.mp3",
+    "data": "2026-12-20T20:35:00-03:00",
+    "fonte": "Reuters e The Economic Times",
+    "fonte_url": "https://www.reuters.com/world/india/pernod-ricard-india-confidentially-files-ipo-2026-12-20/"
+  },
+  {
+    "slug": "federacao-indiana-deve-us-5-61-milhoes-amistosos-brasil-uruguai-panama",
+    "categoria": "brasil",
+    "titulo": "Federação indiana deve US$ 5,61 milhões por amistosos contra Brasil, Uruguai e Panamá, diz presidente",
+    "subtitulo": "Novo presidente da entidade confirmou a dívida e admitiu que a federação não tem dinheiro para pagar tudo de uma vez; CBF e federação uruguaia ainda não receberam integralmente as taxas de participação",
+    "imagem": "/images/brasil-mundo-estadio-futebol-india-azul-amarelo-noite-20261220-2035.webp",
+    "url": "/brasil-e-mundo/federacao-indiana-deve-us-5-61-milhoes-amistosos-brasil-uruguai-panama.html",
+    "audio": "/audios/federacao-indiana-deve-us-5-61-milhoes-amistosos-brasil-uruguai-panama.mp3",
+    "data": "2026-12-20T20:35:00-03:00",
+    "fonte": "Reuters",
+    "fonte_url": "https://www.reuters.com/sports/soccer/indian-federation-owes-561-million-unpaid-dues-international-friendlies-2026-12-20/"
+  },
+  {
     "slug": "openai-diz-resolver-problema-milhao-dolares-birch-swinnerton-dyer",
     "categoria": "mundo",
     "titulo": "OpenAI diz ter resolvido problema de US$ 1 milhão da matemática, e verificação independente confirma a prova",
@@ -842,14 +926,14 @@
   {
     "slug": "ferroviaria-palmeiras-decidem-paulistao-feminino-domingo-fonte-luminosa",
     "categoria": "brasil",
-    "titulo": "Ferroviária e Palmeiras decidem o Paulistão Feminino neste domingo, na Fonte Luminosa",
-    "subtitulo": "Final de volta começa às 15h30, em Araraquara, depois do empate por 1 a 1 na ida; quem vencer fica com a taça, e novo empate leva aos pênaltis",
+    "titulo": "Palmeiras vira sobre a Ferroviária, vence por 3 a 1 e conquista o tricampeonato do Paulistão Feminino",
+    "subtitulo": "Palestrinas saem atrás em Araraquara, viram com Brena, Gláucia e Benítez e chegam ao quinto título estadual, isoladas como maiores campeãs da competição",
     "imagem": "/images/brasil-mundo-futebol-feminino-estadio-lotado-20261220-1035.webp",
     "url": "/brasil-e-mundo/ferroviaria-palmeiras-decidem-paulistao-feminino-domingo-fonte-luminosa.html",
-    "audio": "/audios/ferroviaria-palmeiras-decidem-paulistao-feminino-domingo-fonte-luminosa.mp3",
+    "audio": "/audios/ferroviaria-palmeiras-decidem-paulistao-feminino-domingo-fonte-luminosa-v2.mp3",
     "data": "2026-12-20T10:35:00-03:00",
     "fonte": "UOL Esporte",
-    "fonte_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/20/ferroviaria-e-palmeiras-decidem-titulo-do-paulistao-feminino-neste-domingo.ghtm"
+    "fonte_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/20/palmeiras-vence-ferroviaria-e-conquista-tri-do-paulistao-feminino.ghtm"
   },
   {
     "slug": "papa-leao-celebra-treguas-natal-ucrania-pede-paz-justa-duradoura",
