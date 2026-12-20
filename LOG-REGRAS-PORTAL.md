@@ -19,6 +19,8 @@ regra por si só.
 
 ## Regra 02 · Feed congelado; edições continuam
 
+**Ordem específica de Maikon, 20/12/2026:** na home, posicionar o botão de tema entre o seletor de cidade e a busca, mantendo a faixa em uma linha no celular e preservando os três temas e os controles reais. O selo ADM ao lado do nome em Meu perfil aparece apenas para o papel autenticado `admin`, sem mudar permissões. O restante da capa segue congelado.
+
 **Ordem de Maikon, 19/12/2026 às 14h55 (Brasília).** A regra vale para a Muse, a
 LIA e qualquer agente ou automação.
 **Ordem de 19/12 às 18h38: a base única é a `main` oficial recém-sincronizada.**

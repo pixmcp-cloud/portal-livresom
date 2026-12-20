@@ -236,6 +236,23 @@ html:not([data-ed-ready="1"]) #inicio :is(.headline,#news-grid .news-card,#escol
 #inicio #ed-prev{grid-column:1;justify-self:start}
 #inicio #ed-next{grid-column:2;justify-self:end}
 </style>
+<style>/* Tema entre cidade e busca — ordem direta do Maikon, 20/12/2026. */
+#inicio .pl-filters-compact{grid-template-columns:minmax(0,38%) 44px minmax(0,1fr);gap:6px;align-items:start}
+#inicio .pl-filters-compact #pl-theme-toggle{display:grid;place-items:center;box-sizing:border-box;width:44px;min-width:44px;height:44px;min-height:44px;padding:0;border:1px solid #eb6666;border-radius:8px;background:#111215;color:#fff;cursor:pointer}
+html:not([data-portal-theme="dark"]) #inicio .pl-filters-compact #pl-theme-toggle{background:#fff;color:#222}
+html[data-portal-theme="diversity"] #inicio .pl-filters-compact #pl-theme-toggle{background:#f0e4ff;border-color:#9870be;color:#693994}
+#inicio .pl-filters-compact .pl-busca-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px}
+#inicio .pl-filters-compact .pl-busca-input{width:100%;min-width:0}
+#inicio .pl-filters-compact .pl-busca-limpar{grid-column:1/-1}
+#inicio .pl-filters-compact .pl-busca-limpar[hidden]{display:none!important}
+#inicio .pl-compact-controls:has(.pl-ed-navigation:empty):has(#pl-sequence-status[hidden]),#inicio .pl-compact-controls:has(.pl-ed-navigation:empty):not(:has(#pl-sequence-status)){padding:0;margin:0;min-height:0}
+@media(max-width:768px){
+#inicio .pl-filters-compact .city-select,#inicio .pl-filters-compact .pl-busca-input{padding-inline:5px;font-size:12px}
+#inicio .pl-filters-compact .pl-busca-btn{padding-inline:5px}
+}
+@media(min-width:769px) and (max-width:1024px){#inicio .pl-filters-compact{grid-template-columns:240px 44px minmax(0,1fr);gap:10px}}
+@media(min-width:1025px){#inicio .pl-filters-compact{grid-template-columns:300px 48px minmax(0,1fr);gap:12px}#inicio .pl-filters-compact #pl-theme-toggle{height:48px;width:48px}}
+</style>
 </head>
 <body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
@@ -296,6 +313,8 @@ html:not([data-ed-ready="1"]) #inicio :is(.headline,#news-grid .news-card,#escol
   </div>
 </section>
 
+<button type="button" id="pl-theme-toggle" aria-label="Ativar tema escuro" title="Ativar tema escuro"><svg class="pl-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg><svg class="pl-theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="pl-theme-rainbow" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#e44853" d="M2 18a10 10 0 0 1 20 0"/><path stroke="#e88a24" d="M5 18a7 7 0 0 1 14 0"/><path stroke="#c69b00" d="M8 18a4 4 0 0 1 8 0"/><path stroke="#238649" d="M11 18a1 1 0 0 1 2 0"/><path stroke="#3975cc" d="M3 21h8"/><path stroke="#8d42bd" d="M13 21h8"/></svg></button>
+
 <!-- ============ BUSCA INTERNA (acréscimo escopado 2026-12-12) ============ -->
 <section class="pl-busca" aria-label="Buscar notícias">
   <form class="pl-busca-form" id="pl-busca-form" role="search">
@@ -328,7 +347,7 @@ html:not([data-ed-ready="1"]) #inicio :is(.headline,#news-grid .news-card,#escol
 
 <section class="ed-day pl-compact-controls" aria-label="Edição diária">
 <div class="pl-sr-only"><h2 id="ed-date">Carregando edição…</h2><p id="ed-count" role="status">Consultando arquivo de notícias.</p></div>
-<div class="ed-day-actions pl-ed-navigation"><button type="button" id="pl-theme-toggle" aria-label="Ativar tema escuro" title="Ativar tema escuro"><svg class="pl-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg><svg class="pl-theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="pl-theme-rainbow" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#e44853" d="M2 18a10 10 0 0 1 20 0"/><path stroke="#e88a24" d="M5 18a7 7 0 0 1 14 0"/><path stroke="#c69b00" d="M8 18a4 4 0 0 1 8 0"/><path stroke="#238649" d="M11 18a1 1 0 0 1 2 0"/><path stroke="#3975cc" d="M3 21h8"/><path stroke="#8d42bd" d="M13 21h8"/></svg></button><button type="button" id="pl-play-all" disabled aria-pressed="false">▶ Play todas as notícias</button></div>
+<div class="ed-day-actions pl-ed-navigation"><button type="button" id="pl-play-all" disabled aria-pressed="false">▶ Play todas as notícias</button></div>
 <input type="date" id="ed-picker" hidden>
 <p id="pl-sequence-status" role="status" aria-live="polite" hidden></p>
 </section>
