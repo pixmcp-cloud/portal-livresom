@@ -35,6 +35,47 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao",
+    "titulo": "Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos até 20 de janeiro; plantão atende urgências",
+    "subtitulo": "Recesso forense do TJSC vai até 7 de janeiro, com expediente regular de volta ao meio-dia; casos urgentes, de réus presos e da Lei Maria da Penha seguem no plantão",
+    "resumo": "Prazos judiciais em Santa Catarina estão suspensos de 20 de dezembro a 20 de janeiro, segundo o TJSC; o plantão das comarcas atende só medidas urgentes durante o recesso forense",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-20",
+    "hora": "18:00",
+    "ordem": 327,
+    "img_alt": "Saguão vazio de fórum com balcão de atendimento fechado e árvore de Natal, em clima de recesso de fim de ano",
+    "fonte_nome": "Tribunal de Justiça de Santa Catarina (TJSC)",
+    "label": "Serviço · Sombrio · 20/12, 18:00",
+    "corpo": [
+      "⏳ Validade deste aviso: prazos judiciais suspensos de 20 de dezembro de 2026 a 20 de janeiro de 2027; recesso forense até 7 de janeiro de 2027, às 11h59, com retorno do expediente regular no mesmo dia, ao meio-dia (TJSC).",
+      "Serviço — onde: comarcas de todo o estado, incluindo as que atendem Sombrio, Balneário Gaivota e os demais municípios da AMESC. Quando: o recesso forense começou na sexta-feira (18), às 19h01, e o expediente regular volta em 7 de janeiro, ao meio-dia; os prazos judiciais ficam suspensos de hoje, domingo (20), até 20 de janeiro. Quanto: o atendimento de plantão para medidas urgentes é gratuito para quem procura a Justiça. Como o morador acessa: em situação urgente, o contato é com o plantonista da comarca; para o segundo grau, os telefones do TJSC são (48) 3287-1799 e (48) 3287-1806, e o telefone geral do tribunal, (48) 3287-1000, funciona de segunda a sexta-feira, das 12h às 19h.",
+      "Quem tem processo em andamento na Justiça catarinense ganha uma pausa na contagem dos prazos neste fim de ano. Segundo o Tribunal de Justiça de Santa Catarina, os prazos judiciais ficam suspensos de 20 de dezembro a 20 de janeiro, conforme a Resolução TJ nº 38/2026. Na prática, o relógio processual para nesse período e volta a correr depois do dia 20 de janeiro.",
+      "O recesso forense é mais curto que a suspensão dos prazos: o expediente regular fica interrompido de 21 de dezembro a 6 de janeiro, com o plantão funcionando desde as 19h01 da sexta-feira (18) até as 11h59 do dia 7 de janeiro, quando o atendimento normal retorna, ao meio-dia. Nesse intervalo, os plantões das comarcas e do Tribunal de Justiça analisam apenas medidas que não podem esperar.",
+      "A suspensão não vale para tudo. Ficam de fora os processos que envolvem réus presos, quando relacionados à prisão, os procedimentos da Lei Maria da Penha e as medidas urgentes determinadas pelo juízo competente, com decisão fundamentada. Ou seja: caso urgente continua sendo apreciado pelo plantonista, mesmo com o fórum em recesso.",
+      "As corregedorias também trabalham em regime extraordinário para situações urgentes entre 18 de dezembro e 7 de janeiro, conforme a Portaria nº 217/2026. Os prazos administrativos da Corregedoria-Geral da Justiça e da Corregedoria-Geral do Foro Extrajudicial ficam suspensos de 20 de dezembro a 20 de janeiro, e a publicação de atos administrativos no Diário da Justiça Eletrônico fica suspensa até 6 de janeiro, salvo autorização expressa dos corregedores-gerais.",
+      "Para o morador da AMESC, a orientação prática é simples: consulta, certidão e demanda administrativa comum esperam o retorno do expediente, em 7 de janeiro; medida urgente, caso de violência doméstica e situação envolvendo prisão seguem pelo plantão da comarca, sem esperar o fim do recesso.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Tribunal de Justiça de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.mp3"
+  },
+  {
     "slug": "ermo-conselho-tutelar-escolha-suplementar-2-vagas-inscricoes-31-dezembro",
     "titulo": "Ermo abre escolha suplementar do Conselho Tutelar: 2 vagas, R$ 3.348,45 e inscrições até 31 de dezembro",
     "subtitulo": "Inscrições gratuitas e on-line pelo Edital nº 01/2026 do CMDCA; prova de conhecimentos em 23 de janeiro de 2027",

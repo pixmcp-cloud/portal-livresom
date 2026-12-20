@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:15:10 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:00:08 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos até 20 de janeiro; plantão atende urgências</title>
+<link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html</guid>
+<pubDate>Sun, 20 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Recesso forense do TJSC vai até 7 de janeiro, com expediente regular de volta ao meio-dia; casos urgentes, de réus presos e da Lei Maria da Penha seguem no plantão. ⏳ Validade deste aviso: prazos judiciais suspensos de 20 de dezembro de 2026 a 20 de janeiro de 2027; recesso forense até 7 de janeiro de 2027, às 11h59, com retorno do expediente regular no mesmo dia, ao meio-dia (TJSC).</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.webp" length="102950" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Ermo abre escolha suplementar do Conselho Tutelar: 2 vagas, R$ 3.348,45 e inscrições até 31 de dezembro</title>
 <link>https://portal.livresom.com/noticias/ermo-conselho-tutelar-escolha-suplementar-2-vagas-inscricoes-31-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Anúncio foi feito nesta sexta-feira (18) pela prefeita Gislaine Cunha; pacote inclui ainda um trator para corte de grama destinado ao esporte do município. Sombrio vai ganhar uma ambulância nova. A prefeita Gislaine Cunha anunciou nesta sexta-feira (18) a autorização para a compra do veículo com recurso do Governo do Estado, reforçando o transporte de pacientes da rede municipal de saúde.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp" length="118106" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-ambulancia-nova-4-milhoes-pronto-socorro-dom-joaquim.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres fiscaliza 15 quiosques do calçadão da Praia Grande antes da temporada de verão</title>
-<link>https://portal.livresom.com/noticias/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.html</guid>
-<pubDate>Fri, 18 Dec 2026 15:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Torres</category>
-<description>Diretoria de Fiscalização e Vigilância Sanitária vistoriaram nesta sexta-feira (18) as normas tributárias e sanitárias dos estabelecimentos da orla. Quem for aproveitar a orla de Torres neste verão vai encontrar os quiosques do calçadão da Praia Grande fiscalizados. Nesta sexta-feira (18), equipes da Diretoria de Fiscalização e da Vigilância Sanitária do município realizaram uma ação conjunta e vistoriaram 15 estabelecimentos ao longo do calçadão.</description>
-<enclosure url="https://portal.livresom.com/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp" length="113338" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
