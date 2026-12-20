@@ -781,4 +781,12 @@
       <news:title>Criciúma: jovem de 20 anos morre e três pessoas ficam feridas em colisão na SC-108, no Arquimedes Naspolini</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-20T13:00:00-03:00</news:publication_date>
+      <news:title>Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento</news:title>
+    </news:news>
+  </url>
 </urlset>

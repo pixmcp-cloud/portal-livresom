@@ -35,6 +35,42 @@
     "fixado": true
   },
   {
+    "slug": "torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao",
+    "titulo": "Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento",
+    "subtitulo": "Faixa de areia amanheceu tomada por guarda-sóis e famílias; alerta amarelo de tempestade do INMET segue válido até as 23h59",
+    "resumo": "A Praia Grande, em Torres, amanheceu lotada neste domingo (20), com guarda-sóis e famílias aproveitando o sol entre nuvens, apesar da previsão de chuva para o dia",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "categoria": "Turismo",
+    "categoria_key": "turismo",
+    "data": "2026-12-20",
+    "hora": "13:00",
+    "ordem": 317,
+    "img_alt": "Praia Grande de Torres lotada em domingo de sol entre nuvens, com guarda-sóis coloridos, famílias na areia e o Morro do Farol ao fundo",
+    "fonte_nome": "Torres Eu Amo e Eu Cuido e INMET",
+    "label": "Turismo · Torres · 20/12, 13:00",
+    "corpo": [
+      "⏳ Validade deste alerta: aviso amarelo de tempestade do INMET válido neste domingo, 20/12/2026, até as 23h59, para Torres e o litoral da região. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Serviço — onde: Praia Grande, em Torres, no Litoral Norte gaúcho. Quando: neste domingo, 20 de dezembro, com movimento forte já no fim da manhã. Quanto custa: o acesso à praia é público e gratuito. Como afeta o morador: orla movimentada pede atenção ao trânsito no entorno e cuidado redobrado com o tempo, porque há previsão de temporais isolados à tarde.",
+      "A Praia Grande, em Torres, amanheceu lotada neste domingo (20). A faixa de areia ficou tomada por guarda-sóis e famílias aproveitando o sol entre nuvens, mesmo com a previsão de chuva para o dia, em um retrato do movimento de verão que já toma conta do litoral.",
+      "O registro do movimento foi feito no fim da manhã pelo perfil Torres Eu Amo e Eu Cuido, que reforçou o pedido para os banhistas recolherem o próprio lixo e deixarem a areia limpa ao sair da praia.",
+      "Quem for aproveitar a orla neste domingo precisa ficar de olho no céu. O INMET mantém aviso amarelo de tempestade válido até as 23h59, com possibilidade de chuva forte, ventos intensos e queda de granizo. Em caso de temporal, a orientação é deixar a faixa de areia e procurar um local seguro.",
+      "O Portal LivreSom atualizará esta matéria se houver balanço oficial do movimento ou alguma ocorrência na orla de Torres neste domingo.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Torres Eu Amo e Eu Cuido e do INMET. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.mp3"
+  },
+  {
     "slug": "criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini",
     "titulo": "Criciúma: jovem de 20 anos morre e três pessoas ficam feridas em colisão na SC-108, no Arquimedes Naspolini",
     "subtitulo": "Acidente foi na tarde de sábado (19), no km 30,6 da Rodovia Luiz Henrique da Silveira, com pista molhada e chuva; feridos foram levados ao Hospital São José",
@@ -3763,6 +3799,7 @@
     "resumo": "Presidente da ACIBG, Moacir Lenzi Sant'Ana, fala de comércio e associativismo no Sem Marcação desta quinta (17), às 20h, ao vivo",
     "corpo": [
       "Atualização — 18/12/2026 hr12:00: no programa Sem Marcação de quinta-feira (17), o presidente da ACIBG, Moacir Lenzzi SantAnna, anunciou que a GAIVA TV é a 75ª associada da entidade. No corte divulgado nesta sexta-feira (18), a emissora contou como pretende conhecer de perto os negócios locais, e Moacir explicou o papel da cooperação entre os associados para fortalecer o comércio de Balneário Gaivota. Fonte: Gaiva TV.",
+      "Atualização — 20/12/2026 hr13:00: neste domingo (20), a Gaiva TV divulgou um novo corte da participação do presidente da ACIBG, Moacir Lenzzi SantAnna, no programa Sem Marcação. No trecho, ele relembra a trajetória de 38 anos de trabalho na mesma empresa e os vários empregos que teve ao longo desse período, em uma conversa sobre comércio, associativismo e a história de quem ajuda a movimentar Balneário Gaivota. Fonte: Gaiva TV.",
       "⏳ Validade desta agenda: programa nesta quinta-feira, 17 de dezembro de 2026, às 20h, com transmissão ao vivo pelo YouTube da Gaiva TV.",
       "O comércio de Balneário Gaivota entra em pauta nesta quinta-feira (17), às 20h, no programa Sem Marcação, da Gaiva TV. O convidado é Moacir Lenzi Sant'Ana, presidente da Associação Empresarial de Balneário Gaivota, a ACIBG.",
       "A conversa gira em torno do comércio local e do associativismo, em plena abertura da temporada de verão, quando a cidade recebe o maior movimento do ano e os empresários se preparam para as festas de fim de ano na beira-mar.",
@@ -3773,7 +3810,8 @@
     "fonte_url": "",
     "ordem": 215,
     "img_alt": "Apresentadora e convidado conversando em estúdio de TV local com microfones e vista da praia ao fundo",
-    "label": "Comércio · Balneário Gaivota · 17/12, 11:00"
+    "label": "Comércio · Balneário Gaivota · 17/12, 11:00",
+    "audio": "balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h-v3.mp3"
   },
   {
     "slug": "ermo-calendario-fim-de-ano-reparticoes-18-dezembro-4-janeiro",

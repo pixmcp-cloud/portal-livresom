@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 12:01:08 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 13:01:59 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento</title>
+<link>https://portal.livresom.com/noticias/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.html</guid>
+<pubDate>Sun, 20 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Turismo</category>
+<category>Torres</category>
+<description>Faixa de areia amanheceu tomada por guarda-sóis e famílias; alerta amarelo de tempestade do INMET segue válido até as 23h59. ⏳ Validade deste alerta: aviso amarelo de tempestade do INMET válido neste domingo, 20/12/2026, até as 23h59, para Torres e o litoral da região. Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.webp" length="113110" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Criciúma: jovem de 20 anos morre e três pessoas ficam feridas em colisão na SC-108, no Arquimedes Naspolini</title>
 <link>https://portal.livresom.com/noticias/criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini.html</link>
@@ -599,18 +611,6 @@
 <description>Balanço divulgado nesta sexta-feira (18) pela Prefeitura reúne palestras com a Defesa Civil de SC, intervenções em bueiros, valas, sangas e córregos e reforço de equipamentos para emergências. A Defesa Civil de Sombrio divulgou nesta sexta-feira (18) o balanço das ações de 2026, com foco em prevenção de desastres, redução de riscos e preparação do município para eventos climáticos adversos, em trabalho conjunto com outros setores da administração municipal.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.webp" length="115590" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-defesa-civil-balanco-2026-escola-drenagem-retroescavadeira.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Timbé do Sul: casas do Casa Catarina na Guarita entram na etapa dos telhados; cada uma terá 56,56 m²</title>
-<link>https://portal.livresom.com/noticias/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.html</guid>
-<pubDate>Fri, 18 Dec 2026 12:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Timbé do Sul</category>
-<description>Obras avançam na comunidade de Guarita com as lajes do térreo concluídas; residências terão dois quartos, sala, cozinha, banheiro, área de serviço e varanda em terrenos de cerca de 220 m². As obras do Programa Casa Catarina em Timbé do Sul entraram em nova etapa na comunidade de Guarita: começou a instalação das estruturas de cobertura dos telhados, com as lajes do térreo já concluídas, informou a Prefeitura nesta sexta-feira (18).</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.webp" length="114062" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/timbe-do-sul-casa-catarina-gurita-telhados-casas-56-metros.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
