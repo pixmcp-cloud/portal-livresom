@@ -737,4 +737,12 @@
       <news:title>São João do Sul celebra 65 anos neste domingo (20) com missa, Festival Raízes e show da Banda Evam às 16h</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-20T09:00:00-03:00</news:publication_date>
+      <news:title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos de 20 de dezembro a 20 de janeiro; urgências seguem em plantão</news:title>
+    </news:news>
+  </url>
 </urlset>

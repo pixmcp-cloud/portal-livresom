@@ -35,6 +35,48 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc",
+    "titulo": "Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos de 20 de dezembro a 20 de janeiro; urgências seguem em plantão",
+    "subtitulo": "Recesso forense do TJSC vai de 21 de dezembro a 6 de janeiro, sem expediente regular nos fóruns; casos de réus presos, Lei Maria da Penha e medidas urgentes continuam sendo analisados",
+    "resumo": "Os prazos judiciais em Santa Catarina ficam suspensos de 20 de dezembro de 2026 a 20 de janeiro de 2027, com plantão para medidas urgentes durante o recesso forense do TJSC, de 21 de dezembro a 6 de janeiro",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota",
+      "ararangua",
+      "criciuma"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-20",
+    "hora": "09:00",
+    "ordem": 312,
+    "img_alt": "Fachada de fórum de comarca no sul de Santa Catarina, com portas fechadas e bandeiras do Brasil e de Santa Catarina em manhã de domingo",
+    "fonte_nome": "Tribunal de Justiça de Santa Catarina (TJSC)",
+    "label": "Serviço · Sombrio e Balneário Gaivota · 20/12, 09:00",
+    "corpo": [
+      "⏳ Validade deste serviço: prazos judiciais suspensos de 20 de dezembro de 2026 a 20 de janeiro de 2027 e recesso forense de 21 de dezembro de 2026 a 6 de janeiro de 2027, conforme o Tribunal de Justiça de Santa Catarina. Depois de 20 de janeiro, considere os prazos retomados.",
+      "Serviço — onde: nos fóruns e unidades judiciais de Santa Catarina, incluindo as comarcas que atendem Sombrio, Balneário Gaivota e os demais municípios do sul do estado. Quando: a suspensão dos prazos começa neste domingo (20) e vai até 20 de janeiro de 2027; o recesso forense, sem expediente regular, vai de 21 de dezembro a 6 de janeiro. Como acessar: quem tiver medida urgente deve procurar o plantão judiciário da comarca ou do Tribunal de Justiça, pelos contatos publicados pelo TJSC na página do Plantão Recesso Forense.",
+      "O Poder Judiciário de Santa Catarina mantém atendimento em regime de plantão desde as 19h01 de sexta-feira (18), para a apreciação de medidas urgentes durante o recesso. Nesse período, não há expediente regular nas unidades judiciais e administrativas, mas os serviços destinados à análise de medidas que não podem esperar continuam disponíveis, nos plantões das comarcas e do Tribunal de Justiça.",
+      "A suspensão dos prazos, prevista na Resolução TJ nº 38/2026, não impede a análise de medidas urgentes pelos plantonistas. São exceções à suspensão os casos que envolvam réus presos e os processos vinculados a essas prisões, os procedimentos regidos pela Lei Maria da Penha e as medidas consideradas urgentes, quando houver despacho fundamentado do juízo competente.",
+      "As corregedorias também mantêm atendimento extraordinário para situações urgentes entre 18 de dezembro e 7 de janeiro. Os prazos administrativos da Corregedoria-Geral da Justiça e da Corregedoria-Geral do Foro Extrajudicial ficam suspensos de 20 de dezembro a 20 de janeiro, e a contagem desses prazos recomeça em 21 de janeiro de 2027.",
+      "Para o morador com processo em andamento, a orientação prática é simples: prazo comum não corre no período, audiência e atendimento regular voltam com o fim do recesso, e situação urgente — como medida protetiva ou prisão — segue pelo plantão, sem esperar janeiro.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Tribunal de Justiça de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.mp3"
+  },
+  {
     "slug": "sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam",
     "titulo": "São João do Sul celebra 65 anos neste domingo (20) com missa, Festival Raízes e show da Banda Evam às 16h",
     "subtitulo": "Aniversário da emancipação fecha a programação de fim de ano no Centro Comunitário Frei Adercide, depois do sábado de apresentações das escolas, Papai Noel e lançamento do livro comemorativo",
