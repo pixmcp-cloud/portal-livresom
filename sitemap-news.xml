@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/patrick-teixeira-sombrio-volta-ringue-domingo-binho-de-jesus-mercadao-sp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T11:35:00-03:00</news:publication_date>
+      <news:title>Patrick Teixeira, de Sombrio, volta ao ringue neste domingo contra Binho de Jesus em São Paulo</news:title>
+      <news:keywords>Sombrio, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-20.html</loc>
     <news:news>
       <news:publication>
