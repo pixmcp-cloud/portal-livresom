@@ -35,6 +35,46 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-saude-horarios-especiais-fim-de-ano",
+    "titulo": "Balneário Gaivota: Prefeitura fecha à tarde no dia 24 e tem ponto facultativo nos dias 30 e 31; veja saúde e SHE",
+    "subtitulo": "Decreto nº 099/2026 define o expediente de fim de ano; ESFs, TFD e farmácias atendem no dia 24 até as 17h e o SHE tem horários próprios",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-14",
+    "hora": "16:00",
+    "resumo": "Decreto nº 099/2026 define o expediente de fim de ano; ESFs, TFD e farmácias atendem no dia 24 até as 17h e o SHE tem horários próprios",
+    "imagem": "balneario-gaivota-prefeitura-saude-fim-ano-20261220.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "corpo": [
+      "⏳ Validade deste aviso: horários de 24 de dezembro de 2026 a 1º de janeiro de 2027, com retorno do expediente normal da Prefeitura na segunda-feira, 4 de janeiro de 2027.",
+      "Atualização em 20 de dezembro de 2026: quem precisa resolver algo na Prefeitura de Balneário Gaivota neste fim de ano deve se programar. Conforme o Decreto nº 099, de 17 de dezembro de 2026, publicado no Diário Oficial dos Municípios de Santa Catarina, haverá ponto facultativo nas repartições públicas municipais no período da tarde de 24 de dezembro, véspera de Natal, e nos dias 30 e 31 de dezembro. Na manhã do dia 24, o atendimento é normal, das 7h30 às 11h30.",
+      "No dia 25 de dezembro, feriado de Natal, e no dia 1º de janeiro de 2027, feriado da Confraternização Universal, não há expediente. Na segunda-feira, 28 de dezembro, o expediente é normal. Na terça-feira, 29 de dezembro, feriado municipal do Dia do Município, não há atendimento administrativo. O expediente normal, das 7h30 às 11h30 e das 13h às 17h, volta na segunda-feira, 4 de janeiro de 2027.",
+      "Os serviços essenciais e de continuidade indispensável funcionam normalmente, com escalas definidas pelos órgãos responsáveis, conforme o próprio decreto.",
+      "Na Saúde, conforme informativo da Secretaria Municipal de Saúde divulgado pela Prefeitura, as ESFs, o TFD e as farmácias atendem no dia 24 de dezembro das 7h30 às 11h30 e das 13h às 17h, ou seja, a Saúde atende também à tarde na véspera de Natal. No dia 28 de dezembro o horário é normal. No dia 29, feriado do Dia do Município, não há atendimento. Nos dias 30 e 31 de dezembro há ponto facultativo nesses serviços.",
+      "Já o Serviço de Horário Estendido, o SHE, tem horários próprios: no dia 24 de dezembro, das 6h às 17h; no dia 25, fechado; nos dias 29 e 30 de dezembro, das 8h às 17h; no dia 31, das 6h às 14h; e no dia 1º de janeiro, fechado.",
+      "Serviço — onde: Prefeitura de Balneário Gaivota, ESFs, TFD, farmácias e SHE. Quando: de 24 de dezembro de 2026 a 1º de janeiro de 2027, nos horários de cada card acima. Como acessar: atendimento presencial dentro dos horários informados; em emergência de saúde, ligue 192.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota, do Decreto nº 099/2026 publicado no Diário Oficial dos Municípios de Santa Catarina e da Secretaria Municipal de Saúde. Narração: repórter do Portal LivreSom."
+    ],
+    "fonte_nome": "Prefeitura de Balneário Gaivota e Secretaria Municipal de Saúde",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 328,
+    "img_alt": "Fachada de prefeitura de cidade litorânea com decoração de Natal e moradores chegando para atendimento",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "label": "Serviço · Balneário Gaivota · 14/12, 16:00 · atualizado 20/12, 18h20",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "balneario-gaivota-saude-horarios-especiais-fim-de-ano-v2.mp3"
+  },
+  {
     "slug": "sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao",
     "titulo": "Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos até 20 de janeiro; plantão atende urgências",
     "subtitulo": "Recesso forense do TJSC vai até 7 de janeiro, com expediente regular de volta ao meio-dia; casos urgentes, de réus presos e da Lei Maria da Penha seguem no plantão",
@@ -7561,42 +7601,6 @@
       "morro-grande"
     ],
     "label": "Cidades · Morro Grande · 14/12, 17:00",
-    "data_cat": "",
-    "data_city": ""
-  },
-  {
-    "slug": "balneario-gaivota-saude-horarios-especiais-fim-de-ano",
-    "titulo": "Saúde de Balneário Gaivota divulga horários de fim de ano: dia 24 até as 17h, 29 feriado e 30 e 31 ponto facultativo",
-    "subtitulo": "Cronograma vale para as Estratégias Saúde da Família, o Tratamento Fora do Domicílio e as Farmácias Municipais; dia 28 o atendimento é em horário normal",
-    "cidade": "Balneário Gaivota",
-    "cidade_key": "gaivota",
-    "categoria": "Saúde",
-    "categoria_key": "saude",
-    "data": "2026-12-14",
-    "hora": "16:00",
-    "resumo": "Cronograma vale para as Estratégias Saúde da Família, o Tratamento Fora do Domicílio e as Farmácias Municipais; dia 28 o atendimento é em horário normal",
-    "imagem": "balneario-gaivota-saude-horarios-fim-de-ano.webp",
-    "img_w": 1200,
-    "img_h": 800,
-    "imagem_credito": "Imagem ilustrativa",
-    "imagem_tipo": "ilustrativa",
-    "corpo": [
-      "⏳ Validade deste aviso: horários especiais de fim de ano de 24/12/2026 a 31/12/2026 (Secretaria Municipal de Saúde de Balneário Gaivota). Depois disso, considere encerrado e confira a atualização mais recente.",
-      "A Secretaria Municipal de Saúde de Balneário Gaivota divulgou nesta segunda-feira (14) os horários especiais de atendimento dos serviços de saúde no período de fim de ano. O cronograma vale para as Estratégias Saúde da Família (ESFs), o Tratamento Fora do Domicílio (TFD) e as Farmácias Municipais, para que os moradores possam se programar durante as festas de Natal e Ano-Novo.",
-      "Na véspera de Natal, quinta-feira (24), o atendimento será das 7h30 às 11h30 e das 13h às 17h. Na segunda-feira (28), o funcionamento volta ao horário normal. Já a terça-feira (29) é feriado no município, e a quarta (30) e a quinta-feira (31), véspera de Ano-Novo, serão de ponto facultativo, sem atendimento nesses serviços.",
-      "A secretaria orienta a população a conferir os horários antes de procurar atendimento, para evitar deslocamentos desnecessários no período das festas, e agradeceu a compreensão da comunidade, desejando boas festas aos gaivotenses.",
-      "Por Maikon Cristian — Portal LivreSom, com informações da Secretaria Municipal de Saúde de Balneário Gaivota, via Gaivota Online. Narração: repórter do Portal LivreSom."
-    ],
-    "fonte_nome": "Secretaria Municipal de Saúde de Balneário Gaivota (informativo de fim de ano), via Gaivota Online (14/12/2026)",
-    "fonte_url": "https://www.gaivotaonline.com.br/2026/12/14/saude-de-balneario-gaivota-divulga-horarios-especiais-de-atendimento-para-o-fim-de-ano/",
-    "destaque": false,
-    "secao": "grid",
-    "ordem": 119,
-    "img_alt": "Pacientes aguardando na entrada de unidade de saúde com decoração de Natal e profissional de jaleco no balcão",
-    "cidades_keys": [
-      "gaivota"
-    ],
-    "label": "Saúde · Balneário Gaivota · 14/12, 16:00",
     "data_cat": "",
     "data_city": ""
   },
