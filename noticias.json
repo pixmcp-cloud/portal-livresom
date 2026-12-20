@@ -35,6 +35,41 @@
     "fixado": true
   },
   {
+    "slug": "saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil",
+    "titulo": "SAER Sul fecha 2026 com 445 missões e 178 pessoas resgatadas no sul de SC",
+    "subtitulo": "Balanço divulgado neste domingo pela unidade aeropolicial da Polícia Civil soma 249 missões aeromédicas, 64 municípios atendidos e mais de 394 horas de voo",
+    "resumo": "O SAER Sul divulgou neste domingo (20) a retrospectiva de 2026: 445 missões, 178 pessoas resgatadas, 64 municípios atendidos e mais de 394 horas de voo no sul de SC",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "data": "2026-12-20",
+    "hora": "20:00",
+    "ordem": 329,
+    "img_alt": "Helicóptero de resgate aeromédico içando maca com socorrista sobre cidade do sul catarinense ao entardecer",
+    "fonte_nome": "SAER Sul e Polícia Civil de Santa Catarina",
+    "label": "Polícia · Criciúma · 20/12, 20:00",
+    "corpo": [
+      "O helicóptero do SAER Sul, o Serviço Aeropolicial da Polícia Civil de Santa Catarina, fechou a retrospectiva de 2026 com 445 missões realizadas e 178 pessoas resgatadas. O balanço foi divulgado pela própria unidade neste domingo (20) e reúne o trabalho das equipes policiais e aeromédicas ao longo do ano no sul do estado.",
+      "Do total de missões, 249 foram aeromédicas e 62 de apoio policial. A unidade atendeu 64 municípios e 26 órgãos, com mais de 394 horas de voo, segundo o balanço do SAER Sul.",
+      "O número confirma a aceleração do serviço na reta final do ano: até novembro, a Polícia Civil contabilizava 407 missões do SAER em 2026, sendo 227 atendimentos aeromédicos, 138 ocorrências policiais e 42 missões de apoio a outros órgãos, conforme balanço oficial da instituição divulgado na sexta-feira (18).",
+      "Entre os investimentos do ano, a Polícia Civil destacou a construção da sede própria da unidade no Aeroporto Diomício Freitas, em Forquilhinha, no sul do estado, com R$ 2,5 milhões. A parceria com a Secretaria de Estado da Saúde garantiu R$ 8,6 milhões em repasses desde 2024 para custear as atividades aeromédicas, sendo R$ 5 milhões somente em 2026.",
+      "Serviço — onde: o SAER Sul atende o sul de Santa Catarina, incluindo os municípios da AMESC, com base na região de Criciúma e nova sede no Aeroporto Diomício Freitas, em Forquilhinha. Quando: balanço das missões de 2026 divulgado neste domingo, 20 de dezembro. Como o morador acessa: o acionamento é feito pelos órgãos de emergência e de saúde — em emergência, ligue 190 (Polícia Militar), 192 (SAMU) ou 193 (Bombeiros).",
+      "Por Maikon Cristian — Portal LivreSom, com informações do SAER Sul e da Polícia Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "imagem": "saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.mp3"
+  },
+  {
     "slug": "balneario-gaivota-saude-horarios-especiais-fim-de-ano",
     "titulo": "Balneário Gaivota: Prefeitura fecha à tarde no dia 24 e tem ponto facultativo nos dias 30 e 31; veja saúde e SHE",
     "subtitulo": "Decreto nº 099/2026 define o expediente de fim de ano; ESFs, TFD e farmácias atendem no dia 24 até as 17h e o SHE tem horários próprios",
@@ -1748,17 +1783,18 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 259,
-    "label": "Política · Sombrio · 18/12, 19:55",
+    "label": "Política · Sombrio · 18/12, 19:55 · atualizado 20/12, 20:00",
     "data_cat": "",
     "data_city": "",
     "corpo": [
+      "Atualização — 20/12/2026 hr20:00: entre os 40 deputados estaduais diplomados pelo TRE-SC na sexta-feira (18), no Centro Integrado de Cultura, em Florianópolis, está o deputado regional Rodrigo Minotto, do PDT, reeleito com 27.918 votos, segundo dados do TSE. Minotto aparece na lista oficial de diplomados do Tribunal Regional Eleitoral de Santa Catarina e toma posse para o mandato de 2027 a 2031 no dia 1º de fevereiro de 2027, na Assembleia Legislativa. O deputado já destinou emendas para municípios da região, como Praia Grande, e segue como uma das vozes do sul catarinense na ALESC ao lado de Zé Milton e Tiago Zilli.",
       "✅ Atualização das 19h55: a diplomação foi realizada nesta sexta-feira (18), às 17h, no Centro Integrado de Cultura (CIC), em Florianópolis. Zé Milton e Tiago Zilli receberam o diploma da Justiça Eleitoral, ao lado dos demais eleitos de Santa Catarina.",
       "O Tribunal Regional Eleitoral de Santa Catarina (TRE-SC) realizou nesta sexta-feira (18), no Centro Integrado de Cultura (CIC), em Florianópolis, a cerimônia de diplomação dos 64 eleitos do estado no pleito de 2026. Receberam o diploma o governador reeleito Jorginho Mello, o vice-governador Adriano Silva, os senadores eleitos Carol de Toni e Carlos Bolsonaro, os quatro suplentes de senador, 16 deputados federais e 40 deputados estaduais.",
       "Entre os diplomados estão dois nomes da nossa região. José Milton Scheffer (PP), ex-prefeito de Sombrio e deputado estadual por quatro mandatos, foi eleito deputado federal com 93.005 votos e passa a representar o Sul catarinense na Câmara dos Deputados a partir de 2027. Tiago Zilli (MDB) foi reeleito deputado estadual com 41.548 votos e segue na Assembleia Legislativa de Santa Catarina.",
       "A diplomação é o ato final do processo eleitoral: o diploma entregue pela Justiça Eleitoral certifica oficialmente quem foi eleito nas urnas e é condição indispensável para a posse no cargo.",
       "O governador e o vice tomam posse no dia 6 de janeiro de 2027. Senadores, deputados federais e deputados estaduais assumem em 1º de fevereiro de 2027, na abertura da nova legislatura no Congresso Nacional e na Assembleia Legislativa."
     ],
-    "audio": "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v2.mp3"
+    "audio": "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
   },
   {
     "slug": "torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h",
@@ -10721,6 +10757,7 @@
     "imagem_credito": "Foto: Da Praia News / divulgação (via Folha do Litoral Norte)",
     "imagem_tipo": "foto",
     "corpo": [
+      "Atualização — 20/12/2026 hr20:00: Bruno Jacob é o campeão da categoria Stand Up Pro da quinta etapa do Campeonato Sul-Americano de Jet Waves, encerrada neste domingo (20) na Praia dos Molhes, em Torres. No pódio da categoria principal, Matheus Pereira ficou em segundo e Pino Peralta, em terceiro. No Sit Down, o título ficou com Arthur Medina, seguido de Jorge Pereira e Elcio Apolinário. No Stand Up Amador, venceu Pino Peralta, com Matheus Pereira em segundo e Danilo Fantini em terceiro, segundo o perfil Torres Eu Amo Eu Cuido, que acompanhou as disputas na Praia dos Molhes. A etapa reuniu pilotos brasileiros e competidores de Argentina, Uruguai e França no fim de semana, com entrada gratuita e organização da Associação Riograndense de Jet Ski.",
       "Atualização — 20/12/2026 hr16:00: a Praia dos Molhes, em Torres, recebe neste domingo (20) o segundo e último dia da quinta etapa do Campeonato Sul-Americano de Jet Waves, com competições das 10h às 17h e entrada gratuita para assistir da orla. Pilotos brasileiros e competidores de Argentina, Uruguai e França participam da etapa, entre eles o campeão mundial Bruno Jacob, com organização da Associação Riograndense de Jet Ski e patrocínio do Governo do Estado do Rio Grande do Sul e da Prefeitura de Torres. Os resultados e vencedores serão divulgados pela organização ao fim das competições, e o Portal LivreSom atualizará esta matéria com o desfecho. Serviço — onde: Praia dos Molhes, Torres. Quando: domingo, 20 de dezembro de 2026, até as 17h. Quanto custa: entrada gratuita. Como assistir: da orla da Praia dos Molhes ou pela transmissão ao vivo do canal do evento no YouTube.",
       "Torres será o cenário da quinta etapa do Campeonato Sul-Americano de Jet Waves, que acontece nos dias 19 e 20 de dezembro, na Praia dos Molhes. O evento reunirá pilotos de jet ski freeride do Brasil e do exterior, com manobras radicais ao longo da orla torrense, e a expectativa é de grande público acompanhando as disputas.",
       "Antes de chegar ao litoral norte do Rio Grande do Sul, a competição passou por Xangri-Lá, no Rio Grande do Sul, pela Praia do Campeche e pela Praia do Santinho, em Florianópolis, e pelo Guarujá, em São Paulo.",
@@ -10732,10 +10769,10 @@
     "secao": "grid",
     "ordem": 43,
     "img_alt": "Torres recebe a quinta etapa do Campeonato Sul-Americano de Jet Waves nos dias 19 e 20 de dezembro, na Praia dos Molhes",
-    "label": "Esporte · Torres · 12/12, 15:00 · atualizado 20/12, 16:00",
+    "label": "Esporte · Torres · 12/12, 15:00 · atualizado 20/12, 20:00",
     "data_cat": "",
     "data_city": "",
-    "audio": "torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro-v2.mp3"
+    "audio": "torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro-v3.mp3"
   },
   {
     "slug": "inmet-aviso-laranja-tempestade-segunda-14-litoral-sul",

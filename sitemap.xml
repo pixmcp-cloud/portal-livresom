@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1652,7 +1652,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4042,4 +4042,5 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://portal.livresom.com/noticias/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.html</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
