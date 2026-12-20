@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 14:00:48 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 15:02:04 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Natal em Sombrio e Balneário Gaivota: como escolher brinquedo seguro para criança, com selo do Inmetro</title>
+<link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.html</guid>
+<pubDate>Sun, 20 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Inmetro orienta conferir o selo de conformidade, a faixa etária e as informações em português antes de fechar a compra do presente. Serviço — onde: famílias de Sombrio, Balneário Gaivota e de toda a AMESC comprando o presente de Natal das crianças, em loja física ou pela internet. Quando: nas compras até o Natal, nesta quinta-feira (25). Quanto: conferir o selo não custa nada e evita gastar com produto irregular, sem garantia de troca. Como o morador acessa: na embalagem, procurar o selo de identificação da conformidade do Inmetro e a faixa etária indicada; em caso de produto sem selo, a Ouvidoria do Inmetro atende pelo telefone gratuito 0800 285 1818, de segunda a sexta-feira, das 8h às 16h30, para chamadas de telefone fixo.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.webp" length="104376" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.html</link>
@@ -599,18 +611,6 @@
 <description>Serviço da Prefeitura cobre todo o perímetro urbano nesta semana; material de construção, reforma ou demolição não é recolhido e a destinação é do morador. ⏳ Validade deste serviço: recolhimento até esta sexta-feira, 18/12/2026, em todo o perímetro urbano de Turvo (Prefeitura de Turvo). Depois disso, o próximo recolhimento será somente na primeira semana de fevereiro de 2027.</description>
 <enclosure url="https://portal.livresom.com/images/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.webp" length="119746" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/turvo-recolhimento-moveis-velhos-entulhos-ate-hoje-18-dezembro.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sombrio assina ordem de serviço da reforma do CEI Criança Feliz, na Raizeira, com investimento de R$ 680 mil</title>
-<link>https://portal.livresom.com/noticias/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.html</guid>
-<pubDate>Fri, 18 Dec 2026 12:35:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Educação</category>
-<category>Sombrio</category>
-<description>Ordem foi assinada na manhã desta sexta (18), no gabinete da prefeita Gislaine Cunha; são R$ 580 mil de recursos próprios do município e R$ 100 mil de emenda da deputada estadual Ana Campagnolo. Atualização — 18/12/2026 hr12:35: a ordem de serviço da reforma e ampliação do CEI Criança Feliz foi assinada na manhã desta sexta-feira (18), no gabinete da prefeita Gislaine Cunha, em Sombrio. O investimento é de R$ 680 mil — R$ 580 mil de recursos próprios do município e R$ 100 mil de emenda parlamentar da deputada estadual Ana Campagnolo.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.webp" length="122000" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-prefeita-gislaine-entrega-ordem-servico-reforma-cei-crianca-feliz-raizeira.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

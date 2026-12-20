@@ -797,4 +797,12 @@
       <news:title>Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:00:00-03:00</news:publication_date>
+      <news:title>Natal em Sombrio e Balneário Gaivota: como escolher brinquedo seguro para criança, com selo do Inmetro</news:title>
+    </news:news>
+  </url>
 </urlset>
