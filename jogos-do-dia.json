@@ -1,119 +1,34 @@
 {
- "atualizado_em": "2026-12-19T07:48:00-03:00",
+ "atualizado_em": "2026-12-20T07:48:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
-     "canal": "FPF TV, Canal GOL BR e Canal GOAT",
-     "detalhe": "Grupo B · rodada final da fase de grupos · vale vaga na semifinal",
-     "estadio": "Ilha do Retiro · Recife (PE)",
-     "horario": "15:00",
-     "mandante": "Vitória-BA",
-     "visitante": "Sampaio Corrêa-MA"
-    },
-    {
-     "canal": "FPF TV, Canal GOL BR e Canal GOAT",
-     "detalhe": "Grupo C · rodada final da fase de grupos · vale vaga na semifinal",
-     "estadio": "Ilha do Retiro · Recife (PE)",
-     "horario": "20:00",
-     "mandante": "Juventude-SE",
-     "visitante": "Ceará-CE"
+     "canal": "Globo (SP), sportv, Record News, HBO Max e CazéTV",
+     "detalhe": "Final · jogo de volta (ida: 1 a 1) · empate leva aos pênaltis",
+     "estadio": "Arena Fonte Luminosa · Araraquara (SP)",
+     "horario": "15:30",
+     "mandante": "Ferroviária",
+     "visitante": "Palmeiras"
     }
    ],
-   "nome": "Copa Maria Bonita · Futebol Feminino"
+   "nome": "Campeonato Paulista Feminino · Final"
   },
   {
    "jogos": [
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "CT Ninho do Periquito · Gama (DF)",
-     "horario": "15:00",
-     "mandante": "Gama",
-     "visitante": "URT-MG"
-    },
     {
      "canal": "",
      "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Estádio Alfredo Leahy · Penedo (AL)",
-     "horario": "15:15",
-     "mandante": "Penedense",
-     "visitante": "CRB"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso comemorativo dos 37 anos do Paraná Clube · apresentação do elenco 2027",
-     "estadio": "Vila Capanema · Curitiba (PR)",
-     "horario": "15:30",
-     "mandante": "Paraná Clube",
-     "visitante": "Hercílio Luz"
-    },
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "CT da Maravilha do Contorno · João Pessoa (PB)",
-     "horario": "15:30",
-     "mandante": "Botafogo-PB",
-     "visitante": "Atlético-PE"
-    },
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "CT Lanna Drummond · Belo Horizonte (MG)",
-     "horario": "17:00",
-     "mandante": "América-MG",
-     "visitante": "Democrata-SL"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · horário e local a definir",
-     "estadio": "Arapiraca (AL)",
-     "horario": "",
-     "mandante": "ASA",
-     "visitante": "Vitória das Tabocas-PE"
+     "estadio": "Estádio Elmo Serejo Farias (Serejão) · Taguatinga (DF)",
+     "horario": "18:00",
+     "mandante": "Brasiliense",
+     "visitante": "Anápolis-GO"
     }
    ],
    "nome": "Amistosos de pré-temporada 2027"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "",
-     "detalhe": "Campeonato Interiorano Série C · Chave A",
-     "estadio": "Santa Terezinha · Concórdia (SC)",
-     "horario": "15:45",
-     "mandante": "Santa Terezinha B",
-     "visitante": "Linha Schiavini B"
-    },
-    {
-     "canal": "",
-     "detalhe": "Campeonato Interiorano Série C · Chave B",
-     "estadio": "Suruvi · Concórdia (SC)",
-     "horario": "15:45",
-     "mandante": "Suruvi",
-     "visitante": "Fragosos"
-    },
-    {
-     "canal": "TV Cultural",
-     "detalhe": "Campeonato Interiorano Série C · Chave E",
-     "estadio": "Presidente Juscelino · Concórdia (SC)",
-     "horario": "15:45",
-     "mandante": "Presidente Juscelino",
-     "visitante": "Planalto"
-    },
-    {
-     "canal": "",
-     "detalhe": "Campeonato Interiorano Série C · Chave F",
-     "estadio": "Linha Ouro · Concórdia (SC)",
-     "horario": "15:45",
-     "mandante": "Linha Aparecida",
-     "visitante": "Barra Fria B"
-    }
-   ],
-   "nome": "Amador catarinense · Concórdia"
   }
  ],
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -141,8 +56,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "Paraná Clube, Sport Club do Recife, Democrata FC, TV Cultural Esportes e agenda esportiva do dia",
- "fonte_url": "https://paranaclube.com.br/parana-clube-anuncia-evento-inedito-em-comemoracao-aos-seus-37-anos/",
+ "fonte": "UOL Esporte, agenda esportiva do dia, TV Cultural Esportes e clubes",
+ "fonte_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/20/ferroviaria-e-palmeiras-decidem-titulo-do-paulistao-feminino-neste-domingo.ghtm",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -179,34 +94,34 @@
  ],
  "proximos": [
   {
-   "canal": "Globo, sportv, Record News, HBO Max e CazéTV",
-   "competicao": "Campeonato Paulista Feminino",
-   "data": "20/12",
-   "detalhe": "Final · jogo de volta (ida: 1 a 1)",
-   "estadio": "Arena Fonte Luminosa · Araraquara (SP)",
-   "horario": "15:30",
-   "mandante": "Ferroviária",
-   "visitante": "Palmeiras"
-  },
-  {
-   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+   "canal": "Globo (Nordeste) e Globoplay",
    "competicao": "Copa Maria Bonita · Feminino",
    "data": "21/12",
    "detalhe": "Semifinal 1",
    "estadio": "Ilha do Retiro · Recife (PE)",
    "horario": "15:30",
-   "mandante": "Melhor 1º colocado",
-   "visitante": "Melhor 2º colocado"
+   "mandante": "Sport-PE",
+   "visitante": "Sampaio Corrêa-MA"
   },
   {
-   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "21/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Estádio Felipão · Altos (PI)",
+   "horario": "16:00",
+   "mandante": "Altos-PI",
+   "visitante": "IAPE-MA"
+  },
+  {
+   "canal": "",
    "competicao": "Copa Maria Bonita · Feminino",
    "data": "21/12",
    "detalhe": "Semifinal 2",
    "estadio": "Ilha do Retiro · Recife (PE)",
    "horario": "20:30",
-   "mandante": "2º melhor 1º colocado",
-   "visitante": "3º melhor 1º colocado"
+   "mandante": "Piripiri-PI",
+   "visitante": "ABC/União-RN"
   },
   {
    "canal": "",
@@ -229,7 +144,17 @@
    "visitante": "QFC-RN"
   },
   {
-   "canal": "FPF TV, Canal GOL BR e Canal GOAT",
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "23/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "CT do Retrô · Camaragibe (PE)",
+   "horario": "15:30",
+   "mandante": "Treze-PB",
+   "visitante": "Decisão FC-PE"
+  },
+  {
+   "canal": "Globo (Nordeste) e Globoplay",
    "competicao": "Copa Maria Bonita · Feminino",
    "data": "23/12",
    "detalhe": "Final",
@@ -250,6 +175,78 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo B",
+   "data": "19/12",
+   "detalhe": "Ilha do Retiro · Sampaio classificado como melhor 2º",
+   "mandante": "Vitória-BA",
+   "placar_mandante": 0,
+   "placar_visitante": 7,
+   "visitante": "Sampaio Corrêa-MA"
+  },
+  {
+   "competicao": "Copa Maria Bonita · Feminino · Grupo C",
+   "data": "19/12",
+   "detalhe": "Ilha do Retiro · ABC/União líder do grupo",
+   "mandante": "Juventude-SE",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "Ceará-CE"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "19/12",
+   "detalhe": "Vila Capanema · Curitiba (PR) · 37 anos do Paraná",
+   "mandante": "Paraná Clube",
+   "placar_mandante": 0,
+   "placar_visitante": 0,
+   "visitante": "Hercílio Luz"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "19/12",
+   "detalhe": "Bezerrão · Gama (DF)",
+   "mandante": "Gama",
+   "placar_mandante": 2,
+   "placar_visitante": 1,
+   "visitante": "URT-MG"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "19/12",
+   "detalhe": "Estádio Alfredo Leahy · Penedo (AL)",
+   "mandante": "Penedense",
+   "placar_mandante": 2,
+   "placar_visitante": 0,
+   "visitante": "CRB"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "19/12",
+   "detalhe": "Serejão · Taguatinga (DF) · portões fechados",
+   "mandante": "Brasiliense",
+   "placar_mandante": 0,
+   "placar_visitante": 0,
+   "visitante": "Goiatuba-GO"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "19/12",
+   "detalhe": "Estádio JK · Paranoá (DF)",
+   "mandante": "Capital-DF",
+   "placar_mandante": 1,
+   "placar_visitante": 2,
+   "visitante": "Anapolina-GO"
+  },
+  {
+   "competicao": "Amador catarinense · Interiorano Série C · Chave E",
+   "data": "19/12",
+   "detalhe": "Presidente Juscelino · Concórdia (SC)",
+   "mandante": "Presidente Juscelino",
+   "placar_mandante": 1,
+   "placar_visitante": 5,
+   "visitante": "Planalto"
+  },
   {
    "competicao": "Copa Maria Bonita · Feminino · Grupo A",
    "data": "18/12",
@@ -339,60 +336,6 @@
    "placar_mandante": 2,
    "placar_visitante": 0,
    "visitante": "Athletico-PR"
-  },
-  {
-   "competicao": "Copa Maria Bonita · Feminino · Grupo C",
-   "data": "15/12",
-   "detalhe": "Ilha do Retiro",
-   "mandante": "ABC/União-RN",
-   "placar_mandante": 1,
-   "placar_visitante": 0,
-   "visitante": "Juventude-SE"
-  },
-  {
-   "competicao": "Copa Maria Bonita · Feminino · Grupo B",
-   "data": "15/12",
-   "detalhe": "Ilha do Retiro",
-   "mandante": "Sampaio Corrêa-MA",
-   "placar_mandante": 0,
-   "placar_visitante": 1,
-   "visitante": "Piripiri-PI"
-  },
-  {
-   "competicao": "Copa Maria Bonita · Feminino · Grupo A",
-   "data": "14/12",
-   "detalhe": "Ilha do Retiro · abertura da competição",
-   "mandante": "Sport",
-   "placar_mandante": 6,
-   "placar_visitante": 0,
-   "visitante": "CRB"
-  },
-  {
-   "competicao": "Copa do Brasil · Final",
-   "data": "06/12",
-   "detalhe": "Palmeiras campeão",
-   "mandante": "Grêmio",
-   "placar_mandante": 1,
-   "placar_visitante": 2,
-   "visitante": "Palmeiras"
-  },
-  {
-   "competicao": "Brasileirão Série A · Rodada 38",
-   "data": "02/12",
-   "detalhe": "Maracanã · Flamengo campeão",
-   "mandante": "Flamengo",
-   "placar_mandante": 0,
-   "placar_visitante": 0,
-   "visitante": "Chapecoense"
-  },
-  {
-   "competicao": "Libertadores · Final",
-   "data": "28/11",
-   "detalhe": "Centenário · Montevidéu · Palmeiras campeão",
-   "mandante": "Palmeiras",
-   "placar_mandante": 1,
-   "placar_visitante": 0,
-   "visitante": "Estudiantes (ARG)"
   }
  ],
  "tabelas": [
@@ -420,13 +363,13 @@
     ],
     [
      "B",
-     "Vitória-BA",
-     "1"
+     "Sampaio Corrêa-MA",
+     "3"
     ],
     [
      "B",
-     "Sampaio Corrêa-MA",
-     "0"
+     "Vitória-BA",
+     "1"
     ],
     [
      "C",
@@ -436,16 +379,16 @@
     [
      "C",
      "Ceará-CE",
-     "1"
+     "2"
     ],
     [
      "C",
      "Juventude-SE",
-     "0"
+     "1"
     ]
    ],
    "nome": "Copa Maria Bonita 2026 · pontos por grupo",
-   "nota": "Sport-PE goleou o Mixto-PB por 4 a 0 e já está na semifinal. Neste sábado (19) fecham os grupos B e C: Vitória-BA x Sampaio Corrêa-MA e Juventude-SE x Ceará-CE. Líderes e o melhor 2º vão às semifinais de 21/12."
+   "nota": "Fase de grupos encerrada: Sampaio Corrêa goleou o Vitória por 7 a 0 e avançou como melhor 2º. Semifinais segunda (21): Sport x Sampaio Corrêa, às 15h30, e Piripiri x ABC/União, às 20h30, na Ilha do Retiro. Final dia 23."
   },
   {
    "linhas": [
