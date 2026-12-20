@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 04:00:56 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 06:01:33 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: domingo de sol entre nuvens e temporais isolados à tarde em Sombrio e Balneário Gaivota — 20/12</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-20.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-20.html</guid>
+<pubDate>Sun, 20 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Aviso amarelo do INMET vale até as 23h59 de hoje; Hard Roía decide na Gaivota, Natal Encantado se despede em Sombrio com Dazaranha e o serviço completo do dia. ⏳ Validade deste serviço: domingo, 20/12/2026, com aviso amarelo de tempestade do INMET até as 23h59 e observação da Defesa Civil de Santa Catarina para temporais isolados à tarde, até as 21h. Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-20.webp" length="44662" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-20.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Araranguá abre pregão de quase R$ 4,95 milhões para pavimentação e recapeamento de ruas; propostas até 8 de janeiro</title>
 <link>https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</link>
@@ -599,18 +611,6 @@
 <description>Abertura reuniu autoridades municipais e apresentação da Associação Coral; mostra é voltada à história, às lembranças e ao patrimônio cultural do município. ⏳ Validade: visitação aberta ao público a partir de 18/12/2026, no Museu Histórico de Araranguá (Prefeitura de Araranguá). O Museu Histórico de Araranguá abriu a exposição “Memórias que o Tempo Guardou”, voltada à história, às lembranças e ao patrimônio cultural do município. A abertura contou com a presença do chefe de Gabinete, Sandro Ramos, das secretárias Mariluce Rodrigues e Fernanda Rosso, do Planejamento, do secretário Rony da Silva e do diretor de Cultura, Jair Anastácio, com apresentação da Associação Coral, segundo a Prefeitura.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" length="97532" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>CASAN reforma a principal ETA de Passo de Torres e liga nova adutora do reservatório de 2,5 milhões de litros aos bairros centrais para o verão</title>
-<link>https://portal.livresom.com/noticias/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.html</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Passo de Torres</category>
-<description>Melhorias fazem parte do investimento de R$ 11,1 milhões da companhia no Litoral Sul para a temporada 2026/2027, com equipes de plantão reforçadas no Natal e no Ano-Novo. ⏳ Validade deste serviço: melhorias anunciadas em 17/12/2026 para a temporada de verão 2026/2027 (CASAN). Passo de Torres entra na temporada de verão com o sistema de abastecimento de água reforçado. A Companhia Catarinense de Águas e Saneamento, a CASAN, informou na quinta-feira (17), no lançamento da Estação Verão Santa Catarina 2027, em Itá, que a principal Estação de Tratamento de Água (ETA) do município passou por reforma, com modernização dos sistemas de bombeamento e das tubulações.</description>
-<enclosure url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" length="121414" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/passo-de-torres-casan-reforma-eta-nova-adutora-reservatorio-verao.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
