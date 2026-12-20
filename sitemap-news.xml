@@ -685,4 +685,20 @@
       <news:title>Araranguá: Polícia Civil alerta para golpe do falso gerente de banco; veja como se proteger</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-19T23:00:00-03:00</news:publication_date>
+      <news:title>Meleiro: Novo Paraíso vence o Guarani de Torres nos pênaltis e é tetracampeão do Regional da LAVM</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-proerd-forma-77-alunos-escolas-municipais.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-19T23:00:00-03:00</news:publication_date>
+      <news:title>Meleiro: Proerd forma 77 alunos das escolas municipais; veja como foi a formatura</news:title>
+    </news:news>
+  </url>
 </urlset>
