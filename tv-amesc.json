@@ -2,6 +2,23 @@
   "version": 1,
   "items": [
     {
+      "platform": "facebook",
+      "id": "1816541509944308",
+      "title": "Mpox explicada: Renan Horisawa mostra como o vírus se transmite e evolui no corpo",
+      "source": "Renan Horisawa",
+      "city": "Brasil",
+      "published": "2026-12-18T18:07:03-03:00",
+      "origin": "editorial",
+      "embed": false,
+      "reviewed": true,
+      "destaque": true,
+      "byline": "Por Maikon Cristian — Portal LivreSom",
+      "description": "No vídeo, Renan Horisawa explica, passo a passo, como a mpox se transmite pelo contato com lesões e com objetos de quem está doente, como os sintomas evoluem ao longo dos dias e por que o nome da doença engana. Ele também cita a vacina no SUS para quem tem maior risco. Vídeo: Renan Horisawa.",
+      "thumbnail": "/images/capa-original-mpox-renan-horisawa-20261220.jpg",
+      "video_local": "/video/mpox-renan-horisawa-20261220.mp4",
+      "video_vertical": true
+    },
+    {
       "platform": "youtube",
       "id": "xmmuaviYksU",
       "title": "Post Notícias | DIA 18 DE DEZEMBRO DE 2026",
