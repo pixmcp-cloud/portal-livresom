@@ -773,4 +773,12 @@
       <news:title>Criciúma: HEMOSC abre nas vésperas de Natal e Ano Novo; veja o horário para doar sangue</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini.html</loc>
+    <news:news>
+      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication_date>2026-12-20T12:00:00-03:00</news:publication_date>
+      <news:title>Criciúma: jovem de 20 anos morre e três pessoas ficam feridas em colisão na SC-108, no Arquimedes Naspolini</news:title>
+    </news:news>
+  </url>
 </urlset>
