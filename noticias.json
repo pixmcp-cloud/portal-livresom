@@ -35,6 +35,47 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-20",
+    "titulo": "Bom dia, AMESC: domingo de sol entre nuvens e temporais isolados à tarde em Sombrio e Balneário Gaivota — 20/12",
+    "subtitulo": "Aviso amarelo do INMET vale até as 23h59 de hoje; Hard Roía decide na Gaivota, Natal Encantado se despede em Sombrio com Dazaranha e o serviço completo do dia",
+    "resumo": "Domingo com aberturas de sol e temporais isolados à tarde em Sombrio e Balneário Gaivota; agenda da casa, BR-101, financeiro e manchetes da madrugada",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-20",
+    "hora": "06:00",
+    "imagem": "bom-dia-amesc-2026-12-20.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "imagem_tipo": "arte-programa",
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de domingo, 20 de dezembro de 2026, às 6h",
+    "fonte_nome": "Defesa Civil de Santa Catarina, INMET, MET Norway e Epagri/Ciram",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 310,
+    "label": "Serviço · Sombrio · 20/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "corpo": [
+      "⏳ Validade deste serviço: domingo, 20/12/2026, com aviso amarelo de tempestade do INMET até as 23h59 e observação da Defesa Civil de Santa Catarina para temporais isolados à tarde, até as 21h. Depois disso, confira a atualização mais recente.",
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para este domingo, 20 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+      "TEMPO: o domingo começa com nebulosidade variável e aberturas de sol em Sombrio e Balneário Gaivota, mas o calor e a umidade voltam a trazer condições para chuva e temporais isolados, especialmente entre a tarde e a noite, segundo a Defesa Civil de Santa Catarina e a Epagri/Ciram, com máximas de 25 a 33 graus no estado e sensação de ar abafado. Sombrio, Balneário Gaivota e toda Santa Catarina estão sob aviso amarelo de tempestade do INMET neste domingo, até as 23h59, com chuva de 20 a 30 milímetros por hora, podendo chegar a 50 milímetros no dia, ventos de 40 a 60 quilômetros por hora e possibilidade de granizo. O modelo da MET Norway para Balneário Gaivota aponta chuva fraca entre 7h e 12h, cerca de 1 milímetro no total, com mínima de 21 graus e máxima em torno de 26 graus. Quem tem programação ao ar livre hoje deve acompanhar as atualizações e, em emergência, ligar 199, da Defesa Civil, ou 193, do Corpo de Bombeiros.",
+      "BR-101 E ESTRADAS: até o fechamento desta edição, às 6h, não havia interdição nem acidente grave novo confirmado no trecho sul da BR-101, entre Criciúma e Passo de Torres. Para o fim de ano, a concessionária projeta mais de 2,2 milhões de veículos no trecho sul entre 23 de dezembro e 4 de janeiro — quem vai pegar a estrada deve programar os melhores horários, como detalha a matéria completa no Portal LivreSom.",
+      "AGENDA DE HOJE — SOMBRIO E BALNEÁRIO GAIVOTA: em Balneário Gaivota, o 2º Hard Roía tem o dia decisivo neste domingo no Estádio Municipal Domingos da Silva, com abertura oficial às 9h e competições a partir das 9h30, além do Circuito Kids. Em Sombrio, o Natal Encantado se despede na Rua Coberta com Som Bateras às 11h, Helinho e Banda às 20h e o show nacional do Dazaranha às 22h. Na região, Criciúma encerra o Natal da Gente com a Cantata de Natal neste domingo, às 18h, na Praça Nereu Ramos, com entrada gratuita. E já fica o aviso para segunda-feira: o novo Posto de Guarda-Vidas Central de Balneário Gaivota será inaugurado às 10h, na Avenida Beira-Mar, no Centro.",
+      "FINANCEIRO: no último pregão, sexta-feira, o dólar comercial fechou a R$ 5,66, em queda de 1,59% na semana, o Ibovespa ficou estável, aos 165.061 pontos, e o petróleo Brent passou dos 90 dólares. O financeiro completo do dia sai às 19h, aqui no Portal LivreSom.",
+      "MANCHETES DA MADRUGADA: Araranguá abriu pregão de quase R$ 4,95 milhões para pavimentação e recapeamento de ruas, com propostas até 8 de janeiro; no Balneário Arroio do Silva, um princípio de incêndio no sistema de energia solar de um galpão em construção, no Jardim Atlântico, mobilizou os bombeiros, sem feridos; em Meleiro, o Novo Paraíso venceu o Guarani de Torres nos pênaltis e é tetracampeão do Regional da LAVM, e o Proerd formou 77 alunos das escolas municipais; e em Sombrio, a Polícia Militar cumpriu mandado de prisão por receptação na tarde de sábado.",
+      "HORÓSCOPO: a previsão deste domingo, 20 de dezembro, para os 12 signos está na página do Horóscopo do Portal LivreSom, com a taróloga Madame Astra — personalidade de cada signo, orientação para o dia, amor, trabalho e dinheiro, saúde e sorte, com áudio em cada signo.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET, da MET Norway, da Epagri/Ciram e das prefeituras da região. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
     "titulo": "Sombrio e Balneário Gaivota estão em alerta amarelo de tempestade do INMET neste domingo (20), até 23h59",
     "subtitulo": "Aviso de perigo potencial vale para todo o domingo, com chuva de 20 a 30 milímetros por hora, ventos de 40 a 60 km/h e possibilidade de granizo; Defesa Civil prevê temporais isolados à tarde, até as 21h",
