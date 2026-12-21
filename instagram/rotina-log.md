@@ -434,3 +434,12 @@ Manter SEMPRE o padrão visual da estreia. Capa/slide sempre INÉDITO — nunca 
 
 ## 2026-12-20 23h50 — Dazaranha Sombrio (fila 429)
 - Reel do show do Dazaranha no Calçadão de Sombrio tentado e recusado por limite diário 429 do conector. Fila registrada sem regerar: instagram/dazaranha-20261220/ (vídeo -limpo, capa de frame, story 1080x1920, legenda-e-fila.txt), marcações reais @dazaranha (verificado) e @prefeituradesombrio. Matéria: /noticias/sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado.html
+
+## 2026-12-21 00h42 — Fila Instagram priorizada (não duplicar)
+- 1º: Reel + story Dazaranha (instagram/dazaranha-20261220/legenda-e-fila.txt) — agendado para a manhã de 21/12; conferir perfil antes, conector primeiro e, se 429, site na mesma hora.
+- Story gaivota-fim-ano e story das 17h de 20/12 seguem em fila sem regerar; carrossel gaivota-fim-ano NÃO publicar (matéria já entrou no carrossel das 20h).
+- Verão Gaivota (15h45) e auditoria prefeituras (16h10) seguem aguardando o Maikon ver a mídia — não publicar no automático.
+- 2026-12-21 00h45 CORREÇÃO da fila acima: os Reels do Dazaranha JÁ foram publicados na noite de 20/12 pelo site (palco https://www.instagram.com/portal.livresom/reel/DhMRHn2pgoI/ e show https://www.instagram.com/portal.livresom/reel/DhMTr5TvvK6/). O agendamento das 7h28 foi CANCELADO para não duplicar; a versão em instagram/dazaranha-20261220/ fica arquivada, não publicar.
+
+## 2026-12-21 06h — Edição das 06h + Bom Dia AMESC (fila 429)
+- Carrossel carrossel-20261221-0909-1..2-limpo.jpg (Bom Dia AMESC 21/12 + SAER Sul 445 missões; tempo e SC-108 atualizados só na legenda, slugs já postados) + story story-20261221-0909-limpo.jpg + legenda legenda-06h-20261221.txt (@prefeituradesombrio @prefeiturabalneariogaivota) PRONTOS em instagram/edicao-06h-20261221/. Conector barrou 429 Daily Limit Reached na tentativa — publicar na próxima janela sem regerar e sem duplicar. Fila do Dazaranha já publicada pelo site na noite de 20/12 (reels DhMRHn2pgoI e DhMTr5TvvK6), sem duplicar. Sem Reel nesta rotina. Stories do horóscopo: rotina do Bom Dia, pendência registrada.
