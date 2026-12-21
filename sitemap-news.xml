@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T20:05:00-03:00</news:publication_date>
+      <news:title>Jussara Mattos é eleita presidente da Câmara de Balneário Gaivota por 6 votos a 5 para o biênio 2027/2028</news:title>
+      <news:keywords>Balneário Gaivota, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-escolas-municipais-formatura-9-anos.html</loc>
     <news:news>
       <news:publication>

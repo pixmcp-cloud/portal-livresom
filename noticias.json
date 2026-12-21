@@ -35,6 +35,46 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028",
+    "titulo": "Jussara Mattos é eleita presidente da Câmara de Balneário Gaivota por 6 votos a 5 para o biênio 2027/2028",
+    "subtitulo": "Vereadora do MDB venceu Josimar Borges (PSDB) na última sessão ordinária de 2026, que também aprovou o Orçamento de 2027, de R$ 147 milhões",
+    "resumo": "Jussara da Silva Mattos (MDB) foi eleita presidente da Câmara de Balneário Gaivota para o biênio 2027/2028, por 6 votos a 5",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "data": "2026-12-21",
+    "hora": "20:05",
+    "imagem": "balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028-20261221-1.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Jussara da Silva Mattos na sessão da Câmara de Balneário Gaivota. Foto: Câmara de Vereadores de Balneário Gaivota/divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Jussara da Silva Mattos falando na mesa da Câmara de Vereadores de Balneário Gaivota, com as bandeiras ao fundo",
+    "fonte_nome": "Câmara de Vereadores de Balneário Gaivota",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 350,
+    "label": "Política · Balneário Gaivota · 21/12, 20:05",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Jorge Pimentel",
+    "autor_url": "/pimentel.html",
+    "autor_foto": "/jorge-pimentel-colunista-20261215-480.webp",
+    "audio": "balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028.mp3",
+    "corpo": [
+      "A vereadora Jussara da Silva Mattos (MDB) foi eleita presidente da Câmara de Vereadores de Balneário Gaivota para o biênio 2027/2028. A eleição aconteceu nesta segunda-feira (21), na última sessão ordinária de 2026, e foi decidida por 6 votos a 5 contra o vereador Josimar Borges (PSDB).",
+      "A nova Mesa Diretora da Câmara ficou assim: vice-presidente, o vereador Jailson Rabello Trajano (PL), o ITA; 1º secretário, o vereador Márcio Silva Batista (PP); e 2º secretário, o vereador Moacir Coelho Guimarães (PSD). A mesa eleita comanda o Legislativo municipal no biênio 2027/2028, dentro da legislatura 2025/2028.",
+      "Jussara é a terceira mulher a presidir a Câmara de Balneário Gaivota. Antes dela, foram presidentes Jucilei de Almeida Rios Burin, no biênio 1997/1998, e Maria Aparecida Colombo, in memoriam, no biênio 2009/2010.",
+      "A última sessão ordinária de 2026 também aprovou o projeto do Executivo que trata do Orçamento do município para 2027, fixado em R$ 147 milhões. O prefeito Kekinha e o vice-prefeito Jonatã Coelho participaram da sessão.",
+      "Por Jorge Pimentel — Portal LivreSom. Imagens da sessão da Câmara de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "torres-selo-prata-nacional-compromisso-alfabetizacao-mec",
     "titulo": "Torres recebe selo Prata nacional de compromisso com a alfabetização do MEC; veja o que o reconhecimento avalia",
     "subtitulo": "Certificado do programa Compromisso Nacional Criança Alfabetizada, assinado pelo ministro Camilo Santana, foi recebido pelo prefeito Delci Dimer, pelo vice André Pozzi e pela secretária Rosa Maria Lummertz",
@@ -875,14 +915,14 @@
   {
     "slug": "balneario-gaivota-saude-horarios-especiais-fim-de-ano",
     "titulo": "Balneário Gaivota: Prefeitura fecha à tarde no dia 24 e tem ponto facultativo nos dias 30 e 31; veja saúde e SHE",
-    "subtitulo": "Decreto nº 099/2026 define o expediente de fim de ano; ESFs, TFD e farmácias atendem no dia 24 até as 17h e o SHE tem horários próprios",
+    "subtitulo": "ESFs, TFD e farmácias atendem no dia 24 só das 7h30 às 11h30 e o SHE funciona das 6h às 14h; veja o expediente completo da Prefeitura e da Saúde no Natal e no Ano Novo",
     "cidade": "Balneário Gaivota",
     "cidade_key": "gaivota",
     "categoria": "Serviço",
     "categoria_key": "servico",
     "data": "2026-12-14",
     "hora": "16:00",
-    "resumo": "Decreto nº 099/2026 define o expediente de fim de ano; ESFs, TFD e farmácias atendem no dia 24 até as 17h e o SHE tem horários próprios",
+    "resumo": "Saúde de Balneário Gaivota no fim de ano: ESFs, TFD e farmácias no dia 24 só pela manhã, das 7h30 às 11h30, e SHE das 6h às 14h",
     "imagem": "balneario-gaivota-prefeitura-saude-fim-ano-20261220.webp",
     "img_w": 1200,
     "img_h": 800,
@@ -890,11 +930,12 @@
     "imagem_tipo": "ilustrativa",
     "corpo": [
       "⏳ Validade deste aviso: horários de 24 de dezembro de 2026 a 1º de janeiro de 2027, com retorno do expediente normal da Prefeitura na segunda-feira, 4 de janeiro de 2027.",
+      "Atualização — 21/12/2026 hr20:00: a Prefeitura de Balneário Gaivota divulgou nesta segunda-feira (21) os horários da Saúde no fim de ano, e dois horários mudam em relação ao que estava nesta matéria. As ESFs, o TFD e as farmácias atendem na quarta-feira, 24 de dezembro, véspera de Natal, somente das 7h30 às 11h30 — sem atendimento à tarde. Já o Serviço de Horário Estendido, o SHE, funciona no dia 24 das 6h às 14h. Nos demais dias, vale o que já estava publicado: ESFs, TFD e farmácias com atendimento normal na segunda-feira, 28 de dezembro, fechados na terça, 29, feriado do Dia do Município, e com ponto facultativo nos dias 30 e 31; o SHE fecha nos dias 25 de dezembro e 1º de janeiro, atende das 8h às 17h nos dias 29 e 30 e das 6h às 14h no dia 31. Quem precisa de atendimento na véspera de Natal deve se programar para a manhã.",
       "Atualização em 20 de dezembro de 2026: quem precisa resolver algo na Prefeitura de Balneário Gaivota neste fim de ano deve se programar. Conforme o Decreto nº 099, de 17 de dezembro de 2026, publicado no Diário Oficial dos Municípios de Santa Catarina, haverá ponto facultativo nas repartições públicas municipais no período da tarde de 24 de dezembro, véspera de Natal, e nos dias 30 e 31 de dezembro. Na manhã do dia 24, o atendimento é normal, das 7h30 às 11h30.",
       "No dia 25 de dezembro, feriado de Natal, e no dia 1º de janeiro de 2027, feriado da Confraternização Universal, não há expediente. Na segunda-feira, 28 de dezembro, o expediente é normal. Na terça-feira, 29 de dezembro, feriado municipal do Dia do Município, não há atendimento administrativo. O expediente normal, das 7h30 às 11h30 e das 13h às 17h, volta na segunda-feira, 4 de janeiro de 2027.",
       "Os serviços essenciais e de continuidade indispensável funcionam normalmente, com escalas definidas pelos órgãos responsáveis, conforme o próprio decreto.",
-      "Na Saúde, conforme informativo da Secretaria Municipal de Saúde divulgado pela Prefeitura, as ESFs, o TFD e as farmácias atendem no dia 24 de dezembro das 7h30 às 11h30 e das 13h às 17h, ou seja, a Saúde atende também à tarde na véspera de Natal. No dia 28 de dezembro o horário é normal. No dia 29, feriado do Dia do Município, não há atendimento. Nos dias 30 e 31 de dezembro há ponto facultativo nesses serviços.",
-      "Já o Serviço de Horário Estendido, o SHE, tem horários próprios: no dia 24 de dezembro, das 6h às 17h; no dia 25, fechado; nos dias 29 e 30 de dezembro, das 8h às 17h; no dia 31, das 6h às 14h; e no dia 1º de janeiro, fechado.",
+      "Na Saúde, conforme informativo da Secretaria Municipal de Saúde divulgado pela Prefeitura, as ESFs, o TFD e as farmácias atendem no dia 24 de dezembro somente das 7h30 às 11h30, sem atendimento à tarde na véspera de Natal, conforme o informativo divulgado pela Prefeitura nesta segunda-feira (21). No dia 28 de dezembro o horário é normal. No dia 29, feriado do Dia do Município, não há atendimento. Nos dias 30 e 31 de dezembro há ponto facultativo nesses serviços.",
+      "Já o Serviço de Horário Estendido, o SHE, tem horários próprios: no dia 24 de dezembro, das 6h às 14h; no dia 25, fechado; nos dias 29 e 30 de dezembro, das 8h às 17h; no dia 31, das 6h às 14h; e no dia 1º de janeiro, fechado.",
       "Serviço — onde: Prefeitura de Balneário Gaivota, ESFs, TFD, farmácias e SHE. Quando: de 24 de dezembro de 2026 a 1º de janeiro de 2027, nos horários de cada card acima. Como acessar: atendimento presencial dentro dos horários informados; em emergência de saúde, ligue 192.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota, do Decreto nº 099/2026 publicado no Diário Oficial dos Municípios de Santa Catarina e da Secretaria Municipal de Saúde. Narração: repórter do Portal LivreSom."
     ],
@@ -907,10 +948,10 @@
     "cidades_keys": [
       "gaivota"
     ],
-    "label": "Serviço · Balneário Gaivota · 14/12, 16:00 · atualizado 20/12, 18h20",
+    "label": "Serviço · Balneário Gaivota · 14/12, 16:00 · atualizado 21/12, 20h",
     "data_cat": "",
     "data_city": "",
-    "audio": "balneario-gaivota-saude-horarios-especiais-fim-de-ano-v2.mp3"
+    "audio": "balneario-gaivota-saude-horarios-especiais-fim-de-ano-v3.mp3"
   },
   {
     "slug": "sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao",

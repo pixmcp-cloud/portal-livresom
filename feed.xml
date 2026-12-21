@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 19:02:19 -0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:01:28 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Jussara Mattos é eleita presidente da Câmara de Balneário Gaivota por 6 votos a 5 para o biênio 2027/2028</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028.html</guid>
+<pubDate>Mon, 21 Dec 2026 20:05:00 -0300</pubDate>
+<dc:creator>Jorge Pimentel</dc:creator>
+<category>Política</category>
+<category>Balneário Gaivota</category>
+<description>Vereadora do MDB venceu Josimar Borges (PSDB) na última sessão ordinária de 2026, que também aprovou o Orçamento de 2027, de R$ 147 milhões. A vereadora Jussara da Silva Mattos (MDB) foi eleita presidente da Câmara de Vereadores de Balneário Gaivota para o biênio 2027/2028. A eleição aconteceu nesta segunda-feira (21), na última sessão ordinária de 2026, e foi decidida por 6 votos a 5 contra o vereador Josimar Borges (PSDB).</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028-20261221-1.webp" length="30432" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028-20261221-1.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres recebe selo Prata nacional de compromisso com a alfabetização do MEC; veja o que o reconhecimento avalia</title>
 <link>https://portal.livresom.com/noticias/torres-selo-prata-nacional-compromisso-alfabetizacao-mec.html</link>
@@ -599,18 +611,6 @@
 <description>Sessão dublada na Sala 2 do Cine + Arte, no Shopping Outlet Japonês; "Vingadores: Doutor Destino" tem cinco sessões hoje, incluindo 3D às 20h45. ⏳ Validade desta agenda: programação deste sábado, 19/12/2026, no Cine + Arte Sombrio. A grade muda a cada semana; confira os horários do dia antes de sair de casa.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.webp" length="77176" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bombeiros de Araranguá e do extremo sul entram em recesso administrativo de 21 de dezembro a 1º de janeiro; emergência 193 segue normal</title>
-<link>https://portal.livresom.com/noticias/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.html</guid>
-<pubDate>Sat, 19 Dec 2026 13:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Araranguá</category>
-<description>Aviso do 17º Batalhão, que atende Araranguá, Sombrio e o extremo sul, vale para o expediente administrativo; atendimento de emergência pelo 193 continua normalmente. ⏳ Validade deste aviso: recesso administrativo de 21/12/2026 a 01/01/2027 (17º Batalhão de Bombeiros Militar). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.webp" length="103564" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-bombeiros-recesso-administrativo-21-dezembro-1-janeiro-193.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
