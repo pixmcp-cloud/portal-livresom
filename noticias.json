@@ -1931,9 +1931,9 @@
   },
   {
     "slug": "posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro",
-    "titulo": "Novo Posto de Guarda-Vidas Central de Balneário Gaivota será inaugurado na segunda-feira (21), às 10h, na Beira-Mar",
-    "subtitulo": "Entrega das chaves está marcada para as 10h, na Avenida Beira-Mar, no Centro; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e do mar",
-    "resumo": "Entrega das chaves está marcada para as 10h, na Avenida Beira-Mar, no Centro; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e",
+    "titulo": "Correção: Posto de Guarda-Vidas Central de Balneário Gaivota será inaugurado na terça-feira (22), às 10h, na Beira-Mar",
+    "subtitulo": "Entrega das chaves é nesta terça-feira (22), às 10h, na Avenida Beira-Mar, no Centro — não nesta segunda, como informamos antes; estrutura de 160 m² tem sala de observação elevada com vista panorâmica da areia e do mar",
+    "resumo": "Correção: inauguração do Posto de Guarda-Vidas Central de Balneário Gaivota é nesta terça-feira (22), às 10h, na Avenida Beira-Mar, e não nesta segunda (21)",
     "cidade": "Balneário Gaivota",
     "cidade_key": "gaivota",
     "categoria": "Cidade",
@@ -1958,16 +1958,19 @@
     "data_cat": "",
     "data_city": "",
     "corpo": [
-      "⏳ Validade deste aviso: inauguração do Posto de Guarda-Vidas Central de Balneário Gaivota marcada para segunda-feira, 21/12/2026, às 10h, na Avenida Beira-Mar, Centro, conforme a Prefeitura. Depois do ato, considere encerrado e confira a atualização mais recente.",
-      "Atualização — 18/12/2026 hr20:00: a Prefeitura de Balneário Gaivota anuncia agora a entrega oficial do novo Posto de Guarda-Vidas Central para segunda-feira, 21 de dezembro, às 10h, na Avenida Beira-Mar, no Centro — um dia antes da data de 22 de dezembro divulgada anteriormente e publicada nesta matéria. A cerimônia contará com representantes da administração municipal e do Corpo de Bombeiros Militar de Santa Catarina. A estrutura tem 160 metros quadrados, com sala de observação e controle elevada e visão panorâmica da faixa de areia e do mar. A obra, que havia sido paralisada, foi retomada em setembro de 2026 pela empresa SMC Materiais de Construção LTDA, com recursos de Transferência Especial Voluntária e contrapartida do município. Quem for acompanhar a inauguração deve se programar para o dia 21, às 10h, na Avenida Beira-Mar.",
+      "⏳ Validade deste aviso: inauguração do Posto de Guarda-Vidas Central de Balneário Gaivota marcada para terça-feira, 22/12/2026, às 10h, na Avenida Beira-Mar, Centro. Depois do ato, considere encerrado e confira a atualização mais recente.",
+      "Correção — 21/12/2026 hr10:24: a inauguração do novo Posto de Guarda-Vidas Central de Balneário Gaivota é nesta terça-feira, 22 de dezembro, às 10h, na Avenida Beira-Mar, no Centro — e não nesta segunda-feira (21), como esta matéria informou desde a atualização de 18 de dezembro. A data certa sempre foi o dia 22, como publicamos originalmente; erramos ao trocar para o dia 21 e pedimos desculpas a quem se programou, inclusive a quem foi ao local nesta segunda de manhã. Quem quiser acompanhar a entrega das chaves deve ir nesta terça-feira (22), às 10h, na Avenida Beira-Mar, no Centro. A cerimônia é aberta à comunidade e contará com representantes da administração municipal e do Corpo de Bombeiros Militar de Santa Catarina. Serviço — onde: Avenida Beira-Mar, Centro, Balneário Gaivota. Quando: terça-feira, 22 de dezembro de 2026, às 10h. Como participar: cerimônia aberta à comunidade, sem inscrição.",
       "Atualização — 17/12/2026 hr21:20: a Prefeitura de Balneário Gaivota confirmou a entrega das chaves do novo Posto de Guarda-Vidas Central para terça-feira, 22 de dezembro, às 10h, na Avenida Beira-Mar, no Centro. A cerimônia será aberta à comunidade.",
       "Balneário Gaivota ganha um reforço importante para a segurança dos banhistas nesta temporada de verão. O novo Posto de Guarda-Vidas Central, na Avenida Beira-Mar, no Centro, será entregue às equipes de resgate no dia 22 de dezembro, às 10h.",
       "São 160 metros quadrados de área construída, planejados para dar melhores condições de trabalho aos guarda-vidas e mais eficiência no atendimento a quem frequenta a praia central, o trecho mais movimentado da orla.",
       "O grande destaque da estrutura é a sala de observação elevada, com visão panorâmica da faixa de areia e do mar. De lá, as equipes acompanham o movimento na água, identificam pontos de risco e agilizam os salvamentos.",
       "A conclusão da obra reforça a segurança e a infraestrutura da orla de Balneário Gaivota justamente na alta temporada, quando a cidade recebe milhares de moradores e visitantes. Para quem vai à praia, a orientação continua valendo: procurar os trechos guarnecidos por guarda-vidas e respeitar as bandeiras de sinalização.",
-      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota e confirmação no local na manhã de 21 de dezembro. Narração: repórter do Portal LivreSom."
     ],
-    "audio": "posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro-v4.mp3"
+    "audio": "posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro-v5.mp3",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp"
   },
   {
     "slug": "torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches",
