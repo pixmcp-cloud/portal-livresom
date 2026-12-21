@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:13:14 -0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:02:30 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Fogos com estampido são proibidos no Arroio do Silva; veja a lei, a multa de até R$ 5 mil e o que é permitido no Natal e no Réveillon</title>
+<link>https://portal.livresom.com/noticias/arroio-do-silva-fogos-com-estampido-proibidos-lei-1214-multa-5-mil.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-fogos-com-estampido-proibidos-lei-1214-multa-5-mil.html</guid>
+<pubDate>Mon, 21 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Balneário Arroio do Silva</category>
+<description>Lei Municipal nº 1.214/2026 permite só fogos visuais, sem ruído, em todo o município; Prefeitura reforçou a regra nesta segunda-feira (21), às vésperas das festas. Quem for comemorar o Natal e o Réveillon em Balneário Arroio do Silva precisa deixar os fogos barulhentos de fora. A Prefeitura reforçou nesta segunda-feira (21) que a Lei Municipal nº 1.214/2026, em vigor em todo o município, proíbe o uso, a queima, a soltura e a comercialização de fogos de artifício e artefatos pirotécnicos que produzam estampido.</description>
+<enclosure url="https://portal.livresom.com/images/arroio-do-silva-fogos-com-estampido-proibidos-lei-1214-multa-5-mil-20261221.webp" length="91800" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/arroio-do-silva-fogos-com-estampido-proibidos-lei-1214-multa-5-mil-20261221.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Máquinas da pavimentação da Rodovia Caminhos do Mar são alvo de furto e vandalismo em Balneário Gaivota</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-furto-baterias-vandalismo-maquinas-caminhos-do-mar.html</link>
@@ -599,18 +611,6 @@
 <description>Curso noturno no Campus Sombrio une Ensino Médio e qualificação profissional de 200 horas; inscrição gratuita pela internet, com conta GOV.BR, e seleção por sorteio público. ⏳ Validade deste aviso: inscrições abertas até 30/01/2027 (Instituto Federal Catarinense). Depois disso, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-ifc-40-vagas-eja-assistente-administrativo-inscricao-30-janeiro.webp" length="103676" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-ifc-40-vagas-eja-assistente-administrativo-inscricao-30-janeiro.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres entrega caminhonete de R$ 118 mil para a Defesa Civil reforçar atendimentos nos bairros</title>
-<link>https://portal.livresom.com/noticias/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.html</guid>
-<pubDate>Fri, 18 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Torres</category>
-<description>Volkswagen Saveiro Robust Cabine Dupla branca foi comprada com repasse de R$ 120 mil do Convênio FPE nº 5601/2024 e já reforça monitoramento, prevenção e resposta rápida. A Defesa Civil de Torres ganhou um reforço na frota nesta sexta-feira (18). O prefeito Delci Dimer entregou uma caminhonete Volkswagen Saveiro Robust Cabine Dupla, na cor branca, destinada às operações do órgão em todos os bairros do município.</description>
-<enclosure url="https://portal.livresom.com/images/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.webp" length="117482" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
