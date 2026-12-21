@@ -1,5 +1,41 @@
 [
   {
+    "slug": "camara-vota-hoje-marco-legal-inteligencia-artificial-multa-2-por-cento-faturamento-global",
+    "categoria": "brasil",
+    "titulo": "Câmara vota hoje o marco legal da inteligência artificial, com multa de até 2% do faturamento global das empresas",
+    "subtitulo": "Texto obriga pagar autores usados no treinamento de IA, cria conselho ligado à Casa Civil e precisa passar também pelo Senado antes do recesso, que começa na quarta",
+    "imagem": "/images/brasil-mundo-camara-vota-marco-inteligencia-artificial-20261221-0800.webp",
+    "url": "/brasil-e-mundo/camara-vota-hoje-marco-legal-inteligencia-artificial-multa-2-por-cento-faturamento-global.html",
+    "audio": "/audios/camara-vota-hoje-marco-legal-inteligencia-artificial-multa-2-por-cento-faturamento-global.mp3",
+    "data": "2026-12-21T08:00:00-03:00",
+    "fonte": "Agência Câmara de Notícias, CBN e Metrópoles",
+    "fonte_url": "https://mundoba.com.br/politica/camara-deve-votar-projeto-que-regulamenta-uso-da-inteligencia-artificial-no-brasil/"
+  },
+  {
+    "slug": "chile-mina-los-bronces-segue-vazando-agua-contaminada-rio-santiago-alerta-sanitario",
+    "categoria": "mundo",
+    "titulo": "Mina de cobre no Chile segue vazando água contaminada para rio de Santiago, e capital está sob alerta sanitário",
+    "subtitulo": "Autoridades suspenderam por 10 dias as operações de Los Bronces, da Anglo American, mas o vazamento continuou no domingo; governo diz que a água potável está segura",
+    "imagem": "/images/brasil-mundo-mina-los-bronces-vazamento-rio-mapocho-santiago-20261221-0800.webp",
+    "url": "/brasil-e-mundo/chile-mina-los-bronces-segue-vazando-agua-contaminada-rio-santiago-alerta-sanitario.html",
+    "audio": "/audios/chile-mina-los-bronces-segue-vazando-agua-contaminada-rio-santiago-alerta-sanitario.mp3",
+    "data": "2026-12-21T08:00:00-03:00",
+    "fonte": "Associated Press e El País",
+    "fonte_url": "https://elpais.com/chile/2026-12-19/paralizadas-por-10-dias-las-faenas-de-la-mina-los-bronces-de-anglo-american-por-un-nuevo-derrame-en-el-rio-mapocho.html"
+  },
+  {
+    "slug": "japao-juros-1-5-por-cento-entram-em-vigor-hoje-maior-nivel-desde-1995",
+    "categoria": "economia",
+    "titulo": "Juros do Japão sobem para 1,5% ao ano, o maior nível desde 1995, e nova taxa entra em vigor nesta segunda",
+    "subtitulo": "Terceira alta do ano foi aprovada por 7 votos a 2; inflação acima da meta e iene fraco levam o Banco do Japão a sinalizar novos aumentos em 2027",
+    "imagem": "/images/brasil-mundo-banco-japao-juros-1-5-por-cento-maior-desde-1995-20261221-0800.webp",
+    "url": "/brasil-e-mundo/japao-juros-1-5-por-cento-entram-em-vigor-hoje-maior-nivel-desde-1995.html",
+    "audio": "/audios/japao-juros-1-5-por-cento-entram-em-vigor-hoje-maior-nivel-desde-1995.mp3",
+    "data": "2026-12-21T08:00:00-03:00",
+    "fonte": "Dow Jones Newswires e The Wall Street Journal",
+    "fonte_url": "https://www.morningstar.com/news/dow-jones/2026121711069/bank-of-japan-raises-rates-to-highest-since-1995-update"
+  },
+  {
     "slug": "adiamento-reforma-tributaria-impacto-ate-11-3-bilhoes-2027-governo-stf",
     "categoria": "brasil",
     "titulo": "Adiar a reforma tributária pode custar até R$ 11,3 bilhões em 2027, estima o governo em acordo enviado ao STF",

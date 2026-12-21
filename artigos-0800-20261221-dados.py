@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Dados da edição 08:00 de 21/12/2026 Brasil e Mundo (3 matérias)."""
+ARTIGOS = [
+ {'alt': 'Plenário da Câmara dos Deputados em Brasília durante votação, com deputados de terno e painel eletrônico ao fundo',
+  'cat': 'brasil', 'cat_label': 'Brasil', 'raw': 'marcoia',
+  'img': 'brasil-mundo-camara-vota-marco-inteligencia-artificial-20261221-0800.webp',
+  'slug': 'camara-vota-hoje-marco-legal-inteligencia-artificial-multa-2-por-cento-faturamento-global',
+  'titulo': 'Câmara vota hoje o marco legal da inteligência artificial, com multa de até 2% do faturamento global das empresas',
+  'subtitulo': 'Texto obriga pagar autores usados no treinamento de IA, cria conselho ligado à Casa Civil e precisa passar também pelo Senado antes do recesso, que começa na quarta',
+  'fonte_nome': 'Agência Câmara de Notícias, CBN e Metrópoles',
+  'fonte_url': 'https://mundoba.com.br/politica/camara-deve-votar-projeto-que-regulamenta-uso-da-inteligencia-artificial-no-brasil/',
+  'corpo': [
+   'A Câmara dos Deputados vota nesta segunda-feira (21) o projeto de lei 2.338/2023, que cria o marco legal da inteligência artificial no Brasil. O texto, relatado pelo deputado Aguinaldo Ribeiro (PP-PB), será analisado em regime de urgência e, se aprovado com mudanças, volta ao Senado ainda nesta reta final, antes do recesso parlamentar, que começa na quarta-feira (23).',
+   'O substitutivo endurece as punições para quem descumprir as regras: a multa pode chegar a 2% do faturamento bruto global do grupo econômico, sem o teto de R$ 50 milhões por infração que constava da versão aprovada pelo Senado. A proposta também classifica os sistemas de inteligência artificial por nível de risco, restringe o reconhecimento facial em espaços públicos e prevê medidas específicas de proteção a crianças e adolescentes.',
+   'Um dos pontos mais discutidos é o direito autoral. Escritores, músicos, fotógrafos, jornalistas e outros titulares de obras usadas no treinamento de sistemas de inteligência artificial deverão ser remunerados, e poderão proibir o uso do seu conteúdo. As empresas também terão de publicar um resumo do material usado no treinamento dos modelos.',
+   'Na governança, o texto cria o Conselho Brasileiro de Inteligência Artificial, órgão interministerial vinculado à Casa Civil, que passa a coordenar a política nacional para o setor. A votação desta segunda foi acertada entre os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, depois de adiamentos na semana passada; a urgência do projeto foi aprovada na quarta-feira (16), por 298 votos a 154. Se as duas Casas fecharem o texto, ele segue para sanção ou veto do presidente da República.']},
+ {'alt': 'Mina de cobre nos Andes perto de Santiago, com rio de montanha de água turva descendo entre encostas rochosas e neve ao fundo',
+  'cat': 'mundo', 'cat_label': 'Mundo', 'raw': 'chile',
+  'img': 'brasil-mundo-mina-los-bronces-vazamento-rio-mapocho-santiago-20261221-0800.webp',
+  'slug': 'chile-mina-los-bronces-segue-vazando-agua-contaminada-rio-santiago-alerta-sanitario',
+  'titulo': 'Mina de cobre no Chile segue vazando água contaminada para rio de Santiago, e capital está sob alerta sanitário',
+  'subtitulo': 'Autoridades suspenderam por 10 dias as operações de Los Bronces, da Anglo American, mas o vazamento continuou no domingo; governo diz que a água potável está segura',
+  'fonte_nome': 'Associated Press e El País',
+  'fonte_url': 'https://elpais.com/chile/2026-12-19/paralizadas-por-10-dias-las-faenas-de-la-mina-los-bronces-de-anglo-american-por-un-nuevo-derrame-en-el-rio-mapocho.html',
+  'corpo': [
+   'A mina de cobre Los Bronces, da Anglo American, continuou vazando água contaminada neste domingo (20) para um afluente do rio Mapocho, que atravessa Santiago, um dia depois de as autoridades chilenas ordenarem a suspensão das operações por 10 dias. O ministro de Mineração do Chile, Daniel Mas, classificou a situação como extremamente grave após visitar o local, a cerca de 65 quilômetros da capital.',
+   'O novo vazamento foi detectado na madrugada de sábado (19): uma solução ácida rica em metais dissolvidos, usada na extração de cobre, escoou a cerca de 340 litros por segundo para o estero San Francisco, afluente do Mapocho. Segundo o órgão fiscalizador ambiental, o líquido tinha pH de 3,6 e concentrações de cobre 32 vezes e de arsênio 16 vezes maiores que as da solução neutralizada. Foi o quarto episódio desde a falha elétrica de 25 de novembro, que comprometeu bombas e reservatórios de contenção da mina.',
+   'O Segundo Tribunal Ambiental autorizou a paralisação por 10 dias, menos que os 30 pedidos pelo fiscalizador, e o Ministério da Saúde decretou alerta sanitário na Região Metropolitana de Santiago, com monitoramento reforçado de água, solo e alimentos. Seis estações de tratamento de água foram desligadas por causa dos níveis de manganês. O governo e a concessionária Aguas Andinas afirmam que a água que chega às casas está segura e que não há risco de racionamento, já que o abastecimento usa outras fontes.',
+   'A Anglo American disse que cumprirá a suspensão de imediato, mas argumenta que parar a mina não resolve diretamente o vazamento, que atribui ao degelo súbito de neve e gelo acumulados nos Andes, sobrecarregando os reservatórios. O fiscalizador ambiental apresentou três acusações contra a empresa, uma delas gravíssima, por informações incompletas e atraso na comunicação do incidente; se confirmadas, as sanções podem incluir multas de até 13,8 milhões de dólares, fechamento ou cassação da licença ambiental.']},
+ {'alt': 'Fachada clássica do Banco do Japão em Tóquio ao amanhecer, com executivos caminhando na rua financeira e bandeira do Japão ao fundo',
+  'cat': 'economia', 'cat_label': 'Economia', 'raw': 'japao',
+  'img': 'brasil-mundo-banco-japao-juros-1-5-por-cento-maior-desde-1995-20261221-0800.webp',
+  'slug': 'japao-juros-1-5-por-cento-entram-em-vigor-hoje-maior-nivel-desde-1995',
+  'titulo': 'Juros do Japão sobem para 1,5% ao ano, o maior nível desde 1995, e nova taxa entra em vigor nesta segunda',
+  'subtitulo': 'Terceira alta do ano foi aprovada por 7 votos a 2; inflação acima da meta e iene fraco levam o Banco do Japão a sinalizar novos aumentos em 2027',
+  'fonte_nome': 'Dow Jones Newswires e The Wall Street Journal',
+  'fonte_url': 'https://www.morningstar.com/news/dow-jones/2026121711069/bank-of-japan-raises-rates-to-highest-since-1995-update',
+  'corpo': [
+   'A nova taxa básica de juros do Japão, de 1,5% ao ano, entra em vigor nesta segunda-feira (21). O Banco do Japão elevou os juros em 0,25 ponto percentual na sexta-feira (18), de 1,25% para 1,5%, levando o custo do dinheiro no país ao maior nível desde 1995, há 31 anos.',
+   'A decisão foi aprovada por 7 votos a 2 na diretoria do banco central japonês e é a terceira alta de 2026, depois dos aumentos de junho e setembro. É a primeira vez desde 1989 que o Banco do Japão sobe os juros três vezes em um mesmo ano, encerrando de vez a era de dinheiro quase de graça que marcou a economia japonesa por décadas.',
+   'O aperto responde à inflação persistente: o índice de preços ao consumidor, sem alimentos frescos, subiu 2,6% em novembro na comparação anual, acima da meta de 2% pelo terceiro mês seguido, apertando o orçamento das famílias. O iene fraco, perto de 161 por dólar, também pesou, porque encarece as importações.',
+   'O presidente do Banco do Japão, Kazuo Ueda, sinalizou que pretende continuar subindo os juros em 2027 se a economia e os preços evoluírem como o esperado. Economistas projetam a taxa terminal entre 1,75% e 2%, com nova alta possível já em março. Juros mais altos no Japão tendem a mexer com investimentos no mundo todo, porque o país foi por anos fonte de dinheiro barato para aplicações em outros mercados, incluindo o Brasil.']},
+]
