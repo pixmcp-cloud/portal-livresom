@@ -6036,3 +6036,5 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Por ordem do Maikon, adicionado “Como chegar” em cada um dos três cards de endereço de `internet-globo-on.html`: sede de Balneário Arroio do Silva, loja de Araranguá e loja de Balneário Gaivota. Links do Google Maps apontam para os endereços exibidos, sem captar localização no Portal e sem mexer em textos, telefones ou anúncios. Escopo visual exclusivo dos cards de endereço.
 - Sincronização autorizada: 3 listas municipais atualizadas e 2 entradas com mais de 48h removidas somente do sitemap de notícias. Capa, catálogo e feed preservados byte a byte.
 - Testados vínculo entre card e destino, sintaxe das três rotas e isolamento do diff. Portões oficiais aprovados: identidade (763 páginas), verificador (448 registros e 451 páginas) e finalizador municipal. Sem novas divergências de datas.
+
+- Conferência em produção (2026-12-21 13:40, Brasília; `24cb19319425`): três botões visíveis e com destinos distintos, três listas e sitemap de notícias idênticos ao que foi validado. Capa, catálogo e RSS conferidos sem alteração.
