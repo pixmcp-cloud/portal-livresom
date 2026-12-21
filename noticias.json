@@ -35,6 +35,46 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado",
+    "titulo": "Dazaranha lota o Calçadão de Sombrio e fecha o Natal Encantado na Rua Coberta",
+    "subtitulo": "Show gratuito das 22h deste domingo (20) encerrou a programação natalina do município; veja o vídeo do Portal LivreSom",
+    "resumo": "O Dazaranha lotou o Calçadão de Sombrio na noite deste domingo (20), no show que encerrou o Natal Encantado 2026 na Rua Coberta",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Cultura",
+    "categoria_key": "cultura",
+    "data": "2026-12-20",
+    "hora": "23:45",
+    "imagem": "sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado-20261220-1.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Vocalista do Dazaranha no palco da Rua Coberta, em Sombrio. Foto: Maikon Cristian/Portal LivreSom",
+    "imagem_tipo": "foto",
+    "img_alt": "Vocalista do Dazaranha cantando e tocando guitarra no palco da Rua Coberta, em Sombrio, na noite deste domingo",
+    "fonte_nome": "Portal LivreSom, no local; programação oficial do Natal Encantado de Sombrio",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 331,
+    "label": "Cultura · Sombrio · 20/12, 23:45",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado.mp3",
+    "corpo": [
+      "O Calçadão lotou na noite deste domingo (20) para o show do Dazaranha na Rua Coberta, no Centro de Sombrio. A apresentação, que começou às 22h, fechou a programação do Natal Encantado 2026 do município, aberta em 27 de novembro.",
+      "No vídeo registrado pelo Portal LivreSom, a banda aparece no palco com violino, guitarras e o vocalista interagindo com o público, enquanto o Calçadão segue cheio de ponta a ponta, sob as luzes coloridas da Rua Coberta. Clima de festa e de despedida da programação natalina.",
+      "O domingo de encerramento começou cedo: Som Bateras às 11h e Helinho e Banda às 20h, antes do show principal das 22h, tudo gratuito na Rua Coberta.",
+      "Com o show do Dazaranha, Sombrio encerra o Natal Encantado 2026. A banda volta à região na virada do ano, no Morro dos Conventos, em Araranguá, na noite de 31 de dezembro.",
+      "Imagens e reportagem: Maikon Cristian — Portal LivreSom. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil",
     "titulo": "Elevadores Castelo, de Criciúma, vence a final da bocha do Bar do Nelson em Balneário Gaivota e leva R$ 20 mil",
     "subtitulo": "Dupla Nego e Carlinho bateu a Vidraçaria Santa Luzia, de Içara, na decisão de sexta-feira (18) no Rio Novo; Batata B e Batata A, de Forquilhinha, fecharam o pódio",
