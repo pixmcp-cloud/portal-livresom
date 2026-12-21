@@ -1,5 +1,41 @@
 [
   {
+    "slug": "stf-mantem-multas-nr1-riscos-psicossociais-suspensas-ate-marco-2027-empresas",
+    "categoria": "brasil",
+    "titulo": "STF mantém suspensas até março as multas da NR-1 sobre saúde mental no trabalho, mas obrigação das empresas continua",
+    "subtitulo": "Decisão do ministro André Mendonça prorroga por 90 dias, a partir de quarta (23), a suspensão das penalidades; identificar e gerenciar os riscos psicossociais segue obrigatório",
+    "imagem": "/images/brasil-mundo-stf-nr1-multas-riscos-psicossociais-suspensas-marco-2027-20261221-1000.webp",
+    "url": "/brasil-e-mundo/stf-mantem-multas-nr1-riscos-psicossociais-suspensas-ate-marco-2027-empresas.html",
+    "audio": "/audios/stf-mantem-multas-nr1-riscos-psicossociais-suspensas-ate-marco-2027-empresas.mp3",
+    "data": "2026-12-21T10:00:00-03:00",
+    "fonte": "Supremo Tribunal Federal e Revista Proteção",
+    "fonte_url": "https://protecao.com.br/noticias/geral/stf-prorroga-por-mais-90-dias-suspensao-de-sancoes-relacionadas-aos-riscos-psicossociais/"
+  },
+  {
+    "slug": "ormuz-dois-navios-atingidos-projeteis-segunda-incendio-petroleo-sobe",
+    "categoria": "mundo",
+    "titulo": "Dois navios são atingidos por projéteis no estreito de Ormuz nesta segunda e pegam fogo; petróleo volta a subir",
+    "subtitulo": "Agência marítima britânica relata ataques separados a um graneleiro e a um petroleiro na rota por onde passa boa parte do petróleo do mundo",
+    "imagem": "/images/brasil-mundo-ormuz-navios-atingidos-projeteis-incendio-petroleo-20261221-1000.webp",
+    "url": "/brasil-e-mundo/ormuz-dois-navios-atingidos-projeteis-segunda-incendio-petroleo-sobe.html",
+    "audio": "/audios/ormuz-dois-navios-atingidos-projeteis-segunda-incendio-petroleo-sobe.mp3",
+    "data": "2026-12-21T10:00:00-03:00",
+    "fonte": "Reuters e UKMTO, agência marítima britânica",
+    "fonte_url": "https://www.reuters.com/world/middle-east/most-gulf-markets-retreat-houthi-attacks-maritime-risks-2026-12-21/"
+  },
+  {
+    "slug": "focus-mercado-eleva-inflacao-2027-5-38-por-cento-corta-pib-dolar-5-68",
+    "categoria": "economia",
+    "titulo": "Mercado eleva inflação de 2027 para 5,38% e corta crescimento do PIB pelo décimo boletim seguido, diz Focus",
+    "subtitulo": "Boletim do Banco Central desta segunda também sobe a projeção do dólar para R$ 5,68 em dezembro; moeda abriu o dia em alta, a R$ 5,68",
+    "imagem": "/images/brasil-mundo-focus-inflacao-2027-sobe-5-38-pib-cai-dolar-5-68-20261221-1000.webp",
+    "url": "/brasil-e-mundo/focus-mercado-eleva-inflacao-2027-5-38-por-cento-corta-pib-dolar-5-68.html",
+    "audio": "/audios/focus-mercado-eleva-inflacao-2027-5-38-por-cento-corta-pib-dolar-5-68.mp3",
+    "data": "2026-12-21T10:00:00-03:00",
+    "fonte": "Banco Central, Boletim Focus, e UOL Economia",
+    "fonte_url": "https://www.moneyreport.com.br/economia/focus-mercado-eleva-projecao-para-o-dolar-e-reduz-previsao-do-pib/"
+  },
+  {
     "slug": "camara-vota-hoje-marco-legal-inteligencia-artificial-multa-2-por-cento-faturamento-global",
     "categoria": "brasil",
     "titulo": "Câmara vota hoje o marco legal da inteligência artificial, com multa de até 2% do faturamento global das empresas",

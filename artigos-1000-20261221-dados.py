@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Dados da edição 10:00 de 21/12/2026 Brasil e Mundo (3 matérias)."""
+ARTIGOS = [
+ {'alt': 'Escritório brasileiro com funcionários trabalhando e profissional de segurança do trabalho de capacete revisando documentos de gestão de riscos',
+  'cat': 'brasil', 'cat_label': 'Brasil', 'raw': 'nr1',
+  'img': 'brasil-mundo-stf-nr1-multas-riscos-psicossociais-suspensas-marco-2027-20261221-1000.webp',
+  'slug': 'stf-mantem-multas-nr1-riscos-psicossociais-suspensas-ate-marco-2027-empresas',
+  'titulo': 'STF mantém suspensas até março as multas da NR-1 sobre saúde mental no trabalho, mas obrigação das empresas continua',
+  'subtitulo': 'Decisão do ministro André Mendonça prorroga por 90 dias, a partir de quarta (23), a suspensão das penalidades; identificar e gerenciar os riscos psicossociais segue obrigatório',
+  'fonte_nome': 'Supremo Tribunal Federal e Revista Proteção',
+  'fonte_url': 'https://protecao.com.br/noticias/geral/stf-prorroga-por-mais-90-dias-suspensao-de-sancoes-relacionadas-aos-riscos-psicossociais/',
+  'corpo': [
+   'As empresas brasileiras seguem sem poder ser multadas com base nas regras da Norma Regulamentadora nº 1, a NR-1, sobre riscos psicossociais no trabalho. O ministro André Mendonça, do Supremo Tribunal Federal, prorrogou por mais 90 dias a suspensão das penalidades, em decisão assinada na quinta-feira (17). O novo prazo começa na quarta-feira (23) e vai até março de 2027.',
+   'A suspensão alcança cinco itens da NR-1, na redação dada pela portaria do Ministério do Trabalho que incluiu os fatores de risco psicossociais — como sobrecarga, metas incompatíveis, conflitos e falta de autonomia — no gerenciamento de riscos ocupacionais das empresas. Enquanto durar a medida, esses itens não podem fundamentar autuações, multas, notificações punitivas nem outras medidas coercitivas.',
+   'O ponto que mais importa para empregadores e trabalhadores: o que está suspenso é a multa, não a obrigação. As empresas continuam obrigadas a identificar, avaliar e gerenciar os riscos à saúde mental no Programa de Gerenciamento de Riscos, o PGR. A NR-1 segue em vigor, e as demais exigências de segurança e saúde no trabalho não foram alteradas.',
+   'Mendonça é relator de três ações que questionam as exigências no STF, apresentadas por confederações dos setores de ensino, saúde e indústria. O ministro atendeu em parte ao pedido de prorrogação porque o resultado das tratativas de conciliação conduzidas na Advocacia-Geral da União ainda não foi comunicado ao processo. Em março, o Supremo pode prorrogar de novo, fechar um acordo ou retomar a aplicação das penalidades.']},
+ {'alt': 'Petroleiro e navio graneleiro navegando em estreito entre montanhas áridas ao amanhecer, com coluna de fumaça ao fundo',
+  'cat': 'mundo', 'cat_label': 'Mundo', 'raw': 'ormuz',
+  'img': 'brasil-mundo-ormuz-navios-atingidos-projeteis-incendio-petroleo-20261221-1000.webp',
+  'slug': 'ormuz-dois-navios-atingidos-projeteis-segunda-incendio-petroleo-sobe',
+  'titulo': 'Dois navios são atingidos por projéteis no estreito de Ormuz nesta segunda e pegam fogo; petróleo volta a subir',
+  'subtitulo': 'Agência marítima britânica relata ataques separados a um graneleiro e a um petroleiro na rota por onde passa boa parte do petróleo do mundo',
+  'fonte_nome': 'Reuters e UKMTO, agência marítima britânica',
+  'fonte_url': 'https://www.reuters.com/world/middle-east/most-gulf-markets-retreat-houthi-attacks-maritime-risks-2026-12-21/',
+  'corpo': [
+   'Um navio graneleiro e um petroleiro foram atingidos por projéteis de origem desconhecida em dois incidentes separados no estreito de Ormuz nesta segunda-feira (21), e os dois pegaram fogo. O relato é da UKMTO, a agência britânica que monitora a segurança da navegação comercial na região, citado pela Reuters.',
+   'Ormuz é a passagem marítima entre o Irã e Omã por onde escoa boa parte do petróleo e do gás exportados pelos países do Golfo. Cada ataque na rota aumenta o custo do seguro dos navios, afasta armadores e pressiona o preço internacional do petróleo, que voltou a subir nesta segunda: o barril do tipo Brent avançava cerca de 0,5%, para a casa dos 90 dólares, depois de já ter subido 6% na semana passada.',
+   'Os ataques desta segunda somam-se à escalada do fim de semana no Oriente Médio. No domingo, drones atingiram instalações de gás em Jeddah, na Arábia Saudita, e a coalizão liderada pelos sauditas confirmou nesta segunda um ataque dos houthis, grupo alinhado ao Irã, a um píer do porto industrial de Jazan, no sul do país. As bolsas do Golfo abriram a semana em queda com o aumento do risco.',
+   'Para o Brasil, o efeito chega pelo bolso: petróleo mais caro pressiona combustíveis, fretes e a inflação. O país importa derivados e sente a alta também nos preços de alimentos e transporte, justamente na semana do Natal, quando o mercado acompanha a prévia da inflação de dezembro, divulgada na quarta-feira (23).']},
+ {'alt': 'Avenida financeira em São Paulo com torres de vidro de bancos, pedestres caminhando e painel de cotações ao fundo',
+  'cat': 'economia', 'cat_label': 'Economia', 'raw': 'focus',
+  'img': 'brasil-mundo-focus-inflacao-2027-sobe-5-38-pib-cai-dolar-5-68-20261221-1000.webp',
+  'slug': 'focus-mercado-eleva-inflacao-2027-5-38-por-cento-corta-pib-dolar-5-68',
+  'titulo': 'Mercado eleva inflação de 2027 para 5,38% e corta crescimento do PIB pelo décimo boletim seguido, diz Focus',
+  'subtitulo': 'Boletim do Banco Central desta segunda também sobe a projeção do dólar para R$ 5,68 em dezembro; moeda abriu o dia em alta, a R$ 5,68',
+  'fonte_nome': 'Banco Central, Boletim Focus, e UOL Economia',
+  'fonte_url': 'https://www.moneyreport.com.br/economia/focus-mercado-eleva-projecao-para-o-dolar-e-reduz-previsao-do-pib/',
+  'corpo': [
+   'O mercado financeiro piorou de novo as expectativas para a economia brasileira. No Boletim Focus divulgado pelo Banco Central nesta segunda-feira (21), os economistas elevaram a projeção de inflação de 2027 de 5,32% para 5,38% e reduziram, pela décima semana seguida, a previsão de crescimento do Produto Interno Bruto, o PIB, do próximo ano: de 0,70% para 0,60%.',
+   'Para 2026, a inflação projetada ficou em 5,20%, acima do teto da meta oficial, de 4,5%. Segundo o IBGE, os preços acumulam alta de 4,47% de janeiro a novembro. A estimativa de crescimento deste ano recuou de 1,70% para 1,69%, num cenário de desaceleração: no terceiro trimestre, o PIB caiu 0,4% em relação aos três meses anteriores.',
+   'O dólar também entrou na revisão para cima. A projeção para a cotação média da moeda em dezembro passou de R$ 5,60 para R$ 5,68, e a de dezembro de 2027 subiu de R$ 5,50 para R$ 5,55. Nesta segunda, o dólar abriu em alta de 0,41%, cotado a R$ 5,682, depois de fechar a sexta-feira em queda, a R$ 5,659. O Ibovespa, principal índice da Bolsa brasileira, encerrou a última sessão estável, aos 165.061 pontos.',
+   'Mesmo com a inflação esperada maior, o mercado reduziu a projeção para a taxa básica de juros no fim de 2027, de 13% para 12,75% ao ano. Hoje a Selic está em 13,75%, mantida pelo Banco Central na reunião de 9 de dezembro. Na quarta-feira (23), o IBGE divulga a prévia da inflação de dezembro, o IPCA-15, último indicador de peso antes do Natal; a Bolsa fecha na quinta (24) e na sexta (25).']},
+]
