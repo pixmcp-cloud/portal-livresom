@@ -187,7 +187,8 @@
       '.pl-ad-tema-claro{background:linear-gradient(100deg,#1a0505,#3d0a10 60%,#5c0512)!important;color:#fff!important;border:0!important}' +
       '.pl-ad-tema-claro .pl-ad-titulo,.pl-ad-tema-claro .pl-ad-sub{color:#fff!important}' +
       '.pl-ad-sub{font-weight:700;opacity:1}' +
-      '.pl-ad-rotulo{color:#ffb000!important;font-weight:900;letter-spacing:.08em}' +
+      '.pl-ad-rotulo{display:block;color:#ffb000!important;font-weight:900;letter-spacing:.08em}' +
+      '.pl-ad-titulo,.pl-ad-sub{display:block}' +
       '.pl-ad-tema-claro .pl-ad-cta{background:#ffb000;color:#1a1000}' +
       '.pl-ad-nav{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;' +
       'border:0;border-radius:50%;background:rgba(0,0,0,.38);color:#fff;font-size:17px;line-height:1;' +

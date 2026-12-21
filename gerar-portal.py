@@ -608,10 +608,9 @@ def render_artigo(a, artigos):
     from tools.portal_identity import ensure_identity
     from tools.portal_player_noticia import compact_news_player
     pagina = ensure_identity(tpl)
-    destino = BASE / url_artigo(a).removeprefix(SITE_URL).lstrip("/")
-    if not destino.is_file() or "/portal-player-editorial.js?" in destino.read_text(encoding="utf-8"):
-        return compact_news_player(pagina)
-    return pagina
+    # Player compacto é o único padrão (Maikon, 2026-12-21): nenhuma
+    # página gerada/regenerada sai com o player antigo grande.
+    return compact_news_player(pagina)
 
 
 # ------------------------------------------------------------ sitemaps / app.js

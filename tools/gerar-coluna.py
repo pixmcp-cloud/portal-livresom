@@ -253,7 +253,7 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
 {patrocinio}
 <div class="fr-acoes"><a class="fr-btn" href="/{esc(autor['pagina'])}#colunas">📰 Ler a coluna</a><a class="fr-btn fr-btn-azul" href="/{esc(autor['pagina'])}#buscar-colunas">📚 Artigos</a><button class="fr-btn fr-btn-azul" type="button" id="cl-compartilhar">Compartilhar coluna</button></div>
 <p class="fr-voltar"><a href="/{esc(autor['pagina'])}">← Página de {esc(nome)}</a> · <a href="/colunistas.html">Conheça os colunistas do Portal LivreSom</a></p>
-</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261218-premium1" defer></script>
+</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261221-player-compacto" defer></script>
 <script>document.getElementById('cl-compartilhar').addEventListener('click',async function(){{var dados={{title:document.title,text:document.title,url:'{url}'}};if(navigator.share){{try{{await navigator.share(dados)}}catch(e){{}}}}else{{try{{await navigator.clipboard.writeText(dados.url);this.textContent='Link copiado!'}}catch(e){{}}}}}});</script>
 </body></html>
 """
