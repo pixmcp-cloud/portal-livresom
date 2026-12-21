@@ -110,6 +110,13 @@ def check():
   errors.extend(identity_errors)
  except Exception as exc:
   errors.append('Public identity gate: '+str(exc))
+ try:
+  from editorial_update_dates import check as check_update_dates
+  dated, date_errors, historical = check_update_dates(ROOT)
+  errors.extend('Editorial update date: '+issue for issue in date_errors)
+  print(f'Datas editoriais: {dated} matérias verificadas, {historical} desvios históricos, {len(date_errors)} regressões.')
+ except Exception as exc:
+  errors.append('Editorial update date gate: '+str(exc))
  if not errors:
   try:
    from editorial_municipal import check_municipal
