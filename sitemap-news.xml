@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-escolas-municipais-formatura-9-anos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:00:00-03:00</news:publication_date>
+      <news:title>Escolas municipais de Santa Rosa do Sul realizam formatura dos 9º anos; veja como foi a cerimônia</news:title>
+      <news:keywords>Santa Rosa do Sul, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-selo-prata-nacional-compromisso-alfabetizacao-mec.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:00:00-03:00</news:publication_date>
+      <news:title>Torres recebe selo Prata nacional de compromisso com a alfabetização do MEC; veja o que o reconhecimento avalia</news:title>
+      <news:keywords>Torres, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/turvo-escola-laurita-manfredini-bristot-formatura-16-alunos.html</loc>
     <news:news>
       <news:publication>

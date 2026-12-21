@@ -540,8 +540,8 @@
     "src": "/audios/crise-banana-preco-50-centavos-emergencia-extremo-sul.mp3"
   },
   "crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal": {
-    "seconds": 75.212,
-    "src": "/audios/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.mp3"
+    "seconds": 40.205,
+    "src": "/audios/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal-v2.mp3"
   },
   "defesa-civil-atencao-meteorologica-221-temporais-domingo-terca": {
     "seconds": 134.72,
@@ -1016,8 +1016,8 @@
     "src": "/audios/natal-torres-bairros.mp3"
   },
   "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao": {
-    "seconds": 93.042,
-    "src": "/audios/natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao-v2.mp3"
+    "seconds": 48.392,
+    "src": "/audios/natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao-v3.mp3"
   },
   "nota-fiscal-aluguel-2027-criciuma-orientacao": {
     "seconds": 67.56,
@@ -1355,6 +1355,10 @@
     "seconds": 57.923,
     "src": "/audios/santa-rosa-do-sul-entrega-distribuidor-adubo-sementes-plaina-agrisul.mp3"
   },
+  "santa-rosa-do-sul-escolas-municipais-formatura-9-anos": {
+    "seconds": 50.286,
+    "src": "/audios/santa-rosa-do-sul-escolas-municipais-formatura-9-anos.mp3"
+  },
   "santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal": {
     "seconds": 61.125,
     "src": "/audios/santa-rosa-do-sul-formaturas-educacao-infantil-rede-municipal.mp3"
@@ -1690,6 +1694,10 @@
   "torres-sede-etapa-wsl-circuito-banco-brasil-surfe-2027": {
     "seconds": 122.533,
     "src": "/audios/torres-sede-etapa-wsl-circuito-banco-brasil-surfe-2027.mp3"
+  },
+  "torres-selo-prata-nacional-compromisso-alfabetizacao-mec": {
+    "seconds": 57.395,
+    "src": "/audios/torres-selo-prata-nacional-compromisso-alfabetizacao-mec.mp3"
   },
   "trafico-januaria-sombrio": {
     "seconds": 19.96,
