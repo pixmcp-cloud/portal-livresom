@@ -900,9 +900,9 @@
   },
   {
     "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-    "titulo": "Sombrio e Balneário Gaivota estão em alerta amarelo de tempestade do INMET neste domingo (20), até 23h59",
-    "subtitulo": "Aviso de perigo potencial vale para todo o domingo, com chuva de 20 a 30 milímetros por hora, ventos de 40 a 60 km/h e possibilidade de granizo; Defesa Civil prevê temporais isolados à tarde, até as 21h",
-    "resumo": "INMET mantém Sombrio, Balneário Gaivota e toda Santa Catarina em alerta amarelo de tempestade neste domingo (20), até 23h59, com chuva de até 50 milímetros no dia e ventos de 40 a 60 km/h",
+    "titulo": "Tempo em Sombrio e Balneário Gaivota nesta segunda (21): primeiro dia de verão, calor acima de 30°C e temporais isolados à tarde",
+    "subtitulo": "Segunda começa com tempo firme e mínimas de 18°C a 21°C; à tarde passa dos 30°C e voltam temporais isolados, com risco baixo, segundo a Defesa Civil de SC",
+    "resumo": "Primeiro dia de verão em Sombrio e Balneário Gaivota: tempo firme de manhã, calor acima de 30°C à tarde e temporais isolados entre a tarde e o início da noite desta segunda (21)",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -919,7 +919,7 @@
     "imagem_credito": "Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "img_alt": "Praia do litoral sul catarinense ao entardecer, com nuvens escuras de tempestade, raios sobre o mar, palmeiras dobradas pelo vento e guarda-sóis fechados na areia",
-    "fonte_nome": "INMET (aviso de tempestade de perigo potencial para domingo, 20/12/2026, até 23h59), Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina (observação de 19/12/2026, às 11h40) e Epagri/Ciram",
+    "fonte_nome": "Defesa Civil de Santa Catarina (boletim nº 354/2026, elaborado em 20/12/2026 às 05h)",
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
@@ -1544,7 +1544,7 @@
   {
     "slug": "sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro",
     "titulo": "Sombrio abre dois processos seletivos da Prefeitura com salários de até R$ 23.448,40; inscrição até 6 de janeiro",
-    "subtitulo": "Editais formam cadastro reserva para Educação, Cultura e Esportes e para Saúde e Administração; inscrição só pela internet, com isenção da taxa até segunda-feira (21)",
+    "subtitulo": "Pedido de isenção da taxa termina nesta segunda-feira (21); editais de cadastro reserva para Educação, Cultura e Esportes e para Saúde e Administração seguem com inscrição até 6 de janeiro",
     "resumo": "Prefeitura de Sombrio abre dois processos seletivos para cadastro reserva, com salários de até R$ 23.448,40 e inscrição até 6 de janeiro de 2027",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
