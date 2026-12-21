@@ -1,5 +1,41 @@
 [
  {
+  "slug": "camara-adia-marco-legal-inteligencia-artificial-fevereiro-2027",
+  "categoria": "brasil",
+  "titulo": "Câmara adia para fevereiro a votação do marco legal da inteligência artificial",
+  "subtitulo": "Colégio de Líderes atende a 52 entidades empresariais que pediram mais tempo para analisar o substitutivo; texto final será divulgado uma semana antes e votação, na primeira semana de fevereiro, será nominal",
+  "imagem": "/images/brasil-mundo-camara-plenario-marco-legal-ia-adiado-20261221-1800.webp",
+  "url": "/brasil-e-mundo/camara-adia-marco-legal-inteligencia-artificial-fevereiro-2027.html",
+  "audio": "/audios/camara-adia-marco-legal-inteligencia-artificial-fevereiro-2027.mp3",
+  "data": "2026-12-21T18:00:00-03:00",
+  "fonte": "Agência Câmara e Gazeta do Paraná",
+  "fonte_url": "https://gazetadoparana.com.br/publico/camara-adia-votacao-do-marco-legal-da-inteligencia-artificial-para-fevereiro-de-2027"
+ },
+ {
+  "slug": "russia-ataca-energia-ucrania-apagoes-regioes-zelenski-importar-eletricidade",
+  "categoria": "mundo",
+  "titulo": "Rússia ataca a rede de energia da Ucrânia e provoca apagões em várias regiões",
+  "subtitulo": "Moradores de Sumy, no norte, e de Ternopil, no oeste, enfrentam cortes amplos de luz; em Zaporizhzhia, ataques derrubaram rede móvel e linha de emergência, e Zelenski pede acelerar a importação de eletricidade",
+  "imagem": "/images/brasil-mundo-ucrania-cidade-apagao-inverno-torres-energia-20261221-1800.webp",
+  "url": "/brasil-e-mundo/russia-ataca-energia-ucrania-apagoes-regioes-zelenski-importar-eletricidade.html",
+  "audio": "/audios/russia-ataca-energia-ucrania-apagoes-regioes-zelenski-importar-eletricidade.mp3",
+  "data": "2026-12-21T18:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
+ },
+ {
+  "slug": "toffoli-homologa-adiamento-reforma-tributaria-1-marco-2027-stf",
+  "categoria": "economia",
+  "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027",
+  "subtitulo": "Decisão tem eficácia imediata e será referendada pelo plenário do STF em sessão virtual extraordinária das 18h desta segunda às 18h de terça; PIS, Cofins, IPI e IOF-Seguros seguem valendo até março",
+  "imagem": "/images/brasil-mundo-loja-nota-fiscal-reforma-tributaria-adiamento-20261221-1800.webp",
+  "url": "/brasil-e-mundo/toffoli-homologa-adiamento-reforma-tributaria-1-marco-2027-stf.html",
+  "audio": "/audios/toffoli-homologa-adiamento-reforma-tributaria-1-marco-2027-stf.mp3",
+  "data": "2026-12-21T18:00:00-03:00",
+  "fonte": "UOL Notícias e Reuters",
+  "fonte_url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm"
+ },
+ {
   "slug": "gilmar-vota-proibir-ministro-stf-derrubar-decisao-colega-guerra-liminares",
   "categoria": "brasil",
   "titulo": "Gilmar vota para proibir ministro do STF de derrubar decisão de colega e acabar com a guerra de liminares",
