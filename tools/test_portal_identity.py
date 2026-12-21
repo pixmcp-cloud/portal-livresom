@@ -4,7 +4,7 @@ import contextlib, importlib.util, io, sys, tempfile, unittest
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from tools.portal_identity import ASSETS, ensure_identity, problems, audit
+from tools.portal_identity import ASSETS, ensure_identity, problems, audit, valid_editorial_alias
 SAMPLE='<!doctype html><html><head><title>Original</title></head><body><header class="masthead"><nav class="main-nav"><a href="/">Início</a></nav></header><main><p>Original &amp; intacto</p></main></body></html>'
 class IdentityTests(unittest.TestCase):
     def test_additive_idempotent(self):
@@ -56,5 +56,39 @@ class IdentityTests(unittest.TestCase):
         paths,errors=audit(ROOT)
         self.assertGreater(len(paths),200)
         self.assertEqual(errors,[])
+class EditorialAliasTests(unittest.TestCase):
+    def test_current_route_and_rejected_variants(self):
+        slug='criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.html'
+        local='/noticias/praca-santa-luzia-criciuma.html'
+        canonical='https://portal.livresom.com'+local
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/'noticias').mkdir()
+            path=root/'noticias'/slug
+            source=(ROOT/'noticias'/slug).read_text(encoding='utf-8')
+            target=root/local.lstrip('/')
+            original='<head><link rel="canonical" href="'+canonical+'"></head><body><article>Notícia</article></body>'
+            target.write_text(original, encoding='utf-8')
+            self.assertTrue(valid_editorial_alias(root,path,source))
+            self.assertTrue(valid_editorial_alias(ROOT,ROOT/'noticias'/slug,source))
+            cases={
+                'unknown route': (root/'noticias'/'outra.html',source),
+                'wrong directory': (root/slug,source),
+                'external refresh': (path,source.replace('url='+local,'url=https://example.org'+local)),
+                'different canonical': (path,source.replace('href="'+canonical,'href="https://example.org'+local)),
+                'different fallback': (path,source.replace('href="'+local,'href="/noticias/errada.html')),
+                'repeated refresh': (path,source.replace('</head>','<meta http-equiv="refresh" content="0; url='+local+'"></head>')),
+                'not a redirect stub': (path,source.replace('</body>','<article>Notícia</article></body>')),
+            }
+            for name,(candidate,markup) in cases.items():
+                with self.subTest(name=name):
+                    self.assertFalse(valid_editorial_alias(root,candidate,markup))
+            target.write_text(original.replace('</head>','<meta http-equiv="refresh" content="0; url=/"></head>'), encoding='utf-8')
+            self.assertFalse(valid_editorial_alias(root,path,source))
+            target.write_text(original.replace('<article>Notícia</article>','<p>Não é matéria</p>'), encoding='utf-8')
+            self.assertFalse(valid_editorial_alias(root,path,source))
+            target.unlink()
+            self.assertFalse(valid_editorial_alias(root,path,source))
+
 from tools.test_editorial_freshness import Fresh
 if __name__=='__main__':unittest.main(verbosity=2)

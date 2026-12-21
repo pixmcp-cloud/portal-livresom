@@ -2,6 +2,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urljoin, unquote
 from html.parser import HTMLParser
 import hashlib,json,re,sys
+from portal_identity import valid_editorial_alias
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://portal.livresom.com/'
 def text(p):return p.read_text(encoding='utf-8')
@@ -94,6 +95,7 @@ def check():
  for p in pages:
   if not p.is_file():errors.append('Missing '+str(p));continue
   h=text(p)
+  if valid_editorial_alias(ROOT,p,h):continue
   expect(('/logo-portal.webp' in h or '/logo-rodape-portal-20261214.webp' in h) and '/favicon.png' in h,'Brand missing '+p.name)
   if p.name!='index.html':
    expect('/portal-identidade.js' in h and '/portal-identidade.css' in h and '/portal-nav.js' in h and '/portal-nav.css' in h,'Public identity missing '+p.name)

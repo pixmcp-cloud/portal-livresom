@@ -27,6 +27,67 @@ GA_SNIPPET = ('<!-- Google tag (gtag.js) -->\n'
               '</script>\n')
 PRIVATE = re.compile(r'(^|[-_])(admin|login|comercial|teste|test|preview|backup|rascunho|private)([-_.]|$)', re.I)
 
+# URL editorial histórica que aponta para a publicação original, não para outra matéria.
+EDITORIAL_ALIASES = {
+    'criciuma-praca-resistencia-democratica-santa-luzia-revitalizada-entregue.html':
+        'praca-santa-luzia-criciuma.html',
+}
+
+
+class EditorialRoute(HTMLParser):
+    def __init__(self, source):
+        super().__init__()
+        self.area = ''
+        self.canonicals = []
+        self.refreshes = []
+        self.links = []
+        self.articles = 0
+        self.redirect_markup = True
+        self.feed(source)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag in ('head', 'body'):
+            self.area = tag
+        if tag not in ('html', 'head', 'body', 'title', 'meta', 'link', 'p', 'a'):
+            self.redirect_markup = False
+        if tag == 'link' and 'canonical' in (a.get('rel') or '').lower().split():
+            self.canonicals.append((self.area, a.get('href')))
+        if tag == 'meta' and (a.get('http-equiv') or '').strip().lower() == 'refresh':
+            self.refreshes.append((self.area, a.get('content') or ''))
+        if tag == 'a':
+            self.links.append((self.area, a.get('href')))
+        if tag == 'article':
+            self.articles += 1
+
+    def handle_endtag(self, tag):
+        if tag in ('head', 'body'):
+            self.area = ''
+
+
+def valid_editorial_alias(root, path, source):
+    target_name = EDITORIAL_ALIASES.get(path.name)
+    if path.parent != root/'noticias' or target_name is None:
+        return False
+    local = '/noticias/' + target_name
+    url = 'https://' + ORIGIN + local
+    alias = EditorialRoute(source)
+    if (not alias.redirect_markup or alias.canonicals != [('head', url)]
+            or len(alias.refreshes) != 1 or alias.refreshes[0][0] != 'head'
+            or alias.links not in ([('body', local)], [('body', url)])):
+        return False
+    match = re.fullmatch(r'0\s*;\s*url\s*=\s*(\S+)', alias.refreshes[0][1].strip(), re.I)
+    if not match or match[1] not in (local, url):
+        return False
+    target = root/'noticias'/target_name
+    if not target.is_file() or target.is_symlink():
+        return False
+    canonical = EditorialRoute(target.read_text(encoding='utf-8'))
+    # A matéria de destino permanece sujeita a todas as verificações normais.
+    return canonical.canonicals == [('head', url)] and not canonical.refreshes and canonical.articles > 0
+
+
 class Scan(HTMLParser):
     def __init__(self, source):
         super().__init__(convert_charrefs=False)
@@ -169,6 +230,8 @@ def audit(root=ROOT):
             if source.count(GA_SNIPPET) != 1:
                 errors.append(rel+': ga4 expected exactly one official gtag snippet in head')
             continue
+        if valid_editorial_alias(root, p, source):
+            continue
         errors.extend(rel+': '+e for e in problems(source))
     return paths, errors
 
@@ -178,6 +241,8 @@ def repair(root=ROOT):
         if p == root/'index.html':
             continue
         original = p.read_bytes().decode('utf-8')
+        if valid_editorial_alias(root, p, original):
+            continue
         try:
             fixed = ensure_identity(original)
         except ValueError as exc:
