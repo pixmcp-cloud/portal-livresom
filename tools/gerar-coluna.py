@@ -74,7 +74,7 @@ CSS = """
 .cl-patrocinio-rotulo{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
 .cl-patrocinio p{margin:0 auto 10px;max-width:640px}
 .cl-patrocinio-acao{margin:14px 0 2px!important}
-.cl-wpp-icone{width:52px;height:52px;padding:0;border-radius:50%}.cl-patrocinio-banner{display:block;margin:4px auto 10px;max-width:860px}.cl-patrocinio-banner img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 10px 26px rgba(0,0,0,.25)}.cl-patrocinio-nome{font-size:19px;font-weight:900;margin:0 auto 4px!important}
+.cl-wpp-icone{width:52px;height:52px;padding:0;border-radius:50%}.cl-patrocinio-banner{display:block;margin:4px auto 10px;max-width:860px}.cl-patrocinio-banner img{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px;box-shadow:0 10px 26px rgba(0,0,0,.25)}.cl-patrocinio-nome{font-size:19px;font-weight:900;margin:0 auto 4px!important}
 """
 
 WPP_SVG = ('<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" '
@@ -253,7 +253,7 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
 {patrocinio}
 <div class="fr-acoes"><a class="fr-btn" href="/{esc(autor['pagina'])}#colunas">📰 Ler a coluna</a><a class="fr-btn fr-btn-azul" href="/{esc(autor['pagina'])}#buscar-colunas">📚 Artigos</a><button class="fr-btn fr-btn-azul" type="button" id="cl-compartilhar">Compartilhar coluna</button></div>
 <p class="fr-voltar"><a href="/{esc(autor['pagina'])}">← Página de {esc(nome)}</a> · <a href="/colunistas.html">Conheça os colunistas do Portal LivreSom</a></p>
-</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261221-rodape-reserva" defer></script>
+</main><footer class="footer"><div class="logo-row"><p class="footer-logo"><img src="/logo-rodape-portal-20261214.webp" alt="Portal LivreSom" style="display:block;width:min(100vw,1240px);max-width:none;height:auto;margin-left:calc(50% - min(50vw,620px))"></p></div></footer><script src="/portal-nav.js?v=15" defer></script><script src="/portal-extras.js?v=20261221-arte-proporcao" defer></script>
 <script>document.getElementById('cl-compartilhar').addEventListener('click',async function(){{var dados={{title:document.title,text:document.title,url:'{url}'}};if(navigator.share){{try{{await navigator.share(dados)}}catch(e){{}}}}else{{try{{await navigator.clipboard.writeText(dados.url);this.textContent='Link copiado!'}}catch(e){{}}}}}});</script>
 </body></html>
 """

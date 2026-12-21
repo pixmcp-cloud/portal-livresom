@@ -175,7 +175,9 @@
       '.pl-ad-slide.pl-ad-ativo{position:relative;visibility:visible;z-index:2}' +
       '.pl-ad-slide.pl-ad-saindo{visibility:visible;z-index:1}' +
       '.pl-ad-slide .pl-ad-box{height:100%;box-sizing:border-box}' +
-      '.pl-ad-slide img.pl-ad-img{display:block;width:100%;height:auto}' +
+      '.pl-ad-slide img.pl-ad-img{display:block;width:100%;height:auto;object-fit:contain}' +
+      '.cl-patrocinio-banner{display:block;margin:4px auto 10px;max-width:860px}' +
+      '.cl-patrocinio-banner img{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px;box-shadow:0 10px 26px rgba(0,0,0,.25)}' +
       '.pl-ad-tema-vermelho{background:linear-gradient(100deg,#5c0512,#8f0d1d 60%,#b30d27)!important;color:#fff!important;border:0!important}' +
       '.pl-ad-tema-vermelho .pl-ad-titulo,.pl-ad-tema-vermelho .pl-ad-sub{color:#fff!important}' +
       '.pl-ad-tema-azul{background:linear-gradient(100deg,#041236,#0a1f44 60%,#123a7a)!important;color:#fff!important;border:0!important}' +
@@ -211,7 +213,7 @@
       '.pl-ad-topo .pl-ad-titulo{font-size:20px;font-weight:900;line-height:1.25}' +
       '.pl-ad-topo .pl-ad-sub{font-size:14px;line-height:1.35}' +
       '.pl-ad-topo .pl-ad-rotulo{font-size:11px;text-transform:uppercase}' +
-      '.pl-ad-topo img.pl-ad-img{border-radius:12px;max-height:180px;object-fit:cover;width:100%}' +
+      '.pl-ad-topo img.pl-ad-img{border-radius:12px;max-height:180px;object-fit:contain;width:100%;height:auto}' +
       '.pl-ad-topo-convite{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;' +
       'border:1.5px dashed rgba(200,16,46,.55);border-radius:12px;padding:12px 16px;text-decoration:none;' +
       'color:inherit;font-weight:800;font-size:14.5px;line-height:1.35}' +
@@ -237,7 +239,7 @@
       '.pl-banner-rodape .pl-ad-sub{font-size:14px;font-weight:700;color:#222!important}' +
       '.pl-banner-rodape .pl-ad-rotulo{display:block;color:#c8102e!important;font-size:11px;text-transform:uppercase;margin-bottom:1px}' +
       '.pl-banner-rodape .pl-ad-titulo{display:block}' +
-      '.pl-banner-rodape img.pl-ad-img{display:block;width:100%;height:auto;border-radius:8px}' +
+      '.pl-banner-rodape img.pl-ad-img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px}' +
       '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
       '.pl-banner-rodape .pl-ad-ponto{background:rgba(5,5,5,.28)}' +
       '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#c8102e}' +
