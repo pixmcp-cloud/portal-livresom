@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 10:54:32 -0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 11:02:31 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio: homem de 29 anos morre após carro sair da pista no Retiro da União</title>
+<link>https://portal.livresom.com/noticias/sombrio-homem-29-anos-morre-acidente-retiro-da-uniao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-homem-29-anos-morre-acidente-retiro-da-uniao.html</guid>
+<pubDate>Mon, 21 Dec 2026 11:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Sombrio</category>
+<description>Acidente foi registrado por volta das 7h59 desta segunda-feira (21); vítima estava no banco traseiro, sem cinto de segurança, segundo os bombeiros. Um homem de 29 anos morreu em um acidente de trânsito na manhã desta segunda-feira (21), no bairro Retiro da União, em Sombrio. A ocorrência foi registrada por volta das 7h59, segundo o Corpo de Bombeiros Militar de Santa Catarina, citado pelo SCTODODIA.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-homem-29-anos-morre-acidente-retiro-da-uniao-20261221.webp" length="112320" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-homem-29-anos-morre-acidente-retiro-da-uniao-20261221.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>IFSC Araranguá e Criciúma: inscrições gratuitas para cadastro de reserva em graduação abrem hoje; veja os cursos</title>
 <link>https://portal.livresom.com/noticias/ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas.html</link>
@@ -599,18 +611,6 @@
 <description>Plano Verão inclui 8 geradores, reforço de equipe e frota e monitoramento da balneabilidade por 15 semanas; reclamações pelo e-mail da Defensoria. Os recorrentes vazamentos de esgoto e de água em ruas de Torres, que afetam moradores e veranistas, são o alvo de um acordo firmado entre a Defensoria Pública do Estado do Rio Grande do Sul e a Corsan, divulgado nesta sexta-feira (18). A companhia se comprometeu a executar melhorias estruturais, ações preventivas e monitoramento contínuo nos serviços de água e esgoto da cidade, a partir deste mês.</description>
 <enclosure url="https://portal.livresom.com/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp" length="119588" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-corsan-acordo-defensoria-obras-esgoto-plano-verao-abril-2027.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá implanta Sala Sensorial de R$ 235,9 mil em escola de tempo integral e prevê expandir para outras unidades</title>
-<link>https://portal.livresom.com/noticias/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.html</guid>
-<pubDate>Fri, 18 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Educação</category>
-<category>Araranguá</category>
-<description>Espaço na Escola Prof. Julieta Aguiar Bertoncini apoia autorregulação, concentração e autonomia de estudantes, incluindo alunos com TEA e deficiência. A rede municipal de ensino de Araranguá ganhou um espaço pensado para o bem-estar e a aprendizagem de quem precisa de estímulos sensoriais organizados. A Prefeitura, pela Secretaria de Educação, implantou uma Sala Sensorial na Escola de Tempo Integral Prof. Julieta Aguiar Bertoncini, com investimento total de R$ 235.964,00.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp" length="95196" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
