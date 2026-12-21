@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 20 Dec 2026 21:02:00 -0300</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:58:29 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Elevadores Castelo, de Criciúma, vence a final da bocha do Bar do Nelson em Balneário Gaivota e leva R$ 20 mil</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil.html</guid>
+<pubDate>Sun, 20 Dec 2026 22:05:00 -0300</pubDate>
+<dc:creator>Jorge Pimentel</dc:creator>
+<category>Esporte</category>
+<category>Balneário Gaivota</category>
+<description>Dupla Nego e Carlinho bateu a Vidraçaria Santa Luzia, de Içara, na decisão de sexta-feira (18) no Rio Novo; Batata B e Batata A, de Forquilhinha, fecharam o pódio. A equipe Elevadores Castelo, de Criciúma, é a campeã do Campeonato de Bocha do Bar do Nelson, em Balneário Gaivota. A grande final foi disputada na noite de sexta-feira (18), na comunidade do Rio Novo, com casa cheia e grande presença de público.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil-20261220-1.webp" length="94608" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil-20261220-1.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>SAER Sul fecha 2026 com 445 missões e 178 pessoas resgatadas no sul de SC</title>
 <link>https://portal.livresom.com/noticias/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.html</link>
@@ -599,18 +611,6 @@
 <description>No Minuto da Obra desta sexta (18), a Prefeitura mostra limpeza na Rua Rui Barbosa, passagem de cabeamento da rede subterrânea e avanço dos canteiros e bancos da praça. A revitalização do centro de Turvo mudou de fase. No Minuto da Obra divulgado nesta sexta-feira (18), a Prefeitura mostra o avanço dos trabalhos na Praça Frei Paulo e nas ruas Rui Barbosa e Nereu Ramos.</description>
 <enclosure url="https://portal.livresom.com/images/turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes.webp" length="119270" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/turvo-revitalizacao-centro-rede-subterranea-praca-frei-paulo-15-milhoes.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Presente de Natal sem defeito: loja física não é obrigada a trocar, alerta o Procon/SC</title>
-<link>https://portal.livresom.com/noticias/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.html</guid>
-<pubDate>Fri, 18 Dec 2026 16:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Sombrio</category>
-<description>Troca depende da política de cada loja; orientação é pedir cupom de troca, guardar a nota fiscal e conhecer os prazos — na internet, arrependimento vale em até 7 dias. ⏳ Validade desta orientação: compras de Natal de 2026, conforme o PROCON/SC. Os prazos de reclamação por defeito correm a partir da entrega do produto.</description>
-<enclosure url="https://portal.livresom.com/images/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.webp" length="106076" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/procon-sc-troca-presente-natal-loja-fisica-nao-obrigada.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
