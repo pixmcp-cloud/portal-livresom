@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Dados da edição 12:00 de 21/12/2026 Brasil e Mundo (3 matérias)."""
+ARTIGOS = [
+ {'alt': 'Palácio modernista em Brasília com espelho d\'água, bandeira do Brasil e diplomatas caminhando ao fundo',
+  'cat': 'brasil', 'cat_label': 'Brasil', 'raw': 'faleiro',
+  'img': 'brasil-mundo-lula-audo-faleiro-itamaraty-tres-ministros-mantidos-20261221-1200.webp',
+  'slug': 'lula-confirma-audo-faleiro-itamaraty-mantem-tres-ministros-quarto-mandato',
+  'titulo': 'Lula confirma Audo Faleiro no Itamaraty e mantém três ministros para o quarto mandato',
+  'subtitulo': 'Esther Dweck, Luiz Marinho e Margareth Menezes seguem nas pastas; com os anúncios, já são oito nomes definidos para o governo que começa em 5 de janeiro',
+  'fonte_nome': 'Agência Brasil e Reuters',
+  'fonte_url': 'https://www.reuters.com/pt/brasil/URO3H7DMMBPAFJFUS5AAWUQLUE-2026-12-20/',
+  'corpo': [
+   'O presidente Luiz Inácio Lula da Silva confirmou o embaixador Audo Araújo Faleiro como ministro das Relações Exteriores do quarto mandato, no lugar de Mauro Vieira, que chefia o Itamaraty desde 2023. O anúncio foi feito no domingo (20), durante transmissão ao vivo no YouTube mediada pelo deputado federal André Janones. O novo governo começa em 5 de janeiro de 2027.',
+   'Lula também confirmou a permanência de três ministros atuais: Esther Dweck no Ministério da Gestão e da Inovação em Serviços Públicos, Luiz Marinho no Ministério do Trabalho e Emprego e Margareth Menezes no Ministério da Cultura. Sobre Margareth, o presidente afirmou que não vai mudar porque ela foi uma surpresa extraordinária na pasta.',
+   'Diplomata de carreira desde 1996, Audo Faleiro tem 61 anos e hoje atua como assessor adjunto da Assessoria Especial da Presidência da República, ao lado do assessor-chefe, o embaixador e ex-ministro Celso Amorim. Lula disse que conversou com Mauro Vieira antes de indicar o substituto e descreveu Faleiro como um companheiro de muita qualidade.',
+   'Com os anúncios do domingo, já são oito os nomes definidos para o primeiro escalão: além dos quatro, Alexandre Padilha segue na Saúde, Luiz Carlos Trabuco foi anunciado para a Fazenda, Geraldo Alckmin comandará o novo Ministério da Segurança Pública e Márcio Elias Rosa assumirá a Defesa. Lula afirmou que pretende concluir nesta semana as conversas para anunciar o restante da equipe.']},
+ {'alt': 'Ponte ferroviária danificada sobre estreito de mar, com balsa de passageiros atravessando a água abaixo e fumaça ao fundo',
+  'cat': 'mundo', 'cat_label': 'Mundo', 'raw': 'crimeia',
+  'img': 'brasil-mundo-ponte-crimeia-ataque-ucrania-trens-balsa-russia-20261221-1200.webp',
+  'slug': 'russia-transporta-passageiros-balsa-apos-ataque-ucraniano-ponte-crimeia',
+  'titulo': 'Rússia vai transportar passageiros de trem por balsa após ataque ucraniano à ponte da Crimeia',
+  'subtitulo': 'Governo russo confirmou nesta segunda que só há tráfego ferroviário limitado na ponte; Kiev diz que mais de 20 ataques atingiram arco, pilar e trilhos no fim de semana',
+  'fonte_nome': 'Reuters',
+  'fonte_url': 'https://www.reuters.com/pt/mundo/7KXGS5V6PRN5LJGTALFJNW446U-2026-12-21/',
+  'corpo': [
+   'A Rússia informou nesta segunda-feira (21) que os passageiros dos trens entre a Crimeia e o sul do país serão transportados por balsa, depois do ataque ucraniano do fim de semana à ponte ferroviária que liga a península ao território russo. Segundo o governo russo, apenas tráfego ferroviário limitado usa a ponte neste momento.',
+   'Em comunicado, Moscou afirmou que os trens suburbanos circulam no trecho ferroviário da Ponte da Crimeia em grade horária separada e que os serviços em plena operação só serão retomados quando as estruturas forem totalmente restauradas. Em novembro, um ataque ucraniano já havia derrubado um trecho crucial da ponte rodoviária, e desde então só o tráfego de trens continuava.',
+   'O Estado-Maior da Ucrânia afirmou no domingo que suas forças realizaram uma operação em várias etapas, com mais de 20 ataques à parte ferroviária da ponte, danificando um arco, um pilar de sustentação, uma junta estrutural e os trilhos. Kiev declarou que todas as ligações de transporte com a Crimeia ocupada foram completamente interrompidas — versão que a Rússia, ao anunciar as balsas, confirmou na prática, ainda que falando em tráfego limitado.',
+   'A Ponte da Crimeia, também conhecida como Ponte de Kerch, é a principal rota de abastecimento das forças russas na península anexada em 2014 e foi alvo repetido de ataques ucranianos ao longo da guerra, que se aproxima do quinto ano. As alternativas restantes são a balsa pelo estreito de Kerch e a rota terrestre pelo leste da Ucrânia ocupado pela Rússia.']},
+ {'alt': 'Chip avançado de inteligência artificial sobre placa de circuito, com técnico de luvas azuis segurando wafer de silício ao fundo',
+  'cat': 'economia', 'cat_label': 'Economia', 'raw': 'chips',
+  'img': 'brasil-mundo-senado-eua-controle-exportacao-chips-ia-china-nvidia-20261221-1200.webp',
+  'slug': 'senado-eua-aprova-controle-exportacao-chips-ia-china-camara-vota-hoje',
+  'titulo': 'Senado dos EUA aprova controle rígido sobre chips de IA para a China, e Câmara vota o pacote hoje',
+  'subtitulo': 'Projeto dá ao Congresso poder sobre exportações de chips avançados, exige rastreamento contra contrabando e pressiona aliados a restringir equipamentos; medida mira o escândalo envolvendo a Nvidia',
+  'fonte_nome': 'Reuters',
+  'fonte_url': 'https://www.reuters.com/pt/economia/IWZDFQZNOBNCFO224S3RGJSKJA-2026-12-21/',
+  'corpo': [
+   'O Senado dos Estados Unidos aprovou no domingo (20) uma lei de controle de exportações para restringir o acesso da China a tecnologias norte-americanas sensíveis, em meio ao escândalo que envolve a Nvidia e seu presidente-executivo. O pacote foi aprovado por unanimidade e deve ser analisado pela Câmara dos Representantes nesta segunda-feira (21).',
+   'O projeto daria ao Congresso poder sobre as exportações de chips avançados de inteligência artificial, imporia novos requisitos para as empresas rastrearem seus chips a fim de combater o contrabando e exigiria que os aliados dos Estados Unidos restringissem ainda mais as vendas de equipamentos para fabricação de chips à China. A legislação afetaria também a holandesa ASML, empresa mais valiosa da Europa e fabricante das máquinas usadas na produção dos semicondutores mais avançados.',
+   'O pacote reúne versões de três projetos que parlamentares vinham promovendo para endurecer os controles: a Lei de Monitoramento da IA, a Lei de Segurança de Chips e a Lei Match. Os senadores optaram por aprová-los em conjunto depois que o projeto anual de defesa não avançou. Defensores dos controles mais rígidos afirmam que a medida é necessária para manter a vantagem tecnológica dos Estados Unidos diante da China, após acusações de que entidades chinesas adquiriram semicondutores da Nvidia por vias indiretas.',
+   'A disputa pelos chips de inteligência artificial virou o centro da rivalidade tecnológica entre Washington e Pequim e mexe com mercados no mundo inteiro: os semicondutores avançados são a base dos centros de dados que treinam os modelos de IA, e qualquer aperto nas regras afeta preços, prazos e a corrida das grandes empresas de tecnologia — inclusive o custo de serviços digitais usados no Brasil.']},
+]

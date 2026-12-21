@@ -4349,4 +4349,22 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/lula-confirma-audo-faleiro-itamaraty-mantem-tres-ministros-quarto-mandato.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/russia-transporta-passageiros-balsa-apos-ataque-ucraniano-ponte-crimeia.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/senado-eua-aprova-controle-exportacao-chips-ia-china-camara-vota-hoje.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

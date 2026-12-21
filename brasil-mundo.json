@@ -1,5 +1,41 @@
 [
   {
+    "slug": "lula-confirma-audo-faleiro-itamaraty-mantem-tres-ministros-quarto-mandato",
+    "categoria": "brasil",
+    "titulo": "Lula confirma Audo Faleiro no Itamaraty e mantém três ministros para o quarto mandato",
+    "subtitulo": "Esther Dweck, Luiz Marinho e Margareth Menezes seguem nas pastas; com os anúncios, já são oito nomes definidos para o governo que começa em 5 de janeiro",
+    "imagem": "/images/brasil-mundo-lula-audo-faleiro-itamaraty-tres-ministros-mantidos-20261221-1200.webp",
+    "url": "/brasil-e-mundo/lula-confirma-audo-faleiro-itamaraty-mantem-tres-ministros-quarto-mandato.html",
+    "audio": "/audios/lula-confirma-audo-faleiro-itamaraty-mantem-tres-ministros-quarto-mandato.mp3",
+    "data": "2026-12-21T12:00:00-03:00",
+    "fonte": "Agência Brasil e Reuters",
+    "fonte_url": "https://www.reuters.com/pt/brasil/URO3H7DMMBPAFJFUS5AAWUQLUE-2026-12-20/"
+  },
+  {
+    "slug": "russia-transporta-passageiros-balsa-apos-ataque-ucraniano-ponte-crimeia",
+    "categoria": "mundo",
+    "titulo": "Rússia vai transportar passageiros de trem por balsa após ataque ucraniano à ponte da Crimeia",
+    "subtitulo": "Governo russo confirmou nesta segunda que só há tráfego ferroviário limitado na ponte; Kiev diz que mais de 20 ataques atingiram arco, pilar e trilhos no fim de semana",
+    "imagem": "/images/brasil-mundo-ponte-crimeia-ataque-ucrania-trens-balsa-russia-20261221-1200.webp",
+    "url": "/brasil-e-mundo/russia-transporta-passageiros-balsa-apos-ataque-ucraniano-ponte-crimeia.html",
+    "audio": "/audios/russia-transporta-passageiros-balsa-apos-ataque-ucraniano-ponte-crimeia.mp3",
+    "data": "2026-12-21T12:00:00-03:00",
+    "fonte": "Reuters",
+    "fonte_url": "https://www.reuters.com/pt/mundo/7KXGS5V6PRN5LJGTALFJNW446U-2026-12-21/"
+  },
+  {
+    "slug": "senado-eua-aprova-controle-exportacao-chips-ia-china-camara-vota-hoje",
+    "categoria": "economia",
+    "titulo": "Senado dos EUA aprova controle rígido sobre chips de IA para a China, e Câmara vota o pacote hoje",
+    "subtitulo": "Projeto dá ao Congresso poder sobre exportações de chips avançados, exige rastreamento contra contrabando e pressiona aliados a restringir equipamentos; medida mira o escândalo envolvendo a Nvidia",
+    "imagem": "/images/brasil-mundo-senado-eua-controle-exportacao-chips-ia-china-nvidia-20261221-1200.webp",
+    "url": "/brasil-e-mundo/senado-eua-aprova-controle-exportacao-chips-ia-china-camara-vota-hoje.html",
+    "audio": "/audios/senado-eua-aprova-controle-exportacao-chips-ia-china-camara-vota-hoje.mp3",
+    "data": "2026-12-21T12:00:00-03:00",
+    "fonte": "Reuters",
+    "fonte_url": "https://www.reuters.com/pt/economia/IWZDFQZNOBNCFO224S3RGJSKJA-2026-12-21/"
+  },
+  {
     "slug": "stf-mantem-multas-nr1-riscos-psicossociais-suspensas-ate-marco-2027-empresas",
     "categoria": "brasil",
     "titulo": "STF mantém suspensas até março as multas da NR-1 sobre saúde mental no trabalho, mas obrigação das empresas continua",
