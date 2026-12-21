@@ -6046,3 +6046,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-21 13:50 (Brasília) — Fixa rota da Globo On de Balneário Gaivota no pino da loja (Lia)
 - O GPS pelo endereço textual abria Praia Central de Balneário Gaivota. Maikon autorizou mudar apenas o link “Como chegar” da Gaivota. Destino agora é o pino da ficha Globo On Net - Balneário Gaivota, coordenadas -29.1521012, -49.5838332; o Google Maps reconheceu o destino como a loja, não como a praia.
 - O endereço escrito permanece Av. Santa Catarina, 1040, sala 05, porque a lista oficial da empresa informa o 1040, embora o Maps mostre 1055, sala 04. Nenhuma outra rota, capa, feed ou sitemap alterado.
+
+## 2026-12-21 13:56 (Brasília) — Compartilhar a página da Globo On (Lia)
+- Por pedido do Maikon, botão discreto “Compartilhar página” no fim do conteúdo de `internet-globo-on.html`, após o link de volta e antes do rodapé. Abre o compartilhamento do aparelho quando disponível; sem ele, copia o endereço público, com seleção manual se o navegador não permitir copiar. Sem JavaScript, link para escolher um destinatário no WhatsApp. Nenhuma mensagem é enviada automaticamente.
+- Casos de uso testados: compartilhamento nativo, cancelamento, copiar link, seleção manual e clique com Ctrl. Compartilha somente a URL canônica, sem parâmetros de sessão. Rotas, endereços, áudio, publicidade, rodapé global, capa e feed preservados.
