@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 09:01:18 -0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 10:07:13 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>IFSC Araranguá e Criciúma: inscrições gratuitas para cadastro de reserva em graduação abrem hoje; veja os cursos</title>
+<link>https://portal.livresom.com/noticias/ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Araranguá</category>
+<description>Seleção pelo histórico escolar, sem prova e sem taxa; em Araranguá são Design de Moda e Física, e em Criciúma, Engenharias Civil e Mecatrônica e Química. ⏳ Validade deste aviso: inscrições de segunda-feira, 21/12/2026, a 21/01/2027, e envio eletrônico de documentos até 22/01/2027 (Edital nº 35/Deing/2027/1 do IFSC). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas-20261221.webp" length="111486" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas-20261221.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Educação de Sombrio fecha 2026 com 100% das salas climatizadas e condicionalidades do VAAR/Fundeb cumpridas</title>
 <link>https://portal.livresom.com/noticias/sombrio-educacao-vaar-fundeb-salas-climatizadas-balanco-2026.html</link>
@@ -599,18 +611,6 @@
 <description>Espaço na Escola Prof. Julieta Aguiar Bertoncini apoia autorregulação, concentração e autonomia de estudantes, incluindo alunos com TEA e deficiência. A rede municipal de ensino de Araranguá ganhou um espaço pensado para o bem-estar e a aprendizagem de quem precisa de estímulos sensoriais organizados. A Prefeitura, pela Secretaria de Educação, implantou uma Sala Sensorial na Escola de Tempo Integral Prof. Julieta Aguiar Bertoncini, com investimento total de R$ 235.964,00.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp" length="95196" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-sala-sensorial-escola-julieta-aguiar-bertoncini-235-mil.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá: 19º BPM atende o público no recesso nos dias 21, 23, 28 e 30 de dezembro, das 13h às 17h</title>
-<link>https://portal.livresom.com/noticias/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.html</guid>
-<pubDate>Fri, 18 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Araranguá</category>
-<description>Expediente especial na Avenida Engenheiro Mesquita, nº 586, cobre retirada de veículos apreendidos, trânsito e boletins de ocorrência; emergências pelo 190 seguem a qualquer hora. ⏳ Validade deste aviso: atendimento especial de recesso nos dias 21, 23, 28 e 30 de dezembro de 2026, das 13h às 17h (19º Batalhão da Polícia Militar). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.webp" length="111734" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-19-bpm-recesso-atendimento-21-23-28-30-dezembro.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

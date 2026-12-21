@@ -35,6 +35,47 @@
     "fixado": true
   },
   {
+    "slug": "ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas",
+    "titulo": "IFSC Araranguá e Criciúma: inscrições gratuitas para cadastro de reserva em graduação abrem hoje; veja os cursos",
+    "subtitulo": "Seleção pelo histórico escolar, sem prova e sem taxa; em Araranguá são Design de Moda e Física, e em Criciúma, Engenharias Civil e Mecatrônica e Química",
+    "resumo": "IFSC abriu nesta segunda (21) as inscrições gratuitas do cadastro de reserva para graduação em 2027, com cursos em Araranguá e Criciúma e seleção pelo histórico escolar",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua",
+      "criciuma"
+    ],
+    "categoria": "Educação",
+    "categoria_key": "educacao",
+    "data": "2026-12-21",
+    "hora": "10:00",
+    "imagem": "ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas-20261221.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Estudantes universitários com mochilas e cadernos chegando à entrada de um câmpus de instituto federal em manhã de verão",
+    "fonte_nome": "IFSC, Edital nº 35/Deing/2027/1 (cadastro de reserva para cursos de graduação 2027)",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 335,
+    "label": "Educação · Araranguá · 21/12, 10:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas.mp3",
+    "corpo": [
+      "⏳ Validade deste aviso: inscrições de segunda-feira, 21/12/2026, a 21/01/2027, e envio eletrônico de documentos até 22/01/2027 (Edital nº 35/Deing/2027/1 do IFSC). Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Quem concluiu o ensino médio e quer tentar uma vaga gratuita de graduação em 2027 já pode se inscrever no cadastro de reserva do Instituto Federal de Santa Catarina (IFSC). As inscrições abriram nesta segunda-feira (21), são gratuitas e valem para 56 cursos em 21 câmpus, com seleção pelo histórico escolar, sem prova. Na região, o Câmpus Araranguá oferece Design de Moda e Licenciatura em Física, os dois à noite; o Câmpus Criciúma tem Engenharia Civil, Engenharia Mecatrônica e Licenciatura em Química.",
+      "É cadastro de reserva: o candidato classificado só é chamado se sobrarem vagas das chamadas regulares para ingresso no primeiro semestre de 2027. A primeira chamada está prevista para 17 de fevereiro de 2027, a partir das 18h, se houver vagas. A classificação usa as notas de Língua Portuguesa e Matemática do último ano do ensino médio, ou a certificação pelo Enem (edições de 2009 a 2016, 2025 e 2026) e pelo Encceja (2017 a 2026).",
+      "Serviço — onde: Portal de Inscrições do IFSC, pela internet, escolhendo um único câmpus e curso; quem não tem internet pode usar os computadores dos câmpus, nos horários de atendimento de cada unidade. Quando: inscrições de 21 de dezembro de 2026 a 21 de janeiro de 2027; documentos até 22 de janeiro de 2027; resultado preliminar da análise documental em 10 de fevereiro de 2027. Quanto custa: nada — não há taxa de inscrição nem mensalidade. Como participar: acessar o Portal de Inscrições, clicar em “Quero me inscrever”, responder aos questionários socioeconômico e do Sistema de Cotas e enviar o histórico escolar e os documentos pelo formulário do câmpus escolhido.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do IFSC (Edital nº 35/Deing/2027/1). Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-educacao-vaar-fundeb-salas-climatizadas-balanco-2026",
     "titulo": "Educação de Sombrio fecha 2026 com 100% das salas climatizadas e condicionalidades do VAAR/Fundeb cumpridas",
     "subtitulo": "Balanço da Prefeitura cita formação de professores, robótica com o SESI e Plancon; habilitação e valor do VAAR ainda dependem de confirmação do MEC/FNDE",
@@ -1020,9 +1061,9 @@
   },
   {
     "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-    "titulo": "Tempo em Sombrio e Balneário Gaivota nesta segunda (21): primeiro dia de verão, calor acima de 30°C e temporais isolados à tarde",
-    "subtitulo": "Segunda começa com tempo firme e mínimas de 18°C a 21°C; à tarde passa dos 30°C e voltam temporais isolados, com risco baixo, segundo a Defesa Civil de SC",
-    "resumo": "Primeiro dia de verão em Sombrio e Balneário Gaivota: tempo firme de manhã, calor acima de 30°C à tarde e temporais isolados entre a tarde e o início da noite desta segunda (21)",
+    "titulo": "Semana do Natal em Sombrio e Balneário Gaivota: calor de até 38°C no sul de SC e temporais de verão à tarde",
+    "subtitulo": "Boletim nº 355/2026 da Defesa Civil prevê máximas perto de 35°C na terça (22), até 38°C no Litoral Sul na quarta (23) e temporais entre a tarde e a noite",
+    "resumo": "Semana do Natal com calor intenso e temporais de verão à tarde em Sombrio, Balneário Gaivota e na AMESC, segundo a Defesa Civil de SC",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -1049,6 +1090,7 @@
     "data_city": "",
     "corpo": [
       "⏳ Validade deste alerta: aviso amarelo (perigo potencial) de tempestade do INMET neste domingo, 20/12/2026, até as 23h59, incluindo Sombrio, Balneário Gaivota e os demais municípios catarinenses; observação da Defesa Civil de SC para temporais isolados na tarde de domingo, válida até as 21h. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Atualização — 21/12/2026 hr10:00: a semana do Natal em Sombrio, Balneário Gaivota e em toda a AMESC será de calor intenso, com temporais típicos de verão entre a tarde e a noite, segundo o boletim nº 355/2026 da Defesa Civil de Santa Catarina, divulgado nesta segunda-feira (21) às 5h. Hoje, primeiro dia do verão — a estação começa oficialmente às 17h50 —, o tempo fica firme de manhã, as máximas passam dos 30 graus e voltam os temporais isolados entre a tarde e o início da noite, com risco baixo; a Epagri/Ciram mantém aviso válido até as 22h. Na terça-feira (22), uma frente fria vinda do Rio Grande do Sul favorece temporais a partir das áreas de divisa, com o Litoral Sul entre as regiões de destaque, risco baixo a moderado e máximas perto de 35 graus no sul. Na quarta-feira (23), o Litoral Sul pode chegar a 38 graus, com temporais entre a tarde e a noite. Na quinta (24) e na sexta-feira (25), dias típicos de verão, com máximas acima de 35 graus no sul e risco moderado a alto para ocorrências associadas ao calor intenso. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: semana de 21 a 25 de dezembro de 2026, com temporais principalmente à tarde e à noite; aviso da Epagri/Ciram até as 22h desta segunda (21). Como se proteger: hidrate-se, use protetor solar, evite exposição prolongada ao sol e, em rajadas de vento, não se abrigue debaixo de árvores. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros; para receber alertas por SMS, envie o CEP para 40199.",
       "Atualização — 21/12/2026 hr08:00: a semana do Natal será de calor intenso no sul de Santa Catarina, incluindo Sombrio e Balneário Gaivota. Segundo o meteorologista Piter Scheuer, em boletim divulgado pelo Sulinfoco nesta segunda-feira (21) pela manhã, as máximas da semana ficam entre 34 e 35 graus, com sol na maior parte do período, trovoadas típicas de verão e temporais mais organizados e intensos no fim de semana, pela combinação de calor e umidade. Para esta segunda-feira, a Epagri/Ciram mantém aviso de temporais isolados válido até as 22h, com chuva intensa em curto período, raios, rajadas fortes de vento e possibilidade de granizo entre a tarde e a noite; o risco é baixo, segundo a Defesa Civil de Santa Catarina. O verão começa oficialmente hoje às 17h50. A MetSul Meteorologia, na previsão da semana do Sul, também indica pancadas de verão à tarde em Santa Catarina. Na terça-feira (22), o Litoral Sul pode chegar aos 35 graus, segundo o boletim nº 354/2026 da Defesa Civil. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: semana de 21 a 27 de dezembro de 2026, com temporais isolados principalmente à tarde e à noite; aviso da Epagri/Ciram até as 22h desta segunda (21). Como se proteger: hidrate-se, use protetor solar, evite exposição prolongada ao sol e, em rajadas de vento, não se abrigue debaixo de árvores. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros.",
       "Atualização — 21/12/2026 hr06:00: o primeiro dia do verão começa com sol e poucas nuvens em Sombrio e Balneário Gaivota, com mínima de 21°C e máxima de 29°C nas duas cidades e índice ultravioleta extremo na Gaivota, segundo o modelo da MET Norway atualizado nesta madrugada. O verão começa oficialmente às 17h50 de hoje, conforme a Epagri/Ciram. À tarde, o calor e a umidade voltam a trazer condições para temporais isolados entre a tarde e o início da noite na região da AMESC, com risco baixo, segundo o boletim nº 354/2026 da Defesa Civil de Santa Catarina, elaborado no domingo (20) às 05h. Quem for à praia deve evitar o sol entre 10h e 16h pelo UV extremo, usar protetor e se hidratar. Na terça-feira (22), o Litoral Sul pode chegar aos 35°C à tarde, e o INMET mantém aviso amarelo de tempestade, de perigo potencial, para parte de Santa Catarina, com chuva de 20 a 30 milímetros por hora, ventos de 40 a 60 km/h e possibilidade de granizo. O Portal LivreSom atualizará esta matéria assim que a lista de municípios do aviso de terça for confirmada e com o novo boletim da Defesa Civil. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: segunda-feira, 21 de dezembro de 2026, com temporais isolados entre a tarde e o início da noite. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros.",
       "Atualização — 20/12/2026 hr02:00: Sombrio, Balneário Gaivota e toda Santa Catarina estão neste domingo (20) sob aviso amarelo de tempestade do INMET, o nível de perigo potencial, válido até as 23h59. O aviso indica chuva entre 20 e 30 milímetros por hora, podendo chegar a 50 milímetros no dia, ventos intensos de 40 a 60 km/h e possibilidade de queda de granizo, com baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e alagamentos. O alerta laranja que valeu para este sábado (19) terminou às 23h59. Serviço — onde: Santa Catarina inteira, incluindo Sombrio, Balneário Gaivota e a região da AMESC. Quando: domingo, 20 de dezembro de 2026, até as 23h59 pelo INMET; a Defesa Civil de SC mantém a previsão de temporais isolados e chuva pontualmente intensa na tarde de domingo, com risco moderado, até as 21h. Como se proteger: em rajadas de vento, não se abrigue debaixo de árvores nem estacione perto de torres de transmissão e placas; evite aparelhos eletrônicos ligados à tomada e não atravesse ruas alagadas. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros. O Portal LivreSom atualizará esta matéria com o novo boletim da Defesa Civil na manhã de domingo.",
@@ -1064,7 +1106,7 @@
       "Quem for à praia nesta sexta deve aproveitar a manhã e ficar atento à mudança do tempo à tarde. Em emergência, os telefones são 199, da Defesa Civil, e 193, do Corpo de Bombeiros.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET e da Epagri/Ciram. Narração: repórter do Portal LivreSom."
     ],
-    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v11.mp3"
+    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v12.mp3"
   },
   {
     "slug": "ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes",
@@ -7921,32 +7963,33 @@
   },
   {
     "slug": "jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro",
-    "titulo": "Jacinto Machado abre quatro processos seletivos com 94 vagas temporárias; inscrições vão até 27 de dezembro",
-    "subtitulo": "Editais nº 01 a 04/2026 abrangem Educação, Saúde, Administração, SAMAE, Obras e Agricultura, com vencimentos de R$ 1.818,41 a R$ 16.707,51 e provas previstas para 9 de janeiro",
+    "titulo": "Jacinto Machado: Justiça suspende parte dos processos seletivos da Prefeitura; veja os editais afetados",
+    "subtitulo": "Decisão da Vara Única de Turvo atinge os editais 02, 03 e 04/2026; o edital 01/2026, da Educação, segue fora da suspensão e as inscrições vão até 27 de dezembro",
     "cidade": "Jacinto Machado",
     "cidade_key": "jacinto-machado",
     "categoria": "Cidade",
     "categoria_key": "cidade",
     "data": "2026-12-14",
     "hora": "15:00",
-    "resumo": "Editais nº 01 a 04/2026 abrangem Educação, Saúde, Administração, SAMAE, Obras e Agricultura, com vencimentos de R$ 1.818,41 a R$ 16.707,51",
+    "resumo": "Prefeitura de Jacinto Machado comunicou a suspensão judicial parcial dos editais 02 e 03/2026 e integral do 04/2026; edital da Educação não foi atingido",
     "imagem": "jacinto-machado-processo-seletivo-94-vagas.webp",
     "img_w": 1200,
     "img_h": 800,
     "imagem_credito": "Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "corpo": [
-      "⏳ Validade deste aviso: inscrições de segunda-feira, 14/12/2026, até as 18h de domingo, 27/12/2026 (editais nº 01, 02, 03 e 04/2026 do Município de Jacinto Machado). Depois disso, considere encerrado e confira a atualização mais recente.",
+      "⏳ Validade deste aviso: inscrições dos cargos não suspensos até as 18h de domingo, 27/12/2026; suspensão judicial dos editais nº 02 (parcial), 03 (exceto Assistente Social e Médico Veterinário) e 04/2026 (integral), comunicada em 18/12/2026. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Atualização — 21/12/2026 hr10:00: a Justiça suspendeu parte dos processos seletivos da Prefeitura de Jacinto Machado. Em cumprimento a decisão da Vara Única da Comarca de Turvo, na Ação Civil Pública nº 5000205-90.2025.8.24.0076, a Prefeitura comunicou a suspensão parcial do Edital nº 02/2026, de Agente Comunitário de Saúde e Agente de Combate a Endemias; a suspensão do Edital nº 03/2026, exceto para os cargos de Assistente Social e Médico Veterinário; e a suspensão integral do Edital nº 04/2026. O Edital nº 01/2026, da Educação, não está na suspensão. O comunicado oficial foi publicado no Diário Oficial dos Municípios de Santa Catarina em 18 de dezembro e divulgado pela Prefeitura nesta segunda-feira (21). As inscrições dos seletivos iam até 27 de dezembro, com prova prevista para 9 de janeiro de 2027. Quem já se inscreveu ou pagou taxa de cargo suspenso deve acompanhar os canais oficiais da Prefeitura e da banca organizadora, a Legalle Concursos, antes de pagar qualquer boleto; o Portal LivreSom atualizará esta matéria assim que houver confirmação sobre inscrições, taxas e novo cronograma. Serviço — onde: Prefeitura de Jacinto Machado e Legalle Concursos, pela internet. Quando: suspensão comunicada em 18 de dezembro de 2026 e divulgada em 21 de dezembro; inscrições dos cargos não suspensos até as 18h de 27 de dezembro de 2026. Como se orientar: confira o edital do seu cargo nos canais oficiais antes de pagar ou se deslocar para a prova.",
       "O Município de Jacinto Machado abriu quatro processos seletivos para preencher 94 vagas temporárias e formar cadastro reserva. As oportunidades contemplam cargos sem exigência de escolaridade e cargos que exigem ensino fundamental, médio, técnico ou superior, com jornadas de 10, 30 ou até 40 horas semanais, conforme o cargo, e vencimentos básicos de R$ 1.818,41 a R$ 16.707,51.",
       "O edital nº 01/2026, da Educação, Cultura e Esporte, reúne 15 vagas, entre elas monitor, motorista de transporte escolar, servente e professores de anos iniciais, educação infantil, artes, educação física, geografia, história, informática, língua espanhola, língua inglesa, língua portuguesa, matemática e projetos e oficineiros. O edital nº 02/2026, da Saúde, soma 31 vagas, a maior parte para agentes comunitários da saúde e da família das equipes ESF 01, ESF 02 e ESF 03, além de agente de combate a endemias, enfermeiro, médico e técnico de enfermagem da saúde da família.",
       "O edital nº 03/2026, de Administração, Saúde e do Serviço Autônomo de Água e Esgoto (SAMAE), é o maior, com 46 vagas para funções como agentes de controle interno, defesa civil, recursos humanos, regulação e TI, assistente social, auditores fiscais, auxiliares administrativos, eletricista, encanador, enfermeiro, farmacêutico, fisioterapeuta, médicos de várias especialidades, motoristas, nutricionista, odontólogo, pedreiro, psicólogo, técnico de enfermagem e vigia. Já o edital nº 04/2026, de Obras e Agricultura, oferece duas vagas, para operador de máquinas e implementos agrícolas e operador de máquinas pesadas.",
       "As inscrições para os quatro editais são feitas exclusivamente pelo site da Legalle Concursos, de 14 a 27 de dezembro de 2026, até as 18h do último dia, no horário de Brasília. A taxa é de R$ 80,00 para os cargos de níveis fundamental, médio e técnico e de R$ 100,00 para os de nível superior, com pagamento até 28 de dezembro. Candidatos de família de baixa renda e doadores de medula óssea podem solicitar isenção nos dias 14 e 15 de dezembro, mediante comprovação.",
       "Os editais nº 01, 02 e 03 preveem prova teórico-objetiva, eliminatória e classificatória, com aplicação prevista para 9 de janeiro de 2027; no edital nº 01 também haverá prova de títulos para fonoaudiólogo educacional, orientador educacional, professores e psicólogo educacional. O edital nº 04 prevê apenas prova prática, também prevista para 9 de janeiro. As provas serão aplicadas em Jacinto Machado, com possibilidade de realização em cidades próximas se necessário, e os locais serão divulgados nas convocações.",
       "As contratações serão temporárias, conforme a Lei Municipal nº 1.007/2025. Cada processo seletivo terá validade de dois anos, contados da publicação da homologação do resultado final, prazo que poderá ser prorrogado uma única vez por igual período, a critério da administração municipal.",
-      "Por Maikon Cristian — Portal LivreSom, com informações do PCI Concursos, a partir dos editais nº 01 a 04/2026 do Município de Jacinto Machado. Narração: repórter do Portal LivreSom."
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Jacinto Machado e do Diário Oficial dos Municípios de Santa Catarina. Narração: repórter do Portal LivreSom."
     ],
-    "fonte_nome": "PCI Concursos (14/12/2026), a partir dos editais nº 01, 02, 03 e 04/2026 do Município de Jacinto Machado",
-    "fonte_url": "https://www.pciconcursos.com.br/noticias/municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil",
+    "fonte_nome": "Prefeitura de Jacinto Machado e Diário Oficial dos Municípios/SC (comunicado de 18/12/2026)",
+    "fonte_url": "",
     "destaque": false,
     "secao": "grid",
     "ordem": 116,
@@ -7956,7 +7999,11 @@
     ],
     "label": "Cidade · Jacinto Machado · 14/12, 15:00",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro-v2.mp3"
   },
   {
     "slug": "turvo-sindicancia-ciass-instituicao-acolhimento-portaria-519",

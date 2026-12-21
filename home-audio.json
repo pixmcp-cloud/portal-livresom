@@ -188,8 +188,8 @@
     "src": "/audios/associacao-moradores-praia-meta-utilidade-publica.mp3"
   },
   "balneabilidade-ima-200-pontos-proprios-sul-sc": {
-    "seconds": 139.8,
-    "src": "/audios/balneabilidade-ima-200-pontos-proprios-sul-sc.mp3"
+    "seconds": 124.524,
+    "src": "/audios/balneabilidade-ima-200-pontos-proprios-sul-sc-v2.mp3"
   },
   "balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva": {
     "seconds": 141.68,
@@ -536,8 +536,8 @@
     "src": "/audios/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.mp3"
   },
   "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus": {
-    "seconds": 119.261,
-    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v10.mp3"
+    "seconds": 123.278,
+    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v12.mp3"
   },
   "defesa-civil-interdita-casa-prospera-criciuma-beiral": {
     "seconds": 51.68,
@@ -731,6 +731,10 @@
     "seconds": 48.006,
     "src": "/audios/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.mp3"
   },
+  "ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas": {
+    "seconds": 127.68,
+    "src": "/audios/ifsc-ararangua-criciuma-cadastro-reserva-graduacao-inscricoes-gratuitas.mp3"
+  },
   "ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026": {
     "seconds": 168.966,
     "src": "/audios/ima-recolhe-5801-pneus-inserviveis-amesc-ararangua-santa-rosa-do-sul-2026.mp3"
@@ -780,8 +784,8 @@
     "src": "/audios/jacinto-machado-orcamento-2027-92-milhoes-lei-1055.mp3"
   },
   "jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro": {
-    "seconds": 224.213,
-    "src": "/audios/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro.mp3"
+    "seconds": 107.54,
+    "src": "/audios/jacinto-machado-processo-seletivo-94-vagas-inscricoes-27-dezembro-v2.mp3"
   },
   "jadiel-boza-della-vechia-posse-novo-mandato-aciva-ararangua-bienio-2027-2028": {
     "seconds": 123.307,
@@ -910,6 +914,10 @@
   "morro-dos-conventos-melhorias-temporada-verao": {
     "seconds": 39.88,
     "src": "/audios/morro-dos-conventos-melhorias-temporada-verao.mp3"
+  },
+  "morro-grande-prefeitura-ponto-facultativo-24-31-dezembro": {
+    "seconds": 82.347,
+    "src": "/audios/morro-grande-prefeitura-ponto-facultativo-24-31-dezembro.mp3"
   },
   "morro-grande-sanciona-orcamento-47-milhoes-2027": {
     "seconds": 63.452,
@@ -1454,6 +1462,10 @@
   "sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro": {
     "seconds": 68.322,
     "src": "/audios/sombrio-dois-processos-seletivos-educacao-saude-inscricoes-6-janeiro-v2.mp3"
+  },
+  "sombrio-educacao-vaar-fundeb-salas-climatizadas-balanco-2026": {
+    "seconds": 114.114,
+    "src": "/audios/sombrio-educacao-vaar-fundeb-salas-climatizadas-balanco-2026.mp3"
   },
   "sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc": {
     "seconds": 154.97,
