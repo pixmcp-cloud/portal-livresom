@@ -6038,3 +6038,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 - Testados vínculo entre card e destino, sintaxe das três rotas e isolamento do diff. Portões oficiais aprovados: identidade (763 páginas), verificador (448 registros e 451 páginas) e finalizador municipal. Sem novas divergências de datas.
 
 - Conferência em produção (2026-12-21 13:40, Brasília; `24cb19319425`): três botões visíveis e com destinos distintos, três listas e sitemap de notícias idênticos ao que foi validado. Capa, catálogo e RSS conferidos sem alteração.
+
+## 2026-12-21 13:46 (Brasília) — Corrige endereço e rota da sede da Globo On no Arroio (Lia)
+- Correção autorizada: card de Balneário Arroio do Silva em `internet-globo-on.html` passa a mostrar Rua Gaivota, 25, bairro Natureza, conforme [Lojas da Globo On](https://www.globoon.net/blank-2). O Google Maps abriu a ficha da Globo On Internet no nº 25, Natureza II. Mudaram só o endereço e destino desse card; rotas restantes, capa, feed e sitemaps preservados.
+- Diff controlado e portões oficiais aprovados: identidade (763 páginas), verificador (448 registros e 451 páginas), finalizador municipal. Nenhuma nova divergência de datas.
