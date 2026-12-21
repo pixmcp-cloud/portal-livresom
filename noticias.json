@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-21",
+    "titulo": "Bom dia, AMESC: primeiro dia de verão com sol, calor de até 29°C e UV extremo em Sombrio e Balneário Gaivota — 21/12",
+    "subtitulo": "Posto de Guarda-Vidas Central é entregue hoje às 10h na Gaivota, Câmara vota a presidência às 18h e isenção dos seletivos de Sombrio vence nesta segunda",
+    "resumo": "Primeiro dia de verão em Sombrio e Balneário Gaivota: sol, 21°C a 29°C e UV extremo; agenda do dia, manchetes da noite, financeiro e horóscopo",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-21",
+    "hora": "06:00",
+    "imagem": "bom-dia-amesc-2026-12-21.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "imagem_tipo": "arte-programa",
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de segunda-feira, 21 de dezembro de 2026, às 6h",
+    "fonte_nome": "Defesa Civil de Santa Catarina, Epagri/Ciram, MET Norway e INMET",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 332,
+    "label": "Serviço · Sombrio · 21/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "bom-dia-amesc-2026-12-21.mp3",
+    "corpo": [
+      "⏳ Validade deste serviço: segunda-feira, 21/12/2026. Temporais isolados podem voltar entre a tarde e o início da noite, com risco baixo, segundo a Defesa Civil de Santa Catarina. Depois disso, confira a atualização mais recente.",
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta segunda-feira, 21 de dezembro de 2026, primeiro dia do verão, com prioridade para Sombrio e Balneário Gaivota.",
+      "TEMPO: a segunda começa com tempo firme e poucas nuvens em Sombrio e Balneário Gaivota, com mínima de 21 graus e máxima de 29 graus nas duas cidades, segundo o modelo da MET Norway atualizado nesta madrugada. O verão começa oficialmente às 17h50 de hoje, conforme a Epagri/Ciram, e o índice ultravioleta chega ao nível extremo na Gaivota: quem for à praia deve evitar o sol entre 10h e 16h, usar protetor e se hidratar. À tarde, o calor e a umidade voltam a trazer condições para temporais isolados entre a tarde e o início da noite na região, com risco baixo para destelhamentos, queda de galhos e alagamentos pontuais, segundo o boletim nº 354/2026 da Defesa Civil de Santa Catarina. Na terça-feira (22), o Litoral Sul pode chegar aos 35 graus, e o INMET mantém aviso amarelo de tempestade para parte de Santa Catarina; o Portal LivreSom atualizará a previsão assim que a lista de municípios for confirmada.",
+      "AGENDA DE HOJE — BALNEÁRIO GAIVOTA: às 10h, a Prefeitura entrega oficialmente o novo Posto de Guarda-Vidas Central, na Avenida Beira-Mar, no Centro. A estrutura de 160 metros quadrados tem sala de observação elevada, com vista panorâmica da areia e do mar, e a cerimônia é aberta à comunidade. À noite, às 18h, a Câmara de Vereadores vota a presidência da Casa; o resultado você confere aqui no Portal LivreSom.",
+      "AGENDA DE HOJE — SOMBRIO: termina nesta segunda-feira o prazo para pedir isenção da taxa dos dois processos seletivos da Prefeitura, para quem tem baixa renda ou é doador de medula óssea. As inscrições dos editais de Educação, Cultura e Esportes e de Saúde e Administração seguem abertas até 6 de janeiro, pela Legalle Concursos, com taxas de 80 a 120 reais para quem não tem isenção.",
+      "MANCHETES DA NOITE: Sombrio se despediu do Natal Encantado 2026 com o Calçadão lotado no show do Dazaranha, na Rua Coberta, na noite de domingo. Patrick Teixeira, de Sombrio, nocauteou Binho de Jesus aos 2 minutos e 17 segundos do terceiro round, na luta principal do FMS Fight Night 13, no Mercadão de São Paulo, e chegou a 37 vitórias na carreira. Na bocha de Balneário Gaivota, a equipe Elevadores Castelo, de Criciúma, venceu a final do Bar do Nelson e levou o prêmio de 20 mil reais.",
+      "FINANCEIRO: no último pregão, sexta-feira, o dólar comercial fechou a 5 reais e 66 centavos, em queda de 0,33% no dia e de 1,59% na semana, e o Ibovespa ficou praticamente estável, aos 165.061 pontos, segundo a B3 e o UOL Economia. O mercado volta a abrir nesta segunda-feira.",
+      "HORÓSCOPO: a previsão desta segunda-feira, 21 de dezembro, para os 12 signos está na página do Horóscopo do Portal LivreSom, com a taróloga Madame Astra — personalidade de cada signo, orientação para o dia, amor, trabalho e sorte, com áudio de cada signo para ouvir e compartilhar.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, da Epagri/Ciram, da MET Norway, do INMET e das prefeituras de Sombrio e Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado",
     "titulo": "Dazaranha lota o Calçadão de Sombrio e fecha o Natal Encantado na Rua Coberta",
     "subtitulo": "Show gratuito das 22h deste domingo (20) encerrou a programação natalina do município; veja o vídeo do Portal LivreSom",
@@ -620,9 +665,9 @@
   },
   {
     "slug": "criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini",
-    "titulo": "Criciúma: jovem de 20 anos morre e três pessoas ficam feridas em colisão na SC-108, no Arquimedes Naspolini",
-    "subtitulo": "Acidente foi na tarde de sábado (19), no km 30,6 da Rodovia Luiz Henrique da Silveira, com pista molhada e chuva; feridos foram levados ao Hospital São José",
-    "resumo": "Um jovem de 20 anos morreu e três pessoas ficaram feridas na colisão entre dois carros na tarde de sábado (19), no km 30,6 da SC-108, no bairro Arquimedes Naspolini, em Criciúma, segundo a Polícia Militar Rodoviária",
+    "titulo": "Criciúma: jovem morto na colisão da SC-108 é identificado como Emanoel Bento David, de 20 anos; três seguem no hospital",
+    "subtitulo": "Acidente foi na tarde de sábado (19), no km 30,6 da Rodovia Luiz Henrique da Silveira; velório foi no domingo (20), no bairro São Simão",
+    "resumo": "O jovem morto na colisão frontal de sábado (19) na SC-108, em Criciúma, foi identificado como Emanoel Bento David, de 20 anos; os três ocupantes do outro carro seguem no Hospital São José",
     "cidade": "Criciúma",
     "cidade_key": "criciuma",
     "categoria": "Trânsito",
@@ -635,6 +680,7 @@
     "label": "Trânsito · Criciúma · 20/12, 12:00",
     "corpo": [
       "Serviço — onde: km 30,6 da Rodovia Luiz Henrique da Silveira (SC-108), no bairro Arquimedes Naspolini, em Criciúma. Quando: sábado, 19 de dezembro, por volta das 15h. Como afeta o morador: o trecho é de pista simples, com curva fechada e limite de 80 km/h; com chuva e pista molhada, a atenção precisa ser redobrada, sem ultrapassagem em curva.",
+      "Atualização — 21/12/2026 hr06:00: o jovem que morreu na colisão frontal de sábado (19) na SC-108, em Criciúma, foi identificado como Emanoel Bento David, de 20 anos, condutor do Renault Clio, segundo o Giro News, com informações da Polícia Militar Rodoviária e do Portal Engeplus. O velório foi na Capela Mortuária do Cemitério do bairro São Simão, com despedida no domingo (20) às 15h e sepultamento no cemitério local. Os três ocupantes do SpaceFox seguem em atendimento no Hospital São José; o estado de saúde deles não foi divulgado oficialmente. O Portal LivreSom atualizará esta matéria assim que a Polícia Militar Rodoviária ou o hospital divulgarem novas informações.",
       "Um jovem de 20 anos morreu na colisão entre dois automóveis na tarde de sábado (19), por volta das 15h, no km 30,6 da Rodovia Luiz Henrique da Silveira (SC-108), no bairro Arquimedes Naspolini, em Criciúma. Outras três pessoas ficaram feridas.",
       "Segundo a Polícia Militar Rodoviária, o jovem conduzia um Renault Clio, ficou preso no veículo e morreu no local, com a morte confirmada pela equipe médica do atendimento de emergência. A polícia constatou que ele não possuía Carteira Nacional de Habilitação (CNH).",
       "No outro carro, um Volkswagen Spacefox com três ocupantes, o condutor, de 24 anos, ficou encarcerado, com suspeita de traumatismo cranioencefálico, fratura no braço esquerdo e ferimentos na perna. Ele foi retirado do veículo pelos bombeiros e levado ao Hospital São José. Uma passageira, também de 24 anos, teve fratura no braço direito e escoriações pelo corpo e pelo rosto, e outro ocupante ficou com ferimentos no rosto e nas pernas; os dois também foram encaminhados ao hospital.",
@@ -653,7 +699,7 @@
     "secao": "grid",
     "data_cat": "",
     "data_city": "",
-    "audio": "criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini.mp3"
+    "audio": "criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini-v2.mp3"
   },
   {
     "slug": "patrick-teixeira-sombrio-volta-ringue-domingo-binho-de-jesus-mercadao-sp",
@@ -929,6 +975,7 @@
     "data_city": "",
     "corpo": [
       "⏳ Validade deste alerta: aviso amarelo (perigo potencial) de tempestade do INMET neste domingo, 20/12/2026, até as 23h59, incluindo Sombrio, Balneário Gaivota e os demais municípios catarinenses; observação da Defesa Civil de SC para temporais isolados na tarde de domingo, válida até as 21h. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Atualização — 21/12/2026 hr06:00: o primeiro dia do verão começa com sol e poucas nuvens em Sombrio e Balneário Gaivota, com mínima de 21°C e máxima de 29°C nas duas cidades e índice ultravioleta extremo na Gaivota, segundo o modelo da MET Norway atualizado nesta madrugada. O verão começa oficialmente às 17h50 de hoje, conforme a Epagri/Ciram. À tarde, o calor e a umidade voltam a trazer condições para temporais isolados entre a tarde e o início da noite na região da AMESC, com risco baixo, segundo o boletim nº 354/2026 da Defesa Civil de Santa Catarina, elaborado no domingo (20) às 05h. Quem for à praia deve evitar o sol entre 10h e 16h pelo UV extremo, usar protetor e se hidratar. Na terça-feira (22), o Litoral Sul pode chegar aos 35°C à tarde, e o INMET mantém aviso amarelo de tempestade, de perigo potencial, para parte de Santa Catarina, com chuva de 20 a 30 milímetros por hora, ventos de 40 a 60 km/h e possibilidade de granizo. O Portal LivreSom atualizará esta matéria assim que a lista de municípios do aviso de terça for confirmada e com o novo boletim da Defesa Civil. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: segunda-feira, 21 de dezembro de 2026, com temporais isolados entre a tarde e o início da noite. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros.",
       "Atualização — 20/12/2026 hr02:00: Sombrio, Balneário Gaivota e toda Santa Catarina estão neste domingo (20) sob aviso amarelo de tempestade do INMET, o nível de perigo potencial, válido até as 23h59. O aviso indica chuva entre 20 e 30 milímetros por hora, podendo chegar a 50 milímetros no dia, ventos intensos de 40 a 60 km/h e possibilidade de queda de granizo, com baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e alagamentos. O alerta laranja que valeu para este sábado (19) terminou às 23h59. Serviço — onde: Santa Catarina inteira, incluindo Sombrio, Balneário Gaivota e a região da AMESC. Quando: domingo, 20 de dezembro de 2026, até as 23h59 pelo INMET; a Defesa Civil de SC mantém a previsão de temporais isolados e chuva pontualmente intensa na tarde de domingo, com risco moderado, até as 21h. Como se proteger: em rajadas de vento, não se abrigue debaixo de árvores nem estacione perto de torres de transmissão e placas; evite aparelhos eletrônicos ligados à tomada e não atravesse ruas alagadas. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros. O Portal LivreSom atualizará esta matéria com o novo boletim da Defesa Civil na manhã de domingo.",
       "Atualização — 19/12/2026 hr16:00: o domingo (20) também pede atenção no Litoral Sul. Na observação meteorológica divulgada às 11h40 deste sábado (19), a Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina indica temporais isolados e chuva pontualmente intensa na tarde de domingo, com risco moderado para destelhamentos, danos na rede elétrica, queda de galhos e árvores e alagamentos. O aviso vale para Santa Catarina até as 21h de domingo. A Epagri/Ciram prevê para domingo nebulosidade variável com aberturas de sol e condições de chuva e temporais isolados, especialmente entre a tarde e a noite, com máximas de 25°C a 33°C no estado e sensação de ar abafado. Serviço — onde: Santa Catarina, incluindo o Litoral Sul e a região da AMESC. Quando: tarde de domingo, 20 de dezembro de 2026, com alerta válido até as 21h; neste sábado (19) segue o aviso laranja do INMET até as 23h59. Quanto custa: não se aplica. Como se proteger: procure abrigo longe de janelas, árvores e postes, não atravesse ruas alagadas e, em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros. O Portal LivreSom atualizará esta matéria com o novo boletim da Defesa Civil na manhã de domingo.",
       "Atualização — 19/12/2026 hr09:00: Sombrio, Balneário Gaivota e Balneário Arroio do Silva estão na lista de municípios do aviso laranja (perigo) de tempestade do INMET válido neste sábado (19), das 8h45 às 23h59. O aviso prevê chuva entre 30 e 60 milímetros por hora, ou 50 a 100 milímetros no dia, ventos intensos de 60 a 100 km/h e possibilidade de queda de granizo, com risco de corte de energia elétrica, queda de árvores e alagamentos. A orientação do INMET é não se abrigar debaixo de árvores em rajadas de vento, não estacionar veículos próximos a torres de transmissão e placas de propaganda e, se possível, desligar aparelhos elétricos. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros). O aviso da Defesa Civil estadual de temporais isolados até as 23h59 deste sábado segue valendo, com melhora no domingo (20).",
@@ -942,7 +989,7 @@
       "Quem for à praia nesta sexta deve aproveitar a manhã e ficar atento à mudança do tempo à tarde. Em emergência, os telefones são 199, da Defesa Civil, e 193, do Corpo de Bombeiros.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET e da Epagri/Ciram. Narração: repórter do Portal LivreSom."
     ],
-    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v8.mp3"
+    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v10.mp3"
   },
   {
     "slug": "ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes",
