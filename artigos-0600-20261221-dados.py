@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Dados da edição 06:00 de 21/12/2026 Brasil e Mundo (3 matérias, madrugada desde 23h)."""
+ARTIGOS = [
+ {'alt': 'Estátua da Justiça e fachada do Supremo Tribunal Federal em Brasília ao amanhecer, com homem de terno de costas subindo a rampa',
+  'cat': 'brasil', 'cat_label': 'Brasil', 'raw': 'reforma',
+  'img': 'brasil-mundo-stf-reforma-tributaria-adiamento-20261221-0600.webp',
+  'slug': 'adiamento-reforma-tributaria-impacto-ate-11-3-bilhoes-2027-governo-stf',
+  'titulo': 'Adiar a reforma tributária pode custar até R$ 11,3 bilhões em 2027, estima o governo em acordo enviado ao STF',
+  'subtitulo': 'Proposta leva cobrança de CBS, IBS e Imposto Seletivo de 1º de janeiro para 1º de março; sem homologação do Supremo, vale o calendário original',
+  'fonte_nome': 'Advocacia-Geral da União, Ministério da Fazenda e O Globo',
+  'fonte_url': 'https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/',
+  'corpo': [
+   'O adiamento por dois meses do início da cobrança dos novos tributos da reforma tributária pode ter impacto fiscal de até R$ 11,3 bilhões em 2027, segundo estimativa do governo federal no acordo encaminhado ao Supremo Tribunal Federal.',
+   'A proposta, aceita pelo Ministério da Fazenda, pela Advocacia-Geral da União e pelo Comitê Gestor do IBS a pedido das confederações empresariais, leva o início pleno da cobrança da Contribuição sobre Bens e Serviços, a CBS, do Imposto sobre Bens e Serviços, o IBS, e do Imposto Seletivo de 1º de janeiro para 1º de março de 2027. Janeiro e fevereiro seguiriam como período de testes, com PIS, Cofins, IPI e IOF-Seguros em vigor até 28 de fevereiro.',
+   'Nos cálculos apresentados ao Supremo a partir de dados da Receita Federal e da Secretaria do Tesouro Nacional, a arrecadação adicional prevista com a reforma nos dois primeiros meses de 2027 varia de R$ 14,4 bilhões a R$ 16,9 bilhões. Para reduzir o efeito nas contas públicas, o acordo prevê diminuir em R$ 5,6 bilhões os repasses ao fundo que compensa perdas com a substituição do IPI pelo Imposto Seletivo, o que deixa o impacto estimado entre R$ 8,8 bilhões e R$ 11,3 bilhões. Há ainda redução prevista de R$ 4,6 bilhões nos repasses ao Fundo de Compensação de Benefícios Fiscais do ICMS.',
+   'A mudança ainda não está valendo. Cabe ao ministro Dias Toffoli, relator das ações no STF, decidir se homologa o acordo, que o governo apresenta como excepcional, único e improrrogável. Até lá, permanece o calendário original, com início em 1º de janeiro de 2027, e as empresas devem continuar se preparando para essa data. Na sexta-feira (18), o Supremo manteve, por 7 votos a 3, o início da reforma em janeiro ao rejeitar os pedidos de adiamento das confederações.']},
+ {'alt': 'Barco de resgate com agentes de colete laranja em praia de ilha com falésias de calcário em Krabi, na Tailândia',
+  'cat': 'mundo', 'cat_label': 'Mundo', 'raw': 'tailandia',
+  'img': 'brasil-mundo-resgate-migrantes-ilha-krabi-tailandia-20261221-0600.webp',
+  'slug': 'tailandia-resgata-240-migrantes-acampamentos-ilhas-rede-trafico-humano',
+  'titulo': 'Tailândia resgata 240 migrantes mantidos em acampamentos em ilhas e investiga rede de tráfico humano',
+  'subtitulo': 'Dois bengaleses nadaram até uma vila em Krabi após semanas de cativeiro e deram o alerta; vítimas recebiam uma refeição por dia e eram extorquidas',
+  'fonte_nome': 'Reuters',
+  'fonte_url': 'https://www.reuters.com/world/asia-pacific/thailand-rescues-240-migrants-island-camps-probes-human-trafficking-ring-2026-12-21/',
+  'corpo': [
+   'As autoridades da Tailândia resgataram 240 pessoas mantidas em acampamentos em pequenas ilhas da província de Krabi, no sul do país, e começaram a desmontar uma suspeita rede de tráfico humano, informou a polícia nesta segunda-feira (21).',
+   'A operação começou depois que dois homens de Bangladesh nadaram até uma vila no distrito de Khlong Thom, na quinta-feira (17), contando que haviam ficado presos por semanas. Eles disseram ter sido mantidos por cerca de 75 dias na ilha de Koh Tao Than, onde os agentes encontraram um acampamento improvisado e abandonado, escondido entre plantações de seringueiras e palmeiras de óleo, com cercas de arame farpado e bambu e lonas amarradas entre as árvores.',
+   'Com buscas ampliadas e um drone com câmera térmica, a polícia localizou outros grupos de migrantes em ilhas próximas, entre eles 87 bengaleses e 35 rohingyas, minoria muçulmana de Mianmar. Um terceiro grupo foi encontrado em Koh Ma, entre as ilhas turísticas de Koh Lanta e Koh Phi Phi. Segundo documento interno da polícia tailandesa, os traficantes davam apenas uma refeição por dia às vítimas, atraídas com promessa de emprego na Malásia. Quem tentava fugir era agredido, e corpos de alguns que morreram foram jogados ao mar.',
+   'Quem tinha dinheiro era levado adiante para a Malásia; quem não podia pagar era mantido preso sob exigência de resgate de 300 mil takas de Bangladesh por pessoa, cerca de 2.400 dólares. O chefe de polícia de Krabi, Phitsanu Atchanapornkul, afirmou que os resgatados passam por triagem no centro nacional de identificação de vítimas de tráfico e que mandados de prisão foram expedidos contra três tailandeses. A Tailândia é rota antiga de redes que levam migrantes de Mianmar e Bangladesh para a Malásia.']},
+ {'alt': 'Mesa de trabalho com laptop mostrando gráfico de bolsa, calculadora, carrinho com produtos de ceia de Natal e luzes natalinas ao fundo',
+  'cat': 'economia', 'cat_label': 'Economia', 'raw': 'agenda',
+  'img': 'brasil-mundo-agenda-economica-semana-natal-ipca15-20261221-0600.webp',
+  'slug': 'semana-natal-ipca-15-focus-b3-fechada-24-25-dezembro-agenda-economica',
+  'titulo': 'Semana do Natal tem prévia da inflação na quarta e só três pregões na B3, que fecha nos dias 24 e 25',
+  'subtitulo': 'Focus abre a segunda-feira e IPCA-15 de dezembro sai na quarta, às 9h, com expectativa de aceleração e inflação de 12 meses perto de 5%',
+  'fonte_nome': 'UOL Economia, IBGE, Banco Central e B3',
+  'fonte_url': 'https://economia.uol.com.br/noticias/redacao/2026/12/21/agenda-da-semanal-20--26-de-dezembro-de-2026.ghtm',
+  'corpo': [
+   'A semana do Natal será curta para o mercado financeiro, mas concentra os números que vão balizar as expectativas para 2027. A B3 só tem pregão na segunda (21), na terça (22) e na quarta-feira (23): não há sessão na quinta (24), véspera de Natal, nem na sexta (25), feriado, e as operações voltam na segunda-feira (28).',
+   'A agenda começa nesta segunda-feira com o Boletim Focus do Banco Central, que reúne as projeções de analistas para inflação, juros, câmbio e crescimento. O mercado acompanha principalmente as estimativas para 2027, depois de o Banco Central cortar pela metade a previsão de crescimento do ano que vem, para 0,7%, e elevar a de inflação para 5,1%, acima do teto da meta, de 4,5%. Na terça (22), às 8h, sai a confiança do consumidor de dezembro, da Fundação Getulio Vargas.',
+   'O principal dado da semana é o IPCA-15 de dezembro, a prévia da inflação oficial, que o IBGE divulga na quarta-feira (23), às 9h. A expectativa do mercado é de aceleração em relação a novembro, com a inflação acumulada em 12 meses se afastando ainda mais do teto da meta e encerrando 2026 acima da margem de tolerância. Um número acima do esperado reforça a leitura de inflação persistente e de Selic alta por mais tempo, hoje em 13,75% ao ano.',
+   'No exterior, a quarta-feira também traz a inflação PCE de novembro nos Estados Unidos, índice preferido do Federal Reserve, e a leitura final do Produto Interno Bruto americano do terceiro trimestre. Com liquidez reduzida por causa das festas de fim de ano, os movimentos da semana tendem a se concentrar entre segunda e quarta-feira.']},
+]
