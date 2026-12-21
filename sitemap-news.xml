@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/turvo-escola-laurita-manfredini-bristot-formatura-16-alunos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:00:00-03:00</news:publication_date>
+      <news:title>Escola Laurita Manfredini Bristot, em Turvo, forma 16 alunos em cerimônia no Centro de Eventos</news:title>
+      <news:keywords>Turvo, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-unidade-odontologica-movel-escolas-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:00:00-03:00</news:publication_date>
+      <news:title>Turvo recebe Unidade Odontológica Móvel que vai atender alunos nas escolas a partir de 2027; veja como funciona</news:title>
+      <news:keywords>Turvo, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/maracaja-pavimentacao-rodovia-esmeraldina-teixeira-simoes-espigao-da-toca.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:00:00-03:00</news:publication_date>
+      <news:title>Pavimentação da Rodovia Esmeraldina Teixeira Simões, em Maracajá: veja quanto já foi asfaltado e o investimento da obra</news:title>
+      <news:keywords>Maracajá, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/arroio-do-silva-fogos-com-estampido-proibidos-lei-1214-multa-5-mil.html</loc>
     <news:news>
       <news:publication>

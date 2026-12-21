@@ -196,8 +196,8 @@
     "src": "/audios/associacao-moradores-praia-meta-utilidade-publica.mp3"
   },
   "balneabilidade-ima-200-pontos-proprios-sul-sc": {
-    "seconds": 124.524,
-    "src": "/audios/balneabilidade-ima-200-pontos-proprios-sul-sc-v2.mp3"
+    "seconds": 72.619,
+    "src": "/audios/balneabilidade-ima-200-pontos-proprios-sul-sc-v3.mp3"
   },
   "balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva": {
     "seconds": 141.68,
@@ -862,6 +862,10 @@
   "maracaja-leilao-prefeitura": {
     "seconds": 78.297,
     "src": "/audios/maracaja-leilao-prefeitura-v2.mp3"
+  },
+  "maracaja-pavimentacao-rodovia-esmeraldina-teixeira-simoes-espigao-da-toca": {
+    "seconds": 108.018,
+    "src": "/audios/maracaja-pavimentacao-rodovia-esmeraldina-teixeira-simoes-espigao-da-toca.mp3"
   },
   "maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro": {
     "seconds": 147.256,
@@ -1703,6 +1707,10 @@
     "seconds": 75.449,
     "src": "/audios/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.mp3"
   },
+  "turvo-escola-laurita-manfredini-bristot-formatura-16-alunos": {
+    "seconds": 56.18,
+    "src": "/audios/turvo-escola-laurita-manfredini-bristot-formatura-16-alunos.mp3"
+  },
   "turvo-forma-112-alunos-defesa-civil-na-escola": {
     "seconds": 70.0,
     "src": "/audios/turvo-forma-112-alunos-defesa-civil-na-escola.mp3"
@@ -1738,6 +1746,10 @@
   "turvo-transporte-escolar-1100-estudantes-dia-motoristas": {
     "seconds": 82.894,
     "src": "/audios/turvo-transporte-escolar-1100-estudantes-dia-motoristas.mp3"
+  },
+  "turvo-unidade-odontologica-movel-escolas-2027": {
+    "seconds": 99.828,
+    "src": "/audios/turvo-unidade-odontologica-movel-escolas-2027.mp3"
   },
   "turvo-vale-uniforme-2027-cartao-lojas-cidade": {
     "seconds": 93.054,
