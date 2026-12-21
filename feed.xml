@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:02:51 -0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:02:01 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Atleta de Praia Grande é vice-campeã da Copa Mundo do Futsal Sub-15 com as Meninas Carvoeiras</title>
+<link>https://portal.livresom.com/noticias/praia-grande-duda-vice-campea-copa-mundo-futsal-sub15-meninas-carvoeiras.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/praia-grande-duda-vice-campea-copa-mundo-futsal-sub15-meninas-carvoeiras.html</guid>
+<pubDate>Mon, 21 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Esporte</category>
+<category>Praia Grande</category>
+<description>Maria Eduarda Trintinaglia, a Duda, das escolinhas de futsal feminino da Secretaria de Esportes, integrou a equipe de Criciúma na campanha da medalha de prata em Foz do Iguaçu. A atleta de Praia Grande Maria Eduarda Trintinaglia, a Duda, conquistou o vice-campeonato da Copa Mundo do Futsal Sesc Sub-15 de 2026, disputada em Foz do Iguaçu, no Paraná. Duda integrou a equipe Meninas Carvoeiras, de Criciúma, na campanha que terminou com a medalha de prata do torneio de base.</description>
+<enclosure url="https://portal.livresom.com/images/praia-grande-duda-vice-campea-copa-mundo-futsal-sub15-meninas-carvoeiras-20261221.webp" length="93882" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/praia-grande-duda-vice-campea-copa-mundo-futsal-sub15-meninas-carvoeiras-20261221.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Arroio do Silva terá 1º Moto Verão em 30 de janeiro de 2027; veja horário, local e programação do dia</title>
 <link>https://portal.livresom.com/noticias/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro.html</link>
@@ -599,18 +611,6 @@
 <description>Decreto nº 253/2026 define o horário especial de fim de ano; Pronto Atendimento, SAMU, coleta de lixo e Casa de Acolhimento seguem normais. ⏳ Validade deste aviso: horário especial de fim de ano da Prefeitura de Torres nos dias 23, 24, 30 e 31 de dezembro de 2026 (Decreto nº 253/2026). Depois dessas datas, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h.webp" length="109626" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Santa Catarina: coronel Emerson Fernandes é mantido no comando da Polícia Militar</title>
-<link>https://portal.livresom.com/noticias/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.html</guid>
-<pubDate>Fri, 18 Dec 2026 19:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Araranguá</category>
-<description>Nomeação saiu no Diário Oficial desta sexta-feira (18), seis dias depois da exoneração coletiva da cúpula do governo; Fabrício Berto da Silveira volta ao subcomando. O comando da Polícia Militar de Santa Catarina continua nas mesmas mãos. O governador Jorginho Mello manteve o coronel Emerson Fernandes como comandante-geral da corporação, com a nomeação publicada no Diário Oficial do Estado desta sexta-feira (18). Para o subcomando-geral, retorna o coronel Fabrício Berto da Silveira.</description>
-<enclosure url="https://portal.livresom.com/images/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.webp" length="98508" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
