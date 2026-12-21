@@ -6042,3 +6042,7 @@ Ordem do Maikon: seção "Modelos de jingle" em /patrocinador/jingle-livresom.ht
 ## 2026-12-21 13:46 (Brasília) — Corrige endereço e rota da sede da Globo On no Arroio (Lia)
 - Correção autorizada: card de Balneário Arroio do Silva em `internet-globo-on.html` passa a mostrar Rua Gaivota, 25, bairro Natureza, conforme [Lojas da Globo On](https://www.globoon.net/blank-2). O Google Maps abriu a ficha da Globo On Internet no nº 25, Natureza II. Mudaram só o endereço e destino desse card; rotas restantes, capa, feed e sitemaps preservados.
 - Diff controlado e portões oficiais aprovados: identidade (763 páginas), verificador (448 registros e 451 páginas), finalizador municipal. Nenhuma nova divergência de datas.
+
+## 2026-12-21 13:50 (Brasília) — Fixa rota da Globo On de Balneário Gaivota no pino da loja (Lia)
+- O GPS pelo endereço textual abria Praia Central de Balneário Gaivota. Maikon autorizou mudar apenas o link “Como chegar” da Gaivota. Destino agora é o pino da ficha Globo On Net - Balneário Gaivota, coordenadas -29.1521012, -49.5838332; o Google Maps reconheceu o destino como a loja, não como a praia.
+- O endereço escrito permanece Av. Santa Catarina, 1040, sala 05, porque a lista oficial da empresa informa o 1040, embora o Maps mostre 1055, sala 04. Nenhuma outra rota, capa, feed ou sitemap alterado.
