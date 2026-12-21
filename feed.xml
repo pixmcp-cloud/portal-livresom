@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:06:56 -0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:02:51 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Arroio do Silva terá 1º Moto Verão em 30 de janeiro de 2027; veja horário, local e programação do dia</title>
+<link>https://portal.livresom.com/noticias/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro.html</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Agenda</category>
+<category>Balneário Arroio do Silva</category>
+<description>Encontro de motociclistas será às 10h, no Centro, dentro do calendário oficial do Verão 2026/2027, com vôlei de praia, Música na Praça e show do Overdriver Duo no mesmo sábado. ⏳ Validade deste serviço: 1º Moto Verão de Balneário Arroio do Silva no sábado, 30 de janeiro de 2027, às 10h, no Centro, conforme o calendário oficial do Verão 2026/2027 da Prefeitura. Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro-20261221.webp" length="116244" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro-20261221.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio fecha 2026 com cerca de 6.300 CNPJs ativos e movimentação econômica de R$ 1,184 bilhão</title>
 <link>https://portal.livresom.com/noticias/sombrio-6300-cnpjs-ativos-movimentacao-economica-1184-bilhao-balanco-2026.html</link>
@@ -599,18 +611,6 @@
 <description>Nomeação saiu no Diário Oficial desta sexta-feira (18), seis dias depois da exoneração coletiva da cúpula do governo; Fabrício Berto da Silveira volta ao subcomando. O comando da Polícia Militar de Santa Catarina continua nas mesmas mãos. O governador Jorginho Mello manteve o coronel Emerson Fernandes como comandante-geral da corporação, com a nomeação publicada no Diário Oficial do Estado desta sexta-feira (18). Para o subcomando-geral, retorna o coronel Fabrício Berto da Silveira.</description>
 <enclosure url="https://portal.livresom.com/images/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.webp" length="98508" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/santa-catarina-emerson-fernandes-mantido-comando-policia-militar.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota tem 1 vaga do Mais Médicos para Saúde da Família; inscrição vai até 26 de dezembro</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.html</guid>
-<pubDate>Fri, 18 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Saúde</category>
-<category>Balneário Gaivota</category>
-<description>Bolsa-formação de R$ 14.121,63 por mês, por 48 meses; candidato indica até dois municípios na plataforma oficial do programa. ⏳ Validade deste aviso: inscrições do 46º ciclo do Mais Médicos de 17 a 26 de dezembro de 2026, pela Plataforma de Gerenciamento de Programas de Provimento (Ministério da Saúde). Depois dessa data, considere o prazo encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp" length="87384" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
