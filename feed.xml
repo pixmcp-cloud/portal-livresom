@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:03:13 -0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:13:14 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Máquinas da pavimentação da Rodovia Caminhos do Mar são alvo de furto e vandalismo em Balneário Gaivota</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-furto-baterias-vandalismo-maquinas-caminhos-do-mar.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-furto-baterias-vandalismo-maquinas-caminhos-do-mar.html</guid>
+<pubDate>Mon, 21 Dec 2026 15:20:00 -0300</pubDate>
+<dc:creator>Jorge Pimentel</dc:creator>
+<category>Polícia</category>
+<category>Balneário Gaivota</category>
+<description>Baterias de máquinas e tratores foram furtadas na tarde de domingo (20), entre Guarajuba e Onda Azul; empresa registrou boletim de ocorrência. As máquinas da obra de pavimentação da Rodovia Caminhos do Mar, no lado Sul de Balneário Gaivota, foram alvo de furto e vandalismo na tarde do último domingo (20), no trecho entre os bairros Guarajuba e Onda Azul.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-furto-baterias-vandalismo-maquinas-caminhos-do-mar-20261221-1.webp" length="56526" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-furto-baterias-vandalismo-maquinas-caminhos-do-mar-20261221-1.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres inaugura nova agência FGTAS/Sine na Rua Júlio de Castilhos; veja endereço e horário de atendimento</title>
 <link>https://portal.livresom.com/noticias/torres-nova-agencia-fgtas-sine-rua-julio-de-castilhos-horario.html</link>
@@ -599,18 +611,6 @@
 <description>Volkswagen Saveiro Robust Cabine Dupla branca foi comprada com repasse de R$ 120 mil do Convênio FPE nº 5601/2024 e já reforça monitoramento, prevenção e resposta rápida. A Defesa Civil de Torres ganhou um reforço na frota nesta sexta-feira (18). O prefeito Delci Dimer entregou uma caminhonete Volkswagen Saveiro Robust Cabine Dupla, na cor branca, destinada às operações do órgão em todos os bairros do município.</description>
 <enclosure url="https://portal.livresom.com/images/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.webp" length="117482" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-defesa-civil-caminhonete-saveiro-118-mil-convenio.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres apreende frutas e verduras vendidas sem licença em sinaleiras e destina alimentos a creches</title>
-<link>https://portal.livresom.com/noticias/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.html</guid>
-<pubDate>Fri, 18 Dec 2026 20:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Torres</category>
-<description>Operação integrada da Fiscalização, Vigilância Sanitária, Guarda Municipal e Trânsito foi realizada na tarde desta sexta-feira (18); vendedores e produtos eram de São Leopoldo (RS). Quem passou pelas sinaleiras de Torres na tarde desta sexta-feira (18) viu equipes da Prefeitura recolhendo caixas de frutas e verduras vendidas sem licença. A operação integrada reuniu a Diretoria de Fiscalização, a Vigilância Sanitária, a Guarda Municipal e o Departamento de Trânsito, em pontos onde a comercialização ocorria sem autorização da Secretaria Municipal da Agricultura.</description>
-<enclosure url="https://portal.livresom.com/images/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.webp" length="112126" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-apreende-hortifrutigranjeiros-venda-irregular-sinaleiras-creches.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
