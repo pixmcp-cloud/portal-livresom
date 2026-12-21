@@ -21,7 +21,7 @@ VERSOES_VIGENTES = (
     (re.compile(r'/leitor-noticias\.js(?:\?[^"]*)?"'),
      '/leitor-noticias.js?v=20261216-botao-3d-premium"'),
     (re.compile(r'/portal-extras\.js(?:\?[^"]*)?"'),
-     '/portal-extras.js?v=20261221-player-compacto"'),
+     '/portal-extras.js?v=20261221-rodape-reserva"'),
 )
 
 def _versoes_vigentes(page):

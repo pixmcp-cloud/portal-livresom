@@ -840,6 +840,7 @@
         ev.preventDefault(); ev.stopPropagation();
         banner.remove();
         document.body.style.paddingBottom = '';
+        document.documentElement.style.scrollPaddingBottom = '';
         /* sem gravar nada: atualizar a página traz a publicidade de volta */
       });
       banner.appendChild(fechar);
@@ -851,10 +852,17 @@
       function posicionarBanner(){
         if(!banner.isConnected)return;
         if(banner.parentElement!==document.body||banner!==document.body.lastElementChild)document.body.appendChild(banner);
-        document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';
+        /* Reserva maior que o rodapé + respiro (Maikon, 21/12/2026:
+           bloco do patrocinador cortado pelo rodapé fixo no celular):
+           no fim da página dá pra rolar até o texto/botões ficarem
+           inteiros acima do banner, em qualquer anúncio da rotação. */
+        var reserva=(banner.offsetHeight+36)+'px';
+        document.body.style.paddingBottom=reserva;
+        document.documentElement.style.scrollPaddingBottom=reserva;
       }
       posicionarBanner();
-      if(window.ResizeObserver)new ResizeObserver(function(){if(banner.isConnected)document.body.style.paddingBottom=(banner.offsetHeight+20)+'px';}).observe(banner);
+      if(window.ResizeObserver)new ResizeObserver(posicionarBanner).observe(banner);
+      window.addEventListener('load',posicionarBanner);
     }
   } catch (e) { /* banner é melhoria progressiva */ }
 

@@ -29,7 +29,7 @@ class CompactNewsPlayerTest(unittest.TestCase):
         self.assertNotIn('coluna-audio1', result)
         self.assertNotIn('tempos6e7', result)
         self.assertIn('leitor-noticias.css?v=20261216-botao-3d-premium', result)
-        self.assertIn('portal-extras.js?v=20261221-player-compacto', result)
+        self.assertIn('portal-extras.js?v=20261221-rodape-reserva', result)
         self.assertEqual(compact_news_player(result), result)
 
     def test_device_reader_unchanged_without_mp3(self):
