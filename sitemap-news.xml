@@ -492,16 +492,4 @@
       <news:keywords>Sombrio, Saúde</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:00:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos de 20 de dezembro a 20 de janeiro; urgências seguem em plantão</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
 </urlset>
