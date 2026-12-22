@@ -1,5 +1,41 @@
 [
  {
+  "slug": "camara-aprova-obsolescencia-programada-direito-reparo-pecas-cinco-anos",
+  "categoria": "brasil",
+  "titulo": "Câmara aprova lei contra obsolescência programada e garante peças por cinco anos",
+  "subtitulo": "Projeto que inclui o direito ao reparo no Código de Defesa do Consumidor segue para sanção presidencial; fabricante que limitar a vida útil do produto ou barrar conserto fora da rede autorizada comete prática abusiva, com multa de R$ 10 mil a R$ 50 mil",
+  "imagem": "/images/brasil-mundo-reparo-celular-oficina-pecas-obsolescencia-20261221-2200.webp",
+  "url": "/brasil-e-mundo/camara-aprova-obsolescencia-programada-direito-reparo-pecas-cinco-anos.html",
+  "audio": "/audios/camara-aprova-obsolescencia-programada-direito-reparo-pecas-cinco-anos.mp3",
+  "data": "2026-12-21T22:00:00-03:00",
+  "fonte": "Agência Câmara Notícias e UOL",
+  "fonte_url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/21/camara-aprova-projeto-que-pune-obsolescencia-programada-e-reforca-direito-ao-reparo.ghtm"
+ },
+ {
+  "slug": "ataque-israelense-deposito-onu-gaza-mata-tres-crianca-vespera-trump-eisenkot",
+  "categoria": "mundo",
+  "titulo": "Ataque israelense a depósito da ONU em Gaza mata três, incluindo criança, na véspera de encontro Trump-Eisenkot",
+  "subtitulo": "Defesa Civil de Gaza retirou os corpos de um homem, uma mulher e uma criança de armazém da UNRWA que abrigava deslocados; outros três homens morreram em ataque aéreo separado nesta segunda (21), um dia antes de o premiê israelense se reunir com Trump na Flórida",
+  "imagem": "/images/brasil-mundo-deposito-onu-gaza-destruido-tendas-deslocados-20261221-2200.webp",
+  "url": "/brasil-e-mundo/ataque-israelense-deposito-onu-gaza-mata-tres-crianca-vespera-trump-eisenkot.html",
+  "audio": "/audios/ataque-israelense-deposito-onu-gaza-mata-tres-crianca-vespera-trump-eisenkot.mp3",
+  "data": "2026-12-21T22:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/world/middle-east/israeli-shells-hit-un-warehouse-gaza-killing-three-gaza-civil-defence-says-2026-12-21/"
+ },
+ {
+  "slug": "casas-bahia-prejuizo-448-bilhoes-fecha-299-lojas-recuperacao-judicial",
+  "categoria": "economia",
+  "titulo": "Casas Bahia tem prejuízo de R$ 4,48 bilhões no trimestre e fecha 299 lojas",
+  "subtitulo": "Perda entre julho e setembro é quase nove vezes a de um ano antes; receita líquida caiu 37,7%, para R$ 4,28 bilhões, rede terminou o trimestre com 735 unidades e plano de recuperação judicial, para renegociar R$ 17,3 bilhões em dívidas, vence na quinta (24)",
+  "imagem": "/images/brasil-mundo-loja-fechada-porta-aco-cidade-casas-bahia-20261221-2200.webp",
+  "url": "/brasil-e-mundo/casas-bahia-prejuizo-448-bilhoes-fecha-299-lojas-recuperacao-judicial.html",
+  "audio": "/audios/casas-bahia-prejuizo-448-bilhoes-fecha-299-lojas-recuperacao-judicial.mp3",
+  "data": "2026-12-21T22:00:00-03:00",
+  "fonte": "UOL Economia e balanço do Grupo Casas Bahia",
+  "fonte_url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/balanco-casas-bahia-3t26.ghtm"
+ },
+ {
   "slug": "verao-comeca-el-nino-calor-acima-media-mais-chuva-sul-inmet-2026",
   "categoria": "brasil",
   "titulo": "Verão começa com El Niño: calor acima da média e mais chuva no Sul",
@@ -486,7 +522,7 @@
   "subtitulo": "Contagem foi interrompida a cerca de 21 minutos da decolagem no Texas; missão tenta pela primeira vez recuperar os dois estágios na mesma viagem",
   "imagem": "/images/brasil-mundo-foguete-starship-plataforma-vapor-texas-20261220-2235.webp",
   "url": "/brasil-e-mundo/spacex-adia-voo-16-starship-vazamento-plataforma-nova-tentativa-segunda.html",
-  "audio": "/audios/spacex-adia-voo-16-starship-vazamento-plataforma-nova-tentativa-segunda.mp3",
+  "audio": "/audios/spacex-adia-voo-16-starship-vazamento-plataforma-nova-tentativa-segunda-v2.mp3",
   "data": "2026-12-20T22:35:00-03:00",
   "fonte": "Reuters e SpaceX",
   "fonte_url": "https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/"
