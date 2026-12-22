@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/santa-catarina-gestao-mais-bem-avaliada-brasil-atlasintel-jorginho-mello.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T05:00:00-03:00</news:publication_date>
+      <news:title>Santa Catarina tem a gestão estadual mais bem avaliada do Brasil no ranking AtlasIntel; Jorginho Mello é o 4º governador mais aprovado</news:title>
+      <news:keywords>Santa Catarina, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-pm-prende-homem-trafico-bairro-sao-francisco-cocaina-maconha.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T05:00:00-03:00</news:publication_date>
+      <news:title>PM prende homem por tráfico de drogas no bairro São Francisco, em Sombrio, e apreende cocaína e maconha</news:title>
+      <news:keywords>Sombrio, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-casa-do-agricultor-centro-rua-angelo-rovaris-fundacoes-janeiro-2027.html</loc>
     <news:news>
       <news:publication>
