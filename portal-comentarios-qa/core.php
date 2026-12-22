@@ -9,13 +9,14 @@ final class PLComments {
         '/noticias/torres-selo-prata-nacional-compromisso-alfabetizacao-mec.html',
         '/noticias/santa-rosa-do-sul-escolas-municipais-formatura-9-anos.html',
     ];
+    private string $webRoot;
     public function __construct(private string $dir, string $root) {
         $real=realpath($dir); $web=realpath($root);
         if ($real===false || $web===false || $real===$web || str_starts_with($real, $web.'/')
             || !is_dir($real) || !is_writable($real) || (fileperms($real)&0077)!==0) {
             throw new RuntimeException('Armazenamento indisponível.');
         }
-        $this->dir=$real;
+        $this->dir=$real;$this->webRoot=$web;
     }
     private static function check(bool $ok, string $text, int $status=422): void {
         if (!$ok) throw new PLCError($text,$status);
@@ -65,16 +66,30 @@ final class PLComments {
         $parent=$c['parent']??'';
         return $parent===''||(($db[$parent]['status']??null)==='approved'&&($db[$parent]['path']??null)===$c['path']);
     }
+    private function eligible(string $path): bool {
+        $news=preg_match('~^/(?:noticias|brasil-e-mundo)/[a-z0-9-]+\.html$~D',$path)===1;
+        $column=preg_match('~^/[a-z0-9-]+/coluna-[a-z0-9-]+\.html$~D',$path)===1;
+        $special=$path==='/salvetti-gaivota.html';
+        if(!$news&&!$column&&!$special)return false;
+        $file=realpath($this->webRoot.$path);
+        if($file!==$this->webRoot.$path||!is_file($file)||filesize($file)>2097152)return false;
+        $h=file_get_contents($file);
+        if($h===false||!str_contains($h,'<link rel="canonical" href="https://portal.livresom.com'.$path.'">')||
+           !str_contains($h,'<meta property="og:type" content="article">'))return false;
+        return ($news&&str_contains($h,'<article class="artigo">'))||
+            ($column&&preg_match('~<main\b[^>]*\bdata-pl-column-audio\b~',$h)===1)||
+            ($special&&str_contains($h,'<main class="report">'));
+    }
     public function route(string $method,array $q,array $post,?array $user,string $csrf): array {
         if($method==='GET'&&self::string($q,'view')==='counts'){
             return $this->transaction(false,static function(array &$db):array{
-                $counts=array_fill_keys(self::PATHS,0);
-                foreach($db as $c) if(isset($counts[$c['path']])&&self::publishedRow($c,$db))++$counts[$c['path']];
+                $counts=[];
+                foreach($db as $c) if(self::publishedRow($c,$db))$counts[$c['path']]=($counts[$c['path']]??0)+1;
                 return ['counts'=>$counts];
             });
         }
         $path=self::string($q,'path');
-        self::check(in_array($path,self::PATHS,true),'Comentários indisponíveis nesta matéria.',404);
+        self::check($this->eligible($path),'Comentários indisponíveis nesta matéria.',404);
         $uid=self::string($user??[],'sub');
         $logged=$uid!=='';
         $admin=$logged && ($user['role']??'')==='admin';
@@ -124,7 +139,7 @@ final class PLComments {
                     self::check($c['status']!=='pending','Seu primeiro comentário já aguarda moderação.',409);
                     self::check($c['created']<=$now-20 || $c['status']==='rejected','Aguarde alguns segundos antes de comentar novamente.',429);
                 }
-                self::check($count<6 && count($db)<1000,'Limite do piloto atingido. Tente mais tarde.',429);
+                self::check($count<6 && count($db)<5000,'Limite de comentários atingido. Tente mais tarde.',429);
                 $id=bin2hex(random_bytes(16));
                 $db[$id]=['id'=>$id,'path'=>$path,'author'=>$uid,'authorAdmin'=>$admin,'name'=>self::name($user??[]),'body'=>$body,'status'=>$status,'created'=>$now,'reports'=>[],'parent'=>$parent,'votes'=>[]];
                 return ['status'=>$status];
@@ -145,7 +160,7 @@ final class PLComments {
                     self::check(in_array($duration,['24h','7d'],true),'Prazo de silêncio inválido.');
                     $until=$now+($duration==='24h'?86400:604800);
                     foreach($db as $key=>$row)if(($row['kind']??'')==='silence'&&$row['author']===$c['author'])unset($db[$key]);
-                    self::check(count($db)<1000,'Limite de moderação atingido.',429);
+                    self::check(count($db)<5000,'Limite de moderação atingido.',429);
                     $sid=bin2hex(random_bytes(16));
                     $db['silence:'.$sid]=['kind'=>'silence','id'=>$sid,'path'=>'','status'=>'silence','author'=>$c['author'],'name'=>self::name(['display'=>$c['name']]),'created'=>$now,'until'=>$until];
                     return ['ok'=>true];
@@ -173,15 +188,17 @@ final class PLComments {
                 }
                 return ['ok'=>true];
             }
-            $visible=[];$pending=[];$queue=[];
+            $visible=[];$pending=[];$queue=[];$globalQueue=[];
             foreach(array_reverse($db,true) as $c){
+                if($admin&&($c['status']==='pending'||($c['status']==='approved'&&($c['reports']??[])!==[])))
+                    $globalQueue[$c['path']]=($globalQueue[$c['path']]??0)+1;
                 if($c['path']!==$path) continue;
                 if(self::publishedRow($c,$db)) $visible[]=self::view($c,$uid)+['canReport'=>$logged && $c['author']!==$uid && !isset($c['reports'][$uid])];
                 if($logged && $c['author']===$uid && $c['status']==='pending') $pending[]=self::view($c,$uid);
                 if($admin && ($c['status']==='pending' || ($c['status']==='approved' && $c['reports']!==[]))) $queue[]=self::view($c,$uid)+['reports'=>count($c['reports'])];
             }
             return ['logged'=>$logged,'admin'=>$admin,'csrf'=>$logged?$csrf:null,'total'=>count($visible),'articleUp'=>count(array_filter($articleVotes,static fn($v)=>in_array(self::direction($v),self::REACTIONS,true))),'articleVote'=>$logged?self::direction($articleVotes[$uid]??null):null,'articleReactions'=>self::reactions($articleVotes),
-                'me'=>$logged?self::name($user??[]):null,'mutedUntil'=>$mutedUntil,'muted'=>$muted,'comments'=>array_slice($visible,0,120),'pending'=>$pending,'queue'=>array_slice($queue,0,30)];
+                'me'=>$logged?self::name($user??[]):null,'mutedUntil'=>$mutedUntil,'muted'=>$muted,'globalQueue'=>$globalQueue,'comments'=>array_slice($visible,0,120),'pending'=>$pending,'queue'=>array_slice($queue,0,30)];
         });
     }
     private function transaction(bool $write, callable $action): array {
@@ -193,14 +210,14 @@ final class PLComments {
             $db=[];
             if(is_file($file)){
                 $raw=file_get_contents($file);
-                if($raw===false || strlen($raw)>4000000) throw new RuntimeException('Arquivo indisponível.');
+                if($raw===false || strlen($raw)>8000000) throw new RuntimeException('Arquivo indisponível.');
                 $db=json_decode($raw,true,64,JSON_THROW_ON_ERROR);
                 if(!is_array($db)) throw new RuntimeException('Arquivo inválido.');
             }
             $out=$action($db);
             if($write){
                 $raw=json_encode($db,JSON_THROW_ON_ERROR|JSON_UNESCAPED_UNICODE);
-                if(strlen($raw)>4000000) throw new RuntimeException('Limite do armazenamento.');
+                if(strlen($raw)>8000000) throw new PLCError('Limite temporário do armazenamento.',429);
                 $tmp=tempnam($this->dir,'plc-');
                 if($tmp===false) throw new RuntimeException('Falha no armazenamento.');
                 try{

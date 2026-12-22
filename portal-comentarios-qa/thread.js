@@ -3,7 +3,7 @@
   const picker=window.LivreSomReactions;
   if(!panel||!d||!picker)return;
   const canonical=$('link[rel=canonical]'), u=canonical?new URL(canonical.href):null;
-  if(!u||u.pathname!==location.pathname)return;
+  if(!u||u.origin!==location.origin||(u.pathname!==location.pathname&&!(u.pathname==='/salvetti-gaivota.html'&&location.pathname==='/noticias/salvetti-gaivota.html')))return;
   const path=u.pathname, api='/conta.php?action=comments&path='+encodeURIComponent(path);
   const login='/conta.php?action=login&next='+encodeURIComponent(path+'#comentarios');
   const text=$('#qa-write'), form=$('#qa-compose'), stateMsg=$('#qa-status'), list=$('#qa-comments'), expand=new Set();
@@ -104,7 +104,12 @@
   function render(){
     const up=$('#qa-up span'), count=$('#qa-open span');
     up.textContent=data.articleUp;up.hidden=!data.articleUp;count.textContent=data.total;count.hidden=!data.total;
-    $('#plc-open-reactions').hidden=false;
+    const summary=$('#plc-open-reactions');summary.hidden=!data.articleUp;summary.replaceChildren();
+    if(data.articleUp){
+      const leading=picker.types.filter(([dir])=>data.articleReactions?.[dir]?.length).sort((a,b)=>data.articleReactions[b[0]].length-data.articleReactions[a[0]].length).slice(0,3);
+      for(const [dir] of leading)summary.append(picker.art(dir));
+      summary.append(node('span',String(data.articleUp)));
+    }
     const reactBtn=$('#qa-up');reactBtn.setAttribute('aria-pressed',String(!!data.articleVote));
     const glyph=reactBtn.querySelector('svg');let tag=reactBtn.querySelector('[data-emoji]');
     if(!tag){tag=node('span');tag.dataset.emoji='1';tag.setAttribute('aria-hidden','true');reactBtn.prepend(tag);}
@@ -121,6 +126,13 @@
         if(c.status==='pending')q.append(act('Aprovar','approve'),act('Rejeitar','reject'));
         else q.append(act('Ocultar','hide'),act('Manter visível','dismiss'));
         q.append(modMenu(c));
+      }
+      const globalEntries=Object.entries(data.globalQueue||{});
+      q.append(node('h3','Pendências em outras matérias'));
+      if(!globalEntries.some(([p,n])=>p!==path&&n>0))q.append(node('p','Nenhuma pendência fora desta matéria.'));
+      for(const [p,n] of globalEntries.filter(([p,n])=>p!==path&&n>0).slice(0,100)){
+        const link=node('a',p.split('/').pop().replace(/\.html$/,'').replaceAll('-',' ')+' ('+n+')');
+        link.href=p+'#comentarios';const line=node('p');line.append(link);q.append(line);
       }
       q.append(node('h3','Pessoas silenciadas'));
       if(!data.muted?.length)q.append(node('p','Nenhum leitor silenciado.'));
@@ -186,10 +198,19 @@
     }catch(e){$('#qa-share-status').textContent=e.message;}
     finally{saving=false;}
   });
-  $('#qa-share').addEventListener('click',async()=>{
+  const shareArticle=async()=>{
     if(navigator.share){try{await navigator.share({title:document.querySelector('h1')?.textContent,url:u.href});return;}catch(e){if(e.name==='AbortError')return;}}
     try{await navigator.clipboard.writeText(u.href);$('#qa-share-status').textContent='Link copiado.';}
     catch{window.prompt('Copie o link da matéria:',u.href);}
-  });
+  };
+  $('#qa-share').addEventListener('click',shareArticle);
+  // Sempre o símbolo universal, inclusive no botão já existente ao fim do texto.
+  const articleRoot=panel.closest('article')||panel.closest('main');
+  if(articleRoot)for(const a of articleRoot.querySelectorAll('.share-row a.whatsapp-share,a.cl-wpp-icone,a.report-share')){
+    const svg=$('#qa-share svg').cloneNode(true);a.replaceChildren(svg);
+    a.classList.add('pl-share-clean');a.setAttribute('aria-label','Compartilhar matéria');a.title='Compartilhar matéria';a.href=u.href;a.removeAttribute('target');
+    a.addEventListener('click',e=>{e.preventDefault();shareArticle();});
+  }
+
   if(location.hash==='#comentarios')open();
 })();

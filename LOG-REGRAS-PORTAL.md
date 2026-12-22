@@ -65,6 +65,12 @@ A conferência visual ocorre no [Portal LivreSom publicado](https://portal.livre
 
 **Referência visual refinada por Maikon em 19/12 às 18h44–18h45.** No player interno, manter tempo atual à esquerda da barra e duração total à direita, coração e velocidade no topo, apenas Recomeçar e Usar leitura do aparelho na linha inferior. Volume e voltar 15 s ficam acessíveis no menu da velocidade. Usar os assets editoriais versionados e os controles reais, sem alterar os botões do feed, a rádio ou o horóscopo. Aplicar a coluna de referência e as próximas notícias e colunas, sem migração do acervo.
 
+
+### Regra geral de Maikon — 22/12/2026, 09h02 (Brasília)
+- Todas as matérias internas (regionais, Brasil e Mundo e colunas) devem mostrar o player compacto editorial aprovado, inclusive quando um documento antigo ainda chama o endereço histórico do leitor. Esse endereço é apenas uma cópia mecânica idêntica do motor oficial; não pode voltar a renderizar o player glossy. O HTML editorial, texto, datas, URLs, áudio, acervo e capa/feed permanecem preservados. O cache da PWA deve resolver os dois endereços de script para a mesma versão do player.
+- A barra única de interação nas matérias é editorial e clean, sem brilho/3D: Curtir (toque longo para reações), Comentar, Compartilhar (somente símbolo universal, sem texto), Salvar e lista de reações reais quando houver. O compartilhamento abre a folha nativa do dispositivo para qualquer app; copiar link se não houver suporte. Botões antigos de compartilhamento no fim da matéria usam o mesmo símbolo e ação quando o recurso está ativo. O feed, serviços, rádio, horóscopo e listagens não ganham essa barra nem têm seus botões alterados.
+- Comentários em páginas canônicas de matérias existentes: leitura aberta, participação autenticada; primeiro comentário moderado, nome de exibição público comunicado, selo 🛡️ ADM atestado pelo servidor. Somente administração pode aprovar, rejeitar, ocultar/excluir, silenciar por 24h/7d e revogar. A fila geral de pendências aponta para as respectivas matérias, sem expor dados internos. Não publicar dados de teste ou editar papéis. O compartilhamento não é limitado ao WhatsApp.
+
 ## Ordem permanente de registro e publicação
 
 - Antes de atuar, sincronizar com a main, consultar as regras, ler o histórico pertinente e verificar a versão publicada. Não repetir etapas homologadas.

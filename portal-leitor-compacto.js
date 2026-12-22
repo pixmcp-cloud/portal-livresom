@@ -2,7 +2,23 @@
 (()=>{
 const column=document.querySelector('main[data-pl-column-audio]');
 const title=(column||document).querySelector(column?'h1':'main article h1'),article=column||title?.closest('article');
-if(!article||document.getElementById('pl-audio'))return;
+if(!article)return;
+// Ações de matéria: montagem única; nenhuma página de lista/feed entra neste caminho.
+const canonical=document.querySelector('link[rel="canonical"]');
+const canonicalPath=canonical?new URL(canonical.href,location.href).pathname:'';
+const alias=location.pathname==='/noticias/salvetti-gaivota.html'&&canonicalPath==='/salvetti-gaivota.html';
+const articleUrl=canonical&&new URL(canonical.href,location.href).origin===location.origin&&(canonicalPath===location.pathname||alias);
+const eligible=articleUrl&&document.querySelector('meta[property="og:type"][content="article"]')&&(
+ (article.matches('article.artigo')&&/^\/(?:noticias|brasil-e-mundo)\/[a-z0-9-]+\.html$/.test(canonicalPath))||
+ (column&&/^\/[a-z0-9-]+\/coluna-[a-z0-9-]+\.html$/.test(canonicalPath))||
+ (canonicalPath==='/salvetti-gaivota.html'&&article.closest('main.report')));
+if(eligible&&!document.querySelector('.qa-social')&&!document.querySelector('script[data-pl-conversa]')){
+ const social=document.createElement('script');social.src='/portal-comentarios-qa/mount.js?v=20261222-general1';social.dataset.plConversa='1';document.head.append(social);
+}
+if(document.getElementById('pl-audio'))return;
+if(!document.querySelector('link[href*="/portal-leitor-compacto.css"]')){
+ const css=document.createElement('link');css.rel='stylesheet';css.href='/portal-leitor-compacto.css?v=2';document.head.append(css);
+}
 const synth=window.speechSynthesis, supported=!!synth&&typeof SpeechSynthesisUtterance==='function';
 const content=article.querySelector('.artigo-corpo')||article;
 const parts=[title.textContent.trim(),...Array.from(content.querySelectorAll('p,h2,h3,li,blockquote')).filter(e=>!e.closest('figure,nav,.share-row,.source,.byline,.artigo-data,.report-share,.report-back,.pl-audio')&&!e.querySelector('p,li,blockquote')&&!/^Fonte:/i.test(e.textContent.trim())).map(e=>e.textContent.replace(/\s+/g,' ').trim()).filter(Boolean)];

@@ -1081,7 +1081,7 @@
     function ajustarCard() {
       var titulo = document.querySelector('.pl-recorded-heading strong');
       var textoTitulo = ehColuna ? '🎧 Ouça esta coluna' : (ehServico ? '🎧 Ouça o resumo' : '🎧 Ouça esta notícia');
-      if (titulo && titulo.textContent !== textoTitulo) titulo.textContent = textoTitulo;
+      if (titulo && !titulo.closest('#pl-audio.pl-player-editorial') && titulo.textContent !== textoTitulo) titulo.textContent = textoTitulo;
       var audio = document.querySelector('.pl-recorded audio');
       if (audio && audio.preload !== 'metadata') {
         audio.preload = 'metadata';

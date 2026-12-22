@@ -39,4 +39,16 @@ deny(fn()=>post($c,$q2,$a,'delete',['id'=>$id]),404,'delete cannot cross article
 post($c,$q,$a,'delete',['id'=>$id]);ok(get($c,$q,null)['total']===0,'delete removes root and replies');
 ok(get($c,$q2,null)['articleUp']===1,'other article unaffected');
 $r=json_encode(get($c,$q2,null));ok(!str_contains($r,'user-test')&&!str_contains($r,'adm-test'),'no provider identifiers');
+$reported=['path'=>'/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html'];
+ok(get($c,$reported,null)['logged']===false,'newly enabled news is public read-only');
+$column=['path'=>'/maikon/coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa.html'];
+ok(get($c,$column,null)['total']===0,'canonical column is eligible');
+deny(fn()=>get($c,['path'=>'/noticias/no-such-article.html'],null),404,'nonexistent article rejected');
+deny(fn()=>get($c,['path'=>'/index.html'],null),404,'homepage excluded');
+deny(fn()=>get($c,['path'=>'/noticias/../conta.php'],null),404,'path traversal rejected');
+deny(fn()=>get($c,['path'=>'/noticias/salvetti-gaivota.html'],null),404,'noncanonical duplicate rejected');
+ok(get($c,['path'=>'/salvetti-gaivota.html'],null)['total']===0,'canonical report eligible');
+post($c,$reported,$v,'add',['body'=>'Pendente de outra matéria']);
+ok(isset(get($c,$q,$a)['globalQueue'][$reported['path']]),'admin has global pending queue');
+ok(get($c,$q,null)['globalQueue']===[],'visitor has no global pending queue');
 echo "$n assertions passed\n";

@@ -6,6 +6,9 @@
   <FilesMatch "\.(html?|json|xml)$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
+  <FilesMatch "^(leitor-noticias|portal-leitor-compacto)\.js$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
   <Files "sw.js">
     Header set Cache-Control "no-cache, must-revalidate"
   </Files>
@@ -25,6 +28,9 @@
 # ?v= antigo para a versão atual, sem tocar nas 1.700+ páginas.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteRule ^leitor-noticias\.js$ /portal-leitor-compacto.js?v=2 [R=302,L]
+  RewriteCond %{QUERY_STRING} ^v=(?!2$).+
+  RewriteRule ^portal-leitor-compacto\.js$ /portal-leitor-compacto.js?v=2 [R=302,L]
   RewriteCond %{QUERY_STRING} ^v=(?!20261219-capa1$).+
   RewriteRule ^portal-extras\.js$ /portal-extras.js?v=20261219-capa1 [R=302,L]
 </IfModule>
