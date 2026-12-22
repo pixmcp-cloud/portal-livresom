@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 13:02:39 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:04:59 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio Saneamento faz 590 novas ligações de água e esgoto em 2026 e amplia rede na Raizeira</title>
+<link>https://portal.livresom.com/noticias/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira.html</guid>
+<pubDate>Tue, 22 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Sombrio</category>
+<description>Balanço da concessionária aponta 1.770 pessoas beneficiadas, 6.430 metros de rede de água e R$ 2,6 milhões investidos no esgotamento da Raizeira. A Sombrio Saneamento realizou 590 novas ligações de água e esgoto ao longo de 2026, beneficiando mais 1.770 pessoas no município, segundo o balanço anual da concessionária divulgado nesta terça-feira (22).</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira-20261222.webp" length="112808" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira-20261222.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Gaivota Saneamento faz 906 novas ligações de água em 2026; esgoto entra no plano de 2027</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027.html</guid>
+<pubDate>Tue, 22 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Balneário Gaivota</category>
+<description>Balanço da concessionária aponta 2.718 pessoas beneficiadas e 6.406 metros de rede nova; para 2027, a meta é avançar nas licenças do esgotamento sanitário. A Gaivota Saneamento realizou 906 novas ligações ao longo de 2026, beneficiando mais 2.718 pessoas com acesso à água tratada em Balneário Gaivota, segundo o balanço anual da concessionária.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027-20261222.webp" length="112868" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027-20261222.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Secretário de Meio Ambiente da Gaivota, Gerson Pimentel, responde moradores hoje às 20h no Sem Marcação</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-secretario-meio-ambiente-gerson-pimentel-sem-marcacao-hoje-20h.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-secretario-meio-ambiente-gerson-pimentel-sem-marcacao-hoje-20h.html</guid>
+<pubDate>Tue, 22 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Agenda</category>
+<category>Balneário Gaivota</category>
+<description>Programa da GAIVA TV recebe o secretário nesta terça-feira (22) para conversa sobre questões ambientais do município, com perguntas pelo chat ao vivo. O programa Sem Marcação, da GAIVA TV, recebe nesta terça-feira (22), às 20h, o secretário de Meio Ambiente de Balneário Gaivota, Gerson Pimentel, para uma conversa sobre as questões ambientais do município.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-secretario-meio-ambiente-gerson-pimentel-sem-marcacao-hoje-20h-20261222.webp" length="75048" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-secretario-meio-ambiente-gerson-pimentel-sem-marcacao-hoje-20h-20261222.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Praça Municipal de Timbé do Sul entra na etapa de acabamentos, com Rua Coberta e chafariz</title>
 <link>https://portal.livresom.com/noticias/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.html</link>
@@ -575,42 +611,6 @@
 <description>Aniversário da emancipação fecha a programação de fim de ano no Centro Comunitário Frei Adercide, depois do sábado de apresentações das escolas, Papai Noel e lançamento do livro comemorativo. ⏳ Validade deste serviço: programação dos 65 anos de São João do Sul neste domingo, 20 de dezembro de 2026 — missa em ação de graças às 8h, Festival Raízes durante o dia e show da Banda Evam às 16h (Prefeitura de São João do Sul). Depois de domingo, considere a programação encerrada.</description>
 <enclosure url="https://portal.livresom.com/images/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.webp" length="110704" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bom dia, AMESC: domingo de sol entre nuvens e temporais isolados à tarde em Sombrio e Balneário Gaivota — 20/12</title>
-<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-20.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-20.html</guid>
-<pubDate>Sun, 20 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Aviso amarelo do INMET vale até as 23h59 de hoje; Hard Roía decide na Gaivota, Natal Encantado se despede em Sombrio com Dazaranha e o serviço completo do dia. ⏳ Validade deste serviço: domingo, 20/12/2026, com aviso amarelo de tempestade do INMET até as 23h59 e observação da Defesa Civil de Santa Catarina para temporais isolados à tarde, até as 21h. Depois disso, confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-20.webp" length="44662" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-20.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá abre pregão de quase R$ 4,95 milhões para pavimentação e recapeamento de ruas; propostas até 8 de janeiro</title>
-<link>https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</guid>
-<pubDate>Sun, 20 Dec 2026 01:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Araranguá</category>
-<description>Registro de preços do Pregão Eletrônico 217/2026 prevê empresa de engenharia para asfalto com CBUQ e base em diversas ruas do município, sob demanda. ⏳ Validade deste aviso: propostas do Pregão Eletrônico 217/2026 até 8 de janeiro de 2027, às 8h45 (Portal Nacional de Contratações Públicas). Depois dessa data, considere o prazo encerrado e confira o resultado da licitação.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.webp" length="117212" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Arroio do Silva: princípio de incêndio em sistema de energia solar mobiliza bombeiros no Jardim Atlântico</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</guid>
-<pubDate>Sun, 20 Dec 2026 00:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Segurança</category>
-<category>Balneário Arroio do Silva</category>
-<description>Fogo começou na caixa de disjuntores de galpão em construção na Rua Agenor Joaquim Matos, na sexta-feira (18); trabalhadores e vizinhos controlaram as chamas e ninguém ficou ferido. Um princípio de incêndio em um galpão em construção mobilizou o Corpo de Bombeiros Militar de Araranguá na sexta-feira (18), por volta das 12h09, na Rua Agenor Joaquim Matos, no bairro Jardim Atlântico, em Balneário Arroio do Silva. As chamas atingiram a caixa de disjuntores e a fiação do quadro elétrico do sistema de energia solar do imóvel, de aproximadamente 700 metros quadrados.</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.webp" length="116696" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
