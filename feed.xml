@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:03:37 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:02:39 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Praça Municipal de Timbé do Sul entra na etapa de acabamentos, com Rua Coberta e chafariz</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.html</guid>
+<pubDate>Tue, 22 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Timbé do Sul</category>
+<description>Prefeitura mostra finalização da pavimentação em paver e arremates da obra no Centro; Rua Coberta tem 506,08 m² com cobertura de policarbonato. A revitalização da Praça Municipal de Timbé do Sul entrou na etapa de acabamentos, com a finalização da pavimentação em paver e os arremates finais da obra, segundo a Prefeitura nesta terça-feira (22).</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz-20261222.webp" length="111750" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz-20261222.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Jacinto Machado: Vanio de Melo é eleito presidente da Câmara por 5 votos a 4</title>
 <link>https://portal.livresom.com/noticias/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4.html</link>
@@ -599,18 +611,6 @@
 <description>Fogo começou na caixa de disjuntores de galpão em construção na Rua Agenor Joaquim Matos, na sexta-feira (18); trabalhadores e vizinhos controlaram as chamas e ninguém ficou ferido. Um princípio de incêndio em um galpão em construção mobilizou o Corpo de Bombeiros Militar de Araranguá na sexta-feira (18), por volta das 12h09, na Rua Agenor Joaquim Matos, no bairro Jardim Atlântico, em Balneário Arroio do Silva. As chamas atingiram a caixa de disjuntores e a fiação do quadro elétrico do sistema de energia solar do imóvel, de aproximadamente 700 metros quadrados.</description>
 <enclosure url="https://portal.livresom.com/images/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.webp" length="116696" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Meleiro: Novo Paraíso vence o Guarani de Torres nos pênaltis e é tetracampeão do Regional da LAVM</title>
-<link>https://portal.livresom.com/noticias/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.html</guid>
-<pubDate>Sat, 19 Dec 2026 23:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Meleiro</category>
-<description>Final de volta terminou empatada em 1 a 1 neste sábado (19), no Estádio Ézio Pelegrini, e o título foi decidido nas penalidades, com festa da torcida do Novo Paraíso. O Novo Paraíso, de Meleiro, é tetracampeão do Campeonato Regional da Liga Atlética Vale do Mampituba, a LAVM. A decisão foi neste sábado (19), no jogo de volta da final contra o Guarani, de Torres, no Estádio Ézio Pelegrini: empate em 1 a 1 no tempo normal e vitória do Novo Paraíso nas cobranças de pênaltis, segundo a Rádio Mampituba.</description>
-<enclosure url="https://portal.livresom.com/images/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.webp" length="118852" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

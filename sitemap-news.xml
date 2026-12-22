@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:00:00-03:00</news:publication_date>
+      <news:title>Praça Municipal de Timbé do Sul entra na etapa de acabamentos, com Rua Coberta e chafariz</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4.html</loc>
     <news:news>
       <news:publication>
@@ -466,18 +478,6 @@
       <news:publication_date>2026-12-20T14:00:00-03:00</news:publication_date>
       <news:title>Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas</news:title>
       <news:keywords>Balneário Gaivota, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:00:00-03:00</news:publication_date>
-      <news:title>Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento</news:title>
-      <news:keywords>Torres, Turismo</news:keywords>
     </news:news>
   </url>
 </urlset>
