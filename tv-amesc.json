@@ -2,21 +2,20 @@
   "version": 1,
   "items": [
     {
-      "platform": "facebook",
-      "id": "1816541509944308",
-      "title": "Mpox explicada: Renan Horisawa mostra como o vírus se transmite e evolui no corpo",
-      "source": "Renan Horisawa",
-      "city": "Brasil",
-      "published": "2026-12-18T18:07:03-03:00",
-      "origin": "editorial",
-      "embed": false,
-      "reviewed": true,
-      "destaque": true,
-      "byline": "Por Maikon Cristian — Portal LivreSom",
-      "description": "No vídeo, Renan Horisawa explica, passo a passo, como a mpox se transmite pelo contato com lesões e com objetos de quem está doente, como os sintomas evoluem ao longo dos dias e por que o nome da doença engana. Ele também cita a vacina no SUS para quem tem maior risco. Vídeo: Renan Horisawa.",
-      "thumbnail": "/images/capa-original-mpox-renan-horisawa-20261220.jpg",
-      "video_local": "/video/mpox-renan-horisawa-20261220.mp4",
-      "video_vertical": true
+      "platform": "youtube",
+      "id": "6Ju75ckYX2g",
+      "title": "Post Notícias | Dia 22 DE DEZEMBRO DE 2026",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-22T12:57:47+00:00",
+      "url": "https://www.youtube.com/watch?v=6Ju75ckYX2g",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "thumbnail": "/images/capa-video-yt-6Ju75ckYX2g.jpg",
+      "available": true
     },
     {
       "platform": "youtube",
@@ -48,6 +47,23 @@
       "description": "O desabafo da proprietária da loja Maria Bonita | Semijoias • Perfumes • Presentes viralizou nas redes sociais. Segundo a publicação original do Gaivota em Foco, o ponto comercial, no centro de Balneário Gaivota, foi invadido e furtado pela terceira vez em um intervalo de 2 meses. No vídeo, ela varre os cacos de vidro da vitrine quebrada e pergunta: “Até quando?”. Vídeo: Gaivota em Foco.",
       "thumbnail": "/images/capa-original-maria-bonita-furto-gaivota-20261218.jpg",
       "video_local": "/video/maria-bonita-furto-gaivota-20261218.mp4",
+      "video_vertical": true
+    },
+    {
+      "platform": "facebook",
+      "id": "1816541509944308",
+      "title": "Mpox explicada: Renan Horisawa mostra como o vírus se transmite e evolui no corpo",
+      "source": "Renan Horisawa",
+      "city": "Brasil",
+      "published": "2026-12-18T18:07:03-03:00",
+      "origin": "editorial",
+      "embed": false,
+      "reviewed": true,
+      "destaque": true,
+      "byline": "Por Maikon Cristian — Portal LivreSom",
+      "description": "No vídeo, Renan Horisawa explica, passo a passo, como a mpox se transmite pelo contato com lesões e com objetos de quem está doente, como os sintomas evoluem ao longo dos dias e por que o nome da doença engana. Ele também cita a vacina no SUS para quem tem maior risco. Vídeo: Renan Horisawa.",
+      "thumbnail": "/images/capa-original-mpox-renan-horisawa-20261220.jpg",
+      "video_local": "/video/mpox-renan-horisawa-20261220.mp4",
       "video_vertical": true
     },
     {
@@ -466,7 +482,7 @@
       "thumbnail": "/images/capa-video-yt-e9MeCYhnihs.jpg"
     }
   ],
-  "checked_at": "2026-12-19T23:26:33.067781+00:00",
+  "checked_at": "2026-12-22T13:16:01.518256+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -474,5 +490,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 1
 }

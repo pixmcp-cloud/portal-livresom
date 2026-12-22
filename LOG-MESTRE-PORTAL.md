@@ -285,3 +285,5 @@
 - Capas inéditas foto-realistas conferidas por conteúdo (agentes federais com caixas de documentos em prédio de escritórios; sistema Patriot em base no deserto ao amanhecer; consumidora com calculadora em supermercado), sem repetir capa do site/Instagram. Áudios MP3 na voz exclusiva Astonished Cello (avocado_v2:vd2_suave_cello conferida no retorno do TTS), sino 3s + narração imediata 1.15x, fechamento "Narração: repórter do Portal LivreSom.".
 - Travas mecânicas zeradas no HTML novo: player antigo ('Ouça esta notícia', 'Usar leitura do aparelho', 'Recomeçar') = 0 e código cru escapado ('&lt;style', '&lt;div', '&lt;h2') = 0 nas 3 matérias; player compacto novo presente nas 3.
 - Validações com saída zero: portal_identity --check PASS (805 páginas) e editorial_municipal PASS. brasil-mundo.json com 1.062 registros, área e sitemap atualizados; conferência ao vivo e IndexNow na execução.
+
+- 22/12/2026 10:16:01 BRT — TV AMESC automático: 1 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
