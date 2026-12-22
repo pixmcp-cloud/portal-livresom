@@ -1,5 +1,41 @@
 [
  {
+  "slug": "mendonca-autoriza-inquerito-hugo-motta-caso-master-emprestimo-22-milhoes",
+  "categoria": "brasil",
+  "titulo": "Mendonça autoriza inquérito contra Hugo Motta no caso Master; empréstimo de R$ 22 milhões está no centro",
+  "subtitulo": "Ministro do STF acatou pedido da Polícia Federal, com aval da PGR, para investigar a relação do presidente da Câmara com Daniel Vorcaro; Motta diz que a apuração comprovará a correção de sua conduta",
+  "imagem": "/images/brasil-mundo-congresso-nacional-brasilia-entardecer-hugo-motta-20261222-0600.webp",
+  "url": "/brasil-e-mundo/mendonca-autoriza-inquerito-hugo-motta-caso-master-emprestimo-22-milhoes.html",
+  "audio": "/audios/mendonca-autoriza-inquerito-hugo-motta-caso-master-emprestimo-22-milhoes.mp3",
+  "data": "2026-12-22T06:00:00-03:00",
+  "fonte": "UOL e Agência Brasil",
+  "fonte_url": "https://noticias.uol.com.br/colunas/fabio-serapiao/2026/12/21/mendonca-autoriza-investigacao-contra-hugo-motta-sobre-relacao-com-vorcaro.htm"
+ },
+ {
+  "slug": "onu-catherine-pollard-primeira-mulher-comando-interina-dois-meses",
+  "categoria": "mundo",
+  "titulo": "ONU terá mulher no comando pela primeira vez em 81 anos, mas só por dois meses",
+  "subtitulo": "Conselho de Segurança recomendou por aclamação a guianense Catherine Pollard como secretária-geral interina de 1º de janeiro a 28 de fevereiro de 2027, após impasse para escolher o sucessor de António Guterres; Assembleia Geral ainda precisa aprovar",
+  "imagem": "/images/brasil-mundo-sede-onu-nova-york-bandeiras-catherine-pollard-20261222-0600.webp",
+  "url": "/brasil-e-mundo/onu-catherine-pollard-primeira-mulher-comando-interina-dois-meses.html",
+  "audio": "/audios/onu-catherine-pollard-primeira-mulher-comando-interina-dois-meses.mp3",
+  "data": "2026-12-22T06:00:00-03:00",
+  "fonte": "ONU News e Associated Press",
+  "fonte_url": "https://news.un.org/pt/story/2026/12/1855227"
+ },
+ {
+  "slug": "conta-luz-horario-tarifa-hora-certa-92-por-cento-pico-aneel",
+  "categoria": "economia",
+  "titulo": "Conta de luz por horário pode custar 92% mais no pico; veja quem entra na Tarifa Hora Certa",
+  "subtitulo": "Nova modalidade aprovada pela Aneel terá três preços nos dias úteis e alcançará 5,7 milhões de unidades até 2031; simulação mostra kWh de R$ 0,75 fora de ponta e R$ 1,73 no horário mais caro",
+  "imagem": "/images/brasil-mundo-medidor-energia-casa-lampada-conta-luz-20261222-0600.webp",
+  "url": "/brasil-e-mundo/conta-luz-horario-tarifa-hora-certa-92-por-cento-pico-aneel.html",
+  "audio": "/audios/conta-luz-horario-tarifa-hora-certa-92-por-cento-pico-aneel.mp3",
+  "data": "2026-12-22T06:00:00-03:00",
+  "fonte": "Aneel e Broadcast",
+  "fonte_url": "https://investalk.bb.com.br/radar/aneel-aprova-tarifa-hora-certa-que-pode-atingir-57-milhoes-de-unidades-consumidores"
+ },
+ {
   "slug": "camara-aprova-obsolescencia-programada-direito-reparo-pecas-cinco-anos",
   "categoria": "brasil",
   "titulo": "Câmara aprova lei contra obsolescência programada e garante peças por cinco anos",
