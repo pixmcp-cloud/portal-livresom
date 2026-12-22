@@ -130,3 +130,6 @@
 - O leitor anterior montava o card grande e dependia de outro script para compactar. O novo leitor já monta o compacto, inclusive no fallback de voz do aparelho, sem carregar CSS/JS antigos nas páginas que adotam o componente.
 - Aplicação inicial: Viagem Segura PMSC; preservados MP3, capa, texto, SEO e os links oficiais das lojas. Geração das próximas matérias e colunas aponta para o mesmo componente; sem migração do acervo. A trava rejeita mistura de classes de assets antigos e novos nos caminhos atualizados. Capa, feed, rádio e horóscopo não alterados nesta etapa.
 - Antes de publicar: 7 testes de gerador, testes de rotas regional, Brasil e Mundo e coluna, teste de reprodução e fallback no navegador de QA e validadores oficiais com zero regressões de data. Conferir a página pública após a implantação.
+
+## 2026-12-22 01:18 (Brasília) — Conferência pública do player (Lia)
+- Implantação 6af59b452 confirmada por igualdade de bytes dos dois assets, HTML da Viagem Segura e home. No navegador, player compacto de 48 px sem assets antigos; MP3 reproduziu e pausou (74 s), capa e cards carregados, sem HTML cru visível, dois links oficiais PMSC mantidos. Feed e acervo não migrados.
