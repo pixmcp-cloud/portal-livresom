@@ -213,3 +213,8 @@
 - Validação local: PHP 8.4 lint, testes de moderação/CSRF/permissões/privacidade/isolamento, JavaScript syntax, portal_identity (801 páginas), editorial_municipal e verify_portal (464 notícias, 467 HTML, 0 regressões novas). Feed/index sem diff. Arte WebP preservada byte a byte no pacote do seletor, sem requisições extras.
 - Candidato pronto à publicação controlada; validar resposta pública anônima e conta administrativa real depois do deploy. Não declarar piloto público liberado antes da homologação.
 - Reconciliação: d64578c restaurou também as entradas recentes do Log e as três URLs válidas de Brasil e Mundo, sem a URL de notícia vencida; mantida integralmente essa revisão. Apenas componentes do piloto, duas matérias e este registro no diff final.
+
+## 2026-12-22 08:47 (Brasília) — LIA · homologação real do piloto privado
+- Publicação 83deaef conferida no site oficial; visitante não tem acesso às duas matérias em modo de teste. Login Google real do titular confirmado nesta rodada; acesso ao Control Center existe, mas o endpoint privado exigia exclusivamente o papel literal `admin` e devolvia 404 ao titular.
+- Correção: apenas no piloto, aplicar o mesmo critério administrativo de conta autenticada do Control Center (papel admin ou autoria administrativa do titular já reconhecida pelo servidor). Nenhum papel persistido, selo, perfil, feed, player, matéria ou permissão de outros módulos alterado. Moderação continua restrita; visitante, leitor e demais colunistas continuam excluídos.
+- PHP 8.4 lint OK e 6/6 casos do predicado real passaram (visitante, leitor, outro colunista, dois identificadores estabelecidos do titular e admin). Validação de armazenamento e moderação em produção pendente do deploy deste ajuste; sem liberação pública.

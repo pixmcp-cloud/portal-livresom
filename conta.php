@@ -30,7 +30,9 @@ function ls_published_column_favorite(string $root,string $path):?array{
 }
 $profile=[];if($user){try{$profile=ls_profile_read($base,$user['sub']);}catch(Throwable $e){$profile=[];}}
 if($action==='comments'){
- if(!$user||($user['role']??'')!=='admin')ls_json(['error'=>'Piloto privado de comentários.'],404);
+ // Mesmo titular administrativo reconhecido pelo Control Center; não altera papéis da conta.
+ $pilotAdmin=$user!==null&&(($user['role']??'')==='admin'||in_array($user['author']??'',['maikon','maikon-cristian'],true));
+ if(!$pilotAdmin)ls_json(['error'=>'Piloto privado de comentários.'],404);
  $parent=realpath(dirname($base));$web=realpath(dirname(__DIR__));
  if($parent===false||$web===false||$parent===$web||str_starts_with($parent,$web.'/'))ls_json(['error'=>'Armazenamento indisponível.'],503);
  $storage=$parent.'/livresom-comments-admin-qa-v1';
@@ -38,7 +40,7 @@ if($action==='comments'){
  if(!is_dir($storage)&&!@mkdir($storage,0700)&&!is_dir($storage))ls_json(['error'=>'Armazenamento indisponível.'],503);
  define('PL_COMMENTS_CONTEXT',true);
  require __DIR__.'/portal-comentarios-qa/dispatch.php';
- $viewer=['sub'=>$user['sub'],'role'=>$user['role']??null,'display'=>trim((string)($profile['name']??''))!==''?$profile['name']:($user['name']??'')];
+ $viewer=['sub'=>$user['sub'],'role'=>'admin','display'=>trim((string)($profile['name']??''))!==''?$profile['name']:($user['name']??'')];
  $commentCsrf=is_string($_SESSION['csrf']??null)?$_SESSION['csrf']:'';
  if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
  pl_comments_dispatch($viewer,$commentCsrf,$storage,__DIR__);
