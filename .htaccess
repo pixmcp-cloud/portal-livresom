@@ -6,40 +6,23 @@
   <FilesMatch "\.(html?|json|xml)$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
-  <FilesMatch "^(leitor-noticias|portal-leitor-compacto|portal-nav)\.js$">
-    Header set Cache-Control "no-cache, must-revalidate"
-  </FilesMatch>
-  <FilesMatch "^(mount|reaction-picker|thread)\.js$">
-    Header set Cache-Control "no-cache, must-revalidate"
-  </FilesMatch>
   <Files "sw.js">
     Header set Cache-Control "no-cache, must-revalidate"
   </Files>
   <!-- portal-extras.js muda sem trocar o ?v= de 1.700+ páginas antigas:
        sem revalidar, o celular serve a versão velha do cache e o banner
        do rodapé volta a ser só texto (Maikon, 19/12/2026 16:58). -->
-  <FilesMatch "^(portal-extras|portal-capa-editorial|portal-capa-campanha|portal-destaque-coluna)\.(js|css)$">
+  <Files "portal-extras.js">
     Header set Cache-Control "no-cache, must-revalidate"
-  </FilesMatch>
-  <FilesMatch "\.(html?|json|xml)$">
-    Header set Pragma "no-cache"
-    Header set Expires "0"
-  </FilesMatch>
+  </Files>
 </IfModule>
 # Versões antigas do portal-extras.js ficam presas no cache da hospedagem
 # por ?v= (cada versão serve o arquivo da época dela). Redireciona qualquer
 # ?v= antigo para a versão atual, sem tocar nas 1.700+ páginas.
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteCond %{QUERY_STRING} ^v=(?!20261222-feedback2$).+
-  RewriteRule ^portal-comentarios-qa/(mount|reaction-picker)\.js$ /portal-comentarios-qa/$1.js?v=20261222-feedback2 [R=302,L]
-  RewriteCond %{QUERY_STRING} ^v=(?!20261222-direto1$).+
-  RewriteRule ^portal-comentarios-qa/thread\.js$ /portal-comentarios-qa/thread.js?v=20261222-direto1 [R=302,L]
-  RewriteRule ^leitor-noticias\.js$ /portal-leitor-compacto.js?v=4 [R=302,L]
-  RewriteCond %{QUERY_STRING} ^v=(?!4$).+
-  RewriteRule ^portal-leitor-compacto\.js$ /portal-leitor-compacto.js?v=4 [R=302,L]
-  RewriteCond %{QUERY_STRING} ^v=(?!20261222-artigo-feedback2$).+
-  RewriteRule ^portal-nav\.js$ /portal-nav.js?v=20261222-artigo-feedback2 [R=302,L]
-  RewriteCond %{QUERY_STRING} ^v=(?!20261222-artigo-feedback2$).+
-  RewriteRule ^portal-extras\.js$ /portal-extras.js?v=20261222-artigo-feedback2 [R=302,L]
+  RewriteCond %{QUERY_STRING} ^v=(?!20261219-rodapeimg1$).+
+  RewriteRule ^portal-extras\.js$ /portal-extras.js?v=20261219-rodapeimg1 [R=302,L]
 </IfModule>
+
+AddType text/vtt .vtt
