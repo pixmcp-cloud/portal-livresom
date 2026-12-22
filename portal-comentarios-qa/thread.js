@@ -47,11 +47,25 @@
   }
   $('#plc-close-reactions').addEventListener('click',()=>reactions.close());
   $('#plc-open-reactions').addEventListener('click',()=>showReactions(data.articleReactions,'Reações à matéria'));
+  const dateLabel=t=>new Date(t*1000).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
+  function adminBadge(){
+    const badge=node('span','🛡️ ADM','qa-admin-badge');badge.title='Administrador do Portal LivreSom';
+    badge.style.cssText='display:inline-block;margin-left:6px;padding:2px 6px;border:1px solid currentColor;border-radius:999px;font-size:.72em;font-weight:700;vertical-align:middle';
+    return badge;
+  }
+  function modMenu(c){
+    const menu=node('details',undefined,'qa-moderation-menu'), label=node('summary','🛡️ Moderar');
+    label.style.cursor='pointer';menu.append(label);
+    if(c.status==='approved')menu.append(action('Ocultar',()=>{if(confirm('Ocultar este comentário da conversa?'))submit('hide',{id:c.id},'Comentário ocultado.');}));
+    menu.append(action('Excluir',()=>{if(confirm('Excluir definitivamente este comentário e suas respostas?'))submit('delete',{id:c.id},'Comentário excluído.');}));
+    if(c.canSilence)for(const [duration,label] of [['24h','24 horas'],['7d','7 dias']])menu.append(action('Silenciar '+label,()=>{if(confirm('Silenciar '+c.name+' por '+label+' nas interações do piloto?'))submit('silence',{id:c.id,duration},'Leitor silenciado.');}));
+    return menu;
+  }
   function row(c,root=c.id){
     const li=node('li',undefined,'qa-comment'), avatar=node('div',c.name.slice(0,1),'qa-avatar'), main=node('div',undefined,'qa-comment-main'),
       bubble=node('div',undefined,'qa-bubble'), actions=node('div',undefined,'qa-comment-actions');
     li.dataset.id=c.id;avatar.setAttribute('aria-hidden','true');
-    bubble.append(node('strong',c.name),node('p',c.body));actions.append(node('time',ago(c.created)));
+    const author=node('strong',c.name);if(c.isAdmin)author.append(adminBadge());bubble.append(author,node('p',c.body));actions.append(node('time',ago(c.created)));
     if(c.status==='pending')actions.append(node('span','Aguardando moderação · visível só para você e a moderação'));
     if(c.status==='approved'&&data.logged){
       const b=node('button',undefined,'qa-vote');b.type='button';b.dataset.vote='up';
@@ -63,7 +77,7 @@
       if(c.canReport)actions.append(action('Denunciar',()=>submit('report',{id:c.id},'Denúncia recebida.')));
     }else if(c.up)actions.append(node('span',c.up+' curtida(s)'));
     if(c.up)actions.append(action('Ver reações',()=>showReactions(c.reactions,'Reações ao comentário')));
-    if(data.admin&&c.status==='approved')actions.append(action('Ocultar comentário',()=>{if(confirm('Ocultar este comentário da conversa?'))submit('hide',{id:c.id},'Comentário ocultado.');}));
+    if(data.admin&&c.status==='approved')actions.append(modMenu(c));
     main.append(bubble,actions);
     if(!c.parent&&c.status==='approved'){
       const children=[...data.comments,...data.pending].filter(x=>x.parent===c.id);
@@ -82,7 +96,9 @@
     form.hidden=!data.logged;$('#qa-demo-login').hidden=data.logged;
     if(reply&&!data.comments.some(x=>x.id===reply.id)){reply=null;}
     $('#qa-reply-to').hidden=!reply;$('#qa-reply-to span').textContent=reply?'Respondendo a '+reply.name:'';
-    text.placeholder=reply?'Escreva uma resposta…':'Escreva um comentário…';$('#qa-send').disabled=busy||!text.value.trim()||data.pending.length>0;
+    const muted=data.mutedUntil>Date.now()/1000;text.disabled=muted;
+    text.placeholder=muted?'Silenciado até '+dateLabel(data.mutedUntil):reply?'Escreva uma resposta…':'Escreva um comentário…';
+    $('#qa-send').disabled=muted||busy||!text.value.trim()||data.pending.length>0;
   }
   function render(){
     const up=$('#qa-up span'), count=$('#qa-open span');
@@ -99,10 +115,17 @@
     if(data.admin){
       q.append(node('h3','Fila de moderação'));if(!data.queue.length)q.append(node('p','Nada aguardando revisão.'));
       for(const c of data.queue){
-        q.append(node('p',c.name+' · '+c.body));
+        const summary=node('p',c.name+' · '+c.body);if(c.isAdmin)summary.append(adminBadge());q.append(summary);
         const act=(label,op)=>action(label,()=>submit(op,{id:c.id},'Fila atualizada.'));
         if(c.status==='pending')q.append(act('Aprovar','approve'),act('Rejeitar','reject'));
         else q.append(act('Ocultar','hide'),act('Manter visível','dismiss'));
+        q.append(modMenu(c));
+      }
+      q.append(node('h3','Pessoas silenciadas'));
+      if(!data.muted?.length)q.append(node('p','Nenhum leitor silenciado.'));
+      for(const person of data.muted??[]){
+        q.append(node('p',person.name+' · até '+dateLabel(person.until)));
+        q.append(action('Retirar silêncio',()=>submit('unsilence',{id:person.id},'Silêncio retirado.')));
       }
     }
     composer();

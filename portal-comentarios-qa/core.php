@@ -53,6 +53,8 @@ final class PLComments {
         $votes=$c['votes']??[];
         return array_intersect_key($c,array_flip(['id','name','body','status','created','parent']))+[
             'mine'=>$uid!==''&&$c['author']===$uid,
+            'isAdmin'=>($c['authorAdmin']??false)===true,
+            'canSilence'=>$uid!==''&&$c['author']!==$uid&&($c['authorAdmin']??false)!==true,
             'up'=>count(array_filter($votes,static fn($v)=>in_array(self::direction($v),self::REACTIONS,true))),
             'reactions'=>self::reactions($votes),
             'vote'=>$uid!==''?self::direction($votes[$uid]??null):null,
@@ -81,11 +83,26 @@ final class PLComments {
         if ($method==='POST'){
             self::check($logged,'Entre na sua conta para continuar.',401);
             self::check($csrf!=='' && hash_equals($csrf,self::string($post,'csrf')),'Sessão vencida. Reabra os comentários.',403);
-            self::check(in_array($op,['add','vote','article_vote','report','approve','reject','hide','dismiss'],true),'Ação inválida.');
-            if(in_array($op,['approve','reject','hide','dismiss'],true)) self::check($admin,'Apenas a moderação pode realizar esta ação.',403);
+            self::check(in_array($op,['add','vote','article_vote','report','approve','reject','hide','dismiss','delete','silence','unsilence'],true),'Ação inválida.');
+            if(in_array($op,['approve','reject','hide','dismiss','delete','silence','unsilence'],true)) self::check($admin,'Apenas a moderação pode realizar esta ação.',403);
         }
         return $this->transaction($method==='POST',static function (array &$db) use($path,$uid,$logged,$admin,$csrf,$op,$post,$user): array {
             $now=time();
+            $muted=[];$mutedUntil=0;
+            foreach($db as $key=>$row){
+                if(($row['kind']??'')!=='silence')continue;
+                if(($row['until']??0)<=$now){if($op!=='list')unset($db[$key]);continue;}
+                if($row['author']===$uid)$mutedUntil=(int)$row['until'];
+                if($admin)$muted[]=['id'=>$row['id'],'name'=>self::name(['display'=>$row['name']]),'until'=>(int)$row['until']];
+            }
+            if($mutedUntil>$now){
+                self::check($op!=='add'&&(!in_array($op,['vote','article_vote'],true)||self::string($post,'vote')===''),'Você está silenciado temporariamente. Ainda pode ler e denunciar.',403);
+            }
+            if($op==='unsilence'){
+                $id=self::string($post,'id');$key='silence:'.$id;
+                self::check(($db[$key]['kind']??'')==='silence','Silêncio não encontrado.',404);
+                unset($db[$key]);return ['ok'=>true];
+            }
             $articleKey='article:'.$path;
             $articleVotes=$db[$articleKey]['votes']??[];
             if($op==='article_vote'){
@@ -101,15 +118,15 @@ final class PLComments {
                 $parent=self::string($post,'parent');
                 if($parent!=='') self::check(($db[$parent]['path']??null)===$path && ($db[$parent]['status']??null)==='approved' && empty($db[$parent]['parent']),'Conversa indisponível.',404);
                 foreach($db as $c){
-                    if($c['author']!==$uid) continue;
+                    if(isset($c['kind'])||$c['author']!==$uid) continue;
                     if($c['created']>$now-3600) ++$count;
-                    if(in_array($c['status'],['approved','hidden'],true)) $status='approved';
+                    if($c['status']==='approved') $status='approved';
                     self::check($c['status']!=='pending','Seu primeiro comentário já aguarda moderação.',409);
                     self::check($c['created']<=$now-20 || $c['status']==='rejected','Aguarde alguns segundos antes de comentar novamente.',429);
                 }
                 self::check($count<6 && count($db)<1000,'Limite do piloto atingido. Tente mais tarde.',429);
                 $id=bin2hex(random_bytes(16));
-                $db[$id]=['id'=>$id,'path'=>$path,'author'=>$uid,'name'=>self::name($user??[]),'body'=>$body,'status'=>$status,'created'=>$now,'reports'=>[],'parent'=>$parent,'votes'=>[]];
+                $db[$id]=['id'=>$id,'path'=>$path,'author'=>$uid,'authorAdmin'=>$admin,'name'=>self::name($user??[]),'body'=>$body,'status'=>$status,'created'=>$now,'reports'=>[],'parent'=>$parent,'votes'=>[]];
                 return ['status'=>$status];
             }
             if($op!=='list'){
@@ -117,6 +134,22 @@ final class PLComments {
                 self::check(isset($db[$id]) && $db[$id]['path']===$path,'Comentário não encontrado.',404);
                 $c=&$db[$id];
                 self::check(!isset($c['kind']),'Comentário não encontrado.',404);
+                if($op==='delete'){
+                    // Exclusão definitiva de conteúdo e respostas; somente moderação.
+                    if(empty($c['parent']))foreach($db as $childId=>$child)if(($child['parent']??'')===$id&&($child['path']??'')===$path)unset($db[$childId]);
+                    unset($db[$id]);return ['ok'=>true];
+                }
+                if($op==='silence'){
+                    self::check($c['author']!==$uid&&($c['authorAdmin']??false)!==true,'Não é possível silenciar um moderador ou a própria conta.',403);
+                    $duration=self::string($post,'duration');
+                    self::check(in_array($duration,['24h','7d'],true),'Prazo de silêncio inválido.');
+                    $until=$now+($duration==='24h'?86400:604800);
+                    foreach($db as $key=>$row)if(($row['kind']??'')==='silence'&&$row['author']===$c['author'])unset($db[$key]);
+                    self::check(count($db)<1000,'Limite de moderação atingido.',429);
+                    $sid=bin2hex(random_bytes(16));
+                    $db['silence:'.$sid]=['kind'=>'silence','id'=>$sid,'path'=>'','status'=>'silence','author'=>$c['author'],'name'=>self::name(['display'=>$c['name']]),'created'=>$now,'until'=>$until];
+                    return ['ok'=>true];
+                }
                 if($op==='vote'){
                     self::check(self::publishedRow($c,$db),'Comentário não encontrado.',404);
                     $wanted=self::string($post,'vote');
@@ -148,7 +181,7 @@ final class PLComments {
                 if($admin && ($c['status']==='pending' || ($c['status']==='approved' && $c['reports']!==[]))) $queue[]=self::view($c,$uid)+['reports'=>count($c['reports'])];
             }
             return ['logged'=>$logged,'admin'=>$admin,'csrf'=>$logged?$csrf:null,'total'=>count($visible),'articleUp'=>count(array_filter($articleVotes,static fn($v)=>in_array(self::direction($v),self::REACTIONS,true))),'articleVote'=>$logged?self::direction($articleVotes[$uid]??null):null,'articleReactions'=>self::reactions($articleVotes),
-                'comments'=>array_slice($visible,0,120),'pending'=>$pending,'queue'=>array_slice($queue,0,30)];
+                'mutedUntil'=>$mutedUntil,'muted'=>$muted,'comments'=>array_slice($visible,0,120),'pending'=>$pending,'queue'=>array_slice($queue,0,30)];
         });
     }
     private function transaction(bool $write, callable $action): array {
