@@ -110,3 +110,8 @@
 ## 2026-12-22 00:45 (Brasília) — Correção player compacto (Muse)
 - Maikon apontou player antigo na matéria Viagem Segura PMSC. Causa: página publicada sem os assets do player compacto (portal-player-editorial.css/js), só leitor-noticias. Corrigida com tools/portal_player_noticia.py, sem tocar estrutura/identidade.
 - Auditoria últimas 24h: 76 páginas noticias/brasil-e-mundo, 19 sem player compacto — todas corrigidas (balneabilidade, mpsc loteamentos, pet gaivota, praia das gaivotas pavimentação, natal dunas, camerata, arroio calendário, pregão vigilantes, jacinto seletivo, gaivota saúde horários, decoração natal gaivota, natal torres, família acolhedora, crocheteiras, defesa civil temporais, farmácias antonelli, sombrio seletivos, criciúma colisão sc-108, viagem segura pmsc).
+
+## 2026-12-22 00:47 (Brasília) — Correção código cru Viagem Segura (Muse)
+- Maikon apontou código HTML escapado visível ao leitor na matéria Viagem Segura PMSC (bloco de cards publicado como &lt;style&gt;/&lt;div&gt; dentro de &lt;p&gt;). Desescapado só esse bloco; cards renderizam. Main conferida idêntica ao local antes do fix.
+- Auditoria código cru escapado (&lt;style/&lt;div class) em noticias/ e brasil-e-mundo/: só essa matéria afetada.
+- Trava adicionada às rotinas de publicação: buscar &lt;style/&lt;div visível no HTML novo antes de publicar; achou, bloquear e corrigir.
