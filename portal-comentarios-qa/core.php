@@ -181,7 +181,7 @@ final class PLComments {
                 if($admin && ($c['status']==='pending' || ($c['status']==='approved' && $c['reports']!==[]))) $queue[]=self::view($c,$uid)+['reports'=>count($c['reports'])];
             }
             return ['logged'=>$logged,'admin'=>$admin,'csrf'=>$logged?$csrf:null,'total'=>count($visible),'articleUp'=>count(array_filter($articleVotes,static fn($v)=>in_array(self::direction($v),self::REACTIONS,true))),'articleVote'=>$logged?self::direction($articleVotes[$uid]??null):null,'articleReactions'=>self::reactions($articleVotes),
-                'mutedUntil'=>$mutedUntil,'muted'=>$muted,'comments'=>array_slice($visible,0,120),'pending'=>$pending,'queue'=>array_slice($queue,0,30)];
+                'me'=>$logged?self::name($user??[]):null,'mutedUntil'=>$mutedUntil,'muted'=>$muted,'comments'=>array_slice($visible,0,120),'pending'=>$pending,'queue'=>array_slice($queue,0,30)];
         });
     }
     private function transaction(bool $write, callable $action): array {

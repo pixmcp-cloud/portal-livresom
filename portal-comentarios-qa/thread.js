@@ -9,7 +9,7 @@
   const text=$('#qa-write'), form=$('#qa-compose'), stateMsg=$('#qa-status'), list=$('#qa-comments'), expand=new Set();
   let data, reply=null, busy=false, saves, saving=false;
   const node=(tag,value,cls)=>{const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;return e;};
-  const action=(label,fn,cls)=>{const b=node('button',label,cls);b.type='button';b.addEventListener('click',fn);return b;};
+  const action=(label,fn,cls)=>{const b=node('button',label,cls);b.type='button';b.setAttribute('aria-label',label);b.addEventListener('click',fn);return b;};
   const msg=s=>stateMsg.textContent=s;
   async function json(url,body){
     const r=await fetch(url,{credentials:'same-origin',cache:'no-store',...(body?{method:'POST',body:new URLSearchParams(body)}:{})});
@@ -18,7 +18,7 @@
     return j;
   }
   const ago=t=>{const m=Math.max(0,Math.floor(Date.now()/60000-t/60));return m===0?'Agora':m<60?m+' min':m<1440?Math.floor(m/60)+' h':Math.floor(m/1440)+' d';};
-  const noticeKey='plc-pilot-reaction-notice';
+  const noticeKey='plc-public-reaction-notice-v1';
   function reactionNotice(v){
     if(!v||!data.logged)return true;
     try{if(sessionStorage.getItem(noticeKey)==='1')return true;}catch{}
@@ -94,6 +94,7 @@
   }
   function composer(){
     form.hidden=!data.logged;$('#qa-demo-login').hidden=data.logged;
+    const me=$('#qa-me');if(me)me.textContent=(data.me||'L').slice(0,1).toUpperCase();
     if(reply&&!data.comments.some(x=>x.id===reply.id)){reply=null;}
     $('#qa-reply-to').hidden=!reply;$('#qa-reply-to span').textContent=reply?'Respondendo a '+reply.name:'';
     const muted=data.mutedUntil>Date.now()/1000;text.disabled=muted;
