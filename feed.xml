@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 11:33:56 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:03:37 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Jacinto Machado: Vanio de Melo é eleito presidente da Câmara por 5 votos a 4</title>
+<link>https://portal.livresom.com/noticias/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4.html</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Política</category>
+<category>Jacinto Machado</category>
+<description>Vereador do MDB venceu Huéliton Giusti, do PL, na disputa pela presidência; Alan De Noni, do Progressistas, é o vice-presidente eleito, segundo o Jarbas Vieira. O vereador Vanio de Melo, do MDB, foi eleito presidente da Câmara de Vereadores de Jacinto Machado com cinco votos, contra quatro do vereador Huéliton Giusti, do PL, segundo o Jarbas Vieira nesta terça-feira (22).</description>
+<enclosure url="https://portal.livresom.com/images/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4-20261222.webp" length="57056" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4-20261222.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Coleta de lixo em Meleiro na véspera de Natal será a partir das 10h; veja o horário</title>
 <link>https://portal.livresom.com/noticias/meleiro-coleta-lixo-vespera-natal-24-dezembro-10h.html</link>
@@ -599,18 +611,6 @@
 <description>Final de volta terminou empatada em 1 a 1 neste sábado (19), no Estádio Ézio Pelegrini, e o título foi decidido nas penalidades, com festa da torcida do Novo Paraíso. O Novo Paraíso, de Meleiro, é tetracampeão do Campeonato Regional da Liga Atlética Vale do Mampituba, a LAVM. A decisão foi neste sábado (19), no jogo de volta da final contra o Guarani, de Torres, no Estádio Ézio Pelegrini: empate em 1 a 1 no tempo normal e vitória do Novo Paraíso nas cobranças de pênaltis, segundo a Rádio Mampituba.</description>
 <enclosure url="https://portal.livresom.com/images/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.webp" length="118852" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Meleiro: Proerd forma 77 alunos das escolas municipais; veja como foi a formatura</title>
-<link>https://portal.livresom.com/noticias/meleiro-proerd-forma-77-alunos-escolas-municipais.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/meleiro-proerd-forma-77-alunos-escolas-municipais.html</guid>
-<pubDate>Sat, 19 Dec 2026 23:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Educação</category>
-<category>Meleiro</category>
-<description>Polícia Militar divulgou neste sábado (19) a conclusão do programa de prevenção às drogas e à violência por estudantes da rede municipal de Meleiro. Setenta e sete alunos das escolas municipais de Meleiro concluíram o Programa Educacional de Resistência às Drogas e à Violência, o Proerd. A formatura foi divulgada neste sábado (19) pela Polícia Militar, responsável pelo programa na região por meio da 3ª Companhia do 19º Batalhão.</description>
-<enclosure url="https://portal.livresom.com/images/meleiro-proerd-forma-77-alunos-escolas-municipais.webp" length="112138" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/meleiro-proerd-forma-77-alunos-escolas-municipais.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
