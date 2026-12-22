@@ -60,6 +60,8 @@ def check():
   f=ROOT/p
   expect(f.is_file() and digest(f)==v,'Protected asset changed: '+p)
  expect((ROOT/'leitor-noticias.js').read_bytes()==(ROOT/'portal-leitor-compacto.js').read_bytes(),'Legacy reader must be exact compact mirror')
+ from normalizar_player_artigos import check_artigos
+ errors.extend(check_artigos(ROOT))
  h=text(ROOT/'index.html')
  for key,pat in [('city',CITY),('logo',LOGO),('footer',FOOT),('nav',NAV)]:
   expect(block(h,pat)==manifest[key],'Home protected block changed: '+key)

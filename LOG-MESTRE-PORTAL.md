@@ -263,3 +263,6 @@
 
 ## 2026-12-22 09:32 (Brasília) — LIA · notícia de tráfico, acesso leitor
 - Maikon informou que os ícones não apareceram ao abrir com outra conta a notícia de prisão por tráfico no bairro São Francisco. A página ainda apontava diretamente para leitor-noticias.js?v=3 e adaptador histórico. Corrigida exclusivamente a importação para o motor compacto v4, sem mexer no texto, data, MP3, fonte, foto ou feed. O endpoint público permanece habilitado para qualquer leitor, sem distinguir papéis salvo na moderação. Verificar no ar e eliminar os imports legados remanescentes em páginas canônicas, apenas camada técnica.
+
+## 2026-12-22 09:33 (Brasília) — LIA · eliminadas referências históricas de matérias
+- Reobservação do caso São Francisco em produção: HTML direto v4, endpoint anônimo 200, player compacto e quatro botões visíveis no navegador. A varredura encontrou 319 regionais, 1.059 de Brasil e Mundo e 8 colunas ainda importando leitor legado (1.386). Substituídos mecanicamente exclusivamente os imports JS/CSS com helper homologado em todas as matérias; sem tocar texto, autoria, datas, imagens, áudio, catálogos, feed ou quaisquer páginas de lista. A compatibilidade anterior continua para navegador offline/cache. Adicionada trava geral de import direto em verify_portal e normalizador idempotente de imports para o fluxo da Muse.
