@@ -1,5 +1,41 @@
 [
  {
+  "slug": "eve-embraer-carro-voador-voo-asas-157-kmh-certificacao-2028",
+  "categoria": "brasil",
+  "titulo": "'Carro voador' da Embraer voa sustentado só pelas asas a 157 km/h e mira certificação em 2028",
+  "subtitulo": "Eve concluiu a transição completa do eVTOL em Gavião Peixoto (SP): decolou na vertical com oito rotores, desligou os rotores em voo e pousou na vertical; seis protótipos de conformidade serão montados a partir de 2027",
+  "imagem": "/images/brasil-mundo-evtol-eve-embraer-voo-gaviao-peixoto-20261222-1600.webp",
+  "url": "/brasil-e-mundo/eve-embraer-carro-voador-voo-asas-157-kmh-certificacao-2028.html",
+  "audio": "/audios/eve-embraer-carro-voador-voo-asas-157-kmh-certificacao-2028.mp3",
+  "data": "2026-12-22T16:00:00-03:00",
+  "fonte": "Eve Air Mobility e Times Brasil/CNBC",
+  "fonte_url": "https://timesbrasil.com.br/empresas-e-negocios/aviacao/eve-embraer-carro-voador-transicao-total/"
+ },
+ {
+  "slug": "ucrania-primeiro-ataque-missil-balistico-fp7-alvo-russo-zelenskiy",
+  "categoria": "mundo",
+  "titulo": "Ucrânia faz primeiro ataque totalmente eficaz com míssil balístico próprio FP-7 contra alvo russo, diz Zelenskiy",
+  "subtitulo": "Presidente ucraniano divulgou vídeo do impacto nesta terça-feira (22) sem identificar o alvo; fabricante Fire Point diz que o míssil tem alcance de 250 km e prepara versão maior, capaz de atingir Moscou",
+  "imagem": "/images/brasil-mundo-lancamento-missil-balistico-campo-inverno-20261222-1600.webp",
+  "url": "/brasil-e-mundo/ucrania-primeiro-ataque-missil-balistico-fp7-alvo-russo-zelenskiy.html",
+  "audio": "/audios/ucrania-primeiro-ataque-missil-balistico-fp7-alvo-russo-zelenskiy.mp3",
+  "data": "2026-12-22T16:00:00-03:00",
+  "fonte": "Reuters e UOL",
+  "fonte_url": "https://www.reuters.com/pt/mundo/KYKHD4AC55MX5K2R7FUAM4QDYQ-2026-12-22/"
+ },
+ {
+  "slug": "china-associacao-chips-pede-retaliacao-tarifas-sancoes-eua",
+  "categoria": "economia",
+  "titulo": "Indústria de chips da China pede retaliação com tarifas e sanções contra o cerco dos Estados Unidos",
+  "subtitulo": "Associação do setor apoia 'todas as medidas necessárias' de Pequim após a Câmara americana aprovar por 331 a 0 o controle de exportações; comunicado foi publicado e depois retirado do site da entidade",
+  "imagem": "/images/brasil-mundo-chips-semicondutores-sala-limpa-china-20261222-1600.webp",
+  "url": "/brasil-e-mundo/china-associacao-chips-pede-retaliacao-tarifas-sancoes-eua.html",
+  "audio": "/audios/china-associacao-chips-pede-retaliacao-tarifas-sancoes-eua.mp3",
+  "data": "2026-12-22T16:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/world/china/chinese-semiconductor-body-calls-countermeasures-against-us-action-2026-12-22/"
+ },
+ {
   "slug": "moraes-reduz-penas-134-condenados-8-janeiro-lei-dosimetria",
   "categoria": "brasil",
   "titulo": "Moraes já reduziu as penas de 134 condenados do 8 de janeiro com a Lei da Dosimetria",
