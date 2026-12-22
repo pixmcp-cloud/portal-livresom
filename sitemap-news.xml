@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-22.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: terça de calor de até 35°C e temporais à tarde em Sombrio e Balneário Gaivota — 22/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/santa-catarina-gestao-mais-bem-avaliada-brasil-atlasintel-jorginho-mello.html</loc>
     <news:news>
       <news:publication>

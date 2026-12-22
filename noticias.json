@@ -35,6 +35,53 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-22",
+    "titulo": "Bom dia, AMESC: terça de calor de até 35°C e temporais à tarde em Sombrio e Balneário Gaivota — 22/12",
+    "subtitulo": "INMET mantém aviso laranja de tempestade até as 23h59; Posto de Guarda-Vidas Central é inaugurado hoje às 10h na Gaivota e Papai Noel chega ao José Bonifácio, em Torres, às 19h",
+    "resumo": "Terça-feira (22) em Sombrio e Balneário Gaivota: calor perto de 35°C, temporais à tarde e aviso laranja do INMET; agenda do dia, manchetes da madrugada, financeiro e horóscopo",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-22",
+    "hora": "06:00",
+    "imagem": "bom-dia-amesc-2026-12-22.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "imagem_tipo": "arte-programa",
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de terça-feira, 22 de dezembro de 2026, às 6h",
+    "fonte_nome": "Defesa Civil de Santa Catarina, INMET, MET Norway e Epagri/Ciram",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 355,
+    "label": "Serviço · Sombrio · 22/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "bom-dia-amesc-2026-12-22.mp3",
+    "corpo": [
+      "⏳ Validade deste serviço: terça-feira, 22/12/2026. O aviso laranja de tempestade do INMET vale hoje até as 23h59, incluindo Sombrio e Balneário Gaivota. Depois disso, confira a atualização mais recente.",
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta terça-feira, 22 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+      "TEMPO: a terça é de calor intenso e temporais em Sombrio, Balneário Gaivota e em toda a AMESC. Com o avanço de uma frente fria vinda do Rio Grande do Sul, as instabilidades começam nas áreas de divisa no início da tarde e avançam ao longo da tarde e da noite, com o Litoral Sul entre as regiões de destaque e risco baixo a moderado para destelhamentos, queda de galhos e árvores, danos na rede elétrica e alagamentos pontuais, segundo o boletim nº 355/2026 da Defesa Civil de Santa Catarina. As máximas podem chegar a 35 graus no Litoral Sul. O INMET mantém aviso laranja, o nível de perigo, de tempestade válido para hoje, das 00h às 23h59, com chuva de 30 a 60 milímetros por hora, ventos de 60 a 100 quilômetros por hora e possibilidade de granizo, incluindo Sombrio e Balneário Gaivota. O modelo da MET Norway para Balneário Gaivota, atualizado nesta madrugada, indica mínima de 22 graus, máxima de 31 graus e chuva a partir das 16h. Pela Epagri/Ciram, o Litoral Sul pode marcar 35,6 graus hoje, 37 graus na quarta-feira (23) e até 40,7 graus na quinta-feira (24), véspera de Natal. Em emergência, ligue 199, da Defesa Civil, ou 193, dos Bombeiros.",
+      "AGENDA DE HOJE — BALNEÁRIO GAIVOTA: às 10h, a Prefeitura inaugura o novo Posto de Guarda-Vidas Central, na Avenida Beira-Mar, no Centro, com 160 metros quadrados e sala de observação com vista da areia. A cerimônia é aberta à comunidade, com representantes da Prefeitura e do Corpo de Bombeiros Militar. Para quem for à praia, a orientação é procurar os trechos guarnecidos por guarda-vidas e respeitar as bandeiras de sinalização.",
+      "AGENDA DE HOJE — TORRES: às 19h, o Papai Noel nos Bairros chega ao bairro José Bonifácio, dentro da programação de Natal da cidade. A matéria completa, com o roteiro dos próximos dias, está no Portal LivreSom.",
+      "BR-101: sem interdição no trecho regional da BR-101 nesta manhã. A concessionária Motiva Costeira projeta mais de 1 milhão de veículos no trecho Sul durante o Natal, entre 23 e 28 de dezembro, e mais de 2,2 milhões entre 23 de dezembro e 4 de janeiro — quem for viajar deve programar a saída fora dos horários de pico.",
+      "MANCHETES DA MADRUGADA: em Sombrio, a Polícia Militar prendeu um homem por tráfico de drogas no bairro São Francisco na noite de segunda (21); com apoio do cão de faro Argo, foram apreendidas 12 porções de cocaína, três pés de maconha e uma porção de maconha, e o preso foi levado à Delegacia de Araranguá. Santa Catarina tem a gestão estadual mais bem avaliada do Brasil no Ranking de Governadores 2026 da AtlasIntel, com 60,8% de ótimo ou bom; o governador Jorginho Mello é o quarto mais aprovado do país, com 69,9%. E a Polícia Militar de Santa Catarina abriu o cadastro da operação Viagem Segura, em que o morador registra a casa no aplicativo e as rondas passam pelo endereço durante as férias. As três matérias completas estão no Portal LivreSom.",
+      "FINANCEIRO: no fechamento de segunda-feira (21), o dólar comercial caiu 0,07% e fechou a R$ 5,6565, e o Ibovespa subiu 1,41%, aos 167.388 pontos. O financeiro completo volta às 19h, aqui no Portal LivreSom.",
+      "HORÓSCOPO: as previsões desta terça-feira (22) para os 12 signos, com a taróloga Madame Astra, já estão no ar na página do horóscopo do Portal LivreSom, com áudio para ouvir e compartilhar no Status.",
+      "Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: terça-feira, 22 de dezembro de 2026, com temporais principalmente à tarde e à noite. Como o morador se protege: evitar áreas alagadas, árvores e rede elétrica durante o temporal, e acompanhar as atualizações do Portal LivreSom ao longo do dia.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET, da MET Norway, da Epagri/Ciram e da Polícia Militar. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-pm-prende-homem-trafico-bairro-sao-francisco-cocaina-maconha",
     "titulo": "PM prende homem por tráfico de drogas no bairro São Francisco, em Sombrio, e apreende cocaína e maconha",
     "subtitulo": "Abordagem durante patrulhamento ostensivo na noite de segunda (21) teve apoio do Canil e do cão de faro Argo; preso foi levado à Delegacia de Polícia Civil de Araranguá",
@@ -1842,9 +1889,9 @@
   },
   {
     "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-    "titulo": "Defesa Civil coloca Sombrio, Gaivota e AMESC em risco moderado de temporais de terça (22) a quinta (24)",
-    "subtitulo": "Observação vale até as 20h de quinta; terça tem aviso laranja do INMET e quarta, aviso amarelo, com chuva forte, ventos e granizo na região",
-    "resumo": "Defesa Civil de SC elevou para moderado o risco de temporais entre as tardes e noites de terça (22) a quinta (24) em Sombrio, Balneário Gaivota e toda a AMESC",
+    "titulo": "Tempo em Sombrio e Balneário Gaivota nesta terça (22): calor perto de 35°C, temporais à tarde e aviso laranja do INMET",
+    "subtitulo": "Frente fria vinda do RS traz temporais a partir do início da tarde no Litoral Sul; Epagri/Ciram projeta até 40,7°C na quinta (24), véspera de Natal",
+    "resumo": "Terça-feira (22) de calor intenso e temporais na AMESC: máximas perto de 35°C, aviso laranja do INMET até as 23h59 e chuva a partir das 16h na Gaivota, segundo a MET Norway",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -1870,7 +1917,8 @@
     "data_cat": "",
     "data_city": "",
     "corpo": [
-      "⏳ Validade deste alerta: aviso amarelo (perigo potencial) de tempestade do INMET neste domingo, 20/12/2026, até as 23h59, incluindo Sombrio, Balneário Gaivota e os demais municípios catarinenses; observação da Defesa Civil de SC para temporais isolados na tarde de domingo, válida até as 21h. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "⏳ Validade deste alerta: aviso laranja (perigo) de tempestade do INMET nesta terça-feira, 22/12/2026, das 00h às 23h59, incluindo Sombrio e Balneário Gaivota; observação da Defesa Civil de SC para temporais entre as tardes e noites de terça (22) a quinta (24), válida até as 20h de quinta. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Atualização — 22/12/2026 hr06:00: a terça-feira (22) em Sombrio, Balneário Gaivota e em toda a AMESC é de calor intenso e temporais com o avanço de uma frente fria vinda do Rio Grande do Sul. Segundo o boletim nº 355/2026 da Defesa Civil de Santa Catarina, as instabilidades começam nas áreas de divisa no início da tarde e avançam ao longo da tarde e da noite, com o Litoral Sul entre as regiões de destaque e risco baixo a moderado para destelhamentos, queda de galhos e árvores, danos na rede elétrica e alagamentos pontuais. As máximas podem chegar a 35 graus no Litoral Sul e no Oeste. O INMET mantém o aviso laranja, o nível de perigo, de tempestade válido para hoje, das 00h às 23h59, com chuva de 30 a 60 milímetros por hora, ou 50 a 100 milímetros no dia, ventos de 60 a 100 quilômetros por hora e possibilidade de granizo, incluindo Sombrio e Balneário Gaivota. O modelo da MET Norway para Balneário Gaivota, atualizado nesta madrugada, indica mínima de 22 graus, máxima de 31 graus e chuva a partir das 16h. Pela Epagri/Ciram, o Litoral Sul pode marcar 35,6 graus hoje, 37 graus na quarta-feira (23) e até 40,7 graus na quinta-feira (24), véspera de Natal. Na quarta, o INMET mantém aviso amarelo de tempestade até as 23h59. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: temporais principalmente à tarde e à noite desta terça (22). Como o morador se protege: evitar áreas alagadas, árvores e rede elétrica durante o temporal; em emergência, ligue 199, da Defesa Civil, ou 193, dos Bombeiros.",
       "Atualização — 21/12/2026 hr13:00: a Defesa Civil de Santa Catarina elevou para moderado o risco de ocorrências associadas aos temporais entre as tardes e noites de terça-feira (22) e quinta-feira (24), véspera de Natal, em Sombrio, Balneário Gaivota e em toda a AMESC. A observação meteorológica divulgada nesta segunda-feira (21), às 11h10, vale até as 20h de quinta (24) e alerta para temporais isolados e chuva pontualmente intensa, com risco de destelhamentos, danos na rede elétrica, alagamentos e queda de galhos e árvores. Para a terça-feira (22), segue valendo o aviso laranja do INMET, o nível de perigo, até as 23h59, com chuva de 30 a 60 milímetros por hora, ventos de 60 a 100 quilômetros por hora e granizo. Na quarta-feira (23), o INMET mantém aviso amarelo, de perigo potencial, válido até as 23h59, com chuva de 20 a 30 milímetros por hora, ou até 50 milímetros no dia, ventos de 40 a 60 quilômetros por hora e possibilidade de granizo, incluindo os municípios da região. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: temporais entre as tardes e noites de terça (22) a quinta-feira (24), com observação da Defesa Civil válida até as 20h de quinta; aviso laranja do INMET na terça, até as 23h59, e aviso amarelo na quarta, até as 23h59. Como se proteger: não se abrigue debaixo de árvores, não estacione perto de torres de transmissão e placas e desligue aparelhos elétricos em caso de descargas frequentes. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros; para receber alertas por SMS, envie o CEP para 40199. O Portal LivreSom atualizará esta matéria com o novo boletim da Defesa Civil na manhã de terça-feira.",
       "Atualização — 21/12/2026 hr12:00: o INMET colocou Sombrio, Balneário Gaivota e todos os municípios da AMESC em aviso laranja, o nível de perigo, de tempestade para esta terça-feira (22), válido até as 23h59. O aviso, publicado no domingo (20) às 21h, cobre 831 municípios de Santa Catarina, Rio Grande do Sul, Paraná e Mato Grosso do Sul — na lista nominal estão Araranguá, Balneário Arroio do Silva, Balneário Gaivota, Criciúma, Ermo, Jacinto Machado, Maracajá, Meleiro, Morro Grande, Passo de Torres, Praia Grande, Santa Rosa do Sul, São João do Sul, Sombrio, Timbé do Sul, Turvo e Torres, no Rio Grande do Sul. Os riscos potenciais são chuva de 30 a 60 milímetros por hora, ou 50 a 100 milímetros no dia, ventos intensos de 60 a 100 quilômetros por hora e queda de granizo, com risco de corte de energia elétrica, queda de árvores e alagamentos. Para a semana do Natal, a MetSul Meteorologia, na previsão semanal divulgada nesta segunda-feira (21) pela meteorologista Estael Sias, indica pancadas típicas de verão todas as tardes em Santa Catarina, com calor intenso no Sul do Brasil e temporais mais fortes no Rio Grande do Sul a partir de quarta-feira (23). A Defesa Civil de Santa Catarina segue prevendo máximas de até 35 graus no Litoral Sul na terça e acima de 35 graus na quarta e na quinta-feira. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: aviso laranja do INMET válido na terça-feira, 22 de dezembro de 2026, até as 23h59. Como se proteger: em rajadas de vento, não se abrigue debaixo de árvores nem estacione perto de torres de transmissão e placas; desligue aparelhos elétricos em caso de descargas frequentes. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros; para receber alertas por SMS, envie o CEP para 40199. O Portal LivreSom atualizará esta matéria com o novo boletim da Defesa Civil na manhã de terça-feira.",
       "Atualização — 21/12/2026 hr10:00: a semana do Natal em Sombrio, Balneário Gaivota e em toda a AMESC será de calor intenso, com temporais típicos de verão entre a tarde e a noite, segundo o boletim nº 355/2026 da Defesa Civil de Santa Catarina, divulgado nesta segunda-feira (21) às 5h. Hoje, primeiro dia do verão — a estação começa oficialmente às 17h50 —, o tempo fica firme de manhã, as máximas passam dos 30 graus e voltam os temporais isolados entre a tarde e o início da noite, com risco baixo; a Epagri/Ciram mantém aviso válido até as 22h. Na terça-feira (22), uma frente fria vinda do Rio Grande do Sul favorece temporais a partir das áreas de divisa, com o Litoral Sul entre as regiões de destaque, risco baixo a moderado e máximas perto de 35 graus no sul. Na quarta-feira (23), o Litoral Sul pode chegar a 38 graus, com temporais entre a tarde e a noite. Na quinta (24) e na sexta-feira (25), dias típicos de verão, com máximas acima de 35 graus no sul e risco moderado a alto para ocorrências associadas ao calor intenso. Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: semana de 21 a 25 de dezembro de 2026, com temporais principalmente à tarde e à noite; aviso da Epagri/Ciram até as 22h desta segunda (21). Como se proteger: hidrate-se, use protetor solar, evite exposição prolongada ao sol e, em rajadas de vento, não se abrigue debaixo de árvores. Em emergência, ligue 199, da Defesa Civil, ou 193, do Corpo de Bombeiros; para receber alertas por SMS, envie o CEP para 40199.",
@@ -1889,7 +1937,7 @@
       "Quem for à praia nesta sexta deve aproveitar a manhã e ficar atento à mudança do tempo à tarde. Em emergência, os telefones são 199, da Defesa Civil, e 193, do Corpo de Bombeiros.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET e da Epagri/Ciram. Narração: repórter do Portal LivreSom."
     ],
-    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v14.mp3"
+    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v15.mp3"
   },
   {
     "slug": "ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes",
