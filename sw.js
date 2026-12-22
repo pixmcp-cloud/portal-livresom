@@ -13,10 +13,10 @@ var PRE_CACHE = [
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png',
-  '/portal-leitor-compacto.js?v=2',
-  '/portal-leitor-compacto.css?v=2',
+  '/portal-leitor-compacto.js?v=3',
+  '/portal-leitor-compacto.css?v=3',
   '/portal-extras.css?v=20261212-extras1',
-  '/portal-extras.js?v=20261219-capa1',
+  '/portal-extras.js?v=20261222-artigo-guard',
   '/portal-capa-editorial.css?v=20261219-capa1',
   '/portal-capa-campanha.css?v=20261219-capa1',
   '/portal-capa-editorial.js?v=20261219-capa1',
@@ -90,7 +90,7 @@ self.addEventListener('fetch', function (event) {
   if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js','/portal-recibos-aviso.js','/portal-metricas.js','/portal-perfil.js','/portal-identidade.js','/portal-extras.js','/app.js','/portal-capa-editorial.js','/portal-capa-campanha.js','/portal-capa-editorial.css','/portal-capa-campanha.css','/portal-destaque-coluna.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
 
   if (['/leitor-noticias.js','/portal-leitor-compacto.js'].includes(url.pathname)) {
-    event.respondWith(networkFirst(new Request('/portal-leitor-compacto.js?v=2', {cache:'no-cache'})));return;
+    event.respondWith(networkFirst(new Request('/portal-leitor-compacto.js?v=3', {cache:'no-cache'})));return;
   }
   var versionado = /[?&]v=/.test(url.search);
   var estatico = /\.(?:css|js|png|jpe?g|webp|gif|svg|ico|woff2?)$/i.test(url.pathname);

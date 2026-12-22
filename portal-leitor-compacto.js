@@ -15,9 +15,15 @@ const eligible=articleUrl&&document.querySelector('meta[property="og:type"][cont
 if(eligible&&!document.querySelector('.qa-social')&&!document.querySelector('script[data-pl-conversa]')){
  const social=document.createElement('script');social.src='/portal-comentarios-qa/mount.js?v=20261222-general1';social.dataset.plConversa='1';document.head.append(social);
 }
-if(document.getElementById('pl-audio'))return;
+const existing=document.getElementById('pl-audio');
+if(existing){
+ if(existing.classList.contains('pl-player-editorial')||!eligible)return;
+ // Visitante com cache anterior: retire somente o player interno antigo, nunca cards/feed.
+ const oldAudio=existing.querySelector('audio');if(oldAudio&&!oldAudio.paused)oldAudio.pause();
+ existing.remove();
+}
 if(!document.querySelector('link[href*="/portal-leitor-compacto.css"]')){
- const css=document.createElement('link');css.rel='stylesheet';css.href='/portal-leitor-compacto.css?v=2';document.head.append(css);
+ const css=document.createElement('link');css.rel='stylesheet';css.href='/portal-leitor-compacto.css?v=3';document.head.append(css);
 }
 const synth=window.speechSynthesis, supported=!!synth&&typeof SpeechSynthesisUtterance==='function';
 const content=article.querySelector('.artigo-corpo')||article;
