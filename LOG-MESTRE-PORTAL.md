@@ -106,3 +106,7 @@
 
 ## 2026-12-22 00:17 (Brasília) — Viagem Segura PMSC (Muse)
 - Matéria de serviço publicada por ordem do Maikon a partir de post oficial da PMSC: viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc — cadastro gratuito no app PMSC Cidadão (Rede de Vizinhos → Viagem Segura), endereço/datas/contato, rondas preventivas, região sul atendida pelo 19º BPM/Araranguá. Cards premium onde/quando/quanto/como, capa foto-realista inédita conferida, áudio voz Polícia sino 3s + 1.15x, Alpha fixada primeira (461 registros), feed regenerado. Fonte só citação em texto, sem link de saída.
+
+## 2026-12-22 00:45 (Brasília) — Correção player compacto (Muse)
+- Maikon apontou player antigo na matéria Viagem Segura PMSC. Causa: página publicada sem os assets do player compacto (portal-player-editorial.css/js), só leitor-noticias. Corrigida com tools/portal_player_noticia.py, sem tocar estrutura/identidade.
+- Auditoria últimas 24h: 76 páginas noticias/brasil-e-mundo, 19 sem player compacto — todas corrigidas (balneabilidade, mpsc loteamentos, pet gaivota, praia das gaivotas pavimentação, natal dunas, camerata, arroio calendário, pregão vigilantes, jacinto seletivo, gaivota saúde horários, decoração natal gaivota, natal torres, família acolhedora, crocheteiras, defesa civil temporais, farmácias antonelli, sombrio seletivos, criciúma colisão sc-108, viagem segura pmsc).
