@@ -298,6 +298,19 @@ def build(dia):
                 hora_troca = momento.strftime("%Hh%M")
                 break
             anterior = atual
+    fase_lua, _illum = moon_phase(pos)
+    asp_dia = [a for a in aspects(pos) if a[3] <= 4][:2]
+    GUIA_ASPECTO = {
+        "conjunção": "concentre a energia num objetivo só, sem se espalhar",
+        "sextil": "aproveite a abertura com um passo concreto ainda hoje",
+        "trígono": "o fluxo está a seu favor: avance sem forçar a barra",
+        "quadratura": "respire antes de reagir: atrito de hoje vira ajuste, não briga",
+        "oposição": "escute o outro lado antes de fechar questão",
+    }
+    def frase_aspecto(idx, asp):
+        a, nome_asp, b, _orb = asp
+        return (f"No céu do dia, {a} em {nome_asp} com {b} liga {HOUSE_THEME[house_of(idx, pos[a])]} "
+                f"a {HOUSE_THEME[house_of(idx, pos[b])]} na sua vida: {GUIA_ASPECTO[nome_asp]}.")
     signos = []
     for idx, (slug, nome, datas, elemento, simbolo) in enumerate(SIGNS):
         traco, sombra, orienta = TRAIT[slug]
@@ -305,11 +318,20 @@ def build(dia):
         reg_signo = SIGN_NAMES[sign_of(pos[regente])]
         abertura = (f"{nome} é {traco}. Hoje, com a {sky_summary(pos, dia)['lua']} "
                     f"na sua casa {house_of(idx, pos['Lua'])} ({HOUSE_THEME[house_of(idx, pos['Lua'])]}), "
-                    f"seu regente {regente} transita por {reg_signo}: {orienta} — e cuidado com {sombra}.")
+                    f"seu regente {regente} transita por {reg_signo} ({pos[regente]%30:.0f}°): {orienta} — e cuidado com {sombra}.")
         trabalho = (SUNMERC_HOUSE[house_of(idx, pos["Sol"])] + " " +
                     JUPITER_HOUSE[house_of(idx, pos["Júpiter"])])
-        amor = VENUS_HOUSE[house_of(idx, pos["Vênus"])]
-        saude = MOON_HOUSE[house_of(idx, pos["Lua"])] + " " + MARS_HOUSE[house_of(idx, pos["Marte"])]
+        if asp_dia:
+            trabalho += " " + frase_aspecto(idx, asp_dia[0])
+        amor = (VENUS_HOUSE[house_of(idx, pos["Vênus"])] +
+                f" Com Vênus em {SIGN_NAMES[sign_of(pos['Vênus'])]} ({pos['Vênus']%30:.0f}°) ativando "
+                f"{HOUSE_THEME[house_of(idx, pos['Vênus'])]} para {nome}, o gesto de carinho de hoje "
+                f"vale mais que promessa grande: presença, escuta e palavra cumprida.")
+        lua_texto = MOON_HOUSE[house_of(idx, pos["Lua"])].replace(
+            "Lua crescente", f"Lua {fase_lua.lower()}")
+        saude = lua_texto + " " + MARS_HOUSE[house_of(idx, pos["Marte"])]
+        if len(asp_dia) > 1:
+            saude += " " + frase_aspecto(idx, asp_dia[1])
         if troca_lua:
             saude += (f" No fim da tarde, por volta das {hora_troca}, a Lua entra em {SIGN_NAMES[sign_of(pos_noite['Lua'])]}, "
                       f"sua casa {house_of(idx, pos_noite['Lua'])}: o clima muda para "
