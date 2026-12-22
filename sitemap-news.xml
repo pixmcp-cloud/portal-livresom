@@ -480,16 +480,4 @@
       <news:keywords>Criciúma, Trânsito</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/patrick-teixeira-sombrio-volta-ringue-domingo-binho-de-jesus-mercadao-sp.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T11:35:00-03:00</news:publication_date>
-      <news:title>Patrick Teixeira, de Sombrio, nocauteia Binho de Jesus no 3º round e vence a luta principal em São Paulo</news:title>
-      <news:keywords>Sombrio, Esporte</news:keywords>
-    </news:news>
-  </url>
 </urlset>
