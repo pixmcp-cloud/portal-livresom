@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:00:00-03:00</news:publication_date>
+      <news:title>Avenida Antônio Prado, no Arroio do Silva, recebe recapeamento asfáltico em 1.153 metros</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-prefeitura-ponto-facultativo-24-31-dezembro-servicos-essenciais.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:00:00-03:00</news:publication_date>
+      <news:title>Prefeitura de Turvo decreta ponto facultativo nos dias 24 e 31 de dezembro; veja o que funciona</news:title>
+      <news:keywords>Turvo, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira.html</loc>
     <news:news>
       <news:publication>
@@ -490,18 +514,6 @@
       <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
       <news:title>Balneário Arroio do Silva registra cerca de 793 castrações de animais em 2026</news:title>
       <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:00:00-03:00</news:publication_date>
-      <news:title>Natal em Sombrio e Balneário Gaivota: como escolher brinquedo seguro para criança, com selo do Inmetro</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>
