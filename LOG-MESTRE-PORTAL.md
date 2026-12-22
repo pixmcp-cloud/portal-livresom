@@ -493,3 +493,5 @@
 - Maikon cobrou evidência da reportagem especial do Posto de Guarda-Vidas Central na home. Causa: o registro em noticias.json mantinha data original 17/12/2026 (posição 92), e a home mostra a edição do dia — a matéria de hoje ficava invisível na capa.
 - Correção sem mudar URL e sem tocar na Alpha fixada (segue primeira, destaque/fixado únicos): registro reposicionado logo após a Alpha, data 22/12/2026 18:00 (publicação da reportagem especial/v3), ordem 378, título do card alinhado ao título da página ("As chaves de um sonho de 30 anos..."), label atualizado. feed.xml regenerado, sitemap-news.xml e cidades/gaivota.html pelo gerador oficial.
 - Validadores saída zero: portal_identity PASS (842 páginas), editorial_municipal PASS (0 regressões de data, 486 registros). Conferência ao vivo registrada a seguir.
+
+- 22/12/2026 20:33:25 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
