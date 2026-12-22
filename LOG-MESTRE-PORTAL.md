@@ -374,3 +374,5 @@
 - Instagram: fila das edições anteriores segue registrada em instagram/rotina-log.md — carrossel/story das 14h entram na próxima janela nas duas contas do Portal (@portal.livresom e @portallivresom), mesmo conteúdo, sem duplicar e sem Reel nesta rotina horária. Nada na Telemensagem Alpha. Conferência ao vivo e IndexNow registrados na execução.
 
 - 22/12/2026 14:14:17 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 22/12/2026 14:17:14 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
