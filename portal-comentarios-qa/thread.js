@@ -63,6 +63,7 @@
       if(c.canReport)actions.append(action('Denunciar',()=>submit('report',{id:c.id},'Denúncia recebida.')));
     }else if(c.up)actions.append(node('span',c.up+' curtida(s)'));
     if(c.up)actions.append(action('Ver reações',()=>showReactions(c.reactions,'Reações ao comentário')));
+    if(data.admin&&c.status==='approved')actions.append(action('Ocultar comentário',()=>{if(confirm('Ocultar este comentário da conversa?'))submit('hide',{id:c.id},'Comentário ocultado.');}));
     main.append(bubble,actions);
     if(!c.parent&&c.status==='approved'){
       const children=[...data.comments,...data.pending].filter(x=>x.parent===c.id);
