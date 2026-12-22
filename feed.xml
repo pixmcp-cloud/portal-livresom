@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:03:07 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:18:51 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Vai viajar no fim de ano? Cadastre sua casa no Viagem Segura da PMSC e receba rondas preventivas</title>
+<link>https://portal.livresom.com/noticias/viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc.html</guid>
+<pubDate>Tue, 22 Dec 2026 00:17:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Araranguá</category>
+<description>Cadastro gratuito pelo aplicativo PMSC Cidadão, em Rede de Vizinhos → Viagem Segura, inclui a residência no planejamento de rondas enquanto o morador estiver fora. Quem vai viajar nas férias ou passar alguns dias fora de casa neste fim de ano pode pedir que a Polícia Militar de Santa Catarina inclua a residência no planejamento de rondas preventivas. É o Programa Viagem Segura, divulgado pelos batalhões da PMSC em todo o estado — na região sul, a área é atendida pelo 19º Batalhão, com sede em Araranguá.</description>
+<enclosure url="https://portal.livresom.com/images/viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc-20261222.webp" length="76204" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc-20261222.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Casa do Agricultor de Timbé do Sul começa a sair do papel no Centro; fundações começam em janeiro de 2027</title>
 <link>https://portal.livresom.com/noticias/timbe-do-sul-casa-do-agricultor-centro-rua-angelo-rovaris-fundacoes-janeiro-2027.html</link>
@@ -599,18 +611,6 @@
 <description>Obra de mais de 2,2 mil metros quadrados foi feita com investimento da iniciativa privada, em parceria com a Construtora Corbetta e a Associação de Moradores; praça já está aberta ao público. A Praça Domênico Sônego, no Centro de Criciúma, está de cara nova e aberta ao público. A Prefeitura inaugurou a revitalização do espaço na noite de quinta-feira (17), dentro do programa Criciúma Entrega, com investimento da iniciativa privada: a obra foi realizada em parceria com a Construtora Corbetta e a Associação de Moradores da Praça, por meio do Programa de Adoção de Logradouros Públicos.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground.webp" length="116662" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres começa o verão com 100% das praias próprias para banho, diz boletim da Fepam</title>
-<link>https://portal.livresom.com/noticias/torres-praias-proprias-banho-balneabilidade-fepam-verao.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-praias-proprias-banho-balneabilidade-fepam-verao.html</guid>
-<pubDate>Sat, 19 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Torres</category>
-<description>Molhes, Praia Grande, Prainha, Praia da Cal e Itapeva estão próprias para banho no boletim divulgado na sexta-feira (18); veja como consultar a qualidade da água. ⏳ Validade deste boletim: classificação da Fepam divulgada na tarde de sexta-feira, 18/12/2026, válida até o próximo boletim do Projeto Balneabilidade — as próximas divulgações da temporada estão previstas para 24 e 31/12/2026. Depois disso, confira a classificação mais recente antes de entrar no mar.</description>
-<enclosure url="https://portal.livresom.com/images/torres-praias-proprias-banho-balneabilidade-fepam-verao.webp" length="118848" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-praias-proprias-banho-balneabilidade-fepam-verao.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
