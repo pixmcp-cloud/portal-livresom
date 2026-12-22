@@ -1556,7 +1556,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/turvo-noite-panetone-20-dezembro-salao-paroquial.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4633,6 +4633,12 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/meleiro-coleta-lixo-vespera-natal-24-dezembro-10h.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
