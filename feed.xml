@@ -5,7 +5,7 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 20:01:27 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:27:57 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
@@ -59,6 +59,18 @@
 <description>Paço e UBSs fecham em 24, 25 e 31 de dezembro e 1º de janeiro; urgência e emergência funcionam sem interrupção e o expediente normal volta em 4 de janeiro. Quem mora ou trabalha em Criciúma precisa se programar para os feriados de Natal e Ano Novo. A Prefeitura divulgou nesta terça-feira (22) como ficam os serviços municipais nos dias 24, 25 e 31 de dezembro e 1º de janeiro. O expediente normal volta na segunda-feira, 4 de janeiro de 2027.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-servicos-feriados-natal-ano-novo-paco-ubs-onibus-coleta-20261222.webp" length="108430" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-servicos-feriados-natal-ano-novo-paco-ubs-onibus-coleta-20261222.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>As chaves de um sonho de 30 anos: Gaivota entrega o novo Posto de Guarda-Vidas Central</title>
+<link>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Balneário Gaivota</category>
+<description>Chaves foram passadas às equipes de salvamento na manhã desta terça-feira (22), no Centro; estrutura de 160 m² tem sala de observação elevada e será a base dos guarda-vidas na praia central. ✅ Atualizado em 22/12/2026: o Posto de Guarda-Vidas Central de Balneário Gaivota foi entregue na manhã desta terça-feira (22), na Avenida Beira-Mar, Centro. A estrutura entra em funcionamento na semana do Natal.</description>
+<enclosure url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-equipe-exclusiva-20261222.webp" length="190274" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-equipe-exclusiva-20261222.webp" medium="image" type="image/webp"/>
 </item>
 <item>
 <title>Garota Verão 93 FM em Balneário Gaivota: desfile do dia 30 de dezembro terá transmissão ao vivo</title>
@@ -599,18 +611,6 @@
 <description>Balanço divulgado neste domingo pela unidade aeropolicial da Polícia Civil soma 249 missões aeromédicas, 64 municípios atendidos e mais de 394 horas de voo. O helicóptero do SAER Sul, o Serviço Aeropolicial da Polícia Civil de Santa Catarina, fechou a retrospectiva de 2026 com 445 missões realizadas e 178 pessoas resgatadas. O balanço foi divulgado pela própria unidade neste domingo (20) e reúne o trabalho das equipes policiais e aeromédicas ao longo do ano no sul do estado.</description>
 <enclosure url="https://portal.livresom.com/images/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.webp" length="110220" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos até 20 de janeiro; plantão atende urgências</title>
-<link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html</guid>
-<pubDate>Sun, 20 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Recesso forense do TJSC vai até 7 de janeiro, com expediente regular de volta ao meio-dia; casos urgentes, de réus presos e da Lei Maria da Penha seguem no plantão. ⏳ Validade deste aviso: prazos judiciais suspensos de 20 de dezembro de 2026 a 20 de janeiro de 2027; recesso forense até 7 de janeiro de 2027, às 11h59, com retorno do expediente regular no mesmo dia, ao meio-dia (TJSC).</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.webp" length="102950" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
