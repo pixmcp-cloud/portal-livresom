@@ -118,3 +118,9 @@
 
 ## 2026-12-22 01:08 (Brasília) — Botões app PMSC Cidadão (Muse)
 - Maikon esclareceu: app da matéria da polícia. Adicionados botões oficiais baixar PMSC Cidadão Android Google Play (br.gov.sc.pm.pmsccidadao) e iPhone App Store (id1481519067), verificados nas lojas oficiais (desenvolvedor Polícia Militar do Estado de Santa Catarina), cards premium na matéria Viagem Segura. Sem código cru, player compacto mantido.
+
+
+## 2026-12-22 01:13 (Brasília) — Datas editoriais e listas municipais (Lia)
+- Base 9cf3945973; rechecadas as datas de atualização já visíveis nas seis matérias. Corrigidos só seis dateModified e quatro lastmod do sitemap geral; mantidos os instantes originais de publicação e o texto das matérias.
+- Sincronizadas as 17 listas municipais pelo gerador oficial e o carimbo editorial do rodapé para 22/12. Removidas duas URLs vencidas do sitemap de notícias pelo utilitário oficial. Feed, conteúdo, mídia, identidade e catálogo preservados.
+- Antes de publicar: portal_identity (792 páginas), editorial_municipal e verify_portal (461 registros, 464 HTML; zero regressões de data) passaram. Conferência pública após o deploy.

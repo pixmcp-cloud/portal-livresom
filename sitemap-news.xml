@@ -480,28 +480,5 @@
       <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T01:00:00-03:00</news:publication_date>
-      <news:title>Araranguá abre pregão de quase R$ 4,95 milhões para pavimentação e recapeamento de ruas; propostas até 8 de janeiro</news:title>
-      <news:keywords>Araranguá, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T00:00:00-03:00</news:publication_date>
-      <news:title>Balneário Arroio do Silva: princípio de incêndio em sistema de energia solar mobiliza bombeiros no Jardim Atlântico</news:title>
-      <news:keywords>Balneário Arroio do Silva, Segurança</news:keywords>
-    </news:news>
-  </url>
-<url><loc>https://portal.livresom.com/noticias/viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc.html</loc><news:news><news:publication><news:name>Portal LivreSom</news:name><news:language>pt</news:language></news:publication><news:publication_date>2026-12-22T00:17:00-03:00</news:publication_date><news:title>Vai viajar no fim de ano? Cadastre sua casa no Viagem Segura da PMSC e receba rondas preventivas</news:title></news:news></url></urlset>
+  <url><loc>https://portal.livresom.com/noticias/viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc.html</loc><news:news><news:publication><news:name>Portal LivreSom</news:name><news:language>pt</news:language></news:publication><news:publication_date>2026-12-22T00:17:00-03:00</news:publication_date><news:title>Vai viajar no fim de ano? Cadastre sua casa no Viagem Segura da PMSC e receba rondas preventivas</news:title></news:news></url>
+</urlset>
