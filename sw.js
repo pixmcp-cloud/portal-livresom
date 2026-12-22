@@ -98,6 +98,9 @@ self.addEventListener('fetch', function (event) {
   if (['/portal-comentarios-qa/mount.js','/portal-comentarios-qa/reaction-picker.js'].includes(url.pathname)) {
     event.respondWith(networkFirst(new Request(url.pathname+'?v=20261222-feedback2', {cache:'no-cache'})));return;
   }
+  if(url.pathname==='/portal-comentarios-qa/thread.js'){
+    event.respondWith(networkFirst(new Request(url.pathname+'?v=20261222-direto1',{cache:'no-cache'})));return;
+  }
   var versionado = /[?&]v=/.test(url.search);
   var estatico = /\.(?:css|js|png|jpe?g|webp|gif|svg|ico|woff2?)$/i.test(url.pathname);
   if (estatico && versionado) { event.respondWith(cacheFirst(request)); return; }

@@ -9,7 +9,7 @@
   <FilesMatch "^(leitor-noticias|portal-leitor-compacto|portal-nav)\.js$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
-  <FilesMatch "^(mount|reaction-picker)\.js$">
+  <FilesMatch "^(mount|reaction-picker|thread)\.js$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
   <Files "sw.js">
@@ -33,6 +33,8 @@
   RewriteEngine On
   RewriteCond %{QUERY_STRING} ^v=(?!20261222-feedback2$).+
   RewriteRule ^portal-comentarios-qa/(mount|reaction-picker)\.js$ /portal-comentarios-qa/$1.js?v=20261222-feedback2 [R=302,L]
+  RewriteCond %{QUERY_STRING} ^v=(?!20261222-direto1$).+
+  RewriteRule ^portal-comentarios-qa/thread\.js$ /portal-comentarios-qa/thread.js?v=20261222-direto1 [R=302,L]
   RewriteRule ^leitor-noticias\.js$ /portal-leitor-compacto.js?v=4 [R=302,L]
   RewriteCond %{QUERY_STRING} ^v=(?!4$).+
   RewriteRule ^portal-leitor-compacto\.js$ /portal-leitor-compacto.js?v=4 [R=302,L]
