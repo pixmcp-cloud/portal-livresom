@@ -9,6 +9,9 @@
   <FilesMatch "^(leitor-noticias|portal-leitor-compacto|portal-nav)\.js$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
+  <FilesMatch "^(mount|reaction-picker)\.js$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
   <Files "sw.js">
     Header set Cache-Control "no-cache, must-revalidate"
   </Files>
@@ -28,6 +31,8 @@
 # ?v= antigo para a versão atual, sem tocar nas 1.700+ páginas.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteCond %{QUERY_STRING} ^v=(?!20261222-feedback2$).+
+  RewriteRule ^portal-comentarios-qa/(mount|reaction-picker)\.js$ /portal-comentarios-qa/$1.js?v=20261222-feedback2 [R=302,L]
   RewriteRule ^leitor-noticias\.js$ /portal-leitor-compacto.js?v=3 [R=302,L]
   RewriteCond %{QUERY_STRING} ^v=(?!3$).+
   RewriteRule ^portal-leitor-compacto\.js$ /portal-leitor-compacto.js?v=3 [R=302,L]

@@ -13,7 +13,7 @@
  else {const body=main.querySelector('.artigo-corpo');if(body)body.insertAdjacentHTML('beforebegin',bar);else main.querySelector('h1')?.insertAdjacentHTML('afterend',bar);}
  if(!document.querySelector('.qa-social'))return;
  document.body.insertAdjacentHTML('beforeend',dialogs);
- const script=document.createElement('script');script.src='/portal-comentarios-qa/reaction-picker.js?v=20261222-admin1';
+ const script=document.createElement('script');script.src='/portal-comentarios-qa/reaction-picker.js?v=20261222-feedback2';
  script.onload=()=>{const t=document.createElement('script');t.src='/portal-comentarios-qa/thread.js?v=20261222-general1';document.head.append(t);};
  document.head.append(script);
 })();

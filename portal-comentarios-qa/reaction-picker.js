@@ -3,24 +3,32 @@
   let closeActive, clickAudio, clickBuffer;
   function prepareClick(){
     const Audio=window.AudioContext||window.webkitAudioContext;
-    if(!Audio||navigator.userActivation?.isActive===false)return;
+    const activation=navigator.userActivation;
+    if(!Audio||(activation&&!activation.isActive&&!activation.hasBeenActive))return;
     try{
       clickAudio??=new Audio();
       if(clickAudio.state==='suspended'||clickAudio.state==='interrupted')clickAudio.resume().catch(()=>{});
     }catch{}
   }
   // Touch engines may grant sound only on the first release, not on touch-down.
-  window.addEventListener('pointerup',prepareClick,{once:true,capture:true});
+  window.addEventListener('pointerup',prepareClick,{capture:true});
+  window.addEventListener('touchend',prepareClick,{capture:true,passive:true});
+  function vibration(ms=48){
+    if(typeof navigator.vibrate!=='function')return false;
+    // Independent of reduced-motion CSS: the OS/browser retains control of haptics.
+    try{return navigator.vibrate(ms)===true;}catch{return false;}
+  }
   function clickTick(){
     if(clickAudio?.state!=='running')return false;
     try{
       if(!clickBuffer){
         const rate=clickAudio.sampleRate;
-        clickBuffer=clickAudio.createBuffer(1,Math.ceil(rate*0.027),rate);
+        clickBuffer=clickAudio.createBuffer(1,Math.ceil(rate*0.038),rate);
         const pcm=clickBuffer.getChannelData(0);
         for(let i=0;i<pcm.length;i++){
           const t=i/rate;
-          pcm[i]=0.09*Math.sin(2*Math.PI*860*t)*Math.min(1,t/0.0016)*Math.exp(-220*t);
+          const shape=Math.min(1,t/0.0012)*Math.exp(-95*t);
+          pcm[i]=0.34*(0.76*Math.sin(2*Math.PI*1180*t)+0.24*Math.sin(2*Math.PI*2050*t))*shape;
         }
         pcm[pcm.length-1]=0;
       }
@@ -54,7 +62,7 @@
       popup.className='plc-reaction-picker';popup.setAttribute('role','dialog');popup.setAttribute('aria-label','Escolher reação');
       const wrap=document.createElement('div');wrap.className='plc-pick-items';
       const popupEvents=new AbortController(), opts={signal:popupEvents.signal};
-      let index=-1, lastPulse=-Infinity, clickPlayed=false;
+      let index=-1,lastClick=-Infinity,lastHaptic=-Infinity,clickPlayed=false,hapticPlayed=false;
       const targets=types.map(([key,emoji,name])=>{
         const item=document.createElement('button');item.type='button';item.title=name;
         item.setAttribute('aria-label',name);item.setAttribute('aria-pressed',String(get()===key));
@@ -83,11 +91,12 @@
           targets[index].classList.add('plc-pick-hover');
           popup.classList.add('plc-picking');
           const now=performance.now();
-          if(touch&&now-lastPulse>=35){
-            lastPulse=now;
-            clickPlayed=clickTick()||clickPlayed;
-            if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-              try{navigator.vibrate?.(12);}catch{}
+          if(touch){
+            if(now-lastClick>=24){lastClick=now;clickPlayed=clickTick()||clickPlayed;}
+            if(now-lastHaptic>=55){
+              const accepted=vibration(48);
+              if(accepted)lastHaptic=now;
+              hapticPlayed=accepted||hapticPlayed;
             }
           }
         }else popup.classList.remove('plc-picking');
@@ -120,8 +129,26 @@
         popup.remove();
         if(restore&&button.isConnected)button.focus({preventScroll:true});
       }
-      function commit(key){if(finger&&!clickPlayed){prepareClick();clickTick();}close();stopPress();set(get()===key?'':key);}
-      active={track,close,finish:()=>{if(index<0){close();return;}commit(types[index][0]);}};
+      function releaseFeedback(){
+        if(!finger)return;
+        const now=performance.now();
+        // On a first touch, Android may only grant activation at pointerup/touchend.
+        if(!hapticPlayed||now-lastHaptic>=70){
+          const accepted=vibration(55);if(accepted)lastHaptic=now;hapticPlayed=accepted||hapticPlayed;
+          // One bounded retry after the trusted release: some engines grant activation at touchend.
+          if(!accepted&&typeof navigator.vibrate==='function')window.setTimeout(()=>{if(document.visibilityState==='visible')vibration(55);},30);
+        }
+        if(!clickPlayed){
+          prepareClick();
+          if(!clickTick())window.setTimeout(()=>{
+            if(document.visibilityState!=='visible')return;
+            prepareClick();if(!clickTick()&&clickAudio&&clickAudio.state!=='running')clickAudio.resume().then(()=>clickTick()).catch(()=>{});
+          },30);
+          clickPlayed=true;
+        }
+      }
+      function commit(key){releaseFeedback();close();stopPress();set(get()===key?'':key);}
+      active={track,close,releaseFeedback,finish:()=>{if(index<0){close();return;}commit(types[index][0]);}};
       closeActive=close;
       window.addEventListener('resize',()=>{anchor=place();},opts);
       window.addEventListener('scroll',()=>{if(button.isConnected)anchor=place();else close(false);},{capture:true,...opts});
@@ -144,14 +171,14 @@
       if(e.button!==0||!e.isPrimary)return;
       stopPress();if(active)active.close(false);blocked=false;
       prepareClick();
-      const g={id:e.pointerId,x:e.clientX,y:e.clientY,drag:false,opened:false,events:new AbortController()};press=g;
+      const touch=e.pointerType==='touch'||e.pointerType==='pen'||(!e.pointerType&&navigator.maxTouchPoints>0);
+      const g={id:e.pointerId,x:e.clientX,y:e.clientY,touch,drag:false,opened:false,events:new AbortController()};press=g;
       const options={capture:true,signal:g.events.signal};
       g.timer=setTimeout(()=>{
         if(press!==g||!button.isConnected)return;
-        g.touch=e.pointerType==='touch';
         active=open(false,g.touch?g:null);g.opened=true;blocked=true;
         // Preserve the same gesture when the finger leaves the trigger.
-        if(e.pointerType==='touch'){
+        if(g.touch){
           try{button.setPointerCapture(g.id);}catch{}
         }
       },460);
@@ -160,13 +187,14 @@
         const traveled=Math.hypot(ev.clientX-g.x,ev.clientY-g.y);
         if(!g.opened){if(traveled>9){blocked=true;stopPress();}return;}
         if((g.touch?Math.abs(ev.clientX-g.x):traveled)>7)g.drag=true;
-        if(g.drag)active?.track(ev.clientX,ev.clientY,ev.pointerType==='touch');
+        if(g.drag)active?.track(ev.clientX,ev.clientY,g.touch);
       },options);
       window.addEventListener('pointerup',ev=>{
         if(ev.pointerId!==g.id)return;
         if(g.opened){
           blocked=true;
           if(g.drag&&active){active.track(ev.clientX,ev.clientY,false);active.finish();}
+          else active?.releaseFeedback();
         }
         stopPress();
       },options);

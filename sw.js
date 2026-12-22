@@ -92,6 +92,9 @@ self.addEventListener('fetch', function (event) {
   if (['/leitor-noticias.js','/portal-leitor-compacto.js'].includes(url.pathname)) {
     event.respondWith(networkFirst(new Request('/portal-leitor-compacto.js?v=3', {cache:'no-cache'})));return;
   }
+  if (['/portal-comentarios-qa/mount.js','/portal-comentarios-qa/reaction-picker.js'].includes(url.pathname)) {
+    event.respondWith(networkFirst(new Request(url.pathname+'?v=20261222-feedback2', {cache:'no-cache'})));return;
+  }
   var versionado = /[?&]v=/.test(url.search);
   var estatico = /\.(?:css|js|png|jpe?g|webp|gif|svg|ico|woff2?)$/i.test(url.pathname);
   if (estatico && versionado) { event.respondWith(cacheFirst(request)); return; }
