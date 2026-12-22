@@ -115,3 +115,6 @@
 - Maikon apontou código HTML escapado visível ao leitor na matéria Viagem Segura PMSC (bloco de cards publicado como &lt;style&gt;/&lt;div&gt; dentro de &lt;p&gt;). Desescapado só esse bloco; cards renderizam. Main conferida idêntica ao local antes do fix.
 - Auditoria código cru escapado (&lt;style/&lt;div class) em noticias/ e brasil-e-mundo/: só essa matéria afetada.
 - Trava adicionada às rotinas de publicação: buscar &lt;style/&lt;div visível no HTML novo antes de publicar; achou, bloquear e corrigir.
+
+## 2026-12-22 01:08 (Brasília) — Botões app PMSC Cidadão (Muse)
+- Maikon esclareceu: app da matéria da polícia. Adicionados botões oficiais baixar PMSC Cidadão Android Google Play (br.gov.sc.pm.pmsccidadao) e iPhone App Store (id1481519067), verificados nas lojas oficiais (desenvolvedor Polícia Militar do Estado de Santa Catarina), cards premium na matéria Viagem Segura. Sem código cru, player compacto mantido.
