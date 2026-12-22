@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 06:03:54 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:06:50 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Esporte de Turvo reúne vereadores, professores e parceiros e apresenta balanço de 2026</title>
+<link>https://portal.livresom.com/noticias/turvo-esporte-balanco-2026-vereadores-professores-parceiros-prefeitura.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/turvo-esporte-balanco-2026-vereadores-professores-parceiros-prefeitura.html</guid>
+<pubDate>Tue, 22 Dec 2026 10:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Esporte</category>
+<category>Turvo</category>
+<description>Encontro na sala de reuniões da Prefeitura, na segunda (21), fechou o ano do Departamento Municipal de Esportes e projetou um desafio maior para 2027. O Departamento Municipal de Esportes de Turvo reuniu na segunda-feira (21), na sala de reuniões da Prefeitura, vereadores, professores, equipe da administração, parceiros e apoiadores para apresentar as ações de 2026 e agradecer a quem participou das atividades ao longo do ano, segundo a Prefeitura de Turvo.</description>
+<enclosure url="https://portal.livresom.com/images/turvo-esporte-balanco-2026-vereadores-professores-parceiros-prefeitura-20261222.webp" length="77714" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/turvo-esporte-balanco-2026-vereadores-professores-parceiros-prefeitura-20261222.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: terça de calor de até 35°C e temporais à tarde em Sombrio e Balneário Gaivota — 22/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-22.html</link>
@@ -599,18 +611,6 @@
 <description>Homem foi abordado durante rondas preventivas, tinha mandado de prisão preventiva ativo e foi encaminhado ao Presídio Regional de Araranguá, segundo a Polícia Militar. A Polícia Militar cumpriu na tarde deste sábado (19), em Sombrio, um mandado de prisão preventiva pelo crime de receptação. A ocorrência foi divulgada no início da noite pela 2ª Companhia do 19º Batalhão de Polícia Militar, responsável pelo policiamento na cidade.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-pm-cumpre-mandado-prisao-receptacao-sabado-19-dezembro.webp" length="93398" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-pm-cumpre-mandado-prisao-receptacao-sabado-19-dezembro.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá: Polícia Civil alerta para golpe do falso gerente de banco; veja como se proteger</title>
-<link>https://portal.livresom.com/noticias/ararangua-policia-civil-alerta-golpe-falso-gerente-banco-como-se-proteger.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-policia-civil-alerta-golpe-falso-gerente-banco-como-se-proteger.html</guid>
-<pubDate>Sat, 19 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Segurança</category>
-<category>Araranguá</category>
-<description>Criminosos provocam o bloqueio do aplicativo e depois ligam se passando pelo gerente para pedir senhas e códigos; orientação vale para Araranguá e toda a região. A Polícia Civil de Araranguá fez um alerta neste sábado (19) para o golpe do falso gerente de banco, que vem fazendo vítimas por telefone e mensagem. A orientação vale para Araranguá e para moradores de toda a região que usam aplicativo bancário no celular.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-policia-civil-alerta-golpe-falso-gerente-banco-como-se-proteger.webp" length="89044" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-policia-civil-alerta-golpe-falso-gerente-banco-como-se-proteger.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
