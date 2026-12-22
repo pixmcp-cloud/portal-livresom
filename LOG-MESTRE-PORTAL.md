@@ -495,3 +495,5 @@
 - Validadores saída zero: portal_identity PASS (842 páginas), editorial_municipal PASS (0 regressões de data, 486 registros). Conferência ao vivo registrada a seguir.
 
 - 22/12/2026 20:33:25 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 22/12/2026 20:37:13 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
