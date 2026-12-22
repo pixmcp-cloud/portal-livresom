@@ -40,7 +40,7 @@ def gitsha(data):
 status, ref = api("GET", f"/repos/{OWNER}/{REPO}/git/ref/heads/{BRANCH}")
 assert status == 200, ref
 atual = ref["object"]["sha"]
-print("main atual:", atual[:12]); assert atual.startswith("ba8db8185d58"), "main avancou, reconciliar"
+print("main atual:", atual[:12]); assert atual.startswith("cca39bc48623"), "main avancou, reconciliar"
 status, commit = api("GET", f"/repos/{OWNER}/{REPO}/git/commits/{atual}")
 tree_atual = commit["tree"]["sha"]
 status, tree = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/{tree_atual}?recursive=1")
