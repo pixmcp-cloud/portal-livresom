@@ -25,18 +25,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-escolas-municipais-formatura-9-anos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:00:00-03:00</news:publication_date>
-      <news:title>Escolas municipais de Santa Rosa do Sul realizam formatura dos 9º anos; veja como foi a cerimônia</news:title>
-      <news:keywords>Santa Rosa do Sul, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/noticias/torres-selo-prata-nacional-compromisso-alfabetizacao-mec.html</loc>
     <news:news>
       <news:publication>
@@ -49,15 +37,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/turvo-escola-laurita-manfredini-bristot-formatura-16-alunos.html</loc>
+    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-escolas-municipais-formatura-9-anos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:00:00-03:00</news:publication_date>
+      <news:title>Escolas municipais de Santa Rosa do Sul realizam formatura dos 9º anos; veja como foi a cerimônia</news:title>
+      <news:keywords>Santa Rosa do Sul, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/maracaja-pavimentacao-rodovia-esmeraldina-teixeira-simoes-espigao-da-toca.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T18:00:00-03:00</news:publication_date>
-      <news:title>Escola Laurita Manfredini Bristot, em Turvo, forma 16 alunos em cerimônia no Centro de Eventos</news:title>
-      <news:keywords>Turvo, Educação</news:keywords>
+      <news:title>Pavimentação da Rodovia Esmeraldina Teixeira Simões, em Maracajá: veja quanto já foi asfaltado e o investimento da obra</news:title>
+      <news:keywords>Maracajá, Cidade</news:keywords>
     </news:news>
   </url>
   <url>
@@ -73,15 +73,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/maracaja-pavimentacao-rodovia-esmeraldina-teixeira-simoes-espigao-da-toca.html</loc>
+    <loc>https://portal.livresom.com/noticias/turvo-escola-laurita-manfredini-bristot-formatura-16-alunos.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T18:00:00-03:00</news:publication_date>
-      <news:title>Pavimentação da Rodovia Esmeraldina Teixeira Simões, em Maracajá: veja quanto já foi asfaltado e o investimento da obra</news:title>
-      <news:keywords>Maracajá, Cidade</news:keywords>
+      <news:title>Escola Laurita Manfredini Bristot, em Turvo, forma 16 alunos em cerimônia no Centro de Eventos</news:title>
+      <news:keywords>Turvo, Educação</news:keywords>
     </news:news>
   </url>
   <url>
@@ -157,18 +157,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/praia-grande-motorhomes-balneario-bira-lei-2728-pernoite-regras.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T12:00:00-03:00</news:publication_date>
-      <news:title>Praia Grande autoriza pernoite de motorhomes no Balneário Bira; veja regras, vagas e preço</news:title>
-      <news:keywords>Praia Grande, Turismo</news:keywords>
-    </news:news>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-6300-cnpjs-ativos-movimentacao-economica-1184-bilhao-balanco-2026.html</loc>
     <news:news>
       <news:publication>
@@ -178,6 +166,18 @@
       <news:publication_date>2026-12-21T12:00:00-03:00</news:publication_date>
       <news:title>Sombrio fecha 2026 com cerca de 6.300 CNPJs ativos e movimentação econômica de R$ 1,184 bilhão</news:title>
       <news:keywords>Sombrio, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-motorhomes-balneario-bira-lei-2728-pernoite-regras.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:00:00-03:00</news:publication_date>
+      <news:title>Praia Grande autoriza pernoite de motorhomes no Balneário Bira; veja regras, vagas e preço</news:title>
+      <news:keywords>Praia Grande, Turismo</news:keywords>
     </news:news>
   </url>
   <url>
@@ -201,7 +201,7 @@
       </news:publication>
       <news:publication_date>2026-12-21T10:00:00-03:00</news:publication_date>
       <news:title>IFSC Araranguá e Criciúma: inscrições gratuitas para cadastro de reserva em graduação abrem hoje; veja os cursos</news:title>
-      <news:keywords>Araranguá, Criciúma, Educação</news:keywords>
+      <news:keywords>Araranguá, Educação</news:keywords>
     </news:news>
   </url>
   <url>
@@ -237,7 +237,7 @@
       </news:publication>
       <news:publication_date>2026-12-21T06:00:00-03:00</news:publication_date>
       <news:title>Bom dia, AMESC: primeiro dia de verão com sol, calor de até 29°C e UV extremo em Sombrio e Balneário Gaivota — 21/12</news:title>
-      <news:keywords>Sombrio, Balneário Gaivota, Serviço</news:keywords>
+      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
   <url>
@@ -265,63 +265,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/arroio-do-silva-793-castracoes-2026-ultimo-mutirao-dezembro.html</loc>
+    <loc>https://portal.livresom.com/noticias/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
-      <news:title>Balneário Arroio do Silva registra cerca de 793 castrações de animais em 2026</news:title>
-      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+      <news:publication_date>2026-12-20T20:00:00-03:00</news:publication_date>
+      <news:title>SAER Sul fecha 2026 com 445 missões e 178 pessoas resgatadas no sul de SC</news:title>
+      <news:keywords>Criciúma, Polícia</news:keywords>
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/praia-grande-ubs-horarios-fim-de-ano-medicamentos-uso-continuo.html</loc>
+    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
-      <news:title>Praia Grande: UBS têm horário especial no fim de ano; quem usa medicamento contínuo deve se organizar</news:title>
-      <news:keywords>Praia Grande, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-coleta-lixo-suspensa-natal-ano-novo-antecipacao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado: sem coleta de lixo no Natal e no Ano-Novo em quatro comunidades; veja a antecipação</news:title>
-      <news:keywords>Jacinto Machado, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meleiro-novo-trator-promaq-emenda-jorge-seif-agricultura.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
-      <news:title>Meleiro recebe novo trator pelo PROMAQ para reforçar o atendimento aos agricultores</news:title>
-      <news:keywords>Meleiro, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meleiro-prefeitura-expediente-7h-13h-ate-9-fevereiro-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
-      <news:title>Prefeitura de Meleiro atende das 7h às 13h até 9 de fevereiro de 2027</news:title>
-      <news:keywords>Meleiro, Serviço</news:keywords>
+      <news:publication_date>2026-12-20T18:00:00-03:00</news:publication_date>
+      <news:title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos até 20 de janeiro; plantão atende urgências</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
   <url>
@@ -337,6 +301,114 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-prefeitura-expediente-7h-13h-ate-9-fevereiro-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Prefeitura de Meleiro atende das 7h às 13h até 9 de fevereiro de 2027</news:title>
+      <news:keywords>Meleiro, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-novo-trator-promaq-emenda-jorge-seif-agricultura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Meleiro recebe novo trator pelo PROMAQ para reforçar o atendimento aos agricultores</news:title>
+      <news:keywords>Meleiro, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/jacinto-machado-coleta-lixo-suspensa-natal-ano-novo-antecipacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Jacinto Machado: sem coleta de lixo no Natal e no Ano-Novo em quatro comunidades; veja a antecipação</news:title>
+      <news:keywords>Jacinto Machado, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-ubs-horarios-fim-de-ano-medicamentos-uso-continuo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Praia Grande: UBS têm horário especial no fim de ano; quem usa medicamento contínuo deve se organizar</news:title>
+      <news:keywords>Praia Grande, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-793-castracoes-2026-ultimo-mutirao-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva registra cerca de 793 castrações de animais em 2026</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:00:00-03:00</news:publication_date>
+      <news:title>Natal em Sombrio e Balneário Gaivota: como escolher brinquedo seguro para criança, com selo do Inmetro</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas</news:title>
+      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:00:00-03:00</news:publication_date>
+      <news:title>Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento</news:title>
+      <news:keywords>Torres, Turismo</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:00:00-03:00</news:publication_date>
+      <news:title>Criciúma: jovem morto na colisão da SC-108 é identificado como Emanoel Bento David, de 20 anos; três seguem no hospital</news:title>
+      <news:keywords>Criciúma, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/patrick-teixeira-sombrio-volta-ringue-domingo-binho-de-jesus-mercadao-sp.html</loc>
     <news:news>
       <news:publication>
@@ -344,8 +416,56 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-20T11:35:00-03:00</news:publication_date>
-      <news:title>Patrick Teixeira, de Sombrio, volta ao ringue neste domingo contra Binho de Jesus em São Paulo</news:title>
+      <news:title>Patrick Teixeira, de Sombrio, nocauteia Binho de Jesus no 3º round e vence a luta principal em São Paulo</news:title>
       <news:keywords>Sombrio, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T11:00:00-03:00</news:publication_date>
+      <news:title>Criciúma: HEMOSC abre nas vésperas de Natal e Ano Novo; veja o horário para doar sangue</news:title>
+      <news:keywords>Criciúma, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ceia-natal-sombrio-balneario-gaivota-cidasc-comprar-peru-carne-suina-seguranca.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:00:00-03:00</news:publication_date>
+      <news:title>Ceia de Natal em Sombrio e Balneário Gaivota: Cidasc orienta como comprar peru e carne suína com segurança</news:title>
+      <news:keywords>Sombrio, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:00:00-03:00</news:publication_date>
+      <news:title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos de 20 de dezembro a 20 de janeiro; urgências seguem em plantão</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T08:00:00-03:00</news:publication_date>
+      <news:title>São João do Sul celebra 65 anos neste domingo (20) com missa, Festival Raízes e show da Banda Evam às 16h</news:title>
+      <news:keywords>São João do Sul, Cultura</news:keywords>
     </news:news>
   </url>
   <url>
@@ -361,164 +481,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.html</loc>
+    <loc>https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</loc>
     <news:news>
       <news:publication>
         <news:name>Portal LivreSom</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T18:00:00-03:00</news:publication_date>
-      <news:title>Torres alinha instalação de 10 totens de reconhecimento facial para reforçar a segurança no verão</news:title>
-      <news:keywords>Torres, Segurança</news:keywords>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T17:00:00-03:00</news:publication_date>
-      <news:title>Criciúma entrega Praça Domênico Sônego revitalizada no Centro, com quadras, playground e espaço pet</news:title>
-      <news:keywords>Criciúma, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balanco-obras-2026-pavimentacao-ubs-boa-esperanca-casa-catarina.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-19T19:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: balanço de Obras de 2026 tem quase 6 km de pavimentação, UBS de R$ 2,25 milhões e 28 casas do Casa Catarina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-pm-cumpre-mandado-prisao-receptacao-sabado-19-dezembro.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-19T21:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: PM cumpre mandado de prisão por receptação na tarde deste sábado (19)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-policia-civil-alerta-golpe-falso-gerente-banco-como-se-proteger.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-19T21:00:00-03:00</news:publication_date>
-      <news:title>Araranguá: Polícia Civil alerta para golpe do falso gerente de banco; veja como se proteger</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meleiro-novo-paraiso-tetracampeao-regional-lavm-guarani-torres-penaltis.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-19T23:00:00-03:00</news:publication_date>
-      <news:title>Meleiro: Novo Paraíso vence o Guarani de Torres nos pênaltis e é tetracampeão do Regional da LAVM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meleiro-proerd-forma-77-alunos-escolas-municipais.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-19T23:00:00-03:00</news:publication_date>
-      <news:title>Meleiro: Proerd forma 77 alunos das escolas municipais; veja como foi a formatura</news:title>
+      <news:publication_date>2026-12-20T01:00:00-03:00</news:publication_date>
+      <news:title>Araranguá abre pregão de quase R$ 4,95 milhões para pavimentação e recapeamento de ruas; propostas até 8 de janeiro</news:title>
+      <news:keywords>Araranguá, Cidade</news:keywords>
     </news:news>
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/arroio-do-silva-principio-incendio-energia-solar-jardim-atlantico-bombeiros.html</loc>
     <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
       <news:publication_date>2026-12-20T00:00:00-03:00</news:publication_date>
       <news:title>Balneário Arroio do Silva: princípio de incêndio em sistema de energia solar mobiliza bombeiros no Jardim Atlântico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-pregao-217-2026-pavimentacao-recapeamento-ruas-4-9-milhoes.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T01:00:00-03:00</news:publication_date>
-      <news:title>Araranguá abre pregão de quase R$ 4,95 milhões para pavimentação e recapeamento de ruas; propostas até 8 de janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T08:00:00-03:00</news:publication_date>
-      <news:title>São João do Sul celebra 65 anos neste domingo (20) com missa, Festival Raízes e show da Banda Evam às 16h</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T09:00:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos de 20 de dezembro a 20 de janeiro; urgências seguem em plantão</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ceia-natal-sombrio-balneario-gaivota-cidasc-comprar-peru-carne-suina-seguranca.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T10:00:00-03:00</news:publication_date>
-      <news:title>Ceia de Natal em Sombrio e Balneário Gaivota: Cidasc orienta como comprar peru e carne suína com segurança</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:00:00-03:00</news:publication_date>
-      <news:title>Criciúma: HEMOSC abre nas vésperas de Natal e Ano Novo; veja o horário para doar sangue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-jovem-20-anos-morre-tres-feridos-colisao-sc-108-arquimedes-naspolini.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T12:00:00-03:00</news:publication_date>
-      <news:title>Criciúma: jovem de 20 anos morre e três pessoas ficam feridas em colisão na SC-108, no Arquimedes Naspolini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-praia-grande-lotada-domingo-sol-entre-nuvens-movimento-verao.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T13:00:00-03:00</news:publication_date>
-      <news:title>Torres: Praia Grande fica lotada neste domingo de sol entre nuvens; veja o movimento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T14:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T15:00:00-03:00</news:publication_date>
-      <news:title>Natal em Sombrio e Balneário Gaivota: como escolher brinquedo seguro para criança, com selo do Inmetro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T18:00:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos até 20 de janeiro; plantão atende urgências</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.html</loc>
-    <news:news>
-      <news:publication><news:name>Portal LivreSom</news:name><news:language>pt-BR</news:language></news:publication>
-      <news:publication_date>2026-12-20T20:00:00-03:00</news:publication_date>
-      <news:title>SAER Sul fecha 2026 com 445 missões e 178 pessoas resgatadas no sul de SC</news:title>
+      <news:keywords>Balneário Arroio do Silva, Segurança</news:keywords>
     </news:news>
   </url>
 </urlset>
