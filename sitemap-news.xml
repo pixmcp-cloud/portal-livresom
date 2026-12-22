@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-casa-do-agricultor-centro-rua-angelo-rovaris-fundacoes-janeiro-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T22:00:00-03:00</news:publication_date>
+      <news:title>Casa do Agricultor de Timbé do Sul começa a sair do papel no Centro; fundações começam em janeiro de 2027</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028.html</loc>
     <news:news>
       <news:publication>
