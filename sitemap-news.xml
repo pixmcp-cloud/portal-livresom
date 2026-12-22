@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:00:00-03:00</news:publication_date>
+      <news:title>Processo seletivo da Prefeitura de Sombrio: inscrições até 6 de janeiro, salários de até R$ 23.448,40</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-serra-da-rocinha-br-285-ponte-rio-das-antas-58-por-cento.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:00:00-03:00</news:publication_date>
+      <news:title>Serra da Rocinha, em Timbé do Sul: obra da BR-285 no lado gaúcho chega a 58% e ponte sobre o Rio das Antas passa da metade</news:title>
+      <news:keywords>Timbé do Sul, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-servicos-feriados-natal-ano-novo-paco-ubs-onibus-coleta.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:00:00-03:00</news:publication_date>
+      <news:title>Criciúma nos feriados de Natal e Ano Novo: o que abre e fecha na Prefeitura, UBSs, ônibus e coleta</news:title>
+      <news:keywords>Criciúma, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv.html</loc>
     <news:news>
       <news:publication>
