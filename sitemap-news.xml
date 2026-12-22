@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T20:00:00-03:00</news:publication_date>
+      <news:title>Torres: seis pescadores artesanais recebem R$ 90 mil para embarcações e equipamentos pelo Desenvolve RS</news:title>
+      <news:keywords>Torres, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil.html</loc>
     <news:news>
       <news:publication>
@@ -562,18 +574,6 @@
       <news:publication_date>2026-12-20T22:05:00-03:00</news:publication_date>
       <news:title>Elevadores Castelo, de Criciúma, vence a final da bocha do Bar do Nelson em Balneário Gaivota e leva R$ 20 mil</news:title>
       <news:keywords>Balneário Gaivota, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T20:00:00-03:00</news:publication_date>
-      <news:title>SAER Sul fecha 2026 com 445 missões e 178 pessoas resgatadas no sul de SC</news:title>
-      <news:keywords>Criciúma, Polícia</news:keywords>
     </news:news>
   </url>
 </urlset>

@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 19:05:01 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:01:27 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres: seis pescadores artesanais recebem R$ 90 mil para embarcações e equipamentos pelo Desenvolve RS</title>
+<link>https://portal.livresom.com/noticias/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs.html</guid>
+<pubDate>Tue, 22 Dec 2026 20:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Economia</category>
+<category>Torres</category>
+<description>Recursos do FEAPER Pesca Artesanal financiam projetos de R$ 7 mil a R$ 15 mil por pescador, com bônus de adimplência de 80%. Seis pescadores artesanais de Torres receberam nesta terça-feira (22) R$ 90 mil em recursos para investir em embarcações e equipamentos de trabalho. O repasse é do Programa de Estado Desenvolve RS, na linha FEAPER Pesca Artesanal, e foi divulgado pela Prefeitura de Torres.</description>
+<enclosure url="https://portal.livresom.com/images/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs-20261222.webp" length="118670" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs-20261222.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Processo seletivo da Prefeitura de Sombrio: inscrições até 6 de janeiro, salários de até R$ 23.448,40</title>
 <link>https://portal.livresom.com/noticias/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil.html</link>
@@ -599,18 +611,6 @@
 <description>Recesso forense do TJSC vai até 7 de janeiro, com expediente regular de volta ao meio-dia; casos urgentes, de réus presos e da Lei Maria da Penha seguem no plantão. ⏳ Validade deste aviso: prazos judiciais suspensos de 20 de dezembro de 2026 a 20 de janeiro de 2027; recesso forense até 7 de janeiro de 2027, às 11h59, com retorno do expediente regular no mesmo dia, ao meio-dia (TJSC).</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.webp" length="102950" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Ermo abre escolha suplementar do Conselho Tutelar: 2 vagas, R$ 3.348,45 e inscrições até 31 de dezembro</title>
-<link>https://portal.livresom.com/noticias/ermo-conselho-tutelar-escolha-suplementar-2-vagas-inscricoes-31-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ermo-conselho-tutelar-escolha-suplementar-2-vagas-inscricoes-31-dezembro.html</guid>
-<pubDate>Sun, 20 Dec 2026 16:10:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Ermo</category>
-<description>Inscrições gratuitas e on-line pelo Edital nº 01/2026 do CMDCA; prova de conhecimentos em 23 de janeiro de 2027. ⏳ Validade deste aviso: inscrições abertas até 31 de dezembro de 2026; prova prevista para 23 de janeiro de 2027. Ermo abriu a escolha suplementar de membros do Conselho Tutelar. São duas vagas para titulares, além de cadastro de suplentes, com remuneração mensal de R$ 3.348,45 e jornada de 40 horas semanais.</description>
-<enclosure url="https://portal.livresom.com/images/ermo-conselho-tutelar-escolha-suplementar-2-vagas-inscricoes-31-dezembro-20261220-v2.webp" length="73254" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ermo-conselho-tutelar-escolha-suplementar-2-vagas-inscricoes-31-dezembro-20261220-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
