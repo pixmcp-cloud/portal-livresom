@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:00:00-03:00</news:publication_date>
+      <news:title>Balneabilidade em Balneário Gaivota: 6 dos 7 pontos estão próprios para banho; veja onde evitar</news:title>
+      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:00:00-03:00</news:publication_date>
+      <news:title>Operação Natal da PRF começa quinta (24) na BR-101 Sul; veja horários de pico e restrição para cargas</news:title>
+      <news:keywords>Araranguá, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:00:00-03:00</news:publication_date>
+      <news:title>Timbé do Sul recebe dois tratores novos para a agricultura, com emendas de Tiago Zilli e Esperidião Amin</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-biblioteca-janela-quatro-pracas-inauguradas-papai-noel.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:00:00-03:00</news:publication_date>
+      <news:title>Torres inaugura Biblioteca e Janela Quatro Praças com Papai Noel na Praça João Neves da Fontoura</news:title>
+      <news:keywords>Torres, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/torres-ginasio-poliesportivo-escola-alcino-pedro-rodrigues-23-milhoes.html</loc>
     <news:news>
       <news:publication>
