@@ -167,6 +167,13 @@ def validar_mp3(raiz, valor):
     return audio
 
 
+def _compactar_player(pagina):
+    # Permite o gerador executado diretamente como tools/gerar-coluna.py.
+    import runpy
+    modulo = runpy.run_path(str(Path(__file__).with_name("portal_player_noticia.py")))
+    return modulo["compact_news_player"](pagina)
+
+
 def atualizar_audio(raiz, autor, slug, caminho):
     registro = json.loads((raiz / "colunas.json").read_text(encoding="utf-8"))
     if not all(re.fullmatch(r"[a-z0-9][a-z0-9-]*", x) for x in (autor, slug)):
@@ -183,12 +190,15 @@ def atualizar_audio(raiz, autor, slug, caminho):
     meta = f'<meta name="portal:audio" content="/{esc(audio)}">'
     regra = r'<meta name="portal:audio" content="[^"]*"\s*/?>'
     if meta in pagina:
+        atualizada = _compactar_player(pagina)
+        if atualizada != pagina:
+            destino.write_text(atualizada, encoding="utf-8")
         return destino
     head, sep, body = pagina.partition("</head>")
     if not sep or len(re.findall(regra, head)) > 1:
         raise SystemExit("ERRO: metadado de áudio inconsistente")
     head, n = re.subn(regra, lambda _: meta, head, count=1)
-    destino.write_text(head + ("" if n else meta) + sep + body, encoding="utf-8")
+    destino.write_text(_compactar_player(head + ("" if n else meta) + sep + body), encoding="utf-8")
     return destino
 
 
@@ -303,7 +313,7 @@ def gerar(pacote, raiz, permitir_sem_audio=False):
     novos_cards = html_cards[:bloco.start()] + novo + html_cards[bloco.end():]
 
     destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(pagina, encoding="utf-8")
+    destino.write_text(_compactar_player(pagina), encoding="utf-8")
     pagina_autor.write_text(novo_autor, encoding="utf-8")
     pagina_cards.write_text(novos_cards, encoding="utf-8")
 

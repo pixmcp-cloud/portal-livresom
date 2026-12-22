@@ -100,7 +100,12 @@ def check():
   if p.name!='index.html':
    expect('/portal-identidade.js' in h and '/portal-identidade.css' in h and '/portal-nav.js' in h and '/portal-nav.css' in h,'Public identity missing '+p.name)
    expect('wa.me/' in h or 'api.whatsapp.com/' in h,'WhatsApp missing '+p.name)
-   expect('/leitor-noticias.js' in h and '/leitor-noticias.css' in h,'Audio accessibility missing '+p.name)
+   if '/portal-leitor-compacto.' in h:
+    from portal_player_noticia import CSS as compact_css, JS as compact_js, OLD_REF
+    expect(h.count(compact_css) == h.count(compact_js) == 1 and not OLD_REF.search(h),
+           'Player compacto ausente, duplicado ou misturado '+p.name)
+   else:
+    expect('/leitor-noticias.js' in h and '/leitor-noticias.css' in h,'Audio accessibility missing '+p.name)
    expect(validate_audio(p,h),'Invalid editorial audio '+p.name)
   if p.name=='salvetti-gaivota.html':
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))

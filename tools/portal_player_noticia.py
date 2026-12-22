@@ -1,43 +1,29 @@
-"""Player compacto editorial: ÚNICO padrão de áudio do Portal.
-
-Ordem do Maikon (2026-12-21): proibido publicar matéria/coluna nova
-com o player antigo grande; qualquer traço dele sai dos caminhos de
-publicação. Toda página nova ou completada (regional, Brasil e Mundo
-e colunas, inclusive as nascidas no editor) passa por aqui: recebe os
-assets compactos e as versões vigentes de leitor/extras, para o
-celular nunca servir o player antigo do cache. Acervo já no ar não é
-migrado em massa; página antiga só muda se for republicada/completada.
-"""
+"""Componente compacto único para páginas novas ou republicadas."""
 import re
 
-CSS = '<link rel="stylesheet" href="/portal-player-editorial.css?v=20261219-ref2">'
-JS = '<script src="/portal-player-editorial.js?v=20261219-ref2" defer></script>'
+CSS = '<link rel="stylesheet" href="/portal-leitor-compacto.css?v=1">'
+JS = '<script src="/portal-leitor-compacto.js?v=1" defer></script>'
 AUDIO = re.compile(r'<meta\s+name="portal:audio"\s+content="(/audios/[a-z0-9-]+\.mp3)"\s*/?>')
 READER = re.compile(r'<script\s+src="/leitor-noticias\.js(?:\?[^"]*)?"\s+defer\s*></script>')
+OLD_CSS = re.compile(r'<link\s+rel="stylesheet"\s+href="/(?:leitor-noticias|portal-player-editorial)\.css(?:\?[^"]*)?"\s*/?>')
+OLD_ADAPTER = re.compile(r'<script\s+src="/portal-player-editorial\.js(?:\?[^"]*)?"\s+defer\s*></script>')
+OLD_REF = re.compile(r'(?:src|href)="/(?:leitor-noticias|portal-player-editorial)\.(?:js|css)\b')
 
-VERSOES_VIGENTES = (
-    (re.compile(r'/leitor-noticias\.css(?:\?[^"]*)?"'),
-     '/leitor-noticias.css?v=20261216-botao-3d-premium"'),
-    (re.compile(r'/leitor-noticias\.js(?:\?[^"]*)?"'),
-     '/leitor-noticias.js?v=20261216-botao-3d-premium"'),
-    (re.compile(r'/portal-extras\.js(?:\?[^"]*)?"'),
-     '/portal-extras.js?v=20261221-arte-proporcao"'),
-)
-
-def _versoes_vigentes(page):
-    for padrao, vigente in VERSOES_VIGENTES:
-        page = padrao.sub(vigente, page)
-    return page
 
 def compact_news_player(page):
-    if not AUDIO.search(page):
-        return page  # Sem MP3: manter a leitura nativa já existente.
-    page = _versoes_vigentes(page)
-    if CSS in page and JS in page:
-        return page
     readers = list(READER.finditer(page))
-    if CSS in page or JS in page or len(readers) != 1 or page.count("</head>") != 1:
-        raise ValueError("Não foi possível localizar o leitor original para o player compacto")
-    end = readers[0].end()
-    page = page[:end] + "\n" + JS + page[end:]
+    if CSS in page or JS in page:
+        if page.count(CSS) == page.count(JS) == 1 and not OLD_REF.search(page):
+            return page
+        raise ValueError("Pacote compacto incompleto, duplicado ou misturado ao antigo")
+    if not readers and not AUDIO.search(page) and not OLD_REF.search(page):
+        return page
+    if len(readers) != 1 or page.count("</head>") != 1:
+        raise ValueError("Leitor original ausente, duplicado ou fora do padrão")
+    page = READER.sub(lambda _: JS, page, count=1)
+    page = OLD_ADAPTER.sub("", OLD_CSS.sub("", page))
+    if OLD_REF.search(page):
+        raise ValueError("Referência antiga não reconhecida; não publicar")
+    page = re.sub(r'/portal-extras\.js(?:\?[^"]*)?"',
+                  '/portal-extras.js?v=20261221-arte-proporcao"', page)
     return page.replace("</head>", CSS + "\n</head>", 1)

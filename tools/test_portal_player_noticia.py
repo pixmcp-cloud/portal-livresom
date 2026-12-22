@@ -1,43 +1,32 @@
 import unittest
-from tools.portal_player_noticia import AUDIO, CSS, JS, compact_news_player
+from tools.portal_player_noticia import AUDIO, CSS, JS, OLD_REF, compact_news_player
 
-HEAD = '<html><head><meta name="portal:audio" content="/audios/noticia.mp3"></head>'
-READER = '<script src="/leitor-noticias.js?v=3" defer></script>'
-PAGE = HEAD + '<body>' + READER + '</body></html>'
+LEGACY = '<link rel="stylesheet" href="/leitor-noticias.css?v=old"><script src="/leitor-noticias.js?v=old" defer></script>'
+ADAPTER = '<link rel="stylesheet" href="/portal-player-editorial.css?v=ref"><script src="/portal-player-editorial.js?v=ref" defer></script>'
+MP3 = '<meta name="portal:audio" content="/audios/som.mp3">'
+PROOF = '<main><h1>Exemplo</h1><p>Conteúdo original.</p></main>'
+def html(head):
+    return '<!doctype html><html><head>'+head+'</head><body>'+PROOF+'</body></html>'
 
+class TestCompactPlayer(unittest.TestCase):
+    def test_paths(self):
+        for assets in (LEGACY, LEGACY + ADAPTER):
+            for audio in ('', MP3):
+                with self.subTest(assets=assets,audio=audio):
+                    result=compact_news_player(html(assets+audio))
+                    self.assertEqual(result.count(CSS),1)
+                    self.assertEqual(result.count(JS),1)
+                    self.assertNotRegex(result,OLD_REF)
+                    self.assertIn(PROOF,result)
+                    self.assertEqual(bool(AUDIO.search(result)),bool(audio))
+                    self.assertEqual(compact_news_player(result),result)
+    def test_pages_without_reader_unchanged(self):
+        self.assertEqual(compact_news_player(html('')),html(''))
+    def test_fails_closed(self):
+        for bad in (MP3, LEGACY+LEGACY, CSS, CSS+JS+LEGACY, CSS+CSS+JS):
+            with self.subTest(bad=bad):
+                with self.assertRaises(ValueError):
+                    compact_news_player(html(bad))
 
-class CompactNewsPlayerTest(unittest.TestCase):
-    def test_only_two_opt_in_tags_are_added_once(self):
-        result = compact_news_player(PAGE)
-        sem_tags = result.replace(CSS+'\n', '').replace('\n'+JS, '')
-        self.assertEqual(
-            sem_tags,
-            PAGE.replace('leitor-noticias.js?v=3',
-                         'leitor-noticias.js?v=20261216-botao-3d-premium'))
-        self.assertEqual(compact_news_player(result), result)
-
-    def test_old_column_page_loses_every_trace_of_old_player(self):
-        # Página nascida no editor com versões antigas (caso Coluna 04
-        # do Pimentel, 2026-12-21): sai compacta e com versões vigentes.
-        antiga = (HEAD + '<link rel="stylesheet" href="/leitor-noticias.css">'
-                  '<body><script src="/leitor-noticias.js?v=20261216-coluna-audio1" defer></script>'
-                  '<script src="/portal-extras.js?v=20261215-tempos6e7" defer></script>'
-                  '</body></html>')
-        result = compact_news_player(antiga)
-        self.assertIn(CSS, result)
-        self.assertIn(JS, result)
-        self.assertNotIn('coluna-audio1', result)
-        self.assertNotIn('tempos6e7', result)
-        self.assertIn('leitor-noticias.css?v=20261216-botao-3d-premium', result)
-        self.assertIn('portal-extras.js?v=20261221-arte-proporcao', result)
-        self.assertEqual(compact_news_player(result), result)
-
-    def test_device_reader_unchanged_without_mp3(self):
-        no_mp3 = AUDIO.sub('', PAGE)
-        self.assertEqual(compact_news_player(no_mp3), no_mp3)
-
-    def test_existing_mp3_requires_one_original_reader(self):
-        with self.assertRaises(ValueError):
-            compact_news_player(PAGE.replace(READER, ''))
-        with self.assertRaises(ValueError):
-            compact_news_player(PAGE.replace(READER, READER+READER))
+if __name__ == '__main__':
+    unittest.main()

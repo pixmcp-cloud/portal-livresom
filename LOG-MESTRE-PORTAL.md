@@ -124,3 +124,9 @@
 - Base 9cf3945973; rechecadas as datas de atualização já visíveis nas seis matérias. Corrigidos só seis dateModified e quatro lastmod do sitemap geral; mantidos os instantes originais de publicação e o texto das matérias.
 - Sincronizadas as 17 listas municipais pelo gerador oficial e o carimbo editorial do rodapé para 22/12. Removidas duas URLs vencidas do sitemap de notícias pelo utilitário oficial. Feed, conteúdo, mídia, identidade e catálogo preservados.
 - Antes de publicar: portal_identity (792 páginas), editorial_municipal e verify_portal (461 registros, 464 HTML; zero regressões de data) passaram. Conferência pública após o deploy.
+
+## 2026-12-22 01:16 (Brasília) — Player compacto sem camada legada (Lia)
+- Conferência pública da manutenção eeb4f902: os 26 arquivos públicos alterados corresponderam byte a byte (seis matérias, 17 municipais, home só no carimbo do rodapé e dois sitemaps), apesar do rótulo de falha mostrado no hPanel.
+- O leitor anterior montava o card grande e dependia de outro script para compactar. O novo leitor já monta o compacto, inclusive no fallback de voz do aparelho, sem carregar CSS/JS antigos nas páginas que adotam o componente.
+- Aplicação inicial: Viagem Segura PMSC; preservados MP3, capa, texto, SEO e os links oficiais das lojas. Geração das próximas matérias e colunas aponta para o mesmo componente; sem migração do acervo. A trava rejeita mistura de classes de assets antigos e novos nos caminhos atualizados. Capa, feed, rádio e horóscopo não alterados nesta etapa.
+- Antes de publicar: 7 testes de gerador, testes de rotas regional, Brasil e Mundo e coluna, teste de reprodução e fallback no navegador de QA e validadores oficiais com zero regressões de data. Conferir a página pública após a implantação.
