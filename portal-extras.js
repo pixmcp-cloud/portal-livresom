@@ -1176,8 +1176,8 @@
  const u=new URL(c.href,location.href),p=u.pathname,alias=location.pathname==='/noticias/salvetti-gaivota.html'&&p==='/salvetti-gaivota.html';
  if(u.origin!==location.origin||(p!==location.pathname&&!alias)||!(/^\/(?:noticias|brasil-e-mundo)\/[a-z0-9-]+\.html$/.test(p)||/^\/[a-z0-9-]+\/coluna-[a-z0-9-]+\.html$/.test(p)||p==='/salvetti-gaivota.html'))return;
  const standard=document.querySelector('#pl-audio.pl-player-editorial');
- if(standard&&(document.querySelector('.qa-social,script[data-pl-conversa]')||document.querySelector('script[src*="/portal-leitor-compacto.js?v=3"]')))return;
+ if(standard&&(document.querySelector('.qa-social,script[data-pl-conversa]')||document.querySelector('script[src*="/portal-leitor-compacto.js?v=4"]')))return;
  if(document.querySelector('script[data-pl-reader-recovery]'))return;
  const obsolete=document.querySelector('#pl-audio:not(.pl-player-editorial)');if(obsolete)obsolete.hidden=true;
- const reader=document.createElement('script');reader.dataset.plReaderRecovery='1';reader.src='/portal-leitor-compacto.js?v=3';reader.onerror=()=>{if(obsolete)obsolete.hidden=false;};document.head.append(reader);
+ const reader=document.createElement('script');reader.dataset.plReaderRecovery='1';reader.src='/portal-leitor-compacto.js?v=4';reader.onerror=()=>{if(obsolete)obsolete.hidden=false;};document.head.append(reader);
 })();

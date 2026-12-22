@@ -23,7 +23,7 @@ if(existing){
  existing.remove();
 }
 if(!document.querySelector('link[href*="/portal-leitor-compacto.css"]')){
- const css=document.createElement('link');css.rel='stylesheet';css.href='/portal-leitor-compacto.css?v=3';document.head.append(css);
+ const css=document.createElement('link');css.rel='stylesheet';css.href='/portal-leitor-compacto.css?v=4';document.head.append(css);
 }
 const synth=window.speechSynthesis, supported=!!synth&&typeof SpeechSynthesisUtterance==='function';
 const content=article.querySelector('.artigo-corpo')||article;

@@ -1,8 +1,8 @@
 """Componente compacto único para páginas novas ou republicadas."""
 import re
 
-CSS = '<link rel="stylesheet" href="/portal-leitor-compacto.css?v=3">'
-JS = '<script src="/portal-leitor-compacto.js?v=3" defer></script>'
+CSS = '<link rel="stylesheet" href="/portal-leitor-compacto.css?v=4">'
+JS = '<script src="/portal-leitor-compacto.js?v=4" defer></script>'
 AUDIO = re.compile(r'<meta\s+name="portal:audio"\s+content="(/audios/[a-z0-9-]+\.mp3)"\s*/?>')
 READER = re.compile(r'<script\s+src="/leitor-noticias\.js(?:\?[^"]*)?"\s+defer\s*></script>')
 OLD_CSS = re.compile(r'<link\s+rel="stylesheet"\s+href="/(?:leitor-noticias|portal-player-editorial)\.css(?:\?[^"]*)?"\s*/?>')

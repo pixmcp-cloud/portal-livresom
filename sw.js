@@ -13,10 +13,10 @@ var PRE_CACHE = [
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png',
-  '/portal-leitor-compacto.js?v=3',
-  '/portal-leitor-compacto.css?v=3',
+  '/portal-leitor-compacto.js?v=4',
+  '/portal-leitor-compacto.css?v=4',
   '/portal-extras.css?v=20261212-extras1',
-  '/portal-extras.js?v=20261222-artigo-guard',
+  '/portal-extras.js?v=20261222-artigo-feedback2',
   '/portal-capa-editorial.css?v=20261219-capa1',
   '/portal-capa-campanha.css?v=20261219-capa1',
   '/portal-capa-editorial.js?v=20261219-capa1',
@@ -89,8 +89,11 @@ self.addEventListener('fetch', function (event) {
   // LivreSom: revalidar assets compartilhados do menu e da conta, sem cache de versões antigas.
   if (['/portal-nav.js','/portal-nav.css','/portal-identidade.css','/portal-conta.js','/portal-recibos-aviso.js','/portal-metricas.js','/portal-perfil.js','/portal-identidade.js','/portal-extras.js','/app.js','/portal-capa-editorial.js','/portal-capa-campanha.js','/portal-capa-editorial.css','/portal-capa-campanha.css','/portal-destaque-coluna.js'].includes(url.pathname)) { event.respondWith(networkFirst(new Request(request, {cache: 'no-cache'}))); return; }
 
-  if (['/leitor-noticias.js','/portal-leitor-compacto.js'].includes(url.pathname)) {
-    event.respondWith(networkFirst(new Request('/portal-leitor-compacto.js?v=3', {cache:'no-cache'})));return;
+  if(url.pathname==='/leitor-noticias.js'){
+    event.respondWith(networkFirst(new Request('/portal-leitor-compacto.js?v=4',{cache:'no-cache'})));return;
+  }
+  if(url.pathname==='/portal-leitor-compacto.js'){
+    event.respondWith(networkFirst(new Request(request,{cache:'no-cache'})));return;
   }
   if (['/portal-comentarios-qa/mount.js','/portal-comentarios-qa/reaction-picker.js'].includes(url.pathname)) {
     event.respondWith(networkFirst(new Request(url.pathname+'?v=20261222-feedback2', {cache:'no-cache'})));return;
