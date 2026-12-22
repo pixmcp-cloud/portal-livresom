@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-coleta-lixo-vespera-natal-24-dezembro-10h.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T11:00:00-03:00</news:publication_date>
+      <news:title>Coleta de lixo em Meleiro na véspera de Natal será a partir das 10h; veja o horário</news:title>
+      <news:keywords>Meleiro, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/turvo-esporte-balanco-2026-vereadores-professores-parceiros-prefeitura.html</loc>
     <news:news>
       <news:publication>
@@ -478,18 +490,6 @@
       <news:publication_date>2026-12-20T11:35:00-03:00</news:publication_date>
       <news:title>Patrick Teixeira, de Sombrio, nocauteia Binho de Jesus no 3º round e vence a luta principal em São Paulo</news:title>
       <news:keywords>Sombrio, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-hemosc-abre-vesperas-natal-ano-novo-24-31-dezembro-doar-sangue.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T11:00:00-03:00</news:publication_date>
-      <news:title>Criciúma: HEMOSC abre nas vésperas de Natal e Ano Novo; veja o horário para doar sangue</news:title>
-      <news:keywords>Criciúma, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>
