@@ -107,6 +107,7 @@ def check():
            'Player compacto ausente, duplicado ou misturado '+p.name)
    else:
     expect('/leitor-noticias.js' in h and '/leitor-noticias.css' in h,'Audio accessibility missing '+p.name)
+    expect('/portal-extras.js' in h,'Legacy article without updater must use direct compact player '+p.name)
    expect(validate_audio(p,h),'Invalid editorial audio '+p.name)
   if p.name=='salvetti-gaivota.html':
    expect('Jornalista Jorge Pimentel' in h and 'salvetti-video.mp4' in h and 'salvetti-cerimonia.webp' in h,'Salvetti media/credit lost '+str(p))
