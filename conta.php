@@ -29,6 +29,20 @@ function ls_published_column_favorite(string $root,string $path):?array{
  return null;
 }
 $profile=[];if($user){try{$profile=ls_profile_read($base,$user['sub']);}catch(Throwable $e){$profile=[];}}
+if($action==='comments'){
+ if(!$user||($user['role']??'')!=='admin')ls_json(['error'=>'Piloto privado de comentários.'],404);
+ $parent=realpath(dirname($base));$web=realpath(dirname(__DIR__));
+ if($parent===false||$web===false||$parent===$web||str_starts_with($parent,$web.'/'))ls_json(['error'=>'Armazenamento indisponível.'],503);
+ $storage=$parent.'/livresom-comments-admin-qa-v1';
+ if(is_link($storage))ls_json(['error'=>'Armazenamento indisponível.'],503);
+ if(!is_dir($storage)&&!@mkdir($storage,0700)&&!is_dir($storage))ls_json(['error'=>'Armazenamento indisponível.'],503);
+ define('PL_COMMENTS_CONTEXT',true);
+ require __DIR__.'/portal-comentarios-qa/dispatch.php';
+ $viewer=['sub'=>$user['sub'],'role'=>$user['role']??null,'display'=>trim((string)($profile['name']??''))!==''?$profile['name']:($user['name']??'')];
+ $commentCsrf=is_string($_SESSION['csrf']??null)?$_SESSION['csrf']:'';
+ if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
+ pl_comments_dispatch($viewer,$commentCsrf,$storage,__DIR__);
+}
 try{
  if($action==='photo'){if(!$user||!isset($profile['photo'])){http_response_code(404);exit;} $raw=base64_decode($profile['photo']['data']??'',true);if($raw===false){http_response_code(404);exit;} $img=ls_profile_image($raw);header('Content-Type: '.$img['mime']);header('Content-Disposition: inline');echo $raw;exit;}
  if($action==='login'&&$user){header('Location: '.ls_return((string)($_GET['next']??'/conta.php')),true,303);exit;}
