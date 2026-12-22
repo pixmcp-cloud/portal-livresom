@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:00:00-03:00</news:publication_date>
+      <news:title>Garota Verão 93 FM em Balneário Gaivota: desfile do dia 30 de dezembro terá transmissão ao vivo</news:title>
+      <news:keywords>Balneário Gaivota, Verão</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-complexo-saude-mental-18-milhoes-balanco-saude-sc-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:00:00-03:00</news:publication_date>
+      <news:title>Praia Grande: complexo de Saúde Mental de R$ 18 milhões entra no balanço da saúde de SC em 2026</news:title>
+      <news:keywords>Praia Grande, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro.html</loc>
     <news:news>
       <news:publication>
@@ -514,18 +538,6 @@
       <news:publication_date>2026-12-20T20:00:00-03:00</news:publication_date>
       <news:title>SAER Sul fecha 2026 com 445 missões e 178 pessoas resgatadas no sul de SC</news:title>
       <news:keywords>Criciúma, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-justica-recesso-prazos-suspensos-20-janeiro-plantao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:00:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota: prazos da Justiça ficam suspensos até 20 de janeiro; plantão atende urgências</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>
