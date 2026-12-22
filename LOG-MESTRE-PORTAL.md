@@ -296,3 +296,5 @@
 - Matéria atualizada na mesma URL: título/subtítulo/resumo novos, cards separando teto/homologado/empenhado/pago, bloco "Correção e atualização — 22/12/2026 hr10:27", parágrafos da Gaivota e de Sombrio corrigidos, dateModified 22/12 10:27, áudio novo -v2 na voz da Política (sino 3s + 1.15x), fonte citada em texto sem link de saída. Listas municipais de Gaivota e Sombrio regeneradas pelo gerador oficial.
 - Validadores oficiais com saída zero: portal_identity --check PASS (805 páginas) e editorial_municipal PASS (465 registros, 468 HTML, 0 regressões); travas mecânicas zeradas (player antigo e código cru escapado = 0; player compacto v4 presente).
 - Pendência segue aberta: empenhos/pagamentos do pregão de enfeites da Gaivota e liquidação nas duas cidades — novo retorno agendado em 7 dias (29/12/2026), repetindo as regras, até aparecer o dado oficial ou 15/01/2027.
+
+- 22/12/2026 10:34:35 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
