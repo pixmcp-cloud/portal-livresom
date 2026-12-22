@@ -133,3 +133,8 @@
 
 ## 2026-12-22 01:18 (Brasília) — Conferência pública do player (Lia)
 - Implantação 6af59b452 confirmada por igualdade de bytes dos dois assets, HTML da Viagem Segura e home. No navegador, player compacto de 48 px sem assets antigos; MP3 reproduziu e pausou (74 s), capa e cards carregados, sem HTML cru visível, dois links oficiais PMSC mantidos. Feed e acervo não migrados.
+
+## 2026-12-22 01:31 (Brasília) — Contador de notícias no rodapé (Muse)
+- Ordem do Maikon: contador cyberpunk sofisticado, reta só, abaixo dos links do rodapé da home: TOTAL · MÊS · SEMANA · HOJE.
+- Números reais do catálogo (noticias.json 461 + brasil-mundo.json 1.053): TOTAL 1.514, MÊS (dezembro) 1.514, SEMANA (últimos 7 dias, 16–22/12) 1.045, HOJE (22/12) 1 no momento da implantação.
+- Script no rodapé busca os dois JSON a cada carregamento e recalcula por data de publicação (America/Sao_Paulo): atualiza sozinho a cada edição, sem regenerar página. Identidade preservada; só acréscimo abaixo dos links.
