@@ -1,5 +1,41 @@
 [
  {
+  "slug": "moraes-reduz-penas-134-condenados-8-janeiro-lei-dosimetria",
+  "categoria": "brasil",
+  "titulo": "Moraes já reduziu as penas de 134 condenados do 8 de janeiro com a Lei da Dosimetria",
+  "subtitulo": "Ministro revisou mais 27 penas nesta segunda-feira (21); recálculo validado pelo STF pode beneficiar 454 condenados, mas cada um precisa recorrer individualmente",
+  "imagem": "/images/brasil-mundo-stf-brasilia-estatua-justica-20261222-1400.webp",
+  "url": "/brasil-e-mundo/moraes-reduz-penas-134-condenados-8-janeiro-lei-dosimetria.html",
+  "audio": "/audios/moraes-reduz-penas-134-condenados-8-janeiro-lei-dosimetria.mp3",
+  "data": "2026-12-22T14:00:00-03:00",
+  "fonte": "STF",
+  "fonte_url": "https://13news.com.br/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas/"
+ },
+ {
+  "slug": "polonia-frustra-sabotagem-russa-galpaos-pneus-ucrania-gdansk",
+  "categoria": "mundo",
+  "titulo": "Polônia diz ter frustrado sabotagem russa contra galpão com pneus para o Exército da Ucrânia",
+  "subtitulo": "Agência de segurança interna anunciou a prisão de quatro poloneses acusados de espionagem; segundo Varsóvia, ordens partiram da inteligência militar russa e pagamento seria em criptomoeda",
+  "imagem": "/images/brasil-mundo-galpaos-pneus-porto-gdansk-neve-20261222-1400.webp",
+  "url": "/brasil-e-mundo/polonia-frustra-sabotagem-russa-galpaos-pneus-ucrania-gdansk.html",
+  "audio": "/audios/polonia-frustra-sabotagem-russa-galpaos-pneus-ucrania-gdansk.mp3",
+  "data": "2026-12-22T14:00:00-03:00",
+  "fonte": "Agência de Segurança Interna da Polônia (ABW) e AFP",
+  "fonte_url": "https://www.livefromeurope.eu/tag/1aad3a82-0bc3-4276-990a-893de2f376c9"
+ },
+ {
+  "slug": "bolsa-cai-1-35-por-cento-dolar-5-66-chips-reforma-tributaria",
+  "categoria": "economia",
+  "titulo": "Bolsa cai 1,35% e dólar fica em R$ 5,66 com cerco a chips no exterior e reforma tributária no radar",
+  "subtitulo": "Ibovespa devolve a alta da véspera e recua aos 165 mil pontos no pregão desta terça-feira (22); Vale lidera as quedas e petróleo em alta segura as petroleiras",
+  "imagem": "/images/brasil-mundo-operador-bolsa-telas-vermelhas-sao-paulo-20261222-1400.webp",
+  "url": "/brasil-e-mundo/bolsa-cai-1-35-por-cento-dolar-5-66-chips-reforma-tributaria.html",
+  "audio": "/audios/bolsa-cai-1-35-por-cento-dolar-5-66-chips-reforma-tributaria.mp3",
+  "data": "2026-12-22T14:00:00-03:00",
+  "fonte": "UOL Economia",
+  "fonte_url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/dolar-bolsa-abre-hoje-22-de-dezembro-de-2026.ghtm"
+ },
+ {
   "slug": "governo-lula-28-9-bilhoes-extras-saude-sem-revelar-padrinhos",
   "categoria": "brasil",
   "titulo": "Governo Lula distribuiu R$ 28,9 bilhões extras na saúde sem revelar quem indicou cada repasse",

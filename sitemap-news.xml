@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:00:00-03:00</news:publication_date>
+      <news:title>Sombrio Saneamento faz 590 novas ligações de água e esgoto em 2026 e amplia rede na Raizeira</news:title>
+      <news:keywords>Sombrio, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:00:00-03:00</news:publication_date>
+      <news:title>Gaivota Saneamento faz 906 novas ligações de água em 2026; esgoto entra no plano de 2027</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-secretario-meio-ambiente-gerson-pimentel-sem-marcacao-hoje-20h.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:00:00-03:00</news:publication_date>
+      <news:title>Secretário de Meio Ambiente da Gaivota, Gerson Pimentel, responde moradores hoje às 20h no Sem Marcação</news:title>
+      <news:keywords>Balneário Gaivota, Agenda</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.html</loc>
     <news:news>
       <news:publication>
@@ -466,18 +502,6 @@
       <news:publication_date>2026-12-20T15:00:00-03:00</news:publication_date>
       <news:title>Natal em Sombrio e Balneário Gaivota: como escolher brinquedo seguro para criança, com selo do Inmetro</news:title>
       <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota e Sombrio: Minha Casa, Minha Vida terá juros menores e teto maior em 2027; veja as faixas</news:title>
-      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>
