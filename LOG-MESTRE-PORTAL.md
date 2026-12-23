@@ -786,3 +786,5 @@
 
 ## 2026-12-23 13:50 (Brasília) — Unesc Vôlei 3x1 Chapecó, Superliga B (Muse, aprovada pelo Maikon)
 - Matéria nova criciuma-unesc-volei-vence-chapeco-3x1-superliga-b (Esporte/Criciúma, redação Portal, fonte Agecom/Unesc Marciano Bortolin citada em texto, bloco Fontes fonte.livresom.com/UNESCVOLEI2026-01): 3x1 (27x25, 25x16, 21x25, 25x19) em 22/12 no Ginásio José Antônio Carrilho, 2ª vitória, técnico Luciano Iribarrem, treinos 29/12, Sorocaba x Unesc 08/01 19h e Unesc x Tijuca 14/01 19h30. Cards de placar/contexto/próximo jogo, vídeo trecho 10s 720p do Drive público Agecom/Unesc TV embutido 16:9 com capa de frame, crédito Luan Vieira/Unesc TV, áudio sino 3s+1.15x voz Esporte Bantering Waterfall, player compacto, travas = 0, validadores saída zero (520 registros). Divulgação preparada em instagram/unesc-volei-20261223/ marcando @unescvolei e @unescoficial.
+
+- 23/12/2026 13:58:34 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
