@@ -96,3 +96,7 @@
 @media(min-width:769px){#inicio .news-grid{grid-template-columns:1fr}#inicio .news-card.home-audio-card{grid-template-columns:minmax(0,1fr) minmax(145px,29%);padding:14px;gap:16px}#inicio .home-audio-label{font-size:12px}#inicio .home-audio-button{gap:8px;padding:8px}}
 @media(max-width:360px){#inicio .news-card.home-audio-card{padding:9px;gap:8px;grid-template-columns:minmax(0,1fr) 96px}#inicio .home-audio-wave{display:none}#inicio .home-audio-label{font-size:9px}#inicio .home-audio-icon{font-size:14px}#inicio .news-card.home-no-thumb{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#inicio .home-audio-button.is-playing .home-audio-wave i{animation:none}#inicio .home-audio-button:active{transform:none}}
+/* Card de programa (Bom Dia AMESC): altura mínima a mais para o nome AMESC
+   da capa 3:2 não ficar cortado (ordem Maikon 23/12/2026 17:36). */
+#inicio .news-card:has(a[href*="bom-dia-amesc-"]) .news-thumb{aspect-ratio:3/2}
+#inicio .headline:has(a[href*="bom-dia-amesc-"]) .headline-img img{aspect-ratio:3/2;max-height:none}
