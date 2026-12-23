@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-contrata-ciee-programa-estagios-contrato-90-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:09:00-03:00</news:publication_date>
+      <news:title>Sombrio contrata CIEE/SC para estágios na Prefeitura; bolsas vão de R$ 505 a R$ 1.332,80, mas inscrições ainda não abriram</news:title>
+      <news:keywords>Sombrio, Emprego</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b.html</loc>
     <news:news>
       <news:publication>

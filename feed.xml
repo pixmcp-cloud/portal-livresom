@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:02:23 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:09:23 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio contrata CIEE/SC para estágios na Prefeitura; bolsas vão de R$ 505 a R$ 1.332,80, mas inscrições ainda não abriram</title>
+<link>https://portal.livresom.com/noticias/sombrio-contrata-ciee-programa-estagios-contrato-90-2026.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-contrata-ciee-programa-estagios-contrato-90-2026.html</guid>
+<pubDate>Wed, 23 Dec 2026 14:09:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Emprego</category>
+<category>Sombrio</category>
+<description>Contrato nº 90/2026 estima atendimento de 60 estagiários ativos por mês, de ensino médio, técnico e superior, até 18 de dezembro de 2027; ainda falta o edital com vagas, requisitos e prazos. ⏳ Atenção, estudante: ainda não há edital de inscrições nem calendário de seleção publicado para o Programa de Estágios da Prefeitura de Sombrio. A contratação do CIEE/SC organiza o programa; as inscrições dependem de publicação oficial com vagas, requisitos e prazos.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-contrata-ciee-programa-estagios-20261223.webp" length="63524" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-contrata-ciee-programa-estagios-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Unesc Vôlei vence Chapecó por 3 a 1 e soma a segunda vitória na Superliga B</title>
 <link>https://portal.livresom.com/noticias/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b.html</link>
@@ -599,18 +611,6 @@
 <description>Lei Complementar nº 1.490/2026, publicada no Diário Oficial em 21 de dezembro, traz regras de fiscalização e licenciamento; vigência começa 120 dias depois, em 20 de abril de 2027. Balneário Gaivota tem um novo Código Sanitário. A Lei Complementar nº 1.490/2026, sancionada em 15 de dezembro e publicada no Diário Oficial dos Municípios de Santa Catarina na segunda-feira (21), institui as regras de fiscalização e licenciamento sanitário no município — e interessa diretamente a comerciantes, prestadores de serviço e moradores.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-codigo-sanitario-lei-1490-2026-multas-vigencia-abril-2027-20261222.webp" length="114248" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-codigo-sanitario-lei-1490-2026-multas-vigencia-abril-2027-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Avenida Antônio Prado, no Arroio do Silva, recebe recapeamento asfáltico em 1.153 metros</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros.html</guid>
-<pubDate>Tue, 22 Dec 2026 15:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Arroio do Silva</category>
-<description>Trecho entre o bairro Erechim e o Centro ganhou asfalto novo; Prefeitura diz que ainda faltam os serviços de acabamento. A Avenida Antônio Prado, no trecho entre o bairro Erechim e o Centro de Balneário Arroio do Silva, recebeu recapeamento asfáltico em aproximadamente 1.153 metros de extensão, segundo a Prefeitura, que divulgou a obra nesta terça-feira (22).</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros-20261222.webp" length="110666" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros-20261222.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
