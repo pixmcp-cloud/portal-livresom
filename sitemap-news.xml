@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:55:00-03:00</news:publication_date>
+      <news:title>Maracajá: TCE/SC recomenda aprovação das contas de 2025 da Prefeitura</news:title>
+      <news:keywords>Maracajá, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz.html</loc>
     <news:news>
       <news:publication>
