@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:03:07 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:13:32 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Jacinto Machado: COOPERJA entrega balas a crianças na ação solidária de Natal</title>
+<link>https://portal.livresom.com/noticias/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas.html</guid>
+<pubDate>Wed, 23 Dec 2026 16:15:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Cidade</category>
+<category>Jacinto Machado</category>
+<description>Pelo quarto ano consecutivo, colaboradores doaram e distribuíram as balas nas comunidades, com a presença do Papai Noel. A COOPERJA realizou na quinta-feira, 17 de dezembro, pelo quarto ano consecutivo, a ação solidária de Natal em Jacinto Machado, com a entrega de balas para crianças das comunidades do município.</description>
+<enclosure url="https://portal.livresom.com/images/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas-20261223.webp" length="139812" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres: SCFV leva grupos da Aldeia Nhu Porã ao Parque da Guarita e ao Dino Parque de Araranguá</title>
 <link>https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</link>
@@ -599,18 +611,6 @@
 <description>Fiscalização reforçada vai da meia-noite de quinta (24) às 23h59 de domingo (27); concessionária prevê mais de 1 milhão de veículos no trecho sul entre 23 e 28 de dezembro. Quem vai pegar a estrada no Natal precisa se programar. A Polícia Rodoviária Federal (PRF) inicia à meia-noite desta quinta-feira (24) a Operação Natal 2026 nas rodovias federais de Santa Catarina, com reforço de policiamento e fiscalização até as 23h59 de domingo (27). A ação integra a Operação Rodovida, que cobre também o Ano-Novo e o Carnaval.</description>
 <enclosure url="https://portal.livresom.com/images/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga-20261222.webp" length="119798" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Timbé do Sul recebe dois tratores novos para a agricultura, com emendas de Tiago Zilli e Esperidião Amin</title>
-<link>https://portal.livresom.com/noticias/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin.html</guid>
-<pubDate>Tue, 22 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Timbé do Sul</category>
-<description>Máquinas Massey Ferguson MF 5M 105, cabinadas e 4x4, passam a integrar a frota municipal de atendimento aos produtores rurais. A agricultura de Timbé do Sul ganhou reforço nesta terça-feira (22). A Prefeitura recebeu dois tratores agrícolas Massey Ferguson MF 5M 105, cabinados, com tração 4x4 e ano 2026, que passam a integrar a frota municipal de atendimento aos produtores rurais. A entrega foi acompanhada pelo prefeito Vilmar Maffiolette, pelo vice-prefeito Gilberto Moro e pelo secretário de Agricultura e Meio Ambiente, Adenilson Luiz.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin-20261222.webp" length="117012" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin-20261222.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

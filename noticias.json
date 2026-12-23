@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas",
+    "data": "2026-12-23",
+    "hora": "16:15",
+    "titulo": "Jacinto Machado: COOPERJA entrega balas a crianças na ação solidária de Natal",
+    "subtitulo": "Pelo quarto ano consecutivo, colaboradores doaram e distribuíram as balas nas comunidades, com a presença do Papai Noel",
+    "resumo": "COOPERJA realizou na quinta-feira (17) a ação solidária de Natal em Jacinto Machado, com entrega de balas a crianças das comunidades",
+    "cidade": "Jacinto Machado",
+    "cidade_key": "jacinto-machado",
+    "cidades_keys": [
+      "jacinto-machado"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "imagem": "jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas-20261223.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Carreata da ação solidária de Natal da COOPERJA em Jacinto Machado. Foto: Divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Papai Noel em caminhonete enfeitada com balões vermelhos e brancos em rua coberta iluminada de Jacinto Machado, à noite",
+    "fonte_nome": "COOPERJA",
+    "fontes": [
+      {
+        "titulo": "COOPERJA — site oficial",
+        "slug_curto": "COOPERJA2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Cidade · Jacinto Machado · 23/12, 16:15",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas.mp3",
+    "corpo": [
+      "A COOPERJA realizou na quinta-feira, 17 de dezembro, pelo quarto ano consecutivo, a ação solidária de Natal em Jacinto Machado, com a entrega de balas para crianças das comunidades do município.",
+      "As balas foram doadas pelos colaboradores da cooperativa, que também participaram da distribuição. O Papai Noel acompanhou as entregas.",
+      "Segundo a cooperativa, a campanha busca promover o cooperativismo na comunidade e levar às crianças e às famílias o significado prático da união e da solidariedade.",
+      "Redação Portal LivreSom, com informações da COOPERJA. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 421
+  },
+  {
     "slug": "torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua",
     "titulo": "Torres: SCFV leva grupos da Aldeia Nhu Porã ao Parque da Guarita e ao Dino Parque de Araranguá",
     "subtitulo": "Saídas de fim de ano foram nos dias 15 e 18 de dezembro; grupo das mulheres, com as crianças pequenas, também aproveitou a pracinha da Praça Hercílio Luz",
