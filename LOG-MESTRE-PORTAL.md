@@ -779,3 +779,7 @@
 
 ## 2026-12-23 13:46 (Brasília) — Pavimentação Trecho 4 Timbé–Morro Grande: fotos na matéria existente (Muse)
 - Matéria já publicada às 13h (timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-amola-faca-morro-azul, mesma URL, sem duplicar): acrescentadas as 5 fotos de Eduarda P. Benhardt creditadas, sem esticar; cards/áudio já no padrão, travas = 0, validadores saída zero. Divulgação preparada em instagram/pavimentacao-timbe-morro-grande-20261223/ marcando @prefeituratimbedosul e @pref.morrogrande (regra nova do Maikon: sempre marcar prefeituras/fontes; Leva e Traz marca @prefeituradoarroio).
+
+## 2026-12-23 13:48 (Brasília) — Comércio Araranguá e CIAP-Sul: fotos nas matérias existentes (Muse)
+- Comércio Araranguá (ararangua-comercio-ate-22h-hoje-vespera-natal-ate-17h-sorteio-natal-premiado-30-dezembro, edição 06h, mesma URL): 4 fotos CDL/divulgação creditadas na galeria, sem vitrine de prêmios no texto. Divulgação em instagram/comercio-ararangua-20261223/ marcando @cdlararangua.
+- CIAP-Sul/CAPS regional (turvo-ermo-timbe-jacinto-diretoria-ciap-sul-caps-regional-ermo, mesma URL): 4 fotos da assembleia creditadas divulgação. Divulgação em instagram/ciap-sul-caps-20261223/ marcando @prefeituradeturvo.sc, @prefeituradeermo, @prefeituratimbedosul e @prefeiturajacintomachado. Grafia do presidente divergente entre releases (Maffiolette/Mafioletti) sinalizada ao Maikon.
