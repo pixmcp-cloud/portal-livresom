@@ -1454,7 +1454,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/ararangua-aldir-blanc-resultado-preliminar-1-fase.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -9718,6 +9718,12 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:00:00-03:00</news:publication_date>
+      <news:title>Torres: SCFV leva grupos da Aldeia Nhu Porã ao Parque da Guarita e ao Dino Parque de Araranguá</news:title>
+      <news:keywords>Torres, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra.html</loc>
     <news:news>
       <news:publication>
@@ -898,30 +910,6 @@
       <news:publication_date>2026-12-21T15:20:00-03:00</news:publication_date>
       <news:title>Máquinas da pavimentação da Rodovia Caminhos do Mar são alvo de furto e vandalismo em Balneário Gaivota</news:title>
       <news:keywords>Balneário Gaivota, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-nova-agencia-fgtas-sine-rua-julio-de-castilhos-horario.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:00:00-03:00</news:publication_date>
-      <news:title>Torres inaugura nova agência FGTAS/Sine na Rua Júlio de Castilhos; veja endereço e horário de atendimento</news:title>
-      <news:keywords>Torres, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-de-torres-24-bombeiros-comunitarios-formatura-17-promocoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres forma 24 novos bombeiros comunitários e promove outros 17; veja como foi a solenidade</news:title>
-      <news:keywords>Passo de Torres, Cidade</news:keywords>
     </news:news>
   </url>
 </urlset>

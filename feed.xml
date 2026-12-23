@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:37:08 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:03:07 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres: SCFV leva grupos da Aldeia Nhu Porã ao Parque da Guarita e ao Dino Parque de Araranguá</title>
+<link>https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</guid>
+<pubDate>Wed, 23 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Torres</category>
+<description>Saídas de fim de ano foram nos dias 15 e 18 de dezembro; grupo das mulheres, com as crianças pequenas, também aproveitou a pracinha da Praça Hercílio Luz. O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) de Torres encerrou o ano com duas saídas de campo com os grupos da Aldeia Nhu Porã. Segundo a Prefeitura de Torres, a primeira foi no dia 15 de dezembro, com passeio ao Parque Estadual José Lutzenberger, no Parque da Guarita, para aproveitar a natureza e promover integração, convivência e lazer.</description>
+<enclosure url="https://portal.livresom.com/images/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua-20261223.webp" length="115618" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio renova por 12 meses ata de R$ 1,5 milhão para seixo e materiais de estradas</title>
 <link>https://portal.livresom.com/noticias/sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra.html</link>
@@ -599,18 +611,6 @@
 <description>Máquinas Massey Ferguson MF 5M 105, cabinadas e 4x4, passam a integrar a frota municipal de atendimento aos produtores rurais. A agricultura de Timbé do Sul ganhou reforço nesta terça-feira (22). A Prefeitura recebeu dois tratores agrícolas Massey Ferguson MF 5M 105, cabinados, com tração 4x4 e ano 2026, que passam a integrar a frota municipal de atendimento aos produtores rurais. A entrega foi acompanhada pelo prefeito Vilmar Maffiolette, pelo vice-prefeito Gilberto Moro e pelo secretário de Agricultura e Meio Ambiente, Adenilson Luiz.</description>
 <enclosure url="https://portal.livresom.com/images/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin-20261222.webp" length="117012" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres inaugura Biblioteca e Janela Quatro Praças com Papai Noel na Praça João Neves da Fontoura</title>
-<link>https://portal.livresom.com/noticias/torres-biblioteca-janela-quatro-pracas-inauguradas-papai-noel.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-biblioteca-janela-quatro-pracas-inauguradas-papai-noel.html</guid>
-<pubDate>Tue, 22 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>Torres</category>
-<description>Programação de Natal desta terça-feira (22) reuniu famílias com contação de histórias, DJ e o Bom Velhinho; biblioteca colaborativa fica na praça para pegar, ler, devolver e trocar livros. A Praça João Neves da Fontoura, a conhecida Quatro Praças, em Torres, viveu uma tarde de Natal nesta terça-feira (22), com música, contação de histórias, a presença do Papai Noel e duas inaugurações: a Biblioteca Quatro Praças e a Janela Quatro Praças. A programação, promovida pela Associação da Praça, foi prestigiada pelo prefeito Delci Dimer.</description>
-<enclosure url="https://portal.livresom.com/images/torres-biblioteca-janela-quatro-pracas-inauguradas-papai-noel-20261222.webp" length="117266" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-biblioteca-janela-quatro-pracas-inauguradas-papai-noel-20261222.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
