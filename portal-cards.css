@@ -36,3 +36,6 @@
 @media(max-width:360px){
   .pl-grade .pl-card{grid-template-columns:minmax(0,1fr) 88px}
 }
+/* Card de programa (Bom Dia AMESC): altura mínima a mais para o nome AMESC
+   da capa 3:2 não ficar cortado (ordem Maikon 23/12/2026 17:36). */
+.pl-grade .pl-card:has(a[href*="bom-dia-amesc-"]) .news-thumb{aspect-ratio:3/2}
