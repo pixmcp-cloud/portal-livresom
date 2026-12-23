@@ -188,7 +188,7 @@ function syncUI(message) {
     state === 'loading' ? 'Conectando…' :
     state === 'paused' ? 'Pausada — toque para continuar' :
     state === 'error' ? 'Sinal indisponível — toque para tentar' : '';
-  if ('mediaSession' in navigator) {
+  if ('mediaSession' in navigator && window.PortalMediaOwner !== 'portal-home-news') {
     navigator.mediaSession.playbackState =
       state === 'playing' ? 'playing' : state === 'idle' ? 'none' : 'paused';
   }
@@ -197,6 +197,7 @@ function syncUI(message) {
 /* ---------- MediaSession: segundo plano / tela de bloqueio ---------- */
 function setupMediaSession() {
   if (!('mediaSession' in navigator)) return;
+  window.PortalMediaOwner = 'portal-radio';
   try {
     navigator.mediaSession.metadata = new MediaMetadata({
       title: 'Som Maior 100,7 FM — ao vivo',
@@ -224,6 +225,8 @@ function pauseOthers() {
 function play() {
   wantOn = true; store.set(true); retries = 0;
   pauseOthers();
+  setupMediaSession(); // Retoma os controles da tela bloqueada ao voltar da fila de notícias.
+  try { navigator.mediaSession?.setActionHandler('nexttrack',null); } catch {}
   state = 'loading'; syncUI('Conectando à Som Maior 100,7 FM…');
   clearTimeout(loadTimer);
   loadTimer = setTimeout(() => { if (state === 'loading') reconnect(); }, 20000);
@@ -422,7 +425,7 @@ window.addEventListener('popstate', e => {
 });
 
 /* ---------- partida ---------- */
-setupMediaSession();
+if(window.PortalMediaOwner!=='portal-home-news')setupMediaSession();
 syncUI('');
 if (store.get()) play(); // recarregou a página com a rádio ligada: retoma sozinha
 

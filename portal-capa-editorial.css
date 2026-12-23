@@ -245,3 +245,92 @@ html.pl-capa-publicidade-aguarda #inicio .pl-banner-rodape{display:none!importan
 #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/agenda.html"]{--pl-atalho-topo:#5c328f;--pl-atalho-base:#331653;--pl-atalho-acento:#ead2ff;--pl-atalho-icone:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M4%206h16v14H4zM8%204v4m8-4v4M4%2010h16m-12%204h2m4%200h2m-8%203h2'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E")}
 #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/praias-mares-transito.html"]{--pl-atalho-topo:#006979;--pl-atalho-base:#053945;--pl-atalho-acento:#b4eff7;--pl-atalho-icone:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M3%208c3%200%203-2%206-2s3%202%206%202%203-2%206-2M3%2013c3%200%203-2%206-2s3%202%206%202%203-2%206-2M3%2018c3%200%203-2%206-2s3%202%206%202%203-2%206-2'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E")}
 #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/utilidade.html"]{--pl-atalho-topo:#1e694d;--pl-atalho-base:#103c2c;--pl-atalho-acento:#c1f3d7;--pl-atalho-icone:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M12%2022s8-4%208-11V5l-8-3-8%203v6c0%207%208%2011%208%2011Zm0-14v8m-4-4h8'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E")}
+
+/* Visor digital do Ouvir Todas — isolado do carrossel, rádio e cards. */
+#pl-capa-servicos #pl-sequence-status.pl-sequence-display[hidden]{display:none!important}
+#pl-capa-servicos #pl-sequence-status.pl-sequence-display:not([hidden]){
+ grid-column:1/-1;display:grid;gap:.55rem;min-width:0;max-width:100%;box-sizing:border-box;margin:0;
+ padding:.88rem .95rem .85rem;border:1px solid #536968;border-radius:.72rem;
+ background:linear-gradient(116deg,#111c20,#0a1015 75%);box-shadow:inset 0 1px 0 #8eab9a30,inset 0 0 18px #0008,0 3px 6px #0003;
+ font-family:system-ui,sans-serif;font-style:normal;text-align:left;color:#e5fff1!important;line-height:1.3;
+}
+#pl-sequence-status .pl-seq-top,#pl-sequence-status .pl-seq-bottom{display:flex;align-items:center;justify-content:space-between;gap:.65rem;min-width:0}
+#pl-sequence-status .pl-seq-top{border-bottom:1px solid #53706a65;padding-bottom:.48rem}
+#pl-sequence-status .pl-seq-state,#pl-sequence-status .pl-seq-count,#pl-sequence-status .pl-seq-time{font:700 .74rem/1.25 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.045em;white-space:nowrap;font-variant-numeric:tabular-nums}
+#pl-sequence-status .pl-seq-state{color:#6df1a3}
+#pl-sequence-status .pl-seq-state::before{content:"";display:inline-block;width:.48rem;height:.48rem;margin-right:.38rem;border-radius:50%;background:currentColor;box-shadow:0 0 .5rem currentColor;vertical-align:.09rem}
+#pl-sequence-status[data-state="PAUSADO"] .pl-seq-state,#pl-sequence-status[data-state="CONECTANDO"] .pl-seq-state{color:#ffc987}
+#pl-sequence-status .pl-seq-count{color:#ffcd7b;text-align:right}
+#pl-sequence-status .pl-seq-info{color:#80d9f3;font-size:.73rem;font-weight:700;letter-spacing:.055em;text-transform:uppercase;overflow-wrap:anywhere}
+#pl-sequence-status .pl-seq-info:empty{display:none}
+#pl-sequence-status .pl-seq-title{font-size:clamp(.94rem,2.4vw,1.14rem);font-weight:650;color:#effff6;overflow-wrap:anywhere;line-height:1.4}
+#pl-sequence-status .pl-seq-time{color:#ffcd7b;letter-spacing:0;font-size:.7rem}
+#pl-sequence-status .pl-seq-bar{height:.45rem;flex:1;min-width:0;background:#334548;border-radius:.18rem;overflow:hidden}
+#pl-sequence-status .pl-seq-fill{display:block;width:0;height:100%;background:linear-gradient(90deg,#4fd381,#9effb5);border-radius:inherit}
+@media(max-width:360px){#pl-capa-servicos #pl-sequence-status.pl-sequence-display:not([hidden]){padding:.7rem .65rem;gap:.45rem}#pl-sequence-status .pl-seq-state,#pl-sequence-status .pl-seq-count{font-size:.66rem;letter-spacing:0}}
+
+#pl-sequence-status .pl-seq-note{color:#ffc987;font-size:.75rem;font-weight:600}
+#pl-sequence-status .pl-seq-note[hidden]{display:none}
+
+/* Visor de rádio digital — referência visual aprovada pelo Maikon (23/12).
+   Apenas a caixa de serviços e o visor; atalhos e demais cartões intactos. */
+#inicio #pl-capa-servicos{
+ color:#203a46;background:linear-gradient(140deg,#e0edf0 0%,#b6cbd4 100%);
+ border:1px solid #a0b8c2;
+}
+[data-portal-theme="dark"] #inicio #pl-capa-servicos{
+ color:#e8f3f5;background:linear-gradient(140deg,#354d59,#253944);border-color:#53727f;
+}
+#pl-capa-servicos #pl-sequence-status.pl-sequence-display:not([hidden]){
+ --pl-display-cut:11px;
+ position:relative;isolation:isolate;border:0;border-radius:0;
+ clip-path:polygon(var(--pl-display-cut) 0,calc(100% - var(--pl-display-cut)) 0,100% var(--pl-display-cut),100% calc(100% - var(--pl-display-cut)),calc(100% - var(--pl-display-cut)) 100%,var(--pl-display-cut) 100%,0 calc(100% - var(--pl-display-cut)),0 var(--pl-display-cut));
+ background:linear-gradient(125deg,#53798a,#284451 55%,#3d6778);
+ padding:1rem 1.05rem .95rem;gap:.58rem;
+ box-shadow:none;
+}
+#pl-sequence-status.pl-sequence-display:not([hidden])::before{
+ content:"";position:absolute;inset:2px;z-index:-1;pointer-events:none;
+ clip-path:inherit;
+ background:linear-gradient(145deg,#122b37 0%,#101c25 48%,#0b171e 100%);
+}
+#pl-sequence-status.pl-sequence-display:not([hidden])::after{
+ content:"";position:absolute;inset:5px;z-index:-1;pointer-events:none;clip-path:inherit;
+ background:linear-gradient(#5ba7b2,#5ba7b2) left 4px top 2px/24px 2px no-repeat,
+ linear-gradient(#397482,#397482) right 5px bottom 2px/36px 2px no-repeat,
+ radial-gradient(circle,#456f7a 1px,transparent 1.6px) right 8px top 44px/6px 6px no-repeat;
+ opacity:.8;
+}
+#pl-sequence-status .pl-seq-top{
+ margin-inline:-1.05rem;padding:0 1.05rem .55rem;
+ border-bottom:1px solid #416777;background:linear-gradient(90deg,#24455245,transparent);
+}
+#pl-sequence-status .pl-seq-count,#pl-sequence-status .pl-seq-time{
+ color:#b5c9cf;font-weight:650;
+}
+#pl-sequence-status .pl-seq-state{color:#70efb4;text-shadow:0 0 7px #70efb450}
+#pl-sequence-status[data-state="PAUSADO"] .pl-seq-state,#pl-sequence-status[data-state="CONECTANDO"] .pl-seq-state{
+ color:#ffd06d;text-shadow:0 0 8px #ffd06d45;
+}
+#pl-sequence-status .pl-seq-info{
+ justify-self:start;max-width:100%;box-sizing:border-box;
+ font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+ color:#69dfec;background:#1c4c5a68;padding:.21rem .34rem;
+ border-inline:2px solid #6dddea;line-height:1.4;
+ text-shadow:0 0 7px #6dddea35;
+}
+#pl-sequence-status .pl-seq-title{color:#f5f8fa;font-weight:700;line-height:1.36}
+#pl-sequence-status .pl-seq-bar{
+ box-sizing:border-box;height:.64rem;border:1px solid #436d7c;border-radius:99px;
+ padding:2px;background:#09141c;box-shadow:inset 0 0 3px #000;
+}
+#pl-sequence-status .pl-seq-fill{
+ border-radius:99px;background:linear-gradient(90deg,#25a975,#24d6ba 75%,#58eeff);
+ box-shadow:0 0 6px #45e7e5;
+}
+@media(max-width:360px){
+ #pl-capa-servicos #pl-sequence-status.pl-sequence-display:not([hidden]){padding:.76rem .68rem;gap:.48rem}
+ #pl-sequence-status .pl-seq-top{margin-inline:-.68rem;padding-inline:.68rem}
+ #pl-sequence-status .pl-seq-state,#pl-sequence-status .pl-seq-count{font-size:.65rem;letter-spacing:0}
+}
+#inicio #pl-capa-servicos h2{color:inherit}

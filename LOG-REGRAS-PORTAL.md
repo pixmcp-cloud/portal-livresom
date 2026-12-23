@@ -19,6 +19,8 @@ regra por si só.
 
 ## Regra 02 · Feed congelado; edições continuam
 
+**Ordem específica de Maikon, 23/12/2026 às 15h05 (Brasília):** no espaço de status de Ouvir Todas as Notícias da capa, visor de rádio digital com informações separadas por cor: situação, posição da sequência, município/editoria, título, tempo e progresso real. Oculto antes de iniciar e após encerrar; durante pausa de uma sequência iniciada, mostra PAUSADO. Manter o áudio HTML nativo e controles Media Session quando suportados para continuar com a tela bloqueada, sem forçar a tela acesa nem retomar por cima de outra mídia. Somente essa mudança e a coordenação técnica da sessão de áudio com a rádio foram autorizadas; os demais controles, feed e layout permanecem congelados. Validar em aparelho real a continuidade com tela bloqueada antes de declarar homologação dessa parte. Complemento 15h24: moldura tecnológica chanfrada, iluminação ciano e barra luminosa conforme referência aprovada; fundo suave azul-acinzentado da caixa de serviços no claro/colorido e azul-petróleo no escuro. Decisão final 15h35: restaurar o primeiro modelo, com os botões originais coloridos em 3D, sem as alterações experimentais de paleta. Preservar os quatro atalhos.
+
 **Ordem específica de Maikon, 20/12/2026:** na home, posicionar o botão de tema entre o seletor de cidade e a busca, mantendo a faixa em uma linha no celular e preservando os três temas e os controles reais. O selo ADM ao lado do nome em Meu perfil aparece apenas para o papel autenticado `admin`, sem mudar permissões. O restante da capa segue congelado.
 
 **Ordem de Maikon, 19/12/2026 às 14h55 (Brasília).** A regra vale para a Muse, a
