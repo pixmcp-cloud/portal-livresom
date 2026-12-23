@@ -901,3 +901,5 @@
 
 ## 2026-12-23 16:40 (Brasília) — CORREÇÃO IPTU 2027 Balneário Gaivota (Muse, ordem Maikon)
 - Maikon repreendido pela Prefeitura: não existe 60%. Causa: commit 36c8bdae367e (23/12 12h37 BRT, "IPTU premium publicitario") reescreveu a matéria aprovada das 11h50 inventando 55% (em dia) e 60% (100 imóveis), capa "ATÉ 60%" e selo Publicidade. Corrigido na MESMA URL: 50% de desconto na cota única até 29/01/2027 (número real confirmado), sem 55/60 em título/subtítulo/resumo/cards/corpo/OG/alt/catálogo/feed/cidade; capa nova -v3 com 50% + OG novo; áudio novo -v3 (sino 3s+1.15x, voz demais, 72,8s) citando 50%; nota de correção discreta na matéria; selo Publicidade removido. Sem gastos.
+
+- 23/12/2026 16:46:40 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
