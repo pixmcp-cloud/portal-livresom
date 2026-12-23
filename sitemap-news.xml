@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:08:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota e AMESC: 19º BPM atendeu 32.670 ocorrências em 2026 e terá reforço no litoral na temporada</news:title>
+      <news:keywords>Balneário Gaivota, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-corrida-rustica-verao-2027-inscricoes-abertas-24-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:08:00-03:00</news:publication_date>
+      <news:title>Arroio do Silva: inscrições abertas para a Corrida Rústica de Verão, dia 24 de janeiro, com 400 vagas</news:title>
+      <news:keywords>Balneário Arroio do Silva, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-amola-faca-morro-azul.html</loc>
     <news:news>
       <news:publication>
