@@ -334,20 +334,3 @@ html.pl-capa-publicidade-aguarda #inicio .pl-banner-rodape{display:none!importan
  #pl-sequence-status .pl-seq-state,#pl-sequence-status .pl-seq-count{font-size:.65rem;letter-spacing:0}
 }
 #inicio #pl-capa-servicos h2{color:inherit}
-
-/* Maikon 23/12 15h34: branco perolado, degradê e sombra neutra.
-   Somente os cinco botões da caixa, em todos os temas. */
-#inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho:is([href="/shows.html"],[href="/agenda.html"],[href="/praias-mares-transito.html"],[href="/utilidade.html"]){
- --pl-atalho-acento:#39434a;
- color:#303a40;text-shadow:none;
- background:linear-gradient(180deg,#ffffff 0%,#f7f8f9 54%,#e2e5e7 100%);
- border:1px solid #a5b0b6;
- box-shadow:inset 0 1px #fff,inset 0 -3px #bcc3c7,0 3px 5px #152e3b35;
-}
-#inicio #pl-capa-servicos #pl-play-all{
- color:#303a40;background:linear-gradient(180deg,#ffffff,#f6f7f8 55%,#e0e3e5);
- border:1px solid #a5b0b6;box-shadow:inset 0 1px #fff,inset 0 -3px #bbc3c7,0 3px 5px #152e3b35;
-}
-#inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho:active,#inicio #pl-capa-servicos #pl-play-all:active{
- box-shadow:inset 0 2px 6px #2739434d;
-}
