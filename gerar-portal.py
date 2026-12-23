@@ -193,17 +193,29 @@ def ordenar_recentes(artigos):
                   reverse=True)
 
 
-def fonte_html(a):
+def fonte_html(a, bloco=False):
+    # Ordem do Maikon (2026-12-23): corpo cita a fonte em texto, sem link de
+    # saída no meio; matéria nova termina com bloco "Fontes" (título + link
+    # curto próprio fonte.livresom.com/ASSUNTOANO-NN sequencial, ex.:
+    # IPTU2027-01, nova aba, nofollow). Registrar antes com
+    # tools/fonte_curta.py (destino em fontes-links.json). Campos:
+    # "fontes": [{"titulo": ..., "slug_curto": "IPTU2027-01"}] ou
+    # "fonte_curta_slug": "IPTU2027-01" (+ fonte2_curta_slug opcional).
     nome = esc(a["fonte_nome"])
-    if not (a.get("fonte_url") or "").strip():
-        # fonte sem URL (ex.: jornalista creditado): texto puro, sem link vazio
-        partes = [f"Fonte: {nome}"]
-    else:
-        partes = [f'Fonte: <a href="{esc(a["fonte_url"])}" target="_blank" rel="noopener">'
-                  f'{nome}</a>']
-    if a.get("fonte2_url"):
-        partes.append(f' · <a href="{esc(a["fonte2_url"])}" target="_blank" rel="noopener">'
-                      f'{esc(a.get("fonte2_nome", "Fonte complementar"))}</a>')
+    if bloco:
+        itens = [(f.get("titulo") or a["fonte_nome"], f["slug_curto"])
+                 for f in a.get("fontes", []) if f.get("slug_curto")]
+        if not itens and a.get("fonte_curta_slug"):
+            itens = [(a["fonte_nome"], a["fonte_curta_slug"])]
+            if a.get("fonte2_curta_slug"):
+                itens.append((a.get("fonte2_nome", "Fonte complementar"),
+                              a["fonte2_curta_slug"]))
+        if itens:
+            import sys as _sys
+            _sys.path.insert(0, str(BASE / "tools"))
+            from fonte_curta import bloco_html
+            return bloco_html(itens)
+    partes = [f"Fonte: {nome}"]
     if a.get("fonte_extra"):
         partes.append(f' ({esc(a["fonte_extra"])})')
     return "".join(partes)
@@ -516,11 +528,14 @@ def render_artigo(a, artigos):
                                      "Imagem ilustrativa")),
         "{{AUDIO_META}}": audio_meta,
         "{{CORPO_HTML}}": corpo,
-        "{{FONTE_HTML}}": fonte_html(a),
+        "{{FONTE_HTML}}": fonte_html(a, bloco=True),
         "{{WHATSAPP_URL}}": wa_url,
         "{{RELACIONADAS_HTML}}": relacionadas(a, artigos),
         "{{ANO}}": a["data"][:4],
     }
+    # Bloco Fontes é <section>, não cabe dentro do <p class="source"> do template
+    tpl = tpl.replace('<p class="source fonte-box">{{FONTE_HTML}}</p>',
+                      '{{FONTE_HTML}}', 1)
     for k, v in tokens.items():
         if k not in tpl:
             print(f"AVISO: token {k} não existe no template do artigo")
