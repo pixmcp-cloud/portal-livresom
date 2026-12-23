@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:58:39 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 17:13:13 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio: Câmara cria o Prêmio Professor Nota 10 para homenagear professores das redes municipal, estadual e particular</title>
+<link>https://portal.livresom.com/noticias/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma.html</guid>
+<pubDate>Wed, 23 Dec 2026 17:10:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Sombrio</category>
+<description>Resolução nº 033/2026 institui homenagem anual, sem prêmio em dinheiro: cada vereador indica um professor e a entrega será em sessão solene no mês de outubro. A Câmara Municipal de Sombrio criou o Prêmio Professor Nota 10 – Educação que Transforma Sombrio, homenagem anual a professores que se destacarem pela dedicação, pelo compromisso, pela qualidade da atuação, pela inovação e pelas práticas pedagógicas. A instituição do prêmio está na Resolução número 033, de 18 de dezembro de 2026, publicada no Diário Oficial dos Municípios na segunda-feira (21).</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma-20261223.webp" length="80438" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma-20261223.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Sombrio: Câmara decreta ponto facultativo até 8 de janeiro; expediente normal volta dia 11</title>
+<link>https://portal.livresom.com/noticias/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11.html</guid>
+<pubDate>Wed, 23 Dec 2026 17:05:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Decreto Legislativo nº 16/2026 suspende o expediente interno e externo no recesso de Natal e Ano Novo; setores administrativos trabalham internamente em dias específicos. ⏳ Validade deste aviso: ponto facultativo na Câmara Municipal de Sombrio de 21/12/2026 a 08/01/2027, com retorno do expediente normal em 11/01/2027 (Decreto Legislativo nº 16/2026). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11-20261223.webp" length="50054" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11-20261223.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Torres: emenda de R$ 100 mil da deputada Patrícia Alba vai equipar serviços de saúde em 2027</title>
+<link>https://portal.livresom.com/noticias/torres-emenda-100-mil-equipamentos-saude-2027-patricia-alba.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-emenda-100-mil-equipamentos-saude-2027-patricia-alba.html</guid>
+<pubDate>Wed, 23 Dec 2026 17:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Torres</category>
+<description>Prefeito Delci Dimer recebeu o ofício da indicação no gabinete, entregue pela diretora do CRM, Rita de Cássia Jaeger; recurso é para aquisição de equipamentos. Torres vai receber R$ 100 mil para equipar os serviços municipais de saúde em 2027. A indicação da emenda parlamentar, de autoria da deputada estadual Patrícia Alba, do MDB do Rio Grande do Sul, foi formalizada no gabinete do prefeito Delci Dimer, que recebeu o ofício das mãos da diretora do CRM, Rita de Cássia Jaeger, segundo a Prefeitura de Torres.</description>
+<enclosure url="https://portal.livresom.com/images/torres-emenda-100-mil-equipamentos-saude-2027-patricia-alba-20261223.webp" length="48088" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-emenda-100-mil-equipamentos-saude-2027-patricia-alba-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Maracajá: TCE/SC recomenda aprovação das contas de 2025 da Prefeitura</title>
 <link>https://portal.livresom.com/noticias/maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026.html</link>
@@ -575,42 +611,6 @@
 <description>São dois editais de cadastro de reserva, para Educação, Cultura e Esportes e para Saúde e Administração; prova objetiva em 24 de janeiro de 2027. Quem procura uma vaga temporária na Prefeitura de Sombrio tem prazo aberto. Estão abertas as inscrições dos dois processos seletivos simplificados do município, os Editais nº 01/2026 e nº 02/2026, publicados em 18 de dezembro de 2026 e organizados pela Legalle Concursos. As inscrições vão até as 18 horas de 6 de janeiro de 2027, somente pela internet.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil-20261222-v2.webp" length="101288" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil-20261222-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Serra da Rocinha, em Timbé do Sul: obra da BR-285 no lado gaúcho chega a 58% e ponte sobre o Rio das Antas passa da metade</title>
-<link>https://portal.livresom.com/noticias/timbe-do-sul-serra-da-rocinha-br-285-ponte-rio-das-antas-58-por-cento.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-serra-da-rocinha-br-285-ponte-rio-das-antas-58-por-cento.html</guid>
-<pubDate>Tue, 22 Dec 2026 19:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Trânsito</category>
-<category>Timbé do Sul</category>
-<description>Vídeo de motociclista repercutiu nesta terça (22) mostrando a diferença entre os dois lados da divisa; DNIT prevê concluir a ligação pavimentada no primeiro semestre de 2027. Um vídeo de motociclista gravado na passagem do Rio Grande do Sul para Santa Catarina repercutiu nesta terça-feira (22) e mostrou, na prática, a diferença entre os dois lados da Serra da Rocinha, na BR-285, entre São José dos Ausentes (RS) e Timbé do Sul (SC): trecho irregular do lado gaúcho e pista de concreto do lado catarinense. O Portal LivreSom foi conferir como está a obra que falta para fechar essa ligação.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-serra-da-rocinha-br-285-ponte-rio-das-antas-58-por-cento-20261222.webp" length="116514" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/timbe-do-sul-serra-da-rocinha-br-285-ponte-rio-das-antas-58-por-cento-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Criciúma nos feriados de Natal e Ano Novo: o que abre e fecha na Prefeitura, UBSs, ônibus e coleta</title>
-<link>https://portal.livresom.com/noticias/criciuma-servicos-feriados-natal-ano-novo-paco-ubs-onibus-coleta.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-servicos-feriados-natal-ano-novo-paco-ubs-onibus-coleta.html</guid>
-<pubDate>Tue, 22 Dec 2026 19:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Criciúma</category>
-<description>Paço e UBSs fecham em 24, 25 e 31 de dezembro e 1º de janeiro; urgência e emergência funcionam sem interrupção e o expediente normal volta em 4 de janeiro. Quem mora ou trabalha em Criciúma precisa se programar para os feriados de Natal e Ano Novo. A Prefeitura divulgou nesta terça-feira (22) como ficam os serviços municipais nos dias 24, 25 e 31 de dezembro e 1º de janeiro. O expediente normal volta na segunda-feira, 4 de janeiro de 2027.</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-servicos-feriados-natal-ano-novo-paco-ubs-onibus-coleta-20261222-v2.webp" length="112128" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/criciuma-servicos-feriados-natal-ano-novo-paco-ubs-onibus-coleta-20261222-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>As chaves de um sonho de 30 anos: Gaivota entrega o novo Posto de Guarda-Vidas Central</title>
-<link>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Gaivota</category>
-<description>Chaves foram passadas às equipes de salvamento na manhã desta terça-feira (22), no Centro; estrutura de 160 m² tem sala de observação elevada e será a base dos guarda-vidas na praia central. ✅ Atualizado em 22/12/2026: o Posto de Guarda-Vidas Central de Balneário Gaivota foi entregue na manhã desta terça-feira (22), na Avenida Beira-Mar, Centro. A estrutura entra em funcionamento na semana do Natal.</description>
-<enclosure url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-equipe-exclusiva-20261222.webp" length="190274" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/posto-guarda-vidas-central-gaivota-equipe-exclusiva-20261222.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
