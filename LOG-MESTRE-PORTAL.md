@@ -545,3 +545,5 @@
 - Commit 1b09a550418f na main. Conferência ao vivo como leitor mobile (cache furado): matéria, capa WebP e MP3 com HTTP 200 e bytes iguais aos locais, player compacto presente, nenhum código cru visível; noticias.json ao vivo com Alpha em 1º, urgente em 2º e serenata em 3º; feed.xml ao vivo com a serenata como primeira entrada. IndexNow tentado 2x para a URL nova, sem resposta do servidor (conexão fechada); falha registrada, edição mantida.
 - Instagram: fila do urgente das 02:31 (carrossel+story em instagram/urgente-alerta-laranja-20261223/) segue aguardando janela nas duas contas (@portal.livresom e @portallivresom) por cartão de aprovação expirado; matéria das 05h entra na mesma próxima janela (Bom Dia 06h), mesmo conteúdo e mesma legenda nas duas, sem regerar e sem duplicar. Nada na Telemensagem Alpha, sem Reel nesta rotina.
 - Horóscopo de 23/12 já gerado ontem como "amanhã" (12 MP3s + vídeos de Status), virada na edição das 06h com o Bom Dia AMESC, sem regerar.
+
+- 23/12/2026 05:05:36 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
