@@ -35,6 +35,140 @@
     "fixado": true
   },
   {
+    "slug": "maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026",
+    "data": "2026-12-23",
+    "hora": "16:55",
+    "titulo": "Maracajá: TCE/SC recomenda aprovação das contas de 2025 da Prefeitura",
+    "subtitulo": "Parecer Prévio 220/2026, do Tribunal Pleno, trata do primeiro ano do prefeito Anibal Brambila e do vice Rudi Dassoler",
+    "resumo": "TCE/SC recomendou à Câmara a aprovação das contas de 2025 de Maracajá, no Parecer Prévio 220/2026 do Tribunal Pleno",
+    "cidade": "Maracajá",
+    "cidade_key": "maracaja",
+    "cidades_keys": [
+      "maracaja"
+    ],
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "imagem": "maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026-20261223.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto: Prefeitura de Maracajá/divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Registro da Prefeitura de Maracajá relacionado às contas de 2025",
+    "fonte_nome": "Prefeitura de Maracajá",
+    "fontes": [
+      {
+        "titulo": "TCE/SC — Tribunal de Contas de Santa Catarina",
+        "slug_curto": "CONTASMARACAJA2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Política · Maracajá · 23/12, 16:55",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026.mp3",
+    "corpo": [
+      "O Tribunal de Contas de Santa Catarina (TCE/SC) recomendou à Câmara de Vereadores a aprovação das contas de 2025 da Prefeitura de Maracajá. A recomendação consta do Parecer Prévio número 220 de 2026, do Tribunal Pleno.",
+      "As contas são do primeiro ano de gestão do prefeito Anibal Brambila e do vice-prefeito Rudi Dassoler. Com o parecer prévio, o julgamento final das contas cabe à Câmara de Vereadores.",
+      "O secretário municipal Vladimir Bitencourt agradeceu à equipe de Contabilidade pelo trabalho na prestação de contas.",
+      "Redação Portal LivreSom, com informações da Prefeitura de Maracajá. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 425
+  },
+  {
+    "slug": "ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz",
+    "data": "2026-12-23",
+    "hora": "16:50",
+    "titulo": "Araranguá: Lira Celeste encerra programação artística do Natal das Avenidas",
+    "subtitulo": "Apresentação na noite de terça-feira (22), na Praça Hercílio Luz, reuniu ótimo público",
+    "resumo": "Lira Celeste fez a apresentação de encerramento da programação artística do Natal das Avenidas, na Praça Hercílio Luz, em Araranguá",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Cultura",
+    "categoria_key": "cultura",
+    "imagem": "ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz-20261223.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Lira Celeste na Praça Hercílio Luz, em Araranguá. Foto: Divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Apresentação da Lira Celeste à noite na Praça Hercílio Luz, em Araranguá, com público",
+    "fonte_nome": "Prefeitura de Araranguá",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Araranguá — site oficial",
+        "slug_curto": "LIRACELESTE2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Cultura · Araranguá · 23/12, 16:50",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz.mp3",
+    "corpo": [
+      "A Lira Celeste encerrou a programação artística do Natal das Avenidas na noite de terça-feira (22), na Praça Hercílio Luz, em Araranguá, com ótimo público.",
+      "A apresentação fechou a agenda de atrações natalinas no centro da cidade, reunindo moradores e visitantes na praça para a última noite da programação artística.",
+      "Redação Portal LivreSom, com informações da Prefeitura de Araranguá. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 424
+  },
+  {
+    "slug": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central",
+    "data": "2026-12-23",
+    "hora": "16:45",
+    "titulo": "Balneário Arroio do Silva comemora 31 anos dia 29 com show nacional da banda IRA!",
+    "subtitulo": "Programação na Praça Central tem Ruan Machado às 19h30, solenidade às 20h30 e IRA! às 21h30",
+    "resumo": "Balneário Arroio do Silva celebra 31 anos de emancipação em 29 de dezembro com show nacional da banda IRA! na Praça Central",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Cultura",
+    "categoria_key": "cultura",
+    "imagem": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central-20261223.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Orla de Balneário Arroio do Silva. Foto: Prefeitura/divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Orla e praia de Balneário Arroio do Silva em dia de sol, com banhistas e calçadão",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — site oficial",
+        "slug_curto": "ARROIO31ANOS2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Cultura · Balneário Arroio do Silva · 23/12, 16:45",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central.mp3",
+    "corpo": [
+      "Balneário Arroio do Silva comemora 31 anos de emancipação na terça-feira, 29 de dezembro, com programação especial na Praça Central, dentro da Temporada de Verão 2027. A atração principal da noite é o show nacional da banda IRA!, às 21h30.",
+      "A programação começa às 19h30, com apresentação do cantor Ruan Machado. Às 20h30 acontece a solenidade comemorativa pelos 31 anos do município, e às 21h30 a banda IRA! sobe ao palco com os sucessos do rock brasileiro que marcaram gerações.",
+      "O prefeito Jorge Luiz Freitas destacou os 31 anos de história do município e o trabalho para que Balneário Arroio do Silva continue se desenvolvendo e oferecendo um futuro cada vez melhor para a população.",
+      "Redação Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 423
+  },
+  {
     "slug": "criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio",
     "data": "2026-12-23",
     "hora": "16:20",
