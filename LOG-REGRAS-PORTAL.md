@@ -192,3 +192,9 @@ não são autorização permanente.
 - Por decisão de Maikon, o rodapé impresso no PNG exibe apenas `portal.livresom.com/` e `By: Maikon Cristian`; fontes e créditos de fotos permanecem no card publicado, não na arte. O link específico continua no texto de compartilhamento e na opção COPIAR LINK.
 
 - No convite opcional, nome e foto salvos em Meu perfil têm prioridade independente. Na ausência de um deles, usar o correspondente da conta Google verificada; sem foto válida, gerar iniciais. Não expor e-mail ou dados de sessão. A opção inicia desmarcada e nenhuma informação pessoal entra no PNG até ser escolhida.
+
+## Fontes no final da matéria + encurtador próprio · 23/12/2026 (ordem do Maikon)
+- Matéria NOVA (regional, Brasil e Mundo e coluna) termina com bloco **"Fontes"** organizado: título da fonte + link curto próprio, abrindo em nova aba com `rel="nofollow noopener"`. O corpo continua citando a fonte em texto, **sem link de saída no meio do texto** e sem "assistir na fonte original". Acervo antigo não se migra em massa sem nova ordem.
+- Formato sequencial por assunto/ano: **fonte.livresom.com/ASSUNTOANO-NN** (maiúsculas, assunto+ano, hífen, número de dois dígitos) — ex.: `fonte.livresom.com/IPTU2027-01`; outra matéria do mesmo assunto: `/IPTU2027-02`, e assim por diante. Slug único, nunca reutilizado para outra fonte.
+- Registrar antes de publicar: `python3 tools/fonte_curta.py proximo ASSUNTOANO` dá o próximo sequencial livre; `registrar <slug> "<título da fonte>" <url-oficial> <slug-da-matéria>` grava em `fontes-links.json` (mapa slug→destino versionado, corrigível num lugar só); `bloco <slug>` imprime o HTML do bloco. No gerador, campos `fontes: [{titulo, slug_curto}]` ou `fonte_curta_slug`.
+- Redirecionamento: `fonte.php` + regras no `.htaccess` (host fonte.livresom.com e rota portal.livresom.com/fonte/<slug>). Subdomínio fonte precisa apontar para a mesma pasta do Portal na Hostinger. Sem bit.ly nem encurtador de terceiro.
