@@ -612,16 +612,4 @@
       <news:keywords>Sombrio, Educação</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/morro-grande-prefeitura-ponto-facultativo-24-31-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:00:00-03:00</news:publication_date>
-      <news:title>Prefeitura de Morro Grande decreta ponto facultativo nos dias 24 e 31 de dezembro; veja o que muda</news:title>
-      <news:keywords>Morro Grande, Serviço</news:keywords>
-    </news:news>
-  </url>
 </urlset>
