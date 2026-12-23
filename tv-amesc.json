@@ -3,6 +3,22 @@
   "items": [
     {
       "platform": "youtube",
+      "id": "4kH6DMj2t10",
+      "title": "Post Notícias | Dia 23 DE DEZEMBRO DE 2026 - O ULTIMO DO ANO",
+      "source": "POST TV",
+      "city": "Região Sul",
+      "published": "2026-12-23T12:22:13+00:00",
+      "url": "https://www.youtube.com/watch?v=4kH6DMj2t10",
+      "origin": "official-feed",
+      "source_type": "journalism",
+      "embed": true,
+      "source_evidence": "https://post.tv.br/sobre/",
+      "channel_id": "UCh6LE31tHqk8HGaOATqlScQ",
+      "thumbnail": "/images/capa-video-yt-4kH6DMj2t10.jpg",
+      "available": true
+    },
+    {
+      "platform": "youtube",
       "id": "6Ju75ckYX2g",
       "title": "Post Notícias | Dia 22 DE DEZEMBRO DE 2026",
       "source": "POST TV",
@@ -482,7 +498,7 @@
       "thumbnail": "/images/capa-video-yt-e9MeCYhnihs.jpg"
     }
   ],
-  "checked_at": "2026-12-23T12:10:04.539527+00:00",
+  "checked_at": "2026-12-23T13:18:33.931094+00:00",
   "source_errors": [],
   "sources_checked": [
     "Prefeitura de Sombrio",
@@ -490,5 +506,5 @@
     "Câmara Municipal de Balneário Gaivota / SC",
     "POST TV"
   ],
-  "new_count": 0
+  "new_count": 1
 }
