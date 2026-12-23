@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-23.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: quarta de alerta laranja de tempestade e onda de calor em Sombrio e Balneário Gaivota — 23/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-sao-joao-santa-rosa-meta-aldir-blanc-pnab-ararangua-maracaja-zero.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:00:00-03:00</news:publication_date>
+      <news:title>Sombrio, São João do Sul e Santa Rosa do Sul atingem meta da Aldir Blanc; Araranguá e Maracajá seguiam em 0% na parcial de 14/12</news:title>
+      <news:keywords>Sombrio, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-comercio-ate-22h-hoje-vespera-natal-ate-17h-sorteio-natal-premiado-30-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:00:00-03:00</news:publication_date>
+      <news:title>Comércio de Araranguá abre até as 22h hoje (23) e até as 17h na véspera de Natal; sorteio do Natal Premiado é dia 30</news:title>
+      <news:keywords>Araranguá, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-grupo-acor-sul-catarinense-serenata-prefeita-gislaine-cunha.html</loc>
     <news:news>
       <news:publication>
@@ -586,18 +622,6 @@
       <news:publication_date>2026-12-21T08:00:00-03:00</news:publication_date>
       <news:title>Prefeitura de Morro Grande decreta ponto facultativo nos dias 24 e 31 de dezembro; veja o que muda</news:title>
       <news:keywords>Morro Grande, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-21.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: primeiro dia de verão com sol, calor de até 29°C e UV extremo em Sombrio e Balneário Gaivota — 21/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>
