@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 13:35:09 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:54:08 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Unesc Vôlei vence Chapecó por 3 a 1 e soma a segunda vitória na Superliga B</title>
+<link>https://portal.livresom.com/noticias/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b.html</guid>
+<pubDate>Wed, 23 Dec 2026 13:50:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Esporte</category>
+<category>Criciúma</category>
+<description>Equipe de Criciúma venceu a Prefeitura de Chapecó/ACV na terça-feira (22), no Ginásio José Antônio Carrilho; próximo jogo é dia 8 de janeiro, contra Sorocaba. A Unesc Vôlei venceu a Prefeitura de Chapecó/ACV por 3 sets a 1 na terça-feira (22), no Ginásio José Antônio Carrilho, em Criciúma, pela Superliga B. Parciais: 27x25, 25x16, 21x25 e 25x19.</description>
+<enclosure url="https://portal.livresom.com/images/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b-20261223.webp" length="126358" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota: Prefeitura abre pregão de até R$ 630,3 mil para materiais escolares; propostas vão até 11 de janeiro</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-propostas-11-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Trecho entre o bairro Erechim e o Centro ganhou asfalto novo; Prefeitura diz que ainda faltam os serviços de acabamento. A Avenida Antônio Prado, no trecho entre o bairro Erechim e o Centro de Balneário Arroio do Silva, recebeu recapeamento asfáltico em aproximadamente 1.153 metros de extensão, segundo a Prefeitura, que divulgou a obra nesta terça-feira (22).</description>
 <enclosure url="https://portal.livresom.com/images/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros-20261222.webp" length="110666" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Prefeitura de Turvo decreta ponto facultativo nos dias 24 e 31 de dezembro; veja o que funciona</title>
-<link>https://portal.livresom.com/noticias/turvo-prefeitura-ponto-facultativo-24-31-dezembro-servicos-essenciais.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/turvo-prefeitura-ponto-facultativo-24-31-dezembro-servicos-essenciais.html</guid>
-<pubDate>Tue, 22 Dec 2026 15:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Turvo</category>
-<description>Repartições municipais fecham nas vésperas de Natal e Ano-Novo; serviços essenciais seguem funcionando pelas escalas das secretarias. A Prefeitura de Turvo comunicou nesta terça-feira (22) que foi decretado ponto facultativo na Administração Pública Municipal nas quintas-feiras, 24 e 31 de dezembro de 2026, vésperas de Natal e de Ano-Novo. A medida está no Decreto nº 122, de 11 de dezembro de 2026, publicado no Diário Oficial.</description>
-<enclosure url="https://portal.livresom.com/images/turvo-prefeitura-ponto-facultativo-24-31-dezembro-servicos-essenciais-20261222-v2.webp" length="115818" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/turvo-prefeitura-ponto-facultativo-24-31-dezembro-servicos-essenciais-20261222-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
