@@ -285,3 +285,6 @@ Segunda referência oficial: `instagram/capas-referencia/edicao-da-madrugada-niv
 - COMERCIAL: espaços só nos lugares autorizados (banner fixo de rodapé e um espaço imediatamente abaixo da fixada; nenhum acima da fixada, nenhum espaço novo sem ordem expressa). Publieditorial sempre sinalizado como conteúdo comercial, padrão premium da Alpha. Página /anuncie.html com formatos/pacotes sem preços nem métricas inventadas; orçamento pelo WhatsApp.
 - MAIS LIDAS: medição própria (mais-lidas-api.php), 1 leitura por leitor/matéria/dia; bloco só aparece com 3+ matérias lidas de verdade. Nunca ranking inventado.
 - ESTADOS VAZIOS: home nunca abre vazia — sem edição de hoje, abre na última edição com notícias; seleção sem resultado oferece "Ver últimas notícias".
+
+## Fontes no final + link curto próprio — 23/12/2026 (ordem do Maikon)
+- Toda matéria nova (edições horárias, Brasil e Mundo e colunas) termina com bloco "Fontes": título da fonte + link curto fonte.livresom.com/ASSUNTOANO-NN sequencial por assunto/ano (ex.: IPTU2027-01, próxima do assunto IPTU2027-02), nova aba, rel nofollow noopener. Corpo cita a fonte em texto, sem link de saída no meio. Registrar com tools/fonte_curta.py em fontes-links.json antes de publicar. Detalhe no LOG-REGRAS-PORTAL.md.
