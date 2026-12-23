@@ -89,6 +89,8 @@ Pt-BR, dicção clara, entonação jornalística, ritmo natural, pronúncia corr
 municípios, pausas adequadas, volume uniforme, naturalidade emocional proporcional ao
 assunto. Sem voz excessivamente dramática, artificial ou acelerada. Narração fiel ao texto
 final. Sem fatos inexistentes e sem música de fundo que prejudique a compreensão.
+**Siglas na narração (ordem do Maikon, 23/12/2026 16:28):** na fala, nunca repetir de forma integral o que está entre parênteses nem repetir a mesma frase duas vezes — citar apenas a sigla como escrita (ex.: texto “Serviço de Convivência e Fortalecimento de Vínculos (SCFV)”, narração só “SCFV”). Texto escrito pode manter nome + sigla uma vez; roteiro de áudio usa só a sigla.
+
 **Fechamento padrão: "Narração: repórter do Portal LivreSom." Nunca mencionar IA na narração (ordem do Maikon 13/12/2026 11:22). Sino cristalino 3s + locução imediata, sem silêncio (ordem Maikon 14/12/2026 20:14; antes 2s de silêncio) + narração em 1.15x, via `~/workspace/scripts/prefixar-sinal-portal.py`. Fechamento do horóscopo: "Narração: taróloga do Portal LivreSom." (ordem Maikon 14/12/2026 20:36-20:39; matérias seguem "repórter"). Todo signo traz trabalho, amor, sorte, cor do dia, número da sorte e bicho do dia no texto e no áudio; fonte João Bidu + complemento consistente por data+signo (scripts/buscar-horoscopo.py). VOZ OFICIAL DO HORÓSCOPO — TRAVA PERMANENTE (correção do Maikon 14/12/2026 20:44: "vc tirou a voz oficial do horoscopo arrume agora"): Homespun Basket (avocado_v2:myrtle), sempre, em todos os 12 signos, todos os dias. Nunca trocar por outra voz nem aceitar substituição silenciosa do TTS — conferir o campo voice retornado; se não for avocado_v2:myrtle, não publicar.**
 
 ## 10. Integração técnica dos MP3
