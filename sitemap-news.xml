@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:06:00-03:00</news:publication_date>
+      <news:title>Sombrio: Prefeitura decreta ponto facultativo amanhã, 24 de dezembro, e nos dias 30 e 31; veja o que funciona</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:04:00-03:00</news:publication_date>
+      <news:title>Turvo: equipes externas da Prefeitura passam a trabalhar das 7h às 13h por causa do calor, de 28 de dezembro a 31 de janeiro</news:title>
+      <news:keywords>Turvo, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios.html</loc>
     <news:news>
       <news:publication>
@@ -946,30 +970,6 @@
       <news:publication_date>2026-12-21T20:05:00-03:00</news:publication_date>
       <news:title>Jussara Mattos é eleita presidente da Câmara de Balneário Gaivota por 6 votos a 5 para o biênio 2027/2028</news:title>
       <news:keywords>Balneário Gaivota, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-selo-prata-nacional-compromisso-alfabetizacao-mec.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:00:00-03:00</news:publication_date>
-      <news:title>Torres recebe selo Prata nacional de compromisso com a alfabetização do MEC; veja o que o reconhecimento avalia</news:title>
-      <news:keywords>Torres, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-escolas-municipais-formatura-9-anos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:00:00-03:00</news:publication_date>
-      <news:title>Escolas municipais de Santa Rosa do Sul realizam formatura dos 9º anos; veja como foi a cerimônia</news:title>
-      <news:keywords>Santa Rosa do Sul, Educação</news:keywords>
     </news:news>
   </url>
 </urlset>
