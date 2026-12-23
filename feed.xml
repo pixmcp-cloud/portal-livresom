@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 13:08:19 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:17:08 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Câmara de Araranguá terá horário especial de atendimento durante o mês de janeiro</title>
+<link>https://portal.livresom.com/noticias/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora.html</guid>
+<pubDate>Wed, 23 Dec 2026 13:20:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Política</category>
+<category>Araranguá</category>
+<description>De 11 a 31 de janeiro de 2027, atendimento ao público será de segunda a sexta, das 7h às 13h; posse da nova Mesa Diretora é dia 4 de janeiro. A Câmara de Vereadores de Araranguá terá horário especial de funcionamento entre os dias 11 e 31 de janeiro de 2027, conforme estabelece a Portaria nº 074/2026.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-20261223.webp" length="50424" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota e AMESC: 19º BPM atendeu 32.670 ocorrências em 2026 e terá reforço no litoral na temporada</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao.html</link>
@@ -599,18 +611,6 @@
 <description>Balanço da concessionária aponta 1.770 pessoas beneficiadas, 6.430 metros de rede de água e R$ 2,6 milhões investidos no esgotamento da Raizeira. A Sombrio Saneamento realizou 590 novas ligações de água e esgoto ao longo de 2026, beneficiando mais 1.770 pessoas no município, segundo o balanço anual da concessionária divulgado nesta terça-feira (22).</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira-20261222.webp" length="112808" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Gaivota Saneamento faz 906 novas ligações de água em 2026; esgoto entra no plano de 2027</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027.html</guid>
-<pubDate>Tue, 22 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Gaivota</category>
-<description>Balanço da concessionária aponta 2.718 pessoas beneficiadas e 6.406 metros de rede nova; para 2027, a meta é avançar nas licenças do esgotamento sanitário. A Gaivota Saneamento realizou 906 novas ligações ao longo de 2026, beneficiando mais 2.718 pessoas com acesso à água tratada em Balneário Gaivota, segundo o balanço anual da concessionária.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027-20261222.webp" length="112868" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027-20261222.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
