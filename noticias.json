@@ -35,6 +35,45 @@
   "fixado": true
  },
  {
+  "slug": "criciuma-unesc-volei-vence-chapeco-3x1-superliga-b",
+  "data": "2026-12-23",
+  "hora": "13:50",
+  "titulo": "Unesc Vôlei vence Chapecó por 3 a 1 e soma a segunda vitória na Superliga B",
+  "subtitulo": "Equipe de Criciúma venceu a Prefeitura de Chapecó/ACV na terça-feira (22), no Ginásio José Antônio Carrilho; próximo jogo é dia 8 de janeiro, contra Sorocaba",
+  "resumo": "Unesc Vôlei bateu a Prefeitura de Chapecó/ACV por 3 sets a 1 na Superliga B, em Criciúma, e volta a treinar no dia 29 de dezembro",
+  "cidade": "Criciúma",
+  "cidade_key": "criciuma",
+  "cidades_keys": [
+   "criciuma"
+  ],
+  "categoria": "Esporte",
+  "categoria_key": "esporte",
+  "imagem": "criciuma-unesc-volei-vence-chapeco-3x1-superliga-b-20261223.webp",
+  "img_w": 1200,
+  "img_h": 675,
+  "imagem_credito": "Unesc Vôlei em quadra contra Chapecó. Imagens: Luan Vieira/Unesc TV",
+  "imagem_tipo": "foto",
+  "img_alt": "Jogo da Unesc Vôlei contra Chapecó no Ginásio José Antônio Carrilho, em Criciúma",
+  "fonte_nome": "Agecom/Unesc (Marciano Bortolin)",
+  "fonte_url": "",
+  "destaque": false,
+  "secao": "grid",
+  "data_cat": "",
+  "data_city": "",
+  "label": "Esporte · Criciúma · 23/12, 13:50",
+  "autor": "Redação Portal LivreSom",
+  "autor_url": "/",
+  "autor_foto": "",
+  "audio": "criciuma-unesc-volei-vence-chapeco-3x1-superliga-b.mp3",
+  "ordem": 415,
+  "corpo": [
+   "A Unesc Vôlei venceu a Prefeitura de Chapecó/ACV por 3 sets a 1 na terça-feira (22), no Ginásio José Antônio Carrilho, em Criciúma, pela Superliga B. Parciais: 27x25, 25x16, 21x25 e 25x19.",
+   "Foi a 2ª vitória da equipe, resposta à derrota para o Cora São Caetano. Técnico: Luciano Iribarrem. Treinos voltam em 29/12.",
+   "Próximo jogo: 08/01/2027, 19h, Sorocaba x Unesc; depois 14/01, 19h30, Unesc x Tijuca.",
+   "Redação Portal LivreSom, com informações da Agecom/Unesc. Narração: repórter do Portal LivreSom."
+  ]
+ },
+ {
   "slug": "balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-propostas-11-janeiro",
   "data": "2026-12-23",
   "hora": "13:35",
