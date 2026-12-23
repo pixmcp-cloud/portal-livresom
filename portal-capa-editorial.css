@@ -335,47 +335,20 @@ html.pl-capa-publicidade-aguarda #inicio .pl-banner-rodape{display:none!importan
 }
 #inicio #pl-capa-servicos h2{color:inherit}
 
-/* Botões de serviço mais suaves (23/12, 15h30). Mantém grade, texto,
-   ícones vetoriais, dimensões, destinos e comportamento. */
-#inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho:is([href="/shows.html"],[href="/agenda.html"],[href="/praias-mares-transito.html"],[href="/utilidade.html"]){
- color:var(--pl-atalho-texto);text-shadow:none;
- background:radial-gradient(ellipse at 28% 0%,#ffffff65,transparent 62%),linear-gradient(160deg,var(--pl-atalho-topo),var(--pl-atalho-base) 82%);
- border-color:var(--pl-atalho-borda);
- box-shadow:inset 0 1px #ffffffbb,inset 0 -3px #25394718,0 2px 4px #213e4c26;
-}
+/* Maikon 23/12 15h33: manter o padrão acrílico 3D homologado.
+   Só abrandar a luminosidade das quatro cores; sem trocar o formato ou as fontes. */
 #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/shows.html"]{
- --pl-atalho-topo:#ffe1e5;--pl-atalho-base:#f3acb8;--pl-atalho-borda:#cb778a;--pl-atalho-acento:#97263d;--pl-atalho-texto:#71152d;
+ --pl-atalho-topo:#c13b50;--pl-atalho-base:#8b182c;
 }
 #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/agenda.html"]{
- --pl-atalho-topo:#f0e6ff;--pl-atalho-base:#d4c1f2;--pl-atalho-borda:#ab93d3;--pl-atalho-acento:#623d96;--pl-atalho-texto:#482477;
+ --pl-atalho-topo:#7852a3;--pl-atalho-base:#4a276d;
 }
 #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/praias-mares-transito.html"]{
- --pl-atalho-topo:#def8fb;--pl-atalho-base:#aee0e8;--pl-atalho-borda:#79b6c3;--pl-atalho-acento:#126d7d;--pl-atalho-texto:#164c5c;
+ --pl-atalho-topo:#24778b;--pl-atalho-base:#105465;
 }
 #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/utilidade.html"]{
- --pl-atalho-topo:#e0f6e9;--pl-atalho-base:#aedec2;--pl-atalho-borda:#75b596;--pl-atalho-acento:#1a7150;--pl-atalho-texto:#23563e;
-}
-[data-portal-theme="dark"] #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho:is([href="/shows.html"],[href="/agenda.html"],[href="/praias-mares-transito.html"],[href="/utilidade.html"]){
- --pl-atalho-texto:#fff;--pl-atalho-borda:var(--pl-atalho-acento);
- background:radial-gradient(ellipse at 28% 0%,#ffffff12,transparent 60%),linear-gradient(160deg,var(--pl-atalho-topo),var(--pl-atalho-base) 82%);
- box-shadow:inset 0 1px #ffffff55,inset 0 -3px #0003,0 3px 5px #071e2944;
-}
-[data-portal-theme="dark"] #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/shows.html"]{
- --pl-atalho-topo:#a9364e;--pl-atalho-base:#7b2036;--pl-atalho-acento:#ffccd6;
-}
-[data-portal-theme="dark"] #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/agenda.html"]{
- --pl-atalho-topo:#7953ac;--pl-atalho-base:#4d3378;--pl-atalho-acento:#e7d5ff;
-}
-[data-portal-theme="dark"] #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/praias-mares-transito.html"]{
- --pl-atalho-topo:#24788a;--pl-atalho-base:#17566a;--pl-atalho-acento:#c4eff6;
-}
-[data-portal-theme="dark"] #inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho[href="/utilidade.html"]{
- --pl-atalho-topo:#377e5e;--pl-atalho-base:#245942;--pl-atalho-acento:#c8f0d8;
+ --pl-atalho-topo:#367c60;--pl-atalho-base:#21543e;
 }
 #inicio #pl-capa-servicos #pl-play-all{
- background:linear-gradient(180deg,#c72f48,#9e1c35);
- border-color:#94152e;box-shadow:inset 0 1px #ffd4df,inset 0 -3px #791427,0 2px 4px #213e4c35;
-}
-#inicio #pl-capa-servicos .pl-capa-paineis>a.pl-capa-atalho:active,#inicio #pl-capa-servicos #pl-play-all:active{
- box-shadow:inset 0 2px 5px #213e4c64;
+ background:linear-gradient(#d94456,#ab1d33 57%,#82162a);
 }
