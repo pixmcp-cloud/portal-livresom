@@ -846,3 +846,5 @@
 - Reconciliação da PR 43 sobre a main cef78d3a168e19966955e08903929e31a57a5d88: os seis demais arquivos no escopo permaneciam idênticos à base; acrescentei exclusivamente o registro QA ao Log Mestre vigente, preservando a edição da Muse. Nenhum merge na main.
 
 - 23/12/2026 15h24 BRT — Maikon aprovou a referência de visor tecnológico (moldura chanfrada, ciano, estado luminoso e barra de progresso) e solicitou fundo suave no lugar do roxo. Ajuste isolado na CSS da caixa de serviços e do visor, mantendo atalhos, links e JS de áudio da PR 43. Versão de cache 20261223-visor2. Aguardando prévia e validação antes de integrar à main.
+
+- 23/12/2026 15h30 BRT — Maikon manteve a diferenciação da versão 2 (fundo suave azul-acinzentado no claro/colorido; azul-petróleo no escuro), pediu clarear também os botões. Tons pastel com ícones e texto contrastantes no claro/colorido; no escuro, tons médios e texto claro. Play vermelho mais suave, sem trocar função ou tamanho. Apenas CSS e versão 20261223-visor4; sem alterar navegação, conteúdo ou regras editoriais. Ainda em QA.
