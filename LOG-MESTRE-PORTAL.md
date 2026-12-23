@@ -764,3 +764,9 @@
 - Conferência ao vivo da correção acima (cache furado, UA mobile): sitemap.xml servindo 1.646 URLs (1.093 Brasil e Mundo, 517 em /noticias/ + salvetti-gaivota na raiz, 0 duplicadas), sitemap-news 71 URLs, títulos novos visíveis nas 6 páginas. Commit c3958d0e74f6 na main (18 arquivos). IndexNow pingado com sitemap + 6 URLs alteradas: falhou 2x com conexão encerrada sem resposta do api.indexnow.org (RemoteDisconnected), sem desfazer a correção; URLs seguem nos sitemaps ao vivo.
 
 - 23/12/2026 13:25:09 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 2026-12-23 13:37 (Brasília) — Encurtador de fontes ativado e conferido
+- Resolvida a pendência de hospedagem do encurtador. Criado `fonte.livresom.com` no hPanel da Hostinger com a pasta existente `/public_html/portal`, compartilhada com `portal.livresom.com`. SSL vitalício ativo nos dois hosts.
+- A Hostinger acrescentou apenas o ALIAS `fonte` para `fonte.livresom.com.cdn.hstgr.net` (TTL 300 s). Os 20 registros DNS anteriores permaneceram iguais.
+- Teste público de https://fonte.livresom.com/IPTU2027-01 com um único HTTP 302 para https://staticdom.consorciociga.gov.br/?r=pesquisa/entidade&id=32&data=2026-12-08 e resposta final HTTP 200. Destino igual ao de `fontes-links.json`. Conferido na lista do DOM/SC o ato 9025557 da Prefeitura de Balneário Gaivota, Decreto nº 094/2026, Calendário Fiscal 2027.
+- https://portal.livresom.com/ respondeu HTTP 200 sem redirecionamento. A capa exibiu a Alpha e as notícias da edição. Alteração no repositório restrita a este registro, sem mudanças em arquivos de funcionamento, identidade, layout ou feed.
