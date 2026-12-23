@@ -1,50 +1,178 @@
 {
- "atualizado_em": "2026-12-22T07:48:00-03:00",
+ "atualizado_em": "2026-12-23T07:50:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "Piracicaba (SP)",
-     "horario": "10:00",
-     "mandante": "XV de Piracicaba",
-     "visitante": "São Bento"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Estádio Municipal Ivson Ferreira · São Brás (AL)",
-     "horario": "15:00",
-     "mandante": "Confiança",
-     "visitante": "CRB Sub-20"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · entrada gratuita para sócios Verdão 2027 com check-in",
-     "estadio": "Parque do Sabiá · Uberlândia (MG)",
-     "horario": "20:00",
-     "mandante": "Uberlândia",
-     "visitante": "URT-MG"
+     "canal": "Globo (Nordeste), sportv, ge tv, Globoplay, TV FPF, Canal GOAT e Canal Gol Brasil",
+     "detalhe": "Final · jogo único · entrada gratuita com retirada antecipada",
+     "estadio": "Ilha do Retiro · Recife (PE)",
+     "horario": "15:30",
+     "mandante": "Sport-PE",
+     "visitante": "Piripiri-PI"
     }
    ],
-   "nome": "Amistosos de pré-temporada 2027"
+   "nome": "Copa Maria Bonita · Feminino"
   },
   {
    "jogos": [
     {
      "canal": "",
-     "detalhe": "Jogo-treino de preparação para a Copinha 2027",
-     "estadio": "Saltinho (SP)",
-     "horario": "15:00",
-     "mandante": "XV de Piracicaba Sub-20",
-     "visitante": "Comercial-SP Sub-20"
+     "detalhe": "Amistoso de pré-temporada · portões fechados",
+     "estadio": "Frasqueirão · Natal (RN)",
+     "horario": "09:00",
+     "mandante": "ABC",
+     "visitante": "Santa Cruz-RN"
+    },
+    {
+     "canal": "GaloTV (YouTube)",
+     "detalhe": "Jogo-treino de pré-temporada · grupo da base do Galo",
+     "estadio": "Arena MRV · Belo Horizonte (MG)",
+     "horario": "10:00",
+     "mandante": "Atlético-MG",
+     "visitante": "North-MG"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada · portões fechados",
+     "estadio": "Morada dos Quero-Queros · Caxias do Sul (RS)",
+     "horario": "10:00",
+     "mandante": "Caxias",
+     "visitante": "Internacional Sub-23"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada",
+     "estadio": "CT do Maringá FC · Maringá (PR)",
+     "horario": "10:00",
+     "mandante": "Maringá",
+     "visitante": "Grêmio Prudente"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "CT da Portuguesa · São Paulo (SP)",
+     "horario": "10:00",
+     "mandante": "Portuguesa",
+     "visitante": "Pouso Alegre-MG"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada",
+     "estadio": "CT da Maravilha do Contorno · João Pessoa (PB)",
+     "horario": "15:30",
+     "mandante": "Botafogo-PB",
+     "visitante": "QFC-RN"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada",
+     "estadio": "Campo do Cfap · Teresina (PI)",
+     "horario": "15:30",
+     "mandante": "Flamengo-PI",
+     "visitante": "Tiradentes-PI Sub-20"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "Estádio João Hora de Oliveira · Aracaju (SE)",
+     "horario": "15:30",
+     "mandante": "Sergipe",
+     "visitante": "Coruripe-AL"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada · portões fechados",
+     "estadio": "CT do Retrô · Camaragibe (PE)",
+     "horario": "15:30",
+     "mandante": "Treze-PB",
+     "visitante": "Decisão FC-PE"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "CT do Rondoniense · Porto Velho (RO)",
+     "horario": "16:30",
+     "mandante": "Rondoniense",
+     "visitante": "Santa Cruz-AC"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "Estádio Divino Garcia Rosa · Goiatuba (GO)",
+     "horario": "17:00",
+     "mandante": "Goiatuba-GO",
+     "visitante": "Anapolina-GO"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "Estádio O Piozão · Major Sales (RN)",
+     "horario": "18:00",
+     "mandante": "Potiguar-RN",
+     "visitante": "Sousa-PB"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "Estádio Alfredo Leahy · Penedo (AL)",
+     "horario": "19:00",
+     "mandante": "Penedense",
+     "visitante": "Falcon-SE"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "Ijuí (RS)",
+     "horario": "19:00",
+     "mandante": "São Luiz-RS",
+     "visitante": "Ypiranga-RS"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "CT do América-RN",
+     "horario": "",
+     "mandante": "Cruzeiro-PB",
+     "visitante": "América-RN"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "CT José Carlos Macieira · São José de Ribamar (MA)",
+     "horario": "",
+     "mandante": "Sampaio Corrêa-MA",
+     "visitante": "Americano-MA"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada · portões fechados",
+     "estadio": "Complexo Esportivo Bernardo Wolfgang Werner · Blumenau (SC)",
+     "horario": "",
+     "mandante": "Santa Catarina",
+     "visitante": "Coritiba"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "CT Erasmo Alves Ribeiro · Campina Grande (PB)",
+     "horario": "",
+     "mandante": "Serra Branca-PB",
+     "visitante": "Maguary-PE"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada",
+     "estadio": "Campo da UFPI · Teresina (PI)",
+     "horario": "",
+     "mandante": "Teresina",
+     "visitante": "Atlético-PI"
     }
    ],
-   "nome": "Base · Pré-temporada"
+   "nome": "Amistosos de pré-temporada 2027"
   }
  ],
- "data": "2026-12-22",
+ "data": "2026-12-23",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -58,7 +186,7 @@
   },
   {
    "cor": "#d90429",
-   "texto": "Colorado entre os rebaixados da Série A 2026, ao lado de Botafogo, Remo e Chapecoense.",
+   "texto": "Colorado entre os rebaixados da Série A 2026. Hoje o Sub-23 faz jogo-treino contra o Caxias, às 10h, em Caxias do Sul.",
    "time": "Internacional"
   },
   {
@@ -72,8 +200,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "XV de Piracicaba, Sport Club do Recife, Agência Petrobras, Futebol Interior e clubes",
- "fonte_url": "https://xvpiracicaba.com.br/noticias/elencos-quinzistas-seguem-preparacoes-visando-os-primeiros-desafios-da-temporada-2027/",
+ "fonte": "Sport Club do Recife, ge, Futebol Interior, Rede Esportiva, Futebol Sergipano e clubes",
+ "fonte_url": "https://sportrecife.com.br/futebol-feminino/com-100-de-aproveitamento-sport-encara-o-piripiri-pi-na-decisao-da-copa-maria-bonita/",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -110,96 +238,6 @@
  ],
  "proximos": [
   {
-   "canal": "Globo (Nordeste), SporTV, GE TV e Globoplay",
-   "competicao": "Copa Maria Bonita · Feminino",
-   "data": "23/12",
-   "detalhe": "Final · jogo único",
-   "estadio": "Ilha do Retiro · Recife (PE)",
-   "horario": "15:30",
-   "mandante": "Sport-PE",
-   "visitante": "Piripiri-PI"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Jogo-treino · portões fechados",
-   "estadio": "Morada dos Quero-Queros · Caxias do Sul (RS)",
-   "horario": "10:00",
-   "mandante": "Caxias",
-   "visitante": "Internacional Sub-23"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "Estádio João Hora de Oliveira · Aracaju (SE)",
-   "horario": "15:00",
-   "mandante": "Sergipe",
-   "visitante": "Coruripe-AL"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Amistoso de pré-temporada · portões fechados",
-   "estadio": "CT do Retrô · Camaragibe (PE)",
-   "horario": "15:30",
-   "mandante": "Treze-PB",
-   "visitante": "Decisão FC-PE"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Jogo-treino de pré-temporada",
-   "estadio": "Campo do Cfap · Teresina (PI)",
-   "horario": "15:30",
-   "mandante": "Flamengo-PI",
-   "visitante": "Tiradentes-PI Sub-20"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Jogo-treino de pré-temporada",
-   "estadio": "CT da Maravilha do Contorno · João Pessoa (PB)",
-   "horario": "15:30",
-   "mandante": "Botafogo-PB",
-   "visitante": "QFC-RN"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "Estádio Alfredo Leahy · Penedo (AL)",
-   "horario": "19:00",
-   "mandante": "Penedense",
-   "visitante": "Falcon-SE"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Jogo-treino de pré-temporada",
-   "estadio": "Campo da UFPI · Teresina (PI)",
-   "horario": "",
-   "mandante": "Teresina",
-   "visitante": "Atlético-PI"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "23/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "CT José Carlos Macieira · São José de Ribamar (MA)",
-   "horario": "",
-   "mandante": "Sampaio Corrêa-MA",
-   "visitante": "Americano-MA"
-  },
-  {
    "canal": "",
    "competicao": "Amistoso de pré-temporada 2027",
    "data": "27/12",
@@ -208,6 +246,136 @@
    "horario": "16:00",
    "mandante": "Altos-PI",
    "visitante": "Lago Verde-MA"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Estádio José Cavalcanti · Patos (PB)",
+   "horario": "17:00",
+   "mandante": "Esporte de Patos-PB",
+   "visitante": "Nacional de Patos-PB"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "",
+   "horario": "",
+   "mandante": "Sergipe",
+   "visitante": "Barra dos Coqueiros-SE"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Frasqueirão · Natal (RN)",
+   "horario": "15:00",
+   "mandante": "ABC",
+   "visitante": "Campinense-PB"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Estádio Alfredo Leahy · Penedo (AL)",
+   "horario": "15:00",
+   "mandante": "Penedense",
+   "visitante": "Confiança"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Jogo-treino de pré-temporada",
+   "estadio": "CT da Maravilha do Contorno · João Pessoa (PB)",
+   "horario": "15:30",
+   "mandante": "Botafogo-PB",
+   "visitante": "Santa Cruz-RN"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Erechim (RS)",
+   "horario": "18:30",
+   "mandante": "Ypiranga-RS",
+   "visitante": "São Luiz-RS"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "CT do América-RN",
+   "horario": "",
+   "mandante": "América-RN",
+   "visitante": "Serra Branca-PB"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Jogo-treino de pré-temporada",
+   "estadio": "CT Baixada Rubra · Caxias do Sul (RS)",
+   "horario": "",
+   "mandante": "Caxias",
+   "visitante": "Passo Fundo-RS"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada · clássico Samará",
+   "estadio": "Estádio Nhozinho Santos · São Luís (MA)",
+   "horario": "",
+   "mandante": "Sampaio Corrêa-MA",
+   "visitante": "Maranhão Atlético"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "CT Dino Guerreiro · Sousa (PB)",
+   "horario": "",
+   "mandante": "Sousa-PB",
+   "visitante": "Iguatu-CE"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Estádio Amigão · Campina Grande (PB)",
+   "horario": "",
+   "mandante": "Treze-PB",
+   "visitante": "Palmeira-RN"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Parque do Sabiá · Uberlândia (MG)",
+   "horario": "",
+   "mandante": "Uberlândia",
+   "visitante": "CRAC-GO"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Jogo-treino de pré-temporada",
+   "estadio": "Piracicaba (SP)",
+   "horario": "",
+   "mandante": "XV de Piracicaba",
+   "visitante": "Rio Claro-SP"
   },
   {
    "canal": "",
@@ -221,6 +389,33 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "22/12",
+   "detalhe": "Estádio Municipal Ivson Ferreira · São Brás (AL)",
+   "mandante": "Confiança",
+   "placar_mandante": 4,
+   "placar_visitante": 1,
+   "visitante": "CRB Sub-20"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "22/12",
+   "detalhe": "Parque do Sabiá · Uberlândia (MG)",
+   "mandante": "Uberlândia",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "URT-MG"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "22/12",
+   "detalhe": "CT Gralha Azul · Marmeleiro (PR)",
+   "mandante": "Azuriz-PR",
+   "placar_mandante": 1,
+   "placar_visitante": 2,
+   "visitante": "Concórdia"
+  },
   {
    "competicao": "Copa Maria Bonita · Feminino · Semifinal",
    "data": "21/12",
@@ -434,7 +629,7 @@
     ]
    ],
    "nome": "Copa Maria Bonita 2026 · pontos por grupo",
-   "nota": "Semifinais nesta segunda (21), na Ilha do Retiro: Sport x Sampaio Corrêa, às 15h45, e Piripiri x ABC/União, às 20h30. Final quarta (23), às 15h30."
+   "nota": "Final nesta quarta (23), às 15h30, na Ilha do Retiro: Sport x Piripiri. Semifinais: Sport 1 x 0 Sampaio Corrêa e Piripiri 3 x 1 ABC/União."
   },
   {
    "linhas": [
