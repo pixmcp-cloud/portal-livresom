@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-amola-faca-morro-azul.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:00:00-03:00</news:publication_date>
+      <news:title>Timbé do Sul: pavimentação do Trecho 4 da ligação com Morro Grande está concluída; pintura e sinalização ficam para o início de 2027</news:title>
+      <news:keywords>Timbé do Sul, Obras</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/maracaja-coleta-seletiva-vespera-natal-quinta-so-manha.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:00:00-03:00</news:publication_date>
+      <news:title>Maracajá: coleta seletiva de quinta-feira (24) será só pela manhã; serviço volta ao normal na segunda</news:title>
+      <news:keywords>Maracajá, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-estagio-prefeitura-inscricoes-28-dezembro-bolsas-1500.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:00:00-03:00</news:publication_date>
+      <news:title>Torres: inscrições para estágio na Prefeitura abrem dia 28, com bolsas de R$ 1 mil a R$ 1,5 mil; veja como participar</news:title>
+      <news:keywords>Torres, Emprego</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-credito-suplementar-300-mil-atencao-primaria-saude-decreto-152-2026.html</loc>
     <news:news>
       <news:publication>
@@ -790,18 +826,6 @@
       <news:publication_date>2026-12-21T14:00:00-03:00</news:publication_date>
       <news:title>Atleta de Praia Grande é vice-campeã da Copa Mundo do Futsal Sub-15 com as Meninas Carvoeiras</news:title>
       <news:keywords>Praia Grande, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T13:00:00-03:00</news:publication_date>
-      <news:title>Balneário Arroio do Silva terá 1º Moto Verão em 30 de janeiro de 2027; veja horário, local e programação do dia</news:title>
-      <news:keywords>Balneário Arroio do Silva, Agenda</news:keywords>
     </news:news>
   </url>
 </urlset>
