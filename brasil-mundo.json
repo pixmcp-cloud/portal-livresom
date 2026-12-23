@@ -1,5 +1,41 @@
 [
  {
+  "slug": "quaest-aprovacao-lula-47-desaprovacao-45-fecha-2026",
+  "categoria": "brasil",
+  "titulo": "Quaest: aprovação do governo Lula fecha 2026 em 47%, com desaprovação de 45% às vésperas da posse",
+  "subtitulo": "Pesquisa divulgada nesta quarta-feira (23) ouviu 25.786 eleitores em todo o país; Nordeste aprova por 63%, enquanto o Sul desaprova por 60%, e diferença nacional caiu de quatro para dois pontos",
+  "imagem": "/images/brasil-mundo-palacio-planalto-brasilia-20261223-1600.webp",
+  "url": "/brasil-e-mundo/quaest-aprovacao-lula-47-desaprovacao-45-fecha-2026.html",
+  "audio": "/audios/quaest-aprovacao-lula-47-desaprovacao-45-fecha-2026.mp3",
+  "data": "2026-12-23T16:00:00-03:00",
+  "fonte": "Quaest, UOL e g1",
+  "fonte_url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/aprovacao-governo-lula-quaest.ghtm"
+ },
+ {
+  "slug": "trump-fim-ajuda-militar-israel-38-bilhoes-ano-eisenkot",
+  "categoria": "mundo",
+  "titulo": "Trump reafirma fim da ajuda militar dos EUA a Israel, de US$ 3,8 bilhões por ano, e Eisenkot alerta para corte em 2027",
+  "subtitulo": "No primeiro encontro com o novo premiê israelense, presidente americano disse que Israel não precisa mais do dinheiro; acordo vigente, de US$ 38 bilhões em dez anos, vai até 2028",
+  "imagem": "/images/brasil-mundo-aviao-cargueiro-militar-paletes-20261223-1600.webp",
+  "url": "/brasil-e-mundo/trump-fim-ajuda-militar-israel-38-bilhoes-ano-eisenkot.html",
+  "audio": "/audios/trump-fim-ajuda-militar-israel-38-bilhoes-ano-eisenkot.mp3",
+  "data": "2026-12-23T16:00:00-03:00",
+  "fonte": "UOL, Washington Examiner e The Jerusalem Post",
+  "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/trump-quer-fim-de-ajuda-a-israel-e-nao-preve-ataque-imediato-ao-ira.ghtm"
+ },
+ {
+  "slug": "ibovespa-sobe-dolar-cede-565-equipe-fazenda-trabuco",
+  "categoria": "economia",
+  "titulo": "Ibovespa sobe e dólar cede para R$ 5,65 no último pregão antes do Natal, após confirmação da equipe da Fazenda",
+  "subtitulo": "Às 14h20 desta quarta-feira (23), Bolsa avançava 0,62%, aos 167 mil pontos, e moeda americana recuava 0,14%; fluxo cambial de dezembro soma saída de US$ 2,6 bilhões",
+  "imagem": "/images/brasil-mundo-painel-cotacoes-bolsa-20261223-1600.webp",
+  "url": "/brasil-e-mundo/ibovespa-sobe-dolar-cede-565-equipe-fazenda-trabuco.html",
+  "audio": "/audios/ibovespa-sobe-dolar-cede-565-equipe-fazenda-trabuco.mp3",
+  "data": "2026-12-23T16:00:00-03:00",
+  "fonte": "UOL Economia e Banco Central",
+  "fonte_url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-bolsa-abre-hoje-23-de-dezembro-de-2026.ghtm"
+ },
+ {
   "slug": "operacao-ante-impetum-rede-planejava-ataques-brasilia-posse-lula-dois-presos",
   "categoria": "brasil",
   "titulo": "Operação Ante Impetum desarticula rede que planejava ataques em Brasília perto da posse de Lula; dois são presos com explosivos",
