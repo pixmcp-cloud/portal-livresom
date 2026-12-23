@@ -228,12 +228,16 @@
     "src": "/audios/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil.mp3"
   },
   "balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone": {
-    "seconds": 76.974,
-    "src": "/audios/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone.mp3"
+    "seconds": 60.663,
+    "src": "/audios/balneario-gaivota-boletim-dengue-59-notificacoes-2026-um-caso-autoctone-v2.mp3"
   },
   "balneario-gaivota-cacs-fundeb-mandato-2027-2030-decreto-098": {
     "seconds": 53.64,
     "src": "/audios/balneario-gaivota-cacs-fundeb-mandato-2027-2030-decreto-098.mp3"
+  },
+  "balneario-gaivota-calor-alerta-aguas-vivas-praias-bombeiros-orientacao": {
+    "seconds": 186.429,
+    "src": "/audios/balneario-gaivota-calor-alerta-aguas-vivas-praias-bombeiros-orientacao.mp3"
   },
   "balneario-gaivota-campeonato-praiano-bocha-32-equipes-tercas": {
     "seconds": 81.952,
@@ -282,6 +286,10 @@
   "balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro": {
     "seconds": 115.767,
     "src": "/audios/balneario-gaivota-mais-medicos-vaga-saude-familia-inscricao-26-dezembro.mp3"
+  },
+  "balneario-gaivota-nova-passarela-acesso-praia-central-liberada": {
+    "seconds": 87.192,
+    "src": "/audios/balneario-gaivota-nova-passarela-acesso-praia-central-liberada.mp3"
   },
   "balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro": {
     "seconds": 103.967,
@@ -616,8 +624,8 @@
     "src": "/audios/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.mp3"
   },
   "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus": {
-    "seconds": 91.97,
-    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v18.mp3"
+    "seconds": 75.189,
+    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v19.mp3"
   },
   "defesa-civil-interdita-casa-prospera-criciuma-beiral": {
     "seconds": 51.68,
@@ -1722,6 +1730,10 @@
   "timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin": {
     "seconds": 117.412,
     "src": "/audios/timbe-do-sul-dois-tratores-novos-agricultura-emendas-zilli-amin.mp3"
+  },
+  "timbe-do-sul-enxurrada-1995-31-anos-memoria-figueira-bordignon-exclusivo-franco": {
+    "seconds": 147.3,
+    "src": "/audios/timbe-do-sul-enxurrada-1995-31-anos-memoria-figueira-bordignon-exclusivo-franco.mp3"
   },
   "timbe-do-sul-parque-infantil-centro-497-mil-ordem-servico": {
     "seconds": 109.457,
