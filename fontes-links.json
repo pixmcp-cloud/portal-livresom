@@ -282,6 +282,54 @@
       "url": "https://diariomunicipal.sc.gov.br/?id=9172603&r=site%2FautopublicacaoAssinado",
       "materia": "cisamesc-recesso-administrativo-24-dezembro-1-janeiro-turno-unico-janeiro",
       "criado": "2026-12-23"
+    },
+    "MARACAJAFIMDEANO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — Decreto 204/2026 de Maracajá",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9174401&r=site%2FautopublicacaoAssinado",
+      "materia": "maracaja-ponto-facultativo-24-31-dezembro-ambulancia-24h-pronto-atendimento",
+      "criado": "2026-12-23"
+    },
+    "CREDENCIAMENTOARROIO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — aviso de credenciamento de artistas do Arroio do Silva",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9174008&r=site%2FautopublicacaoAssinado",
+      "materia": "balneario-arroio-silva-credenciamento-artistas-coletivos-ate-dezembro-2027",
+      "criado": "2026-12-23"
+    },
+    "MINISTROS2026-01": {
+      "titulo": "Presidência da República — Nota à imprensa sobre os ministros do quarto mandato (23/12/2026)",
+      "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/nota-a-imprensa-4",
+      "materia": "lula-confirma-dez-ministros-quarto-mandato-camilo-casa-civil-rui-costa-minas-energia",
+      "criado": "2026-12-23"
+    },
+    "MINISTROS2026-02": {
+      "titulo": "UOL — Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato (23/12/2026)",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm",
+      "materia": "lula-confirma-dez-ministros-quarto-mandato-camilo-casa-civil-rui-costa-minas-energia",
+      "criado": "2026-12-23"
+    },
+    "BUSAN2026-01": {
+      "titulo": "Reuters — EUA e China prorrogam trégua comercial de Busan por seis meses (23/12/2026)",
+      "url": "https://www.reuters.com/pt/mundo/WCIWRVLRAFPFFE3Z3PGNC45WJY-2026-12-23/",
+      "materia": "eua-china-prorrogam-tregua-comercial-busan-seis-meses-ate-julho-2027",
+      "criado": "2026-12-23"
+    },
+    "BUSAN2026-02": {
+      "titulo": "UOL Economia — EUA e China prorrogam trégua comercial até julho de 2027 (23/12/2026)",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/eua-e-china-prorrogam-tregua-comercial-ate-julho-de-2027.ghtm",
+      "materia": "eua-china-prorrogam-tregua-comercial-busan-seis-meses-ate-julho-2027",
+      "criado": "2026-12-23"
+    },
+    "GUEDES2026-01": {
+      "titulo": "UOL — PF indicia Paulo Guedes em operação sobre criptoativos (23/12/2026)",
+      "url": "https://noticias.uol.com.br/colunas/leticia-casado/2026/12/23/paulo-guedes-indicia-pf.htm",
+      "materia": "pf-indicia-paulo-guedes-operacao-iznop-criptoativos-onilx-contrato-108-milhoes",
+      "criado": "2026-12-23"
+    },
+    "GUEDES2026-02": {
+      "titulo": "Agência Brasil/CNN Brasil — PF indicia Paulo Guedes por suspeita de fraude com criptomoedas (23/12/2026)",
+      "url": "https://www.poanews.net.br/noticia/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
+      "materia": "pf-indicia-paulo-guedes-operacao-iznop-criptoativos-onilx-contrato-108-milhoes",
+      "criado": "2026-12-23"
     }
   }
 }
