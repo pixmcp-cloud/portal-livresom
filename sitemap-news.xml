@@ -588,16 +588,4 @@
       <news:keywords>Sombrio, Cultura</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T22:05:00-03:00</news:publication_date>
-      <news:title>Elevadores Castelo, de Criciúma, vence a final da bocha do Bar do Nelson em Balneário Gaivota e leva R$ 20 mil</news:title>
-      <news:keywords>Balneário Gaivota, Esporte</news:keywords>
-    </news:news>
-  </url>
 </urlset>
