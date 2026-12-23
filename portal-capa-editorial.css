@@ -271,3 +271,66 @@ html.pl-capa-publicidade-aguarda #inicio .pl-banner-rodape{display:none!importan
 
 #pl-sequence-status .pl-seq-note{color:#ffc987;font-size:.75rem;font-weight:600}
 #pl-sequence-status .pl-seq-note[hidden]{display:none}
+
+/* Visor de rádio digital — referência visual aprovada pelo Maikon (23/12).
+   Apenas a caixa de serviços e o visor; atalhos e demais cartões intactos. */
+#inicio #pl-capa-servicos{
+ color:#203a46;background:linear-gradient(140deg,#e0edf0 0%,#b6cbd4 100%);
+ border:1px solid #a0b8c2;
+}
+[data-portal-theme="dark"] #inicio #pl-capa-servicos{
+ color:#e8f3f5;background:linear-gradient(140deg,#354d59,#253944);border-color:#53727f;
+}
+#pl-capa-servicos #pl-sequence-status.pl-sequence-display:not([hidden]){
+ --pl-display-cut:11px;
+ position:relative;isolation:isolate;border:0;border-radius:0;
+ clip-path:polygon(var(--pl-display-cut) 0,calc(100% - var(--pl-display-cut)) 0,100% var(--pl-display-cut),100% calc(100% - var(--pl-display-cut)),calc(100% - var(--pl-display-cut)) 100%,var(--pl-display-cut) 100%,0 calc(100% - var(--pl-display-cut)),0 var(--pl-display-cut));
+ background:linear-gradient(125deg,#53798a,#284451 55%,#3d6778);
+ padding:1rem 1.05rem .95rem;gap:.58rem;
+ box-shadow:none;
+}
+#pl-sequence-status.pl-sequence-display:not([hidden])::before{
+ content:"";position:absolute;inset:2px;z-index:-1;pointer-events:none;
+ clip-path:inherit;
+ background:linear-gradient(145deg,#122b37 0%,#101c25 48%,#0b171e 100%);
+}
+#pl-sequence-status.pl-sequence-display:not([hidden])::after{
+ content:"";position:absolute;inset:5px;z-index:-1;pointer-events:none;clip-path:inherit;
+ background:linear-gradient(#5ba7b2,#5ba7b2) left 4px top 2px/24px 2px no-repeat,
+ linear-gradient(#397482,#397482) right 5px bottom 2px/36px 2px no-repeat,
+ radial-gradient(circle,#456f7a 1px,transparent 1.6px) right 8px top 44px/6px 6px no-repeat;
+ opacity:.8;
+}
+#pl-sequence-status .pl-seq-top{
+ margin-inline:-1.05rem;padding:0 1.05rem .55rem;
+ border-bottom:1px solid #416777;background:linear-gradient(90deg,#24455245,transparent);
+}
+#pl-sequence-status .pl-seq-count,#pl-sequence-status .pl-seq-time{
+ color:#b5c9cf;font-weight:650;
+}
+#pl-sequence-status .pl-seq-state{color:#70efb4;text-shadow:0 0 7px #70efb450}
+#pl-sequence-status[data-state="PAUSADO"] .pl-seq-state,#pl-sequence-status[data-state="CONECTANDO"] .pl-seq-state{
+ color:#ffd06d;text-shadow:0 0 8px #ffd06d45;
+}
+#pl-sequence-status .pl-seq-info{
+ justify-self:start;max-width:100%;box-sizing:border-box;
+ font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+ color:#69dfec;background:#1c4c5a68;padding:.21rem .34rem;
+ border-inline:2px solid #6dddea;line-height:1.4;
+ text-shadow:0 0 7px #6dddea35;
+}
+#pl-sequence-status .pl-seq-title{color:#f5f8fa;font-weight:700;line-height:1.36}
+#pl-sequence-status .pl-seq-bar{
+ box-sizing:border-box;height:.64rem;border:1px solid #436d7c;border-radius:99px;
+ padding:2px;background:#09141c;box-shadow:inset 0 0 3px #000;
+}
+#pl-sequence-status .pl-seq-fill{
+ border-radius:99px;background:linear-gradient(90deg,#25a975,#24d6ba 75%,#58eeff);
+ box-shadow:0 0 6px #45e7e5;
+}
+@media(max-width:360px){
+ #pl-capa-servicos #pl-sequence-status.pl-sequence-display:not([hidden]){padding:.76rem .68rem;gap:.48rem}
+ #pl-sequence-status .pl-seq-top{margin-inline:-.68rem;padding-inline:.68rem}
+ #pl-sequence-status .pl-seq-state,#pl-sequence-status .pl-seq-count{font-size:.65rem;letter-spacing:0}
+}
+#inicio #pl-capa-servicos h2{color:inherit}
