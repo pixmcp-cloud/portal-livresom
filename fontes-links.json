@@ -216,6 +216,30 @@
       "url": "https://commons.wikimedia.org/wiki/File:Brazil-RS-Torres-200601.jpg",
       "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
       "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-01": {
+      "titulo": "UOL Economia — Dólar cai a R$ 5,65 e Bolsa sobe após anúncio da nova equipe da Fazenda (23/12/2026)",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-02": {
+      "titulo": "Times Brasil/CNBC — Ibovespa sobe 0,63% e dólar cai a R$ 5,65 após anúncio da equipe econômica de Trabuco (23/12/2026)",
+      "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-sobe-063-e-dolar-cai-a-r-565-apos-anuncio-da-equipe-economica-de-trabuco/",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-03": {
+      "titulo": "IBGE — IPCA-15 é de 0,67% em dezembro e fecha 2026 em 5,08%",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-04": {
+      "titulo": "Reuters — Petróleo fecha em queda de mais de 3% após Trump descartar ação militar imediata contra o Irã (23/12/2026)",
+      "url": "https://www.reuters.com/pt/economia/BDNK4MVDJFK7PHWPBUOXH4AKIQ-2026-12-23/",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
     }
   }
 }
