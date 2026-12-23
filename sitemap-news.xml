@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T02:31:00-03:00</news:publication_date>
+      <news:title>Sombrio e Balneário Gaivota sob alerta laranja de tempestade do INMET nesta quarta (23)</news:title>
+      <news:keywords>Sombrio, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara.html</loc>
     <news:news>
       <news:publication>
@@ -574,18 +586,6 @@
       <news:publication_date>2026-12-21T06:00:00-03:00</news:publication_date>
       <news:title>Bom dia, AMESC: primeiro dia de verão com sol, calor de até 29°C e UV extremo em Sombrio e Balneário Gaivota — 21/12</news:title>
       <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T23:45:00-03:00</news:publication_date>
-      <news:title>Dazaranha lota o Calçadão de Sombrio e fecha o Natal Encantado na Rua Coberta</news:title>
-      <news:keywords>Sombrio, Cultura</news:keywords>
     </news:news>
   </url>
 </urlset>

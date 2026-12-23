@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:00:37 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 02:34:05 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio e Balneário Gaivota sob alerta laranja de tempestade do INMET nesta quarta (23)</title>
+<link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro.html</guid>
+<pubDate>Wed, 23 Dec 2026 02:31:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Clima</category>
+<category>Sombrio</category>
+<description>Aviso de perigo vale hoje até as 23h59, com chuva de até 100 mm no dia, ventos de 60 a 100 km/h e granizo; amarelo segue até quinta (24) e o calor pode passar de 40°C no Litoral. ⏳ Validade deste alerta: aviso laranja (perigo) de tempestade do INMET nesta quarta-feira, 23/12/2026, das 0h às 23h59, incluindo Sombrio e Balneário Gaivota; aviso amarelo (perigo potencial) de hoje até quinta-feira, 24/12/2026, às 23h59; onda de calor da Defesa Civil de Santa Catarina até sábado, 26/12/2026. Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro-20261223.webp" length="109150" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Criciúma alerta MEI: boleto de taxa de licenciamento recebido por e-mail ou WhatsApp é golpe, não pague</title>
 <link>https://portal.livresom.com/noticias/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara.html</link>
@@ -599,18 +611,6 @@
 <description>Show gratuito das 22h deste domingo (20) encerrou a programação natalina do município; veja o vídeo do Portal LivreSom. O Calçadão lotou na noite deste domingo (20) para o show do Dazaranha na Rua Coberta, no Centro de Sombrio. A apresentação, que começou às 22h, fechou a programação do Natal Encantado 2026 do município, aberta em 27 de novembro.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado-20261220-1.webp" length="55164" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-dazaranha-calcadao-rua-coberta-encerramento-natal-encantado-20261220-1.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Elevadores Castelo, de Criciúma, vence a final da bocha do Bar do Nelson em Balneário Gaivota e leva R$ 20 mil</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil.html</guid>
-<pubDate>Sun, 20 Dec 2026 22:05:00 -0300</pubDate>
-<dc:creator>Jorge Pimentel</dc:creator>
-<category>Esporte</category>
-<category>Balneário Gaivota</category>
-<description>Dupla Nego e Carlinho bateu a Vidraçaria Santa Luzia, de Içara, na decisão de sexta-feira (18) no Rio Novo; Batata B e Batata A, de Forquilhinha, fecharam o pódio. A equipe Elevadores Castelo, de Criciúma, é a campeã do Campeonato de Bocha do Bar do Nelson, em Balneário Gaivota. A grande final foi disputada na noite de sexta-feira (18), na comunidade do Rio Novo, com casa cheia e grande presença de público.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil-20261220-1.webp" length="94608" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil-20261220-1.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

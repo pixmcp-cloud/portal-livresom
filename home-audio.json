@@ -592,8 +592,8 @@
     "src": "/audios/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.mp3"
   },
   "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus": {
-    "seconds": 155.33,
-    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v16.mp3"
+    "seconds": 106.329,
+    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v17.mp3"
   },
   "defesa-civil-interdita-casa-prospera-criciuma-beiral": {
     "seconds": 51.68,
@@ -1514,6 +1514,10 @@
   "sombrio-balanco-obras-2026-pavimentacao-ubs-boa-esperanca-casa-catarina": {
     "seconds": 138.471,
     "src": "/audios/sombrio-balanco-obras-2026-pavimentacao-ubs-boa-esperanca-casa-catarina.mp3"
+  },
+  "sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro": {
+    "seconds": 211.166,
+    "src": "/audios/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro.mp3"
   },
   "sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria": {
     "seconds": 167.757,
