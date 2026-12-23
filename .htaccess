@@ -26,3 +26,17 @@
 </IfModule>
 
 AddType text/vtt .vtt
+
+# Encurtador próprio de fontes (ordem do Maikon, 2026-12-23):
+# fonte.livresom.com/<slug> e portal.livresom.com/fonte/<slug> -> fonte.php
+# (destino em fontes-links.json). Requer subdomínio fonte apontando para
+# esta mesma pasta na Hostinger; a rota /fonte/ funciona desde já.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^fonte\.livresom\.com$ [NC]
+  RewriteRule ^$ https://portal.livresom.com/ [R=302,L]
+  RewriteCond %{HTTP_HOST} ^fonte\.livresom\.com$ [NC]
+  RewriteCond %{REQUEST_URI} !^/fonte\.php$
+  RewriteRule ^([A-Za-z0-9-]+)/?$ /fonte.php?s=$1 [L,QSA]
+  RewriteRule ^fonte/([A-Za-z0-9-]+)/?$ /fonte.php?s=$1 [L,QSA]
+</IfModule>
