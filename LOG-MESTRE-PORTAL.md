@@ -930,3 +930,5 @@
 - Capas inéditas conferidas visualmente: Professor Nota 10 — foto real ilustrativa de sala de aula, Henry Rodrigues/SMED (Banco de Imagens de Porto Alegre, uso livre com crédito); ponto facultativo — foto oficial de Joelmo Silveira na tribuna, Câmara de Sombrio/divulgação; Torres — foto oficial do prefeito Delci Dimer com a diretora do CRM e o ofício, Prefeitura de Torres/divulgação. WebP 1200×675 ≤120 KB + OG 1200×630.
 - Áudios com sino 3s + locução imediata + 1.15x, mono 24 kHz/64 kbps: 165,3s (Stalwart Gong), 129,2s (Stalwart Gong) e 116,8s (Peculiar Root, Saúde); fechamento "Narração: repórter do Portal LivreSom."
 - Travas mecânicas zeradas nos 3 HTMLs (player antigo e código cru escapado: 0 ocorrências). Validações saída 0 sobre a base reconciliada: editorial_municipal, portal_identity --check, verify_portal (533 registros, 0 regressões), normalizar_player_artigos, freshness do sitemap de notícias; feed.xml regenerado (50) e home-audio atualizado (533 durações).
+
+- 23/12/2026 17:17:39 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
