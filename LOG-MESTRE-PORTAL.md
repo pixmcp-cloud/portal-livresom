@@ -776,3 +776,6 @@
 
 ## 2026-12-23 13:45 (Brasília) — Leva e Traz Arroio do Silva: arte oficial na matéria existente (Muse)
 - Matéria já publicada na edição das 10h (balneario-arroio-silva-leva-e-traz-sem-atendimento-natal-ano-novo, mesma URL, sem duplicar): acrescentada a arte oficial do aviso da Prefeitura creditada (divulgação), sem esticar, cards premium e áudio já no padrão, travas player antigo/código cru = 0, validadores saída zero. Divulgação preparada em instagram/leva-e-traz-arroio-20261223/.
+
+## 2026-12-23 13:46 (Brasília) — Pavimentação Trecho 4 Timbé–Morro Grande: fotos na matéria existente (Muse)
+- Matéria já publicada às 13h (timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-amola-faca-morro-azul, mesma URL, sem duplicar): acrescentadas as 5 fotos de Eduarda P. Benhardt creditadas, sem esticar; cards/áudio já no padrão, travas = 0, validadores saída zero. Divulgação preparada em instagram/pavimentacao-timbe-morro-grande-20261223/ marcando @prefeituratimbedosul e @pref.morrogrande (regra nova do Maikon: sempre marcar prefeituras/fontes; Leva e Traz marca @prefeituradoarroio).
