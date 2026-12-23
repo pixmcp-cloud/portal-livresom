@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-enxurrada-1995-31-anos-memoria-figueira-bordignon-exclusivo-franco.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:10:00-03:00</news:publication_date>
+      <news:title>EXCLUSIVO: Enxurrada de 1995 completa 31 anos e segue marcada na memória de Timbé do Sul</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-nova-passarela-acesso-praia-central-liberada.html</loc>
     <news:news>
       <news:publication>
@@ -10,6 +22,30 @@
       <news:publication_date>2026-12-23T12:05:00-03:00</news:publication_date>
       <news:title>Balneário Gaivota: nova passarela de acesso à Praia Central está liberada</news:title>
       <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/maracaja-festa-natal-praca-vila-beatriz-papai-noel-2-mil-cachorros-quentes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
+      <news:title>Maracajá: Festa de Natal na Praça da Vila Beatriz reúne famílias com Papai Noel e mais de 2 mil cachorros-quentes</news:title>
+      <news:keywords>Maracajá, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-eco-peneira-limpeza-faixa-areia-praias-verao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
+      <news:title>Torres: eco peneira começa a limpar a faixa de areia das praias para a temporada de verão</news:title>
+      <news:keywords>Torres, Serviço</news:keywords>
     </news:news>
   </url>
   <url>
