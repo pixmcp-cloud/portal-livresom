@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-pregao-sistemas-gestao-nuvem-1-217-milhao-propostas-14-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:36:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota: Prefeitura abre pregão de R$ 1,217 milhão para sistemas de gestão municipal em nuvem; propostas até 14 de janeiro</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/cisamesc-recesso-administrativo-24-dezembro-1-janeiro-turno-unico-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:34:00-03:00</news:publication_date>
+      <news:title>AMESC: CISAMESC entra em recesso administrativo de 24 de dezembro a 1º de janeiro e retoma em turno único no dia 4</news:title>
+      <news:keywords>Araranguá, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona.html</loc>
     <news:news>
       <news:publication>
