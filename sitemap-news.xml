@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-propostas-11-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:35:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota: Prefeitura abre pregão de até R$ 630,3 mil para materiais escolares; propostas vão até 11 de janeiro</news:title>
+      <news:keywords>Balneário Gaivota, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:20:00-03:00</news:publication_date>
+      <news:title>Câmara de Araranguá terá horário especial de atendimento durante o mês de janeiro</news:title>
+      <news:keywords>Araranguá, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao.html</loc>
     <news:news>
       <news:publication>
