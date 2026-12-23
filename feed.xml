@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:13:32 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:21:49 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Criciúma: aves temperadas lideram procura para a ceia e gasto médio chega a R$ 351</title>
+<link>https://portal.livresom.com/noticias/criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio.html</guid>
+<pubDate>Wed, 23 Dec 2026 16:20:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Economia</category>
+<category>Criciúma</category>
+<description>Pesquisa CNDL/SPC mostra alta sobre os R$ 338 do ano passado; comércio atende dia 24 das 9h às 17h e fecha no Natal. As aves natalinas temperadas estão entre os itens mais procurados nos supermercados de Criciúma para a ceia de Natal, segundo a CDL Criciúma. Silvana Marcon, vice-presidente do Núcleo de Lojistas da São Luiz e proprietária do Mercado Marcon, está entre os comerciantes ouvidos pela entidade sobre a procura.</description>
+<enclosure url="https://portal.livresom.com/images/criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio-20261223.webp" length="59474" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Jacinto Machado: COOPERJA entrega balas a crianças na ação solidária de Natal</title>
 <link>https://portal.livresom.com/noticias/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas.html</link>
@@ -599,18 +611,6 @@
 <description>Relatório nº 4 do IMA, com coleta de segunda-feira (21), mantém impróprio só o ponto em frente à Rua Espírito Santo; Arroio do Silva, Araranguá e Passo de Torres também têm pontos próprios. Quem vai à praia em Balneário Gaivota neste fim de ano encontra a maioria dos pontos liberada para banho. O relatório nº 4 de balneabilidade do Instituto do Meio Ambiente de Santa Catarina (IMA), divulgado nesta terça-feira (22) com coletas de segunda-feira (21), aponta 6 dos 7 pontos monitorados na Praia das Gaivotas como próprios para banho.</description>
 <enclosure url="https://portal.livresom.com/images/balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro-20261222.webp" length="103836" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Operação Natal da PRF começa quinta (24) na BR-101 Sul; veja horários de pico e restrição para cargas</title>
-<link>https://portal.livresom.com/noticias/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga.html</guid>
-<pubDate>Tue, 22 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Trânsito</category>
-<category>Araranguá</category>
-<description>Fiscalização reforçada vai da meia-noite de quinta (24) às 23h59 de domingo (27); concessionária prevê mais de 1 milhão de veículos no trecho sul entre 23 e 28 de dezembro. Quem vai pegar a estrada no Natal precisa se programar. A Polícia Rodoviária Federal (PRF) inicia à meia-noite desta quinta-feira (24) a Operação Natal 2026 nas rodovias federais de Santa Catarina, com reforço de policiamento e fiscalização até as 23h59 de domingo (27). A ação integra a Operação Rodovida, que cobre também o Ano-Novo e o Carnaval.</description>
-<enclosure url="https://portal.livresom.com/images/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga-20261222.webp" length="119798" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga-20261222.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

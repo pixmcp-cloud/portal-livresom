@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio",
+    "data": "2026-12-23",
+    "hora": "16:20",
+    "titulo": "Criciúma: aves temperadas lideram procura para a ceia e gasto médio chega a R$ 351",
+    "subtitulo": "Pesquisa CNDL/SPC mostra alta sobre os R$ 338 do ano passado; comércio atende dia 24 das 9h às 17h e fecha no Natal",
+    "resumo": "Aves natalinas temperadas são as mais procuradas nos supermercados de Criciúma; gasto médio da ceia é de R$ 351 em 2026",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "categoria": "Economia",
+    "categoria_key": "economia",
+    "imagem": "criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio-20261223.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Imagem ilustrativa. Foto: CDL Criciúma",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Mesa de ceia de Natal com ave assada e acompanhamentos",
+    "fonte_nome": "CDL Criciúma",
+    "fontes": [
+      {
+        "titulo": "CDL Criciúma — site oficial",
+        "slug_curto": "CEIA2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Economia · Criciúma · 23/12, 16:20",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio.mp3",
+    "corpo": [
+      "As aves natalinas temperadas estão entre os itens mais procurados nos supermercados de Criciúma para a ceia de Natal, segundo a CDL Criciúma. Silvana Marcon, vice-presidente do Núcleo de Lojistas da São Luiz e proprietária do Mercado Marcon, está entre os comerciantes ouvidos pela entidade sobre a procura.",
+      "Pesquisa da CNDL/SPC aponta gasto médio de R$ 351 com a ceia de Natal em 2026, contra R$ 338 no ano passado. O levantamento foi feito nas 27 capitais.",
+      "O comércio de Criciúma atende na véspera de Natal, quinta-feira (24), das 9h às 17h. No dia 25 de dezembro, feriado de Natal, as lojas ficam fechadas.",
+      "Redação Portal LivreSom, com informações da CDL Criciúma. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 422
+  },
+  {
     "slug": "jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas",
     "data": "2026-12-23",
     "hora": "16:15",

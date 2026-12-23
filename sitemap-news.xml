@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:20:00-03:00</news:publication_date>
+      <news:title>Criciúma: aves temperadas lideram procura para a ceia e gasto médio chega a R$ 351</news:title>
+      <news:keywords>Criciúma, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:15:00-03:00</news:publication_date>
+      <news:title>Jacinto Machado: COOPERJA entrega balas a crianças na ação solidária de Natal</news:title>
+      <news:keywords>Jacinto Machado, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</loc>
     <news:news>
       <news:publication>
