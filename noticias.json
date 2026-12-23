@@ -35,6 +35,53 @@
     "fixado": true
   },
   {
+    "slug": "ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro",
+    "data": "2026-12-23",
+    "hora": "18:00",
+    "titulo": "Araranguá: Casa Nena vence o Concurso de Vitrines de Natal da CDL; veja os premiados",
+    "subtitulo": "La Rue Moda ficou em segundo e a Lookcam em terceiro; prêmios de R$ 3 mil, R$ 2 mil e R$ 1 mil foram entregues no Calçadão",
+    "resumo": "CDL Araranguá entregou os prêmios da primeira edição do Concurso de Vitrines de Natal: Casa Nena Decorações em primeiro, La Rue Moda em segundo e Lookcam em terceiro",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Comércio",
+    "categoria_key": "comercio",
+    "imagem": "ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro-20261223.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Vitrine natalina de loja de decorações em rua comercial ao entardecer. Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Vitrine de loja de decorações com árvore de Natal, guirlandas e luzes douradas em rua comercial ao entardecer, com pedestres na calçada",
+    "fonte_nome": "Portal Litoral Sul, com informações da CDL Araranguá (22/12/2026)",
+    "fontes": [
+      {
+        "titulo": "Portal Litoral Sul — CDL Araranguá entrega premiação do Concurso de Vitrines de Natal (22/12/2026)",
+        "slug_curto": "VITRINES2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Comércio · Araranguá · 23/12, 18:00",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro.mp3",
+    "corpo": [
+      "A Casa Nena Decorações venceu a primeira edição do Concurso de Vitrines de Natal da Câmara de Dirigentes Lojistas (CDL) de Araranguá. A entrega dos prêmios foi na manhã de terça-feira, 22 de dezembro, durante o programa Estúdio 95, da Rádio Araranguá FM, transmitido do Palquinho do Calçadão, no Centro da cidade.",
+      "Em segundo lugar ficou a La Rue Moda e, em terceiro, a Lookcam Energia Solar e Segurança Eletrônica. Os prêmios foram de R$ 3 mil para a vencedora, R$ 2 mil para a segunda colocada e R$ 1 mil para a terceira, além de troféu e certificado para as três empresas.",
+      "As vitrines foram avaliadas por uma comissão julgadora independente, formada por profissionais com conhecimento técnico e sem vínculo com a CDL Araranguá. A iniciativa foi criada para incentivar a criatividade dos lojistas, valorizar o comércio local e deixar a cidade mais bonita e acolhedora no período natalino.",
+      "A presidente da CDL Araranguá, Rejane Silva de Araújo, afirmou que a entidade reconheceu o empenho de empresários e equipes que dedicaram tempo e criatividade para oferecer uma experiência especial aos consumidores, e que a primeira edição pode se consolidar como tradição no município.",
+      "Serviço — o Natal Premiado da CDL Araranguá segue até 29 de dezembro: a cada R$ 100 em compras nas lojas participantes, o consumidor recebe um cupom, limitado a três por compra. O sorteio será no dia 30 de dezembro, às 16h, na sede da CDL, com transmissão ao vivo pelo Instagram da entidade. São 15 scooters elétricas e 10 bicicletas elétricas para os consumidores.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Portal Litoral Sul e da CDL Araranguá. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 429
+  },
+  {
     "slug": "sombrio-camara-cria-premio-professor-nota-10-educacao-transforma",
     "data": "2026-12-23",
     "hora": "17:10",

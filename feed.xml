@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:32:44 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:01:30 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Araranguá: Casa Nena vence o Concurso de Vitrines de Natal da CDL; veja os premiados</title>
+<link>https://portal.livresom.com/noticias/ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro.html</guid>
+<pubDate>Wed, 23 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Comércio</category>
+<category>Araranguá</category>
+<description>La Rue Moda ficou em segundo e a Lookcam em terceiro; prêmios de R$ 3 mil, R$ 2 mil e R$ 1 mil foram entregues no Calçadão. A Casa Nena Decorações venceu a primeira edição do Concurso de Vitrines de Natal da Câmara de Dirigentes Lojistas (CDL) de Araranguá. A entrega dos prêmios foi na manhã de terça-feira, 22 de dezembro, durante o programa Estúdio 95, da Rádio Araranguá FM, transmitido do Palquinho do Calçadão, no Centro da cidade.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro-20261223.webp" length="111480" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro-20261223.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio: Câmara cria o Prêmio Professor Nota 10 para homenagear professores das redes municipal, estadual e particular</title>
 <link>https://portal.livresom.com/noticias/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma.html</link>
@@ -599,18 +611,6 @@
 <description>Recursos do FEAPER Pesca Artesanal financiam projetos de R$ 7 mil a R$ 15 mil por pescador, com bônus de adimplência de 80%. Seis pescadores artesanais de Torres receberam nesta terça-feira (22) R$ 90 mil em recursos para investir em embarcações e equipamentos de trabalho. O repasse é do Programa de Estado Desenvolve RS, na linha FEAPER Pesca Artesanal, e foi divulgado pela Prefeitura de Torres.</description>
 <enclosure url="https://portal.livresom.com/images/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs-20261222.webp" length="118670" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Processo seletivo da Prefeitura de Sombrio: inscrições até 6 de janeiro, salários de até R$ 23.448,40</title>
-<link>https://portal.livresom.com/noticias/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil.html</guid>
-<pubDate>Tue, 22 Dec 2026 19:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>São dois editais de cadastro de reserva, para Educação, Cultura e Esportes e para Saúde e Administração; prova objetiva em 24 de janeiro de 2027. Quem procura uma vaga temporária na Prefeitura de Sombrio tem prazo aberto. Estão abertas as inscrições dos dois processos seletivos simplificados do município, os Editais nº 01/2026 e nº 02/2026, publicados em 18 de dezembro de 2026 e organizados pela Legalle Concursos. As inscrições vão até as 18 horas de 6 de janeiro de 2027, somente pela internet.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil-20261222-v2.webp" length="101288" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-processo-seletivo-prefeitura-inscricoes-6-janeiro-salarios-23-mil-20261222-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
