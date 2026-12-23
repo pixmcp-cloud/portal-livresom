@@ -1,0 +1,11 @@
+{
+  "_sobre": "Registro versionado do encurtador próprio de fontes do Portal LivreSom (ordem do Maikon, 2026-12-23). Formato sequencial por assunto/ano: fonte.livresom.com/ASSUNTOANO-NN (ex.: /IPTU2027-01; outra matéria do assunto: /IPTU2027-02). Corrigir destino = editar aqui, num lugar só, sem tocar nas matérias. Slug nunca reutilizado para outra fonte.",
+  "links": {
+    "IPTU2027-01": {
+      "criado": "2026-12-23",
+      "materia": "balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica",
+      "titulo": "Prefeitura de Balneário Gaivota — Decreto nº 094/2026, Calendário Fiscal 2027 (DOM/SC, ato 9025557)",
+      "url": "https://staticdom.consorciociga.gov.br/?r=pesquisa/entidade&id=32&data=2026-12-08"
+    }
+  }
+}
