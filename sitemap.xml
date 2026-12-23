@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/superlua-natalina-quarta-23-dezembro-sombrio-balneario-gaivota.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -704,7 +704,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-inaugura-familia-acolhedora-sexta-turimar.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5021,5 +5021,17 @@
   <url>
     <loc>https://portal.livresom.com/noticias/torres-eco-peneira-limpeza-faixa-areia-praias-verao.html</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-credito-suplementar-300-mil-atencao-primaria-saude-decreto-152-2026.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-lei-2838-autoriza-doacao-caminhao-agrale-2011-coopersombrio.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
