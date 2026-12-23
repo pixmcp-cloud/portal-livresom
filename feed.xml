@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 18:01:30 -0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:36:13 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres e Passo de Torres: Ponte Pênsil fecha no Natal e no Réveillon; veja os horários</title>
+<link>https://portal.livresom.com/noticias/torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios.html</guid>
+<pubDate>Wed, 23 Dec 2026 18:40:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Torres</category>
+<description>Bloqueios começam às 21h de 24 de dezembro e se repetem nas noites de 31 de dezembro e 1º de janeiro; a alternativa é a ponte de concreto e, aberta, a travessia permite no máximo dez adultos por vez. ⏳ Validade deste aviso: bloqueios da Ponte Pênsil no Natal e no Réveillon, de 24/12/2026 às 21h até o último fechamento, que termina em 02/01/2027 às 7h. Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios-20261223.jpg" length="43732" type="image/jpeg"/>
+<media:content url="https://portal.livresom.com/images/torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios-20261223.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
 <title>Araranguá: Casa Nena vence o Concurso de Vitrines de Natal da CDL; veja os premiados</title>
 <link>https://portal.livresom.com/noticias/ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Prefeitura não envia boletos sem solicitação; abrir MEI não gera taxa e a única obrigação mensal é o DAS emitido pelo próprio empreendedor. Quem abriu um MEI em Criciúma e recebeu boleto cobrando Taxa de Licenciamento, o alvará, por e-mail ou WhatsApp deve desconsiderar a cobrança: é golpe. O alerta foi divulgado nesta terça-feira (22) pela Prefeitura de Criciúma, por meio da Casa do Empreendedor, vinculada à Secretaria Municipal de Desenvolvimento Econômico, Indústria, Comércio e Serviços.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara-20261222.webp" length="113966" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara-20261222.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres: seis pescadores artesanais recebem R$ 90 mil para embarcações e equipamentos pelo Desenvolve RS</title>
-<link>https://portal.livresom.com/noticias/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs.html</guid>
-<pubDate>Tue, 22 Dec 2026 20:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Economia</category>
-<category>Torres</category>
-<description>Recursos do FEAPER Pesca Artesanal financiam projetos de R$ 7 mil a R$ 15 mil por pescador, com bônus de adimplência de 80%. Seis pescadores artesanais de Torres receberam nesta terça-feira (22) R$ 90 mil em recursos para investir em embarcações e equipamentos de trabalho. O repasse é do Programa de Estado Desenvolve RS, na linha FEAPER Pesca Artesanal, e foi divulgado pela Prefeitura de Torres.</description>
-<enclosure url="https://portal.livresom.com/images/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs-20261222.webp" length="118670" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs-20261222.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
