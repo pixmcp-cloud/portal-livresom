@@ -547,3 +547,8 @@
 - Horóscopo de 23/12 já gerado ontem como "amanhã" (12 MP3s + vídeos de Status), virada na edição das 06h com o Bom Dia AMESC, sem regerar.
 
 - 23/12/2026 05:05:36 BRT — TV AMESC automático: 0 novos vídeos; 31 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+## 23/12/2026 06:00 BRT — Brasil e Mundo (rodada das 06h, madrugada desde as 23h)
+- 3 matérias novas publicadas fora do feed regional: novo-pac-146-trilhao-111-por-cento-meta-investimento-20-pib (Brasil, fonte UOL), russia-ataques-kiev-zaporizhzhia-sete-mortos-vespera-tregua-natal (Mundo, fontes Reuters e AFP) e china-avalia-bloqueio-terras-raras-retaliacao-lei-chips-eua (Economia, fonte Reuters). URLs em /brasil-e-mundo/<slug>.html, catálogo brasil-mundo.json (1.084 registros), cards no topo de brasil-e-mundo.html e sitemap.xml atualizado.
+- Capas foto-realistas inéditas conferidas visualmente em montagem (obra de infraestrutura, prédio destruído com resgate na neve, terras raras com ímãs e chip), WebP 1200×800, legenda "Imagem ilustrativa". Áudios MP3 sino 3s + narração 1.15x na voz exclusiva Astonished Cello (avocado_v2:vd2_suave_cello conferida no retorno do TTS), fechamento "Narração: repórter do Portal LivreSom.".
+- Travas mecânicas zeradas nas 3 páginas novas: player antigo ("Ouça esta notícia", "Usar leitura do aparelho", "Recomeçar") ausente, só player compacto; código cru escapado ("&lt;style", "&lt;div", "&lt;h2") ausente. Zero vazamento: slugs ausentes de noticias.json e feed.xml.
