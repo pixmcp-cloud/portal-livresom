@@ -1,18 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://portal.livresom.com/noticias/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T10:20:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota: guirlandas de crochê das Artes das Linhas decoram as portas da Prefeitura neste Natal</news:title>
-      <news:keywords>Balneário Gaivota, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-lei-cria-57-vagas-efetivas-concurso-sem-edital.html</loc>
     <news:news>
       <news:publication>
@@ -46,6 +34,18 @@
       <news:publication_date>2026-12-23T10:23:00-03:00</news:publication_date>
       <news:title>Balneário Gaivota registra ata de R$ 1,35 milhão para manutenção de prédios públicos</news:title>
       <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/crocheteiras-balneario-gaivota-guirlandas-decoracao-prefeitura-natal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:20:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota: guirlandas de crochê das Artes das Linhas decoram as portas da Prefeitura neste Natal</news:title>
+      <news:keywords>Balneário Gaivota, Cultura</news:keywords>
     </news:news>
   </url>
   <url>
