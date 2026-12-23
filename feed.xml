@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 20:27:57 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:00:37 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Criciúma alerta MEI: boleto de taxa de licenciamento recebido por e-mail ou WhatsApp é golpe, não pague</title>
+<link>https://portal.livresom.com/noticias/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara.html</guid>
+<pubDate>Tue, 22 Dec 2026 21:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Economia</category>
+<category>Criciúma</category>
+<description>Prefeitura não envia boletos sem solicitação; abrir MEI não gera taxa e a única obrigação mensal é o DAS emitido pelo próprio empreendedor. Quem abriu um MEI em Criciúma e recebeu boleto cobrando Taxa de Licenciamento, o alvará, por e-mail ou WhatsApp deve desconsiderar a cobrança: é golpe. O alerta foi divulgado nesta terça-feira (22) pela Prefeitura de Criciúma, por meio da Casa do Empreendedor, vinculada à Secretaria Municipal de Desenvolvimento Econômico, Indústria, Comércio e Serviços.</description>
+<enclosure url="https://portal.livresom.com/images/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara-20261222.webp" length="113966" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara-20261222.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres: seis pescadores artesanais recebem R$ 90 mil para embarcações e equipamentos pelo Desenvolve RS</title>
 <link>https://portal.livresom.com/noticias/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs.html</link>
@@ -599,18 +611,6 @@
 <description>Dupla Nego e Carlinho bateu a Vidraçaria Santa Luzia, de Içara, na decisão de sexta-feira (18) no Rio Novo; Batata B e Batata A, de Forquilhinha, fecharam o pódio. A equipe Elevadores Castelo, de Criciúma, é a campeã do Campeonato de Bocha do Bar do Nelson, em Balneário Gaivota. A grande final foi disputada na noite de sexta-feira (18), na comunidade do Rio Novo, com casa cheia e grande presença de público.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil-20261220-1.webp" length="94608" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil-20261220-1.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>SAER Sul fecha 2026 com 445 missões e 178 pessoas resgatadas no sul de SC</title>
-<link>https://portal.livresom.com/noticias/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.html</guid>
-<pubDate>Sun, 20 Dec 2026 20:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Criciúma</category>
-<description>Balanço divulgado neste domingo pela unidade aeropolicial da Polícia Civil soma 249 missões aeromédicas, 64 municípios atendidos e mais de 394 horas de voo. O helicóptero do SAER Sul, o Serviço Aeropolicial da Polícia Civil de Santa Catarina, fechou a retrospectiva de 2026 com 445 missões realizadas e 178 pessoas resgatadas. O balanço foi divulgado pela própria unidade neste domingo (20) e reúne o trabalho das equipes policiais e aeromédicas ao longo do ano no sul do estado.</description>
-<enclosure url="https://portal.livresom.com/images/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.webp" length="110220" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/saer-sul-445-missoes-178-resgatadas-retrospectiva-2026-policia-civil.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

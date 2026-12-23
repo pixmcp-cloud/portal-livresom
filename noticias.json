@@ -79,6 +79,47 @@
   "autor_foto": "/maikon-cristian-colunista-20261216-480.webp"
  },
  {
+  "slug": "criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara",
+  "titulo": "Criciúma alerta MEI: boleto de taxa de licenciamento recebido por e-mail ou WhatsApp é golpe, não pague",
+  "subtitulo": "Prefeitura não envia boletos sem solicitação; abrir MEI não gera taxa e a única obrigação mensal é o DAS emitido pelo próprio empreendedor",
+  "resumo": "A Prefeitura de Criciúma alertou nesta terça (22) os microempreendedores individuais sobre golpes com cobrança falsa da Taxa de Licenciamento (alvará) por e-mail e WhatsApp",
+  "cidade": "Criciúma",
+  "cidade_key": "criciuma",
+  "cidades_keys": [
+   "criciuma"
+  ],
+  "categoria": "Economia",
+  "categoria_key": "economia",
+  "data": "2026-12-22",
+  "hora": "21:00",
+  "imagem": "criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara-20261222.webp",
+  "img_w": 1200,
+  "img_h": 675,
+  "imagem_credito": "Imagem ilustrativa",
+  "imagem_tipo": "ilustrativa",
+  "img_alt": "Pequeno empreendedor em uma lojinha de bairro conferindo com desconfiança um boleto de cobrança e uma mensagem no celular, com calculadora e documentos sobre o balcão",
+  "fonte_nome": "Prefeitura de Criciúma (22/12/2026)",
+  "fonte_url": "",
+  "destaque": false,
+  "secao": "grid",
+  "ordem": 379,
+  "label": "Economia · Criciúma · 22/12, 21:00",
+  "data_cat": "",
+  "data_city": "",
+  "autor": "Maikon Cristian",
+  "autor_url": "/maikon.html",
+  "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+  "audio": "criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara.mp3",
+  "corpo": [
+   "Quem abriu um MEI em Criciúma e recebeu boleto cobrando Taxa de Licenciamento, o alvará, por e-mail ou WhatsApp deve desconsiderar a cobrança: é golpe. O alerta foi divulgado nesta terça-feira (22) pela Prefeitura de Criciúma, por meio da Casa do Empreendedor, vinculada à Secretaria Municipal de Desenvolvimento Econômico, Indústria, Comércio e Serviços.",
+   "Segundo a prefeitura, o município não encaminha boletos por e-mail nem por aplicativo de mensagem sem solicitação do contribuinte. A abertura do MEI não gera nenhuma taxa ou cobrança imediata: a única obrigação financeira mensal do microempreendedor é o Documento de Arrecadação do Simples Nacional, o DAS, que reúne a contribuição ao INSS e os impostos da atividade — e a guia é emitida pelo próprio empreendedor, nos canais oficiais, ou solicitada à Casa do Empreendedor, nunca enviada automaticamente.",
+   "\"Não existe cobrança de taxa para abrir o MEI ou emitir o alvará. Qualquer boleto recebido com essa finalidade, sem que tenha sido solicitado pelo contribuinte, deve ser desconsiderado\", afirmou o secretário de Desenvolvimento Econômico, Thiago Rocha Fabris, pedindo atenção redobrada neste fim de ano, período de recebimento do 13º salário. Ele lembra ainda que o primeiro pagamento devido pelo MEI só vence no mês seguinte à abertura do CNPJ.",
+   "Para se proteger, a orientação é conferir o remetente — todos os e-mails oficiais da Prefeitura de Criciúma terminam em @criciuma.sc.gov.br —, não clicar em links desconhecidos e nunca repassar dados pessoais ou bancários em mensagens suspeitas. Dúvidas sobre obrigações, pendências do alvará, débitos com o município ou a situação do CNPJ podem ser consultadas nos serviços do site oficial da prefeitura ou presencialmente na Casa do Empreendedor, no segundo andar do Paço Municipal Marcos Rovaris. O WhatsApp oficial da Casa do Empreendedor é (48) 99951-2785.",
+   "Serviço — onde: Criciúma, Casa do Empreendedor no segundo andar do Paço Municipal Marcos Rovaris e site oficial da Prefeitura. Quando: alerta divulgado em 22 de dezembro de 2026, válido para o período de fim de ano. Quanto: abrir MEI e emitir alvará não têm taxa; a única obrigação mensal é o DAS, emitido pelo próprio empreendedor. Como o morador se protege: não pagar boleto não solicitado, conferir se o e-mail termina em @criciuma.sc.gov.br e confirmar qualquer dúvida pelo WhatsApp (48) 99951-2785.",
+   "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Criciúma. Narração: repórter do Portal LivreSom."
+  ]
+ },
+ {
   "slug": "torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs",
   "titulo": "Torres: seis pescadores artesanais recebem R$ 90 mil para embarcações e equipamentos pelo Desenvolve RS",
   "subtitulo": "Recursos do FEAPER Pesca Artesanal financiam projetos de R$ 7 mil a R$ 15 mil por pescador, com bônus de adimplência de 80%",
