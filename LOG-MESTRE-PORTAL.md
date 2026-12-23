@@ -651,3 +651,4 @@
 - Travas: player antigo = 0, código cru = 0, 1 meta portal:audio por página. Validadores saída zero: portal_identity PASS 869 páginas, editorial_municipal PASS (0 regressões), verify_portal PASS 501 registros.
 
 - 23/12/2026 10:40:11 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+- 23/12/2026 10h — Capas reais (Turvo, Criciúma, Jacinto Machado, Sombrio), conferência ao vivo: commit 0ad5455f724c na main (17 arquivos); 4 páginas HTTP 200 com bytes iguais aos locais, player antigo/código cru = 0, capas -v2.webp 200 image/webp com bytes iguais, OG -v2-og.jpg 200 image/jpeg 1200x630, áudios 200 audio/mpeg com Accept-Ranges, noticias.json ao vivo 501 registros com Alpha em 1º e as 4 capas novas tipo real. IndexNow HTTP 200, 4 URLs (primeira tentativa pelo script caiu a conexão; ping refeito via curl mesmo payload).
