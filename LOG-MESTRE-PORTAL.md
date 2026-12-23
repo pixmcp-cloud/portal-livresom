@@ -723,3 +723,5 @@
 - Cards premium separados por assunto: cota única/descontos, calendário e como pagar, parcelamento por valor, calendário fiscal completo. Arte oficial da Prefeitura na galeria creditada.
 - Capa nova ultra premium arquivo novo -20261223-v2.webp 1200x675 (foto real Passarela Central ao entardecer, Balneário Imóveis/Divulgação) com logo oficial do Município de Balneário Gaivota sem distorção, chamada IPTU 2027 até 60% e selo PUBLICIDADE discreto; OG novo -v2-og.jpg 1200x630.
 - Áudio novo -v2.mp3 Stalwart Gong, sino 3s + 1.15x, fechamento padrão. Catálogo/feed/lista Gaivota/sitemap-news/home-audio atualizados. Travas player antigo/código cru = 0, uma meta portal:audio. Validadores saída zero: editorial_municipal, portal_identity 880 páginas, verify_portal 512 registros.
+
+- 23/12/2026 12:40:18 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
