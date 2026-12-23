@@ -21,7 +21,7 @@
     "central-api.php": "08f38b63938a99288e1ac2306b42353701e3de35b2d1f234989e96895a4834e1",
     "central.js": "808125e50bf4cf5cbc8841f350e87309a4e2ec20439bd8f52029962c2da13763",
     "central.css": "738965b248b62c056e8fadf39e0256b69b517aa7da89168f40148c7b9484e717",
-    "cidades.html": "e7b19f4062bdbfd65d1f794185e3be56b576cf613cf05f9f27bf238db108f836",
+    "cidades.html": "06760e5c586b984cc7cdb715379ea3dbbf41e8a640a42b2f9a3109f25d37f28e",
     "cidades.css": "b8b0663cf96eabaee6e49a10095ea304b18ccdb138494337e7bc397f8e153f7f",
     "cidades.js": "03fd75562a9730fb53be488ec2fa3acf28b981cd277b724fd055b8511a7e083d",
     "cidades.json": "25b34cbaa9bb22985cec28e3cd0c863eb784cc663e2daf0a82950adc28d158b5",
@@ -43,8 +43,8 @@
     "tempo-layout.js": "9599edc4796c3cef92997965558f4b9b8abbbac336bb1d96daefdb29942a86a1",
     "leitor-noticias.js": "63097217231ed65599084ae8738102a176f59b12ecfcc253676aa31b63cefb49",
     "leitor-noticias.css": "cc337721d761de8083b9fdd9463b274bc6e9686ca418ff99fe3ac1ad8fe59011",
-    "home-desk.css": "ee7c1c2abc4f96b5cfeda6d0e547efba191a453bd59c5663ba610614b04496df",
-    "home-audio.js": "56e2a91d39ea1e457f54e1a169ccadebb3de4467ff6b0f62f54fde22af901231",
+    "home-desk.css": "14ddfb7e49487de09641bc288f914c1ad4d3fa0ab4b70b2f48b2aa9bd5781698",
+    "home-audio.js": "34fc32c017ebdebfdca9bd31be1e6e9e3d548026588f8943481dbdd7646218b9",
     "portal-nav.js": "748755961bab09ee8448483b4a298c5e4639ef2f340f8413659de85a51037bc7",
     "portal-nav.css": "51b9b3f7e39ce98e776868ed25b512271300e040353fe96a7746192014d80a80",
     "horoscopo-audio.js": "521f2bf71bfcfd3b8c8bee1c5f8df3b3932d87657e15d58fec87d791b6ca05db",
@@ -57,7 +57,7 @@
     "portal-identidade.js": "c477dcff2ff4ac32f330494766da19b10e4e3d686524a6abe041b2939c95de90",
     "portal-identidade.css": "576342e4de3de807df8d8a63c5e307d8c7933d21f9cc67b25b43dad4ad388c58",
     "tools/portal_identity.py": "4151871459479329a2c1bacdebde8ee607967926a2e0e0b3cf8a547d7a77325c",
-    "portal-radio.js": "3f9db69427aec173524b758fe96557aef747736cd00be30279637021c5c6e842"
+    "portal-radio.js": "dcb2671bdafe023ed377ac1d66b593d7c127310e071361e5df3e0d831300be46"
   },
   "city": "<section class=\"city-filter\" aria-label=\"Filtrar notícias por cidade\"> <div class=\"city-filter-inner\"> <label class=\"city-filter-label\" for=\"city-select\">Filtrar por cidade</label> <select class=\"city-select\" id=\"city-select\"> <option value=\"todas\">Todas as cidades</option> <option value=\"ararangua\">Araranguá</option> <option value=\"arroio-do-silva\">Balneário Arroio do Silva</option> <option value=\"gaivota\">Balneário Gaivota</option> <option value=\"criciuma\">Criciúma</option> <option value=\"ermo\">Ermo</option> <option value=\"jacinto-machado\">Jacinto Machado</option> <option value=\"maracaja\">Maracajá</option> <option value=\"meleiro\">Meleiro</option> <option value=\"morro-grande\">Morro Grande</option> <option value=\"passo-de-torres\">Passo de Torres</option> <option value=\"praia-grande\">Praia Grande</option> <option value=\"santa-rosa-do-sul\">Santa Rosa do Sul</option> <option value=\"sao-joao-do-sul\">São João do Sul</option> <option value=\"sombrio\">Sombrio</option> <option value=\"timbe-do-sul\">Timbé do Sul</option> <option value=\"torres\">Torres/RS</option> <option value=\"turvo\">Turvo</option> </select> </div> </section>",
   "logo": "<a href=\"https://www.instagram.com/portal.livresom/\" class=\"logo\" data-pl-instagram aria-label=\"Abrir Instagram do Portal LivreSom\"><img src=\"/logo-quadrado.webp?v=0a2ff502\" alt=\"Portal LivreSom\" style=\"display:block;width:min(440px,85vw);height:auto;margin:auto\"></a>",
