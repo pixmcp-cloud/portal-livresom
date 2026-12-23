@@ -703,3 +703,5 @@
 - Travas mecânicas zeradas nas 4 páginas (player antigo e código cru = 0, player compacto presente, uma meta portal:audio). Validadores oficiais saída zero: editorial_municipal (0 regressões, listas gaivota/maracaja/torres pelo gerador oficial), portal_identity --check (878 páginas), verify_portal (510 registros), auditoria-portal (capas repetidas 0; últimas 20 em 50/0/50). feed.xml regenerado com 50 matérias, sitemaps sobre a base da main com URLs novas e lastmod das atualizadas, home-audio com 510 durações.
 
 - 23/12/2026 12:13:18 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
+
+- 23/12/2026 12:16:27 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
