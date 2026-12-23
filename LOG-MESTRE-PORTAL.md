@@ -649,3 +649,5 @@
 - Sombrio processo seletivo (mesma URL): foto real da Igreja Matriz Santo Antônio de Pádua com o Calçadão da Getúlio Vargas, página oficial da Prefeitura de Sombrio; legenda "Igreja Matriz Santo Antônio de Pádua e o Calçadão da Getúlio Vargas, em Sombrio. Foto: Prefeitura de Sombrio/Divulgação".
 - Arquivos novos -20261222-v2.webp 1200x675 (115.818, 112.128, 104.984 e 101.288 bytes) e -v2-og.jpg 1200x630; noticias.json (imagem/imagem_credito/imagem_tipo real/img_alt), OG/Twitter, feed.xml e miniaturas relacionadas (Bom Dia 23/12 e Sombrio 57 vagas) atualizados. Fotos conferidas visualmente, sem repetir capa publicada.
 - Travas: player antigo = 0, código cru = 0, 1 meta portal:audio por página. Validadores saída zero: portal_identity PASS 869 páginas, editorial_municipal PASS (0 regressões), verify_portal PASS 501 registros.
+
+- 23/12/2026 10:40:11 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
