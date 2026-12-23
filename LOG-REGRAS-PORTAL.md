@@ -167,7 +167,7 @@ não são autorização permanente.
 - **Utilidade completa:** emergências, proteção/denúncia (CVV 188, mulher 180, Disque 100, Conselhos Tutelares) e saúde em botões toque-para-ligar, só número confirmado em fonte oficial.
 - **YouTube do Portal:** programa de no máximo 14min (teto, não meta), trilha de reportagem de fundo contínua, transições suaves, pausas coladas (máx. ~0,5s), âncora lê só o tema curto e a voz da notícia lê conteúdo diferente, sem repetir título/conteúdo. CTA de inscrição no ponto de maior retenção/duração média (provisório ~1/3 sem métrica), com promessa de futuro; vídeo já publicado não se toca sem ordem.
 - **Confirmação Google/Meta:** passar o número exato ao Maikon assim que aparecer, antes de ele perguntar; nunca disparar o prompt sem já ter o número.
-- **Bom Dia AMESC:** data em tamanho normal/bem legível (não menor), um pouco acima da linha da curva da Terra, inteira na área segura e legível na miniatura.
+- **Bom Dia AMESC:** data em tamanho normal/bem legível (não menor), um pouco acima da linha da curva da Terra, inteira na área segura e legível na miniatura. Card de programa com um pedaço a mais de altura (thumb 3:2, formato da capa) para o nome AMESC não ficar cortado — ajuste mínimo, sem precisar mostrar a capa inteira (ordem do Maikon, 23/12/2026 17:36).
 - **Não ficar citando as palavras do Maikon de volta** nas respostas; aplicar a regra sem repetir a frase dele.
 
 ### Regra 02 · Procedimento de mudança e recuperação da capa (19/12, após o incidente de shows)
