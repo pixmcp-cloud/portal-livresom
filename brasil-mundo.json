@@ -1,5 +1,41 @@
 [
   {
+    "slug": "salario-minimo-1743-2027-decreto-lula-reajuste-122-reais",
+    "categoria": "economia",
+    "titulo": "Salário mínimo de 2027 será de R$ 1.743 a partir de 1º de janeiro, com reajuste de R$ 122",
+    "subtitulo": "Decreto 13.219, publicado em edição extra do Diário Oficial, fixa o novo piso nacional: alta de 7,53% sobre os R$ 1.621 atuais, com diária de R$ 58,10 e hora de R$ 8,30",
+    "imagem": "/images/brasil-mundo-trabalhador-contando-reais-mesa-casa-20261224-1400.webp",
+    "url": "/brasil-e-mundo/salario-minimo-1743-2027-decreto-lula-reajuste-122-reais.html",
+    "audio": "/audios/salario-minimo-1743-2027-decreto-lula-reajuste-122-reais.mp3",
+    "data": "2026-12-24T14:00:00-03:00",
+    "fonte": "Presidência da República e Viva",
+    "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+  },
+  {
+    "slug": "eua-monitoram-cessar-fogo-natal-ucrania-russia-24-dezembro",
+    "categoria": "mundo",
+    "titulo": "Estados Unidos passam a monitorar o cessar-fogo de Natal entre Rússia e Ucrânia, com russos e ucranianos no mesmo grupo",
+    "subtitulo": "Mecanismo funciona dentro do Comando Europeu americano e deve relatar várias vezes ao dia, segundo o negociador ucraniano David Arakhamia; trégua de 48 horas parecia se manter nesta quinta-feira (24), apesar de acusações dos dois lados",
+    "imagem": "/images/brasil-mundo-rua-kiev-neve-natal-luzes-20261224-1400.webp",
+    "url": "/brasil-e-mundo/eua-monitoram-cessar-fogo-natal-ucrania-russia-24-dezembro.html",
+    "audio": "/audios/eua-monitoram-cessar-fogo-natal-ucrania-russia-24-dezembro.mp3",
+    "data": "2026-12-24T14:00:00-03:00",
+    "fonte": "Reuters",
+    "fonte_url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+  },
+  {
+    "slug": "ira-diz-destruiu-barco-drone-eua-ormuz-missil-houthi-interceptado",
+    "categoria": "mundo",
+    "titulo": "Irã diz que destruiu barco-drone dos Estados Unidos em Ormuz e abateu um MQ-9; sauditas interceptam míssil houthi",
+    "subtitulo": "Guarda Revolucionária afirma que a embarcação autônoma guiava navios pela rota sul do estreito e que seria a quarta destruída ou capturada; Washington não confirmou, e o petróleo Brent recuou para abaixo de US$ 90",
+    "imagem": "/images/brasil-mundo-navio-petroleiro-estreito-montanhas-20261224-1400.webp",
+    "url": "/brasil-e-mundo/ira-diz-destruiu-barco-drone-eua-ormuz-missil-houthi-interceptado.html",
+    "audio": "/audios/ira-diz-destruiu-barco-drone-eua-ormuz-missil-houthi-interceptado.mp3",
+    "data": "2026-12-24T14:00:00-03:00",
+    "fonte": "Reuters e UOL",
+    "fonte_url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/"
+  },
+  {
     "slug": "gas-do-povo-vale-10-janeiro-2027-quem-recebe-como-consultar",
     "categoria": "brasil",
     "titulo": "Dia 10 de janeiro tem vale do Gás do Povo: veja quem recebe o botijão e como consultar",
