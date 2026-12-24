@@ -35,6 +35,70 @@
     "fixado": true
   },
   {
+    "slug": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764",
+    "titulo": "Fogos com estampido são proibidos em Sombrio, Gaivota e em toda SC neste Natal e Réveillon; veja a lei",
+    "subtitulo": "Lei Estadual nº 19.764/2026 proíbe venda, queima e soltura de fogos com efeito de tiro; fogos só visuais continuam permitidos e descumprimento gera apreensão e multa em dobro na reincidência",
+    "resumo": "Fogos de estampido proibidos em Sombrio, Balneário Gaivota e toda SC no Natal e Réveillon pela Lei 19.764/2026; só fogos visuais, sem barulho, estão permitidos",
+    "cidade": "Região",
+    "cidade_key": "regiao",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota",
+      "ararangua",
+      "arroio-do-silva",
+      "criciuma",
+      "ermo",
+      "jacinto-machado",
+      "maracaja",
+      "meleiro",
+      "morro-grande",
+      "passo-de-torres",
+      "praia-grande",
+      "santa-rosa-do-sul",
+      "sao-joao-do-sul",
+      "timbe-do-sul",
+      "torres",
+      "turvo"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-24",
+    "hora": "10:00",
+    "imagem": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764-20261224.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Fogos visuais coloridos sobre a praia à noite. Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Famílias na areia da praia à noite assistindo a fogos de artifício coloridos sobre o mar, com luzes refletidas na água",
+    "fonte_nome": "Lei Estadual nº 19.764/2026, texto oficial da Assembleia Legislativa de Santa Catarina",
+    "fontes": [
+      {
+        "titulo": "Lei Estadual nº 19.764/2026 — proibição de fogos de estampido em SC (Alesc)",
+        "slug_curto": "FOGOS2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 451,
+    "label": "Serviço · Região · 24/12, 10:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764.mp3",
+    "corpo": [
+      "⏳ Validade deste serviço: proibição em vigor desde 19 de março de 2026, valendo para o Natal e o Réveillon em todo o território de Santa Catarina, incluindo Sombrio, Balneário Gaivota e os demais municípios da AMESC (Lei Estadual nº 19.764/2026).",
+      "Quem for comemorar o Natal e o Réveillon em Sombrio, Balneário Gaivota e em toda a AMESC precisa ficar atento: em Santa Catarina é proibida a venda, a queima e a soltura de fogos de artifício de estampido, aqueles com efeito de tiro, que fazem o barulho forte. A proibição está na Lei Estadual nº 19.764, de 19 de março de 2026, e vale para todo o território catarinense, incluindo os 17 municípios da cobertura do Portal LivreSom.",
+      "Ficam fora da proibição os fogos de vista, que produzem efeitos visuais sem estampido — o show de luzes coloridas continua permitido —, e os dispositivos de uso policial e de segurança. Ou seja: para a virada do ano, a escolha certa é o fogo visual, sem o estouro.",
+      "Quem descumprir a lei pode ter os produtos apreendidos e ainda pagar multa proporcional à quantidade de fogos utilizados, aplicada em dobro em caso de reincidência em menos de 180 dias. Os valores arrecadados vão para o Fundo Estadual de Saúde e para o Fundo Especial de Proteção do Meio Ambiente de Santa Catarina, e a fiscalização fica a cargo dos órgãos competentes da administração pública estadual.",
+      "A regra protege quem mais sofre com o barulho dos estouros: pessoas com transtorno do espectro autista, idosos, crianças, pessoas acamadas e animais, que costumam entrar em pânico com os fogos de estampido nas festas de fim de ano.",
+      "Serviço — onde: todo o território de Santa Catarina, incluindo Sombrio, Balneário Gaivota e os demais municípios da AMESC. Quando: lei em vigor desde 19 de março de 2026, valendo para o Natal e o Réveillon. Quanto: multa proporcional à quantidade de fogos, em dobro na reincidência em menos de 180 dias, além da apreensão dos produtos. Como o morador cumpre: não comprar, vender nem soltar fogos com efeito de tiro; usar apenas fogos visuais, sem estampido.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Lei Estadual nº 19.764/2026, texto oficial da Assembleia Legislativa de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "turvo-casa-catarina-20-moradias-contrato-1-98-milhao",
     "titulo": "Turvo contrata construção de 20 moradias do Casa Catarina por R$ 1,98 milhão",
     "subtitulo": "Contrato nº 172/2026 com a West Engenharia foi assinado na terça (23); seleção das famílias será conduzida pela Prefeitura",
@@ -283,26 +347,31 @@
     "imagem_credito": "Sala de cinema com poltronas vermelhas, pipoca e óculos 3D. Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "img_alt": "Sala de cinema com fileiras de poltronas vermelhas, tela azul acesa ao fundo e balde de pipoca com óculos 3D sobre o apoio de braço",
-    "fonte_nome": "Cine Mais Arte Sombrio, programação divulgada em 23/12/2026",
+    "fonte_nome": "Cine Mais Arte Sombrio, programação divulgada em 23/12/2026 e aviso de fechamento na véspera de Natal em 24/12/2026",
     "fontes": [
       {
         "titulo": "Cine Mais Arte Sombrio — programação de 25 a 30/12/2026",
         "slug_curto": "CINEMASOMBRIO2026-01"
+      },
+      {
+        "titulo": "Cine Mais Arte Sombrio — aviso de fechamento na véspera de Natal, 24/12/2026",
+        "slug_curto": "CINEMASOMBRIO2026-02"
       }
     ],
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
     "ordem": 445,
-    "label": "Cultura · Sombrio · 24/12, 08:00",
+    "label": "Cultura · Sombrio · 24/12, 10:00",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds.mp3",
+    "audio": "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds-v2.mp3",
     "corpo": [
-      "⏳ Validade deste serviço: programação do Cine Mais Arte Sombrio de sexta-feira, 25, a quarta-feira, 30 de dezembro de 2026, divulgada pelo cinema nesta quarta-feira (23). Depois do dia 30, confira a grade da semana seguinte.",
+      "⏳ Validade deste serviço: Cine Mais Arte Sombrio fechado nesta quinta-feira, 24 de dezembro de 2026, véspera de Natal; reabre na sexta-feira (25) com a programação de 25 a 30 de dezembro de 2026, divulgada pelo cinema. Depois do dia 30, confira a grade da semana seguinte.",
+      "Atualização — 24/12/2026 hr10:00: o Cine Mais Arte Sombrio avisou nesta quinta-feira (24), véspera de Natal, que não haverá expediente hoje e que o cinema volta a funcionar amanhã, sexta-feira (25), dia de Natal, com a programação de 25 a 30 de dezembro detalhada abaixo. A compra antecipada de ingresso é pelo site do grupo exibidor indicado pelo cinema no aviso oficial e pelo link da bio do @cinema.sombrio no Instagram.",
       "Quem fica em Sombrio no feriado de Natal tem cinema a partir desta sexta-feira (25): o Cine Mais Arte Sombrio, no Shopping Outlet Japonês, divulgou a programação da semana de 25 a 30 de dezembro, com três filmes em cartaz, todos dublados — \"Vingadores: Doutor Destino\" e \"Duna — Parte Três\", com classificação de 14 anos, e a pré-estreia de \"Angry Birds 3: O Filme\", classificação de 6 anos, na quarta-feira (30). O ingresso custa R$ 28 a inteira e R$ 14 a meia-entrada, nos formatos 2D e 3D, e nas sessões promocionais todos pagam meia-entrada.",
       "\"Vingadores: Doutor Destino\" é o filme com mais sessões da semana. Em 2D dublado, ele passa na sexta-feira (25), dia de Natal, às 17h, às 18h e às 21h; no sábado (26) e no domingo (27), às 14h10, às 17h, às 18h e às 21h; e na terça-feira (29) e na quarta-feira (30), nos mesmos horários — 14h10, 17h, 18h e 21h —, todos em sessão promocional, com meia-entrada para todo mundo. Em 3D dublado, o filme tem uma sessão por dia: sexta-feira (25) às 20h15, sábado (26) e domingo (27) às 20h45, e terça-feira (29) e quarta-feira (30) às 20h45, também promocional.",
       "\"Duna — Parte Três\", em 2D dublado, passa no sábado (26) e no domingo (27), às 15h, e volta na terça-feira (29), às 15h, em sessão promocional. Já \"Angry Birds 3: O Filme\", a opção para as crianças, entra na quarta-feira (30), em 2D dublado, às 14h e às 16h, as duas sessões promocionais, com meia-entrada para todos.",
@@ -6061,16 +6130,17 @@
     "imagem_credito": "Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "img_alt": "Praia do litoral sul catarinense ao entardecer, com nuvens escuras de tempestade, raios sobre o mar, palmeiras dobradas pelo vento e guarda-sóis fechados na areia",
-    "fonte_nome": "Defesa Civil de Santa Catarina, previsão nº 358/2026 de 24/12/2026 às 5h; INMET, aviso amarelo de tempestade válido até 24/12 às 23h59 e aviso laranja de sábado (26); MET Norway",
+    "fonte_nome": "Defesa Civil de Santa Catarina, previsão nº 358/2026 de 24/12/2026 às 5h; INMET, avisos amarelos de tempestade de 24/12 e do Natal (25/12) até as 23h59 e aviso laranja de sábado (26); MET Norway",
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
     "ordem": 309,
-    "label": "Clima · Sombrio e Balneário Gaivota · 24/12, 07:00",
+    "label": "Clima · Sombrio e Balneário Gaivota · 24/12, 10:00",
     "data_cat": "",
     "data_city": "",
     "corpo": [
-      "⏳ Validade deste alerta: aviso amarelo (perigo potencial) de tempestade do INMET nesta quinta (24), véspera de Natal, até as 23h59, incluindo Sombrio e Balneário Gaivota; calor forte nesta quinta (24) e no Natal (25), com máximas de 36°C a 39°C podendo passar de 40°C no Litoral, segundo a Defesa Civil de Santa Catarina (previsão nº 358/2026, de 24/12 às 5h); frente fria e tempo instável no sábado (26), com aviso laranja (perigo) de tempestade do INMET no sábado, das 0h às 23h59. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "⏳ Validade deste alerta: aviso amarelo (perigo potencial) de tempestade do INMET nesta quinta (24), véspera de Natal, até as 23h59, e novo aviso amarelo na sexta (25), dia de Natal, até as 23h59, incluindo Sombrio e Balneário Gaivota; calor forte nesta quinta (24) e no Natal (25), com máximas de 36°C a 39°C podendo passar de 40°C no Litoral, segundo a Defesa Civil de Santa Catarina (previsão nº 358/2026, de 24/12 às 5h); frente fria e tempo instável no sábado (26), com aviso laranja (perigo) de tempestade do INMET no sábado, das 0h às 23h59. Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Atualização — 24/12/2026 hr10:00: o Natal também entra no mapa dos avisos de tempestade. O INMET publicou na quarta-feira (23), às 21h, um novo aviso amarelo (perigo potencial) de tempestade válido para esta sexta-feira (25), dia de Natal, até as 23h59, abrangendo 584 municípios de Santa Catarina e do Rio Grande do Sul — Sombrio e Balneário Gaivota estão na lista nominal. Os riscos potenciais são chuva de 20 a 30 milímetros por hora ou até 50 milímetros no dia, ventos de 40 a 60 quilômetros por hora e queda de granizo, com baixo risco de corte de energia, queda de galhos de árvores e alagamentos. O aviso do Natal se soma ao amarelo válido nesta quinta (24), ao calor forte previsto pela Defesa Civil de Santa Catarina para hoje e amanhã, com máximas de 36°C a 39°C podendo passar de 40°C no Litoral, e ao aviso laranja (perigo) de tempestade do sábado (26), das 0h às 23h59. A orientação segue a mesma: não se abrigar debaixo de árvores em caso de rajadas de vento, evitar aparelhos eletrônicos ligados à tomada e manter a hidratação no calor. Em emergência, ligue 199, da Defesa Civil, ou 193, dos Bombeiros; para receber alertas por SMS da Defesa Civil, envie o CEP para 40199.",
       "Atualização — 24/12/2026 hr07:00: Sombrio e Balneário Gaivota estão na lista de municípios do aviso amarelo (perigo potencial) de tempestade do INMET válido para esta quinta-feira (24), véspera de Natal, até as 23h59. O aviso foi publicado na segunda-feira (21), às 21h, e vale desde quarta-feira (23); são 1.395 municípios na área do aviso em sete estados. Os riscos potenciais são chuva de 20 a 30 milímetros por hora ou até 50 milímetros no dia, ventos de 40 a 60 quilômetros por hora e queda de granizo, com baixo risco de corte de energia, queda de galhos de árvores e alagamentos. O aviso amarelo de hoje se soma ao calor forte previsto pela Defesa Civil de Santa Catarina para esta quinta (24) e para o Natal (25), com máximas de 36°C a 39°C podendo passar de 40°C no Litoral, e ao aviso laranja (perigo) de tempestade do INMET para o sábado (26), das 0h às 23h59, também incluindo Sombrio e Balneário Gaivota. A orientação para hoje é não se abrigar debaixo de árvores em caso de rajadas de vento, evitar aparelhos eletrônicos ligados à tomada e manter a hidratação no calor. Em emergência, ligue 199, da Defesa Civil, ou 193, dos Bombeiros; para receber alertas por SMS da Defesa Civil, envie o CEP para 40199.",
       "Atualização — 24/12/2026 hr06:00: a Defesa Civil de Santa Catarina divulgou nesta quinta-feira (24), véspera de Natal, às 5h, a previsão para os próximos 5 dias nº 358/2026, da meteorologista Jéssica Silva. O dia começa abafado em Sombrio, Balneário Gaivota e em todo o Litoral, com mínimas perto de 27°C, e as máximas ficam entre 36°C e 39°C à tarde, podendo atingir ou passar de 40°C em pontos do Litoral, com risco moderado a muito alto para ocorrências associadas ao calor. Temporais bastante isolados são possíveis à tarde na metade leste do estado, com raios, rajadas de vento e chuva pontualmente intensa, em risco baixo a moderado — sem previsão de chuva generalizada para a noite da ceia neste boletim. No Natal, sexta-feira (25), o tempo segue firme e abafado de manhã, com máximas de 36°C a 39°C, podendo passar de 40°C no Litoral, e temporais isolados à tarde. No sábado (26), uma frente fria deixa o tempo instável em toda Santa Catarina, com temporais em todas as regiões e máximas ainda de 36°C a 39°C; o INMET mantém o aviso laranja de tempestade para o sábado, das 0h às 23h59, incluindo Sombrio e Balneário Gaivota. Domingo (27) e segunda-feira (28) seguem instáveis, com as máximas caindo para 25°C a 27°C dos Planaltos ao Litoral. Pelo modelo do MET Norway, atualizado nesta madrugada, Sombrio e Balneário Gaivota têm hoje céu parcialmente nublado, mínima de 25°C e máxima de 33°C, com chuva a partir das 15h até cerca das 23h, em torno de 3 milímetros; na sexta (25), mínima de 25°C e máxima de 32°C, sem chuva significativa. A orientação segue a mesma: água com frequência, evitar o sol forte no pico do calor, roupas leves e atenção redobrada com idosos, crianças e pessoas com doenças crônicas. Em emergência, ligue 199, da Defesa Civil, ou 193, dos Bombeiros.",
       "Atualização — 23/12/2026 hr14:00: a Defesa Civil de Santa Catarina divulgou nesta quarta-feira (23), às 11h50, o aviso nº 228/2026, elevando o risco da onda de calor: moderado a alto nesta quarta (23) e moderado a muito alto a partir de quinta-feira (24), véspera de Natal, até sábado (26), com destaque para as áreas litorâneas. Nesta tarde, as máximas ficam entre 36°C e 39°C, podendo atingir ou passar de 40°C em pontos do Litoral; de quinta em diante, entre 37°C e 39°C, podendo superar 40°C e, pontualmente, ultrapassar 42°C, com noites abafadas (mínimas de 25°C a 28°C no Litoral) e temporais muito isolados à tarde e à noite, com raios, chuva pontualmente intensa, rajadas de vento e eventual granizo. Segundo a MetSul Meteorologia, no Leste de Santa Catarina, perto da costa, sexta (25) e sábado (26) podem ter marcas de 40°C a 43°C, isoladamente até mais altas, com risco à saúde de idosos e pessoas vulneráveis. Segue valendo o aviso laranja de tempestade do INMET para hoje (23) até as 23h59 e o novo aviso laranja para sábado (26). Serviço — onde: Sombrio, Balneário Gaivota e litoral da AMESC; quando: risco moderado a alto hoje (23) e moderado a muito alto de quinta (24) a sábado (26); como o morador se protege: beber água com frequência, evitar o sol forte nos horários de pico, usar roupas leves e cuidar de idosos, crianças e pessoas com doenças crônicas; emergência: Defesa Civil 199 e Bombeiros 193.",
@@ -6097,7 +6167,7 @@
       "Quem for à praia nesta sexta deve aproveitar a manhã e ficar atento à mudança do tempo à tarde. Em emergência, os telefones são 199, da Defesa Civil, e 193, do Corpo de Bombeiros.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET e da Epagri/Ciram. Narração: repórter do Portal LivreSom."
     ],
-    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v22.mp3",
+    "audio": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v23.mp3",
     "fontes": [
       {
         "titulo": "Defesa Civil SC — Onda de calor segue até sábado (26), aviso nº 228/2026",
@@ -6110,6 +6180,10 @@
       {
         "titulo": "INMET — aviso amarelo de tempestade válido até 24/12/2026 às 23h59",
         "slug_curto": "TEMPO2026-02"
+      },
+      {
+        "titulo": "INMET — aviso amarelo de tempestade válido no Natal, 25/12/2026 até as 23h59",
+        "slug_curto": "TEMPO2026-03"
       }
     ]
   },
@@ -13496,13 +13570,14 @@
     "imagem_credito": "Foto: Assessoria de Comunicação da CERSUL, via Portal Litoral Sul (etapa de Turvo, 5/12)",
     "imagem_tipo": "foto",
     "corpo": [
+      "Atualização — 24/12/2026 hr10:00: a programação CERSUL e a Energia do Natal encerrou a edição 2026 no sábado (19), em Morro Grande, com uma tarde de integração das famílias mesmo com chuva, segundo a assessoria de comunicação da cooperativa, em divulgação desta quinta-feira (24). A caravana passou por cinco municípios da área de atuação da CERSUL — Timbé do Sul, Meleiro, Turvo, Ermo e Morro Grande — com Eletricista Noel, personagens, atrações recreativas e distribuição de presentes para as crianças, tudo gratuito, sob o tema \"A energia que conecta pessoas é o amor\". O presidente Andrei Magagnin e o vice-presidente Valdionir Rocha agradeceram a participação das comunidades ao longo da programação.",
       "O Energia do Natal CERSUL 2026 encerra a edição deste ano em Morro Grande, no sábado, 19 de dezembro, depois de passar por Turvo e Ermo. A informação é da assessoria de comunicação da CERSUL, divulgada pelo Portal Litoral Sul. O local e o horário da etapa de Morro Grande serão divulgados pela cooperativa ou pela prefeitura, e o Portal LivreSom atualizará esta matéria assim que as informações forem confirmadas.",
       "A edição começou em Turvo, no sábado, 5 de dezembro, reunindo famílias, crianças e a comunidade em uma tarde de atrações e convivência. Depois, a programação seguiu para Ermo, no dia 12, e finaliza no dia 19 em Morro Grande, último município a receber a ação especial neste ano.",
       "Com o tema “A energia que conecta pessoas”, o Energia do Natal integra o propósito da CERSUL de estar próxima das comunidades onde atua, valorizando a convivência, a solidariedade e os momentos que aproximam as pessoas, segundo a cooperativa. Para o presidente da CERSUL, Andrei Magagnin, a presença e o envolvimento das famílias dão significado à iniciativa: “É muito gratificante ver a comunidade participando, as famílias reunidas e as crianças aproveitando cada momento. O Energia do Natal representa aquilo em que acreditamos: a energia que conecta pessoas é o amor”, destacou, em declaração divulgada pela assessoria.",
       "Morro Grande, Turvo e Ermo fazem parte da área de cobertura do Portal LivreSom na AMESC. Quem for participar do encerramento no sábado (19) deve acompanhar os canais da CERSUL e da Prefeitura de Morro Grande para a confirmação do local e do horário.",
       "Por Maikon Cristian — Portal LivreSom, com informações da assessoria de comunicação da CERSUL, via Portal Litoral Sul. Narração: repórter do Portal LivreSom."
     ],
-    "fonte_nome": "Portal Litoral Sul (assessoria de comunicação da CERSUL, 07/12/2026)",
+    "fonte_nome": "Assessoria de comunicação da CERSUL, via Sistema OCESC (24/12/2026) e Portal Litoral Sul (07/12/2026)",
     "fonte_url": "https://portallitoralsul.com.br/noticia/59909/energia-do-natal-cersul-reune-familias-e-fortalece-lacos-de-conexao-em-turvo",
     "destaque": false,
     "secao": "grid",
@@ -13510,12 +13585,21 @@
     "img_alt": "Crianças e famílias participam do Energia do Natal CERSUL em ginásio, com personagens natalinos, na etapa de Turvo",
     "cidades_keys": [
       "morro-grande",
+      "timbe-do-sul",
+      "meleiro",
       "turvo",
       "ermo"
     ],
-    "label": "Cultura · Morro Grande · 14/12, 07:00",
+    "label": "Cultura · Morro Grande · 24/12, 10:00",
     "data_cat": "",
-    "data_city": ""
+    "data_city": "",
+    "fontes": [
+      {
+        "titulo": "Sistema OCESC — CERSUL encerra a programação Energia do Natal em Morro Grande, 24/12/2026",
+        "slug_curto": "CERSUL2026-01"
+      }
+    ],
+    "audio": "energia-natal-cersul-morro-grande-sabado-19-dezembro-v3.mp3"
   },
   {
     "slug": "bom-dia-amesc-2026-12-14",

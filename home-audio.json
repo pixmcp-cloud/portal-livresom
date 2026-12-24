@@ -123,6 +123,10 @@
     "seconds": 132.794,
     "src": "/audios/ararangua-comercio-ate-22h-hoje-vespera-natal-ate-17h-sorteio-natal-premiado-30-dezembro.mp3"
   },
+  "ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos": {
+    "seconds": 50.434,
+    "src": "/audios/ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos.mp3"
+  },
   "ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz": {
     "seconds": 32.719,
     "src": "/audios/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz.mp3"
@@ -692,8 +696,8 @@
     "src": "/audios/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.mp3"
   },
   "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus": {
-    "seconds": 162.271,
-    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v22.mp3"
+    "seconds": 163.023,
+    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v23.mp3"
   },
   "defesa-civil-interdita-casa-prospera-criciuma-beiral": {
     "seconds": 51.68,
@@ -744,8 +748,8 @@
     "src": "/audios/dsc-rede-radios-sete-emissoras-criciuma-ararangua.mp3"
   },
   "energia-natal-cersul-morro-grande-sabado-19-dezembro": {
-    "seconds": 119.572,
-    "src": "/audios/energia-natal-cersul-morro-grande-sabado-19-dezembro.mp3"
+    "seconds": 65.947,
+    "src": "/audios/energia-natal-cersul-morro-grande-sabado-19-dezembro-v3.mp3"
   },
   "enfermeiras-balneario-gaivota-curso-manejo-clinico-aps-florianopolis": {
     "seconds": 97.102,
@@ -778,6 +782,10 @@
   "ermo-energia-do-natal-cersul-familias-sabado": {
     "seconds": 93.907,
     "src": "/audios/ermo-energia-do-natal-cersul-familias-sabado.mp3"
+  },
+  "ermo-lei-637-cisamrec-saude-digital-telemedicina": {
+    "seconds": 97.07,
+    "src": "/audios/ermo-lei-637-cisamrec-saude-digital-telemedicina.mp3"
   },
   "escola-skrabski-criciuma-reforma-ampliacao-2-7-milhoes": {
     "seconds": 108.68,
@@ -814,6 +822,10 @@
   "fiscalizacao-320-kg-alimentos-torres": {
     "seconds": 38.68,
     "src": "/audios/fiscalizacao-320-kg-alimentos-torres.mp3"
+  },
+  "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764": {
+    "seconds": 144.215,
+    "src": "/audios/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764.mp3"
   },
   "forca-tarefa-dengue-chikungunya-esporotricose-lagoa-de-fora-gaivota": {
     "seconds": 94.864,
@@ -1054,6 +1066,10 @@
   "meio-ambiente-sombrio-mil-castracoes-gratuitas-2026-balanco": {
     "seconds": 114.656,
     "src": "/audios/meio-ambiente-sombrio-mil-castracoes-gratuitas-2026-balanco.mp3"
+  },
+  "meleiro-apae-servicos-mantidos-2027-aditivo": {
+    "seconds": 72.346,
+    "src": "/audios/meleiro-apae-servicos-mantidos-2027-aditivo.mp3"
   },
   "meleiro-coleta-lixo-vespera-natal-24-dezembro-10h": {
     "seconds": 84.888,
@@ -1708,8 +1724,8 @@
     "src": "/audios/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.mp3"
   },
   "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds": {
-    "seconds": 184.044,
-    "src": "/audios/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds.mp3"
+    "seconds": 67.755,
+    "src": "/audios/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds-v2.mp3"
   },
   "sombrio-contrata-ciee-programa-estagios-contrato-90-2026": {
     "seconds": 151.621,
@@ -1891,6 +1907,10 @@
     "seconds": 77.341,
     "src": "/audios/timbe-do-sul-parque-infantil-rua-zelindo-savi-497-mil-obras-2027.mp3"
   },
+  "timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285": {
+    "seconds": 90.619,
+    "src": "/audios/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285.mp3"
+  },
   "timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz": {
     "seconds": 72.285,
     "src": "/audios/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.mp3"
@@ -2063,6 +2083,10 @@
     "seconds": 75.449,
     "src": "/audios/turvo-atencao-primaria-balanco-2026-558-mil-consultas-telemedicina.mp3"
   },
+  "turvo-casa-catarina-20-moradias-contrato-1-98-milhao": {
+    "seconds": 96.766,
+    "src": "/audios/turvo-casa-catarina-20-moradias-contrato-1-98-milhao.mp3"
+  },
   "turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro": {
     "seconds": 147.26,
     "src": "/audios/turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro.mp3"
@@ -2198,25 +2222,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285": {
-    "seconds": 90.619,
-    "src": "/audios/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285.mp3"
-  },
-  "ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos": {
-    "seconds": 50.434,
-    "src": "/audios/ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos.mp3"
-  },
-  "turvo-casa-catarina-20-moradias-contrato-1-98-milhao": {
-    "seconds": 96.766,
-    "src": "/audios/turvo-casa-catarina-20-moradias-contrato-1-98-milhao.mp3"
-  },
-  "meleiro-apae-servicos-mantidos-2027-aditivo": {
-    "seconds": 72.346,
-    "src": "/audios/meleiro-apae-servicos-mantidos-2027-aditivo.mp3"
-  },
-  "ermo-lei-637-cisamrec-saude-digital-telemedicina": {
-    "seconds": 97.07,
-    "src": "/audios/ermo-lei-637-cisamrec-saude-digital-telemedicina.mp3"
   }
 }

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:00:00-03:00</news:publication_date>
+      <news:title>Fogos com estampido são proibidos em Sombrio, Gaivota e em toda SC neste Natal e Réveillon; veja a lei</news:title>
+      <news:keywords>Região, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/turvo-casa-catarina-20-moradias-contrato-1-98-milhao.html</loc>
     <news:news>
       <news:publication>
@@ -1102,18 +1114,6 @@
       <news:publication_date>2026-12-22T11:00:00-03:00</news:publication_date>
       <news:title>Coleta de lixo em Meleiro na véspera de Natal será a partir das 10h; veja o horário</news:title>
       <news:keywords>Meleiro, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-esporte-balanco-2026-vereadores-professores-parceiros-prefeitura.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T10:00:00-03:00</news:publication_date>
-      <news:title>Esporte de Turvo reúne vereadores, professores e parceiros e apresenta balanço de 2026</news:title>
-      <news:keywords>Turvo, Esporte</news:keywords>
     </news:news>
   </url>
 </urlset>
