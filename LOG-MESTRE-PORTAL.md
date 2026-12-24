@@ -1226,3 +1226,5 @@
 
 ## 2026-12-24 11:12 (Brasília) — Horários Gaivota: Prefeitura esclareceu, ESFs só de manhã no dia 24 (Muse)
 - Esclarecimento da Prefeitura ao Maikon (24/12 11:12): hoje à tarde não haverá atendimento nas ESFs, no TFD e nas farmácias — só manhã 7h30–11h30. Mesma URL atualizada: título/subtítulo/cards/texto sem aviso de divergência, nota de atualização hr11:12, SHE 24/12 6h–14h mantido, Decreto 099/2026 mantido sem polêmica. Áudio novo v5 (sino 3s + locução 1.15x, voz Saúde Peculiar Root conferida no retorno do TTS, siglas como letras, 79,3s), utilidade.html corrigida, noticias.json/home-audio/cidades Gaivota/sitemap lastmod atualizados. Validações saída 0: editorial_municipal e portal_identity --check (1.718 páginas); travas player antigo/código cru zeradas. Divulgação e conferência ao vivo registradas a seguir. Sem gastos.
+
+- 24/12/2026 11:18:30 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
