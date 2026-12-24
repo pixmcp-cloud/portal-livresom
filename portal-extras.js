@@ -342,6 +342,10 @@
       } else {
         ads = lista.filter(function (a) { return a.espacos.indexOf(espaco) >= 0; });
       }
+      // Mascote autônomo só na home; a campanha não reaparece no banner de rodapé.
+      if(espaco==='rodape'&&window.PortalAlpha&&!slugColuna){
+        ads=ads.filter(function(ad){return ad.id!=='telemensagem-alpha';});
+      }
       if (espaco === 'topo-fixo' || espaco === 'topo-rotativo' ||
           espaco === 'videos-tv-amesc' || espaco === 'esporte' || espaco === 'esporte-banner') {
         /* inventário com vaga: topo fixo 1, rotativo até 3 (inclui os
@@ -406,10 +410,6 @@
         return;
       }
       var atual = ((deslocamento || 0) % ads.length + ads.length) % ads.length;
-      if(espaco==='rodape' && window.PortalAlpha && !slugColuna){
-        var alphaIndex=ads.findIndex(function(ad){return ad.id==='telemensagem-alpha';});
-        if(alphaIndex>=0)atual=alphaIndex;
-      }
       var pontos = document.createElement('div');
       pontos.className = 'pl-ad-pontos';
       var botoes = ads.map(function (ad, i) {
@@ -506,7 +506,6 @@
       }
       function reiniciar() { agendar(); }
       function pausar(v) { pausado = v; agendar(); }
-      if(espaco==='rodape'&&window.PortalAlpha)caixa.addEventListener('pl-alpha-pause',function(ev){pausar(!!ev.detail);});
       caixa.addEventListener('mouseenter', function () { pausar(true); });
       caixa.addEventListener('mouseleave', function () { pausar(false); });
       caixa.addEventListener('focusin', function () { pausar(true); });
@@ -820,7 +819,8 @@
       btnAnuncie.href = '/anuncie.html';
       btnAnuncie.style.textDecoration = 'none';
       btnAnuncie.textContent = 'Anuncie';
-      var alphaMascote=window.PortalAlpha?.mount(banner,function(){fechar.click();});
+      var alphaMascote=window.PortalAlpha?.mount(banner);
+      if(alphaMascote)plAds().then(function(lista){alphaMascote.show(lista.find(function(ad){return ad.id==='telemensagem-alpha'&&ad.espacos.indexOf('rodape')>=0;}));});
       banner.appendChild(plAdCarrossel('rodape', 0, slugRodape
         ? function (ad) {
             /* botão acompanha o anúncio da vez no mostruário da coluna
@@ -838,7 +838,7 @@
               btnAnuncie.textContent = 'Anuncie';
             }
           }
-        : alphaMascote ? function(ad){alphaMascote.show(ad);} : null));
+        : null));
       banner.appendChild(btnAnuncie);
       var fechar = document.createElement('button');
       fechar.className = 'pl-br-x';
