@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 1c2a42f515de149a9834f1c5d76067480caafdae
+          ref: 5fdbd5fd03f6921210da32e0d98fbffa71076208
           persist-credentials: false
       - name: Verificações oficiais
         run: |
