@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-decreto-reconhece-crise-bananicultura-180-dias-sem-suspender-dividas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:05:00-03:00</news:publication_date>
+      <news:title>São João do Sul: decreto reconhece crise da bananicultura por 180 dias, sem suspender dívidas dos produtores</news:title>
+      <news:keywords>São João do Sul, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-contrato-ampliacao-cafe-colonial-parque-eventos-266-mil.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:03:00-03:00</news:publication_date>
+      <news:title>Santa Rosa do Sul: contrato de R$ 266 mil vai ampliar o Café Colonial do Parque Municipal de Eventos</news:title>
+      <news:keywords>Santa Rosa do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-contrato-recuperacao-creditos-tributarios-prorrogado-dezembro-2027-compensacao-janeiro.html</loc>
     <news:news>
       <news:publication>
