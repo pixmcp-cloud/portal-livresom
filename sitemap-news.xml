@@ -948,16 +948,4 @@
       <news:keywords>Criciúma, Economia</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-seis-pescadores-artesanais-90-mil-embarcacoes-equipamentos-desenvolve-rs.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T20:00:00-03:00</news:publication_date>
-      <news:title>Torres: seis pescadores artesanais recebem R$ 90 mil para embarcações e equipamentos pelo Desenvolve RS</news:title>
-      <news:keywords>Torres, Economia</news:keywords>
-    </news:news>
-  </url>
 </urlset>
