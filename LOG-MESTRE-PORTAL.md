@@ -1149,3 +1149,5 @@
 - Sem matéria nova nesta hora: nenhum carrossel/story novo e nenhum Reel nesta rotina; fila do Instagram das 06h (@portallivresom 429 Daily Limit) segue pronta sem regerar, sem duplicar e sem insistir. Nada na Telemensagem Alpha.
 - Publicação: commit `0c6ab01e` sobre `5e73b90e`; noticias.json 548 registros com Alpha em 1º e Bom Dia em 2º; feed.xml regenerado (50 matérias, Bom Dia primeira entrada); sitemap-news sem entradas fora das 48h (0 removidas). Validações saída 0: editorial_municipal, portal_identity --check (1.702 páginas), verify_portal (548 registros, 551 HTML), auditoria-portal; travas player antigo e código cru zeradas no HTML, player compacto presente, 1 meta portal:audio.
 - Conferência ao vivo (user-agent mobile, cache furado): matéria do tempo, MP3 v22 (200, audio/mpeg), feed.xml e noticias.json com bytes iguais aos locais; bloco hr07:00 presente ao vivo. IndexNow HTTP 200, 1 URL enviada. Sem gastos.
+
+- 24/12/2026 07:06:42 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
