@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:53:00-03:00</news:publication_date>
+      <news:title>SJSC denuncia NSC e Grupo ND por redistribuírem horas do sexto dia na escala 5x2</news:title>
+      <news:keywords>Região, Trabalho</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:53:00-03:00</news:publication_date>
+      <news:title>Empresa retorna para concluir obra do Pavilhão Farroupilha em Balneário Arroio do Silva</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas.html</loc>
     <news:news>
       <news:publication>
