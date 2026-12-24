@@ -378,6 +378,42 @@
       "url": "https://diariomunicipal.sc.gov.br/?id=9174941&r=site%2FautopublicacaoAssinado",
       "materia": "santa-rosa-do-sul-contrato-ampliacao-cafe-colonial-parque-eventos-266-mil",
       "criado": "2026-12-24"
+    },
+    "INDULTO2026-01": {
+      "titulo": "UOL — Lula assina indulto de Natal e exclui presos pelo 8/1 e ligados a facções",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-assina-indulto-de-natal-e-confirma-exclusao-de-condenados-pelo-81.ghtm",
+      "materia": "lula-indulto-natal-2026-decreto-13218-exclui-bolsonaro-condenados-8-janeiro-faccoes",
+      "criado": "2026-12-23"
+    },
+    "INDULTO2026-02": {
+      "titulo": "Band — Lula assina indulto de Natal que exclui Bolsonaro, condenados do 8/1 e líderes de facções",
+      "url": "https://band.fm.br/noticia/lula-assina-indulto-de-natal-que-exclui-bolsonaro-condenados-do-8-1-e-lideres-de-faccoes",
+      "materia": "lula-indulto-natal-2026-decreto-13218-exclui-bolsonaro-condenados-8-janeiro-faccoes",
+      "criado": "2026-12-23"
+    },
+    "UCRANIA2026-02": {
+      "titulo": "CNN — Cessar-fogo de Natal começa na Ucrânia após bombardeio russo mortal",
+      "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta",
+      "materia": "cessar-fogo-natal-ucrania-russia-entra-vigor-apos-bombardeio-20-mortos",
+      "criado": "2026-12-23"
+    },
+    "UCRANIA2026-03": {
+      "titulo": "UOL — Ataques russos matam ao menos 15 na Ucrânia antes de trégua de Natal",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/ataques-russos-matam-ao-menos-14-na-ucrania-antes-de-tregua-de-natal.ghtm",
+      "materia": "cessar-fogo-natal-ucrania-russia-entra-vigor-apos-bombardeio-20-mortos",
+      "criado": "2026-12-23"
+    },
+    "PIX2026-01": {
+      "titulo": "Agência Brasil — BC comunica exposição de dados de 471 mil chaves Pix",
+      "url": "https://gazetadoparana.com.br/publico/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "materia": "banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo",
+      "criado": "2026-12-23"
+    },
+    "PIX2026-02": {
+      "titulo": "Viva — BC revela exposição de 471 mil chaves Pix da Neon e promete investigar",
+      "url": "https://viva.com.br/dinheiro/bc-revela-exposicao-de-471-mil-chaves-pix-da-neon-e-promete-investigar.html",
+      "materia": "banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo",
+      "criado": "2026-12-23"
     }
   }
 }
