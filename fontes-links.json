@@ -558,6 +558,42 @@
       "url": "https://static.dom.sc.gov.br/atos/9172225",
       "materia": "ermo-lei-637-cisamrec-saude-digital-telemedicina",
       "criado": "2026-12-24"
+    },
+    "STF2026-01": {
+      "titulo": "Grupo ameaçou matar ministros e destruir sede do STF, diz Fachin — UOL",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/grupo-ameacou-matar-ministros-e-destruir-sede-do-stf-diz-fachin.ghtm",
+      "materia": "fachin-grupo-ameacou-matar-ministros-destruir-stf-operacao-ante-impetum-15-investigados",
+      "criado": "2026-12-24"
+    },
+    "STF2026-02": {
+      "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário — Agência Brasil",
+      "url": "https://atribuna.jor.br/fachin-ameacas-a-membros-do-stf-afrontam-independencia-do-judiciario/",
+      "materia": "fachin-grupo-ameacou-matar-ministros-destruir-stf-operacao-ante-impetum-15-investigados",
+      "criado": "2026-12-24"
+    },
+    "PARAGUAI2026-01": {
+      "titulo": "Chuvas deixam 20 mortos e presidente do Paraguai decreta catástrofe — UOL",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/chuvas-deixam-20-mortos-e-levam-paraguai-a-decretar-catastrofe.ghtm",
+      "materia": "paraguai-decreta-catastrofe-climatica-120-dias-enchentes-200-mil-afetados-el-nino",
+      "criado": "2026-12-24"
+    },
+    "PARAGUAI2026-02": {
+      "titulo": "South America battles deadly floods as El Niño threatens more heavy rain — Reuters",
+      "url": "https://www.reuters.com/business/environment/south-america-battles-deadly-floods-el-nio-threatens-more-heavy-rain-2026-12-23/",
+      "materia": "paraguai-decreta-catastrofe-climatica-120-dias-enchentes-200-mil-afetados-el-nino",
+      "criado": "2026-12-24"
+    },
+    "NVIDIA2026-01": {
+      "titulo": "Nvidia chips found inside Iranian drones used to attack US forces — Fox News, com reportagem do New York Times",
+      "url": "https://foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+      "materia": "chips-nvidia-drones-iranianos-atacaram-forcas-eua-contrabando-embargo-1995",
+      "criado": "2026-12-24"
+    },
+    "NVIDIA2026-02": {
+      "titulo": "Chips da Nvidia são achados em drones iranianos, diz NYT — Radar Digital",
+      "url": "https://www.radardigital.ai/artigos/nvidia-jetson-thor-drones-iranianos/",
+      "materia": "chips-nvidia-drones-iranianos-atacaram-forcas-eua-contrabando-embargo-1995",
+      "criado": "2026-12-24"
     }
   }
 }
