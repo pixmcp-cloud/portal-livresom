@@ -3540,6 +3540,14 @@
       "slug": "morro-grande-concurso-decoracao-natalina-resultado-premios-3-1-mil",
       "origem": "propria",
       "usado_em": "2026-12-24T11:09:46"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764-20261224.webp",
+      "sha256": "980b7ca9f6abdef373fda65b284466dcf43d22f94771b34f0de6e1efd91f671d",
+      "dhash": "c70323b39303c38b",
+      "slug": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764",
+      "origem": "propria",
+      "usado_em": "2026-12-24T13:13:03"
     }
   ]
 }
