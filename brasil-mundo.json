@@ -1,5 +1,41 @@
 [
   {
+    "slug": "moraes-reduz-penas-mais-57-condenados-8-janeiro-337-dosimetria",
+    "categoria": "brasil",
+    "titulo": "Na véspera de Natal, Moraes reduz penas de mais 57 condenados pelo 8 de Janeiro; revisão chega a 337",
+    "subtitulo": "Recálculo pela Lei da Dosimetria derruba penas de 14 anos para cerca de 9 anos e 6 meses; pedido de Bolsonaro ainda aguarda decisão, e o indulto de Natal não alcança os condenados pelos ataques",
+    "imagem": "/images/brasil-mundo-alexandre-moraes-plenario-stf-20261224-1800.webp",
+    "url": "/brasil-e-mundo/moraes-reduz-penas-mais-57-condenados-8-janeiro-337-dosimetria.html",
+    "audio": "/audios/moraes-reduz-penas-mais-57-condenados-8-janeiro-337-dosimetria.mp3",
+    "data": "2026-12-24T18:00:00-03:00",
+    "fonte": "UOL Notícias e Times Brasil, com informações do STF",
+    "fonte_url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/dentista-que-depredou-sala-de-janja-e-mais-56-tem-pena-revista-no-81.ghtm"
+  },
+  {
+    "slug": "atentado-suicida-funeral-paquistao-27-mortos-37-feridos-khyber",
+    "categoria": "mundo",
+    "titulo": "Atentado suicida durante funeral deixa ao menos 27 mortos e 37 feridos no noroeste do Paquistão",
+    "subtitulo": "Homem-bomba detonou o colete explosivo ao fim da oração fúnebre em Khyber, perto da fronteira com o Afeganistão; nenhum grupo reivindicou o ataque, e o Talibã paquistanês negou envolvimento",
+    "imagem": "/images/brasil-mundo-vila-montanhas-khyber-pakhtunkhwa-paquistao-20261224-1800.webp",
+    "url": "/brasil-e-mundo/atentado-suicida-funeral-paquistao-27-mortos-37-feridos-khyber.html",
+    "audio": "/audios/atentado-suicida-funeral-paquistao-27-mortos-37-feridos-khyber.mp3",
+    "data": "2026-12-24T18:00:00-03:00",
+    "fonte": "AFP e AP",
+    "fonte_url": "https://panoramaemfoco.com.br/2026/12/24/atentado-suicida-deixa-27-mortos-no-noroeste-do-paquistao/"
+  },
+  {
+    "slug": "mega-da-virada-1-bilhao-apostas-ate-31-dezembro-sorteio-1-janeiro",
+    "categoria": "economia",
+    "titulo": "Mega da Virada pode pagar mais de R$ 1 bilhão: apostas até 22h do dia 31 e sorteio na manhã de 1º de janeiro",
+    "subtitulo": "Concurso especial 3.100 mudou de calendário: nada de sorteio na noite da virada; aposta simples custa R$ 6, prêmio não acumula e cotas de bolão vão até as 9h do dia do sorteio",
+    "imagem": "/images/brasil-mundo-fila-loterica-fim-de-ano-apostas-20261224-1800.webp",
+    "url": "/brasil-e-mundo/mega-da-virada-1-bilhao-apostas-ate-31-dezembro-sorteio-1-janeiro.html",
+    "audio": "/audios/mega-da-virada-1-bilhao-apostas-ate-31-dezembro-sorteio-1-janeiro.mp3",
+    "data": "2026-12-24T18:00:00-03:00",
+    "fonte": "Caixa Econômica Federal e UOL",
+    "fonte_url": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/11-NOVEMBRO/Premio-da-Mega-da-Virada-2026-deve-ultrapassar-R-1-bilhao.aspx"
+  },
+  {
     "slug": "banco-central-exposicao-471-mil-chaves-pix-neon-como-saber-se-foi-afetado",
     "categoria": "brasil",
     "titulo": "Banco Central confirma exposição de dados de 471 mil chaves Pix da Neon; veja como saber se você foi afetado",
