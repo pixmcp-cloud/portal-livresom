@@ -1104,28 +1104,4 @@
       <news:keywords>Balneário Gaivota, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/arroio-do-silva-avenida-antonio-prado-recapeamento-1153-metros.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:00:00-03:00</news:publication_date>
-      <news:title>Avenida Antônio Prado, no Arroio do Silva, recebe recapeamento asfáltico em 1.153 metros</news:title>
-      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-prefeitura-ponto-facultativo-24-31-dezembro-servicos-essenciais.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:00:00-03:00</news:publication_date>
-      <news:title>Prefeitura de Turvo decreta ponto facultativo nos dias 24 e 31 de dezembro; veja o que funciona</news:title>
-      <news:keywords>Turvo, Serviço</news:keywords>
-    </news:news>
-  </url>
 </urlset>
