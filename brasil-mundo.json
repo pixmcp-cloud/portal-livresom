@@ -1,5 +1,41 @@
 [
   {
+    "slug": "banco-central-exposicao-471-mil-chaves-pix-neon-como-saber-se-foi-afetado",
+    "categoria": "brasil",
+    "titulo": "Banco Central confirma exposição de dados de 471 mil chaves Pix da Neon; veja como saber se você foi afetado",
+    "subtitulo": "Nome, CPF, agência, conta e a própria chave ficaram expostos entre agosto e novembro por falhas nos sistemas da instituição; senhas, saldos e extratos não foram atingidos, e o aviso chega só pelo aplicativo",
+    "imagem": "/images/brasil-mundo-mao-celular-aplicativo-banco-mesa-casa-20261224-1600.webp",
+    "url": "/brasil-e-mundo/banco-central-exposicao-471-mil-chaves-pix-neon-como-saber-se-foi-afetado.html",
+    "audio": "/audios/banco-central-exposicao-471-mil-chaves-pix-neon-como-saber-se-foi-afetado.mp3",
+    "data": "2026-12-24T16:00:00-03:00",
+    "fonte": "Banco Central, via Viva e Gazeta do Paraná",
+    "fonte_url": "https://viva.com.br/dinheiro/bc-revela-exposicao-de-471-mil-chaves-pix-da-neon-e-promete-investigar.html"
+  },
+  {
+    "slug": "onu-catherine-pollard-primeira-mulher-liderar-nacoes-unidas-interina-2027",
+    "categoria": "mundo",
+    "titulo": "ONU terá uma mulher no comando pela primeira vez em 81 anos: Catherine Pollard assume interinamente em janeiro",
+    "subtitulo": "Assembleia Geral nomeou a guianense por aclamação após impasse no Conselho de Segurança; mandato temporário vai de 1º de janeiro a 28 de fevereiro de 2027, enquanto segue a escolha do sucessor de António Guterres",
+    "imagem": "/images/brasil-mundo-assembleia-geral-onu-nova-york-20261224-1600.webp",
+    "url": "/brasil-e-mundo/onu-catherine-pollard-primeira-mulher-liderar-nacoes-unidas-interina-2027.html",
+    "audio": "/audios/onu-catherine-pollard-primeira-mulher-liderar-nacoes-unidas-interina-2027.mp3",
+    "data": "2026-12-24T16:00:00-03:00",
+    "fonte": "ONU Brasil e Reuters",
+    "fonte_url": "https://brasil.un.org/pt-br/328100-assembleia-geral-nomeia-catherine-pollard-como-primeira-mulher-liderar-onu"
+  },
+  {
+    "slug": "eua-china-prorrogam-tregua-comercial-seis-meses-julho-2027",
+    "categoria": "economia",
+    "titulo": "Estados Unidos e China prorrogam trégua comercial por seis meses, até julho de 2027, e afastam nova guerra de tarifas",
+    "subtitulo": "Acordo de Busan venceria em 10 de janeiro e foi estendido até 10 de julho; Pequim confirmou a prorrogação nesta quinta-feira (24), mas ameaça retaliar contra novas restrições americanas a chips de inteligência artificial",
+    "imagem": "/images/brasil-mundo-porto-conteineres-navio-entardecer-20261224-1600.webp",
+    "url": "/brasil-e-mundo/eua-china-prorrogam-tregua-comercial-seis-meses-julho-2027.html",
+    "audio": "/audios/eua-china-prorrogam-tregua-comercial-seis-meses-julho-2027.mp3",
+    "data": "2026-12-24T16:00:00-03:00",
+    "fonte": "Reuters e UOL Economia",
+    "fonte_url": "https://www.reuters.com/pt/economia/E3G47XTV3RPYXL6Q7RWGVCVOQY-2026-12-24/"
+  },
+  {
     "slug": "salario-minimo-1743-2027-decreto-lula-reajuste-122-reais",
     "categoria": "economia",
     "titulo": "Salário mínimo de 2027 será de R$ 1.743 a partir de 1º de janeiro, com reajuste de R$ 122",
