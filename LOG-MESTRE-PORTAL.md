@@ -1311,3 +1311,5 @@
 - Capas inéditas foto-realistas 1200×800 conferidas visualmente (mão com celular e aplicativo de banco em casa; Assembleia Geral da ONU; porto de contêineres ao entardecer), legenda "Imagem ilustrativa". Áudios MP3 com sino + locução 1.15x na voz exclusiva Astonished Cello (avocado_v2:vd2_suave_cello, conferida no retorno do TTS), fechamento "Narração: repórter do Portal LivreSom."
 - Travas mecânicas zeradas nas 3 páginas novas: player antigo ('Ouça esta notícia', 'Usar leitura do aparelho', 'Recomeçar') = 0; código cru escapado ('&lt;style', '&lt;div', '&lt;h2') = 0; 1 meta portal:audio por página, player compacto presente. brasil-mundo.json com 1.128 registros, cards no topo da área, sitemap com as 3 URLs novas.
 - Validações saída 0: portal_identity --check (1.733 páginas) e editorial_municipal (563 registros, 566 HTML, 0 regressões). Sem gastos.
+
+- 24/12/2026 16:04:49 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
