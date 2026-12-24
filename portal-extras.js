@@ -309,7 +309,7 @@
      ao convite genérico e o rodapé fica só com os demais anúncios
      do espaço. Nas páginas sem espaço de coluna, o rodapé segue o
      carrossel global de sempre. */
-  var PL_RESERVADOS = { noticias:1, 'brasil-e-mundo':1, patrocinador:1,
+  var PL_RESERVADOS = { index:1, noticias:1, 'brasil-e-mundo':1, patrocinador:1,
     cidades:1, videos:1, audios:1, images:1, og:1 };
   function plColunistaSlug() {
     var m = location.pathname.match(/^\/([a-z0-9-]+)(?:\.html|\/.*)?$/);
