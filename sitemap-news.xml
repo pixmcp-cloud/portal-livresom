@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:23:00-03:00</news:publication_date>
+      <news:title>Pórtico de Timbé do Sul terá iluminação cênica em 2027; cabeamento começou na véspera de Natal</news:title>
+      <news:keywords>Timbé do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:23:00-03:00</news:publication_date>
+      <news:title>Coral Vozes do Santuário de Araranguá lança especial de Natal "Céu de Santo Amaro" nos 10 anos do grupo</news:title>
+      <news:keywords>Araranguá, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds.html</loc>
     <news:news>
       <news:publication>
