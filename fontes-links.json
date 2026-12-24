@@ -414,6 +414,42 @@
       "url": "https://viva.com.br/dinheiro/bc-revela-exposicao-de-471-mil-chaves-pix-da-neon-e-promete-investigar.html",
       "materia": "banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo",
       "criado": "2026-12-23"
+    },
+    "PRONUNCIAMENTO2026-01": {
+      "titulo": "UOL — Lula passa Natal em São Paulo e fala em rádio e TV na véspera",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-passa-natal-em-sao-paulo-e-fala-em-radio-e-tv-na-vespera.ghtm",
+      "materia": "lula-pronunciamento-rede-nacional-vespera-natal-20h30-quarto-mandato",
+      "criado": "2026-12-24"
+    },
+    "PRONUNCIAMENTO2026-02": {
+      "titulo": "Investidor10 — Na véspera de Natal, Lula vai à TV para dar pistas do quarto mandato",
+      "url": "https://investidor10.com.br/noticias/na-vespera-de-natal-lula-vai-a-tv-para-dar-pistas-do-quarto-mandato-124666/",
+      "materia": "lula-pronunciamento-rede-nacional-vespera-natal-20h30-quarto-mandato",
+      "criado": "2026-12-24"
+    },
+    "UCRANIA2026-04": {
+      "titulo": "CNN Brasil, com informações da Reuters — Ataques de drones ucranianos deixam dois mortos na Rússia durante início de cessar-fogo",
+      "url": "https://www.estadaorondonia.com/noticia/ataques-de-drones-ucranianos-deixam-dois-mortos-na-russia-durante-inicio-de-cessar-fogo",
+      "materia": "drones-ucranianos-dois-mortos-seis-feridos-rostov-bryansk-madrugada-cessar-fogo",
+      "criado": "2026-12-24"
+    },
+    "UCRANIA2026-05": {
+      "titulo": "CNN — Christmas ceasefire begins in Ukraine after deadly Russian barrage",
+      "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta",
+      "materia": "drones-ucranianos-dois-mortos-seis-feridos-rostov-bryansk-madrugada-cessar-fogo",
+      "criado": "2026-12-24"
+    },
+    "LUZ2026-01": {
+      "titulo": "ANEEL — Ano novo começa com bandeira tarifária verde em janeiro",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro",
+      "materia": "aneel-bandeira-verde-janeiro-2027-conta-luz-sem-taxa-extra",
+      "criado": "2026-12-24"
+    },
+    "LUZ2026-02": {
+      "titulo": "Reuters — Aneel anuncia bandeira verde para contas de luz em janeiro",
+      "url": "https://www.reuters.com/pt/economia/6HCHZ2DGXRNMFEKBRDHUNLHOLQ-2026-12-23/",
+      "materia": "aneel-bandeira-verde-janeiro-2027-conta-luz-sem-taxa-extra",
+      "criado": "2026-12-24"
     }
   }
 }
