@@ -1,5 +1,41 @@
 [
   {
+    "slug": "licenca-paternidade-dobra-10-dias-2027-chega-20-dias-2029-decreto-lula",
+    "categoria": "brasil",
+    "titulo": "Licença-paternidade dobra para 10 dias em 2027 e chega a 20 dias em 2029, com decreto assinado por Lula",
+    "subtitulo": "Decreto 13.213, publicado em edição extra do Diário Oficial nesta quarta-feira (23), regulamenta o salário-paternidade; ampliação vale para nascimento, adoção e guarda judicial",
+    "imagem": "/images/brasil-mundo-pai-recem-nascido-casa-luz-manha-20261224-1200.webp",
+    "url": "/brasil-e-mundo/licenca-paternidade-dobra-10-dias-2027-chega-20-dias-2029-decreto-lula.html",
+    "audio": "/audios/licenca-paternidade-dobra-10-dias-2027-chega-20-dias-2029-decreto-lula.mp3",
+    "data": "2026-12-24T12:00:00-03:00",
+    "fonte": "Gazeta do Paraná e Mundo BA",
+    "fonte_url": "https://gazetadoparana.com.br/publico/licenca-paternidade-sera-de-10-dias-a-partir-de-1-de-janeiro-de-2027"
+  },
+  {
+    "slug": "paquistao-bombardeia-afeganistao-onu-confirma-oito-civis-mortos-cabul-retalia",
+    "categoria": "mundo",
+    "titulo": "Paquistão bombardeia o Afeganistão e ONU confirma ao menos oito civis mortos; Cabul diz que retaliou",
+    "subtitulo": "Ataques na província de Paktika, na madrugada de quarta-feira (23), têm versões opostas: Cabul fala em 12 civis mortos, a maioria mulheres e crianças; Islamabad diz ter atingido militantes e nega a retaliação afegã",
+    "imagem": "/images/brasil-mundo-vila-montanhas-afeganistao-amanhecer-20261224-1200.webp",
+    "url": "/brasil-e-mundo/paquistao-bombardeia-afeganistao-onu-confirma-oito-civis-mortos-cabul-retalia.html",
+    "audio": "/audios/paquistao-bombardeia-afeganistao-onu-confirma-oito-civis-mortos-cabul-retalia.mp3",
+    "data": "2026-12-24T12:00:00-03:00",
+    "fonte": "Associated Press e ONU",
+    "fonte_url": "https://stillwaterlocalnews.com/2026/12/24/pakistani-airstrikes-kill-civilians-eastern-afghanistan-retaliatory-raid/"
+  },
+  {
+    "slug": "imposto-12-por-cento-exportacao-petroleo-prorrogado-60-dias-dou-janeiro-2027",
+    "categoria": "economia",
+    "titulo": "Imposto de 12% sobre a exportação de petróleo é prorrogado por mais 60 dias e vale nos dois primeiros meses de 2027",
+    "subtitulo": "Resolução do Gecex publicada no Diário Oficial desta quinta-feira (24) mantém a cobrança que venceria em 31 de dezembro; governo cita a tensão entre Estados Unidos e Irã e a instabilidade no Estreito de Ormuz",
+    "imagem": "/images/brasil-mundo-navio-petroleiro-terminal-mar-aberto-20261224-1200.webp",
+    "url": "/brasil-e-mundo/imposto-12-por-cento-exportacao-petroleo-prorrogado-60-dias-dou-janeiro-2027.html",
+    "audio": "/audios/imposto-12-por-cento-exportacao-petroleo-prorrogado-60-dias-dou-janeiro-2027.mp3",
+    "data": "2026-12-24T12:00:00-03:00",
+    "fonte": "Diário Oficial da União e Agência Brasil",
+    "fonte_url": "https://n.sba1.com/noticias/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo"
+  },
+  {
     "slug": "fachin-grupo-ameacou-matar-ministros-destruir-stf-operacao-ante-impetum-15-investigados",
     "categoria": "brasil",
     "titulo": "Fachin diz que grupo ameaçou matar ministros e destruir a sede do STF; operação mira 15 investigados em oito estados",
