@@ -984,40 +984,4 @@
       <news:keywords>Criciúma, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/posto-guarda-vidas-central-gaivota-entrega-chaves-22-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:00:00-03:00</news:publication_date>
-      <news:title>As chaves de um sonho de 30 anos: Gaivota entrega o novo Posto de Guarda-Vidas Central</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:00:00-03:00</news:publication_date>
-      <news:title>Garota Verão 93 FM em Balneário Gaivota: desfile do dia 30 de dezembro terá transmissão ao vivo</news:title>
-      <news:keywords>Balneário Gaivota, Verão</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/praia-grande-complexo-saude-mental-18-milhoes-balanco-saude-sc-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:00:00-03:00</news:publication_date>
-      <news:title>Praia Grande: complexo de Saúde Mental de R$ 18 milhões entra no balanço da saúde de SC em 2026</news:title>
-      <news:keywords>Praia Grande, Saúde</news:keywords>
-    </news:news>
-  </url>
 </urlset>
