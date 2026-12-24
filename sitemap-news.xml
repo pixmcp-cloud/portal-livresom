@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:00:00-03:00</news:publication_date>
+      <news:title>Carreta da Alegria fica fora do verão de Torres por altura acima do limite; veja roteiros e horários dos passeios</news:title>
+      <news:keywords>Torres, Verão</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/saida-temporaria-natal-ararangua-13-criciuma-1-sc-1834-presos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:00:00-03:00</news:publication_date>
+      <news:title>Saída temporária de Natal tem 13 presos de Araranguá e 1 de Criciúma; SC soma 1.834 beneficiados</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido.html</loc>
     <news:news>
       <news:publication>
@@ -1102,42 +1126,6 @@
       <news:publication_date>2026-12-22T15:00:00-03:00</news:publication_date>
       <news:title>Prefeitura de Turvo decreta ponto facultativo nos dias 24 e 31 de dezembro; veja o que funciona</news:title>
       <news:keywords>Turvo, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-saneamento-590-novas-ligacoes-agua-esgoto-2026-raizeira.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:00:00-03:00</news:publication_date>
-      <news:title>Sombrio Saneamento faz 590 novas ligações de água e esgoto em 2026 e amplia rede na Raizeira</news:title>
-      <news:keywords>Sombrio, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:00:00-03:00</news:publication_date>
-      <news:title>Gaivota Saneamento faz 906 novas ligações de água em 2026; esgoto entra no plano de 2027</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-secretario-meio-ambiente-gerson-pimentel-sem-marcacao-hoje-20h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:00:00-03:00</news:publication_date>
-      <news:title>Secretário de Meio Ambiente da Gaivota, Gerson Pimentel, responde moradores hoje às 20h no Sem Marcação</news:title>
-      <news:keywords>Balneário Gaivota, Agenda</news:keywords>
     </news:news>
   </url>
 </urlset>
