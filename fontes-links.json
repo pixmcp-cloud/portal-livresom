@@ -1,743 +1,761 @@
 {
- "_sobre": "Registro versionado do encurtador próprio de fontes do Portal LivreSom (ordem do Maikon, 2026-12-23). Formato sequencial por assunto/ano: fonte.livresom.com/ASSUNTOANO-NN (ex.: /IPTU2027-01; outra matéria do assunto: /IPTU2027-02). Corrigir destino = editar aqui, num lugar só, sem tocar nas matérias. Slug nunca reutilizado para outra fonte.",
- "links": {
-  "IPTU2027-01": {
-   "criado": "2026-12-23",
-   "materia": "balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica",
-   "titulo": "Prefeitura de Balneário Gaivota — Decreto nº 094/2026, Calendário Fiscal 2027 (DOM/SC, ato 9025557)",
-   "url": "https://staticdom.consorciociga.gov.br/?r=pesquisa/entidade&id=32&data=2026-12-08"
-  },
-  "ESCOLAR2027-01": {
-   "titulo": "Prefeitura de Balneário Gaivota — Pregão Eletrônico RPPE23/2026, materiais escolares (Portal de Compras Públicas, edital e anexos)",
-   "url": "https://www.portaldecompraspublicas.com.br/processos/sc/prefeitura-municipal-de-balneario-gaivota-1284/rpe-rppe23-2026-2026-533449",
-   "materia": "balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-propostas-11-janeiro",
-   "criado": "2026-12-23"
-  },
-  "UNESCVOLEI2026-01": {
-   "titulo": "Agecom/Unesc — Unesc Vôlei x Chapecó (imagens e sonoras)",
-   "url": "https://drive.google.com/drive/folders/1b-ICWN6QQ3l1Xg5rfJIiBiQCycShn1GB",
-   "materia": "criciuma-unesc-volei-vence-chapeco-3x1-superliga-b",
-   "criado": "2026-12-23"
-  },
-  "CALOR2026-01": {
-   "titulo": "Defesa Civil SC — Onda de calor segue até sábado (26), aviso nº 228/2026",
-   "url": "https://defesacivil.sc.gov.br/onda-de-calor-segue-ate-o-proximo-sabado-26/",
-   "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-   "criado": "2026-12-23"
-  },
-  "POSSE2027-01": {
-   "titulo": "UOL — Operação mira grupo que planejava ataque antes de posse de Lula; homem é preso com explosivos",
-   "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/homem-e-preso-com-explosivos-em-acao-contra-grupo-extremista-em-sp.htm",
-   "materia": "operacao-ante-impetum-rede-planejava-ataques-brasilia-posse-lula-dois-presos",
-   "criado": "2026-12-23"
-  },
-  "PERU2026-01": {
-   "titulo": "UOL — Sobe para 34 total de mortos em deslizamento no Peru; 10 mil estão isolados",
-   "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/deslizamento-mata-34-no-peru-e-deixa-mais-de-10-mil-isolados.ghtm",
-   "materia": "deslizamento-peru-34-mortos-10-mil-isolados-rodovia-brasil-puno",
-   "criado": "2026-12-23"
-  },
-  "PETROLEO2026-01": {
-   "titulo": "Reuters — Oil prices fall after Trump says no immediate plan on Iran",
-   "url": "https://wdsm710.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/",
-   "materia": "petroleo-brent-cai-27-trump-sem-plano-imediato-ataque-ira",
-   "criado": "2026-12-23"
-  },
-  "ESTAGIO2026-01": {
-   "titulo": "Prefeitura de Sombrio — extrato do Contrato nº 90/2026, programa de estágios com o CIEE/SC (DOM/SC, ato 9161809)",
-   "url": "https://static.dom.sc.gov.br/atos/9161809",
-   "materia": "sombrio-contrata-ciee-programa-estagios-contrato-90-2026",
-   "criado": "2026-12-23"
-  },
-  "ESTAGIO2026-02": {
-   "titulo": "Portal Nacional de Contratações Públicas — contratação DL 142/2026 e Contrato nº 90/2026 de Sombrio com o CIEE/SC",
-   "url": "https://pncp.gov.br/app/editais/82963216000117/2026/125",
-   "materia": "sombrio-contrata-ciee-programa-estagios-contrato-90-2026",
-   "criado": "2026-12-23"
-  },
-  "RECICLO2026-01": {
-   "titulo": "RECICLO Química — site oficial",
-   "url": "https://www.reciclo.biz/news.php",
-   "materia": "morro-da-fumaca-reciclo-quimica-2-milhoes-litros-solventes-2026",
-   "criado": "2026-12-23"
-  },
-  "ATA2026-01": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina — 1º Termo Aditivo à Ata de Registro de Preços nº 28/2026, Prefeitura de Sombrio (ato 9167422, 23/12/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/12/1797943664_20052d442caa_publicacaodaretroterra22.pdf",
-   "materia": "sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra",
-   "criado": "2026-12-23"
-  },
-  "ATA2026-02": {
-   "titulo": "Portal Nacional de Contratações Públicas (PNCP) — contratação da Prefeitura de Sombrio que originou a Ata nº 28/2026",
-   "url": "https://pncp.gov.br/app/editais/82963216000117/2026/126",
-   "materia": "sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra",
-   "criado": "2026-12-23"
-  },
-  "ATA2026-03": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina — extrato do Contrato nº 54/2026/PMBG, adesão de Balneário Gaivota à Ata nº 028/2026 de Sombrio para seixo rolado (29/06/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/06/1782829083_extrato_de_cont._n_0542026_pref.pdf",
-   "materia": "sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra",
-   "criado": "2026-12-23"
-  },
-  "CREDITO2027-01": {
-   "titulo": "Prefeitura de Criciúma — Criciúma + Crédito disponibilizará 70 vagas para MEIs em janeiro de 2027 (21/12/2026)",
-   "url": "https://criciuma.sc.gov.br/noticia/criciuma-credito-disponibilizara-70-vagas-para-meis-em-janeiro-de-2027/20186",
-   "materia": "criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027",
-   "criado": "2026-12-23"
-  },
-  "SCFV2026-01": {
-   "titulo": "Prefeitura de Torres — SCFV realiza atividades especiais de fim de ano com a Aldeia Nhu Porã (23/12/2026)",
-   "url": "https://www.instagram.com/p/DhTHULnh1Z5/",
-   "materia": "torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua",
-   "criado": "2026-12-23"
-  },
-  "SCFV2026-02": {
-   "titulo": "Prefeitura de Torres — Secretaria de Assistência Social e Direitos Humanos, Carta de Serviços (SCFV/CRAS)",
-   "url": "https://torres.rs.gov.br/secretarias/secretaria-de-assistencia-social-e-direitos-humanos/",
-   "materia": "torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua",
-   "criado": "2026-12-23"
-  },
-  "ALDIR2026-01": {
-   "titulo": "Prefeitura de Araranguá — Comunicado oficial do Conselho Municipal de Política Cultural sobre o resultado final da habilitação da Lei Aldir Blanc (23/12/2026)",
-   "url": "https://www.instagram.com/p/DhTEQBmKsa7/",
-   "materia": "ararangua-aldir-blanc-resultado-preliminar-1-fase",
-   "criado": "2026-12-23"
-  },
-  "QUAEST2026-01": {
-   "titulo": "UOL — Quaest: aprovação do governo Lula",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/aprovacao-governo-lula-quaest.ghtm",
-   "materia": "quaest-aprovacao-lula-47-desaprovacao-45-fecha-2026",
-   "criado": "2026-12-23"
-  },
-  "ISRAEL2026-01": {
-   "titulo": "UOL — Trump quer fim da ajuda financeira dos EUA a Israel",
-   "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/trump-quer-fim-de-ajuda-a-israel-e-nao-preve-ataque-imediato-ao-ira.ghtm",
-   "materia": "trump-fim-ajuda-militar-israel-38-bilhoes-ano-eisenkot",
-   "criado": "2026-12-23"
-  },
-  "BOLSA2026-01": {
-   "titulo": "UOL Economia — Dólar cede e Bolsa sobe após equipe da Fazenda",
-   "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-bolsa-abre-hoje-23-de-dezembro-de-2026.ghtm",
-   "materia": "ibovespa-sobe-dolar-cede-565-equipe-fazenda-trabuco",
-   "criado": "2026-12-23"
-  },
-  "COOPERJA2026-01": {
-   "titulo": "COOPERJA — site oficial",
-   "url": "https://www.cooperja.com.br",
-   "materia": "jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas",
-   "criado": "2026-12-23"
-  },
-  "CEIA2026-01": {
-   "titulo": "CDL Criciúma — site oficial",
-   "url": "https://www.cdlcri.com.br",
-   "materia": "criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio",
-   "criado": "2026-12-23"
-  },
-  "ARROIO31ANOS2026-01": {
-   "titulo": "Prefeitura de Balneário Arroio do Silva — site oficial",
-   "url": "https://www.arroiodosilva.sc.gov.br",
-   "materia": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central",
-   "criado": "2026-12-23"
-  },
-  "LIRACELESTE2026-01": {
-   "titulo": "Prefeitura de Araranguá — site oficial",
-   "url": "https://www.ararangua.sc.gov.br",
-   "materia": "ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz",
-   "criado": "2026-12-23"
-  },
-  "CONTASMARACAJA2026-01": {
-   "titulo": "TCE/SC — Tribunal de Contas de Santa Catarina",
-   "url": "https://www.tcesc.tc.br",
-   "materia": "maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026",
-   "criado": "2026-12-23"
-  },
-  "PROFESSOR2026-01": {
-   "titulo": "Resolução nº 033/2026 — Prêmio Professor Nota 10 (Câmara de Sombrio, DOM/SC)",
-   "url": "https://diariomunicipal.sc.gov.br/?q=id:9165007",
-   "materia": "sombrio-camara-cria-premio-professor-nota-10-educacao-transforma",
-   "criado": "2026-12-23"
-  },
-  "CAMARASOMBRIO2026-01": {
-   "titulo": "Decreto Legislativo nº 16/2026 — ponto facultativo da Câmara de Sombrio (DOM/SC)",
-   "url": "https://staticdom.consorciociga.gov.br/atos/9164402",
-   "materia": "sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11",
-   "criado": "2026-12-23"
-  },
-  "SAUDETORRES2026-01": {
-   "titulo": "Prefeitura de Torres — emenda de R$ 100 mil para equipamentos de saúde",
-   "url": "https://torres.rs.gov.br/2026/12/23/mais-investimentos-na-saude-prefeito-delci-dimer-recebe-diretora-do-crm-e-oficio-de-emenda-parlamentar-de-r-100-mil-para-torres/",
-   "materia": "torres-emenda-100-mil-equipamentos-saude-2027-patricia-alba",
-   "criado": "2026-12-23"
-  },
-  "VITRINES2026-01": {
-   "titulo": "Portal Litoral Sul — CDL Araranguá entrega premiação do Concurso de Vitrines de Natal (22/12/2026)",
-   "url": "https://portallitoralsul.com.br/noticia/60036/cdl-ararangua-entrega-premiacao-aos-vencedores-da-primeira-edicao-do-concurso-de-vitrines",
-   "materia": "ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro",
-   "criado": "2026-12-23"
-  },
-  "CALOR2026-02": {
-   "titulo": "UOL — Onda de calor põe 16 estados e DF em alerta vermelho do Inmet no Natal",
-   "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/onda-de-calor-aviso-de-grande-perigo-atinge-12-estados-e-df-veja-lista.ghtm",
-   "materia": "onda-calor-alerta-vermelho-inmet-16-estados-df-natal-ate-28-dezembro",
-   "criado": "2026-12-23"
-  },
-  "UCRANIA2026-01": {
-   "titulo": "Reuters — Ucrânia pronta para prorrogar cessar-fogo além das festas, diz Zelenskiy ao Axios",
-   "url": "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/",
-   "materia": "zelenskiy-propoe-prorrogar-cessar-fogo-ucrania-russia-alem-8-janeiro",
-   "criado": "2026-12-23"
-  },
-  "CARNE2026-01": {
-   "titulo": "Notícias Agrícolas — Preço da carne bovina brasileira exportada sobe 21,6% em dezembro (Secex)",
-   "url": "https://www.noticiasagricolas.com.br/noticias/carnes/433420-preco-da-carne-bovina-brasileira-exportada-sobe-21-6-e-impulsiona-faturamento-em-dezembro.html",
-   "materia": "carne-bovina-exportacao-preco-sobe-216-dezembro-us-1311-bilhao-secex",
-   "criado": "2026-12-23"
-  },
-  "PONTEPENSIL2026-01": {
-   "titulo": "Prefeitura de Torres — novas regras para uso da Ponte Pênsil e horários de interdição (aditamento do TAC, 15/12/2025)",
-   "url": "https://torres.rs.gov.br/2025/12/15/novas-regras-para-uso-da-ponte-pensil-saiba-quando-sera-proibida-a-passagem/",
-   "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
-   "criado": "2026-12-23"
-  },
-  "PONTEPENSIL2026-02": {
-   "titulo": "Rádio Maristela — entrevista com o prefeito de Torres e confirmação dos bloqueios da Ponte Pênsil (23/12/2026)",
-   "url": "https://www.radiomaristela.com.br/noticias/torres-tera-mais-40-cameras-de-seguranca-com-reconhecimento-facial-por-meio-do-programa-rs-atento",
-   "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
-   "criado": "2026-12-23"
-  },
-  "PONTEPENSIL2026-03": {
-   "titulo": "Correio do Povo — Ponte Pênsil entre Torres e Passo de Torres volta a preocupar usuários por problemas de conservação (23/12/2026)",
-   "url": "https://www.correiodopovo.com.br/verao/ponte-pensil-entre-torres-e-passo-de-torres-volta-a-preocupar-usuarios-por-problemas-de-conservacao-1.1774287",
-   "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
-   "criado": "2026-12-23"
-  },
-  "PONTEPENSIL2026-04": {
-   "titulo": "Wikimedia Commons — vista do Rio Mampituba em Torres, foto de arquivo de 2006 de Bruno da Silva Lessa, CC BY-SA 2.5",
-   "url": "https://commons.wikimedia.org/wiki/File:Brazil-RS-Torres-200601.jpg",
-   "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
-   "criado": "2026-12-23"
-  },
-  "FINANCEIRO2026-01": {
-   "titulo": "UOL Economia — Dólar cai a R$ 5,65 e Bolsa sobe após anúncio da nova equipe da Fazenda (23/12/2026)",
-   "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm",
-   "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
-   "criado": "2026-12-23"
-  },
-  "FINANCEIRO2026-02": {
-   "titulo": "Times Brasil/CNBC — Ibovespa sobe 0,63% e dólar cai a R$ 5,65 após anúncio da equipe econômica de Trabuco (23/12/2026)",
-   "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-sobe-063-e-dolar-cai-a-r-565-apos-anuncio-da-equipe-economica-de-trabuco/",
-   "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
-   "criado": "2026-12-23"
-  },
-  "FINANCEIRO2026-03": {
-   "titulo": "IBGE — IPCA-15 é de 0,67% em dezembro e fecha 2026 em 5,08%",
-   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro",
-   "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
-   "criado": "2026-12-23"
-  },
-  "FINANCEIRO2026-04": {
-   "titulo": "Reuters — Petróleo fecha em queda de mais de 3% após Trump descartar ação militar imediata contra o Irã (23/12/2026)",
-   "url": "https://www.reuters.com/pt/economia/BDNK4MVDJFK7PHWPBUOXH4AKIQ-2026-12-23/",
-   "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
-   "criado": "2026-12-23"
-  },
-  "PREFSOMBRIO2026-01": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Decreto nº 151/2026 da Prefeitura de Sombrio, ato 9173130 (listado em 23/12/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9173130&r=site%2FautopublicacaoAssinado",
-   "materia": "sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona",
-   "criado": "2026-12-23"
-  },
-  "PREFSOMBRIO2026-02": {
-   "titulo": "Wikimedia Commons — Avenida Getúlio Vargas em Sombrio, foto de arquivo de novembro de 2016 de Gustavo, CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Cal%C3%A7ad%C3%A3o_de_sombrio_(foto_de_drone).jpg",
-   "materia": "sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona",
-   "criado": "2026-12-23"
-  },
-  "TURVO2026-01": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Decreto nº 125/2026 da Prefeitura de Turvo, ato 9174088 (23/12/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9174088&r=site%2FautopublicacaoAssinado",
-   "materia": "turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro",
-   "criado": "2026-12-23"
-  },
-  "GESTAOGAIVOTA2026-01": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — aviso do Pregão Eletrônico nº 22/2026 da Prefeitura de Balneário Gaivota, sistemas de gestão municipal em nuvem, ato 9174856 (23/12/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9174856&r=site%2FautopublicacaoAssinado",
-   "materia": "balneario-gaivota-pregao-sistemas-gestao-nuvem-1-217-milhao-propostas-14-janeiro",
-   "criado": "2026-12-23"
-  },
-  "SEGURANCAGAIVOTA2026-01": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — homologação e adjudicação do Pregão Eletrônico nº 21/2026 da Prefeitura de Balneário Gaivota, segurança privada para eventos, ato 9173755 (23/12/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9173755&r=site%2FautopublicacaoAssinado",
-   "materia": "balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro",
-   "criado": "2026-12-23"
-  },
-  "CISAMESC2026-01": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Resolução nº 021/2026 do CISAMESC, recesso administrativo, ato 9172548 (23/12/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9172548&r=site%2FautopublicacaoAssinado",
-   "materia": "cisamesc-recesso-administrativo-24-dezembro-1-janeiro-turno-unico-janeiro",
-   "criado": "2026-12-23"
-  },
-  "CISAMESC2026-02": {
-   "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Resolução nº 022/2026 do CISAMESC, expediente em turno único, ato 9172603 (23/12/2026)",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9172603&r=site%2FautopublicacaoAssinado",
-   "materia": "cisamesc-recesso-administrativo-24-dezembro-1-janeiro-turno-unico-janeiro",
-   "criado": "2026-12-23"
-  },
-  "MARACAJAFIMDEANO2026-01": {
-   "titulo": "Diário Oficial dos Municípios de SC — Decreto 204/2026 de Maracajá",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9174401&r=site%2FautopublicacaoAssinado",
-   "materia": "maracaja-ponto-facultativo-24-31-dezembro-ambulancia-24h-pronto-atendimento",
-   "criado": "2026-12-23"
-  },
-  "CREDENCIAMENTOARROIO2026-01": {
-   "titulo": "Diário Oficial dos Municípios de SC — aviso de credenciamento de artistas do Arroio do Silva",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9174008&r=site%2FautopublicacaoAssinado",
-   "materia": "balneario-arroio-silva-credenciamento-artistas-coletivos-ate-dezembro-2027",
-   "criado": "2026-12-23"
-  },
-  "MINISTROS2026-01": {
-   "titulo": "Presidência da República — Nota à imprensa sobre os ministros do quarto mandato (23/12/2026)",
-   "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/nota-a-imprensa-4",
-   "materia": "lula-confirma-dez-ministros-quarto-mandato-camilo-casa-civil-rui-costa-minas-energia",
-   "criado": "2026-12-23"
-  },
-  "MINISTROS2026-02": {
-   "titulo": "UOL — Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato (23/12/2026)",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm",
-   "materia": "lula-confirma-dez-ministros-quarto-mandato-camilo-casa-civil-rui-costa-minas-energia",
-   "criado": "2026-12-23"
-  },
-  "BUSAN2026-01": {
-   "titulo": "Reuters — EUA e China prorrogam trégua comercial de Busan por seis meses (23/12/2026)",
-   "url": "https://www.reuters.com/pt/mundo/WCIWRVLRAFPFFE3Z3PGNC45WJY-2026-12-23/",
-   "materia": "eua-china-prorrogam-tregua-comercial-busan-seis-meses-ate-julho-2027",
-   "criado": "2026-12-23"
-  },
-  "BUSAN2026-02": {
-   "titulo": "UOL Economia — EUA e China prorrogam trégua comercial até julho de 2027 (23/12/2026)",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/eua-e-china-prorrogam-tregua-comercial-ate-julho-de-2027.ghtm",
-   "materia": "eua-china-prorrogam-tregua-comercial-busan-seis-meses-ate-julho-2027",
-   "criado": "2026-12-23"
-  },
-  "GUEDES2026-01": {
-   "titulo": "UOL — PF indicia Paulo Guedes em operação sobre criptoativos (23/12/2026)",
-   "url": "https://noticias.uol.com.br/colunas/leticia-casado/2026/12/23/paulo-guedes-indicia-pf.htm",
-   "materia": "pf-indicia-paulo-guedes-operacao-iznop-criptoativos-onilx-contrato-108-milhoes",
-   "criado": "2026-12-23"
-  },
-  "GUEDES2026-02": {
-   "titulo": "Agência Brasil/CNN Brasil — PF indicia Paulo Guedes por suspeita de fraude com criptomoedas (23/12/2026)",
-   "url": "https://www.poanews.net.br/noticia/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
-   "materia": "pf-indicia-paulo-guedes-operacao-iznop-criptoativos-onilx-contrato-108-milhoes",
-   "criado": "2026-12-23"
-  },
-  "CREDITOSSOMBRIO2026-01": {
-   "titulo": "Diário Oficial dos Municípios de SC — segundo termo aditivo ao contrato 66/2025 de Sombrio",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9167454&r=site%2FautopublicacaoAssinado",
-   "materia": "sombrio-contrato-recuperacao-creditos-tributarios-prorrogado-dezembro-2027-compensacao-janeiro",
-   "criado": "2026-12-23"
-  },
-  "CREDITOSSOMBRIO2026-02": {
-   "titulo": "PNCP — registro do contrato 66/2025 da Prefeitura de Sombrio",
-   "url": "https://pncp.gov.br/app/contratos/82963216000117/2025/54",
-   "materia": "sombrio-contrato-recuperacao-creditos-tributarios-prorrogado-dezembro-2027-compensacao-janeiro",
-   "criado": "2026-12-23"
-  },
-  "CREDITOSSOMBRIO2026-03": {
-   "titulo": "PNCP — contrato integral 66/2025 da Prefeitura de Sombrio",
-   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82963216000117/contratos/2025/54/arquivos/1",
-   "materia": "sombrio-contrato-recuperacao-creditos-tributarios-prorrogado-dezembro-2027-compensacao-janeiro",
-   "criado": "2026-12-23"
-  },
-  "ASSISTENCIASOCIALGAIVOTA2026-01": {
-   "titulo": "Diário Oficial dos Municípios de SC — terceiro termo aditivo ao contrato 090/2024 de Balneário Gaivota",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9171835&r=site%2FautopublicacaoAssinado",
-   "materia": "balneario-gaivota-locacao-espaco-assistencia-social-praia-itapua-prorrogada-33-6-mil",
-   "criado": "2026-12-23"
-  },
-  "ASSISTENCIASOCIALGAIVOTA2026-02": {
-   "titulo": "Diário Oficial dos Municípios de SC — contrato original do espaço da assistência social (edição 4710/2024)",
-   "url": "https://s3cache.dom.sc.gov.br/edicoes/2024/12/1733944066_edicao_4710_assinada.pdf#page=184",
-   "materia": "balneario-gaivota-locacao-espaco-assistencia-social-praia-itapua-prorrogada-33-6-mil",
-   "criado": "2026-12-23"
-  },
-  "BANANICULTURASAOJOAO2026-01": {
-   "titulo": "Diário Oficial dos Municípios de SC — Decreto nº 155/2026 de São João do Sul",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9175007&r=site%2FautopublicacaoAssinado",
-   "materia": "sao-joao-do-sul-decreto-reconhece-crise-bananicultura-180-dias-sem-suspender-dividas",
-   "criado": "2026-12-24"
-  },
-  "BANANICULTURASAOJOAO2026-02": {
-   "titulo": "Epagri/Cepa — Boletim Agropecuário nº 162, de 17 de novembro de 2026",
-   "url": "https://publicacoes.epagri.sc.gov.br/ba/article/view/2688/2451",
-   "materia": "sao-joao-do-sul-decreto-reconhece-crise-bananicultura-180-dias-sem-suspender-dividas",
-   "criado": "2026-12-24"
-  },
-  "CAFECOLONIALSANTAROSA2026-01": {
-   "titulo": "Diário Oficial dos Municípios de SC — extrato do contrato nº 536/2026 de Santa Rosa do Sul",
-   "url": "https://diariomunicipal.sc.gov.br/?id=9174941&r=site%2FautopublicacaoAssinado",
-   "materia": "santa-rosa-do-sul-contrato-ampliacao-cafe-colonial-parque-eventos-266-mil",
-   "criado": "2026-12-24"
-  },
-  "INDULTO2026-01": {
-   "titulo": "UOL — Lula assina indulto de Natal e exclui presos pelo 8/1 e ligados a facções",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-assina-indulto-de-natal-e-confirma-exclusao-de-condenados-pelo-81.ghtm",
-   "materia": "lula-indulto-natal-2026-decreto-13218-exclui-bolsonaro-condenados-8-janeiro-faccoes",
-   "criado": "2026-12-23"
-  },
-  "INDULTO2026-02": {
-   "titulo": "Band — Lula assina indulto de Natal que exclui Bolsonaro, condenados do 8/1 e líderes de facções",
-   "url": "https://band.fm.br/noticia/lula-assina-indulto-de-natal-que-exclui-bolsonaro-condenados-do-8-1-e-lideres-de-faccoes",
-   "materia": "lula-indulto-natal-2026-decreto-13218-exclui-bolsonaro-condenados-8-janeiro-faccoes",
-   "criado": "2026-12-23"
-  },
-  "UCRANIA2026-02": {
-   "titulo": "CNN — Cessar-fogo de Natal começa na Ucrânia após bombardeio russo mortal",
-   "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta",
-   "materia": "cessar-fogo-natal-ucrania-russia-entra-vigor-apos-bombardeio-20-mortos",
-   "criado": "2026-12-23"
-  },
-  "UCRANIA2026-03": {
-   "titulo": "UOL — Ataques russos matam ao menos 15 na Ucrânia antes de trégua de Natal",
-   "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/ataques-russos-matam-ao-menos-14-na-ucrania-antes-de-tregua-de-natal.ghtm",
-   "materia": "cessar-fogo-natal-ucrania-russia-entra-vigor-apos-bombardeio-20-mortos",
-   "criado": "2026-12-23"
-  },
-  "PIX2026-01": {
-   "titulo": "Agência Brasil — BC comunica exposição de dados de 471 mil chaves Pix",
-   "url": "https://gazetadoparana.com.br/publico/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-   "materia": "banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo",
-   "criado": "2026-12-23"
-  },
-  "PIX2026-02": {
-   "titulo": "Viva — BC revela exposição de 471 mil chaves Pix da Neon e promete investigar",
-   "url": "https://viva.com.br/dinheiro/bc-revela-exposicao-de-471-mil-chaves-pix-da-neon-e-promete-investigar.html",
-   "materia": "banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo",
-   "criado": "2026-12-23"
-  },
-  "PRONUNCIAMENTO2026-01": {
-   "titulo": "UOL — Lula passa Natal em São Paulo e fala em rádio e TV na véspera",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-passa-natal-em-sao-paulo-e-fala-em-radio-e-tv-na-vespera.ghtm",
-   "materia": "lula-pronunciamento-rede-nacional-vespera-natal-20h30-quarto-mandato",
-   "criado": "2026-12-24"
-  },
-  "PRONUNCIAMENTO2026-02": {
-   "titulo": "Investidor10 — Na véspera de Natal, Lula vai à TV para dar pistas do quarto mandato",
-   "url": "https://investidor10.com.br/noticias/na-vespera-de-natal-lula-vai-a-tv-para-dar-pistas-do-quarto-mandato-124666/",
-   "materia": "lula-pronunciamento-rede-nacional-vespera-natal-20h30-quarto-mandato",
-   "criado": "2026-12-24"
-  },
-  "UCRANIA2026-04": {
-   "titulo": "CNN Brasil, com informações da Reuters — Ataques de drones ucranianos deixam dois mortos na Rússia durante início de cessar-fogo",
-   "url": "https://www.estadaorondonia.com/noticia/ataques-de-drones-ucranianos-deixam-dois-mortos-na-russia-durante-inicio-de-cessar-fogo",
-   "materia": "drones-ucranianos-dois-mortos-seis-feridos-rostov-bryansk-madrugada-cessar-fogo",
-   "criado": "2026-12-24"
-  },
-  "UCRANIA2026-05": {
-   "titulo": "CNN — Christmas ceasefire begins in Ukraine after deadly Russian barrage",
-   "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta",
-   "materia": "drones-ucranianos-dois-mortos-seis-feridos-rostov-bryansk-madrugada-cessar-fogo",
-   "criado": "2026-12-24"
-  },
-  "LUZ2026-01": {
-   "titulo": "ANEEL — Ano novo começa com bandeira tarifária verde em janeiro",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro",
-   "materia": "aneel-bandeira-verde-janeiro-2027-conta-luz-sem-taxa-extra",
-   "criado": "2026-12-24"
-  },
-  "LUZ2026-02": {
-   "titulo": "Reuters — Aneel anuncia bandeira verde para contas de luz em janeiro",
-   "url": "https://www.reuters.com/pt/economia/6HCHZ2DGXRNMFEKBRDHUNLHOLQ-2026-12-23/",
-   "materia": "aneel-bandeira-verde-janeiro-2027-conta-luz-sem-taxa-extra",
-   "criado": "2026-12-24"
-  },
-  "TEMPO2026-01": {
-   "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 358/2026, 24/12/2026",
-   "url": "https://defesacivil.sc.gov.br/previsao-para-os-proximos-5-dias-7/",
-   "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-   "criado": "2026-12-24"
-  },
-  "SAUDEARARANGUA2026-01": {
-   "titulo": "Prefeitura de Araranguá — telemedicina durante o fechamento das unidades de saúde, 23/12/2026",
-   "url": "https://www.instagram.com/p/DhUHj-1Kg0x/",
-   "materia": "ararangua-telemedicina-unidades-saude-fechadas-24-25-30-31-dezembro",
-   "criado": "2026-12-24"
-  },
-  "TEMPO2026-02": {
-   "titulo": "INMET — aviso amarelo de tempestade válido até 24/12/2026 às 23h59",
-   "url": "https://radaralerta.com.br/clima/aviso-tempestade-perigo-potencial-es-mg-pr-rj-23-12-2026-56807/",
-   "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-   "criado": "2026-12-24"
-  },
-  "CONANDA2026-01": {
-   "titulo": "UOL — Congresso suspende regras de atendimento a vítimas de estupro (23/12/2026)",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/congresso-suspende-regras-de-atendimento-a-vitimas-de-estupro.ghtm",
-   "materia": "congresso-suspende-resolucao-conanda-atendimento-criancas-vitimas-estupro-aborto-legal",
-   "criado": "2026-12-24"
-  },
-  "CONANDA2026-02": {
-   "titulo": "Gazeta do Paraná — Congresso suspende norma do Conanda sobre aborto a vítimas (23/12/2026)",
-   "url": "https://gazetadoparana.com.br/publico/camara-e-senado-aprovam-suspensao-de-norma-que-orientava-interrupcao-de-gestacao-por-violencia",
-   "materia": "congresso-suspende-resolucao-conanda-atendimento-criancas-vitimas-estupro-aborto-legal",
-   "criado": "2026-12-24"
-  },
-  "CUBA2026-01": {
-   "titulo": "UOL — Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio (23/12/2026)",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/brasil-ve-ameaca-a-paz-em-exercicios-dos-eua-perto-de-cuba.ghtm",
-   "materia": "brasil-repudia-ameacas-eua-cuba-itamaraty-exercicios-militares-tragedia-humanitaria",
-   "criado": "2026-12-24"
-  },
-  "CUBA2026-02": {
-   "titulo": "PressBR — Brasil repudia declarações de autoridades dos EUA que sugerem intervenção em Cuba, com a nota do Itamaraty na íntegra (23/12/2026)",
-   "url": "https://pressbr.com.br/2026/12/23/brasil-repudia-declaracoes-de-autoridades-dos-eua-que-sugerem-intervencao-em-cuba/",
-   "materia": "brasil-repudia-ameacas-eua-cuba-itamaraty-exercicios-militares-tragedia-humanitaria",
-   "criado": "2026-12-24"
-  },
-  "BRB2026-01": {
-   "titulo": "Agência Brasil — Câmara do DF aprova em 1º turno estatal para socorrer BRB (23/12/2026)",
-   "url": "https://evanews.com.br/noticia/camara-do-df-aprova-em-1-turno-estatal-para-socorrer-brb-rfmyxq",
-   "materia": "camara-df-aprova-estatal-socorrer-brb-24-bilhoes-caixa-3-bilhoes",
-   "criado": "2026-12-24"
-  },
-  "BRB2026-02": {
-   "titulo": "UOL Economia — Câmara do DF aprova criação de estatal para assumir as obrigações do BRB (23/12/2026)",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/camara-do-df-aprova-estatal-para-assumir-obrigacoes-do-brb.ghtm",
-   "materia": "camara-df-aprova-estatal-socorrer-brb-24-bilhoes-caixa-3-bilhoes",
-   "criado": "2026-12-24"
-  },
-  "CINEMASOMBRIO2026-01": {
-   "titulo": "Cine Mais Arte Sombrio — programação de 25 a 30/12/2026",
-   "url": "https://www.instagram.com/p/DhT0EoAlmM6/",
-   "materia": "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds",
-   "criado": "2026-12-24"
-  },
-  "NATALMORROGRANDE2026-01": {
-   "titulo": "Prefeitura de Morro Grande — resultado da II Edição do Concurso de Decoração Natalina, 24/12/2026",
-   "url": "https://www.instagram.com/reel/DhU5O8rBDj1/",
-   "materia": "morro-grande-concurso-decoracao-natalina-resultado-premios-3-1-mil",
-   "criado": "2026-12-24"
-  },
-  "NATALMORROGRANDE2026-02": {
-   "titulo": "Regulamento do Concurso Municipal de Decoração Natalina de Morro Grande — segunda edição (DOM/SC)",
-   "url": "https://s3cache.dom.sc.gov.br/atos/2026/11/1794939498_regulamento__casa_decorada_natalina_2_edio.pdf",
-   "materia": "morro-grande-concurso-decoracao-natalina-resultado-premios-3-1-mil",
-   "criado": "2026-12-24"
-  },
-  "PORTICO2026-01": {
-   "titulo": "Contrato nº 90/2026 — iluminação cênica do pórtico de Timbé do Sul (DOM/SC)",
-   "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/07/1784319480_contrato_90_2026.pdf",
-   "materia": "timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285",
-   "criado": "2026-12-24"
-  },
-  "CORAL2026-01": {
-   "titulo": "Céu de Santo Amaro — Coral Vozes do Santuário, especial de Natal (YouTube)",
-   "url": "https://www.youtube.com/watch?v=ay7HO9WKFMI",
-   "materia": "ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos",
-   "criado": "2026-12-24"
-  },
-  "TURVO2026-02": {
-   "titulo": "Contrato nº 172/2026 — construção de 20 moradias do Casa Catarina em Turvo (DOM/SC, edição 5326, p. 521)",
-   "url": "https://static.dom.sc.gov.br/atos/9171823",
-   "materia": "turvo-casa-catarina-20-moradias-contrato-1-98-milhao",
-   "criado": "2026-12-24"
-  },
-  "TURVO2026-03": {
-   "titulo": "Programa Casa Catarina — Governo de Santa Catarina (regras gerais)",
-   "url": "https://www.casacatarina.sc.gov.br/",
-   "materia": "turvo-casa-catarina-20-moradias-contrato-1-98-milhao",
-   "criado": "2026-12-24"
-  },
-  "MELEIRO2026-01": {
-   "titulo": "Aditivo nº 001/2026 ao contrato nº 065/2026 — serviços da APAE de Meleiro (DOM/SC, edição 5326, p. 278)",
-   "url": "https://static.dom.sc.gov.br/atos/9172695",
-   "materia": "meleiro-apae-servicos-mantidos-2027-aditivo",
-   "criado": "2026-12-24"
-  },
-  "ERMO2026-01": {
-   "titulo": "Lei nº 637/2026 de Ermo — quarta alteração do contrato do CISAMREC, saúde digital (DOM/SC, edição 5326, p. 108)",
-   "url": "https://static.dom.sc.gov.br/atos/9172225",
-   "materia": "ermo-lei-637-cisamrec-saude-digital-telemedicina",
-   "criado": "2026-12-24"
-  },
-  "FOGOS2026-01": {
-   "titulo": "Lei Estadual nº 19.764/2026 — proibição de fogos de estampido em SC (Alesc)",
-   "url": "https://leis.alesc.sc.gov.br/ato-normativo/53931/documento",
-   "materia": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764",
-   "criado": "2026-12-24"
-  },
-  "TEMPO2026-03": {
-   "titulo": "INMET — aviso amarelo de tempestade válido no Natal, 25/12/2026 até as 23h59",
-   "url": "https://radaralerta.com.br/clima/aviso-tempestade-perigo-potencial-rs-sc-25-12-2026-56837/",
-   "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-   "criado": "2026-12-24"
-  },
-  "CINEMASOMBRIO2026-02": {
-   "titulo": "Cine Mais Arte Sombrio — aviso de fechamento na véspera de Natal, 24/12/2026",
-   "url": "https://www.instagram.com/p/DhVHJ6pFogC/",
-   "materia": "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds",
-   "criado": "2026-12-24"
-  },
-  "CERSUL2026-01": {
-   "titulo": "Sistema OCESC — CERSUL encerra a programação Energia do Natal em Morro Grande, 24/12/2026",
-   "url": "https://www.sistemaocesc.coop.br/noticias/cersul-energia-do-natal-morro-grande-encerramento",
-   "materia": "energia-natal-cersul-morro-grande-sabado-19-dezembro",
-   "criado": "2026-12-24"
-  },
-  "STF2026-01": {
-   "titulo": "Grupo ameaçou matar ministros e destruir sede do STF, diz Fachin — UOL",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/grupo-ameacou-matar-ministros-e-destruir-sede-do-stf-diz-fachin.ghtm",
-   "materia": "fachin-grupo-ameacou-matar-ministros-destruir-stf-operacao-ante-impetum-15-investigados",
-   "criado": "2026-12-24"
-  },
-  "STF2026-02": {
-   "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário — Agência Brasil",
-   "url": "https://atribuna.jor.br/fachin-ameacas-a-membros-do-stf-afrontam-independencia-do-judiciario/",
-   "materia": "fachin-grupo-ameacou-matar-ministros-destruir-stf-operacao-ante-impetum-15-investigados",
-   "criado": "2026-12-24"
-  },
-  "PARAGUAI2026-01": {
-   "titulo": "Chuvas deixam 20 mortos e presidente do Paraguai decreta catástrofe — UOL",
-   "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/chuvas-deixam-20-mortos-e-levam-paraguai-a-decretar-catastrofe.ghtm",
-   "materia": "paraguai-decreta-catastrofe-climatica-120-dias-enchentes-200-mil-afetados-el-nino",
-   "criado": "2026-12-24"
-  },
-  "PARAGUAI2026-02": {
-   "titulo": "South America battles deadly floods as El Niño threatens more heavy rain — Reuters",
-   "url": "https://www.reuters.com/business/environment/south-america-battles-deadly-floods-el-nio-threatens-more-heavy-rain-2026-12-23/",
-   "materia": "paraguai-decreta-catastrofe-climatica-120-dias-enchentes-200-mil-afetados-el-nino",
-   "criado": "2026-12-24"
-  },
-  "NVIDIA2026-01": {
-   "titulo": "Nvidia chips found inside Iranian drones used to attack US forces — Fox News, com reportagem do New York Times",
-   "url": "https://foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-   "materia": "chips-nvidia-drones-iranianos-atacaram-forcas-eua-contrabando-embargo-1995",
-   "criado": "2026-12-24"
-  },
-  "NVIDIA2026-02": {
-   "titulo": "Chips da Nvidia são achados em drones iranianos, diz NYT — Radar Digital",
-   "url": "https://www.radardigital.ai/artigos/nvidia-jetson-thor-drones-iranianos/",
-   "materia": "chips-nvidia-drones-iranianos-atacaram-forcas-eua-contrabando-embargo-1995",
-   "criado": "2026-12-24"
-  },
-  "CEIA2026-02": {
-   "titulo": "Anvisa — Ceias de fim de ano: dicas para evitar problemas com a comida, 23/12/2026",
-   "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/ceias-de-fim-de-ano-dicas-da-anvisa-para-evitar-problemas-com-a-comida-e-ter-uma-noite-feliz",
-   "materia": "ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas",
-   "criado": "2026-12-24"
-  },
-  "PEDAGIO2026-01": {
-   "titulo": "Procon/SC — limites de fila nos pedágios e direitos dos motoristas nas viagens de fim de ano, 23/12/2026",
-   "url": "https://www.contextosc.com.br/noticia/procon-sc-orienta-sobre-limites-de-fila-nos-pedagios-e-direitos-dos-motoristas-nas-viagens-de-fim-de-ano",
-   "materia": "pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon",
-   "criado": "2026-12-24"
-  },
-  "NATALTORRES2026-01": {
-   "titulo": "Prefeitura de Torres — Papai Noel nos Bairros na Avenida José Bonifácio, noite de 22/12/2026",
-   "url": "https://www.instagram.com/reel/DhVSyUtBIMC/",
-   "materia": "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao",
-   "criado": "2026-12-24"
-  },
-  "ESCALA2026-01": {
-   "titulo": "NSC e ND e a redistribuição de horas na jornada 5x2 (SJSC)",
-   "url": "https://sjsc.org.br/15/12/2026/nsc-e-nd-atropelam-jornada-5x2-e-impoem-redistribuicao-de-horas-aos-jornalistas/",
-   "materia": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
-   "criado": "2026-12-24"
-  },
-  "ESCALA2026-02": {
-   "titulo": "Comunicado das entidades patronais sobre a EC 141/2026 e as jornadas de jornalistas e radialistas (ABERT)",
-   "url": "https://www.abert.org.br/site/comunicacaoabert/noticias/comunicado-sobre-a-emenda-constitucional-no-141-2026-jornadas-semanais-de-jornalistas-e-radialistas",
-   "materia": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
-   "criado": "2026-12-24"
-  },
-  "ESCALA2026-03": {
-   "titulo": "Mesa de mediação sobre a jornada dos jornalistas após audiência com a FENAJ (FENAJ)",
-   "url": "https://fenaj.org.br/apos-audiencia-com-a-fenaj-ministro-luiz-marinho-propoe-mesa-de-mediacao-sobre-a-jornada-dos-jornalistas/",
-   "materia": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
-   "criado": "2026-12-24"
-  },
-  "LOTEAMENTO2026-01": {
-   "titulo": "Prefeitura de Balneário Arroio do Silva — deferimento do loteamento Morro dos Conventos Zona Nobre, 24/12/2026",
-   "url": "https://www.instagram.com/reel/DhVXK8dNwuU/",
-   "materia": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido",
-   "criado": "2026-12-24"
-  },
-  "LOTEAMENTO2026-02": {
-   "titulo": "IMA/SC — audiência pública do RIMA do Loteamento Zona Nobre, Weber Participações, processo URB/28559/CRS",
-   "url": "https://www.ima.sc.gov.br/ima-informar-sobre-audiencia-publica-para-apresentacao-do-rima-de-loteamento-em-balneario-arroio-do-silva/",
-   "materia": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido",
-   "criado": "2026-12-24"
-  },
-  "MOTOVERAO2027-01": {
-   "titulo": "Prefeitura de Balneário Arroio do Silva — shows do 1º Moto Verão anunciados em 24/12/2026",
-   "url": "https://www.instagram.com/p/DhVT39_hd14/",
-   "materia": "arroio-do-silva-1-moto-verao-30-janeiro-2027-centro",
-   "criado": "2026-12-24"
-  },
-  "PATERNIDADE2026-01": {
-   "titulo": "Gazeta do Paraná — Licença-paternidade: 10 dias em 2027, até 20 em 2029",
-   "url": "https://gazetadoparana.com.br/publico/licenca-paternidade-sera-de-10-dias-a-partir-de-1-de-janeiro-de-2027",
-   "materia": "licenca-paternidade-dobra-10-dias-2027-chega-20-dias-2029-decreto-lula",
-   "criado": "2026-12-24"
-  },
-  "PATERNIDADE2026-02": {
-   "titulo": "Mundo BA — Licença-paternidade será ampliada gradualmente até 20 dias a partir de 2029",
-   "url": "https://mundoba.com.br/politica/licenca-paternidade-sera-ampliada-gradualmente-ate-20-dias-a-partir-de-2029/",
-   "materia": "licenca-paternidade-dobra-10-dias-2027-chega-20-dias-2029-decreto-lula",
-   "criado": "2026-12-24"
-  },
-  "PAQUISTAO2026-01": {
-   "titulo": "Associated Press — Ataques paquistaneses no Afeganistão",
-   "url": "https://mendel-dev.dev-ext.britannica.com/news/7798/dd9fcdd4d49f620ac556dcf2e74ca467",
-   "materia": "paquistao-bombardeia-afeganistao-onu-confirma-oito-civis-mortos-cabul-retalia",
-   "criado": "2026-12-24"
-  },
-  "PAQUISTAO2026-02": {
-   "titulo": "Stillwater Local News — ONU confirma civis mortos e retaliação afegã",
-   "url": "https://stillwaterlocalnews.com/2026/12/24/pakistani-airstrikes-kill-civilians-eastern-afghanistan-retaliatory-raid/",
-   "materia": "paquistao-bombardeia-afeganistao-onu-confirma-oito-civis-mortos-cabul-retalia",
-   "criado": "2026-12-24"
-  },
-  "PETROLEO2026-02": {
-   "titulo": "SBA1 — DOU oficializa prorrogação do imposto de 12% sobre exportações de petróleo",
-   "url": "https://n.sba1.com/noticias/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo",
-   "materia": "imposto-12-por-cento-exportacao-petroleo-prorrogado-60-dias-dou-janeiro-2027",
-   "criado": "2026-12-24"
-  },
-  "PETROLEO2026-03": {
-   "titulo": "Agência Brasil — Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-   "url": "https://www.evanews.com.br/noticia/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-tez7n2",
-   "materia": "imposto-12-por-cento-exportacao-petroleo-prorrogado-60-dias-dou-janeiro-2027",
-   "criado": "2026-12-24"
-  },
-  "GASDOPOVO2027-01": {
-   "titulo": "Governo Federal — Gás do Povo completa um ano com 15 milhões de famílias",
-   "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/gas-do-povo-completa-um-ano-com-15-milhoes-de-familias-beneficiarias-em-todo-o-brasil",
-   "materia": "gas-do-povo-vale-10-janeiro-2027-quem-recebe-como-consultar",
-   "criado": "2026-12-24"
-  },
-  "GASDOPOVO2027-02": {
-   "titulo": "UOL Economia — Gás do Povo libera novos vales; veja quem tem direito ao botijão",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/10/gas-do-povo-libera-novos-vales-hoje-veja-quem-tem-direito-ao-botijao.ghtm",
-   "materia": "gas-do-povo-vale-10-janeiro-2027-quem-recebe-como-consultar",
-   "criado": "2026-12-24"
-  },
-  "BOLSAFAMILIA2027-01": {
-   "titulo": "Alô Alô Bahia — Bolsa Família 2027: pagamentos de janeiro devem começar no dia 18",
-   "url": "https://aloalobahia.com/noticias/2026/12/23/bolsa-familia-2027-pagamentos-de-janeiro-devem-comecar-no-dia-18-veja-valores-e-calendario/",
-   "materia": "gas-do-povo-vale-10-janeiro-2027-quem-recebe-como-consultar",
-   "criado": "2026-12-24"
-  },
-  "CALOR2026-03": {
-   "titulo": "Defesa Civil SC — Onda de calor com temperaturas extremas persiste até sábado (26), aviso nº 228/2026 de 24/12",
-   "url": "https://defesacivil.sc.gov.br/onda-de-calor-com-temperaturas-extremas-persiste-ate-o-proximo-sabado-26/",
-   "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-   "criado": "2026-12-24"
-  },
-  "TEMPO2026-04": {
-   "titulo": "Defesa Civil SC — Temporais isolados entre a tarde e a noite desta quinta (24), aviso nº 226/2026",
-   "url": "https://defesacivil.sc.gov.br/atualizacao-temporais-isolados-entre-a-tarde-e-noite-desta-quinta-feira-24/",
-   "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-   "criado": "2026-12-24"
+  "_sobre": "Registro versionado do encurtador próprio de fontes do Portal LivreSom (ordem do Maikon, 2026-12-23). Formato sequencial por assunto/ano: fonte.livresom.com/ASSUNTOANO-NN (ex.: /IPTU2027-01; outra matéria do assunto: /IPTU2027-02). Corrigir destino = editar aqui, num lugar só, sem tocar nas matérias. Slug nunca reutilizado para outra fonte.",
+  "links": {
+    "IPTU2027-01": {
+      "criado": "2026-12-23",
+      "materia": "balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica",
+      "titulo": "Prefeitura de Balneário Gaivota — Decreto nº 094/2026, Calendário Fiscal 2027 (DOM/SC, ato 9025557)",
+      "url": "https://staticdom.consorciociga.gov.br/?r=pesquisa/entidade&id=32&data=2026-12-08"
+    },
+    "ESCOLAR2027-01": {
+      "titulo": "Prefeitura de Balneário Gaivota — Pregão Eletrônico RPPE23/2026, materiais escolares (Portal de Compras Públicas, edital e anexos)",
+      "url": "https://www.portaldecompraspublicas.com.br/processos/sc/prefeitura-municipal-de-balneario-gaivota-1284/rpe-rppe23-2026-2026-533449",
+      "materia": "balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-propostas-11-janeiro",
+      "criado": "2026-12-23"
+    },
+    "UNESCVOLEI2026-01": {
+      "titulo": "Agecom/Unesc — Unesc Vôlei x Chapecó (imagens e sonoras)",
+      "url": "https://drive.google.com/drive/folders/1b-ICWN6QQ3l1Xg5rfJIiBiQCycShn1GB",
+      "materia": "criciuma-unesc-volei-vence-chapeco-3x1-superliga-b",
+      "criado": "2026-12-23"
+    },
+    "CALOR2026-01": {
+      "titulo": "Defesa Civil SC — Onda de calor segue até sábado (26), aviso nº 228/2026",
+      "url": "https://defesacivil.sc.gov.br/onda-de-calor-segue-ate-o-proximo-sabado-26/",
+      "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
+      "criado": "2026-12-23"
+    },
+    "POSSE2027-01": {
+      "titulo": "UOL — Operação mira grupo que planejava ataque antes de posse de Lula; homem é preso com explosivos",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/homem-e-preso-com-explosivos-em-acao-contra-grupo-extremista-em-sp.htm",
+      "materia": "operacao-ante-impetum-rede-planejava-ataques-brasilia-posse-lula-dois-presos",
+      "criado": "2026-12-23"
+    },
+    "PERU2026-01": {
+      "titulo": "UOL — Sobe para 34 total de mortos em deslizamento no Peru; 10 mil estão isolados",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/deslizamento-mata-34-no-peru-e-deixa-mais-de-10-mil-isolados.ghtm",
+      "materia": "deslizamento-peru-34-mortos-10-mil-isolados-rodovia-brasil-puno",
+      "criado": "2026-12-23"
+    },
+    "PETROLEO2026-01": {
+      "titulo": "Reuters — Oil prices fall after Trump says no immediate plan on Iran",
+      "url": "https://wdsm710.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/",
+      "materia": "petroleo-brent-cai-27-trump-sem-plano-imediato-ataque-ira",
+      "criado": "2026-12-23"
+    },
+    "ESTAGIO2026-01": {
+      "titulo": "Prefeitura de Sombrio — extrato do Contrato nº 90/2026, programa de estágios com o CIEE/SC (DOM/SC, ato 9161809)",
+      "url": "https://static.dom.sc.gov.br/atos/9161809",
+      "materia": "sombrio-contrata-ciee-programa-estagios-contrato-90-2026",
+      "criado": "2026-12-23"
+    },
+    "ESTAGIO2026-02": {
+      "titulo": "Portal Nacional de Contratações Públicas — contratação DL 142/2026 e Contrato nº 90/2026 de Sombrio com o CIEE/SC",
+      "url": "https://pncp.gov.br/app/editais/82963216000117/2026/125",
+      "materia": "sombrio-contrata-ciee-programa-estagios-contrato-90-2026",
+      "criado": "2026-12-23"
+    },
+    "RECICLO2026-01": {
+      "titulo": "RECICLO Química — site oficial",
+      "url": "https://www.reciclo.biz/news.php",
+      "materia": "morro-da-fumaca-reciclo-quimica-2-milhoes-litros-solventes-2026",
+      "criado": "2026-12-23"
+    },
+    "ATA2026-01": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina — 1º Termo Aditivo à Ata de Registro de Preços nº 28/2026, Prefeitura de Sombrio (ato 9167422, 23/12/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/12/1797943664_20052d442caa_publicacaodaretroterra22.pdf",
+      "materia": "sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra",
+      "criado": "2026-12-23"
+    },
+    "ATA2026-02": {
+      "titulo": "Portal Nacional de Contratações Públicas (PNCP) — contratação da Prefeitura de Sombrio que originou a Ata nº 28/2026",
+      "url": "https://pncp.gov.br/app/editais/82963216000117/2026/126",
+      "materia": "sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra",
+      "criado": "2026-12-23"
+    },
+    "ATA2026-03": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina — extrato do Contrato nº 54/2026/PMBG, adesão de Balneário Gaivota à Ata nº 028/2026 de Sombrio para seixo rolado (29/06/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/06/1782829083_extrato_de_cont._n_0542026_pref.pdf",
+      "materia": "sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra",
+      "criado": "2026-12-23"
+    },
+    "CREDITO2027-01": {
+      "titulo": "Prefeitura de Criciúma — Criciúma + Crédito disponibilizará 70 vagas para MEIs em janeiro de 2027 (21/12/2026)",
+      "url": "https://criciuma.sc.gov.br/noticia/criciuma-credito-disponibilizara-70-vagas-para-meis-em-janeiro-de-2027/20186",
+      "materia": "criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027",
+      "criado": "2026-12-23"
+    },
+    "SCFV2026-01": {
+      "titulo": "Prefeitura de Torres — SCFV realiza atividades especiais de fim de ano com a Aldeia Nhu Porã (23/12/2026)",
+      "url": "https://www.instagram.com/p/DhTHULnh1Z5/",
+      "materia": "torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua",
+      "criado": "2026-12-23"
+    },
+    "SCFV2026-02": {
+      "titulo": "Prefeitura de Torres — Secretaria de Assistência Social e Direitos Humanos, Carta de Serviços (SCFV/CRAS)",
+      "url": "https://torres.rs.gov.br/secretarias/secretaria-de-assistencia-social-e-direitos-humanos/",
+      "materia": "torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua",
+      "criado": "2026-12-23"
+    },
+    "ALDIR2026-01": {
+      "titulo": "Prefeitura de Araranguá — Comunicado oficial do Conselho Municipal de Política Cultural sobre o resultado final da habilitação da Lei Aldir Blanc (23/12/2026)",
+      "url": "https://www.instagram.com/p/DhTEQBmKsa7/",
+      "materia": "ararangua-aldir-blanc-resultado-preliminar-1-fase",
+      "criado": "2026-12-23"
+    },
+    "QUAEST2026-01": {
+      "titulo": "UOL — Quaest: aprovação do governo Lula",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/aprovacao-governo-lula-quaest.ghtm",
+      "materia": "quaest-aprovacao-lula-47-desaprovacao-45-fecha-2026",
+      "criado": "2026-12-23"
+    },
+    "ISRAEL2026-01": {
+      "titulo": "UOL — Trump quer fim da ajuda financeira dos EUA a Israel",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/trump-quer-fim-de-ajuda-a-israel-e-nao-preve-ataque-imediato-ao-ira.ghtm",
+      "materia": "trump-fim-ajuda-militar-israel-38-bilhoes-ano-eisenkot",
+      "criado": "2026-12-23"
+    },
+    "BOLSA2026-01": {
+      "titulo": "UOL Economia — Dólar cede e Bolsa sobe após equipe da Fazenda",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-bolsa-abre-hoje-23-de-dezembro-de-2026.ghtm",
+      "materia": "ibovespa-sobe-dolar-cede-565-equipe-fazenda-trabuco",
+      "criado": "2026-12-23"
+    },
+    "COOPERJA2026-01": {
+      "titulo": "COOPERJA — site oficial",
+      "url": "https://www.cooperja.com.br",
+      "materia": "jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas",
+      "criado": "2026-12-23"
+    },
+    "CEIA2026-01": {
+      "titulo": "CDL Criciúma — site oficial",
+      "url": "https://www.cdlcri.com.br",
+      "materia": "criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio",
+      "criado": "2026-12-23"
+    },
+    "ARROIO31ANOS2026-01": {
+      "titulo": "Prefeitura de Balneário Arroio do Silva — site oficial",
+      "url": "https://www.arroiodosilva.sc.gov.br",
+      "materia": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central",
+      "criado": "2026-12-23"
+    },
+    "LIRACELESTE2026-01": {
+      "titulo": "Prefeitura de Araranguá — site oficial",
+      "url": "https://www.ararangua.sc.gov.br",
+      "materia": "ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz",
+      "criado": "2026-12-23"
+    },
+    "CONTASMARACAJA2026-01": {
+      "titulo": "TCE/SC — Tribunal de Contas de Santa Catarina",
+      "url": "https://www.tcesc.tc.br",
+      "materia": "maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026",
+      "criado": "2026-12-23"
+    },
+    "PROFESSOR2026-01": {
+      "titulo": "Resolução nº 033/2026 — Prêmio Professor Nota 10 (Câmara de Sombrio, DOM/SC)",
+      "url": "https://diariomunicipal.sc.gov.br/?q=id:9165007",
+      "materia": "sombrio-camara-cria-premio-professor-nota-10-educacao-transforma",
+      "criado": "2026-12-23"
+    },
+    "CAMARASOMBRIO2026-01": {
+      "titulo": "Decreto Legislativo nº 16/2026 — ponto facultativo da Câmara de Sombrio (DOM/SC)",
+      "url": "https://staticdom.consorciociga.gov.br/atos/9164402",
+      "materia": "sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11",
+      "criado": "2026-12-23"
+    },
+    "SAUDETORRES2026-01": {
+      "titulo": "Prefeitura de Torres — emenda de R$ 100 mil para equipamentos de saúde",
+      "url": "https://torres.rs.gov.br/2026/12/23/mais-investimentos-na-saude-prefeito-delci-dimer-recebe-diretora-do-crm-e-oficio-de-emenda-parlamentar-de-r-100-mil-para-torres/",
+      "materia": "torres-emenda-100-mil-equipamentos-saude-2027-patricia-alba",
+      "criado": "2026-12-23"
+    },
+    "VITRINES2026-01": {
+      "titulo": "Portal Litoral Sul — CDL Araranguá entrega premiação do Concurso de Vitrines de Natal (22/12/2026)",
+      "url": "https://portallitoralsul.com.br/noticia/60036/cdl-ararangua-entrega-premiacao-aos-vencedores-da-primeira-edicao-do-concurso-de-vitrines",
+      "materia": "ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro",
+      "criado": "2026-12-23"
+    },
+    "CALOR2026-02": {
+      "titulo": "UOL — Onda de calor põe 16 estados e DF em alerta vermelho do Inmet no Natal",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/onda-de-calor-aviso-de-grande-perigo-atinge-12-estados-e-df-veja-lista.ghtm",
+      "materia": "onda-calor-alerta-vermelho-inmet-16-estados-df-natal-ate-28-dezembro",
+      "criado": "2026-12-23"
+    },
+    "UCRANIA2026-01": {
+      "titulo": "Reuters — Ucrânia pronta para prorrogar cessar-fogo além das festas, diz Zelenskiy ao Axios",
+      "url": "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/",
+      "materia": "zelenskiy-propoe-prorrogar-cessar-fogo-ucrania-russia-alem-8-janeiro",
+      "criado": "2026-12-23"
+    },
+    "CARNE2026-01": {
+      "titulo": "Notícias Agrícolas — Preço da carne bovina brasileira exportada sobe 21,6% em dezembro (Secex)",
+      "url": "https://www.noticiasagricolas.com.br/noticias/carnes/433420-preco-da-carne-bovina-brasileira-exportada-sobe-21-6-e-impulsiona-faturamento-em-dezembro.html",
+      "materia": "carne-bovina-exportacao-preco-sobe-216-dezembro-us-1311-bilhao-secex",
+      "criado": "2026-12-23"
+    },
+    "PONTEPENSIL2026-01": {
+      "titulo": "Prefeitura de Torres — novas regras para uso da Ponte Pênsil e horários de interdição (aditamento do TAC, 15/12/2025)",
+      "url": "https://torres.rs.gov.br/2025/12/15/novas-regras-para-uso-da-ponte-pensil-saiba-quando-sera-proibida-a-passagem/",
+      "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
+      "criado": "2026-12-23"
+    },
+    "PONTEPENSIL2026-02": {
+      "titulo": "Rádio Maristela — entrevista com o prefeito de Torres e confirmação dos bloqueios da Ponte Pênsil (23/12/2026)",
+      "url": "https://www.radiomaristela.com.br/noticias/torres-tera-mais-40-cameras-de-seguranca-com-reconhecimento-facial-por-meio-do-programa-rs-atento",
+      "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
+      "criado": "2026-12-23"
+    },
+    "PONTEPENSIL2026-03": {
+      "titulo": "Correio do Povo — Ponte Pênsil entre Torres e Passo de Torres volta a preocupar usuários por problemas de conservação (23/12/2026)",
+      "url": "https://www.correiodopovo.com.br/verao/ponte-pensil-entre-torres-e-passo-de-torres-volta-a-preocupar-usuarios-por-problemas-de-conservacao-1.1774287",
+      "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
+      "criado": "2026-12-23"
+    },
+    "PONTEPENSIL2026-04": {
+      "titulo": "Wikimedia Commons — vista do Rio Mampituba em Torres, foto de arquivo de 2006 de Bruno da Silva Lessa, CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Brazil-RS-Torres-200601.jpg",
+      "materia": "torres-passo-de-torres-ponte-pensil-bloqueios-natal-reveillon-horarios",
+      "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-01": {
+      "titulo": "UOL Economia — Dólar cai a R$ 5,65 e Bolsa sobe após anúncio da nova equipe da Fazenda (23/12/2026)",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-02": {
+      "titulo": "Times Brasil/CNBC — Ibovespa sobe 0,63% e dólar cai a R$ 5,65 após anúncio da equipe econômica de Trabuco (23/12/2026)",
+      "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-sobe-063-e-dolar-cai-a-r-565-apos-anuncio-da-equipe-economica-de-trabuco/",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-03": {
+      "titulo": "IBGE — IPCA-15 é de 0,67% em dezembro e fecha 2026 em 5,08%",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
+    },
+    "FINANCEIRO2026-04": {
+      "titulo": "Reuters — Petróleo fecha em queda de mais de 3% após Trump descartar ação militar imediata contra o Irã (23/12/2026)",
+      "url": "https://www.reuters.com/pt/economia/BDNK4MVDJFK7PHWPBUOXH4AKIQ-2026-12-23/",
+      "materia": "financeiro-23-dezembro-2026-ibovespa-sobe-063-dolar-56476-petroleo-9065",
+      "criado": "2026-12-23"
+    },
+    "PREFSOMBRIO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Decreto nº 151/2026 da Prefeitura de Sombrio, ato 9173130 (listado em 23/12/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9173130&r=site%2FautopublicacaoAssinado",
+      "materia": "sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona",
+      "criado": "2026-12-23"
+    },
+    "PREFSOMBRIO2026-02": {
+      "titulo": "Wikimedia Commons — Avenida Getúlio Vargas em Sombrio, foto de arquivo de novembro de 2016 de Gustavo, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cal%C3%A7ad%C3%A3o_de_sombrio_(foto_de_drone).jpg",
+      "materia": "sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona",
+      "criado": "2026-12-23"
+    },
+    "TURVO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Decreto nº 125/2026 da Prefeitura de Turvo, ato 9174088 (23/12/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9174088&r=site%2FautopublicacaoAssinado",
+      "materia": "turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro",
+      "criado": "2026-12-23"
+    },
+    "GESTAOGAIVOTA2026-01": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — aviso do Pregão Eletrônico nº 22/2026 da Prefeitura de Balneário Gaivota, sistemas de gestão municipal em nuvem, ato 9174856 (23/12/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9174856&r=site%2FautopublicacaoAssinado",
+      "materia": "balneario-gaivota-pregao-sistemas-gestao-nuvem-1-217-milhao-propostas-14-janeiro",
+      "criado": "2026-12-23"
+    },
+    "SEGURANCAGAIVOTA2026-01": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — homologação e adjudicação do Pregão Eletrônico nº 21/2026 da Prefeitura de Balneário Gaivota, segurança privada para eventos, ato 9173755 (23/12/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9173755&r=site%2FautopublicacaoAssinado",
+      "materia": "balneario-gaivota-pregao-vigilantes-eventos-sessao-18-dezembro",
+      "criado": "2026-12-23"
+    },
+    "CISAMESC2026-01": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Resolução nº 021/2026 do CISAMESC, recesso administrativo, ato 9172548 (23/12/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9172548&r=site%2FautopublicacaoAssinado",
+      "materia": "cisamesc-recesso-administrativo-24-dezembro-1-janeiro-turno-unico-janeiro",
+      "criado": "2026-12-23"
+    },
+    "CISAMESC2026-02": {
+      "titulo": "Diário Oficial dos Municípios de Santa Catarina (DOM/SC) — Resolução nº 022/2026 do CISAMESC, expediente em turno único, ato 9172603 (23/12/2026)",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9172603&r=site%2FautopublicacaoAssinado",
+      "materia": "cisamesc-recesso-administrativo-24-dezembro-1-janeiro-turno-unico-janeiro",
+      "criado": "2026-12-23"
+    },
+    "MARACAJAFIMDEANO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — Decreto 204/2026 de Maracajá",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9174401&r=site%2FautopublicacaoAssinado",
+      "materia": "maracaja-ponto-facultativo-24-31-dezembro-ambulancia-24h-pronto-atendimento",
+      "criado": "2026-12-23"
+    },
+    "CREDENCIAMENTOARROIO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — aviso de credenciamento de artistas do Arroio do Silva",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9174008&r=site%2FautopublicacaoAssinado",
+      "materia": "balneario-arroio-silva-credenciamento-artistas-coletivos-ate-dezembro-2027",
+      "criado": "2026-12-23"
+    },
+    "MINISTROS2026-01": {
+      "titulo": "Presidência da República — Nota à imprensa sobre os ministros do quarto mandato (23/12/2026)",
+      "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/nota-a-imprensa-4",
+      "materia": "lula-confirma-dez-ministros-quarto-mandato-camilo-casa-civil-rui-costa-minas-energia",
+      "criado": "2026-12-23"
+    },
+    "MINISTROS2026-02": {
+      "titulo": "UOL — Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato (23/12/2026)",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm",
+      "materia": "lula-confirma-dez-ministros-quarto-mandato-camilo-casa-civil-rui-costa-minas-energia",
+      "criado": "2026-12-23"
+    },
+    "BUSAN2026-01": {
+      "titulo": "Reuters — EUA e China prorrogam trégua comercial de Busan por seis meses (23/12/2026)",
+      "url": "https://www.reuters.com/pt/mundo/WCIWRVLRAFPFFE3Z3PGNC45WJY-2026-12-23/",
+      "materia": "eua-china-prorrogam-tregua-comercial-busan-seis-meses-ate-julho-2027",
+      "criado": "2026-12-23"
+    },
+    "BUSAN2026-02": {
+      "titulo": "UOL Economia — EUA e China prorrogam trégua comercial até julho de 2027 (23/12/2026)",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/eua-e-china-prorrogam-tregua-comercial-ate-julho-de-2027.ghtm",
+      "materia": "eua-china-prorrogam-tregua-comercial-busan-seis-meses-ate-julho-2027",
+      "criado": "2026-12-23"
+    },
+    "GUEDES2026-01": {
+      "titulo": "UOL — PF indicia Paulo Guedes em operação sobre criptoativos (23/12/2026)",
+      "url": "https://noticias.uol.com.br/colunas/leticia-casado/2026/12/23/paulo-guedes-indicia-pf.htm",
+      "materia": "pf-indicia-paulo-guedes-operacao-iznop-criptoativos-onilx-contrato-108-milhoes",
+      "criado": "2026-12-23"
+    },
+    "GUEDES2026-02": {
+      "titulo": "Agência Brasil/CNN Brasil — PF indicia Paulo Guedes por suspeita de fraude com criptomoedas (23/12/2026)",
+      "url": "https://www.poanews.net.br/noticia/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
+      "materia": "pf-indicia-paulo-guedes-operacao-iznop-criptoativos-onilx-contrato-108-milhoes",
+      "criado": "2026-12-23"
+    },
+    "CREDITOSSOMBRIO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — segundo termo aditivo ao contrato 66/2025 de Sombrio",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9167454&r=site%2FautopublicacaoAssinado",
+      "materia": "sombrio-contrato-recuperacao-creditos-tributarios-prorrogado-dezembro-2027-compensacao-janeiro",
+      "criado": "2026-12-23"
+    },
+    "CREDITOSSOMBRIO2026-02": {
+      "titulo": "PNCP — registro do contrato 66/2025 da Prefeitura de Sombrio",
+      "url": "https://pncp.gov.br/app/contratos/82963216000117/2025/54",
+      "materia": "sombrio-contrato-recuperacao-creditos-tributarios-prorrogado-dezembro-2027-compensacao-janeiro",
+      "criado": "2026-12-23"
+    },
+    "CREDITOSSOMBRIO2026-03": {
+      "titulo": "PNCP — contrato integral 66/2025 da Prefeitura de Sombrio",
+      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82963216000117/contratos/2025/54/arquivos/1",
+      "materia": "sombrio-contrato-recuperacao-creditos-tributarios-prorrogado-dezembro-2027-compensacao-janeiro",
+      "criado": "2026-12-23"
+    },
+    "ASSISTENCIASOCIALGAIVOTA2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — terceiro termo aditivo ao contrato 090/2024 de Balneário Gaivota",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9171835&r=site%2FautopublicacaoAssinado",
+      "materia": "balneario-gaivota-locacao-espaco-assistencia-social-praia-itapua-prorrogada-33-6-mil",
+      "criado": "2026-12-23"
+    },
+    "ASSISTENCIASOCIALGAIVOTA2026-02": {
+      "titulo": "Diário Oficial dos Municípios de SC — contrato original do espaço da assistência social (edição 4710/2024)",
+      "url": "https://s3cache.dom.sc.gov.br/edicoes/2024/12/1733944066_edicao_4710_assinada.pdf#page=184",
+      "materia": "balneario-gaivota-locacao-espaco-assistencia-social-praia-itapua-prorrogada-33-6-mil",
+      "criado": "2026-12-23"
+    },
+    "BANANICULTURASAOJOAO2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — Decreto nº 155/2026 de São João do Sul",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9175007&r=site%2FautopublicacaoAssinado",
+      "materia": "sao-joao-do-sul-decreto-reconhece-crise-bananicultura-180-dias-sem-suspender-dividas",
+      "criado": "2026-12-24"
+    },
+    "BANANICULTURASAOJOAO2026-02": {
+      "titulo": "Epagri/Cepa — Boletim Agropecuário nº 162, de 17 de novembro de 2026",
+      "url": "https://publicacoes.epagri.sc.gov.br/ba/article/view/2688/2451",
+      "materia": "sao-joao-do-sul-decreto-reconhece-crise-bananicultura-180-dias-sem-suspender-dividas",
+      "criado": "2026-12-24"
+    },
+    "CAFECOLONIALSANTAROSA2026-01": {
+      "titulo": "Diário Oficial dos Municípios de SC — extrato do contrato nº 536/2026 de Santa Rosa do Sul",
+      "url": "https://diariomunicipal.sc.gov.br/?id=9174941&r=site%2FautopublicacaoAssinado",
+      "materia": "santa-rosa-do-sul-contrato-ampliacao-cafe-colonial-parque-eventos-266-mil",
+      "criado": "2026-12-24"
+    },
+    "INDULTO2026-01": {
+      "titulo": "UOL — Lula assina indulto de Natal e exclui presos pelo 8/1 e ligados a facções",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-assina-indulto-de-natal-e-confirma-exclusao-de-condenados-pelo-81.ghtm",
+      "materia": "lula-indulto-natal-2026-decreto-13218-exclui-bolsonaro-condenados-8-janeiro-faccoes",
+      "criado": "2026-12-23"
+    },
+    "INDULTO2026-02": {
+      "titulo": "Band — Lula assina indulto de Natal que exclui Bolsonaro, condenados do 8/1 e líderes de facções",
+      "url": "https://band.fm.br/noticia/lula-assina-indulto-de-natal-que-exclui-bolsonaro-condenados-do-8-1-e-lideres-de-faccoes",
+      "materia": "lula-indulto-natal-2026-decreto-13218-exclui-bolsonaro-condenados-8-janeiro-faccoes",
+      "criado": "2026-12-23"
+    },
+    "UCRANIA2026-02": {
+      "titulo": "CNN — Cessar-fogo de Natal começa na Ucrânia após bombardeio russo mortal",
+      "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta",
+      "materia": "cessar-fogo-natal-ucrania-russia-entra-vigor-apos-bombardeio-20-mortos",
+      "criado": "2026-12-23"
+    },
+    "UCRANIA2026-03": {
+      "titulo": "UOL — Ataques russos matam ao menos 15 na Ucrânia antes de trégua de Natal",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/ataques-russos-matam-ao-menos-14-na-ucrania-antes-de-tregua-de-natal.ghtm",
+      "materia": "cessar-fogo-natal-ucrania-russia-entra-vigor-apos-bombardeio-20-mortos",
+      "criado": "2026-12-23"
+    },
+    "PIX2026-01": {
+      "titulo": "Agência Brasil — BC comunica exposição de dados de 471 mil chaves Pix",
+      "url": "https://gazetadoparana.com.br/publico/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "materia": "banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo",
+      "criado": "2026-12-23"
+    },
+    "PIX2026-02": {
+      "titulo": "Viva — BC revela exposição de 471 mil chaves Pix da Neon e promete investigar",
+      "url": "https://viva.com.br/dinheiro/bc-revela-exposicao-de-471-mil-chaves-pix-da-neon-e-promete-investigar.html",
+      "materia": "banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo",
+      "criado": "2026-12-23"
+    },
+    "PRONUNCIAMENTO2026-01": {
+      "titulo": "UOL — Lula passa Natal em São Paulo e fala em rádio e TV na véspera",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-passa-natal-em-sao-paulo-e-fala-em-radio-e-tv-na-vespera.ghtm",
+      "materia": "lula-pronunciamento-rede-nacional-vespera-natal-20h30-quarto-mandato",
+      "criado": "2026-12-24"
+    },
+    "PRONUNCIAMENTO2026-02": {
+      "titulo": "Investidor10 — Na véspera de Natal, Lula vai à TV para dar pistas do quarto mandato",
+      "url": "https://investidor10.com.br/noticias/na-vespera-de-natal-lula-vai-a-tv-para-dar-pistas-do-quarto-mandato-124666/",
+      "materia": "lula-pronunciamento-rede-nacional-vespera-natal-20h30-quarto-mandato",
+      "criado": "2026-12-24"
+    },
+    "UCRANIA2026-04": {
+      "titulo": "CNN Brasil, com informações da Reuters — Ataques de drones ucranianos deixam dois mortos na Rússia durante início de cessar-fogo",
+      "url": "https://www.estadaorondonia.com/noticia/ataques-de-drones-ucranianos-deixam-dois-mortos-na-russia-durante-inicio-de-cessar-fogo",
+      "materia": "drones-ucranianos-dois-mortos-seis-feridos-rostov-bryansk-madrugada-cessar-fogo",
+      "criado": "2026-12-24"
+    },
+    "UCRANIA2026-05": {
+      "titulo": "CNN — Christmas ceasefire begins in Ukraine after deadly Russian barrage",
+      "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta",
+      "materia": "drones-ucranianos-dois-mortos-seis-feridos-rostov-bryansk-madrugada-cessar-fogo",
+      "criado": "2026-12-24"
+    },
+    "LUZ2026-01": {
+      "titulo": "ANEEL — Ano novo começa com bandeira tarifária verde em janeiro",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro",
+      "materia": "aneel-bandeira-verde-janeiro-2027-conta-luz-sem-taxa-extra",
+      "criado": "2026-12-24"
+    },
+    "LUZ2026-02": {
+      "titulo": "Reuters — Aneel anuncia bandeira verde para contas de luz em janeiro",
+      "url": "https://www.reuters.com/pt/economia/6HCHZ2DGXRNMFEKBRDHUNLHOLQ-2026-12-23/",
+      "materia": "aneel-bandeira-verde-janeiro-2027-conta-luz-sem-taxa-extra",
+      "criado": "2026-12-24"
+    },
+    "TEMPO2026-01": {
+      "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 358/2026, 24/12/2026",
+      "url": "https://defesacivil.sc.gov.br/previsao-para-os-proximos-5-dias-7/",
+      "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
+      "criado": "2026-12-24"
+    },
+    "SAUDEARARANGUA2026-01": {
+      "titulo": "Prefeitura de Araranguá — telemedicina durante o fechamento das unidades de saúde, 23/12/2026",
+      "url": "https://www.instagram.com/p/DhUHj-1Kg0x/",
+      "materia": "ararangua-telemedicina-unidades-saude-fechadas-24-25-30-31-dezembro",
+      "criado": "2026-12-24"
+    },
+    "TEMPO2026-02": {
+      "titulo": "INMET — aviso amarelo de tempestade válido até 24/12/2026 às 23h59",
+      "url": "https://radaralerta.com.br/clima/aviso-tempestade-perigo-potencial-es-mg-pr-rj-23-12-2026-56807/",
+      "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
+      "criado": "2026-12-24"
+    },
+    "CONANDA2026-01": {
+      "titulo": "UOL — Congresso suspende regras de atendimento a vítimas de estupro (23/12/2026)",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/congresso-suspende-regras-de-atendimento-a-vitimas-de-estupro.ghtm",
+      "materia": "congresso-suspende-resolucao-conanda-atendimento-criancas-vitimas-estupro-aborto-legal",
+      "criado": "2026-12-24"
+    },
+    "CONANDA2026-02": {
+      "titulo": "Gazeta do Paraná — Congresso suspende norma do Conanda sobre aborto a vítimas (23/12/2026)",
+      "url": "https://gazetadoparana.com.br/publico/camara-e-senado-aprovam-suspensao-de-norma-que-orientava-interrupcao-de-gestacao-por-violencia",
+      "materia": "congresso-suspende-resolucao-conanda-atendimento-criancas-vitimas-estupro-aborto-legal",
+      "criado": "2026-12-24"
+    },
+    "CUBA2026-01": {
+      "titulo": "UOL — Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio (23/12/2026)",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/brasil-ve-ameaca-a-paz-em-exercicios-dos-eua-perto-de-cuba.ghtm",
+      "materia": "brasil-repudia-ameacas-eua-cuba-itamaraty-exercicios-militares-tragedia-humanitaria",
+      "criado": "2026-12-24"
+    },
+    "CUBA2026-02": {
+      "titulo": "PressBR — Brasil repudia declarações de autoridades dos EUA que sugerem intervenção em Cuba, com a nota do Itamaraty na íntegra (23/12/2026)",
+      "url": "https://pressbr.com.br/2026/12/23/brasil-repudia-declaracoes-de-autoridades-dos-eua-que-sugerem-intervencao-em-cuba/",
+      "materia": "brasil-repudia-ameacas-eua-cuba-itamaraty-exercicios-militares-tragedia-humanitaria",
+      "criado": "2026-12-24"
+    },
+    "BRB2026-01": {
+      "titulo": "Agência Brasil — Câmara do DF aprova em 1º turno estatal para socorrer BRB (23/12/2026)",
+      "url": "https://evanews.com.br/noticia/camara-do-df-aprova-em-1-turno-estatal-para-socorrer-brb-rfmyxq",
+      "materia": "camara-df-aprova-estatal-socorrer-brb-24-bilhoes-caixa-3-bilhoes",
+      "criado": "2026-12-24"
+    },
+    "BRB2026-02": {
+      "titulo": "UOL Economia — Câmara do DF aprova criação de estatal para assumir as obrigações do BRB (23/12/2026)",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/camara-do-df-aprova-estatal-para-assumir-obrigacoes-do-brb.ghtm",
+      "materia": "camara-df-aprova-estatal-socorrer-brb-24-bilhoes-caixa-3-bilhoes",
+      "criado": "2026-12-24"
+    },
+    "CINEMASOMBRIO2026-01": {
+      "titulo": "Cine Mais Arte Sombrio — programação de 25 a 30/12/2026",
+      "url": "https://www.instagram.com/p/DhT0EoAlmM6/",
+      "materia": "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds",
+      "criado": "2026-12-24"
+    },
+    "NATALMORROGRANDE2026-01": {
+      "titulo": "Prefeitura de Morro Grande — resultado da II Edição do Concurso de Decoração Natalina, 24/12/2026",
+      "url": "https://www.instagram.com/reel/DhU5O8rBDj1/",
+      "materia": "morro-grande-concurso-decoracao-natalina-resultado-premios-3-1-mil",
+      "criado": "2026-12-24"
+    },
+    "NATALMORROGRANDE2026-02": {
+      "titulo": "Regulamento do Concurso Municipal de Decoração Natalina de Morro Grande — segunda edição (DOM/SC)",
+      "url": "https://s3cache.dom.sc.gov.br/atos/2026/11/1794939498_regulamento__casa_decorada_natalina_2_edio.pdf",
+      "materia": "morro-grande-concurso-decoracao-natalina-resultado-premios-3-1-mil",
+      "criado": "2026-12-24"
+    },
+    "PORTICO2026-01": {
+      "titulo": "Contrato nº 90/2026 — iluminação cênica do pórtico de Timbé do Sul (DOM/SC)",
+      "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/07/1784319480_contrato_90_2026.pdf",
+      "materia": "timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285",
+      "criado": "2026-12-24"
+    },
+    "CORAL2026-01": {
+      "titulo": "Céu de Santo Amaro — Coral Vozes do Santuário, especial de Natal (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ay7HO9WKFMI",
+      "materia": "ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos",
+      "criado": "2026-12-24"
+    },
+    "TURVO2026-02": {
+      "titulo": "Contrato nº 172/2026 — construção de 20 moradias do Casa Catarina em Turvo (DOM/SC, edição 5326, p. 521)",
+      "url": "https://static.dom.sc.gov.br/atos/9171823",
+      "materia": "turvo-casa-catarina-20-moradias-contrato-1-98-milhao",
+      "criado": "2026-12-24"
+    },
+    "TURVO2026-03": {
+      "titulo": "Programa Casa Catarina — Governo de Santa Catarina (regras gerais)",
+      "url": "https://www.casacatarina.sc.gov.br/",
+      "materia": "turvo-casa-catarina-20-moradias-contrato-1-98-milhao",
+      "criado": "2026-12-24"
+    },
+    "MELEIRO2026-01": {
+      "titulo": "Aditivo nº 001/2026 ao contrato nº 065/2026 — serviços da APAE de Meleiro (DOM/SC, edição 5326, p. 278)",
+      "url": "https://static.dom.sc.gov.br/atos/9172695",
+      "materia": "meleiro-apae-servicos-mantidos-2027-aditivo",
+      "criado": "2026-12-24"
+    },
+    "ERMO2026-01": {
+      "titulo": "Lei nº 637/2026 de Ermo — quarta alteração do contrato do CISAMREC, saúde digital (DOM/SC, edição 5326, p. 108)",
+      "url": "https://static.dom.sc.gov.br/atos/9172225",
+      "materia": "ermo-lei-637-cisamrec-saude-digital-telemedicina",
+      "criado": "2026-12-24"
+    },
+    "FOGOS2026-01": {
+      "titulo": "Lei Estadual nº 19.764/2026 — proibição de fogos de estampido em SC (Alesc)",
+      "url": "https://leis.alesc.sc.gov.br/ato-normativo/53931/documento",
+      "materia": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764",
+      "criado": "2026-12-24"
+    },
+    "TEMPO2026-03": {
+      "titulo": "INMET — aviso amarelo de tempestade válido no Natal, 25/12/2026 até as 23h59",
+      "url": "https://radaralerta.com.br/clima/aviso-tempestade-perigo-potencial-rs-sc-25-12-2026-56837/",
+      "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
+      "criado": "2026-12-24"
+    },
+    "CINEMASOMBRIO2026-02": {
+      "titulo": "Cine Mais Arte Sombrio — aviso de fechamento na véspera de Natal, 24/12/2026",
+      "url": "https://www.instagram.com/p/DhVHJ6pFogC/",
+      "materia": "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds",
+      "criado": "2026-12-24"
+    },
+    "CERSUL2026-01": {
+      "titulo": "Sistema OCESC — CERSUL encerra a programação Energia do Natal em Morro Grande, 24/12/2026",
+      "url": "https://www.sistemaocesc.coop.br/noticias/cersul-energia-do-natal-morro-grande-encerramento",
+      "materia": "energia-natal-cersul-morro-grande-sabado-19-dezembro",
+      "criado": "2026-12-24"
+    },
+    "STF2026-01": {
+      "titulo": "Grupo ameaçou matar ministros e destruir sede do STF, diz Fachin — UOL",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/grupo-ameacou-matar-ministros-e-destruir-sede-do-stf-diz-fachin.ghtm",
+      "materia": "fachin-grupo-ameacou-matar-ministros-destruir-stf-operacao-ante-impetum-15-investigados",
+      "criado": "2026-12-24"
+    },
+    "STF2026-02": {
+      "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário — Agência Brasil",
+      "url": "https://atribuna.jor.br/fachin-ameacas-a-membros-do-stf-afrontam-independencia-do-judiciario/",
+      "materia": "fachin-grupo-ameacou-matar-ministros-destruir-stf-operacao-ante-impetum-15-investigados",
+      "criado": "2026-12-24"
+    },
+    "PARAGUAI2026-01": {
+      "titulo": "Chuvas deixam 20 mortos e presidente do Paraguai decreta catástrofe — UOL",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/chuvas-deixam-20-mortos-e-levam-paraguai-a-decretar-catastrofe.ghtm",
+      "materia": "paraguai-decreta-catastrofe-climatica-120-dias-enchentes-200-mil-afetados-el-nino",
+      "criado": "2026-12-24"
+    },
+    "PARAGUAI2026-02": {
+      "titulo": "South America battles deadly floods as El Niño threatens more heavy rain — Reuters",
+      "url": "https://www.reuters.com/business/environment/south-america-battles-deadly-floods-el-nio-threatens-more-heavy-rain-2026-12-23/",
+      "materia": "paraguai-decreta-catastrofe-climatica-120-dias-enchentes-200-mil-afetados-el-nino",
+      "criado": "2026-12-24"
+    },
+    "NVIDIA2026-01": {
+      "titulo": "Nvidia chips found inside Iranian drones used to attack US forces — Fox News, com reportagem do New York Times",
+      "url": "https://foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+      "materia": "chips-nvidia-drones-iranianos-atacaram-forcas-eua-contrabando-embargo-1995",
+      "criado": "2026-12-24"
+    },
+    "NVIDIA2026-02": {
+      "titulo": "Chips da Nvidia são achados em drones iranianos, diz NYT — Radar Digital",
+      "url": "https://www.radardigital.ai/artigos/nvidia-jetson-thor-drones-iranianos/",
+      "materia": "chips-nvidia-drones-iranianos-atacaram-forcas-eua-contrabando-embargo-1995",
+      "criado": "2026-12-24"
+    },
+    "CEIA2026-02": {
+      "titulo": "Anvisa — Ceias de fim de ano: dicas para evitar problemas com a comida, 23/12/2026",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/ceias-de-fim-de-ano-dicas-da-anvisa-para-evitar-problemas-com-a-comida-e-ter-uma-noite-feliz",
+      "materia": "ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas",
+      "criado": "2026-12-24"
+    },
+    "PEDAGIO2026-01": {
+      "titulo": "Procon/SC — limites de fila nos pedágios e direitos dos motoristas nas viagens de fim de ano, 23/12/2026",
+      "url": "https://www.contextosc.com.br/noticia/procon-sc-orienta-sobre-limites-de-fila-nos-pedagios-e-direitos-dos-motoristas-nas-viagens-de-fim-de-ano",
+      "materia": "pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon",
+      "criado": "2026-12-24"
+    },
+    "NATALTORRES2026-01": {
+      "titulo": "Prefeitura de Torres — Papai Noel nos Bairros na Avenida José Bonifácio, noite de 22/12/2026",
+      "url": "https://www.instagram.com/reel/DhVSyUtBIMC/",
+      "materia": "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao",
+      "criado": "2026-12-24"
+    },
+    "ESCALA2026-01": {
+      "titulo": "NSC e ND e a redistribuição de horas na jornada 5x2 (SJSC)",
+      "url": "https://sjsc.org.br/15/12/2026/nsc-e-nd-atropelam-jornada-5x2-e-impoem-redistribuicao-de-horas-aos-jornalistas/",
+      "materia": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
+      "criado": "2026-12-24"
+    },
+    "ESCALA2026-02": {
+      "titulo": "Comunicado das entidades patronais sobre a EC 141/2026 e as jornadas de jornalistas e radialistas (ABERT)",
+      "url": "https://www.abert.org.br/site/comunicacaoabert/noticias/comunicado-sobre-a-emenda-constitucional-no-141-2026-jornadas-semanais-de-jornalistas-e-radialistas",
+      "materia": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
+      "criado": "2026-12-24"
+    },
+    "ESCALA2026-03": {
+      "titulo": "Mesa de mediação sobre a jornada dos jornalistas após audiência com a FENAJ (FENAJ)",
+      "url": "https://fenaj.org.br/apos-audiencia-com-a-fenaj-ministro-luiz-marinho-propoe-mesa-de-mediacao-sobre-a-jornada-dos-jornalistas/",
+      "materia": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
+      "criado": "2026-12-24"
+    },
+    "LOTEAMENTO2026-01": {
+      "titulo": "Prefeitura de Balneário Arroio do Silva — deferimento do loteamento Morro dos Conventos Zona Nobre, 24/12/2026",
+      "url": "https://www.instagram.com/reel/DhVXK8dNwuU/",
+      "materia": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido",
+      "criado": "2026-12-24"
+    },
+    "LOTEAMENTO2026-02": {
+      "titulo": "IMA/SC — audiência pública do RIMA do Loteamento Zona Nobre, Weber Participações, processo URB/28559/CRS",
+      "url": "https://www.ima.sc.gov.br/ima-informar-sobre-audiencia-publica-para-apresentacao-do-rima-de-loteamento-em-balneario-arroio-do-silva/",
+      "materia": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido",
+      "criado": "2026-12-24"
+    },
+    "MOTOVERAO2027-01": {
+      "titulo": "Prefeitura de Balneário Arroio do Silva — shows do 1º Moto Verão anunciados em 24/12/2026",
+      "url": "https://www.instagram.com/p/DhVT39_hd14/",
+      "materia": "arroio-do-silva-1-moto-verao-30-janeiro-2027-centro",
+      "criado": "2026-12-24"
+    },
+    "PATERNIDADE2026-01": {
+      "titulo": "Gazeta do Paraná — Licença-paternidade: 10 dias em 2027, até 20 em 2029",
+      "url": "https://gazetadoparana.com.br/publico/licenca-paternidade-sera-de-10-dias-a-partir-de-1-de-janeiro-de-2027",
+      "materia": "licenca-paternidade-dobra-10-dias-2027-chega-20-dias-2029-decreto-lula",
+      "criado": "2026-12-24"
+    },
+    "PATERNIDADE2026-02": {
+      "titulo": "Mundo BA — Licença-paternidade será ampliada gradualmente até 20 dias a partir de 2029",
+      "url": "https://mundoba.com.br/politica/licenca-paternidade-sera-ampliada-gradualmente-ate-20-dias-a-partir-de-2029/",
+      "materia": "licenca-paternidade-dobra-10-dias-2027-chega-20-dias-2029-decreto-lula",
+      "criado": "2026-12-24"
+    },
+    "PAQUISTAO2026-01": {
+      "titulo": "Associated Press — Ataques paquistaneses no Afeganistão",
+      "url": "https://mendel-dev.dev-ext.britannica.com/news/7798/dd9fcdd4d49f620ac556dcf2e74ca467",
+      "materia": "paquistao-bombardeia-afeganistao-onu-confirma-oito-civis-mortos-cabul-retalia",
+      "criado": "2026-12-24"
+    },
+    "PAQUISTAO2026-02": {
+      "titulo": "Stillwater Local News — ONU confirma civis mortos e retaliação afegã",
+      "url": "https://stillwaterlocalnews.com/2026/12/24/pakistani-airstrikes-kill-civilians-eastern-afghanistan-retaliatory-raid/",
+      "materia": "paquistao-bombardeia-afeganistao-onu-confirma-oito-civis-mortos-cabul-retalia",
+      "criado": "2026-12-24"
+    },
+    "PETROLEO2026-02": {
+      "titulo": "SBA1 — DOU oficializa prorrogação do imposto de 12% sobre exportações de petróleo",
+      "url": "https://n.sba1.com/noticias/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo",
+      "materia": "imposto-12-por-cento-exportacao-petroleo-prorrogado-60-dias-dou-janeiro-2027",
+      "criado": "2026-12-24"
+    },
+    "PETROLEO2026-03": {
+      "titulo": "Agência Brasil — Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "url": "https://www.evanews.com.br/noticia/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-tez7n2",
+      "materia": "imposto-12-por-cento-exportacao-petroleo-prorrogado-60-dias-dou-janeiro-2027",
+      "criado": "2026-12-24"
+    },
+    "GASDOPOVO2027-01": {
+      "titulo": "Governo Federal — Gás do Povo completa um ano com 15 milhões de famílias",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/gas-do-povo-completa-um-ano-com-15-milhoes-de-familias-beneficiarias-em-todo-o-brasil",
+      "materia": "gas-do-povo-vale-10-janeiro-2027-quem-recebe-como-consultar",
+      "criado": "2026-12-24"
+    },
+    "GASDOPOVO2027-02": {
+      "titulo": "UOL Economia — Gás do Povo libera novos vales; veja quem tem direito ao botijão",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/10/gas-do-povo-libera-novos-vales-hoje-veja-quem-tem-direito-ao-botijao.ghtm",
+      "materia": "gas-do-povo-vale-10-janeiro-2027-quem-recebe-como-consultar",
+      "criado": "2026-12-24"
+    },
+    "BOLSAFAMILIA2027-01": {
+      "titulo": "Alô Alô Bahia — Bolsa Família 2027: pagamentos de janeiro devem começar no dia 18",
+      "url": "https://aloalobahia.com/noticias/2026/12/23/bolsa-familia-2027-pagamentos-de-janeiro-devem-comecar-no-dia-18-veja-valores-e-calendario/",
+      "materia": "gas-do-povo-vale-10-janeiro-2027-quem-recebe-como-consultar",
+      "criado": "2026-12-24"
+    },
+    "CALOR2026-03": {
+      "titulo": "Defesa Civil SC — Onda de calor com temperaturas extremas persiste até sábado (26), aviso nº 228/2026 de 24/12",
+      "url": "https://defesacivil.sc.gov.br/onda-de-calor-com-temperaturas-extremas-persiste-ate-o-proximo-sabado-26/",
+      "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
+      "criado": "2026-12-24"
+    },
+    "TEMPO2026-04": {
+      "titulo": "Defesa Civil SC — Temporais isolados entre a tarde e a noite desta quinta (24), aviso nº 226/2026",
+      "url": "https://defesacivil.sc.gov.br/atualizacao-temporais-isolados-entre-a-tarde-e-noite-desta-quinta-feira-24/",
+      "materia": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
+      "criado": "2026-12-24"
+    },
+    "REVEILLON2026-01": {
+      "titulo": "Rádio Araranguá — Araranguá prepara Réveillon com shows, queima de fogos e programação também em Balneário Ilhas (entrevista de Sandro Ramos relatada por Diego Macan em 24/12/2026)",
+      "url": "https://radioararangua.com.br/ararangua-prepara-reveillon-com-shows-queima-de-fogos-e-programacao-especial-tambem-em-balneario-ilhas/",
+      "materia": "reveillon-ararangua-dazaranha",
+      "criado": "2026-12-24"
+    },
+    "REVEILLON2026-02": {
+      "titulo": "Wikimedia Commons — Praia de Morro dos Conventos, foto de Giuliana Frassetto (arquivo de 03/08/2013), CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Praia_de_Morro_dos_Conventos.jpg",
+      "materia": "reveillon-ararangua-dazaranha",
+      "criado": "2026-12-24"
+    },
+    "REVEILLON2026-03": {
+      "titulo": "Licença Creative Commons CC BY-SA 4.0 da foto da capa",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "materia": "reveillon-ararangua-dazaranha",
+      "criado": "2026-12-24"
+    }
   }
- }
 }
