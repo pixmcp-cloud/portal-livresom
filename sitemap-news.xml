@@ -1140,16 +1140,4 @@
       <news:keywords>Balneário Gaivota, Agenda</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:00:00-03:00</news:publication_date>
-      <news:title>Praça Municipal de Timbé do Sul entra na etapa de acabamentos, com Rua Coberta e chafariz</news:title>
-      <news:keywords>Timbé do Sul, Cidade</news:keywords>
-    </news:news>
-  </url>
 </urlset>
