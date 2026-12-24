@@ -68,7 +68,7 @@
       var card = existente || montarCard();
       if (card.classList.contains('hidden')) card.classList.remove('hidden');
       /* Alpha fixada continua primeiro: destaque entra logo depois dela. */
-      var alpha = grid.querySelector('.card-fixado');
+      var alpha = grid.querySelector('.card-fixado:not(.hidden)');
       var alvo = alpha ? alpha.nextSibling : grid.firstChild;
       if (card !== alvo) grid.insertBefore(card, alvo);
       if (grid.classList.contains('hidden')) grid.classList.remove('hidden');

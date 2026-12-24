@@ -406,6 +406,10 @@
         return;
       }
       var atual = ((deslocamento || 0) % ads.length + ads.length) % ads.length;
+      if(espaco==='rodape' && window.PortalAlpha && !slugColuna){
+        var alphaIndex=ads.findIndex(function(ad){return ad.id==='telemensagem-alpha';});
+        if(alphaIndex>=0)atual=alphaIndex;
+      }
       var pontos = document.createElement('div');
       pontos.className = 'pl-ad-pontos';
       var botoes = ads.map(function (ad, i) {
@@ -496,12 +500,13 @@
         window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       function agendar() {
         clearTimeout(timer);
-        if (pausado || semMovimento || document.hidden) return;
+        if (pausado || semMovimento || document.hidden || !caixa.isConnected) return;
         var seg = espaco === 'rodape' ? 6 : 7; /* rodapé 6s, banner geral 7s (Maikon 15/12/2026 01:13) */
         timer = setTimeout(function () { ir(atual + 1); agendar(); }, seg * 1000);
       }
       function reiniciar() { agendar(); }
       function pausar(v) { pausado = v; agendar(); }
+      if(espaco==='rodape'&&window.PortalAlpha)caixa.addEventListener('pl-alpha-pause',function(ev){pausar(!!ev.detail);});
       caixa.addEventListener('mouseenter', function () { pausar(true); });
       caixa.addEventListener('mouseleave', function () { pausar(false); });
       caixa.addEventListener('focusin', function () { pausar(true); });
@@ -593,7 +598,8 @@
     function inserirNoFeed() {
       var cards0 = grade.querySelectorAll(':scope > .news-card');
       if (cards0.length < 2) return; /* grade curta: sem anúncio */
-      var topo = inserirTopo(cards0[0]);
+      var visiveis=Array.prototype.filter.call(cards0,function(card){return !card.hidden&&!card.classList.contains('hidden');});
+      var topo = inserirTopo(visiveis[0]||cards0[0]);
       // Na capa editorial, o anúncio rotativo existente vem depois de duas notícias.
       // Os espaços comerciais contratados ficam imediatamente abaixo da Alpha.
       var capa = document.getElementById('pl-capa-galeria');
@@ -814,6 +820,7 @@
       btnAnuncie.href = '/anuncie.html';
       btnAnuncie.style.textDecoration = 'none';
       btnAnuncie.textContent = 'Anuncie';
+      var alphaMascote=window.PortalAlpha?.mount(banner,function(){fechar.click();});
       banner.appendChild(plAdCarrossel('rodape', 0, slugRodape
         ? function (ad) {
             /* botão acompanha o anúncio da vez no mostruário da coluna
@@ -831,7 +838,7 @@
               btnAnuncie.textContent = 'Anuncie';
             }
           }
-        : null));
+        : alphaMascote ? function(ad){alphaMascote.show(ad);} : null));
       banner.appendChild(btnAnuncie);
       var fechar = document.createElement('button');
       fechar.className = 'pl-br-x';

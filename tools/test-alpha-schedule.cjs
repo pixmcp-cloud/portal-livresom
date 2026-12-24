@@ -1,0 +1,13 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const base=path.resolve(__dirname,'..'),context={window:{},location:{pathname:'/qa'},Intl,Date};
+vm.runInNewContext(fs.readFileSync(path.join(base,'portal-alpha.js'),'utf8'),context);
+const {slug,pinActive}=context.window.PortalAlphaSchedule,record={slug,fixado:true};
+const cases=[['2026-12-24T03:00:00Z',false],['2026-12-25T02:59:59Z',false],['2026-12-25T03:00:00Z',true],['2026-12-26T03:00:00Z',true],['2026-12-27T02:59:59Z',true],['2026-12-27T03:00:00Z',false],['2027-01-01T03:00:00Z',true],['2027-01-03T03:00:00Z',false]];
+for(const [iso,expected] of cases)assert.equal(pinActive(record,new Date(iso)),expected,iso);
+assert.equal(pinActive({slug:'outro',fixado:true},new Date('2026-12-24T03:00Z')),true);
+assert.equal(pinActive({slug,fixado:false},new Date('2026-12-25T03:00Z')),false);
+const ads=JSON.parse(fs.readFileSync(path.join(base,'publicidade.json'),'utf8')).anuncios;
+assert.ok(ads.some(a=>a.id==='telemensagem-alpha'&&a.ativo&&a.espacos.includes('rodape')));
+assert.ok(ads.some(a=>a.id==='globo-on-internet'&&a.espacos.includes('rodape')));
+assert.ok(fs.existsSync(path.join(base,'noticias',slug+'.html')),'A matéria original deve existir.');
+console.log('Super Alpha: 10 casos de calendário, matéria e anúncios preservados.');
