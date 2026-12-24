@@ -1056,16 +1056,4 @@
       <news:keywords>Araranguá, Polícia</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-casa-do-agricultor-centro-rua-angelo-rovaris-fundacoes-janeiro-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T22:00:00-03:00</news:publication_date>
-      <news:title>Casa do Agricultor de Timbé do Sul começa a sair do papel no Centro; fundações começam em janeiro de 2027</news:title>
-      <news:keywords>Timbé do Sul, Cidade</news:keywords>
-    </news:news>
-  </url>
 </urlset>
