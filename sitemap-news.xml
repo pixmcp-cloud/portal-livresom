@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/turvo-casa-catarina-20-moradias-contrato-1-98-milhao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:34:00-03:00</news:publication_date>
+      <news:title>Turvo contrata construção de 20 moradias do Casa Catarina por R$ 1,98 milhão</news:title>
+      <news:keywords>Turvo, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-apae-servicos-mantidos-2027-aditivo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:34:00-03:00</news:publication_date>
+      <news:title>Meleiro mantém serviços da APAE por mais 12 meses, durante todo o ano de 2027</news:title>
+      <news:keywords>Meleiro, Educação</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ermo-lei-637-cisamrec-saude-digital-telemedicina.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:34:00-03:00</news:publication_date>
+      <news:title>Ermo aprova lei que abre caminho para telemedicina e telessaúde pelo CISAMREC</news:title>
+      <news:keywords>Ermo, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285.html</loc>
     <news:news>
       <news:publication>

@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 24 Dec 2026 09:24:25 -0300</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 09:36:32 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Turvo contrata construção de 20 moradias do Casa Catarina por R$ 1,98 milhão</title>
+<link>https://portal.livresom.com/noticias/turvo-casa-catarina-20-moradias-contrato-1-98-milhao.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/turvo-casa-catarina-20-moradias-contrato-1-98-milhao.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:34:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Turvo</category>
+<description>Contrato nº 172/2026 com a West Engenharia foi assinado na terça (23); seleção das famílias será conduzida pela Prefeitura. Turvo vai ganhar 20 moradias do programa Casa Catarina. A Prefeitura assinou nesta terça-feira (23) o contrato para a construção das casas, no valor de R$ 1.985.570. A empresa responsável pela obra é a West Engenharia Ltda., escolhida por concorrência eletrônica, na licitação nº 11/2026. O contrato é o de nº 172/2026, publicado no Diário Oficial dos Municípios de Santa Catarina desta quinta-feira (24).</description>
+<enclosure url="https://portal.livresom.com/images/turvo-casa-catarina-20-moradias-contrato-1-98-milhao-20261224.webp" length="118836" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/turvo-casa-catarina-20-moradias-contrato-1-98-milhao-20261224.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Meleiro mantém serviços da APAE por mais 12 meses, durante todo o ano de 2027</title>
+<link>https://portal.livresom.com/noticias/meleiro-apae-servicos-mantidos-2027-aditivo.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/meleiro-apae-servicos-mantidos-2027-aditivo.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:34:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Educação</category>
+<category>Meleiro</category>
+<description>Aditivo ao contrato nº 065/2026 garante atendimento educacional e assistencial especializado a pessoas com deficiência. Os serviços educacionais e assistenciais especializados da APAE de Meleiro estão garantidos por mais um ano. O município assinou o aditivo nº 001/2026 ao contrato nº 065/2026, que mantém o atendimento a pessoas com deficiência durante todo o ano de 2027, de 1º de janeiro a 31 de dezembro. O documento foi assinado no dia 22 de dezembro e publicado no Diário Oficial dos Municípios de Santa Catarina desta quinta-feira (24).</description>
+<enclosure url="https://portal.livresom.com/images/meleiro-apae-servicos-mantidos-2027-aditivo-20261224.webp" length="47142" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/meleiro-apae-servicos-mantidos-2027-aditivo-20261224.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Ermo aprova lei que abre caminho para telemedicina e telessaúde pelo CISAMREC</title>
+<link>https://portal.livresom.com/noticias/ermo-lei-637-cisamrec-saude-digital-telemedicina.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ermo-lei-637-cisamrec-saude-digital-telemedicina.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:34:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Ermo</category>
+<description>Lei nº 637/2026 ratifica alteração do consórcio de saúde e inclui teleatendimento e teleorientação entre as finalidades. Ermo deu um passo para levar a saúde digital aos moradores. A Lei nº 637/2026, sancionada no dia 22 de dezembro e em vigor desde a publicação nesta quinta-feira (24), ratifica a quarta alteração do contrato do CISAMREC, o consórcio intermunicipal de saúde da região. Com a mudança, o consórcio passa a ter entre suas finalidades disponibilizar, operacionalizar, gerenciar e intermediar soluções digitais de saúde para os municípios consorciados.</description>
+<enclosure url="https://portal.livresom.com/images/ermo-lei-637-cisamrec-saude-digital-telemedicina-20261224.webp" length="49240" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ermo-lei-637-cisamrec-saude-digital-telemedicina-20261224.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Pórtico de Timbé do Sul terá iluminação cênica em 2027; cabeamento começou na véspera de Natal</title>
 <link>https://portal.livresom.com/noticias/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285.html</link>
@@ -575,42 +611,6 @@
 <description>Correntes marítimas e direção dos ventos influenciam a chegada dos animais à costa; Bombeiros orientam banhistas a observar a sinalização antes de entrar no mar. Com a chegada do verão e as altas temperaturas registradas no Extremo Sul catarinense, aumenta a preocupação de moradores e turistas com a possível presença de águas-vivas nas praias de Balneário Gaivota e região.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-calor-alerta-aguas-vivas-praias-bombeiros-orientacao-20261223.webp" length="111002" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-calor-alerta-aguas-vivas-praias-bombeiros-orientacao-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>IPTU 2027 em Balneário Gaivota: 50% de desconto na cota única; cobrança começa em 1º de janeiro</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica.html</guid>
-<pubDate>Wed, 23 Dec 2026 11:50:00 -0300</pubDate>
-<dc:creator>Jorge Pimentel</dc:creator>
-<category>Serviço</category>
-<category>Balneário Gaivota</category>
-<description>Desconto de 50% na cota única até 29 de janeiro; guia pelo site da Prefeitura a partir de 1º de janeiro e atendimento presencial a partir do dia 4. Atenção, contribuinte de Balneário Gaivota: a cobrança do IPTU 2027 começa em 1º de janeiro de 2027 no site oficial da Prefeitura e, presencialmente, em 4 de janeiro de 2027, no setor de Tributos. Quem se organizar pode aproveitar condições especiais para ficar em dia com o município.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica-20261223-v3.webp" length="86674" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica-20261223-v3.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sombrio e Balneário Gaivota: saneamento envia pesquisa de satisfação 2026 por e-mail a parte dos clientes</title>
-<link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-pesquisa-satisfacao-saneamento-2026-email.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-balneario-gaivota-pesquisa-satisfacao-saneamento-2026-email.html</guid>
-<pubDate>Wed, 23 Dec 2026 11:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Sombrio Saneamento e Gaivota Saneamento ouvem clientes atendidos em 2026 pela ferramenta SoluCX; quem não recebeu pode opinar pelos canais de atendimento. A Sombrio Saneamento e a Gaivota Saneamento começaram a pesquisa de satisfação 2026 com parte dos clientes atendidos neste ano nas duas cidades. O convite chega por e-mail, pela ferramenta SoluCX, e quem recebeu deve responder contando como foi a experiência com o serviço de água e esgoto.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-balneario-gaivota-pesquisa-satisfacao-saneamento-2026-email-20261223.webp" length="87274" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-balneario-gaivota-pesquisa-satisfacao-saneamento-2026-email-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Timbé do Sul: tragédia da Figueira Bordignon completa 31 anos hoje (23), com 16 vítimas lembradas no memorial</title>
-<link>https://portal.livresom.com/noticias/timbe-do-sul-tragedia-figueira-bordignon-31-anos-16-vitimas-memorial.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-tragedia-figueira-bordignon-31-anos-16-vitimas-memorial.html</guid>
-<pubDate>Wed, 23 Dec 2026 11:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Timbé do Sul</category>
-<description>Enxurrada de 23 de dezembro de 1995 destruiu casas e plantações e matou 16 pessoas dois dias antes do Natal; memorial na comunidade preserva os nomes das vítimas. Nesta quarta-feira, 23 de dezembro de 2026, completam-se 31 anos da enxurrada que marcou a história de Timbé do Sul. Na tarde de 23 de dezembro de 1995, dois dias antes do Natal, a chuva intensa provocou deslizamentos nas encostas do Cânion do Rio Figueira; o represamento natural das águas e o rompimento das barreiras desencadearam uma enxurrada de grandes proporções na comunidade de Figueira Bordignon, destruindo casas e plantações e matando 16 pessoas, segundo a Prefeitura de Timbé do Sul.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-tragedia-figueira-bordignon-31-anos-16-vitimas-memorial-20261223.webp" length="115908" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/timbe-do-sul-tragedia-figueira-bordignon-31-anos-16-vitimas-memorial-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
