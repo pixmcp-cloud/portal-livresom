@@ -566,7 +566,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -9921,6 +9921,18 @@
   <url>
     <loc>https://portal.livresom.com/brasil-e-mundo/banco-central-exposicao-dados-471843-chaves-pix-neon-aviso-so-aplicativo.html</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-24.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-telemedicina-unidades-saude-fechadas-24-25-30-31-dezembro.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
