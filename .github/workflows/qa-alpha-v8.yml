@@ -1,0 +1,22 @@
+name: QA Alpha V8 integral (isolado)
+on:
+  push:
+    branches: ['qa/super-alpha-v8-gates-20261224']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1c2a42f515de149a9834f1c5d76067480caafdae
+          persist-credentials: false
+      - name: Verificações oficiais
+        run: |
+          python3 tools/verify_portal.py
+          python3 tools/editorial_municipal.py --check
+          python3 tools/portal_identity.py --check
+          python3 tools/normalizar_player_artigos.py
+          node tools/test-alpha-schedule.cjs
