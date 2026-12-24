@@ -62,7 +62,7 @@ h = h.replace("Sensação térmica de 42°C em Araranguá, Maracajá, Meleiro e 
 h = h.replace("Clima · Sombrio e Balneário Gaivota · 24/12, 15:00", "Clima · Sombrio e Balneário Gaivota · 24/12, 16:00")
 h = h.replace('"dateModified": "2026-12-24T15:00:00-03:00"', '"dateModified": "2026-12-24T16:00:00-03:00"')
 h = h.replace(f"/audios/{SLUG}-v25.mp3", f"/audios/{SLUG}-v26.mp3")
-if "hr16:00" not in h:
+if "24/12/2026 hr16:00" not in h:
     anchor = "<p>Atualização — 24/12/2026 hr15:00:"
     assert anchor in h
     h = h.replace(anchor, f"<p>{UPDATE}</p>\n        {CARDS}\n        {anchor}", 1)
