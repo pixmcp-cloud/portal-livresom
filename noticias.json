@@ -35,6 +35,59 @@
   "fixado": true
  },
  {
+  "slug": "ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro",
+  "titulo": "Bombeiros terão ambulância extra no Morro dos Conventos, em Araranguá, de 25 de dezembro a 10 de janeiro",
+  "subtitulo": "Reforço de prontidão no posto do Morro dos Conventos vale das 8h às 20h e atende o litoral de Araranguá e Balneário Arroio do Silva na Estação Verão; emergência é pelo 193",
+  "resumo": "Ambulância extra dos Bombeiros fica de prontidão no Morro dos Conventos, em Araranguá, de 25/12 a 10/01, das 8h às 20h, para o litoral de Araranguá e Arroio do Silva",
+  "cidade": "Araranguá",
+  "cidade_key": "ararangua",
+  "cidades_keys": [
+   "ararangua",
+   "arroio-do-silva"
+  ],
+  "categoria": "Saúde",
+  "categoria_key": "saude",
+  "data": "2026-12-24",
+  "hora": "19:00",
+  "imagem": "ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro-20261224.webp",
+  "img_w": 1200,
+  "img_h": 675,
+  "imagem_credito": "Vista do alto do farol do Morro dos Conventos, em Araranguá, com paredão de pedra, dunas e mar ao fundo. Foto: Roger Eliodoro Condras, via Wikimedia Commons",
+  "imagem_tipo": "real",
+  "img_alt": "Vista do alto do Morro dos Conventos, em Araranguá, com paredão de pedra coberto de vegetação à direita, faixa de dunas e praia ao centro e mar ao fundo",
+  "fonte_nome": "17º Batalhão de Bombeiros Militar, anúncio de 24/12/2026 às 18h14; Corpo de Bombeiros Militar de Santa Catarina, Estação Verão 2026/2027",
+  "fontes": [
+   {
+    "titulo": "Corpo de Bombeiros Militar, 17º Batalhão — ambulância extra no Morro dos Conventos de 25/12 a 10/01, 24/12/2026",
+    "slug_curto": "BOMBEIROS2026-01"
+   },
+   {
+    "titulo": "Corpo de Bombeiros Militar de Santa Catarina — nove ambulâncias extras nos balneários na Estação Verão 2026/2027",
+    "slug_curto": "BOMBEIROS2026-02"
+   }
+  ],
+  "fonte_url": "",
+  "destaque": false,
+  "secao": "grid",
+  "ordem": 459,
+  "label": "Saúde · Araranguá · 24/12, 19:00",
+  "data_cat": "",
+  "data_city": "",
+  "autor": "Maikon Cristian",
+  "autor_url": "/maikon.html",
+  "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+  "audio": "ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro.mp3",
+  "corpo": [
+   "⏳ Validade deste serviço: ambulância extra de prontidão no posto do Morro dos Conventos, em Araranguá, de 25 de dezembro de 2026 a 10 de janeiro de 2027, das 8h às 20h.",
+   "Quem passar o Natal e o Ano-Novo no litoral de Araranguá e Balneário Arroio do Silva terá reforço no atendimento de emergência: de sexta-feira (25), dia de Natal, até 10 de janeiro, uma ambulância extra ficará de prontidão no posto dos Bombeiros do Morro dos Conventos, das 8h às 20h, segundo o 17º Batalhão de Bombeiros Militar, que anunciou o reforço nesta quinta-feira (24).",
+   "O Morro dos Conventos é um dos nove pontos do litoral catarinense com ambulância extra na Estação Verão 2026/2027 do Corpo de Bombeiros Militar de Santa Catarina (CBMSC), ao lado de balneários como Balneário Camboriú, Bombinhas, Garopaba, Praia do Rosa, em Imbituba, Laguna e Farol de Santa Marta. O reforço acompanha o aumento do movimento no litoral, onde os atendimentos crescem quase 10% na temporada em relação ao restante do ano, segundo a corporação.",
+   "No primeiro fim de semana da alta temporada, entre 18 e 21 de dezembro, os bombeiros militares realizaram 359 atendimentos nas regiões que receberam ambulância extra e os guarda-vidas fizeram 70 salvamentos nas praias do estado, sem nenhum óbito registrado, segundo o CBMSC. A operação de verão mantém ainda equipes nos 32 municípios do litoral catarinense, com 2.334 guarda-vidas civis voluntários em 519 postos.",
+   "Para aproveitar a praia com segurança, a orientação dos Bombeiros é escolher praias com guarda-vidas, entrar na água em frente aos postos e consultar no aplicativo CBMSC Cidadão as condições do mar, as bandeiras e os postos ativos mais próximos.",
+   "Serviço — onde: posto dos Bombeiros no Morro dos Conventos, em Araranguá, com reforço para o litoral de Araranguá e Balneário Arroio do Silva. Quando: de 25 de dezembro de 2026 a 10 de janeiro de 2027, das 8h às 20h. Quanto: serviço público, sem custo para o morador. Como o morador acessa: em emergência, ligue 193, do Corpo de Bombeiros; na praia, procure o posto de guarda-vidas mais próximo.",
+   "Por Maikon Cristian — Portal LivreSom, com informações do 17º Batalhão de Bombeiros Militar e do Corpo de Bombeiros Militar de Santa Catarina. Narração: repórter do Portal LivreSom."
+  ]
+ },
+ {
   "slug": "torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios",
   "titulo": "Carreta da Alegria fica fora do verão de Torres por altura acima do limite; veja roteiros e horários dos passeios",
   "subtitulo": "Edital da Prefeitura limita veículos turísticos a 3,70 metros de altura; passeios da temporada 2026/2027 têm roteiros pela Orla Central, Lagoa do Violão, Molhes e Itapeva, com som só até as 22h",
@@ -6494,9 +6547,9 @@
  },
  {
   "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
-  "titulo": "Ventania derruba postes na Guarita, em Sombrio, destelha casa em Passo de Torres e põe fogo em poste no Centro de Balneário Gaivota",
-  "subtitulo": "Novas ocorrências da tarde desta quinta (24), véspera de Natal, registradas pelo Corpo de Bombeiros Militar; informações preliminares, sem confirmação de feridos, e aviso amarelo do INMET até as 23h59",
-  "resumo": "Ventania da véspera de Natal derrubou postes na Guarita, em Sombrio, destelhou casa com idosos e pessoa cadeirante em Passo de Torres e pôs fogo em poste no Centro de Balneário Gaivota",
+  "titulo": "Fio de alta tensão se rompe na Terceira Avenida, em Balneário Gaivota, e 3,6 mil unidades seguem sem energia no Sul após a ventania",
+  "subtitulo": "Moradores ficaram sem poder sair de casa pelo risco elétrico e a Polícia Militar isolou a área até a chegada da Celesc; rajadas chegaram a 80 km/h no Sul, segundo a companhia",
+  "resumo": "Fio de alta tensão rompido na Terceira Avenida, na Gaivota, prendeu moradores em casa; Celesc registra 3,6 mil unidades sem energia em Santa Rosa do Sul, Gaivota e Arroio do Silva",
   "cidade": "Sombrio",
   "cidade_key": "sombrio",
   "cidades_keys": [
@@ -6513,16 +6566,17 @@
   "imagem_credito": "Imagem ilustrativa",
   "imagem_tipo": "ilustrativa",
   "img_alt": "Praia do litoral sul catarinense ao entardecer, com nuvens escuras de tempestade, raios sobre o mar, palmeiras dobradas pelo vento e guarda-sóis fechados na areia",
-  "fonte_nome": "2Linhas, ocorrências da ventania registradas pelo Corpo de Bombeiros Militar, 24/12 às 16h39; Corpo de Bombeiros Militar, 17º Batalhão, mobilização em Araranguá e região, 24/12 às 17h03; Portal Agora, Sombrio Sincero, 2Linhas e Gaiva TV, registros da tarde de 24/12; Defesa Civil de Santa Catarina, avisos nº 226/2026 (24/12 às 11h30) e nº 228/2026 (24/12 às 11h); INMET, avisos amarelos de tempestade de 24/12 e do Natal (25/12) até as 23h59 e aviso laranja de sábado (26); Climatempo, dados divulgados pelo Sombrio Sincero em 24/12 às 14h10; MET Norway",
+  "fonte_nome": "Gaivota em Foco, fio de alta tensão rompido na Terceira Avenida, 24/12 às 17h34; Celesc, nota sobre a ventania e unidades sem energia no Sul, divulgada pelo News Total em 24/12; 2Linhas, ocorrências registradas pelo Corpo de Bombeiros Militar, 24/12 às 16h39; Corpo de Bombeiros Militar, 17º Batalhão, mobilização em Araranguá e região, 24/12 às 17h03; Portal Agora, Sombrio Sincero, 2Linhas e Gaiva TV, registros da tarde de 24/12; Defesa Civil de Santa Catarina, avisos nº 226/2026 (24/12 às 11h30) e nº 228/2026 (24/12 às 11h); INMET, avisos amarelos de tempestade de 24/12 e do Natal (25/12) até as 23h59 e aviso laranja de sábado (26); Climatempo, dados divulgados pelo Sombrio Sincero em 24/12 às 14h10; MET Norway",
   "fonte_url": "",
   "destaque": false,
   "secao": "grid",
   "ordem": 309,
-  "label": "Clima · Sombrio e Balneário Gaivota · 24/12, 18:00",
+  "label": "Clima · Sombrio e Balneário Gaivota · 24/12, 19:00",
   "data_cat": "",
   "data_city": "",
   "corpo": [
    "⏳ Validade deste alerta: aviso amarelo (perigo potencial) de tempestade do INMET nesta quinta (24), véspera de Natal, até as 23h59, e novo aviso amarelo na sexta (25), dia de Natal, até as 23h59, incluindo Sombrio e Balneário Gaivota; calor forte nesta quinta (24) e no Natal (25), com máximas de 36°C a 39°C podendo passar de 40°C no Litoral, segundo a Defesa Civil de Santa Catarina (previsão nº 358/2026, de 24/12 às 5h); frente fria e tempo instável no sábado (26), com aviso laranja (perigo) de tempestade do INMET no sábado, das 0h às 23h59. Depois disso, considere encerrado e confira a atualização mais recente.",
+   "Atualização — 24/12/2026 hr19:00: um fio de alta tensão se rompeu na Terceira Avenida, em Balneário Gaivota, na tarde desta quinta-feira (24), véspera de Natal, e moradores de um imóvel ficaram impossibilitados de sair de casa pelo risco elétrico, segundo o Gaivota em Foco, que divulgou a ocorrência às 17h34. A Polícia Militar esteve no local e auxiliou no isolamento da área até a chegada da Celesc; até esta atualização, não havia informação sobre feridos nem sobre a liberação da via. No Sul catarinense, as rajadas chegaram a 80 quilômetros por hora e cerca de 7 mil unidades consumidoras de Santa Rosa do Sul, Balneário Gaivota e Balneário Arroio do Silva chegaram a ficar sem energia; parte do fornecimento foi restabelecida e, na tarde desta quinta, cerca de 3,6 mil unidades seguiam sem luz, segundo a Celesc. Cinco equipes de plantão atuam na recuperação do sistema elétrico na região, com uma equipe pesada acionada para recompor postes caídos, inclusive em vias atingidas pela queda de estruturas e fiação. Serviço — onde: Terceira Avenida, em Balneário Gaivota, e municípios do Sul sem energia; quando: tarde desta quinta (24); como o morador se protege: não se aproximar de fio caído ou rompido e não sair de casa se o fio estiver sobre o imóvel ou a calçada; emergência: Bombeiros 193 e Defesa Civil 199; ocorrências na rede elétrica: Celesc pelo 0800 048 0196 ou pelo aplicativo da companhia. O aviso amarelo (perigo potencial) de tempestade do Instituto Nacional de Meteorologia (INMET) segue válido nesta quinta até as 23h59, com novo aviso amarelo no Natal (25) e aviso laranja (perigo) no sábado (26). O Portal LivreSom atualizará esta matéria assim que houver confirmação da liberação da Terceira Avenida, de feridos e da normalização da energia.",
    "Atualização — 24/12/2026 hr18:00: o forte vento da tarde desta quinta-feira (24), véspera de Natal, provocou novas ocorrências na região, registradas pelo Corpo de Bombeiros Militar e divulgadas pelo 2Linhas às 16h39. Em Sombrio, houve queda de postes no bairro Guarita. Em Passo de Torres, uma residência foi destelhada na comunidade de Rosa do Mar, onde estavam idosos e uma pessoa cadeirante. Em Balneário Gaivota, um poste pegou fogo e deixou fiação solta sobre a via pública na Rua Antônio Reinaldo de Souza, no Centro. As informações são preliminares e, até esta atualização, não havia confirmação de feridos. Às 17h03, o 17º Batalhão de Bombeiros Militar informou que as guarnições seguem mobilizadas em Araranguá e região, removendo árvores e eliminando riscos provocados pelo vendaval. Serviço — onde: bairro Guarita, em Sombrio; comunidade de Rosa do Mar, em Passo de Torres; Rua Antônio Reinaldo de Souza, no Centro de Balneário Gaivota; e Araranguá e região; quando: tarde desta quinta (24), ocorrências divulgadas às 16h39 e mobilização confirmada às 17h03; como o morador se protege: não tocar em fiação caída ou solta, manter distância de postes e árvores e sair da água e da faixa de areia com rajadas ou raios; emergência: Bombeiros 193 e Defesa Civil 199. O aviso amarelo (perigo potencial) de tempestade do Instituto Nacional de Meteorologia (INMET) segue válido nesta quinta até as 23h59, com novo aviso amarelo no Natal (25) e aviso laranja (perigo) no sábado (26). O Portal LivreSom atualizará esta matéria assim que houver confirmação de feridos, moradores desabrigados ou desalojados, ruas interditadas e falta de energia.",
    "Atualização — 24/12/2026 hr17:00: a ventania da tarde desta quinta-feira (24), véspera de Natal, deixou danos na região. Em Araranguá, dois postes caíram na Rua Prefeito Walter Belinzoni, nas proximidades da Autoprosul, pouco antes das 15h, sem informação sobre feridos até a divulgação do Portal Agora. Em Sombrio, uma rajada derrubou a tenda montada sobre a piscina de uma casa; crianças que estavam no quintal correram para dentro e ninguém se feriu, segundo o Sombrio Sincero, que também divulgou um redemoinho filmado por seguidor na cidade. Em Balneário Gaivota, uma nuvem prateleira avançou sobre a praia e uma formação circular de nuvens foi registrada na comunidade de Lagoa de Fora; em Araranguá, moradores registraram tempestade de areia na comunidade de Sanga da Toca II. É o desdobramento em campo dos temporais muito isolados previstos pela Defesa Civil de Santa Catarina para a tarde e a noite de hoje (boletim das 11h30, risco baixo a moderado para alagamentos pontuais, destelhamentos, danos na rede elétrica e queda de galhos e árvores). O INMET mantém aviso amarelo (perigo potencial) de tempestade nesta quinta até as 23h59, novo aviso amarelo no Natal (25) e aviso laranja (perigo) no sábado (26). Serviço — onde: Rua Prefeito Walter Belinzoni e Sanga da Toca II, em Araranguá; casa em Sombrio; praia e Lagoa de Fora, em Balneário Gaivota; quando: tarde desta quinta (24), postes pouco antes das 15h; como o morador se protege: não se aproximar de poste ou fio caído, recolher objetos soltos do quintal e sair da água e da faixa de areia com rajadas ou raios; emergência: Defesa Civil 199 e Bombeiros 193. O Portal LivreSom atualizará esta matéria assim que a Prefeitura de Araranguá ou a Defesa Civil confirmarem interdição da rua, falta de energia e o balanço de danos.",
    "Atualização — 24/12/2026 hr16:00: fortes rajadas de vento atingiram Balneário Gaivota na tarde desta quinta-feira (24), véspera de Natal. Vídeos de seguidores divulgados pelo Sombrio Sincero mostram a intensidade da ventania e banhistas deixando a faixa de areia. O Portal Agora relatou mudança repentina do tempo no Litoral Sul de Santa Catarina após o calor intenso, com nuvens escuras tomando o céu em minutos; em Torres (RS), registro da tarde mostra rajadas fortes e mar agitado na Praia da Prainha. É a confirmação em campo dos temporais muito isolados previstos pela Defesa Civil de Santa Catarina para a tarde e a noite de hoje (boletim das 11h30, risco baixo a moderado para alagamentos pontuais, destelhamentos, danos na rede elétrica e queda de galhos e árvores). O INMET mantém aviso amarelo (perigo potencial) de tempestade nesta quinta até as 23h59, novo aviso amarelo no Natal (25) e aviso laranja (perigo) no sábado (26), quando a frente fria chega e a onda de calor tem pico de 40°C a 43°C no litoral. Serviço — onde: praia de Balneário Gaivota, Praia da Prainha em Torres e todo o Litoral Sul; quando: tarde e noite desta quinta (24); como o morador se protege: com rajadas ou raios, sair da faixa de areia e da água, não se abrigar debaixo de árvores e evitar estruturas soltas; emergência: Defesa Civil 199 e Bombeiros 193. O Portal LivreSom atualizará esta matéria assim que a Defesa Civil divulgar novo boletim para a noite de hoje e para o Natal.",
