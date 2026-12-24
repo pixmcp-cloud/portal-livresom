@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:00:00-03:00</news:publication_date>
+      <news:title>Ceia de Natal em Sombrio e Gaivota: Anvisa alerta para não lavar o peru e guardar a sobra em até duas horas no calor</news:title>
+      <news:keywords>Sombrio, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:00:00-03:00</news:publication_date>
+      <news:title>Fila no pedágio da BR-101 no Sul de SC: quando a cancela deve abrir sem cobrança no Natal e no Réveillon</news:title>
+      <news:keywords>Região, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764.html</loc>
     <news:news>
       <news:publication>
@@ -1102,18 +1126,6 @@
       <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
       <news:title>Jacinto Machado: Vanio de Melo é eleito presidente da Câmara por 5 votos a 4</news:title>
       <news:keywords>Jacinto Machado, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meleiro-coleta-lixo-vespera-natal-24-dezembro-10h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:00:00-03:00</news:publication_date>
-      <news:title>Coleta de lixo em Meleiro na véspera de Natal será a partir das 10h; veja o horário</news:title>
-      <news:keywords>Meleiro, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>

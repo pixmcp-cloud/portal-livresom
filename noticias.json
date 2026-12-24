@@ -35,6 +35,119 @@
     "fixado": true
   },
   {
+    "slug": "ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas",
+    "titulo": "Ceia de Natal em Sombrio e Gaivota: Anvisa alerta para não lavar o peru e guardar a sobra em até duas horas no calor",
+    "subtitulo": "Agência divulgou os cuidados da compra ao armazenamento das sobras para as ceias de Natal e Ano Novo; no calor forte de hoje e amanhã, prato quente fica acima de 60°C, frio abaixo de 5°C e sobra vai para a geladeira em até duas horas",
+    "resumo": "Anvisa alerta para a ceia de Natal em Sombrio e Gaivota: não lavar o peru, descongelar só na geladeira e guardar a sobra em até duas horas no calor",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-24",
+    "hora": "11:00",
+    "imagem": "ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas-20261224.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Mesa de ceia de Natal com peru assado e acompanhamentos. Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Mesa posta para a ceia de Natal com peru assado dourado em travessa, saladas, frutas e panetone, com a família ao fundo",
+    "fonte_nome": "Anvisa, orientações de segurança dos alimentos para as ceias de fim de ano, 23/12/2026",
+    "fontes": [
+      {
+        "titulo": "Anvisa — Ceias de fim de ano: dicas para evitar problemas com a comida, 23/12/2026",
+        "slug_curto": "CEIA2026-02"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 453,
+    "label": "Saúde · Sombrio e Balneário Gaivota · 24/12, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas.mp3",
+    "corpo": [
+      "⏳ Validade deste serviço: orientações da Anvisa para as ceias desta quinta (24), véspera de Natal, do Natal (25) e do Réveillon (31), válidas para Sombrio, Balneário Gaivota e toda a AMESC, ainda mais com o calor forte previsto para hoje e amanhã.",
+      "A ceia de Natal em Sombrio, Balneário Gaivota e em toda a AMESC pede cuidado redobrado com o calor forte desta quinta (24) e de amanhã (25). A Anvisa divulgou na quarta-feira (23) as orientações de segurança dos alimentos para as festas de fim de ano, da compra ao armazenamento das sobras — e um dos alertas mais importantes é não lavar o peru nem qualquer outra carne.",
+      "Lavar carnes na torneira não remove os microrganismos e ainda espalha bactérias para a pia, as bancadas e outros alimentos. Quem elimina as bactérias é o cozimento na temperatura adequada, com a carne bem cozida por dentro e os sucos claros, sem partes rosadas. O descongelamento também tem regra: só na geladeira, abaixo de 5°C, ou no micro-ondas para cozinhar em seguida — nunca em temperatura ambiente, sobre a bancada.",
+      "Na compra, confira a validade, a integridade das embalagens (sem umidade, rasgos, furos ou amassados) e a lupa frontal que indica alto teor de açúcar, gordura saturada ou sódio. Em casa, lave as mãos com frequência durante o preparo, separe alimentos crus dos cozidos e higienize frutas e verduras com sanitizante próprio para alimentos — vinagre não desinfeta, alerta a Anvisa.",
+      "Na hora de servir, os pratos quentes devem ficar acima de 60°C e os frios abaixo de 5°C, cada um com talher próprio para servir. E a sobra da ceia não pode passar de duas horas fora da geladeira: guarde em potes bem fechados, de preferência sem os ossos das carnes grandes, e consuma em até três dias, mantendo abaixo de 4°C. Alimentos com maionese e ovos crus exigem atenção redobrada.",
+      "Serviço — onde: casas e cozinhas de Sombrio, Balneário Gaivota e dos 17 municípios da cobertura. Quando: ceia desta quinta (24), Natal (25) e Réveillon (31). Quanto: orientação gratuita. Como o morador aplica: conferir validade e embalagens na compra, não lavar carnes, descongelar só na geladeira ou no micro-ondas, servir quentes acima de 60°C e frios abaixo de 5°C e guardar as sobras em até duas horas.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Anvisa. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon",
+    "titulo": "Fila no pedágio da BR-101 no Sul de SC: quando a cancela deve abrir sem cobrança no Natal e no Réveillon",
+    "subtitulo": "Procon/SC lembra os limites de fila e espera nas praças da BR-101: no trecho sul da Motiva ViaCosteira, que passa pela AMESC, são 400 metros em feriados e vésperas e 15 minutos; passou disso por operação da praça, a passagem é liberada sem tarifa",
+    "resumo": "Procon/SC: fila acima de 400 metros ou espera acima de 15 minutos no pedágio da BR-101 Sul em feriado libera a cancela sem cobrança",
+    "cidade": "Região",
+    "cidade_key": "regiao",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota",
+      "ararangua",
+      "arroio-do-silva",
+      "criciuma",
+      "ermo",
+      "jacinto-machado",
+      "maracaja",
+      "meleiro",
+      "morro-grande",
+      "passo-de-torres",
+      "praia-grande",
+      "santa-rosa-do-sul",
+      "sao-joao-do-sul",
+      "timbe-do-sul",
+      "torres",
+      "turvo"
+    ],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "data": "2026-12-24",
+    "hora": "11:00",
+    "imagem": "pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon-20261224.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Fila de carros em praça de pedágio de rodovia federal. Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Carros em fila sob a cobertura de uma praça de pedágio em rodovia, com uma cancela levantada e céu azul de fim de tarde",
+    "fonte_nome": "Procon/SC, orientação sobre limites de fila nos pedágios divulgada em 23/12/2026",
+    "fontes": [
+      {
+        "titulo": "Procon/SC — limites de fila nos pedágios e direitos dos motoristas nas viagens de fim de ano, 23/12/2026",
+        "slug_curto": "PEDAGIO2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 452,
+    "label": "Trânsito · Região · 24/12, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon.mp3",
+    "corpo": [
+      "⏳ Validade deste serviço: orientação do Procon/SC para as viagens de Natal, Réveillon e toda a temporada de verão nas praças de pedágio da BR-101 em Santa Catarina, incluindo o trecho sul da Motiva ViaCosteira, de Paulo Lopes a Passo de Torres, que passa pela AMESC.",
+      "Quem vai pegar a BR-101 no Sul de Santa Catarina neste Natal e no Réveillon tem um direito que muita gente desconhece: se a fila no pedágio passar do limite, a cancela deve abrir sem cobrança da tarifa. A orientação foi divulgada pelo Procon/SC para as viagens de fim de ano e vale também para o trecho sul da rodovia, administrado pela Motiva ViaCosteira entre Paulo Lopes e Passo de Torres, passando pela AMESC.",
+      "No trecho sul, o limite é de 200 metros de fila em dias normais e de 400 metros em feriados e vésperas, com espera máxima de 15 minutos. Já na Arteris Litoral Sul, no norte do estado, a fila pode ter no máximo 300 metros, com espera de até 10 minutos em qualquer dia. Atingidos esses limites por causa da operação da praça de pedágio — e não por acidente ou obra na pista —, a passagem dos veículos deve ser liberada sem a cobrança.",
+      "\"O aumento do movimento nas estradas durante a temporada de verão não diminui a responsabilidade das concessionárias. O consumidor tem direito a um serviço adequado e precisa saber como agir quando identifica uma irregularidade\", afirmou a diretora do Procon/SC, delegada Michele Alves.",
+      "O órgão também alerta para golpes com falsas cobranças de pedágio por SMS e WhatsApp: não clique em links recebidos por mensagem e pague o Free Flow de outros estados só pelos canais oficiais da concessionária, em até 30 dias após a passagem para quem não tem tag. Na rodovia concedida, o motorista ainda tem direito a informação clara sobre tarifas, sinalização adequada e serviços gratuitos de assistência, como guincho e socorro mecânico.",
+      "Serviço — onde: praças de pedágio da BR-101/SC, incluindo o trecho sul da Motiva ViaCosteira, de Paulo Lopes a Passo de Torres, na AMESC. Quando: Natal, Réveillon e toda a temporada. Quanto: liberação sem cobrança quando a fila passa de 400 metros em feriados e vésperas (200 metros em dias normais) ou a espera passa de 15 minutos por operação da praça. Como denunciar: Zap Denúncia do Procon/SC, (48) 3665-9057, com foto ou vídeo, local, data e horário, ou pelo Disque 151.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Procon/SC. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764",
     "titulo": "Fogos com estampido são proibidos em Sombrio, Gaivota e em toda SC neste Natal e Réveillon; veja a lei",
     "subtitulo": "Lei Estadual nº 19.764/2026 proíbe venda, queima e soltura de fogos com efeito de tiro; fogos só visuais continuam permitidos e descumprimento gera apreensão e multa em dobro na reincidência",
@@ -12409,6 +12522,7 @@
     "imagem_credito": "Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "corpo": [
+      "Atualização — 24/12/2026 hr11:00: a Prefeitura de Torres divulgou nesta quinta-feira (24) o desfecho da parada do Papai Noel nos Bairros na Avenida José Bonifácio, na noite de terça-feira (22), perto da Guti-Guti, dentro do Natal de Torres. A programação teve a chegada do Papai Noel com fotos com as crianças, canto lírico com Marina Corso, show da Banda Araise, dança com Simone Arruda Dutra apresentando \"Mil e uma noites de Natal\" e encerramento com Gustah e Banda, segundo a prefeitura. A parada fez parte do roteiro gratuito do Natal de Torres pelos bairros, detalhado abaixo.",
       "Atualização — 21/12/2026 hr19:00: o Papai Noel nos Bairros, do Natal de Torres, passou na noite de domingo (20) pela Praça José Katiel, no bairro São Jorge, com a chegada do Papai Noel para fotos com as crianças e shows da Banda Kadosh e do grupo Pé de Fulo, com entrada gratuita, segundo a Prefeitura. A programação segue nesta segunda-feira (21), na Orla Gastronômica, na terça-feira (22), próximo à Guti-Guti, na Avenida José Bonifácio, e na quarta-feira (23), na Praça Getúlio Vargas, sempre a partir das 19h e de graça.",
       "Atualização — 21/12/2026 hr12:00: a Prefeitura de Torres divulgou a programação gratuita da reta final do Natal de Torres, de segunda (21) a quarta-feira (23), sempre a partir das 19h. Nesta segunda (21), na Orla Gastronômica, na Praça das Águas Dançantes, tem Coral Municipal de Capão da Canoa às 19h30, violino e piano com Rafael Fonseca às 20h e Gardelito às 21h. Na terça-feira (22), próximo à Guti-Guti, na Avenida José Bonifácio, o Papai Noel recebe as famílias às 19h, seguido de canto lírico com Marina Corso às 19h30, Banda Araise às 20h, dança com Simone Arruda Dutra às 20h45 e Gustah e Banda às 21h15. Na quarta-feira (23), na Praça Getúlio Vargas, a programação tem missa com o Padre Leonir às 19h, Estúdio de Dança Juliane Borges às 20h, Vitrola Véia às 20h30 e Samba da Mini às 21h30. Serviço — onde: segunda na Orla Gastronômica, terça próximo à Guti-Guti, na Avenida José Bonifácio, e quarta na Praça Getúlio Vargas, em Torres. Quando: 21, 22 e 23 de dezembro de 2026, a partir das 19h. Quanto custa: gratuito, segundo a Prefeitura. Como participar: basta comparecer aos locais.",
       "O Natal de Torres saiu do Centro e foi para os bairros neste fim de semana. As três primeiras paradas do roteiro Papai Noel nos Bairros reuniram famílias na Praia Paraíso, na Praia Itapeva e na Vila São João, entre a sexta-feira (11) e o domingo (13), com música ao vivo, artistas locais e a chegada do Bom Velhinho.",
@@ -12418,7 +12532,7 @@
       "A proposta, segundo a Prefeitura, nasceu de pedidos da própria população para descentralizar as festividades de fim de ano e levar lazer gratuito e cultura para perto das comunidades.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
     ],
-    "fonte_nome": "Prefeitura de Torres (programação do Natal de Torres, 21/12/2026)",
+    "fonte_nome": "Prefeitura de Torres, programação do Natal de Torres e desfecho da parada na Avenida José Bonifácio divulgado em 24/12/2026",
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
@@ -12427,10 +12541,16 @@
     "cidades_keys": [
       "torres"
     ],
-    "label": "Cultura · Torres · 15/12, 00:00",
+    "label": "Cultura · Torres · 24/12, 11:00",
     "data_cat": "",
     "data_city": "",
-    "audio": "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao-v3.mp3"
+    "audio": "natal-torres-papai-noel-bairros-fim-de-semana-praia-paraiso-itapeva-vila-sao-joao-v4.mp3",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Torres — Papai Noel nos Bairros na Avenida José Bonifácio, noite de 22/12/2026",
+        "slug_curto": "NATALTORRES2026-01"
+      }
+    ]
   },
   {
     "slug": "br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389",
