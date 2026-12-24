@@ -1,5 +1,4 @@
 /* V8: área de toque discreta, transparente, sem moldura e com X branco. */
-.pl-banner-rodape.pl-alpha-slot{visibility:hidden!important;pointer-events:none!important}
 #pl-super-alpha{position:fixed;z-index:910;left:0;top:0;width:clamp(118px,30vw,155px);touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;will-change:transform;background:none}
 #pl-super-alpha[hidden]{display:none!important}
 #pl-super-alpha a{display:block;text-decoration:none;touch-action:none;outline-offset:3px;border-radius:14px;-webkit-tap-highlight-color:transparent}
@@ -8,3 +7,5 @@
 #pl-super-alpha .pl-alpha-sprite.pl-alpha-ready{background-image:none}
 #pl-super-alpha .pl-alpha-sprite.pl-alpha-ready canvas{visibility:visible}
 #pl-super-alpha .pl-alpha-x{position:absolute;right:-5px;top:-5px;width:42px;height:42px;display:grid;place-items:center;min-width:0;padding:0;border:0!important;box-shadow:none!important;background:transparent!important;color:#fff!important;font-size:20px;font-weight:650;line-height:1;cursor:pointer;touch-action:manipulation;text-shadow:0 1px 3px #000b,0 0 3px #0008}
+
+#pl-super-alpha .pl-alpha-sprite[data-fallback=true]::before{content:'❤️';display:grid;place-items:center;height:100%;font-size:3rem}

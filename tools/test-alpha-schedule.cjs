@@ -11,3 +11,11 @@ assert.ok(ads.some(a=>a.id==='telemensagem-alpha'&&a.ativo&&a.espacos.includes('
 assert.ok(ads.some(a=>a.id==='globo-on-internet'&&a.espacos.includes('rodape')));
 assert.ok(fs.existsSync(path.join(base,'noticias',slug+'.html')),'A matéria original deve existir.');
 console.log('Super Alpha: 10 casos de calendário, matéria e anúncios preservados.');
+
+const {pinchSize}=context.window.PortalAlphaGestures;
+assert.equal(pinchSize(120,100,150,320),180);
+assert.equal(pinchSize(120,100,50,320),76);
+assert.equal(pinchSize(120,100,400,320),320);
+assert.equal(pinchSize(120,100,200,180),180);
+assert.equal(pinchSize(120,0,4,180),180);
+console.log('Pinça: ampliação, redução e limites PASS');
