@@ -1084,7 +1084,9 @@ html:not([data-portal-theme="dark"]) #inicio .news-grid>.pl-dia-sep{background:#
 html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left:5px solid transparent;border-image:linear-gradient(180deg,#e62430,#f59e0b,#22c55e,#2563eb,#9333ea) 1}
 @media(max-width:768px){#inicio .news-grid>.pl-dia-sep{font-size:14px;padding:9px 12px}}
 </style>
-<script src="app.js?v=20261219-edicao-dia1"></script>
+<link rel="stylesheet" href="/portal-alpha.css?v=20261224-v8">
+<script src="/portal-alpha.js?v=20261224-v8"></script>
+<script src="app.js?v=20261224-alpha1"></script>
 <script src="/jogos-esporte.js?v=20261214-jogos-dia1" defer></script>
 <script src="/portal-radio.js?v=20261223-visor7" defer></script>
 <script src="/portal-nav.js?v=15" defer></script>
@@ -1128,7 +1130,7 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
 </style>
 <script>
 (function(){
-  /* Matéria fixada (fixado=true) fica SEMPRE em primeiro na home, mesmo sendo de
+  /* Matéria fixada elegível fica em primeiro na home nos dias autorizados, mesmo sendo de
      data anterior: o filtro "Edição do dia" do app.js esconde cards de outra data,
      então aqui o card da fixada é desocultado e movido para o topo do #news-grid
      após cada renderização (ordem do Maikon 2026-12-12: Alpha fixada até ele mandar tirar). */
@@ -1150,6 +1152,17 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
     if(!fixados||aplicando)return;
     var grid=document.getElementById('news-grid');
     if(!grid)return;
+    var ativos=fixados.filter(function(r){return !window.PortalAlphaSchedule||window.PortalAlphaSchedule.pinActive(r);});
+    fixados.forEach(function(r){
+      if(ativos.indexOf(r)!==-1)return;
+      var link=grid.querySelector('a[href*="'+r.slug+'"]');
+      var card=link&&(link.closest('.news-card')||link.closest('article'));
+      if(!card)return;
+      if(!card.classList.contains('hidden'))card.classList.add('hidden');
+      if(card.classList.contains('card-fixado'))card.classList.remove('card-fixado');
+      if(card.classList.contains('pl-alpha-editorial'))card.classList.remove('pl-alpha-editorial');
+      var selo=card.querySelector('.selo-fixado');if(selo)selo.remove();
+    });
     if(!feedPrincipal()){
       /* NUNCA adicionar classe sem checar: o MutationObserver abaixo observa
          'class' no grid — add incondicional dispara o observer de novo e
@@ -1163,7 +1176,7 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
     }
     aplicando=true;
     try{
-      fixados.forEach(function(r){
+      ativos.forEach(function(r){
         var link=grid.querySelector('a[href*="'+r.slug+'"]');
         if(!link)return;
         var card=link.closest('.news-card')||link.closest('article');
@@ -1178,7 +1191,7 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
           alvo.appendChild(s);
         }
       });
-      if(fixados.length&&grid.classList.contains('hidden'))grid.classList.remove('hidden');
+      if(ativos.length&&grid.classList.contains('hidden'))grid.classList.remove('hidden');
     }finally{aplicando=false;}
   }
   function carregar(){
@@ -1248,10 +1261,10 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
 </script>
 <script src="/portal-cards.js?v=20261214-hora1" defer></script>
 <script src="/portal-busca.js?v=20261219-edicao-dia1" defer></script>
-<script src="/portal-extras.js?v=20261219-capa1" defer></script>
+<script src="/portal-extras.js?v=20261224-alpha2" defer></script>
 <script src="/portal-capa-editorial.js?v=20261219-edicao-dia1" defer></script>
 <script src="/portal-capa-campanha.js?v=20261219-capa1" defer></script>
-<script src="/portal-destaque-coluna.js?v=20261219-capa1" defer></script>
+<script src="/portal-destaque-coluna.js?v=20261224-alpha1" defer></script>
 <script>setTimeout(function(){if(!document.documentElement.dataset.edReady)document.documentElement.dataset.edReady="1"},5000);</script>
 </body>
 </html>

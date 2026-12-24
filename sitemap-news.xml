@@ -1044,16 +1044,4 @@
       <news:keywords>Santa Catarina, Política</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/viagem-segura-pmsc-cadastre-casa-app-rondas-ferias-amesc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:17:00-03:00</news:publication_date>
-      <news:title>Vai viajar no fim de ano? Cadastre sua casa no Viagem Segura da PMSC e receba rondas preventivas</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
 </urlset>
