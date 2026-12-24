@@ -164,8 +164,8 @@
     "src": "/audios/ararangua-telemedicina-unidades-saude-fechadas-24-25-30-31-dezembro.mp3"
   },
   "arroio-do-silva-1-moto-verao-30-janeiro-2027-centro": {
-    "seconds": 75.752,
-    "src": "/audios/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro.mp3"
+    "seconds": 47.152,
+    "src": "/audios/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro-v2.mp3"
   },
   "arroio-do-silva-793-castracoes-2026-ultimo-mutirao-dezembro": {
     "seconds": 61.668,
@@ -247,9 +247,17 @@
     "seconds": 72.242,
     "src": "/audios/balneario-arroio-silva-credenciamento-artistas-coletivos-ate-dezembro-2027.mp3"
   },
+  "balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao": {
+    "seconds": 69.466,
+    "src": "/audios/balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao.mp3"
+  },
   "balneario-arroio-silva-leva-e-traz-sem-atendimento-natal-ano-novo": {
     "seconds": 83.376,
     "src": "/audios/balneario-arroio-silva-leva-e-traz-sem-atendimento-natal-ano-novo.mp3"
+  },
+  "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido": {
+    "seconds": 147.264,
+    "src": "/audios/balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido.mp3"
   },
   "balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao": {
     "seconds": 65.033,
@@ -1575,6 +1583,10 @@
     "seconds": 125.479,
     "src": "/audios/santa-catarina-gestao-mais-bem-avaliada-brasil-atlasintel-jorginho-mello.mp3"
   },
+  "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas": {
+    "seconds": 174.507,
+    "src": "/audios/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas.mp3"
+  },
   "santa-rosa-do-sul-contrato-ampliacao-cafe-colonial-parque-eventos-266-mil": {
     "seconds": 85.046,
     "src": "/audios/santa-rosa-do-sul-contrato-ampliacao-cafe-colonial-parque-eventos-266-mil.mp3"
@@ -2230,13 +2242,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas": {
-    "seconds": 174.507,
-    "src": "/audios/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas.mp3"
-  },
-  "balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao": {
-    "seconds": 69.466,
-    "src": "/audios/balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao.mp3"
   }
 }

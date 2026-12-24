@@ -35,6 +35,57 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido",
+    "titulo": "Loteamento Morro dos Conventos Zona Nobre, na Praia da Meta, é deferido em Balneário Arroio do Silva",
+    "subtitulo": "Prefeitura anunciou nesta quinta (24) o deferimento do projeto urbanístico na Praia da Meta, junto à divisa com Araranguá; empresa Weber, de Braço do Norte, executará a infraestrutura e, ao final, os proprietários poderão utilizar e comercializar os lotes",
+    "resumo": "Prefeitura do Arroio do Silva anuncia deferimento do loteamento Morro dos Conventos Zona Nobre, na Praia da Meta; Weber executará a infraestrutura",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "data": "2026-12-24",
+    "hora": "12:00",
+    "imagem": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido-20261224.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Vista aérea de loteamento em implantação à beira-mar, com quadras demarcadas e casas em construção. Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Vista aérea de loteamento à beira-mar com ruas de terra, quadras demarcadas, casas baixas em construção, faixa de praia larga e mar azul ao fundo",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, anúncio do deferimento em 24/12/2026; IMA/SC, processo URB/28559/CRS",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — deferimento do loteamento Morro dos Conventos Zona Nobre, 24/12/2026",
+        "slug_curto": "LOTEAMENTO2026-01"
+      },
+      {
+        "titulo": "IMA/SC — audiência pública do RIMA do Loteamento Zona Nobre, Weber Participações, processo URB/28559/CRS",
+        "slug_curto": "LOTEAMENTO2026-02"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 456,
+    "label": "Cidade · Balneário Arroio do Silva · 24/12, 12:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido.mp3",
+    "corpo": [
+      "A Prefeitura de Balneário Arroio do Silva anunciou nesta quinta-feira (24) que o projeto urbanístico do loteamento Morro dos Conventos Zona Nobre, na Praia da Meta, foi deferido. Com o deferimento, o empreendimento pode avançar para a implantação definitiva, segundo a prefeitura.",
+      "O anúncio foi feito pelo prefeito Jorge Luiz Freitas, ao lado do secretário de Planejamento Urbano, Felipe Fontanella, e do secretário de Administração e Finanças, Amarante Jairo de Matos. O loteamento será implantado pela empresa Weber, de Braço do Norte, responsável por executar toda a infraestrutura prevista no projeto. Ao final da implantação, os proprietários poderão utilizar e comercializar os lotes da área, informou a prefeitura.",
+      "A área fica na Praia da Meta, junto à divisa com Araranguá, ao longo da Avenida Beira-Mar, entre a Rua T11 e um sangradouro que marca a transição entre os municípios. São cerca de 69,8 hectares em macrozona urbana do Plano Diretor, conforme o Instituto do Meio Ambiente de Santa Catarina (IMA), onde o empreendimento tramita no processo URB/28559/CRS, na Coordenadoria Regional de Criciúma.",
+      "O projeto trata da regularização de uma ocupação já parcialmente implantada, atendendo a termo de acordo firmado junto ao Tribunal Regional Federal da 4ª Região, com infraestrutura adequada de urbanização. O Relatório de Impacto Ambiental do empreendimento, da Weber Participações, foi apresentado em audiência pública do IMA em fevereiro deste ano, no Centro de Eventos Everton Pinto, no Arroio do Silva.",
+      "Serviço — onde: Praia da Meta, Balneário Arroio do Silva, junto à divisa com Araranguá. Quando: deferimento do projeto urbanístico anunciado nesta quinta-feira, 24 de dezembro de 2026; o cronograma de implantação da infraestrutura ainda será divulgado. Quanto: investimento da empresa Weber, valor não divulgado. Como o morador é afetado: ao fim da implantação, os proprietários poderão utilizar e comercializar os lotes; número de lotes, prazos e a infraestrutura exigida serão detalhados pelo Portal LivreSom assim que a prefeitura publicar o ato do deferimento.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva e do IMA. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
     "titulo": "SJSC denuncia NSC e Grupo ND por redistribuírem horas do sexto dia na escala 5x2",
     "subtitulo": "Sindicato chama a medida de “atropelo patronal” e anuncia ação na Justiça; entidades patronais defendem a redistribuição com base na Emenda 141/2026",
@@ -5167,24 +5218,31 @@
     "imagem_credito": "Imagem ilustrativa",
     "imagem_tipo": "ilustrativa",
     "img_alt": "Motociclistas reunidos ao lado de motos custom estacionadas em rua de cidade praiana, com palmeiras, comércios baixos e o mar ao fundo",
-    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, calendário oficial do Verão 2026/2027 (21/12/2026)",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, calendário oficial do Verão 2026/2027 e shows do 1º Moto Verão anunciados em 24/12/2026",
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
     "ordem": 339,
-    "label": "Agenda · Balneário Arroio do Silva · 21/12, 13:00",
+    "label": "Agenda · Balneário Arroio do Silva · 24/12, 12:00",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "arroio-do-silva-1-moto-verao-30-janeiro-2027-centro.mp3",
+    "audio": "arroio-do-silva-1-moto-verao-30-janeiro-2027-centro-v2.mp3",
     "corpo": [
       "⏳ Validade deste serviço: 1º Moto Verão de Balneário Arroio do Silva no sábado, 30 de janeiro de 2027, às 10h, no Centro, conforme o calendário oficial do Verão 2026/2027 da Prefeitura. Depois disso, confira a atualização mais recente.",
+      "Atualização — 24/12/2026 hr12:00: a Prefeitura de Balneário Arroio do Silva divulgou nesta quinta-feira (24) novos detalhes do 1º Moto Verão, marcado para sábado, 30 de janeiro de 2027, a partir das 10h, no Centro, com entrada gratuita. A programação do encontro de motociclistas terá shows de Sovaco de Cobra e Barra RaRa, anunciou a prefeitura. O evento faz parte do calendário oficial do Verão 2026/2027, detalhado abaixo.",
       "Balneário Arroio do Silva vai receber o 1º Moto Verão, encontro de motociclistas marcado para sábado, 30 de janeiro de 2027, às 10h, no Centro. O evento foi anunciado pela Prefeitura nesta segunda-feira (21) e faz parte do calendário oficial do Verão 2026/2027 do município.",
       "O sábado do Moto Verão terá programação o dia todo no Arroio: às 8h, torneio praiano de vôlei sub-15 feminino e masculino na Quadra Central; às 10h, o encontro de motociclistas no Centro; às 20h, Música na Praça, no Palco 2; e às 22h, show nacional do Overdriver Duo, no Palco Principal.",
       "Serviço — onde: Centro de Balneário Arroio do Silva. Quando: sábado, 30 de janeiro de 2027, às 10h. Como participar: o encontro é aberto ao público no Centro; o Portal LivreSom atualizará esta matéria assim que a Prefeitura divulgar as orientações de inscrição e de chegada dos motociclistas.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
+    ],
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — shows do 1º Moto Verão anunciados em 24/12/2026",
+        "slug_curto": "MOTOVERAO2027-01"
+      }
     ]
   },
   {

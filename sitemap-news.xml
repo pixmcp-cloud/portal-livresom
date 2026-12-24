@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
+      <news:title>Loteamento Morro dos Conventos Zona Nobre, na Praia da Meta, é deferido em Balneário Arroio do Silva</news:title>
+      <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas.html</loc>
     <news:news>
       <news:publication>
@@ -1138,18 +1150,6 @@
       <news:publication_date>2026-12-22T13:00:00-03:00</news:publication_date>
       <news:title>Praça Municipal de Timbé do Sul entra na etapa de acabamentos, com Rua Coberta e chafariz</news:title>
       <news:keywords>Timbé do Sul, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-vanio-de-melo-presidente-camara-5-votos-4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado: Vanio de Melo é eleito presidente da Câmara por 5 votos a 4</news:title>
-      <news:keywords>Jacinto Machado, Política</news:keywords>
     </news:news>
   </url>
 </urlset>
