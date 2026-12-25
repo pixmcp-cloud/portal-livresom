@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 25 Dec 2026 05:00:41 -0300</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:07:22 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: Natal de sol, calor de até 35°C e temporal isolado à tarde em Sombrio e Balneário Gaivota — 25/12</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-25.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-25.html</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Defesa Civil SC prevê máximas chegando aos 35°C hoje e frente fria no sábado (26); Ponte Pênsil reabre às 7h, cinema de Sombrio reabre no feriado e Gaivota sem expediente. ⏳ Validade deste serviço: sexta-feira, 25/12/2026, dia de Natal. A previsão da Defesa Civil de Santa Catarina nº 359/2026, das 5h de hoje, vale para hoje e os próximos dias; o aviso amarelo de tempestade do Instituto Nacional de Meteorologia, o INMET, vale hoje até as 23h59, e o aviso laranja de sábado (26) vale das 0h às 23h59 daquele dia. Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-25.webp" length="48792" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-25.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bombeiros terão ambulância extra no Morro dos Conventos, em Araranguá, de 25 de dezembro a 10 de janeiro</title>
 <link>https://portal.livresom.com/noticias/ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Prova na Praia Central terá corrida de 5 km e corrida e caminhada de 2,5 km; inscrições somente pela plataforma Atletis até 17 de janeiro, com ingressos exibidos de R$ 33 a R$ 63. ⏳ Validade deste aviso: inscrições abertas até 17/01/2027 ou até o esgotamento das 400 vagas (Departamento Municipal de Esportes de Balneário Arroio do Silva e plataforma Atletis). A prova será no domingo, 24/01/2027.</description>
 <enclosure url="https://portal.livresom.com/images/arroio-do-silva-corrida-rustica-verao-2027-inscricoes-abertas-24-janeiro-20261223.webp" length="121128" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/arroio-do-silva-corrida-rustica-verao-2027-inscricoes-abertas-24-janeiro-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Timbé do Sul: pavimentação do Trecho 4 da ligação com Morro Grande está concluída; pintura e sinalização ficam para o início de 2027</title>
-<link>https://portal.livresom.com/noticias/timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-amola-faca-morro-azul.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-amola-faca-morro-azul.html</guid>
-<pubDate>Wed, 23 Dec 2026 13:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Obras</category>
-<category>Timbé do Sul</category>
-<description>Asfalto entre as comunidades de Amola Faca e Morro Azul foi concluído em dezembro pelo CINFRA; ligação completa tem quatro trechos e será o caminho mais curto até a BR-101. A Prefeitura de Timbé do Sul anunciou nesta quarta-feira (23) a conclusão, agora em dezembro, da pavimentação asfáltica do Trecho 4 da ligação entre Timbé do Sul e Morro Grande, entre as comunidades de Amola Faca e Morro Azul. A obra foi executada pelo CINFRA.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-20261223.webp" length="116030" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/timbe-do-sul-morro-grande-trecho-4-pavimentacao-concluida-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
