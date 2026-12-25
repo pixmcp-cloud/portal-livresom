@@ -732,40 +732,4 @@
       <news:keywords>Balneário Gaivota, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-pesquisa-satisfacao-saneamento-2026-email.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:00:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota: saneamento envia pesquisa de satisfação 2026 por e-mail a parte dos clientes</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-tragedia-figueira-bordignon-31-anos-16-vitimas-memorial.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:00:00-03:00</news:publication_date>
-      <news:title>Timbé do Sul: tragédia da Figueira Bordignon completa 31 anos hoje (23), com 16 vítimas lembradas no memorial</news:title>
-      <news:keywords>Timbé do Sul, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-prefeitura-horario-fim-de-ano-7h-13h-fechada-natal-reveillon.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:00:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado: Prefeitura atende das 7h às 13h no fim de ano e fecha no Natal e no Réveillon</news:title>
-      <news:keywords>Jacinto Machado, Serviço</news:keywords>
-    </news:news>
-  </url>
 </urlset>
