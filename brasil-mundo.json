@@ -1,5 +1,41 @@
 [
  {
+  "slug": "datafolha-congresso-32-ruim-pessimo-20-otimo-bom-fim-legislatura",
+  "categoria": "brasil",
+  "titulo": "Datafolha: 32% avaliam o Congresso como ruim ou péssimo e só 20% como ótimo ou bom no fim da legislatura",
+  "subtitulo": "Avaliação negativa subiu de 26% em dezembro de 2022 para 32% agora; 43% consideram o trabalho de deputados e senadores regular, segundo pesquisa divulgada nesta sexta-feira (25)",
+  "imagem": "/images/brasil-mundo-congresso-plenario-brasilia-20261225-1800.webp",
+  "url": "/brasil-e-mundo/datafolha-congresso-32-ruim-pessimo-20-otimo-bom-fim-legislatura.html",
+  "audio": "/audios/datafolha-congresso-32-ruim-pessimo-20-otimo-bom-fim-legislatura.mp3",
+  "data": "2026-12-25T18:00:00-03:00",
+  "fonte": "Datafolha",
+  "fonte_url": "https://www.cm.com.br/politica/2026/12/346115-datafolha-32-avaliam-congresso-como-ruim-ou-pessimo.html"
+ },
+ {
+  "slug": "papa-leao-14-mensagem-natal-gaza-sudao-ucrania-ia",
+  "categoria": "mundo",
+  "titulo": "Papa Leão 14 pede fim da “escuridão” das guerras em Gaza, Sudão e Ucrânia e alerta para riscos da inteligência artificial",
+  "subtitulo": "Na mensagem de Natal Urbi et Orbi, da sacada da Basílica de São Pedro, pontífice pediu um “despertar das consciências” diante dos conflitos e do avanço tecnológico",
+  "imagem": "/images/brasil-mundo-papa-leao-14-sacada-sao-pedro-20261225-1800.webp",
+  "url": "/brasil-e-mundo/papa-leao-14-mensagem-natal-gaza-sudao-ucrania-ia.html",
+  "audio": "/audios/papa-leao-14-mensagem-natal-gaza-sudao-ucrania-ia.mp3",
+  "data": "2026-12-25T18:00:00-03:00",
+  "fonte": "UOL",
+  "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/25/papa-leao-xiv-pede-fim-da-escuridao-em-gaza-sudao-e-ucrania.ghtm"
+ },
+ {
+  "slug": "china-aumenta-gastos-2027-consumo-investimento-reuters",
+  "categoria": "economia",
+  "titulo": "China anuncia aumento de gastos em 2027 para dar “forte apoio” ao crescimento, com foco em consumo e investimento privado",
+  "subtitulo": "Ministério das Finanças defende política fiscal “mais proativa e eficaz” após conferência de dois dias; governos locais receberão mais recursos e cotas de dívida serão moderadas",
+  "imagem": "/images/brasil-mundo-pequim-centro-financeiro-china-20261225-1800.webp",
+  "url": "/brasil-e-mundo/china-aumenta-gastos-2027-consumo-investimento-reuters.html",
+  "audio": "/audios/china-aumenta-gastos-2027-consumo-investimento-reuters.mp3",
+  "data": "2026-12-25T18:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/pt/economia/UMYZOKK3KNMUVBVQAM2U22PSPY-2026-12-25/"
+ },
+ {
   "slug": "enchentes-mato-grosso-sul-2-mortos-976-fora-casa-forca-nacional-sus",
   "categoria": "brasil",
   "titulo": "Enchentes em Mato Grosso do Sul deixam 2 mortos e 976 pessoas fora de casa; Força Nacional do SUS entra em missão",
