@@ -1,14 +1,14 @@
 {
   "fonte": "Portal LivreSom (céu calculado por efeméride)",
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "ceu_do_dia": {
-    "lua": "Lua cheia em Câncer (99% iluminada)",
+    "lua": "Lua cheia em Câncer (96% iluminada)",
     "posicoes": {
-      "Sol": "Sol em Capricórnio (2°)",
-      "Lua": "Lua em Câncer (11°)",
-      "Mercúrio": "Mercúrio em Sagitário (28°)",
-      "Vênus": "Vênus em Escorpião (16°)",
-      "Marte": "Marte em Virgem (8°)",
+      "Sol": "Sol em Capricórnio (3°)",
+      "Lua": "Lua em Câncer (26°)",
+      "Mercúrio": "Mercúrio em Sagitário (29°)",
+      "Vênus": "Vênus em Escorpião (17°)",
+      "Marte": "Marte em Virgem (9°)",
       "Júpiter": "Júpiter em Leão (26°)",
       "Saturno": "Saturno em Áries (8°)",
       "Urano": "Urano em Gêmeos (2°)",
@@ -17,11 +17,11 @@
     },
     "aspectos": [
       "Urano em sextil com Netuno",
+      "Mercúrio em quadratura com Netuno",
       "Sol em quadratura com Netuno",
-      "Mercúrio em trígono com Júpiter",
-      "Lua em sextil com Marte"
+      "Saturno em sextil com Plutão"
     ],
-    "resumo": "Céu de 24/12/2026: Lua cheia em Câncer, Sol em Capricórnio (2°), Mercúrio em Sagitário (28°), Vênus em Escorpião (16°), Marte em Virgem (8°), Júpiter em Leão (26°), Saturno em Áries (8°). Aspectos fortes: Urano em sextil com Netuno; Sol em quadratura com Netuno; Mercúrio em trígono com Júpiter; Lua em sextil com Marte."
+    "resumo": "Céu de 25/12/2026: Lua cheia em Câncer, Sol em Capricórnio (3°), Mercúrio em Sagitário (29°), Vênus em Escorpião (17°), Marte em Virgem (9°), Júpiter em Leão (26°), Saturno em Áries (8°). Aspectos fortes: Urano em sextil com Netuno; Mercúrio em quadratura com Netuno; Sol em quadratura com Netuno; Saturno em sextil com Plutão."
   },
   "signos": [
     {
@@ -30,7 +30,7 @@
       "datas": "21/03 a 20/04",
       "elemento": "Fogo",
       "simbolo": "♈",
-      "abertura": "Áries é pioneiro, direto e dono de uma coragem que abre caminho onde os outros ainda estão pensando. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 4 (casa e família), seu regente Marte transita por Virgem (8°): use a iniciativa para começar, mas conte até dez antes de responder no impulso — e cuidado com a pressa de resolver tudo na hora, que às vezes atropela quem está do lado.",
+      "abertura": "Áries é pioneiro, direto e dono de uma coragem que abre caminho onde os outros ainda estão pensando. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 4 (casa e família), seu regente Marte transita por Virgem (9°): use a iniciativa para começar, mas conte até dez antes de responder no impulso — e cuidado com a pressa de resolver tudo na hora, que às vezes atropela quem está do lado.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -38,16 +38,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa da intimidade aprofunda o desejo e a confiança a dois: conversa sobre dinheiro e planos em comum aproxima mais que presente. Ciúme, hoje, só atrapalha. Com Vênus em Escorpião (16°) ativando intimidade e dinheiro a dois para Áries, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa da intimidade aprofunda o desejo e a confiança a dois: conversa sobre dinheiro e planos em comum aproxima mais que presente. Ciúme, hoje, só atrapalha. Com Vênus em Escorpião (17°) ativando intimidade e dinheiro a dois para Áries, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia mexe com sua casa e sua família: assunto doméstico pede atenção e acolhimento. Arrume um canto, ligue para quem faz falta e não deixe mágoa antiga ditar o clima da véspera de Natal. Marte na sua casa da rotina e da saúde pede movimento e método: arrume a agenda, cuide de inflamação e dor repetida e não trabalhe no automático até se esgotar. No céu do dia, Sol em quadratura com Netuno liga carreira e imagem pública a identidade e corpo na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia mexe com sua casa e sua família: assunto doméstico pede atenção e acolhimento. Arrume um canto, ligue para quem faz falta e não deixe mágoa antiga ditar o clima do fim de semana. Marte na sua casa da rotina e da saúde pede movimento e método: arrume a agenda, cuide de inflamação e dor repetida e não trabalhe no automático até se esgotar. No céu do dia, Mercúrio em quadratura com Netuno liga estudos e horizontes a identidade e corpo na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 5: o clima muda para prazer, filhos e criação — feche o dia nesse ritmo."
         }
       ],
-      "cor": "roxo",
-      "numero_sorte": 9,
-      "bicho": "macaco"
+      "cor": "rosa",
+      "numero_sorte": 22,
+      "bicho": "leão"
     },
     {
       "slug": "touro",
@@ -55,7 +55,7 @@
       "datas": "21/04 a 20/05",
       "elemento": "Terra",
       "simbolo": "♉",
-      "abertura": "Touro é firme, paciente e construtor: quando decide, ninguém tira você do rumo, e seu gosto pelo conforto é levado a sério. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 3 (conversas e deslocamentos), seu regente Vênus transita por Escorpião (16°): segure o que é sólido, mas aceite ajustar a rota sem sentir que perdeu — e cuidado com a teimosia de não mudar de ideia nem quando o cenário já mudou.",
+      "abertura": "Touro é firme, paciente e construtor: quando decide, ninguém tira você do rumo, e seu gosto pelo conforto é levado a sério. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 3 (conversas e deslocamentos), seu regente Vênus transita por Escorpião (17°): segure o que é sólido, mas aceite ajustar a rota sem sentir que perdeu — e cuidado com a teimosia de não mudar de ideia nem quando o cenário já mudou.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -63,16 +63,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa das parcerias favorece casamento, sociedade e acordo: quem tem alguém colhe cumplicidade; quem negocia, fecha trato bom. Só não prometa o que não vai cumprir. Com Vênus em Escorpião (16°) ativando parcerias e casamento para Touro, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa das parcerias favorece casamento, sociedade e acordo: quem tem alguém colhe cumplicidade; quem negocia, fecha trato bom. Só não prometa o que não vai cumprir. Com Vênus em Escorpião (17°) ativando parcerias e casamento para Touro, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia movimenta sua casa das conversas: recado, visita curta e notícia de irmão ou vizinho pedem resposta. Fale claro e ouça até o fim; uma conversa de hoje resolve o que mensagens soltas não resolveram. Marte na sua casa do prazer põe fogo na diversão e no romance: energia boa para esporte e criação, ruim para aposta e exagero. Divirta-se sem se machucar. No céu do dia, Sol em quadratura com Netuno liga estudos e horizontes a descanso e bastidores na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia movimenta sua casa das conversas: recado, visita curta e notícia de irmão ou vizinho pedem resposta. Fale claro e ouça até o fim; uma conversa de hoje resolve o que mensagens soltas não resolveram. Marte na sua casa do prazer põe fogo na diversão e no romance: energia boa para esporte e criação, ruim para aposta e exagero. Divirta-se sem se machucar. No céu do dia, Mercúrio em quadratura com Netuno liga intimidade e dinheiro a dois a descanso e bastidores na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 4: o clima muda para casa e família — feche o dia nesse ritmo."
         }
       ],
-      "cor": "vermelho",
-      "numero_sorte": 92,
-      "bicho": "borboleta"
+      "cor": "laranja",
+      "numero_sorte": 9,
+      "bicho": "veado"
     },
     {
       "slug": "gemeos",
@@ -80,7 +80,7 @@
       "datas": "21/05 a 20/06",
       "elemento": "Ar",
       "simbolo": "♊",
-      "abertura": "Gêmeos é curioso, rápido de raciocínio e com uma conversa que prende qualquer roda. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 2 (dinheiro e valores), seu regente Mercúrio transita por Sagitário (28°): escolha duas frentes do dia e feche essas antes de abrir outra — e cuidado com a dispersão de querer abraçar dez assuntos e terminar nenhum.",
+      "abertura": "Gêmeos é curioso, rápido de raciocínio e com uma conversa que prende qualquer roda. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 2 (dinheiro e valores), seu regente Mercúrio transita por Sagitário (29°): escolha duas frentes do dia e feche essas antes de abrir outra — e cuidado com a dispersão de querer abraçar dez assuntos e terminar nenhum.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -88,16 +88,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa da rotina pede prazer no cotidiano: um almoço caprichado, roupa bonita para trabalhar e gentileza com colegas. Amor também se faz de cuidado repetido todo dia. Com Vênus em Escorpião (16°) ativando rotina e saúde para Gêmeos, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa da rotina pede prazer no cotidiano: um almoço caprichado, roupa bonita para trabalhar e gentileza com colegas. Amor também se faz de cuidado repetido todo dia. Com Vênus em Escorpião (17°) ativando rotina e saúde para Gêmeos, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia acende sua casa do dinheiro: vontade de comprar conforto e segurança. Confira o saldo antes do impulso e transforme a vontade em plano — guardar um pouco hoje rende tranquilidade na virada do ano. Marte na sua casa da família pode esquentar discussão doméstica antiga: conserte o que está quebrado em casa e escolha a conversa, não o grito, com quem mora com você. No céu do dia, Sol em quadratura com Netuno liga intimidade e dinheiro a dois a amizades e projetos na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia acende sua casa do dinheiro: vontade de comprar conforto e segurança. Confira o saldo antes do impulso e transforme a vontade em plano — guardar um pouco hoje rende tranquilidade na virada do ano. Marte na sua casa da família pode esquentar discussão doméstica antiga: conserte o que está quebrado em casa e escolha a conversa, não o grito, com quem mora com você. No céu do dia, Mercúrio em quadratura com Netuno liga parcerias e casamento a amizades e projetos na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 3: o clima muda para conversas e deslocamentos — feche o dia nesse ritmo."
         }
       ],
-      "cor": "vermelho",
-      "numero_sorte": 92,
-      "bicho": "galo"
+      "cor": "lilás",
+      "numero_sorte": 71,
+      "bicho": "cabra"
     },
     {
       "slug": "cancer",
@@ -105,7 +105,7 @@
       "datas": "21/06 a 21/07",
       "elemento": "Água",
       "simbolo": "♋",
-      "abertura": "Câncer é protetor, intuitivo e com memória afetiva que guarda cada detalhe de quem ama. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 1 (identidade e corpo), seu regente Lua transita por Câncer (11°): diga o que sente com palavras simples em vez de esperar que adivinhem — e cuidado com o recolhimento quando se sente magoado, que vira silêncio difícil de decifrar.",
+      "abertura": "Câncer é protetor, intuitivo e com memória afetiva que guarda cada detalhe de quem ama. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 1 (identidade e corpo), seu regente Lua transita por Câncer (26°): diga o que sente com palavras simples em vez de esperar que adivinhem — e cuidado com o recolhimento quando se sente magoado, que vira silêncio difícil de decifrar.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -113,16 +113,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa do prazer acende o romance e a vontade de celebrar: para quem tem alguém, é dia de namorar dentro da rotina; para quem está só, de se divertir sem cobrança e deixar a vida surpreender. Com Vênus em Escorpião (16°) ativando prazer, filhos e criação para Câncer, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa do prazer acende o romance e a vontade de celebrar: para quem tem alguém, é dia de namorar dentro da rotina; para quem está só, de se divertir sem cobrança e deixar a vida surpreender. Com Vênus em Escorpião (17°) ativando prazer, filhos e criação para Câncer, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia passa pelo seu signo e deixa as emoções à flor da pele: você sente tudo mais forte e reage mais rápido. Aja a seu favor cuidando da imagem e do corpo logo cedo, sem decidir nada importante no calor do momento. Marte na sua casa das conversas afia a língua: defenda seu ponto com firmeza e sem ironia, e cuidado redobrado no trânsito e nas mensagens enviadas com raiva. No céu do dia, Sol em quadratura com Netuno liga parcerias e casamento a carreira e imagem pública na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia passa pelo seu signo e deixa as emoções à flor da pele: você sente tudo mais forte e reage mais rápido. Aja a seu favor cuidando da imagem e do corpo logo cedo, sem decidir nada importante no calor do momento. Marte na sua casa das conversas afia a língua: defenda seu ponto com firmeza e sem ironia, e cuidado redobrado no trânsito e nas mensagens enviadas com raiva. No céu do dia, Mercúrio em quadratura com Netuno liga rotina e saúde a carreira e imagem pública na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 2: o clima muda para dinheiro e valores — feche o dia nesse ritmo."
         }
       ],
-      "cor": "laranja",
-      "numero_sorte": 69,
-      "bicho": "tigre"
+      "cor": "dourado",
+      "numero_sorte": 39,
+      "bicho": "cobra"
     },
     {
       "slug": "leao",
@@ -130,7 +130,7 @@
       "datas": "22/07 a 22/08",
       "elemento": "Fogo",
       "simbolo": "♌",
-      "abertura": "Leão é orgulhoso no melhor sentido, líder nato, generoso e feito para brilhar sem pedir licença. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 12 (descanso e bastidores), seu regente Sol transita por Capricórnio (2°): lidere pelo exemplo e divida o palco: reconhecimento dividido volta dobrado — e cuidado com a vaidade ferida, que transforma crítica pequena em questão de honra.",
+      "abertura": "Leão é orgulhoso no melhor sentido, líder nato, generoso e feito para brilhar sem pedir licença. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 12 (descanso e bastidores), seu regente Sol transita por Capricórnio (3°): lidere pelo exemplo e divida o palco: reconhecimento dividido volta dobrado — e cuidado com a vaidade ferida, que transforma crítica pequena em questão de honra.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -138,16 +138,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa da família enche o lar de aconchego: receber gente querida, cozinhar junto ou arrumar a casa a dois fortalece o vínculo mais que qualquer programa caro. Com Vênus em Escorpião (16°) ativando casa e família para Leão, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa da família enche o lar de aconchego: receber gente querida, cozinhar junto ou arrumar a casa a dois fortalece o vínculo mais que qualquer programa caro. Com Vênus em Escorpião (17°) ativando casa e família para Leão, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia pede recolhimento na sua casa dos bastidores: cansaço acumulado e assunto não dito pesam. Descanse sem culpa, evite multidão e guarde energia — amanhã você rende o dobro. Marte na sua casa do dinheiro acelera ganhos e gastos na mesma medida: trabalhe pelo extra, mas trave o cartão antes da compra por impulso. No céu do dia, Sol em quadratura com Netuno liga rotina e saúde a estudos e horizontes na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia pede recolhimento na sua casa dos bastidores: cansaço acumulado e assunto não dito pesam. Descanse sem culpa, evite multidão e guarde energia — amanhã você rende o dobro. Marte na sua casa do dinheiro acelera ganhos e gastos na mesma medida: trabalhe pelo extra, mas trave o cartão antes da compra por impulso. No céu do dia, Mercúrio em quadratura com Netuno liga prazer, filhos e criação a estudos e horizontes na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 1: o clima muda para identidade e corpo — feche o dia nesse ritmo."
         }
       ],
-      "cor": "dourado",
-      "numero_sorte": 43,
-      "bicho": "borboleta"
+      "cor": "laranja",
+      "numero_sorte": 97,
+      "bicho": "leão"
     },
     {
       "slug": "virgem",
@@ -155,7 +155,7 @@
       "datas": "23/08 a 22/09",
       "elemento": "Terra",
       "simbolo": "♍",
-      "abertura": "Virgem é preciso, observador e dono de um senso prático que arruma o que os outros nem viram bagunçado. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 11 (amizades e projetos), seu regente Mercúrio transita por Sagitário (28°): capriche no essencial e deixe o detalhe imperfeito passar hoje — e cuidado com a autocrítica dura e a mania de corrigir todo mundo.",
+      "abertura": "Virgem é preciso, observador e dono de um senso prático que arruma o que os outros nem viram bagunçado. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 11 (amizades e projetos), seu regente Mercúrio transita por Sagitário (29°): capriche no essencial e deixe o detalhe imperfeito passar hoje — e cuidado com a autocrítica dura e a mania de corrigir todo mundo.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -163,16 +163,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa das conversas deixa sua palavra macia e convincente: declaração, pedido de desculpa ou conversa com quem você ama flui melhor hoje. Escreva o que sente, nem que seja num bilhete. Com Vênus em Escorpião (16°) ativando conversas e deslocamentos para Virgem, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa das conversas deixa sua palavra macia e convincente: declaração, pedido de desculpa ou conversa com quem você ama flui melhor hoje. Escreva o que sente, nem que seja num bilhete. Com Vênus em Escorpião (17°) ativando conversas e deslocamentos para Virgem, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia agita sua casa das amizades e dos projetos: convite de grupo e ideia coletiva ganham força. Some com gente que soma, mas não assuma compromisso só para agradar a turma. Marte na sua casa da identidade dá gás e coragem, mas também pavio curto: gaste a energia em exercício e tarefa física antes de discutir com alguém. No céu do dia, Sol em quadratura com Netuno liga prazer, filhos e criação a intimidade e dinheiro a dois na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia agita sua casa das amizades e dos projetos: convite de grupo e ideia coletiva ganham força. Some com gente que soma, mas não assuma compromisso só para agradar a turma. Marte na sua casa da identidade dá gás e coragem, mas também pavio curto: gaste a energia em exercício e tarefa física antes de discutir com alguém. No céu do dia, Mercúrio em quadratura com Netuno liga casa e família a intimidade e dinheiro a dois na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 12: o clima muda para descanso e bastidores — feche o dia nesse ritmo."
         }
       ],
-      "cor": "vermelho",
-      "numero_sorte": 32,
-      "bicho": "gato"
+      "cor": "lilás",
+      "numero_sorte": 75,
+      "bicho": "galo"
     },
     {
       "slug": "libra",
@@ -180,7 +180,7 @@
       "datas": "23/09 a 22/10",
       "elemento": "Ar",
       "simbolo": "♎",
-      "abertura": "Libra é diplomata, elegante e com senso de justiça que busca equilíbrio em qualquer relação. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 10 (carreira e imagem pública), seu regente Vênus transita por Escorpião (16°): decida com o coração e sustente a escolha sem pedir votação — e cuidado com a indecisão de pesar tanto os lados que o momento passa.",
+      "abertura": "Libra é diplomata, elegante e com senso de justiça que busca equilíbrio em qualquer relação. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 10 (carreira e imagem pública), seu regente Vênus transita por Escorpião (17°): decida com o coração e sustente a escolha sem pedir votação — e cuidado com a indecisão de pesar tanto os lados que o momento passa.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -188,16 +188,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa do dinheiro adoça as finanças e o paladar: bom dia para negociar preço e para um prazer simples a dois ou em família, sem estourar o orçamento das festas. Com Vênus em Escorpião (16°) ativando dinheiro e valores para Libra, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa do dinheiro adoça as finanças e o paladar: bom dia para negociar preço e para um prazer simples a dois ou em família, sem estourar o orçamento das festas. Com Vênus em Escorpião (17°) ativando dinheiro e valores para Libra, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia sobe à sua casa da carreira: chefia, cliente e público enxergam você com mais nitidez. Entregue o prometido, apareça sem arrogância e deixe o resultado falar por você. Marte na sua casa dos bastidores trabalha escondido: irritação sem motivo aparente pede sono, água e pausa. Não desconte em quem não tem nada com isso. No céu do dia, Sol em quadratura com Netuno liga casa e família a parcerias e casamento na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia sobe à sua casa da carreira: chefia, cliente e público enxergam você com mais nitidez. Entregue o prometido, apareça sem arrogância e deixe o resultado falar por você. Marte na sua casa dos bastidores trabalha escondido: irritação sem motivo aparente pede sono, água e pausa. Não desconte em quem não tem nada com isso. No céu do dia, Mercúrio em quadratura com Netuno liga conversas e deslocamentos a parcerias e casamento na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 11: o clima muda para amizades e projetos — feche o dia nesse ritmo."
         }
       ],
-      "cor": "vermelho",
-      "numero_sorte": 52,
-      "bicho": "carneiro"
+      "cor": "amarelo",
+      "numero_sorte": 34,
+      "bicho": "burro"
     },
     {
       "slug": "escorpiao",
@@ -205,7 +205,7 @@
       "datas": "23/10 a 21/11",
       "elemento": "Água",
       "simbolo": "♏",
-      "abertura": "Escorpião é intenso, estratégico e dono de uma força silenciosa que renasce de qualquer queda. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 9 (estudos e horizontes), seu regente Marte transita por Virgem (8°): use a intensidade para transformar, não para controlar — e cuidado com o ciúme e a desconfiança que guardam mágoa por tempo demais.",
+      "abertura": "Escorpião é intenso, estratégico e dono de uma força silenciosa que renasce de qualquer queda. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 9 (estudos e horizontes), seu regente Marte transita por Virgem (9°): use a intensidade para transformar, não para controlar — e cuidado com o ciúme e a desconfiança que guardam mágoa por tempo demais.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -213,16 +213,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa da identidade deixa você mais atraente e magnético, casado ou não: cuide da aparência por prazer, não por obrigação, e receba o carinho de quem está ao seu lado sem desconfiar. Com Vênus em Escorpião (16°) ativando identidade e corpo para Escorpião, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa da identidade deixa você mais atraente e magnético, casado ou não: cuide da aparência por prazer, não por obrigação, e receba o carinho de quem está ao seu lado sem desconfiar. Com Vênus em Escorpião (17°) ativando identidade e corpo para Escorpião, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia abre sua casa dos horizontes: vontade de viajar, estudar ou mudar de ares. Planeje a escapada de fim de ano com pé no chão e aproveite para aprender algo que abra porta em 2027. Marte na sua casa das amizades agita o grupo e pode gerar atrito por liderança: proponha o plano, ouça a turma e não transforme projeto coletivo em palco solo. No céu do dia, Sol em quadratura com Netuno liga conversas e deslocamentos a rotina e saúde na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia abre sua casa dos horizontes: vontade de viajar, estudar ou mudar de ares. Planeje a escapada de fim de ano com pé no chão e aproveite para aprender algo que abra porta em 2027. Marte na sua casa das amizades agita o grupo e pode gerar atrito por liderança: proponha o plano, ouça a turma e não transforme projeto coletivo em palco solo. No céu do dia, Mercúrio em quadratura com Netuno liga dinheiro e valores a rotina e saúde na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 10: o clima muda para carreira e imagem pública — feche o dia nesse ritmo."
         }
       ],
       "cor": "vermelho",
       "numero_sorte": 48,
-      "bicho": "leão"
+      "bicho": "macaco"
     },
     {
       "slug": "sagitario",
@@ -230,7 +230,7 @@
       "datas": "22/11 a 21/12",
       "elemento": "Fogo",
       "simbolo": "♐",
-      "abertura": "Sagitário é otimista, franco e aventureiro, com uma fé na vida que contagia quem está perto. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 8 (intimidade e dinheiro a dois), seu regente Júpiter transita por Leão (26°): mire longe, mas entregue o combinado de hoje antes de mirar o próximo — e cuidado com o exagero de prometer mais do que o dia comporta.",
+      "abertura": "Sagitário é otimista, franco e aventureiro, com uma fé na vida que contagia quem está perto. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 8 (intimidade e dinheiro a dois), seu regente Júpiter transita por Leão (26°): mire longe, mas entregue o combinado de hoje antes de mirar o próximo — e cuidado com o exagero de prometer mais do que o dia comporta.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -238,16 +238,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa dos bastidores pede amor em voz baixa: gesto discreto, perdão silencioso e tempo a sós com quem você ama valem mais que exposição. Cuide também do seu coração cansado. Com Vênus em Escorpião (16°) ativando descanso e bastidores para Sagitário, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa dos bastidores pede amor em voz baixa: gesto discreto, perdão silencioso e tempo a sós com quem você ama valem mais que exposição. Cuide também do seu coração cansado. Com Vênus em Escorpião (17°) ativando descanso e bastidores para Sagitário, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia toca sua casa da intimidade e do dinheiro a dois: conta compartilhada, dívida ou assunto guardado pede conversa franca. Transparência hoje evita desconfiança amanhã; no afeto, profundidade vale mais que quantidade. Marte na sua casa da carreira empurra você para a frente: assuma a tarefa difícil e mostre serviço, sem passar por cima de colega para aparecer. No céu do dia, Sol em quadratura com Netuno liga dinheiro e valores a prazer, filhos e criação na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia toca sua casa da intimidade e do dinheiro a dois: conta compartilhada, dívida ou assunto guardado pede conversa franca. Transparência hoje evita desconfiança amanhã; no afeto, profundidade vale mais que quantidade. Marte na sua casa da carreira empurra você para a frente: assuma a tarefa difícil e mostre serviço, sem passar por cima de colega para aparecer. No céu do dia, Mercúrio em quadratura com Netuno liga identidade e corpo a prazer, filhos e criação na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 9: o clima muda para estudos e horizontes — feche o dia nesse ritmo."
         }
       ],
-      "cor": "laranja",
-      "numero_sorte": 25,
-      "bicho": "carneiro"
+      "cor": "prata",
+      "numero_sorte": 32,
+      "bicho": "jacaré"
     },
     {
       "slug": "capricornio",
@@ -255,7 +255,7 @@
       "datas": "22/12 a 20/01",
       "elemento": "Terra",
       "simbolo": "♑",
-      "abertura": "Capricórnio é disciplinado, ambicioso e construtor de longo prazo: você sobe a montanha sem fazer barulho. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 7 (parcerias e casamento), seu regente Saturno transita por Áries (8°): trabalhe firme e permita-se uma pausa sem culpa — e cuidado com a dureza consigo mesmo, que cobra resultado até no descanso.",
+      "abertura": "Capricórnio é disciplinado, ambicioso e construtor de longo prazo: você sobe a montanha sem fazer barulho. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 7 (parcerias e casamento), seu regente Saturno transita por Áries (8°): trabalhe firme e permita-se uma pausa sem culpa — e cuidado com a dureza consigo mesmo, que cobra resultado até no descanso.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -263,16 +263,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa das amizades aquece o convívio: reencontro, festa de grupo e apoio de amigo antigo. Quem tem alguém, inclua a pessoa na turma; quem está só, aceite o convite. Com Vênus em Escorpião (16°) ativando amizades e projetos para Capricórnio, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa das amizades aquece o convívio: reencontro, festa de grupo e apoio de amigo antigo. Quem tem alguém, inclua a pessoa na turma; quem está só, aceite o convite. Com Vênus em Escorpião (17°) ativando amizades e projetos para Capricórnio, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia cai na sua casa das parcerias: o outro — cônjuge, sócio ou cliente — vira espelho do seu humor. Negocie com calma, cumpra o combinado e não transforme divergência pequena em disputa de ego. Marte na sua casa dos horizontes dá vontade de ir longe e defender ideia com unhas e dentes: viaje com revisão feita e debata sem virar dono da verdade. No céu do dia, Sol em quadratura com Netuno liga identidade e corpo a casa e família na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia cai na sua casa das parcerias: o outro — cônjuge, sócio ou cliente — vira espelho do seu humor. Negocie com calma, cumpra o combinado e não transforme divergência pequena em disputa de ego. Marte na sua casa dos horizontes dá vontade de ir longe e defender ideia com unhas e dentes: viaje com revisão feita e debata sem virar dono da verdade. No céu do dia, Mercúrio em quadratura com Netuno liga descanso e bastidores a casa e família na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 8: o clima muda para intimidade e dinheiro a dois — feche o dia nesse ritmo."
         }
       ],
-      "cor": "lilás",
-      "numero_sorte": 67,
-      "bicho": "tigre"
+      "cor": "prata",
+      "numero_sorte": 56,
+      "bicho": "porco"
     },
     {
       "slug": "aquario",
@@ -280,7 +280,7 @@
       "datas": "21/01 a 19/02",
       "elemento": "Ar",
       "simbolo": "♒",
-      "abertura": "Aquário é original, humanitário e à frente do seu tempo, com ideias que ninguém mais teve. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 6 (rotina e saúde), seu regente Saturno transita por Áries (8°): defenda sua ideia, mas escute quem vive o problema de perto — e cuidado com o distanciamento frio quando o assunto pede coração, não só lógica.",
+      "abertura": "Aquário é original, humanitário e à frente do seu tempo, com ideias que ninguém mais teve. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 6 (rotina e saúde), seu regente Saturno transita por Áries (8°): defenda sua ideia, mas escute quem vive o problema de perto — e cuidado com o distanciamento frio quando o assunto pede coração, não só lógica.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -288,16 +288,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa da carreira melhora sua imagem diante de chefia e clientes: simpatia abre porta que currículo sozinho não abre. Em casa, compartilhe a conquista com quem torce por você. Com Vênus em Escorpião (16°) ativando carreira e imagem pública para Aquário, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa da carreira melhora sua imagem diante de chefia e clientes: simpatia abre porta que currículo sozinho não abre. Em casa, compartilhe a conquista com quem torce por você. Com Vênus em Escorpião (17°) ativando carreira e imagem pública para Aquário, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia cobra sua casa da rotina e da saúde: corpo pede ritmo, comida de verdade e sono. Organize a agenda do dia em blocos curtos e não pule refeição por causa de correria dos outros. Marte na sua casa da intimidade e das dívidas pede coragem para encarar conta e assunto espinhoso: pague, negocie e fale a verdade, sem transformar ciúme em controle. No céu do dia, Sol em quadratura com Netuno liga descanso e bastidores a conversas e deslocamentos na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia cobra sua casa da rotina e da saúde: corpo pede ritmo, comida de verdade e sono. Organize a agenda do dia em blocos curtos e não pule refeição por causa de correria dos outros. Marte na sua casa da intimidade e das dívidas pede coragem para encarar conta e assunto espinhoso: pague, negocie e fale a verdade, sem transformar ciúme em controle. No céu do dia, Mercúrio em quadratura com Netuno liga amizades e projetos a conversas e deslocamentos na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 7: o clima muda para parcerias e casamento — feche o dia nesse ritmo."
         }
       ],
       "cor": "azul",
-      "numero_sorte": 80,
-      "bicho": "gato"
+      "numero_sorte": 48,
+      "bicho": "touro"
     },
     {
       "slug": "peixes",
@@ -305,7 +305,7 @@
       "datas": "20/02 a 20/03",
       "elemento": "Água",
       "simbolo": "♓",
-      "abertura": "Peixes é sensível, compassivo e dono de uma imaginação que enxerga o que não foi dito. Hoje, com a Lua cheia em Câncer (99% iluminada) na sua casa 5 (prazer, filhos e criação), seu regente Júpiter transita por Leão (26°): sonhe, mas ancore o dia em uma tarefa concreta terminada — e cuidado com a fuga para o mundo da lua quando a realidade aperta.",
+      "abertura": "Peixes é sensível, compassivo e dono de uma imaginação que enxerga o que não foi dito. Hoje, com a Lua cheia em Câncer (96% iluminada) na sua casa 5 (prazer, filhos e criação), seu regente Júpiter transita por Leão (26°): sonhe, mas ancore o dia em uma tarefa concreta terminada — e cuidado com a fuga para o mundo da lua quando a realidade aperta.",
       "topicos": [
         {
           "rotulo": "Trabalho e dinheiro",
@@ -313,16 +313,16 @@
         },
         {
           "rotulo": "Amor e família",
-          "texto": "Vênus na sua casa dos horizontes traz encanto por gente e cultura de longe: planejar viagem a dois ou em família, ou estudar algo bonito, alimenta o coração e a relação. Com Vênus em Escorpião (16°) ativando estudos e horizontes para Peixes, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
+          "texto": "Vênus na sua casa dos horizontes traz encanto por gente e cultura de longe: planejar viagem a dois ou em família, ou estudar algo bonito, alimenta o coração e a relação. Com Vênus em Escorpião (17°) ativando estudos e horizontes para Peixes, o gesto de carinho de hoje vale mais que promessa grande: presença, escuta e palavra cumprida."
         },
         {
           "rotulo": "Saúde e sorte",
-          "texto": "A Lua cheia ilumina sua casa do prazer e da criação: vontade de se divertir, namorar o momento e mostrar o que você sabe fazer. Brinque com os filhos, crie alguma coisa e aceite o elogio sem se encolher. Marte na sua casa das parcerias testa a paciência com cônjuge, sócio ou cliente: divergência se resolve com regra clara, não com queda de braço. No céu do dia, Sol em quadratura com Netuno liga amizades e projetos a dinheiro e valores na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga."
+          "texto": "A Lua cheia ilumina sua casa do prazer e da criação: vontade de se divertir, namorar o momento e mostrar o que você sabe fazer. Brinque com os filhos, crie alguma coisa e aceite o elogio sem se encolher. Marte na sua casa das parcerias testa a paciência com cônjuge, sócio ou cliente: divergência se resolve com regra clara, não com queda de braço. No céu do dia, Mercúrio em quadratura com Netuno liga carreira e imagem pública a dinheiro e valores na sua vida: respire antes de reagir: atrito de hoje vira ajuste, não briga. No fim da tarde, por volta das 18h40, a Lua entra em Leão, sua casa 6: o clima muda para rotina e saúde — feche o dia nesse ritmo."
         }
       ],
-      "cor": "lilás",
-      "numero_sorte": 7,
-      "bicho": "cachorro"
+      "cor": "laranja",
+      "numero_sorte": 53,
+      "bicho": "gato"
     }
   ]
 }
