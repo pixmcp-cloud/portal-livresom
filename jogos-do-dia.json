@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-24T07:48:00-03:00",
+ "atualizado_em": "2026-12-25T07:50:00-03:00",
  "competicoes": [],
- "data": "2026-12-24",
+ "data": "2026-12-25",
  "destaques": [
   {
    "cor": "#f7c948",
-   "texto": "Tigre segue na Série B em 2027 após o playoff contra o Fortaleza. Estreia no Catarinense dia 10/01, às 18h, em casa, contra o Concórdia.",
+   "texto": "Tigre em pausa de Natal e de volta aos treinos neste sábado (26). Estreia no Catarinense dia 10/01, às 18h, no Heriberto Hülse, contra o Concórdia.",
    "time": "Criciúma"
   },
   {
@@ -15,7 +15,7 @@
   },
   {
    "cor": "#d90429",
-   "texto": "Colorado entre os rebaixados da Série A 2026. Recesso de Natal: sem jogo nesta quinta (24); a pré-temporada segue após o feriado.",
+   "texto": "Colorado entre os rebaixados da Série A 2026. Recesso de Natal: sem jogo nesta sexta (25); a pré-temporada segue após o feriado.",
    "time": "Internacional"
   },
   {
@@ -29,8 +29,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "Sport Club do Recife, Distrito do Esporte, Esportes Brasília e guias de jogos do dia",
- "fonte_url": "https://sportrecife.com.br/futebol-feminino/campeas-sport-goleia-o-piripiri-pi-na-ilha-do-retiro-e-conquista-a-copa-maria-bonita/",
+ "fonte": "UOL Esporte, Trivela, Central Sport Club, NE1 Notícias, Criciúma Esporte Clube e clubes",
+ "fonte_url": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/24/tem-futebol-no-natal-saiba-onde-a-bola-nao-para-nem-nos-dias-24-e-25.htm",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -74,9 +74,29 @@
    "canal": "",
    "competicao": "Amistoso de pré-temporada 2027",
    "data": "27/12",
+   "detalhe": "Amistoso de pré-temporada · apresentação do elenco",
+   "estadio": "Estádio Lacerdão · Caruaru (PE)",
+   "horario": "15:30",
+   "mandante": "Central-PE",
+   "visitante": "Murici-AL"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Estádio Municipal João Cruz · Barra dos Coqueiros (SE)",
+   "horario": "15:30",
+   "mandante": "Seleção da Barra dos Coqueiros-SE",
+   "visitante": "Sergipe"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
    "detalhe": "Amistoso de pré-temporada",
    "estadio": "Estádio Felipão · Altos (PI)",
-   "horario": "16:00",
+   "horario": "16:30",
    "mandante": "Altos-PI",
    "visitante": "Lago Verde-MA"
   },
@@ -87,18 +107,8 @@
    "detalhe": "Amistoso de pré-temporada",
    "estadio": "Estádio José Cavalcanti · Patos (PB)",
    "horario": "17:00",
-   "mandante": "Esporte de Patos-PB",
-   "visitante": "Nacional de Patos-PB"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "27/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "",
-   "horario": "",
-   "mandante": "Sergipe",
-   "visitante": "Barra dos Coqueiros-SE"
+   "mandante": "Nacional de Patos-PB",
+   "visitante": "Esporte de Patos-PB"
   },
   {
    "canal": "",
@@ -185,8 +195,8 @@
    "competicao": "Amistoso de pré-temporada 2027",
    "data": "30/12",
    "detalhe": "Amistoso de pré-temporada",
-   "estadio": "Estádio Amigão · Campina Grande (PB)",
-   "horario": "",
+   "estadio": "Estádio Presidente Vargas · Campina Grande (PB)",
+   "horario": "15:00",
    "mandante": "Treze-PB",
    "visitante": "Palmeira-RN"
   },
@@ -212,6 +222,36 @@
   },
   {
    "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "CT do QFC (RN)",
+   "horario": "17:00",
+   "mandante": "QFC-RN",
+   "visitante": "Cruzeiro-PB"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "Estádio Jacozão · José de Freitas (PI)",
+   "horario": "",
+   "mandante": "Atlético-PI",
+   "visitante": "River-PI"
+  },
+  {
+   "canal": "",
+   "competicao": "Campeonato Catarinense 2027",
+   "data": "10/01/2027",
+   "detalhe": "1ª rodada · estreia do Tigre na temporada",
+   "estadio": "Estádio Heriberto Hülse · Criciúma (SC)",
+   "horario": "18:00",
+   "mandante": "Criciúma",
+   "visitante": "Concórdia"
+  },
+  {
+   "canal": "",
    "competicao": "Supercopa do Brasil 2027",
    "data": "24/01/2027",
    "detalhe": "Final · jogo único",
@@ -222,6 +262,33 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "23/12",
+   "detalhe": "Frasqueirão · Natal (RN)",
+   "mandante": "ABC",
+   "placar_mandante": 6,
+   "placar_visitante": 1,
+   "visitante": "Santa Cruz-RN"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "23/12",
+   "detalhe": "CT do América-RN",
+   "mandante": "América-RN",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "Cruzeiro-PB"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "23/12",
+   "detalhe": "CT Reinaldo Ferreira · Teresina (PI)",
+   "mandante": "River-PI",
+   "placar_mandante": 1,
+   "placar_visitante": 0,
+   "visitante": "Piauí"
+  },
   {
    "competicao": "Copa Maria Bonita · Feminino · Final",
    "data": "23/12",
