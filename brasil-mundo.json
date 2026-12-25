@@ -1,5 +1,41 @@
 [
  {
+  "slug": "guarulhos-80-mil-imoveis-sem-agua-muro-adutora-sabesp-natal",
+  "categoria": "brasil",
+  "titulo": "Guarulhos passa o Natal com 80 mil imóveis sem água após muro cair sobre adutora da Sabesp",
+  "subtitulo": "Temporal da véspera de Natal derrubou o muro de uma empresa sobre a tubulação e afetou ao menos 20 bairros; na Grande São Paulo, mais de 103 mil imóveis ficaram sem luz",
+  "imagem": "/images/brasil-mundo-guarulhos-chuva-corrego-20261225-1000.webp",
+  "url": "/brasil-e-mundo/guarulhos-80-mil-imoveis-sem-agua-muro-adutora-sabesp-natal.html",
+  "audio": "/audios/guarulhos-80-mil-imoveis-sem-agua-muro-adutora-sabesp-natal.mp3",
+  "data": "2026-12-25T10:00:00-03:00",
+  "fonte": "UOL",
+  "fonte_url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/muro-cai-sobre-adutora-da-sabesp-e-afeta-afeta-80-mil-imoveis-em-guarulhos.ghtm"
+ },
+ {
+  "slug": "quenia-fim-surto-ebola-42-dias-sem-casos-oms",
+  "categoria": "mundo",
+  "titulo": "Quênia declara fim do surto de ebola após 42 dias sem novos casos; Congo segue com epidemia",
+  "subtitulo": "País registrou nove casos e duas mortes desde outubro e completou a contagem de vigilância; cepa Bundibugyo não tem vacina nem tratamento específico",
+  "imagem": "/images/brasil-mundo-quenia-ebola-hospital-nairobi-20261225-1000.webp",
+  "url": "/brasil-e-mundo/quenia-fim-surto-ebola-42-dias-sem-casos-oms.html",
+  "audio": "/audios/quenia-fim-surto-ebola-42-dias-sem-casos-oms.mp3",
+  "data": "2026-12-25T10:00:00-03:00",
+  "fonte": "UOL/EFE e OMS África",
+  "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/quenia-encerra-surto-de-ebola-apos-42-dias-sem-novos-casos.ghtm"
+ },
+ {
+  "slug": "governo-prorroga-subvencao-diesel-212-30-dias-janeiro",
+  "categoria": "economia",
+  "titulo": "Governo prorroga por 30 dias a subvenção de R$ 2,12 ao diesel; medida vale a partir de 27 de dezembro",
+  "subtitulo": "Portaria do Ministério da Fazenda publicada na véspera de Natal mantém o benefício a produtores e importadores para conter a pressão sobre fretes e passagens",
+  "imagem": "/images/brasil-mundo-diesel-caminhao-posto-20261225-1000.webp",
+  "url": "/brasil-e-mundo/governo-prorroga-subvencao-diesel-212-30-dias-janeiro.html",
+  "audio": "/audios/governo-prorroga-subvencao-diesel-212-30-dias-janeiro.mp3",
+  "data": "2026-12-25T10:00:00-03:00",
+  "fonte": "Diário do Transporte",
+  "fonte_url": "https://diariodotransporte.com.br/2026/12/24/urgente-lula-amplia-para-r-83-bilhoes-dinheiro-do-pro-transporte-prorroga-mais-uma-vez-subvencao-de-r-212-ao-diesel-estabelece-regras-para-financiar-onibus-eletricos-e-estende-as-concessoes-com/"
+ },
+ {
   "slug": "anvisa-oficializa-suspensao-270-dias-insumos-tirzepatida-manipulada",
   "categoria": "brasil",
   "titulo": "Anvisa oficializa trava de 270 dias nos insumos da tirzepatida manipulada e acordo com o Senado fica em dúvida",
