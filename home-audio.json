@@ -2258,5 +2258,9 @@
   "bom-dia-amesc-2026-12-25": {
     "seconds": 336.176,
     "src": "/audios/bom-dia-amesc-2026-12-25-v2.mp3"
+  },
+  "passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal": {
+    "seconds": 79.52,
+    "src": "/audios/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.mp3"
   }
 }
