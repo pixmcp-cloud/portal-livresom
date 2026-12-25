@@ -1,5 +1,41 @@
 [
  {
+  "slug": "covid-variante-pj21-todas-regioes-brasil-66-amostras-fiocruz",
+  "categoria": "brasil",
+  "titulo": "Nova variante da Covid já está em todas as regiões do Brasil e responde por 66% das amostras, diz Fiocruz",
+  "subtitulo": "Linhagem PJ.2.1 foi detectada em 17 unidades da federação; casos de síndrome gripal sobem em 23 estados e Ministério da Saúde reforça alerta para vacinação nas festas",
+  "imagem": "/images/brasil-mundo-vacina-covid-seringa-fortaleza-20261225-1400.webp",
+  "url": "/brasil-e-mundo/covid-variante-pj21-todas-regioes-brasil-66-amostras-fiocruz.html",
+  "audio": "/audios/covid-variante-pj21-todas-regioes-brasil-66-amostras-fiocruz.mp3",
+  "data": "2026-12-25T14:00:00-03:00",
+  "fonte": "UOL",
+  "fonte_url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/24/ministerio-alerta-para-vacinacao-contra-covid-antes-do-fim-de-ano.ghtm"
+ },
+ {
+  "slug": "coreia-sul-ataque-ia-alfandega-860-mil-viajantes-dados",
+  "categoria": "mundo",
+  "titulo": "Coreia do Sul diz que suposto ataque com inteligência artificial expôs dados de 860 mil viajantes na alfândega",
+  "subtitulo": "Acesso anormal ao sistema de declaração online foi detectado na terça-feira e bloqueado; nomes, datas de nascimento e parte dos números de passaporte podem ter vazado",
+  "imagem": "/images/brasil-mundo-alfandega-incheon-coreia-sul-20261225-1400.webp",
+  "url": "/brasil-e-mundo/coreia-sul-ataque-ia-alfandega-860-mil-viajantes-dados.html",
+  "audio": "/audios/coreia-sul-ataque-ia-alfandega-860-mil-viajantes-dados.mp3",
+  "data": "2026-12-25T14:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/pt/tecnologia/XMFAMLTNWVLT7MUGPCZUE6LIYM-2026-12-25/"
+ },
+ {
+  "slug": "brasil-3-milhoes-veiculos-vendidos-2026-primeira-vez-12-anos",
+  "categoria": "economia",
+  "titulo": "Brasil supera 3 milhões de veículos vendidos em 2026, maior marca em 12 anos; importados puxam a alta",
+  "subtitulo": "Emplacamentos cresceram 15,9% até novembro, mas produção nacional avançou só 7,7% e Anfavea alerta para peso de kits e carros trazidos de fora",
+  "imagem": "/images/brasil-mundo-linha-producao-carros-fabrica-20261225-1400.webp",
+  "url": "/brasil-e-mundo/brasil-3-milhoes-veiculos-vendidos-2026-primeira-vez-12-anos.html",
+  "audio": "/audios/brasil-3-milhoes-veiculos-vendidos-2026-primeira-vez-12-anos.mp3",
+  "data": "2026-12-25T14:00:00-03:00",
+  "fonte": "Investalk/Banco do Brasil",
+  "fonte_url": "https://investalk.bb.com.br/radar/anfavea-brasil-supera-marca-de-3-milhoes-de-veiculos-vendidos-em-2026-maior-numero-em-12-anos-2"
+ },
+ {
   "slug": "datafolha-lula-36-otimo-bom-38-ruim-pessimo-fim-terceiro-mandato",
   "categoria": "brasil",
   "titulo": "Datafolha: Lula fecha o 3º mandato com 36% de ótimo ou bom e 38% de ruim ou péssimo, a pior avaliação final de suas gestões",
