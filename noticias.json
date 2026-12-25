@@ -3713,9 +3713,9 @@
   },
   {
     "slug": "torres-camara-aprova-tarifa-zero-onibus-subsidio-2027",
-    "titulo": "Torres: Câmara aprova Tarifa Zero no ônibus, com subsídio de até R$ 3,9 milhões em 2027",
-    "subtitulo": "Projeto aprovado na segunda-feira (21) autoriza a prefeitura a pagar a Torrescar por quilômetro rodado, a R$ 6,65/km, com autorização anual do Legislativo",
-    "resumo": "Câmara de Torres aprovou a Tarifa Zero no transporte coletivo: prefeitura subsidia a Torrescar por quilômetro rodado, com teto de R$ 3.948.118,68 em 2027",
+    "titulo": "Tarifa Zero no ônibus de Torres deve começar no início de fevereiro de 2027, diz prefeito",
+    "subtitulo": "Delci Dimer informou nesta sexta (25) que a implantação, prevista para o começo de janeiro, ficou para o início de fevereiro após a tramitação na Câmara; obra do 2º trecho da Interpraias está pausada",
+    "resumo": "Prefeito de Torres, Delci Dimer, disse nesta sexta (25) que a Tarifa Zero no transporte coletivo deve começar no início de fevereiro de 2027, com estudo da Fundatec sobre horários e trajetos",
     "cidade": "Torres",
     "cidade_key": "torres",
     "cidades_keys": [
@@ -3742,13 +3742,23 @@
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "torres-camara-aprova-tarifa-zero-onibus-subsidio-2027.mp3",
+    "audio": "torres-camara-aprova-tarifa-zero-onibus-subsidio-2027-v2.mp3",
     "corpo": [
+      "Atualização — 25/12/2026 hr17:00: a implantação da Tarifa Zero no transporte coletivo de Torres, inicialmente prevista para o começo de janeiro, deve ocorrer no início de fevereiro de 2027. A informação foi dada pelo prefeito Delci Dimer em entrevista à Rádio Maristela, segundo o Jornal do Mar, em razão de alterações no andamento do projeto após a tramitação na Câmara de Vereadores, que aprovou o subsídio na segunda-feira (21).",
+      "Um estudo da Fundatec prevê ajustes em horários e trajetos, incluindo a extensão da linha da Praia da Cal até o trevo de Itapeva, com estimativa de aumento de aproximadamente 10 mil quilômetros rodados por mês. A prefeitura também pretende utilizar bilhetagem eletrônica e rastreamento dos veículos para acompanhar a demanda, ainda segundo o prefeito.",
+      "Na mesma entrevista, Dimer confirmou a interrupção temporária das obras do segundo trecho da avenida Interpraias: segundo ele, a empresa responsável informou que não conseguiria concluir a pavimentação até o fim de dezembro. A previsão é de retomada após o recesso e conclusão até fevereiro.",
+      "Serviço — onde: transporte coletivo municipal de Torres, operado pela concessionária Torrescar. Quando: início previsto para o começo de fevereiro de 2027. Quanto: subsídio de até R$ 3.948.118,68 em 2027, a R$ 6,65 por quilômetro rodado, conforme o projeto aprovado pela Câmara. Como o morador acompanha: o Portal LivreSom atualizará esta matéria assim que a prefeitura confirmar a data exata de início e os novos horários e trajetos.",
       "A Câmara de Vereadores de Torres aprovou, na segunda-feira (21), o projeto de lei que autoriza o Poder Executivo a criar um subsídio orçamentário para implantar a Tarifa Zero no Sistema Municipal de Transporte Público Coletivo de Passageiros. Com a aprovação, o projeto será devolvido ao Executivo Municipal.",
       "Pelo texto aprovado, a prefeitura assume os custos do transporte por meio desse subsídio e remunera a concessionária Torrescar com base no quilômetro efetivamente rodado. O pagamento será acompanhado de fiscalização, controle de frota, bilhetagem e monitoramento da localização dos veículos, com descontos previstos para as viagens não realizadas em relação à programação oficial.",
       "Os números apresentados indicam custo técnico inicial de R$ 6,65 por quilômetro e limite de subsídio de até R$ 3.948.118,68 para o exercício de 2027. Uma emenda da Comissão de Constituição e Justiça foi incluída e aprovada, estabelecendo que o Legislativo deverá autorizar o subsídio anualmente.",
       "Serviço — onde: transporte coletivo municipal de Torres, operado pela concessionária Torrescar. Quando: projeto aprovado pela Câmara em 21 de dezembro de 2026 e devolvido ao Executivo; o limite de subsídio é para o exercício de 2027. Quanto: custo técnico inicial de R$ 6,65 por quilômetro e teto de R$ 3.948.118,68 em 2027, com autorização anual do Legislativo. Como o morador acompanha: a implantação da Tarifa Zero depende dos atos do Executivo após a devolução do projeto. O Portal LivreSom atualiza esta matéria quando houver data de início da gratuidade.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Folha do Litoral Norte, com dados de Da Praia News. Narração: repórter do Portal LivreSom."
+    ],
+    "fontes": [
+      {
+        "titulo": "Jornal do Mar — entrevista do prefeito Delci Dimer à Rádio Maristela: Tarifa Zero e Interpraias, 25/12/2026",
+        "slug_curto": "TORRES2026-04"
+      }
     ]
   },
   {
@@ -7031,9 +7041,9 @@
   },
   {
     "slug": "torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao",
-    "titulo": "Torres alinha instalação de 10 totens de reconhecimento facial para reforçar a segurança no verão",
-    "subtitulo": "Prefeitura e equipe do programa estadual RS Atento trataram dos detalhes técnicos e operacionais dos equipamentos, que vão ampliar o monitoramento urbano na cidade",
-    "resumo": "Torres vai receber 10 totens de reconhecimento facial pelo programa estadual RS Atento; prefeitura e equipe técnica do programa alinharam a integração dos equipamentos ao monitoramento da cidade",
+    "titulo": "Torres terá mais 40 câmeras com reconhecimento facial em 10 pontos pelo programa RS Atento",
+    "subtitulo": "Prefeito Delci Dimer confirmou nesta sexta (25) os equipamentos em parceria com o governo do Estado: quatro câmeras por ponto, investimento estadual previsto de R$ 40 mil e locais ainda em avaliação",
+    "resumo": "Torres receberá 40 novas câmeras de videomonitoramento com reconhecimento facial em 10 pontos pelo programa RS Atento, confirmou o prefeito Delci Dimer nesta sexta (25); locais ainda serão avaliados",
     "cidade": "Torres",
     "cidade_key": "torres",
     "cidades_keys": [
@@ -7058,13 +7068,22 @@
     "data_cat": "",
     "data_city": "",
     "corpo": [
+      "Atualização — 25/12/2026 hr17:00: Torres receberá 40 novas câmeras de videomonitoramento com reconhecimento facial, distribuídas em dez novos pontos, com quatro equipamentos em cada local, por meio de parceria com o governo do Estado dentro do programa RS Atento. O anúncio foi feito pelo prefeito Delci Dimer e pelo diretor de Gestão Integrada e Segurança Pública, Milton Pacheco, em entrevista à Rádio Maristela, segundo o Jornal do Mar. O investimento estadual previsto é de R$ 40 mil, o projeto já foi encaminhado ao município e os locais de instalação ainda serão avaliados pela administração municipal.",
+      "Segundo Pacheco, em um primeiro momento as imagens estarão disponíveis para a Brigada Militar e para a Polícia Civil; em uma segunda etapa, os equipamentos serão integrados ao sistema municipal de monitoramento. Hoje, Torres conta com 110 câmeras instaladas em 58 pontos, incluindo 18 escolas e dez unidades de saúde, além de 24 equipamentos do cercamento eletrônico. Durante a temporada de verão, as câmeras da orla até o Parque da Guarita terão reconhecimento facial, recurso que permitirá acompanhar o fluxo de pessoas, ainda segundo a entrevista.",
+      "Serviço — onde: dez novos pontos de Torres, ainda em avaliação pela prefeitura. Quando: projeto já encaminhado ao município, com instalação a partir da definição dos locais. Quanto: investimento estadual previsto de R$ 40 mil, sem custo direto para o morador. Como afeta quem vive e visita a cidade: mais monitoramento com reconhecimento facial para as forças de segurança na temporada. O Portal LivreSom atualizará esta matéria assim que os pontos de instalação forem divulgados.",
       "Torres vai reforçar o monitoramento urbano com tecnologia: a Prefeitura alinhou a instalação de 10 totens de reconhecimento facial no município, pelo programa estadual RS Atento. O alinhamento foi feito em reunião no gabinete do prefeito Delci Dimer, na quarta-feira (16), com o diretor de Gestão Integrada e Segurança Pública, Milton Pacheco, e os assessores técnicos do programa, Northon Souza Filho e Rafael Borges, segundo a Prefeitura de Torres.",
       "Serviço — onde: espaços públicos de Torres, com os equipamentos integrados ao programa RS Atento. Quando: o alinhamento técnico e operacional foi feito na quarta-feira, 16 de dezembro de 2026, e a instalação segue a partir dessa definição. Quanto custa: o investimento é do programa estadual em parceria com o município, sem custo direto para o morador. Como isso afeta quem vive e visita a cidade: os totens ampliam o monitoramento urbano e a capacidade de resposta das forças de segurança, justamente no período de maior movimento do verão, com moradores, veranistas e turistas circulando pela orla e pelo Centro.",
       "Na reunião, as equipes trataram dos aspectos técnicos e operacionais necessários para viabilizar a instalação e garantir que o sistema opere de forma integrada e eficiente. A iniciativa soma a tecnologia ao trabalho diário das forças de segurança que atuam no município, na parceria entre a Prefeitura e o Governo do Estado.",
       "O Portal LivreSom acompanha a implantação e atualizará esta matéria quando os pontos de instalação dos totens forem divulgados pela Prefeitura.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
     ],
-    "audio": "torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao.mp3"
+    "audio": "torres-10-totens-reconhecimento-facial-rs-atento-seguranca-verao-v2.mp3",
+    "fontes": [
+      {
+        "titulo": "Jornal do Mar — Torres terá mais 40 câmeras de segurança com reconhecimento facial pelo programa RS Atento, 25/12/2026",
+        "slug_curto": "TORRES2026-03"
+      }
+    ]
   },
   {
     "slug": "criciuma-praca-domenico-sonego-revitalizada-centro-quadras-playground",

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T16:00:00-03:00</news:publication_date>
+      <news:title>Carro bate em poste e deixa praias de Passo de Torres sem luz no Natal; Ceprag restabelece energia às 13h33</news:title>
+      <news:keywords>Passo de Torres, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-25.html</loc>
     <news:news>
       <news:publication>
@@ -406,78 +418,6 @@
       <news:publication_date>2026-12-23T17:05:00-03:00</news:publication_date>
       <news:title>Sombrio: Câmara decreta ponto facultativo até 8 de janeiro; expediente normal volta dia 11</news:title>
       <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-emenda-100-mil-equipamentos-saude-2027-patricia-alba.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:00:00-03:00</news:publication_date>
-      <news:title>Torres: emenda de R$ 100 mil da deputada Patrícia Alba vai equipar serviços de saúde em 2027</news:title>
-      <news:keywords>Torres, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:55:00-03:00</news:publication_date>
-      <news:title>Maracajá: TCE/SC recomenda aprovação das contas de 2025 da Prefeitura</news:title>
-      <news:keywords>Maracajá, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:50:00-03:00</news:publication_date>
-      <news:title>Araranguá: Lira Celeste encerra programação artística do Natal das Avenidas</news:title>
-      <news:keywords>Araranguá, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:45:00-03:00</news:publication_date>
-      <news:title>Balneário Arroio do Silva comemora 31 anos dia 29 com show nacional da banda IRA!</news:title>
-      <news:keywords>Balneário Arroio do Silva, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:20:00-03:00</news:publication_date>
-      <news:title>Criciúma: aves temperadas lideram procura para a ceia e gasto médio chega a R$ 351</news:title>
-      <news:keywords>Criciúma, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:15:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado: COOPERJA entrega balas a crianças na ação solidária de Natal</news:title>
-      <news:keywords>Jacinto Machado, Cidade</news:keywords>
     </news:news>
   </url>
 </urlset>
