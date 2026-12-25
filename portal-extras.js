@@ -594,9 +594,39 @@
       });
       return topo;
     }
+    /* Card órfão dobra de largura (ordem do Maikon, 25/12/2026 16:04):
+       na grade de 2 colunas, matéria sozinha numa linha logo acima de
+       bloco de largura total (propaganda/carrossel, fixada, coluna,
+       separador de dia) ou no fim da grade ocupa as duas colunas,
+       sem vazio à direita. Recalcula a cada mudança da grade/filtro. */
+    function ajustarOrfaos() {
+      var largos = ['card-fixado', 'pl-coluna-destaque', 'pl-alpha-editorial',
+        'pl-ad-feed', 'pl-ad-topo', 'pl-dia-sep'];
+      var coluna = 0, ultimo = null, orfaos = [];
+      Array.prototype.forEach.call(grade.children, function (el) {
+        if (el.hidden || el.classList.contains('hidden')) return;
+        if (el.classList.contains('pl-ad-topo') && !el.childElementCount) return;
+        var largo = largos.some(function (c) { return el.classList.contains(c); });
+        if (largo) {
+          if (coluna === 1 && ultimo) orfaos.push(ultimo);
+          coluna = 0; ultimo = null; return;
+        }
+        if (el.classList.contains('news-card')) {
+          coluna = (coluna + 1) % 2; ultimo = el;
+        }
+      });
+      if (coluna === 1 && ultimo) orfaos.push(ultimo);
+      Array.prototype.forEach.call(
+        grade.querySelectorAll(':scope > .news-card'), function (card) {
+          var deve = orfaos.indexOf(card) >= 0;
+          if (card.classList.contains('pl-card-orfao-largo') !== deve) {
+            card.classList.toggle('pl-card-orfao-largo', deve);
+          }
+        });
+    }
     function inserirNoFeed() {
       var cards0 = grade.querySelectorAll(':scope > .news-card');
-      if (cards0.length < 2) return; /* grade curta: sem anúncio */
+      if (cards0.length < 2) { ajustarOrfaos(); return; } /* grade curta: sem anúncio */
       var visiveis=Array.prototype.filter.call(cards0,function(card){return !card.hidden&&!card.classList.contains('hidden');});
       var topo = inserirTopo(visiveis[0]||cards0[0]);
       // Na capa editorial, o anúncio rotativo existente vem depois de duas notícias.
@@ -609,6 +639,7 @@
       var existente = grade.querySelector('.pl-ad-feed');
       if (existente) {
         if (existente.previousElementSibling !== ancora) ancora.after(existente);
+        ajustarOrfaos();
         return;
       }
       if (inserindo) return;
@@ -620,14 +651,22 @@
       slot.appendChild(caixaAnuncio('feed', 0));
       ancora.after(slot);
       inserindo = false;
+      ajustarOrfaos();
     }
     inserirNoFeed();
     if (window.MutationObserver) {
       var timer = null;
-      new MutationObserver(function () {
+      new MutationObserver(function (registros) {
+        var relevante = registros.some(function (r) {
+          return r.type === 'childList' || r.target.parentNode === grade;
+        });
+        if (!relevante) return;
         clearTimeout(timer);
         timer = setTimeout(inserirNoFeed, 300);
-      }).observe(grade, { childList: true });
+      }).observe(grade, {
+        childList: true, subtree: true,
+        attributes: true, attributeFilter: ['class', 'hidden']
+      });
     }
   }
 
