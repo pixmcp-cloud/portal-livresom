@@ -912,28 +912,4 @@
       <news:keywords>Araranguá, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-grupo-acor-sul-catarinense-serenata-prefeita-gislaine-cunha.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T05:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: Grupo Açor Sul Catarinense faz serenata para a prefeita Gislaine Cunha</news:title>
-      <news:keywords>Sombrio, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T02:31:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota sob alerta laranja de tempestade do INMET nesta quarta (23)</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
 </urlset>
