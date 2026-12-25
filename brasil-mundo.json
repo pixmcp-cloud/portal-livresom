@@ -1,5 +1,41 @@
 [
  {
+  "slug": "anvisa-oficializa-suspensao-270-dias-insumos-tirzepatida-manipulada",
+  "categoria": "brasil",
+  "titulo": "Anvisa oficializa trava de 270 dias nos insumos da tirzepatida manipulada e acordo com o Senado fica em dúvida",
+  "subtitulo": "Despacho publicado no Diário Oficial na véspera de Natal formaliza a suspensão das importações para farmácias de manipulação, com efeitos desde 21 de dezembro; estoque já liberado pode ser usado",
+  "imagem": "/images/brasil-mundo-canetas-mounjaro-tirzepatida-20261225-0800.webp",
+  "url": "/brasil-e-mundo/anvisa-oficializa-suspensao-270-dias-insumos-tirzepatida-manipulada.html",
+  "audio": "/audios/anvisa-oficializa-suspensao-270-dias-insumos-tirzepatida-manipulada.mp3",
+  "data": "2026-12-25T08:00:00-03:00",
+  "fonte": "ICTQ e UOL",
+  "fonte_url": "https://ictq.com.br/assuntos-regulatorios/anvisa-suspensao-tirzepatida-manipulada"
+ },
+ {
+  "slug": "trump-decide-semanas-acao-militar-cuba-exercicios-guantanamo",
+  "categoria": "mundo",
+  "titulo": "Trump diz que decidirá em semanas se ação militar contra Cuba é necessária; tropas treinam em Guantánamo",
+  "subtitulo": "Em ligação na véspera de Natal, presidente americano afirmou à NBC News que ainda não sabe se Havana fabrica armas; exercícios militares perto da ilha aumentaram a tensão",
+  "imagem": "/images/brasil-mundo-trump-casa-branca-20261225-0800.webp",
+  "url": "/brasil-e-mundo/trump-decide-semanas-acao-militar-cuba-exercicios-guantanamo.html",
+  "audio": "/audios/trump-decide-semanas-acao-militar-cuba-exercicios-guantanamo.mp3",
+  "data": "2026-12-25T08:00:00-03:00",
+  "fonte": "UOL, com NBC News",
+  "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/trump-preve-decisao-sobre-acao-militar-em-cuba-em-duas-semanas.ghtm"
+ },
+ {
+  "slug": "holanda-proibe-venda-oculos-meta-ray-ban-privacidade-multa",
+  "categoria": "economia",
+  "titulo": "Holanda manda Meta parar de vender óculos com câmera por ameaça à privacidade; multa pode chegar a 10 milhões de euros",
+  "subtitulo": "Tribunal de Amsterdã determinou a suspensão imediata das vendas dos modelos Ray-Ban e Oakley no país e proibiu o uso das gravações de moradores para treinar sistemas da empresa",
+  "imagem": "/images/brasil-mundo-oculos-ray-ban-meta-20261225-0800.webp",
+  "url": "/brasil-e-mundo/holanda-proibe-venda-oculos-meta-ray-ban-privacidade-multa.html",
+  "audio": "/audios/holanda-proibe-venda-oculos-meta-ray-ban-privacidade-multa.mp3",
+  "data": "2026-12-25T08:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/pt/tecnologia/75MKG3MIVNI77FLUYBTTYEYWOM-2026-12-24/"
+ },
+ {
   "slug": "lula-anuncia-tarifa-zero-fins-semana-2027-pronunciamento-natal-custo-vida",
   "categoria": "brasil",
   "titulo": "Lula anuncia tarifa zero no transporte aos fins de semana em 2027 e admite custo de vida ainda alto",
