@@ -480,16 +480,4 @@
       <news:keywords>Jacinto Machado, Cidade</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:00:00-03:00</news:publication_date>
-      <news:title>Torres: SCFV leva grupos da Aldeia Nhu Porã ao Parque da Guarita e ao Dino Parque de Araranguá</news:title>
-      <news:keywords>Torres, Cidade</news:keywords>
-    </news:news>
-  </url>
 </urlset>
