@@ -864,28 +864,4 @@
       <news:keywords>Morro Grande, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-justica-edital-ambulantes-orla-63-vagas-sem-cnpj-liminar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T09:00:00-03:00</news:publication_date>
-      <news:title>Torres: Justiça manda prefeitura abrir edital para 63 vagas de ambulantes da orla sem exigência de CNPJ</news:title>
-      <news:keywords>Torres, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-camara-aprova-tarifa-zero-onibus-subsidio-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T09:00:00-03:00</news:publication_date>
-      <news:title>Torres: Câmara aprova Tarifa Zero no ônibus, com subsídio de até R$ 3,9 milhões em 2027</news:title>
-      <news:keywords>Torres, Trânsito</news:keywords>
-    </news:news>
-  </url>
 </urlset>
