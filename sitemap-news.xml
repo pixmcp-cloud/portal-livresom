@@ -936,16 +936,4 @@
       <news:keywords>Sombrio, Clima</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-alerta-mei-golpe-boleto-taxa-licenciamento-alvara.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T21:00:00-03:00</news:publication_date>
-      <news:title>Criciúma alerta MEI: boleto de taxa de licenciamento recebido por e-mail ou WhatsApp é golpe, não pague</news:title>
-      <news:keywords>Criciúma, Economia</news:keywords>
-    </news:news>
-  </url>
 </urlset>
