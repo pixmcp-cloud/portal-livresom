@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 25 Dec 2026 14:00:12 -0300</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:59:04 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Carro bate em poste e deixa praias de Passo de Torres sem luz no Natal; Ceprag restabelece energia às 13h33</title>
+<link>https://portal.livresom.com/noticias/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.html</guid>
+<pubDate>Fri, 25 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Passo de Torres</category>
+<description>Colisão por volta das 12h30 desta sexta (25), a caminho de Bella Torres, afetou o alimentador das praias; reparo terminou cerca de uma hora depois. ⏳ Validade deste serviço: energia totalmente restabelecida nas praias de Passo de Torres às 13h33 desta sexta-feira (25), dia de Natal, segundo a Ceprag. Depois disso, considere o episódio encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal-20261225.webp" length="114148" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal-20261225.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: Natal de sol, calor de até 35°C e temporal isolado à tarde em Sombrio e Balneário Gaivota — 25/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-25.html</link>
@@ -599,18 +611,6 @@
 <description>Balanço foi apresentado pelo comandante Marcelo Bertoncini Zanette em entrevista à Rádio Araranguá; unidade recebeu 37 policiais temporários neste ano e o reforço alcança Gaivota, Arroio do Silva e Passo de Torres. O litoral da AMESC terá reforço de policiamento durante a temporada de verão, inclusive em Balneário Gaivota, Balneário Arroio do Silva e Passo de Torres. O anúncio faz parte do balanço de 2026 do 19º Batalhão da Polícia Militar (19º BPM), apresentado pelo comandante da unidade, tenente-coronel Marcelo Bertoncini Zanette, em entrevista à Rádio Araranguá na segunda-feira (21), publicada pela emissora na terça-feira (22).</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao-20261223.webp" length="107056" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Arroio do Silva: inscrições abertas para a Corrida Rústica de Verão, dia 24 de janeiro, com 400 vagas</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-corrida-rustica-verao-2027-inscricoes-abertas-24-janeiro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-corrida-rustica-verao-2027-inscricoes-abertas-24-janeiro.html</guid>
-<pubDate>Wed, 23 Dec 2026 13:08:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Esporte</category>
-<category>Balneário Arroio do Silva</category>
-<description>Prova na Praia Central terá corrida de 5 km e corrida e caminhada de 2,5 km; inscrições somente pela plataforma Atletis até 17 de janeiro, com ingressos exibidos de R$ 33 a R$ 63. ⏳ Validade deste aviso: inscrições abertas até 17/01/2027 ou até o esgotamento das 400 vagas (Departamento Municipal de Esportes de Balneário Arroio do Silva e plataforma Atletis). A prova será no domingo, 24/01/2027.</description>
-<enclosure url="https://portal.livresom.com/images/arroio-do-silva-corrida-rustica-verao-2027-inscricoes-abertas-24-janeiro-20261223.webp" length="121128" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/arroio-do-silva-corrida-rustica-verao-2027-inscricoes-abertas-24-janeiro-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
