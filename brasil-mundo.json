@@ -1,5 +1,41 @@
 [
   {
+    "slug": "pgr-pede-fachin-reassuma-relatoria-caso-master-mendonca-risco-anulacao",
+    "categoria": "brasil",
+    "titulo": "Na véspera de Natal, PGR pede que Fachin tire o caso Master de Mendonça e reassuma a relatoria",
+    "subtitulo": "Paulo Gonet vê risco de anulação das investigações por questionamentos à imparcialidade do relator; se o pedido for negado, quer novo sorteio sem quatro ministros",
+    "imagem": "/images/brasil-mundo-predio-supremo-tribunal-federal-brasilia-20261224-2200.webp",
+    "url": "/brasil-e-mundo/pgr-pede-fachin-reassuma-relatoria-caso-master-mendonca-risco-anulacao.html",
+    "audio": "/audios/pgr-pede-fachin-reassuma-relatoria-caso-master-mendonca-risco-anulacao.mp3",
+    "data": "2026-12-24T22:00:00-03:00",
+    "fonte": "UOL e Agência Brasil",
+    "fonte_url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/gonet-pede-volta-imediata-de-fachin-ao-comando-do-caso-master.ghtm"
+  },
+  {
+    "slug": "trump-diz-sancionara-lei-restringe-chips-ia-china-pequim-contramedidas",
+    "categoria": "mundo",
+    "titulo": "Trump diz que vai sancionar lei que fecha o cerco aos chips de IA para a China; Pequim ameaça contramedidas",
+    "subtitulo": "Texto aprovado por unanimidade no Congresso endurece controles de exportação após escândalo envolvendo a Nvidia; China fala em retaliação e pode restringir terras raras",
+    "imagem": "/images/brasil-mundo-chip-semicondutor-placa-circuito-20261224-2200.webp",
+    "url": "/brasil-e-mundo/trump-diz-sancionara-lei-restringe-chips-ia-china-pequim-contramedidas.html",
+    "audio": "/audios/trump-diz-sancionara-lei-restringe-chips-ia-china-pequim-contramedidas.mp3",
+    "data": "2026-12-24T22:00:00-03:00",
+    "fonte": "Reuters e El País",
+    "fonte_url": "https://www.reuters.com/pt/economia/RN2LXA5SXZIT7FWXPC2MJDFXQE-2026-12-24/"
+  },
+  {
+    "slug": "bolsa-familia-2027-calendario-quatro-dias-pagamentos-janeiro-18",
+    "categoria": "economia",
+    "titulo": "Bolsa Família 2027: pagamentos passam a sair em 4 dias por mês; janeiro começa no dia 18",
+    "subtitulo": "Novo calendário do governo concentra os repasses a partir de março, com grupos pelo final do NIS; veja as datas de janeiro e fevereiro e como fica o ano",
+    "imagem": "/images/brasil-mundo-mae-filho-cartao-bolsa-familia-20261224-2200.webp",
+    "url": "/brasil-e-mundo/bolsa-familia-2027-calendario-quatro-dias-pagamentos-janeiro-18.html",
+    "audio": "/audios/bolsa-familia-2027-calendario-quatro-dias-pagamentos-janeiro-18.mp3",
+    "data": "2026-12-24T22:00:00-03:00",
+    "fonte": "Ministério do Desenvolvimento e Assistência Social e UOL Economia",
+    "fonte_url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis"
+  },
+  {
     "slug": "rio-de-janeiro-nivel-calor-5-primeira-vez-41-graus-natal",
     "categoria": "brasil",
     "titulo": "Rio de Janeiro aciona o nível Calor 5 pela primeira vez, com 41°C e sensação acima de 44°C no Natal",
