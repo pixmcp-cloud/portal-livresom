@@ -35,6 +35,53 @@
     "fixado": true
   },
   {
+    "slug": "passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal",
+    "titulo": "Carro bate em poste e deixa praias de Passo de Torres sem luz no Natal; Ceprag restabelece energia às 13h33",
+    "subtitulo": "Colisão por volta das 12h30 desta sexta (25), a caminho de Bella Torres, afetou o alimentador das praias; reparo terminou cerca de uma hora depois",
+    "resumo": "Veículo bateu em poste da Ceprag a caminho de Bella Torres por volta das 12h30 do Natal (25), afetando as praias de Passo de Torres; energia foi totalmente restabelecida às 13h33",
+    "cidade": "Passo de Torres",
+    "cidade_key": "passo-de-torres",
+    "cidades_keys": [
+      "passo-de-torres"
+    ],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "data": "2026-12-25",
+    "hora": "16:00",
+    "imagem": "passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal-20261225.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Técnicos fazem manutenção em poste de energia elétrica. Imagem ilustrativa. Foto: Rovena Rosa/Agência Brasil",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Equipe com caminhão e cones faz manutenção em poste de energia elétrica em via urbana. Imagem ilustrativa",
+    "fonte_nome": "Ceprag, comunicado desta sexta-feira, 25/12/2026",
+    "fontes": [
+      {
+        "titulo": "Ceprag — colisão em poste e restabelecimento da energia nas praias de Passo de Torres, 25/12/2026",
+        "slug_curto": "CEPRAG2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 465,
+    "label": "Trânsito · Passo de Torres · 25/12, 16:00",
+    "data_cat": "",
+    "data_city": "",
+    "audio": "passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.mp3",
+    "corpo": [
+      "⏳ Validade deste serviço: energia totalmente restabelecida nas praias de Passo de Torres às 13h33 desta sexta-feira (25), dia de Natal, segundo a Ceprag. Depois disso, considere o episódio encerrado e confira a atualização mais recente.",
+      "Quem passou o Natal nas praias de Passo de Torres ficou sem luz no começo da tarde desta sexta-feira (25). Por volta das 12h30, um veículo que seguia em direção a Bella Torres perdeu o controle e bateu em um poste da rede de distribuição da Ceprag, a cooperativa que atende a região. A colisão afetou o alimentador que abastece as praias de Passo de Torres e áreas próximas, segundo a cooperativa.",
+      "As equipes da Ceprag já estavam de prontidão em Bella Torres, na Praia Rosa do Mar e no Centro de Passo de Torres por causa do movimento do feriado. Depois de identificar os danos no poste e na rede, os técnicos começaram os reparos imediatamente.",
+      "Às 13h33, cerca de uma hora depois da colisão, a manutenção foi concluída e o fornecimento de energia foi totalmente restabelecido nas praias e nas regiões atendidas pelo alimentador, informou a Ceprag. Para o morador e para quem está veraneando na cidade, não é necessária nenhuma ação: a luz já voltou.",
+      "O Portal LivreSom atualizará esta matéria assim que houver confirmação sobre feridos na colisão e sobre o número de unidades que ficaram sem energia.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Ceprag. Narração: repórter do Portal LivreSom."
+    ],
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp"
+  },
+  {
     "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
     "titulo": "Frente fria chega no sábado e alivia o calor em Sombrio e Balneário Gaivota a partir de domingo, diz MetSul",
     "subtitulo": "Análise da MetSul Meteorologia desta sexta (25), atualizada às 13h01: calor forte segue no Natal e no sábado (26), com instabilidade da tarde para a noite de sábado em Santa Catarina e temperaturas mais baixas no domingo (27); risco muito alto de calor extremo segue valendo hoje",
