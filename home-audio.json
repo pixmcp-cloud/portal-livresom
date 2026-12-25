@@ -427,6 +427,10 @@
     "seconds": 294.639,
     "src": "/audios/bom-dia-amesc-2026-12-24.mp3"
   },
+  "bom-dia-amesc-2026-12-25": {
+    "seconds": 336.176,
+    "src": "/audios/bom-dia-amesc-2026-12-25-v2.mp3"
+  },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
     "src": "/audios/bom-pastor-ararangua-reabre.mp3"
@@ -712,8 +716,8 @@
     "src": "/audios/defesa-civil-atencao-meteorologica-221-temporais-domingo-terca.mp3"
   },
   "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus": {
-    "seconds": 226.532,
-    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v37.mp3"
+    "seconds": 184.233,
+    "src": "/audios/defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus-v38.mp3"
   },
   "defesa-civil-interdita-casa-prospera-criciuma-beiral": {
     "seconds": 51.68,
@@ -1330,6 +1334,10 @@
   "passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos": {
     "seconds": 70.021,
     "src": "/audios/passo-de-torres-telefone-tributos-instavel-email-whatsapp-alternativos.mp3"
+  },
+  "passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal": {
+    "seconds": 79.52,
+    "src": "/audios/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.mp3"
   },
   "passo-torres-reveillon-industria-nacional": {
     "seconds": 52.772,
@@ -2254,13 +2262,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "bom-dia-amesc-2026-12-25": {
-    "seconds": 336.176,
-    "src": "/audios/bom-dia-amesc-2026-12-25-v2.mp3"
-  },
-  "passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal": {
-    "seconds": 79.52,
-    "src": "/audios/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.mp3"
   }
 }

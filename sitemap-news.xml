@@ -384,40 +384,4 @@
       <news:keywords>Torres, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-cdl-concurso-vitrines-natal-vencedores-casa-nena-primeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:00:00-03:00</news:publication_date>
-      <news:title>Araranguá: Casa Nena vence o Concurso de Vitrines de Natal da CDL; veja os premiados</news:title>
-      <news:keywords>Araranguá, Comércio</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:10:00-03:00</news:publication_date>
-      <news:title>Sombrio: Câmara cria o Prêmio Professor Nota 10 para homenagear professores das redes municipal, estadual e particular</news:title>
-      <news:keywords>Sombrio, Educação</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:05:00-03:00</news:publication_date>
-      <news:title>Sombrio: Câmara decreta ponto facultativo até 8 de janeiro; expediente normal volta dia 11</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
 </urlset>
