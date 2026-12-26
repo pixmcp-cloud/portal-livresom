@@ -87,7 +87,19 @@ const $=id=>document.getElementById(id);
 const stage=$('plz-stage'),still=$('plz-still'),note=$('plz-model-note'),messages=$('plz-messages'),status=$('plz-status'),clock=$('plz-clock'),wave=$('plz-wave'),action=$('plz-action'),cancel=$('plz-cancel'),help=$('plz-help'),form=$('plz-form'),input=$('plz-question'),textSend=$('plz-text-send');
 const ctx=wave.getContext('2d');let viewer=null,modelReady=false,loading=null,raf=0,request=0,abort=null,busy=false,pose='idle';
 const base=new URL('./',import.meta.url);
-function msg(text,user=false){const p=document.createElement('p');p.className='plz-msg'+(user?' plz-msg-user':'');p.textContent=text;messages.append(p);messages.scrollTop=messages.scrollHeight;return p}
+function appendFormattedText(root,text){
+ const inline=(target,line)=>{for(const part of line.split(/(\*\*[^*\n]+\*\*|__[^_\n]+__)/g)){if(/^\*\*[^*]+\*\*$|^__[^_]+__$/.test(part)){const b=document.createElement('strong');b.textContent=part.slice(2,-2);target.append(b)}else target.append(document.createTextNode(part))}};
+ // Safe formatting: all model text remains text nodes; no HTML or model-generated links.
+ const lines=String(text).replace(/\r\n?/g,'\n').replace(/[ \t]+(?:[-•])\s+(?=\*\*|[A-ZÁÉÍÓÚÃÕÇ])/g,'\n- ').split('\n');
+ let list=null;
+ for(const line of lines){const t=line.trim();if(!t){list=null;continue}
+  const bullet=t.match(/^([-•*]|\d+[.)])\s+(.+)$/);
+  if(bullet){const tag=/^\d/.test(bullet[1])?'ol':'ul';if(!list||list.localName!==tag){list=document.createElement(tag);root.append(list)}const li=document.createElement('li');inline(li,bullet[2]);list.append(li);continue}
+  list=null;const heading=t.match(/^#{1,4}\s+(.+)$/)||t.match(/^\*\*([^*]+)\*\*:?$/);
+  const p=document.createElement(heading?'strong':'p');if(heading)p.className='plz-answer-heading';const label=!heading&&t.match(/^(Amor|Trabalho e dinheiro|Saúde e sorte|Cor|Número|Bicho|Animal|Temperatura|Vento|Chuva|Local|Horário|Data):\s*(.*)$/i);if(label){const b=document.createElement('strong');b.textContent=label[1]+': ';p.append(b);inline(p,label[2])}else inline(p,heading?heading[1]:t);root.append(p);
+ }
+}
+function msg(text,user=false){const p=document.createElement(user?'p':'div');p.className='plz-msg'+(user?' plz-msg-user':' plz-answer');if(user)p.textContent=text;else appendFormattedText(p,text);messages.append(p);messages.scrollTop=messages.scrollHeight;return p}
 const account=$('plz-account'),accountText=$('plz-account-text'),login=$('plz-login'),logout=$('plz-logout'),logoutCsrf=$('plz-logout-csrf');
 const loginMessage='Pra conversar comigo, faça o login aqui!';
 const quotaMessage='Hoje você esgotou seu limite de perguntas. Volte amanhã! Tchau!';
@@ -283,16 +295,23 @@ function appendRelatedAudio(media){
 }
 function appendInvites(items){
  if(!Array.isArray(items))return;
- const box=document.createElement('div');box.className='plz-msg';
- const heading=document.createElement('strong');heading.textContent='Que tal convidar alguém?';box.append(heading);
+ const box=document.createElement('section');box.className='plz-event-list';box.setAttribute('aria-label','Shows relacionados');
+ const heading=document.createElement('strong');heading.className='plz-event-heading';heading.textContent='🎵 Shows na agenda';box.append(heading);
  let count=0;
  for(const item of items.slice(0,4)){
   if(!item||typeof item.title!=='string'||typeof item.href!=='string'||!/^\/shows\.html\?convite=1#evento-[a-z0-9-]+$/.test(item.href))continue;
-  const row=document.createElement('div');row.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px';
-  const label=document.createElement('span');label.textContent=item.title+(item.city?' · '+item.city:'');
-  const link=document.createElement('a');link.className='plz-primary';link.textContent='Convite';link.href=item.href;link.target='_blank';link.rel='noopener';link.setAttribute('aria-label','Convite: '+item.title);link.style.cssText='text-decoration:none;flex-shrink:0';row.append(label,link);box.append(row);count++;
+  const card=document.createElement('article');card.className='plz-event-card';
+  const top=document.createElement('div');top.className='plz-event-top';
+  if(typeof item.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(item.date)){const date=document.createElement('time');date.className='plz-event-date';date.dateTime=item.date;const [y,m,d]=item.date.split('-');date.textContent=d+'/'+m;date.title=d+'/'+m+'/'+y;top.append(date)}
+  const city=document.createElement('span');city.textContent=item.city||'Agenda regional';top.append(city);
+  const title=document.createElement('h4');title.textContent=item.title;
+  card.append(top,title);
+  if(item.details){const p=document.createElement('p');p.className='plz-event-details';p.textContent=item.details;card.append(p)}
+  const footer=document.createElement('div');footer.className='plz-event-footer';
+  if(item.price){const price=document.createElement('span');price.className='plz-event-price';price.textContent=item.price;footer.append(price)}
+  const link=document.createElement('a');link.className='plz-primary';link.textContent='Convite';link.href=item.href;link.target='_blank';link.rel='noopener';link.setAttribute('aria-label','Convite: '+item.title);footer.append(link);card.append(footer);box.append(card);count++;
  }
- if(count){messages.append(box);messages.scrollTop=messages.scrollHeight}
+ if(count){const hint=document.createElement('p');hint.className='plz-event-hint';hint.textContent='Que tal convidar alguém?';box.append(hint);messages.append(box);messages.scrollTop=messages.scrollHeight}
 }
 function deliverAnswer(reply){
  const text=reply.text;

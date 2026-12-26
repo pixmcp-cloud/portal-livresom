@@ -59,7 +59,10 @@ function plzPublicEventRow(array $r,DateTimeImmutable $anchor):?array {
     if(preg_match('~\bid=["\'](evento-[a-z0-9-]+)["\']~i',$attrs,$id))$anchorId=$id[1];
     $blocked=preg_match('/(?:data-pl-event-status=["\'](?:CANCELADO|ADIADO|ESGOTADO)|class=["\'][^"\']*\bpl-cancel\b)/i',$attrs)
         ||preg_match('~class=["\'][^"\']*pl-(?:free|paid)[^"\']*["\'][^>]*>\s*(?:ingressos?\s+)?esgotados?[.!]?\s*</~i',$body);
-    return ['date'=>$date->format('Y-m-d'),'city'=>$tag,'title'=>$r['title'],'text'=>$r['text'],'anchor'=>$anchorId,'blocked'=>(bool)$blocked];
+    preg_match_all('~<p\b([^>]*)>(.*?)</p>~is',$body,$paras,PREG_SET_ORDER);
+    $details=[];$price='';
+    foreach($paras as $p){$t=plzPublicText($p[2]);if($t==='')continue;if(preg_match('/\bpl-(?:free|paid)\b/i',$p[1])){$price=$t;continue;}if(preg_match('/\bpl-fonte\b/i',$p[1]))continue;$details[]=$t;}
+    return ['date'=>$date->format('Y-m-d'),'city'=>$tag,'title'=>$r['title'],'text'=>$r['text'],'details'=>mb_substr(implode(' ',$details),0,950),'price'=>mb_substr($price,0,120),'anchor'=>$anchorId,'blocked'=>(bool)$blocked];
 }
 function plzPublicEventContext(string $q,string $prior,DateTimeImmutable $now,?array &$eventRefs=null):string {
     $eventRefs=[];
@@ -83,7 +86,7 @@ function plzPublicEventContext(string $q,string $prior,DateTimeImmutable $now,?a
     foreach(array_slice($eligible,0,12) as $row){
         $tag='';
         if($row['source']==='shows.html'&&!$row['blocked']&&$row['date']>=$today&&preg_match('/^evento-[a-z0-9-]+$/D',$row['anchor'])){
-            $key='E'.(count($eventRefs)+1);$eventRefs[$key]=['title'=>$row['title'],'city'=>$row['city'],'date'=>$row['date'],'href'=>'/shows.html?convite=1#'.$row['anchor']];$tag=' [CONVITE '.$key.']';
+            $key='E'.(count($eventRefs)+1);$eventRefs[$key]=['title'=>$row['title'],'city'=>$row['city'],'date'=>$row['date'],'details'=>$row['details'],'price'=>$row['price'],'href'=>'/shows.html?convite=1#'.$row['anchor']];$tag=' [CONVITE '.$key.']';
         }
         $out.="\n- ".$row['date'].' | '.$row['city'].' | '.$row['title'].' | '.mb_substr($row['text'],0,460).$tag;
     }

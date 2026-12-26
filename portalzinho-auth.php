@@ -119,7 +119,7 @@ function plzHistoryRelated(array &$row,array $related):void {
     }
     $invites=[];foreach(array_slice(is_array($related['invites']??null)?$related['invites']:[],0,4) as $i){
         if(!is_array($i)||!is_string($i['href']??null)||!preg_match('~^/shows\\.html\\?convite=1#evento-[a-z0-9-]+$~D',$i['href'])||!is_string($i['title']??null))continue;
-        $invites[]=['href'=>$i['href'],'title'=>mb_substr($i['title'],0,220),'city'=>mb_substr((string)($i['city']??''),0,100),'date'=>mb_substr((string)($i['date']??''),0,10)];
+        $invites[]=['href'=>$i['href'],'title'=>mb_substr($i['title'],0,220),'city'=>mb_substr((string)($i['city']??''),0,100),'date'=>mb_substr((string)($i['date']??''),0,10),'details'=>mb_substr((string)($i['details']??''),0,950),'price'=>mb_substr((string)($i['price']??''),0,120)];
     }
     if($media)$row['media']=$media;if($invites)$row['invites']=$invites;
 }

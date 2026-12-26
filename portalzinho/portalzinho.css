@@ -150,3 +150,53 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 
 
 #plz-dialog .plz-msg{white-space:pre-wrap}
+
+/* Janela flutuante compacta no tablet/PC: prioriza leitura; tela cheia e celular intactos. */
+@media(min-width:601px){
+ #plz-dialog:not(.plz-expanded){height:min(1050px,calc(100dvh - 28px))}
+ #plz-dialog:not(.plz-expanded) .plz-head{padding:9px 12px;gap:7px}
+ #plz-dialog:not(.plz-expanded) .plz-head strong{font-size:17px}
+ #plz-dialog:not(.plz-expanded) .plz-head small{font-size:11px;line-height:1.25}
+ #plz-dialog:not(.plz-expanded) .plz-stage{height:clamp(96px,14dvh,145px)}
+ #plz-dialog:not(.plz-expanded) .plz-model-note{font-size:9px;padding:2px 5px;bottom:4px;left:6px}
+ #plz-dialog:not(.plz-expanded) .plz-account{padding:5px 10px}
+ #plz-dialog:not(.plz-expanded) .plz-account p{font-size:12px}
+ #plz-dialog:not(.plz-expanded) .plz-logout-btn{min-height:32px;padding:5px 10px}
+ #plz-dialog:not(.plz-expanded) .plz-messages{padding:10px;gap:8px;font-size:14px;line-height:1.5;overscroll-behavior:contain}
+ #plz-dialog:not(.plz-expanded) .plz-msg{padding:9px 11px}
+ #plz-dialog:not(.plz-expanded) .plz-msg audio{max-width:100%;width:100%}
+ #plz-dialog:not(.plz-expanded) .plz-controls{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:center;gap:5px 8px;padding:5px 10px max(6px,env(safe-area-inset-bottom))}
+ #plz-dialog:not(.plz-expanded) .plz-controls .plz-status,
+ #plz-dialog:not(.plz-expanded) .plz-wave,
+ #plz-dialog:not(.plz-expanded) #plz-help,
+ #plz-dialog:not(.plz-expanded) .plz-privacy-mini{grid-column:1/-1;margin:0}
+ #plz-dialog:not(.plz-expanded) .plz-controls-row{display:flex;justify-content:center;gap:8px;grid-column:1;margin:0}
+ #plz-dialog:not(.plz-expanded) .plz-controls-row:has(#plz-cancel:not([hidden])){grid-column:1/-1;justify-content:flex-start}
+ #plz-dialog:not(.plz-expanded) #plz-action{width:48px;height:48px;min-height:48px;max-width:48px;border-width:3px;gap:0;padding:3px}
+ #plz-dialog:not(.plz-expanded) #plz-action .plz-mic-icon{width:25px;height:25px}
+ #plz-dialog:not(.plz-expanded) #plz-action-label{display:none}
+ #plz-dialog:not(.plz-expanded) #plz-form{grid-column:2;min-width:0;margin:0;gap:5px}
+ #plz-dialog:not(.plz-expanded) .plz-controls-row:has(#plz-cancel:not([hidden])) + #plz-form{grid-column:1/-1}
+ #plz-dialog:not(.plz-expanded) #plz-question{font-size:14px;padding:8px 10px}
+ #plz-dialog:not(.plz-expanded) .plz-text-send{min-height:40px;padding:7px 10px}
+ }
+
+/* Respostas organizadas, sem asteriscos crus e sem HTML gerado pelo modelo. */
+#plz-dialog .plz-answer{white-space:normal}
+#plz-dialog .plz-answer p{margin:0 0 .7em;white-space:pre-wrap}
+#plz-dialog .plz-answer p:last-child{margin-bottom:0}
+#plz-dialog .plz-answer .plz-answer-heading{display:block;margin:.65em 0 .3em;color:#164b6a}
+#plz-dialog .plz-answer .plz-answer-heading:first-child{margin-top:0}
+#plz-dialog .plz-answer ul,#plz-dialog .plz-answer ol{margin:.45em 0 .7em;padding-left:1.4em}
+#plz-dialog .plz-answer li{margin:0 0 .45em}
+#plz-dialog .plz-event-list{display:grid;gap:8px;width:100%;max-width:100%;min-width:0}
+#plz-dialog .plz-event-heading{font-size:14px;color:#183a56;padding:2px 3px}
+#plz-dialog .plz-event-card{background:#fff;color:#153354;border:1px solid #cbdde8;border-left:4px solid #14788a;border-radius:12px;padding:10px 12px;min-width:0;overflow-wrap:anywhere}
+#plz-dialog .plz-event-top{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:650;color:#456680}
+#plz-dialog .plz-event-date{padding:3px 7px;border-radius:6px;background:#e5f2f4;color:#13586a;font-weight:850}
+#plz-dialog .plz-event-card h4{font:800 16px/1.25 system-ui,sans-serif;margin:7px 0;color:#153354}
+#plz-dialog .plz-event-details{font-size:14px;line-height:1.45;margin:0 0 8px}
+#plz-dialog .plz-event-footer{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+#plz-dialog .plz-event-price{font-size:12px;font-weight:700;color:#176454;margin-right:auto}
+#plz-dialog .plz-event-card .plz-primary{min-height:38px;font-size:13px;text-decoration:none;padding:6px 13px}
+#plz-dialog .plz-event-hint{margin:0 0 3px;padding:0 3px;font-size:12px;color:#49657b}
