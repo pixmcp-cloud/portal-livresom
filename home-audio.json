@@ -347,6 +347,10 @@
     "seconds": 87.192,
     "src": "/audios/balneario-gaivota-nova-passarela-acesso-praia-central-liberada.mp3"
   },
+  "balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro": {
+    "seconds": 98.044,
+    "src": "/audios/balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro.mp3"
+  },
   "balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-propostas-11-janeiro": {
     "seconds": 132.892,
     "src": "/audios/balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-propostas-11-janeiro.mp3"
@@ -1816,8 +1820,8 @@
     "src": "/audios/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.mp3"
   },
   "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro": {
-    "seconds": 769.255,
-    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v6.mp3"
+    "seconds": 1143.478,
+    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v7.mp3"
   },
   "sombrio-grupo-acor-sul-catarinense-serenata-prefeita-gislaine-cunha": {
     "seconds": 87.839,
@@ -2278,9 +2282,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro": {
-    "seconds": 98.044,
-    "src": "/audios/balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro.mp3"
   }
 }
