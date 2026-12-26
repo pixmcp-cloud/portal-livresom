@@ -253,7 +253,7 @@ html[data-portal-theme="diversity"] #inicio .pl-filters-compact #pl-theme-toggle
 @media(min-width:769px) and (max-width:1024px){#inicio .pl-filters-compact{grid-template-columns:240px 44px minmax(0,1fr);gap:10px}}
 @media(min-width:1025px){#inicio .pl-filters-compact{grid-template-columns:300px 48px minmax(0,1fr);gap:12px}#inicio .pl-filters-compact #pl-theme-toggle{height:48px;width:48px}}
 </style>
-<link rel="stylesheet" href="/portalzinho/portalzinho.css?v=20261226-8">
+<link rel="stylesheet" href="/portalzinho/portalzinho.css?v=20261226-login1">
 </head>
 <body id="inicio"><a class="home-skip" href="#noticias">Ir para notícias</a>
 
@@ -1275,10 +1275,11 @@ html[data-portal-theme="diversidade"] #inicio .news-grid>.pl-dia-sep{border-left
 <dialog id="plz-dialog" aria-labelledby="plz-dialog-title">
   <div class="plz-head"><div><strong id="plz-dialog-title">Portalzinho</strong><small>Interativo · pergunte qualquer coisa da região que eu sei 👀</small></div><button id="plz-close" class="plz-close" aria-label="Fechar Portalzinho" type="button">×</button></div>
   <div class="plz-stage" id="plz-stage"><img id="plz-still" loading="lazy" src="/portalzinho/preview-v8b-transparente.webp" alt="Render do Portalzinho"><span id="plz-model-note" class="plz-model-note">Carregando 3D…</span></div>
+  <div class="plz-account" id="plz-account"><p id="plz-account-text" role="status">Conferindo sua conta…</p><a id="plz-login" class="plz-primary" href="/conta.php?action=login&amp;next=%2F%23pl-portalzinho" hidden>Entrar no Portal</a><details id="plz-history" hidden><summary>Meu histórico (30 dias)</summary><div id="plz-history-list"></div></details></div>
   <div class="plz-messages" id="plz-messages" aria-live="polite"><p class="plz-msg">Oi… você chegou até mim 👀 Pode perguntar qualquer coisa da região que eu sei — por voz ou escrevendo.</p></div>
-  <div class="plz-controls"><div class="plz-status"><span id="plz-status" aria-live="polite">Microfone desligado</span><span class="plz-clock" id="plz-clock">00:00</span></div><canvas id="plz-wave" class="plz-wave" width="640" height="90" aria-label="Gráfico da voz em tempo real" hidden></canvas><p id="plz-help" class="plz-help">Segure o botão para falar. Solte para enviar.</p><div class="plz-controls-row"><div class="plz-mic-wrap"><button id="plz-action" type="button" class="plz-primary" aria-label="Gravar voz"><svg class="plz-mic-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="2" width="10" height="18" rx="5" fill="currentColor"/><path d="M7 14v2a9 9 0 0 0 18 0v-2M16 25v5m-5 0h10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="plz-stop-icon" aria-hidden="true"></span><span id="plz-action-label" aria-hidden="true">gravar voz</span></button></div><button id="plz-cancel" class="plz-secondary" type="button" hidden>Cancelar</button></div><form id="plz-form"><input id="plz-question" maxlength="300" placeholder="Escreva sua pergunta" aria-label="Escreva sua pergunta"><button id="plz-text-send" class="plz-text-send" type="submit">Enviar</button></form></div>
+  <div class="plz-controls"><div class="plz-status"><span id="plz-status" aria-live="polite">Microfone desligado</span><span class="plz-clock" id="plz-clock">00:00</span></div><canvas id="plz-wave" class="plz-wave" width="640" height="90" aria-label="Gráfico da voz em tempo real" hidden></canvas><p id="plz-help" class="plz-help">Segure o botão para falar. Solte para enviar.</p><div class="plz-controls-row"><div class="plz-mic-wrap"><button id="plz-action" type="button" disabled class="plz-primary" aria-label="Gravar voz"><svg class="plz-mic-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="2" width="10" height="18" rx="5" fill="currentColor"/><path d="M7 14v2a9 9 0 0 0 18 0v-2M16 25v5m-5 0h10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="plz-stop-icon" aria-hidden="true"></span><span id="plz-action-label" aria-hidden="true">gravar voz</span></button></div><button id="plz-cancel" class="plz-secondary" type="button" hidden>Cancelar</button></div><form id="plz-form"><input id="plz-question" disabled maxlength="300" placeholder="Escreva sua pergunta" aria-label="Escreva sua pergunta"><button id="plz-text-send" disabled class="plz-text-send" type="submit">Enviar</button></form></div>
 </dialog>
-<script src="/portalzinho/api-adapter.js?v=20261226-1"></script>
-<script type="module" src="/portalzinho/portalzinho.js?v=20261226-8"></script>
+<script src="/portalzinho/api-adapter.js?v=20261226-login1"></script>
+<script type="module" src="/portalzinho/portalzinho.js?v=20261226-login1"></script>
 </body>
 </html>

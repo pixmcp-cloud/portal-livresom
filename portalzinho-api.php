@@ -7,24 +7,44 @@
 // Sem chave, responde só com o conteúdo já publicado (noticias.json).
 declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
-header('Cache-Control: no-store');
+header('Cache-Control: private, no-store');
 header('X-Content-Type-Options: nosniff');
 function out(int $code, array $data): void { http_response_code($code); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
-if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') out(405, ['accepted' => false, 'text' => 'Método não permitido.']);
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-if ($origin !== '' && !preg_match('#^https://(portal\.)?livresom\.com$#', $origin)) out(403, ['accepted' => false, 'text' => 'Origem não autorizada.']);
-
-// Limite por pessoa/dia (IP + dia), arquivo fora do public_html quando possível.
-$ip = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
-$day = date('Y-m-d');
-$limitDir = '/home/u919125494/domains/livresom.com/portalzinho-limite';
-if (!is_dir($limitDir)) @mkdir($limitDir, 0700, true);
-if (!is_dir($limitDir)) $limitDir = sys_get_temp_dir() . '/portalzinho-limite';
-if (!is_dir($limitDir)) @mkdir($limitDir, 0700, true);
-$limitFile = $limitDir . '/' . hash('sha256', $ip . '|' . $day) . '.txt';
-$count = is_file($limitFile) ? (int) file_get_contents($limitFile) : 0;
-if ($count >= 10) out(429, ['accepted' => true, 'text' => 'Hmm… já conversamos bastante hoje 👀 Volta amanhã que eu te conto mais da região.']);
-@file_put_contents($limitFile, (string) ($count + 1), LOCK_EX);
+$method=($_SERVER['REQUEST_METHOD']??'');
+$historyRequest=$method==='GET'&&($_GET['action']??'')==='history';
+if(!$historyRequest&&($method!=='POST'||isset($_GET['action'])))out(405,['accepted'=>false,'text'=>'Método não permitido.']);
+$origin=$_SERVER['HTTP_ORIGIN']??'';
+if($origin!==''&&$origin!=='https://portal.livresom.com')out(403,['accepted'=>false,'text'=>'Origem não autorizada.']);
+define('PLZ_AUTH_CONTEXT',true);
+require __DIR__.'/portalzinho-auth.php';
+$base=plzPrivateBase();
+try{
+    foreach(['bootstrap.php','conta.php','google-gis.php'] as $file)if(!is_readable($base.'/'.$file))throw new RuntimeException('Sessão indisponível.');
+    require $base.'/bootstrap.php';require $base.'/conta.php';require $base.'/google-gis.php';
+    headers_private();ls_session($cfg);
+    [$sub,$csrf]=plzIdentity($cfg);
+    // The session bootstrap may set headers. Explicitly preserve private JSON.
+    header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: private, no-store');
+    header('X-Content-Type-Options: nosniff');
+    if($sub===null||$csrf===null)out(401,['accepted'=>false,'logged_in'=>false,'text'=>'Pra conversar comigo, é só entrar na sua conta do Portal. Vem, é rapidinho!']);
+    if(!$historyRequest&&(!is_string($_SERVER['HTTP_X_LS_CSRF']??null)||!hash_equals($csrf,$_SERVER['HTTP_X_LS_CSRF'])))out(403,['accepted'=>false,'text'=>'Sessão inválida. Abra o Portalzinho novamente.']);
+    $logDir=plzLogDir($base,__DIR__);
+    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf]+plzLogHistory($logDir,$sub));
+}catch(Throwable $e){out(503,['accepted'=>false,'text'=>'A conta está temporariamente indisponível.']);}
+function plzAsk(string $kind,string $question,callable $answer,?string $fixedPhrase=null):void {
+    global $logDir,$sub;
+    try{$reserved=plzReserve($logDir,$sub,$kind,$question);}
+    catch(Throwable $e){out(503,['accepted'=>false,'text'=>'Histórico temporariamente indisponível.']);}
+    if($reserved['id']===null)out(429,['accepted'=>false,'text'=>'Hoje eu já contei tudo que eu sabia pra você. Amanhã eu sei mais.','daily_count'=>$reserved['daily_count'],'daily_limit'=>$reserved['daily_limit']]);
+    $ok=true;
+    try{
+        $text=(string)$answer();
+    }catch(Throwable $e){$ok=false;$text='Ih, deu um probleminha por aqui. Vamos tentar de novo?';}
+    try{$summary=plzFinish($logDir,$sub,$reserved['id'],$text);}
+    catch(Throwable $e){out(503,['accepted'=>false,'text'=>'Não foi possível salvar sua pergunta e resposta.']);}
+    out($ok?200:503,['accepted'=>$ok,'text'=>$text,'daily_count'=>$summary['daily_count'],'daily_limit'=>$summary['daily_limit']]+($ok&&$fixedPhrase!==null?['fixedPhrase'=>$fixedPhrase]:[]));
+}
 
 function cfg(): array {
     $key = getenv('PORTALZINHO_API_KEY') ?: '';
@@ -43,6 +63,21 @@ function norm(string $s): string {
 }
 // Pergunta específica (cidade/assunto) = resposta só daquela cidade/assunto,
 // com o dado mais recente publicado (correção do Maikon, 2026-12-26 14:09).
+// Bordões só para perguntas explicitamente comparativas sobre o próprio portal.
+// Notícias/empresas concorrentes continuam no fluxo editorial normal.
+function plzBrandReply(string $q):?array {
+    $n=trim(preg_replace('/\s+/',' ',norm($q)));
+    if(preg_match('/^(?:qual|quem)(?: e| seria)? (?:o )?melhor portal(?: de noticias)?(?: da regiao| de toda (?:a )?regiao| daqui| do sul de santa catarina| da amesc)?$/',$n))
+        return ['melhor_portal','O Portal LivreSom, é claro! Este é o melhor portal de notícias de toda a região! Pode apostar!'];
+    $comparison=preg_match('/^(?:o que (?:voce )?(?:acha|pensa|sabe|tem a dizer) (?:da|de|sobre)|qual (?:e )?(?:a )?(?:sua )?opiniao (?:da|de|sobre)|quem (?:sao|e)|fale (?:da|sobre)|(?:voce )?(?:tem|conhece))\b/',$n);
+    $competition=preg_match('/\bconcorr(?:entes?|encia)\b/',$n);
+    $ownPortal=preg_match('/\b(?:sua|seus|suas|seu|portal(?:zinho)?(?: livresom)?|livresom)\b/',$n);
+    $simple=preg_match('/^(?:(?:o que (?:voce )?(?:acha|pensa) (?:da|de|dos|sobre a|sobre os)|fale (?:da|dos|sobre a|sobre os)) concorr(?:encia|entes?)|quem sao (?:os )?concorrentes|(?:voce )?tem concorrentes)$/',$n);
+    if($comparison&&$competition&&($ownPortal||$simple)&&!preg_match('/\b(?:noticia|noticias|aconteceu|acidente|processo|empresa|empresas|denuncia|investigacao)\b/',$n))
+        return ['concorrencia','Não preciso falar da concorrência. Eles têm seus méritos e eu tenho os meus. Eu sou o melhor! Pode apostar!'];
+    return null;
+}
+
 function cities(): array {
     return [
         'gaivota' => ['Balneário Gaivota', ['balneario gaivota', 'gaivota']],
@@ -262,7 +297,8 @@ function answerText(string $q): string {
 // Voz: multipart com campo audio. Texto: JSON {text} ou form text.
 if (!empty($_FILES['audio']['tmp_name'])) {
     $size = (int) ($_FILES['audio']['size'] ?? 0);
-    if ($size <= 0 || $size > 4 * 1024 * 1024) out(413, ['accepted' => false, 'text' => 'Áudio muito grande. Tenta de novo, curtinho.']);
+    if (!is_uploaded_file((string)$_FILES['audio']['tmp_name']) || $size <= 0 || $size > 4 * 1024 * 1024) out(413, ['accepted' => false, 'text' => 'Áudio muito grande. Tenta de novo, curtinho.']);
+    plzAsk('voice','Pergunta por voz',static function():string {
     [$key, $model] = cfg();
     if ($key !== '') {
         $mime = (string) ($_FILES['audio']['type'] ?? 'audio/webm');
@@ -272,13 +308,19 @@ if (!empty($_FILES['audio']['tmp_name'])) {
         $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys],
             ['role' => 'user', 'content' => [['type' => 'text', 'text' => 'Ouça minha pergunta e responda.'],
              ['type' => 'input_audio', 'input_audio' => ['data' => $b64, 'format' => $format]]]]]);
-        if ($r !== null) out(200, ['accepted' => true, 'text' => stripLinks($r)]);
+        if ($r !== null) return stripLinks($r);
     }
-    out(200, ['accepted' => true, 'text' => 'Ouvi você 👀 Hmm… escreve sua pergunta aqui embaixo que eu te conto o que eu sei da região.']);
+    return 'Ouvi você 👀 Hmm… escreve sua pergunta aqui embaixo que eu te conto o que eu sei da região.';
+    });
 }
 $raw = file_get_contents('php://input') ?: '';
 $json = json_decode($raw, true);
-$q = trim((string) ($json['text'] ?? $_POST['text'] ?? ''));
+if(isset($_FILES['audio']))out(400,['accepted'=>false,'text'=>'Áudio inválido.']);
+$value=$json['text']??$_POST['text']??'';
+if(!is_string($value))out(400,['accepted'=>false,'text'=>'Pergunta inválida.']);
+$q=trim($value);
 if ($q === '') out(400, ['accepted' => false, 'text' => 'Pergunta vazia.']);
 if (mb_strlen($q) > 300) $q = mb_substr($q, 0, 300);
-out(200, ['accepted' => true, 'text' => stripLinks(answerText($q))]);
+$fixed=plzBrandReply($q);
+if($fixed!==null)plzAsk('text',$q,static fn()=>$fixed[1],$fixed[0]);
+plzAsk('text',$q,static fn()=>stripLinks(answerText($q)));
