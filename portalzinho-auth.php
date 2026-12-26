@@ -5,6 +5,8 @@ const PLZ_DAILY_LIMIT=10;
 // Ordem do Maikon (2026-12-26): administrador tem 1000 perguntas/dia.
 // Futuro assinante: 100/dia — só registrado, sem cobrança implementada.
 const PLZ_ADMIN_DAILY_LIMIT=1000;
+// Ordem de Maikon: editores/colunistas autenticados têm 50 perguntas por dia.
+const PLZ_EDITOR_DAILY_LIMIT=50;
 const PLZ_SUBSCRIBER_DAILY_LIMIT=100;
 const PLZ_RETENTION_DAYS=30;
 function plzPrivateBase():string {
@@ -20,7 +22,9 @@ function plzIdentity(mixed $cfg):array {
     // Mesmo reconhecimento de administrador do conta.php/Control Center
     // (papel admin ou autor titular), sem e-mail no código.
     $isAdmin=is_array($user)&&(($user['role']??'')==='admin'||in_array($user['author']??'',['maikon','maikon-cristian'],true));
-    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null,is_string($name)&&trim($name)!==''?trim($name):null,$isAdmin?PLZ_ADMIN_DAILY_LIMIT:PLZ_DAILY_LIMIT];
+    $isEditor=is_array($user)&&(($user['role']??'')==='editor'||(($user['role']??'')==='columnist'&&is_string($user['author']??null)&&trim($user['author'])!==''));
+    $limit=$isAdmin?PLZ_ADMIN_DAILY_LIMIT:($isEditor?PLZ_EDITOR_DAILY_LIMIT:PLZ_DAILY_LIMIT);
+    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null,is_string($name)&&trim($name)!==''?trim($name):null,$limit];
 }
 function plzDay():string {
     return (new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->format('Y-m-d');
