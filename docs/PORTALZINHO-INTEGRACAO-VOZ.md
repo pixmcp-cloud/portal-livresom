@@ -22,3 +22,10 @@ Teste local: `node tests/voice-direct.test.mjs`. GLB V7b preservado byte a byte.
 - Publicação depende de revisão pela Muse do proxy e teste com sessão real de QA. O armazenamento privado e a conta real não são acessados nos testes isolados.
 
 - Perguntas explicitamente comparativas sobre o Portalzinho/portais recebem os bordões aprovados localmente; o retorno inclui fixedPhrase=melhor_portal ou concorrencia. Notícias que mencionem concorrentes não são desviadas para bordão, e todo pedido continua exigindo sessão/cota/histórico.
+
+## Bordões e preferência de conversa (26/12)
+- Pedidos próprios de estilo, como “conversa comigo usando bastante emoji”, devolvem “Beleza!” apenas quando aceitos e aplicam a preferência nas perguntas seguintes da mesma conversa. A escolha tem enum restrito e não altera nenhuma regra editorial. Reinicia ao abrir/fechar ou mudar a conta; sem armazenamento adicional.
+- Pedidos explícitos de ações externas como pagar, publicar, apagar e enviar a WhatsApp/Instagram/e-mail recebem “Isso eu não posso fazer.”; perguntas sobre notícias continuam no fluxo da Muse.
+- Limite diário real: “Hoje você esgotou seu limite de perguntas. Volte amanhã! Tchau!”. Preserva os limites atuais: 10 para leitor e 1.000 para administrador conforme ordem simultânea de Maikon à Muse. Futuro plano de assinantes: 100/dia, ainda não implementado, com controle de abuso, tokens e duração.
+- Após pelo menos quatro respostas bem-sucedidas, convite ao Instagram somente com sinal editorial conservador allowPromo=true, uma vez por sessão, nunca em assuntos sensíveis/urgentes, erros, sem conexão, gravação ou limite. Texto: “E aí, já seguiu o Portal LivreSom no Instagram? Segue lá, vai, dá uma moral!”.
+- As novas frases nesta etapa estão em texto. A voz Tibble Tink e as novas gravações dependem de MP3 efetivamente disponíveis; não simular áudio ou gastar créditos para regenerar.
