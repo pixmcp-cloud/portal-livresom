@@ -31,6 +31,7 @@ $modules=[
  ['Desempenho de colunistas','Indicadores por autor','/control-center/desempenho-colunistas.php'],
  ['Vendas','Controle comercial','/control-center/vendas.php'],
  ['Recibos de patrocínio','Gestão financeira e recibos','/control-center/recibos.php'],
+ ['Auditoria do Portalzinho','Perguntas, respostas e contas (30 dias)','/control-center/portalzinho-auditoria.php'],
  ['Gerenciar VIP','Concessões e histórico de benefícios','/control-center/vip.php'],
  ['Meu perfil','Conta, preferências e ferramentas','/conta.php'],
  ['Ver Portal','Conferir a edição publicada','/'],

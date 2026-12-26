@@ -72,7 +72,7 @@ function plzLogTransaction(string $dir,string $sub,callable $fn):mixed {
          $cutoff=time()-PLZ_RETENTION_DAYS*86400;
         $data['history']=array_values(array_filter($data['history'],fn($v)=>is_array($v)&&is_int($v['ts']??null)&&$v['ts']>=$cutoff));
         $result=$fn($data);
-        $data['history']=array_slice($data['history'],-300);
+        $data['history']=array_slice($data['history'],-(PLZ_RETENTION_DAYS+1)*PLZ_ADMIN_DAILY_LIMIT);
         $json=json_encode($data,JSON_THROW_ON_ERROR|JSON_UNESCAPED_UNICODE);
         $tmp=tempnam($dir,'plz-');
         if($tmp===false)throw new RuntimeException('Histórico indisponível.');
@@ -86,7 +86,7 @@ function plzLogTransaction(string $dir,string $sub,callable $fn):mixed {
 }
 function plzSummary(array $data,int $limit=PLZ_DAILY_LIMIT):array {
     $history=array_values(array_filter($data['history'],static fn($r)=>!isset($r['voice_reserved_day'])&&!isset($r['text_reserved_day'])));
-    return ['daily_count'=>$data['count'],'daily_limit'=>$limit,'history'=>array_reverse($history)];
+    return ['daily_count'=>$data['count'],'daily_limit'=>$limit,'history'=>array_reverse(array_slice($history,-300))];
 }
 function plzLogHistory(string $dir,string $sub,int $limit=PLZ_DAILY_LIMIT):array {
     return plzLogTransaction($dir,$sub,static fn(array &$d)=>plzSummary($d,$limit));
