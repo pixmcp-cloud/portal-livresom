@@ -1,5 +1,41 @@
 [
  {
+  "slug": "temporais-rio-grande-sul-natal-14754-afetados-64-mil-sem-luz",
+  "categoria": "brasil",
+  "titulo": "Temporais de Natal no Rio Grande do Sul afetam 14.754 pessoas, deixam 2 feridos e 64 mil clientes sem luz",
+  "subtitulo": "Balanço da Defesa Civil divulgado nesta sexta-feira (25) registra 353 casas danificadas e 165 destelhadas; em Quaraí, inundação retirou pelo menos 200 pessoas de casa",
+  "imagem": "/images/brasil-mundo-temporais-rs-nuvem-prateleira-torres-20261225-2200.webp",
+  "url": "/brasil-e-mundo/temporais-rio-grande-sul-natal-14754-afetados-64-mil-sem-luz.html",
+  "audio": "/audios/temporais-rio-grande-sul-natal-14754-afetados-64-mil-sem-luz.mp3",
+  "data": "2026-12-25T22:00:00-03:00",
+  "fonte": "Defesa Civil do RS e g1",
+  "fonte_url": "https://orbsignal.com/article/temporais-afetam-15-mil-pessoas-e-deixam-dois-feridos-durante-o-feriado-de-natal-2858088"
+ },
+ {
+  "slug": "nigeria-tumulto-calabar-19-mortos-boato-distribuicao-arroz-natal",
+  "categoria": "mundo",
+  "titulo": "Tumulto na Nigéria deixa 19 mortos após boato de distribuição de arroz de Natal em Calabar",
+  "subtitulo": "Multidão se reuniu nesta sexta-feira (25) esperando doação que não estava acontecendo; polícia diz que 15 mulheres e 4 homens morreram e 12 pessoas ficaram feridas",
+  "imagem": "/images/brasil-mundo-calabar-nigeria-monumento-brasao-20261225-2200.webp",
+  "url": "/brasil-e-mundo/nigeria-tumulto-calabar-19-mortos-boato-distribuicao-arroz-natal.html",
+  "audio": "/audios/nigeria-tumulto-calabar-19-mortos-boato-distribuicao-arroz-natal.mp3",
+  "data": "2026-12-25T22:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+ },
+ {
+  "slug": "ecommerce-natal-3334-bilhoes-alta-243-pedidos-5019-milhoes",
+  "categoria": "economia",
+  "titulo": "Compras online de Natal devem faturar R$ 33,34 bilhões, alta de 24,3%, com 50,19 milhões de pedidos",
+  "subtitulo": "Projeção da Abiacom para o período de 23 de novembro a 25 de dezembro mostra crescimento puxado pelo volume de pedidos, enquanto o tíquete médio cai para R$ 664,30",
+  "imagem": "/images/brasil-mundo-compras-online-cartao-notebook-20261225-2200.webp",
+  "url": "/brasil-e-mundo/ecommerce-natal-3334-bilhoes-alta-243-pedidos-5019-milhoes.html",
+  "audio": "/audios/ecommerce-natal-3334-bilhoes-alta-243-pedidos-5019-milhoes.mp3",
+  "data": "2026-12-25T22:00:00-03:00",
+  "fonte": "Abiacom e CNC",
+  "fonte_url": "https://www.vtex.com/pt-br/noticias/e-commerce-cresce-24-3-no-natal-de-2026"
+ },
+ {
   "slug": "apollo-8-fotografou-clarao-bomba-hidrogenio-chinesa-1968-descoberta-58-anos",
   "categoria": "mundo",
   "titulo": "Apollo 8 fotografou, sem saber, o clarão de uma bomba de hidrogênio chinesa em 1968 — descoberta surge 58 anos depois",
