@@ -370,6 +370,16 @@
       "bytes": 122076,
       "actual_duration": 6.530612,
       "sha256": "6eb6657a9e792f00c4a9ad5e90d21417a8a6a744ef77ef5b7566836632e09867"
+    },
+    {
+      "number": 39,
+      "key": "saudacao_curta",
+      "filename": "39_saudacao_curta.mp3",
+      "text": "Olá, o que você quer saber?",
+      "duration": 2.24,
+      "actual_duration": 2.272653,
+      "bytes": 53949,
+      "sha256": "c0627e524ce2b630f28ac4dc74770ecdf3b090a80af6b17f144e8c84fce1a869"
     }
   ]
 }
