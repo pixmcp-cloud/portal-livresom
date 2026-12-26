@@ -385,10 +385,13 @@ function answerText(string $q, ?array $ctx = null): string {
         return localAnswer($q, $hits, $ctx);
     [$key, $model] = cfg();
     if ($key !== '' && $hits) {
-        $ctx = '';
-        foreach ($hits as $n) $ctx .= '- ' . $n['titulo'] . ' (' . ($n['data'] ?? '') . '): ' . mb_substr((string) ($n['resumo'] ?? ''), 0, 300) . "\n";
+        $facts = '';
+        foreach ($hits as $n) $facts .= '- ' . $n['titulo'] . ' (' . ($n['data'] ?? '') . '): ' . mb_substr((string) ($n['resumo'] ?? ''), 0, 300) . "\n";
+        $prev = '';
+        if (is_array($ctx) && is_string($ctx['question'] ?? null) && $ctx['question'] !== '')
+            $prev = "Pergunta anterior: " . mb_substr($ctx['question'], 0, 300) . "\nResposta anterior: " . mb_substr((string) ($ctx['answer'] ?? ''), 0, 300) . "\n\n";
         $sys = 'Você é o Portalzinho, mascote misterioso e interativo do Portal LivreSom. Responda em português, curto (máx. 3 frases), em primeira pessoa, sem revelar método nem fonte. Use SOMENTE os fatos abaixo; nunca invente número, data ou nome. Pergunta específica sobre uma cidade ou assunto: responda só daquela cidade/assunto, com o dado mais recente, nunca com resumo genérico de programa. Pergunta curta de continuação herda o assunto anterior e troca só a cidade/tempo citado; nunca repita a cidade anterior. NUNCA inclua link, URL ou endereço de site na resposta: a informação fica ali dentro da conversa, completa e curta; se precisar de mais detalhe, conte mais ali mesmo, sem link. Se os fatos não responderem, diga misterioso que ainda não sabe e sugira perguntar do tempo, de show ou do que aconteceu hoje na região.';
-        $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys], ['role' => 'user', 'content' => "Pergunta: $q\n\nFatos que eu sei:\n$ctx"]]);
+        $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys], ['role' => 'user', 'content' => "{$prev}Pergunta: $q\n\nFatos que eu sei:\n$facts"]]);
         if ($r !== null) return $r;
     }
     return localAnswer($q, $hits, $ctx);
