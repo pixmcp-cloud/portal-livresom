@@ -6,7 +6,14 @@ try{
     define('PLZ_VIP_CONTEXT',true);require dirname(__DIR__).'/portalzinho-vip-lib.php';
 }catch(Throwable $e){http_response_code(503);exit('Área VIP indisponível.');}
 header('Cache-Control: private, no-store');header('Content-Type: text/html; charset=utf-8');
-if(!plzVipAdmin($user)||plzVipSubject($user['sub']??null)===null){http_response_code(403);exit('Acesso administrativo obrigatório.');}
+if(!plzVipAdmin($user)||plzVipSubject($user['sub']??null)===null){
+    http_response_code(403);$isGuest=!is_array($user)||plzVipSubject($user['sub']??null)===null;
+    $csrfSwitch=htmlspecialchars((string)($_SESSION['csrf']??''),ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');
+    echo '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Acesso administrativo · Portal LivreSom</title><style>body{margin:0;background:#eff4f8;color:#15304b;font:16px system-ui,sans-serif}header{padding:22px;background:#102e4e;color:#fff;font-weight:800}main{max-width:460px;margin:32px auto;background:#fff;padding:24px;border:1px solid #d4e0eb;border-radius:18px;box-sizing:border-box;width:calc(100% - 30px)}h1{font-size:24px;margin-top:0}.btn{display:block;text-align:center;text-decoration:none;background:#b10b19;color:#fff;padding:14px;border-radius:12px;font-weight:750;margin:16px 0 8px;border:0;font-size:16px;width:100%;box-sizing:border-box}.back{display:block;text-align:center;color:#173f62;padding:12px}</style><header>Portal LivreSom · Control Center</header><main><h1>Acesso administrativo</h1>';
+    if($isGuest)echo '<p>Entre com sua conta Google de administrador para gerenciar a categoria VIP.</p><a class="btn" href="/conta.php?action=login&amp;next=%2Fcontrol-center%2Fvip.php">Entrar com Google</a>';
+    else echo '<p>Esta conta não tem permissão de administrador. Troque de conta para continuar.</p><form method="post" action="/conta.php?action=logout"><input type="hidden" name="csrf" value="'.$csrfSwitch.'"><button class="btn" type="submit">Sair e trocar de conta</button></form>';
+    echo '<a class="back" href="/conta.php">Voltar ao meu perfil</a></main></html>';exit;
+}
 $csrf=(string)($_SESSION['csrf']??'');if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
 function vipEsc(mixed $s):string{return htmlspecialchars((string)$s,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');}
 $error='';$message='';
