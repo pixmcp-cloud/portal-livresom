@@ -3130,3 +3130,5 @@
 
 
 - 26/12/2026 13h39 BRT — Portalzinho: primeira sincronização oficial confirmada HTTP 200, index.html 105.401 bytes, GLB 1.408.944 bytes com SHA-256 idêntico ao aprovado, capa WebP 33.102 bytes. Hostinger devolveu .mjs como text/plain, o que bloquearia módulos ES no navegador. Correção estritamente de compatibilidade: entrypoint e dois módulos de voz passam a extensão .js (mesmo conteúdo, importações atualizadas), cache versionado no HTML; mídia e feed intactos. API Muse continua pendente; não transmitir nem simular resposta enquanto desconectada.
+
+- 26/12/2026 13:40:02 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
