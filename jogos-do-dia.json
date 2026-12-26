@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-25T07:50:00-03:00",
+ "atualizado_em": "2026-12-26T07:50:00-03:00",
  "competicoes": [],
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "destaques": [
   {
    "cor": "#f7c948",
-   "texto": "Tigre em pausa de Natal e de volta aos treinos neste sábado (26). Estreia no Catarinense dia 10/01, às 18h, no Heriberto Hülse, contra o Concórdia.",
+   "texto": "Tigre de volta aos treinos neste sábado (26), após a pausa de Natal. Estreia no Catarinense dia 10/01, às 18h, no Heriberto Hülse, contra o Concórdia.",
    "time": "Criciúma"
   },
   {
@@ -15,7 +15,7 @@
   },
   {
    "cor": "#d90429",
-   "texto": "Colorado entre os rebaixados da Série A 2026. Recesso de Natal: sem jogo nesta sexta (25); a pré-temporada segue após o feriado.",
+   "texto": "Colorado entre os rebaixados da Série A 2026. Sem jogo neste sábado (26); a pré-temporada segue após o Natal.",
    "time": "Internacional"
   },
   {
@@ -29,8 +29,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "UOL Esporte, Trivela, Central Sport Club, NE1 Notícias, Criciúma Esporte Clube e clubes",
- "fonte_url": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/24/tem-futebol-no-natal-saiba-onde-a-bola-nao-para-nem-nos-dias-24-e-25.htm",
+ "fonte": "Futebol Hoje Ao Vivo, ge, Futebol Interior, Sampaio Corrêa Futebol Clube, SC Todo Dia e clubes",
+ "fonte_url": "https://www.futebolhojeaovivo.com.br/2026/12/jogos-de-futebol-de-hoje-26-de-dezembro.html",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -176,7 +176,7 @@
    "data": "30/12",
    "detalhe": "Amistoso de pré-temporada · clássico Samará",
    "estadio": "Estádio Nhozinho Santos · São Luís (MA)",
-   "horario": "",
+   "horario": "16:00",
    "mandante": "Sampaio Corrêa-MA",
    "visitante": "Maranhão Atlético"
   },
@@ -242,6 +242,26 @@
   },
   {
    "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada · último teste do ano",
+   "estadio": "Estádio Gerson Amaral · Coruripe (AL)",
+   "horario": "",
+   "mandante": "Coruripe-AL",
+   "visitante": "Maruinense-SE"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada · jogo da volta",
+   "estadio": "Nova Ipixuna (PA)",
+   "horario": "",
+   "mandante": "Águia de Marabá-PA",
+   "visitante": "Imperatriz-MA"
+  },
+  {
+   "canal": "",
    "competicao": "Campeonato Catarinense 2027",
    "data": "10/01/2027",
    "detalhe": "1ª rodada · estreia do Tigre na temporada",
@@ -262,6 +282,33 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "24/12",
+   "detalhe": "Estádio Modelão · Castanhal (PA)",
+   "mandante": "Castanhal-PA",
+   "placar_mandante": 3,
+   "placar_visitante": 1,
+   "visitante": "Urumajó-PA"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "24/12",
+   "detalhe": "Estádio Frei Epifânio D'Abadia · Imperatriz (MA) · volta dia 30/12 em Nova Ipixuna (PA)",
+   "mandante": "Imperatriz-MA",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "Águia de Marabá-PA"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "23/12",
+   "detalhe": "CT José Carlos Macieira · São Luís (MA) · terceira vitória seguida do Sampaio na pré-temporada",
+   "mandante": "Sampaio Corrêa-MA",
+   "placar_mandante": 6,
+   "placar_visitante": 0,
+   "visitante": "Americano-MA"
+  },
   {
    "competicao": "Amistoso de pré-temporada 2027",
    "data": "23/12",
