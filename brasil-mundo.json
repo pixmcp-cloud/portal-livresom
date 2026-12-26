@@ -1,5 +1,41 @@
 [
  {
+  "slug": "brasil-fecha-compra-dois-obuseiros-elbit-israel-apos-saida-netanyahu",
+  "categoria": "brasil",
+  "titulo": "Brasil fecha compra de dois obuseiros de Israel após saída de Netanyahu e destrava programa parado desde 2024",
+  "subtitulo": "Contrato de US$ 7,96 milhões com a Elbit Systems, assinado em 14 de dezembro, prevê duas viaturas ATMOS 155 mm de avaliação; outras 34 do programa seguem sem contrato",
+  "imagem": "/images/brasil-mundo-obuseiros-atmos-elbit-20261226-1000.webp",
+  "url": "/brasil-e-mundo/brasil-fecha-compra-dois-obuseiros-elbit-israel-apos-saida-netanyahu.html",
+  "audio": "/audios/brasil-fecha-compra-dois-obuseiros-elbit-israel-apos-saida-netanyahu.mp3",
+  "data": "2026-12-26T10:00:00-03:00",
+  "fonte": "Folha de S.Paulo, Tecnologia & Defesa e Defesa Aérea & Naval",
+  "fonte_url": "https://www.jornalnacao.com.br/noticias.php?slug=brasil-contrato-equipamentos-militares-israelenses-elbit-atmos"
+ },
+ {
+  "slug": "boko-haram-mata-56-soldados-chade-145-feridos-lago-chade",
+  "categoria": "mundo",
+  "titulo": "Boko Haram mata 56 soldados do Chade e fere 145 em ataque na região do lago Chade",
+  "subtitulo": "Exército chadiano anunciou na sexta-feira (25) o balanço do confronto de quinta, perto da fronteira com o Níger, um dos mais letais do grupo jihadista; presidente Déby prometeu manter as operações",
+  "imagem": "/images/brasil-mundo-lago-chade-pescadores-20261226-1000.webp",
+  "url": "/brasil-e-mundo/boko-haram-mata-56-soldados-chade-145-feridos-lago-chade.html",
+  "audio": "/audios/boko-haram-mata-56-soldados-chade-145-feridos-lago-chade.mp3",
+  "data": "2026-12-26T10:00:00-03:00",
+  "fonte": "Reuters, CNN e EFE",
+  "fonte_url": "https://www.reuters.com/es/mundo/K7GMPLCOM5LVXKDKXGCXXPKIZA-2026-12-26/"
+ },
+ {
+  "slug": "deslizamentos-chuva-el-nino-matam-17-esmeraldas-equador",
+  "categoria": "mundo",
+  "titulo": "Deslizamentos provocados pela chuva do El Niño matam ao menos 17 pessoas em Esmeraldas, no Equador",
+  "subtitulo": "Mortes ocorreram nos cantões de Esmeraldas e Atacames, no litoral norte, após chuva intensa entre quinta e sexta; refinaria da Petroecuador suspendeu operações e país segue em emergência de 90 dias",
+  "imagem": "/images/brasil-mundo-praia-esmeraldas-equador-20261226-1000.webp",
+  "url": "/brasil-e-mundo/deslizamentos-chuva-el-nino-matam-17-esmeraldas-equador.html",
+  "audio": "/audios/deslizamentos-chuva-el-nino-matam-17-esmeraldas-equador.mp3",
+  "data": "2026-12-26T10:00:00-03:00",
+  "fonte": "Reuters e AFP",
+  "fonte_url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+ },
+ {
   "slug": "finlandia-abateu-provavel-missil-cruzeiro-russo-kh101-espaco-aereo",
   "categoria": "mundo",
   "titulo": "Finlândia diz que abateu provável míssil de cruzeiro russo com explosivos em seu espaço aéreo",
