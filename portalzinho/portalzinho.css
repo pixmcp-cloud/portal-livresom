@@ -96,7 +96,8 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 
 
 /* Pés fixos: somente aceno localizado e sobreposição de pálpebras. */
-#pl-portalzinho .plz-life-figure{position:relative;display:flex;width:100%;align-items:center;justify-content:center;pointer-events:none;transform:none;animation:none}
-#pl-portalzinho .plz-art .plz-blink-overlay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(1.22);opacity:0;pointer-events:none}
-#pl-portalzinho .plz-art .plz-blink-overlay.plz-eyes-closed{opacity:1}
+#pl-portalzinho .plz-life-figure{position:relative;display:flex;width:100%;align-items:center;justify-content:center;pointer-events:none;transform:none;animation:none;filter:drop-shadow(0 5px 4px #18324e20)}
 
+
+/* A sombra é única, no contêiner estável da figura. */
+#pl-portalzinho .plz-art img,#pl-portalzinho .plz-wave-canvas{filter:none}
