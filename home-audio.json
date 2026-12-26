@@ -1703,6 +1703,10 @@
     "seconds": 115.92,
     "src": "/audios/sombrio-6300-cnpjs-ativos-movimentacao-economica-1184-bilhao-balanco-2026.mp3"
   },
+  "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro": {
+    "seconds": 538.775,
+    "src": "/audios/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v4.mp3"
+  },
   "sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede": {
     "seconds": 91.388,
     "src": "/audios/sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede.mp3"
@@ -1808,8 +1812,8 @@
     "src": "/audios/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.mp3"
   },
   "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro": {
-    "seconds": 104.524,
-    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v2.mp3"
+    "seconds": 91.486,
+    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v4.mp3"
   },
   "sombrio-grupo-acor-sul-catarinense-serenata-prefeita-gislaine-cunha": {
     "seconds": 87.839,
@@ -2270,9 +2274,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro": {
-    "seconds": 538.775,
-    "src": "/audios/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v4.mp3"
   }
 }
