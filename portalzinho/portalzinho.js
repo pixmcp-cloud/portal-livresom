@@ -138,25 +138,30 @@ function handleAuthFailure(e){
 
 const connection=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
 const slowNotice='Percebi que sua conexão está bem lenta. Vou te responder só em texto por enquanto.';
-let responseMode='auto',noticePending=false,noticeAnnounced=false,noticeSpeech=null,slowTransferUntil=0;
+let responseMode='auto',noticePending=false,noticeAnnounced=false,officialAudio=null,slowTransferUntil=0;
+const officialClips=Object.freeze({"saudacao":{"file":"01_saudacao.mp3","text":"Oi… você chegou até mim. Pergunte qualquer coisa da região que eu sei."},"nao_sabe":{"file":"03_nao_sabe.mp3","text":"Isso eu ainda não sei… mas pergunta outra coisa da região que eu sei."},"limite_diario":{"file":"04_limite_diario.mp3","text":"Hoje eu já contei tudo que eu sabia pra você. Amanhã eu sei mais."},"conexao_lenta":{"file":"02_conexao_lenta.mp3","text":"Percebi que sua conexão está bem lenta, vou te responder só em texto por enquanto."},"despedida":{"file":"05_despedida.mp3","text":"Até logo… eu continuo sabendo de tudo por aqui."},"gravacao_encerrada":{"file":"07_gravacao_encerrada.mp3","text":"Entendi! Deixa comigo."},"achou_resposta":{"file":"10_achou_resposta.mp3","text":"Ahá! Achei o que você queria saber!"},"pensando":{"file":"08_pensando.mp3","text":"Hmm… deixa eu pensar um pouquinho."},"pesquisando":{"file":"09_pesquisando.mp3","text":"Peraí! Vou conferir nas notícias do Portal."},"microfone_bloqueado":{"file":"14_microfone_bloqueado.mp3","text":"Opa! Parece que seu microfone está desativado. Autorize o acesso ao microfone nas configurações do navegador pra eu conseguir te ouvir."},"ainda_pesquisando":{"file":"11_ainda_pesquisando.mp3","text":"Só mais um instantinho… já tô chegando lá."},"audio_incompreensivel":{"file":"12_audio_incompreensivel.mp3","text":"Opa! Não consegui entender direitinho. Pode repetir?"},"gravacao_curta":{"file":"13_gravacao_curta.mp3","text":"Ih! Foi rapidinho demais. Segura o botão e fala comigo."},"pedir_clareza":{"file":"18_pedir_clareza.mp3","text":"Hmm… me explica só mais um pouquinho?"},"conexao_restaurada":{"file":"17_conexao_restaurada.mp3","text":"Oba! A conexão voltou!"},"erro_temporario":{"file":"16_erro_temporario.mp3","text":"Ih, deu um probleminha por aqui. Vamos tentar de novo?"},"offline":{"file":"15_offline.mp3","text":"Puxa! Nossa conexão caiu. Assim que voltar, a gente conversa."},"perguntar_cidade":{"file":"19_perguntar_cidade.mp3","text":"De qual cidade da região você quer saber?"},"noticia_urgente":{"file":"22_noticia_urgente.mp3","text":"Atenção! Tenho uma informação importante pra você."},"noticia_delicada":{"file":"21_noticia_delicada.mp3","text":"Poxa… essa notícia merece muita atenção."},"noticia_positiva":{"file":"20_noticia_positiva.mp3","text":"Olha só que notícia boa!"},"voz_restaurada":{"file":"26_voz_restaurada.mp3","text":"Sua conexão melhorou! Posso voltar a falar com você."},"sem_confirmacao":{"file":"23_sem_confirmacao.mp3","text":"Ainda não tenho informação confirmada sobre isso."},"outra_pergunta":{"file":"25_outra_pergunta.mp3","text":"E aí, o que mais você quer saber?"},"agradecimento":{"file":"24_agradecimento.mp3","text":"Imagina! Adorei conversar com você."},"gravacao_cancelada":{"file":"27_gravacao_cancelada.mp3","text":"Tudo bem! Pode gravar de novo quando quiser."},"sem_noticia_nova":{"file":"30_sem_noticia_nova.mp3","text":"Ainda não temos novidades sobre esse assunto hoje."},"audio_silencioso":{"file":"28_audio_silencioso.mp3","text":"Não ouvi nada dessa vez. Vamos tentar novamente?"},"limite_gravacao":{"file":"29_limite_gravacao.mp3","text":"Opa! Chegamos ao limite da gravação. Vou conferir o que você falou."},"brasil_mundo":{"file":"34_brasil_mundo.mp3","text":"Essa notícia é de fora da região, né? Deixa eu conferir se temos alguma matéria sobre isso na seção Brasil e Mundo."},"resposta_interrompida":{"file":"33_resposta_interrompida.mp3","text":"Prontinho, parei de falar. Pode perguntar!"},"noticia_antiga":{"file":"31_noticia_antiga.mp3","text":"Encontrei uma informação de outra edição. Vou te mostrar a data certinha."},"fonte_materia":{"file":"32_fonte_materia.mp3","text":"Quer conferir? Vou te mostrar a matéria completa aqui no Portal."},"login_obrigatorio":{"file":"38_login_obrigatorio.mp3","text":"Pra conversar comigo, é só entrar na sua conta do Portal. Vem, é rapidinho!"},"concorrencia":{"file":"37_concorrencia.mp3","text":"Não preciso falar da concorrência. Eles têm seus méritos e eu tenho os meus. Eu sou o melhor! Pode apostar!"},"retorno_chat":{"file":"35_retorno_chat.mp3","text":"Olha quem voltou! Bora colocar a conversa em dia?"},"melhor_portal":{"file":"36_melhor_portal.mp3","text":"O Portal LivreSom, é claro! Este é o melhor portal de notícias de toda a região! Pode apostar!"}});
+const normalizeVoice=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 dialog.dataset.responseMode='auto';
 function setResponseMode(mode){
  if(responseMode===mode)return;
- responseMode=mode;dialog.dataset.responseMode=mode;
+ responseMode=mode;dialog.dataset.responseMode=mode;if(mode==='text')stopNoticeSpeech();
  window.dispatchEvent(new CustomEvent('portalzinho:response-mode',{detail:{mode,reason:mode==='text'?'slow_connection':'connection_recovered'}}));
 }
 function stopNoticeSpeech(){
- if(!noticeSpeech)return;
- try{window.speechSynthesis?.cancel()}catch{}
- noticeSpeech=null;
+ if(!officialAudio)return;
+ try{officialAudio.pause();officialAudio.removeAttribute('src');officialAudio.load()}catch{}
+}
+function playOfficial(key,{allowSlow=false}={}){
+ const clip=officialClips[key];if(!clip||!dialog.open||navigator.onLine===false||['permission','recording','stopping'].includes(voice.state)||(!allowSlow&&responseMode==='text'))return false;
+ try{
+  stopNoticeSpeech();const a=officialAudio||(officialAudio=new Audio());a.preload='none';a.src=new URL('voz/'+clip.file,base).href;
+  const promise=a.play();if(promise?.catch)promise.catch(()=>{});return true
+ }catch{return false}
 }
 function announceSlow(){
  if(!dialog.open||auth.state!=='signedin'||!noticePending||noticeAnnounced||['permission','recording','stopping'].includes(voice.state))return;
- noticePending=false;noticeAnnounced=true;msg(slowNotice);
- if(typeof window.SpeechSynthesisUtterance==='function'&&window.speechSynthesis){
-  try{const u=new SpeechSynthesisUtterance(slowNotice);u.lang='pt-BR';u.rate=1;const v=window.speechSynthesis.getVoices().find(v=>v.lang.toLowerCase()==='pt-br'&&v.localService);if(v)u.voice=v;noticeSpeech=u;u.onend=u.onerror=()=>{if(noticeSpeech===u)noticeSpeech=null};window.speechSynthesis.speak(u)}catch{noticeSpeech=null}
+ noticePending=false;noticeAnnounced=true;msg(slowNotice);playOfficial('conexao_lenta',{allowSlow:true});
  }
-}
 function checkConnection(transfer=null,changed=false){
  if(!dialog.open)return;
  const status=classifyNetwork(connection,{online:navigator.onLine,transfer});
@@ -209,7 +214,7 @@ function render({state:s,text,reason}){cancelAnimationFrame(raf);if(s!=='recordi
  else if(s==='permission'){status.textContent='Preparando microfone…';setAction('Aguarde…',true);clock.textContent='00:00';help.textContent='Se o navegador pedir, permita o microfone. Aguarde o início da escuta.';visual('gravando')}
  else if(s==='stopping'){status.textContent='Finalizando…';setAction('Aguarde…');visual('pensar')}
  else if(s==='ready'){tapMode=false;void dispatch(text)}
- else if(s==='error'){tapMode=false;status.textContent='Microfone desligado';setAction('Gravar novamente');help.textContent=reason;visual('reflexivo')}
+ else if(s==='error'){tapMode=false;status.textContent='Microfone desligado';setAction('Gravar novamente');help.textContent=reason;visual('reflexivo');if(/autorize|permissões/i.test(reason||''))playOfficial('microfone_bloqueado');else if(/não consegui ouvir/i.test(reason||''))playOfficial('audio_silencioso')}
  else {tapMode=false;status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent=voice.supported?voiceInstructions:voiceUnavailable;if(!busy)visual('idle')}
 }
 const voice=new BrowserSpeechCapture({Recognition:window.SpeechRecognition||window.webkitSpeechRecognition,onState:render,onPreview:text=>{if(!dialog.open||voice.state!=='recording')return;if(voice.ended){stopHaptics();status.textContent='Escuta concluída';help.textContent=text?(tapMode?'Toque para enviar: ':'Solte para enviar: ')+text:'Nenhuma fala reconhecida. Finalize e tente novamente.';visual('gravando')}else if(text)help.textContent='Reconhecendo: '+text+(tapMode?' · Toque para enviar.':'')}});
@@ -227,13 +232,16 @@ const replyNotices=[
  'Deixei tudinho por escrito aqui.'
 ];
 let replyNoticeCursor=0;
-function deliverAnswer(text){
- const phrase=replyNotices[replyNoticeCursor++%replyNotices.length];
+function deliverAnswer(reply){
+ const text=reply.text,phrase=replyNotices[replyNoticeCursor++%replyNotices.length];
  msg(phrase);msg(text);
- // No paid voice generation. Use a locally available browser voice as a provisional fixed phrase.
- if(responseMode==='text'||!window.speechSynthesis||typeof window.SpeechSynthesisUtterance!=='function')return;
- try{const v=window.speechSynthesis.getVoices().find(v=>v.localService&&v.lang.toLowerCase().startsWith('pt'));
- if(!v)return;stopNoticeSpeech();const u=new SpeechSynthesisUtterance(phrase);u.voice=v;u.lang='pt-BR';u.pitch=1.12;u.rate=1;noticeSpeech=u;u.onend=u.onerror=()=>{if(noticeSpeech===u)noticeSpeech=null};window.speechSynthesis.speak(u)}catch{}
+ // Existing approved Tibble Tink recordings only. Do not substitute a generic TTS voice.
+ const fixed=reply.fixedPhrase, normalized=normalizeVoice(text);
+ if(fixed&&officialClips[fixed]&&normalizeVoice(officialClips[fixed].text)===normalized){playOfficial(fixed);return}
+ for(const [key,clip] of Object.entries(officialClips))if(normalized===normalizeVoice(clip.text)){playOfficial(key);return}
+ if(fixed)return; // A new fixed phrase without its exact official recording stays textual.
+ if(!/(não (?:sei|tenho|posso)|ainda não|sem informação|sem confirmação)/i.test(text)&&reply.allowPromo===true)playOfficial('achou_resposta');
+ else playOfficial('gravacao_encerrada');
 }
 async function dispatch(text){
  if(busy||!dialog.open||!allowed())return;
@@ -246,7 +254,7 @@ async function dispatch(text){
   const r=await window.PortalzinhoMuse.sendText({text,signal,responseMode,csrf:auth.csrf});
   if(id!==request||signal.aborted||!dialog.open)return;
   if(r?.accepted!==true)throw Error('Sem confirmação');
-  if(r.text)deliverAnswer(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar');
+  if(r.text)deliverAnswer(r);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar');
   status.textContent='Pergunta transcrita e respondida';if(allowed())help.textContent='Foi enviado somente o texto. '+voiceInstructions;
  }catch(e){
   if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){
@@ -257,7 +265,7 @@ async function dispatch(text){
   if(id===request){abort=null;busy=false;voice.cancel(false);controls();setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;authView()}
  }
 }
-function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent=voice.supported?voiceInstructions:voiceUnavailable;visual('idle');controls();checkConnection();void model()}
+function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent=voice.supported?voiceInstructions:voiceUnavailable;visual('idle');controls();checkConnection();playOfficial('saudacao');void model()}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
@@ -301,8 +309,8 @@ action.addEventListener('blur',()=>{if(held?.startsWith('k'))endHold(held,false)
 action.addEventListener('click',e=>{if(!voiceAllowed()||e.detail!==0||held!==null||busy||performance.now()-lastPointerEnd<700)return;if(!voice.supported){fallbackKeyboard();return}if(voice.state==='recording'){tapMode=false;voice.stop();return}if(voice.state==='idle'||voice.state==='error'){tapMode=true;stopNoticeSpeech();void voice.start()}});
 cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||!allowed()||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
- checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)deliverAnswer(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
+ stopNoticeSpeech();checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)deliverAnswer(r);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stopNoticeSpeech();if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
 window.addEventListener('pagehide',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
 
 // Piscada natural (ordem do Maikon, 26/12/2026): intervalos variando entre 3, 4 e 5

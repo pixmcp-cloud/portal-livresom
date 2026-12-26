@@ -1,0 +1,375 @@
+{
+  "voice": "Tibble Tink - Quirky & Zippy",
+  "files": [
+    {
+      "number": 1,
+      "filename": "01_saudacao.mp3",
+      "text": "Oi… você chegou até mim. Pergunte qualquer coisa da região que eu sei.",
+      "duration": 5.12,
+      "key": "saudacao",
+      "bytes": 99924,
+      "actual_duration": 5.146122,
+      "sha256": "630f2af00922187775094510cccd4e9bc3ceadf822f992d4cd46d756f00e24ef"
+    },
+    {
+      "number": 3,
+      "filename": "03_nao_sabe.mp3",
+      "text": "Isso eu ainda não sei… mas pergunta outra coisa da região que eu sei.",
+      "duration": 5.2,
+      "key": "nao_sabe",
+      "bytes": 101596,
+      "actual_duration": 5.250612,
+      "sha256": "aff0df5827b05dc9639bb5e4e3d56037db07200f5f083985171f2b6e68484806"
+    },
+    {
+      "number": 4,
+      "filename": "04_limite_diario.mp3",
+      "text": "Hoje eu já contei tudo que eu sabia pra você. Amanhã eu sei mais.",
+      "duration": 4.64,
+      "key": "limite_diario",
+      "bytes": 92401,
+      "actual_duration": 4.675918,
+      "sha256": "fd9662b6eb536fc98cd84165d8236080eff8e17b5ad0e8328e62c08c483a4851"
+    },
+    {
+      "number": 2,
+      "filename": "02_conexao_lenta.mp3",
+      "text": "Percebi que sua conexão está bem lenta, vou te responder só em texto por enquanto.",
+      "duration": 5.68,
+      "key": "conexao_lenta",
+      "bytes": 109120,
+      "actual_duration": 5.720816,
+      "sha256": "a0228757e0018d11efe202edcfc1bcb2d50ae927f7dda4b84661894a5bc152e8"
+    },
+    {
+      "number": 5,
+      "filename": "05_despedida.mp3",
+      "text": "Até logo… eu continuo sabendo de tudo por aqui.",
+      "duration": 3.68,
+      "key": "despedida",
+      "bytes": 76937,
+      "actual_duration": 3.709388,
+      "sha256": "07e7304341584495910666359adc69033c7499ffd56bdc897015529fa4bfe931"
+    },
+    {
+      "number": 7,
+      "filename": "07_gravacao_encerrada.mp3",
+      "text": "Entendi! Deixa comigo.",
+      "duration": 1.92,
+      "key": "gravacao_encerrada",
+      "bytes": 48933,
+      "actual_duration": 1.959184,
+      "sha256": "49255dc795407a03229e7eea6fbaa7f065071355c0ea7bd68fae02b25de08afd"
+    },
+    {
+      "number": 10,
+      "filename": "10_achou_resposta.mp3",
+      "text": "Ahá! Achei o que você queria saber!",
+      "duration": 3.04,
+      "key": "achou_resposta",
+      "bytes": 66906,
+      "actual_duration": 3.082449,
+      "sha256": "5a864d6c04de8fbe6a02f83c69852a95c91379b3febecdd8fbbb72768b102f1c"
+    },
+    {
+      "number": 8,
+      "filename": "08_pensando.mp3",
+      "text": "Hmm… deixa eu pensar um pouquinho.",
+      "duration": 3.36,
+      "key": "pensando",
+      "bytes": 71921,
+      "actual_duration": 3.395918,
+      "sha256": "9fe7dd6c7cad78799e2882d22ea48db3b9c66b3f0300c386499ff420c9f24a79"
+    },
+    {
+      "number": 9,
+      "filename": "09_pesquisando.mp3",
+      "text": "Peraí! Vou conferir nas notícias do Portal.",
+      "duration": 2.96,
+      "key": "pesquisando",
+      "bytes": 65652,
+      "actual_duration": 3.004082,
+      "sha256": "8a6ab71a29e50a971dd3843d455db923d8be4e45ff98ec79cdadf0fe25b3cb75"
+    },
+    {
+      "number": 14,
+      "filename": "14_microfone_bloqueado.mp3",
+      "text": "Opa! Parece que seu microfone está desativado. Autorize o acesso ao microfone nas configurações do navegador pra eu conseguir te ouvir.",
+      "duration": 8.4,
+      "key": "microfone_bloqueado",
+      "bytes": 152587,
+      "actual_duration": 8.437551,
+      "sha256": "1ed1f829a6deb37e1136fd518cd4ced604d7e6200e86558bb12e65f15318693b"
+    },
+    {
+      "number": 11,
+      "filename": "11_ainda_pesquisando.mp3",
+      "text": "Só mais um instantinho… já tô chegando lá.",
+      "duration": 3.04,
+      "key": "ainda_pesquisando",
+      "bytes": 66906,
+      "actual_duration": 3.082449,
+      "sha256": "5eb24b51936a9d3516ddd877c88ac7f4a1b02c50a7bf5c538d3522c19baebb11"
+    },
+    {
+      "number": 12,
+      "filename": "12_audio_incompreensivel.mp3",
+      "text": "Opa! Não consegui entender direitinho. Pode repetir?",
+      "duration": 4.24,
+      "key": "audio_incompreensivel",
+      "bytes": 86132,
+      "actual_duration": 4.284082,
+      "sha256": "e78a024e5bcc2a7e8c36eeb94b29f06d1b6800cff2449e1dbd56fc92f13e55f5"
+    },
+    {
+      "number": 13,
+      "filename": "13_gravacao_curta.mp3",
+      "text": "Ih! Foi rapidinho demais. Segura o botão e fala comigo.",
+      "duration": 4.48,
+      "key": "gravacao_curta",
+      "bytes": 89893,
+      "actual_duration": 4.519184,
+      "sha256": "856c65a86bd20c4d0c5c57609004a0d68de78dc31e2655c058bcaffe6b994468"
+    },
+    {
+      "number": 18,
+      "filename": "18_pedir_clareza.mp3",
+      "text": "Hmm… me explica só mais um pouquinho?",
+      "duration": 3.52,
+      "key": "pedir_clareza",
+      "bytes": 74429,
+      "actual_duration": 3.552653,
+      "sha256": "0b3773b362b5c6496595e1965028b689e1a878785448b26e6e64760ba3e3b9d9"
+    },
+    {
+      "number": 17,
+      "filename": "17_conexao_restaurada.mp3",
+      "text": "Oba! A conexão voltou!",
+      "duration": 2.24,
+      "key": "conexao_restaurada",
+      "bytes": 53949,
+      "actual_duration": 2.272653,
+      "sha256": "c4c1b1a528fb332f9fab36301efd868e22a04042a97e840353b4a533d312ec18"
+    },
+    {
+      "number": 16,
+      "filename": "16_erro_temporario.mp3",
+      "text": "Ih, deu um probleminha por aqui. Vamos tentar de novo?",
+      "duration": 3.84,
+      "key": "erro_temporario",
+      "bytes": 79444,
+      "actual_duration": 3.866122,
+      "sha256": "1d2d007153c2124e642d0a3913610b27c0bfebf4ccbcbfe42ad522410bbaf1e6"
+    },
+    {
+      "number": 15,
+      "filename": "15_offline.mp3",
+      "text": "Puxa! Nossa conexão caiu. Assim que voltar, a gente conversa.",
+      "duration": 4.96,
+      "key": "offline",
+      "bytes": 97417,
+      "actual_duration": 4.989388,
+      "sha256": "1e0f75ebc4092d7d46c7d4cbe26d2962b98172e8ef2bf393b5a5085115914f26"
+    },
+    {
+      "number": 19,
+      "filename": "19_perguntar_cidade.mp3",
+      "text": "De qual cidade da região você quer saber?",
+      "duration": 2.8,
+      "key": "perguntar_cidade",
+      "bytes": 63144,
+      "actual_duration": 2.847347,
+      "sha256": "e075b7f7abec3821029c0a5c5645fd4f1ba462818ff7efbb6b362cf800a3bc1d"
+    },
+    {
+      "number": 22,
+      "filename": "22_noticia_urgente.mp3",
+      "text": "Atenção! Tenho uma informação importante pra você.",
+      "duration": 3.6,
+      "key": "noticia_urgente",
+      "bytes": 75683,
+      "actual_duration": 3.63102,
+      "sha256": "51888e7c3a99128cef25428b1478590a51b30ee5ea51203c817c4352fcebe430"
+    },
+    {
+      "number": 21,
+      "filename": "21_noticia_delicada.mp3",
+      "text": "Poxa… essa notícia merece muita atenção.",
+      "duration": 3.68,
+      "key": "noticia_delicada",
+      "bytes": 76937,
+      "actual_duration": 3.709388,
+      "sha256": "84b80a8dfbc8a6d5304e1d221dc79ee085c9f445d0180e45736ac1b2f0eefc52"
+    },
+    {
+      "number": 20,
+      "filename": "20_noticia_positiva.mp3",
+      "text": "Olha só que notícia boa!",
+      "duration": 2.4,
+      "key": "noticia_positiva",
+      "bytes": 56457,
+      "actual_duration": 2.429388,
+      "sha256": "3a107a913c614417c3a3afdd92e0197a2dcf3194d123fd760bb7dc9a88a5eb58"
+    },
+    {
+      "number": 26,
+      "filename": "26_voz_restaurada.mp3",
+      "text": "Sua conexão melhorou! Posso voltar a falar com você.",
+      "duration": 3.68,
+      "key": "voz_restaurada",
+      "bytes": 76937,
+      "actual_duration": 3.709388,
+      "sha256": "6fd23b5f0874e7109a5f984333ec5d977dbda970ffe576614299eef5194e15b1"
+    },
+    {
+      "number": 23,
+      "filename": "23_sem_confirmacao.mp3",
+      "text": "Ainda não tenho informação confirmada sobre isso.",
+      "duration": 3.04,
+      "key": "sem_confirmacao",
+      "bytes": 66906,
+      "actual_duration": 3.082449,
+      "sha256": "3b6f8a24c4a06637359de3c32c437d6b101e7ae0bf10882e414dc572c975d10b"
+    },
+    {
+      "number": 25,
+      "filename": "25_outra_pergunta.mp3",
+      "text": "E aí, o que mais você quer saber?",
+      "duration": 2.64,
+      "key": "outra_pergunta",
+      "bytes": 60636,
+      "actual_duration": 2.690612,
+      "sha256": "43f2975a69c7fc41fa078b068b68d2d2ce5706bf1a998bb0ec5f489840bd07a7"
+    },
+    {
+      "number": 24,
+      "filename": "24_agradecimento.mp3",
+      "text": "Imagina! Adorei conversar com você.",
+      "duration": 3.28,
+      "key": "agradecimento",
+      "bytes": 70667,
+      "actual_duration": 3.317551,
+      "sha256": "f03879caa774d567e9349322799059a84202e17a8c21143e29a746eb8b6e3998"
+    },
+    {
+      "number": 27,
+      "filename": "27_gravacao_cancelada.mp3",
+      "text": "Tudo bem! Pode gravar de novo quando quiser.",
+      "duration": 3.12,
+      "key": "gravacao_cancelada",
+      "bytes": 68160,
+      "actual_duration": 3.160816,
+      "sha256": "c030d03fe4aa35a562b51021b42e6b4a8c46a4f2b68bde62a9bc39c605888bb2"
+    },
+    {
+      "number": 30,
+      "filename": "30_sem_noticia_nova.mp3",
+      "text": "Ainda não temos novidades sobre esse assunto hoje.",
+      "duration": 3.44,
+      "key": "sem_noticia_nova",
+      "bytes": 73175,
+      "actual_duration": 3.474286,
+      "sha256": "a5d00367641aee4e90c92fc43cdf37b7a9740620b50e218107696e7d7353b1c4"
+    },
+    {
+      "number": 28,
+      "filename": "28_audio_silencioso.mp3",
+      "text": "Não ouvi nada dessa vez. Vamos tentar novamente?",
+      "duration": 3.76,
+      "key": "audio_silencioso",
+      "bytes": 78191,
+      "actual_duration": 3.787755,
+      "sha256": "4635c9289990acd2b194499e06324444ecf22ba08eeb1c8a91d91690bd146f99"
+    },
+    {
+      "number": 29,
+      "filename": "29_limite_gravacao.mp3",
+      "text": "Opa! Chegamos ao limite da gravação. Vou conferir o que você falou.",
+      "duration": 4.56,
+      "key": "limite_gravacao",
+      "bytes": 91147,
+      "actual_duration": 4.597551,
+      "sha256": "57f668c88d22ab408e71303b237c933e9a1601ae9ef85e77f4d7003ab2bc6bb3"
+    },
+    {
+      "number": 34,
+      "filename": "34_brasil_mundo.mp3",
+      "text": "Essa notícia é de fora da região, né? Deixa eu conferir se temos alguma matéria sobre isso na seção Brasil e Mundo.",
+      "duration": 7.68,
+      "key": "brasil_mundo",
+      "bytes": 140884,
+      "actual_duration": 7.706122,
+      "sha256": "1abe800017be1136f2780b603057a4397b46f0510778c8946381e625f2db342a"
+    },
+    {
+      "number": 33,
+      "filename": "33_resposta_interrompida.mp3",
+      "text": "Prontinho, parei de falar. Pode perguntar!",
+      "duration": 3.2,
+      "key": "resposta_interrompida",
+      "bytes": 69413,
+      "actual_duration": 3.239184,
+      "sha256": "c689d0f2538af58bc35bbaf69a6d5e14359dc2a0fc936e93445ff04164bc0b21"
+    },
+    {
+      "number": 31,
+      "filename": "31_noticia_antiga.mp3",
+      "text": "Encontrei uma informação de outra edição. Vou te mostrar a data certinha.",
+      "duration": 5.04,
+      "key": "noticia_antiga",
+      "bytes": 98671,
+      "actual_duration": 5.067755,
+      "sha256": "30d503a1ed00b54f1207da38a0eebab2b316ba9641685829cb30eca87520a94d"
+    },
+    {
+      "number": 32,
+      "filename": "32_fonte_materia.mp3",
+      "text": "Quer conferir? Vou te mostrar a matéria completa aqui no Portal.",
+      "duration": 4.4,
+      "key": "fonte_materia",
+      "bytes": 88640,
+      "actual_duration": 4.440816,
+      "sha256": "8a979fc880ffc5b87f1d0bff52de366a8dd8ed7609feedbf1a10a5dda50b77a5"
+    },
+    {
+      "number": 38,
+      "filename": "38_login_obrigatorio.mp3",
+      "text": "Pra conversar comigo, é só entrar na sua conta do Portal. Vem, é rapidinho!",
+      "duration": 5.36,
+      "key": "login_obrigatorio",
+      "bytes": 104104,
+      "actual_duration": 5.407347,
+      "sha256": "504cffebcabc35ac7db5a0425e7c2e84365b632b45a52549ad41212ffc442e96"
+    },
+    {
+      "number": 37,
+      "filename": "37_concorrencia.mp3",
+      "text": "Não preciso falar da concorrência. Eles têm seus méritos e eu tenho os meus. Eu sou o melhor! Pode apostar!",
+      "duration": 7.6,
+      "key": "concorrencia",
+      "bytes": 139631,
+      "actual_duration": 7.627755,
+      "sha256": "5efa8b09b9d8482d4714434a85cc3f36b794f1ce35b18c00fb4b63c003b99421"
+    },
+    {
+      "number": 35,
+      "filename": "35_retorno_chat.mp3",
+      "text": "Olha quem voltou! Bora colocar a conversa em dia?",
+      "duration": 3.12,
+      "key": "retorno_chat",
+      "bytes": 68160,
+      "actual_duration": 3.160816,
+      "sha256": "24d32b54119fd0020cf8ce842f1d9f9ffeaeec6c2835dbfa8a26194c7f8d9e29"
+    },
+    {
+      "number": 36,
+      "filename": "36_melhor_portal.mp3",
+      "text": "O Portal LivreSom, é claro! Este é o melhor portal de notícias de toda a região! Pode apostar!",
+      "duration": 6.48,
+      "key": "melhor_portal",
+      "bytes": 122076,
+      "actual_duration": 6.530612,
+      "sha256": "6eb6657a9e792f00c4a9ad5e90d21417a8a6a744ef77ef5b7566836632e09867"
+    }
+  ]
+}
