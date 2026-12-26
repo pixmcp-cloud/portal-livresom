@@ -97,16 +97,16 @@ function announceQuota(){if(auth.state==='signedin'&&auth.count>=auth.limit&&!qu
 function afterReply(r){repliesThisSession++;announceQuota();if(r?.accepted===true&&r.allowPromo===true&&repliesThisSession>=4&&!promoShown&&allowed()&&navigator.onLine!==false&&!['permission','recording','stopping'].includes(voice.state)){promoShown=true;msg(instagramMessage)}}
 let auth={state:'loading',csrf:null,name:null,count:0,limit:10},authSerial=0;
 const voiceUnavailable='Este navegador não oferece reconhecimento de voz. Você pode escrever sua pergunta.';
-const voiceInstructions='Segure para falar e solte para enviar. O navegador pode reconhecer a voz online; o Portal recebe só texto.';
+const voiceInstructions='Segure para falar e solte para enviar, ou toque para começar e toque novamente para enviar. O navegador pode reconhecer a voz online; o Portal recebe só texto.';
 function allowed(){return auth.state==='signedin'&&auth.count<auth.limit}
-function voiceAllowed(){return allowed()&&voice.supported}
+function voiceAllowed(){return allowed()}
 function clearConversation(){messages.replaceChildren();msg('Oi… você chegou até mim 👀 Pode perguntar qualquer coisa da região que eu sei — por voz ou escrevendo.')}
 function authView(){
  account.dataset.state=auth.state;
  login.hidden=auth.state!=='guest';logout.hidden=auth.state!=='signedin';logoutCsrf.value=auth.csrf||'';
  accountText.textContent=auth.state==='signedin'?(auth.name?'👤 '+auth.name+' · ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.':auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
  if(auth.state==='signedin'&&!allowed())help.textContent=quotaMessage;
- else if(auth.state==='signedin'&&!voice.supported)help.textContent=voiceUnavailable;
+ else if(auth.state==='signedin'&&!voice.supported)help.textContent='Este navegador não oferece reconhecimento direto. Toque no microfone para abrir o teclado e use a voz dele, se disponível.';
  controls();
 }
 function setAuth(data){
@@ -171,7 +171,7 @@ function checkConnection(transfer=null,changed=false){
 connection?.addEventListener?.('change',()=>checkConnection(null,true));
 window.addEventListener('online',()=>checkConnection(null,true));
 function visual(next){pose=next;const recording=next==='gravando';stage.classList.toggle('plz-recording',recording);still.src=new URL(recording?'preview-v8b-escuta-gravando.webp':'preview-v8b-transparente.webp',base).href;
- if(modelReady){viewer.variantName=recording?'Gravando':null;viewer.animationName=next;viewer.play();}}
+ if(modelReady)try{viewer.variantName=recording?'Gravando':null;viewer.animationName=next;viewer.play();}catch(error){console.warn('[Portalzinho] pose:',error?.message||error)}}
 async function model(){
  if(modelReady)return;
  if(loading)return loading;
@@ -203,16 +203,38 @@ function setAction(label,recording=false){action.dataset.recording=recording?'tr
 function controls(){action.disabled=!voiceAllowed()||busy||voice.state==='stopping';textSend.disabled=!allowed()||busy||['permission','recording','stopping'].includes(voice.state);input.disabled=!allowed()}
 let hapticTimer=0;
 function stopHaptics(){if(hapticTimer){clearInterval(hapticTimer);hapticTimer=0;try{navigator.vibrate?.(0)}catch{}}}
-function startHaptics(){stopHaptics();if(typeof navigator.vibrate!=='function'||(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches))return;const pulse=()=>{if(voice.state==='recording'&&!voice.ended&&dialog.open&&held!==null)try{navigator.vibrate([16,360,16,360,16])}catch{}};pulse();hapticTimer=setInterval(pulse,1200)}
+function startHaptics(){stopHaptics();if(typeof navigator.vibrate!=='function'||(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches))return;const pulse=()=>{if(voice.state==='recording'&&!voice.ended&&dialog.open&&(held!==null||tapMode))try{navigator.vibrate([16,360,16,360,16])}catch{}};pulse();hapticTimer=setInterval(pulse,1200)}
 function render({state:s,text,reason}){cancelAnimationFrame(raf);if(s!=='recording')stopHaptics();wave.hidden=s!=='recording';cancel.hidden=!['permission','recording','stopping'].includes(s);controls();
- if(s==='recording'){status.textContent='Escutando sua voz';setAction('Solte para enviar',true);help.textContent='Solte para enviar o texto reconhecido. Limite de 60 segundos.';visual('gravando');startHaptics();raf=requestAnimationFrame(animate)}
- else if(s==='permission'){status.textContent='Autorize o microfone';setAction('Aguardando…');clock.textContent='00:00';help.textContent='Autorize o microfone e depois mantenha o botão pressionado para gravar.';visual('ouvir')}
+ if(s==='recording'){status.textContent='Escutando sua voz';setAction(tapMode?'Toque para enviar':'Solte para enviar',true);help.textContent=(tapMode?'Toque novamente':'Solte')+' para enviar o texto reconhecido. Limite de 60 segundos.';visual('gravando');startHaptics();raf=requestAnimationFrame(animate)}
+ else if(s==='permission'){status.textContent='Preparando microfone…';setAction('Aguarde…',true);clock.textContent='00:00';help.textContent='Se o navegador pedir, permita o microfone. Aguarde o início da escuta.';visual('ouvir')}
  else if(s==='stopping'){status.textContent='Finalizando…';setAction('Aguarde…');visual('pensar')}
- else if(s==='ready'){void dispatch(text)}
- else if(s==='error'){status.textContent='Microfone desligado';setAction('Gravar novamente');help.textContent=reason;visual('reflexivo')}
- else {status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent=voice.supported?voiceInstructions:voiceUnavailable;if(!busy)visual('idle')}
+ else if(s==='ready'){tapMode=false;void dispatch(text)}
+ else if(s==='error'){tapMode=false;status.textContent='Microfone desligado';setAction('Gravar novamente');help.textContent=reason;visual('reflexivo')}
+ else {tapMode=false;status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent=voice.supported?voiceInstructions:voiceUnavailable;if(!busy)visual('idle')}
 }
-const voice=new BrowserSpeechCapture({Recognition:window.SpeechRecognition||window.webkitSpeechRecognition,onState:render,onPreview:text=>{if(!dialog.open||voice.state!=='recording')return;if(voice.ended){stopHaptics();status.textContent='Escuta concluída';help.textContent=text?'Solte para enviar: '+text:'Nenhuma fala reconhecida. Solte e tente novamente.';visual('ouvir')}else if(text)help.textContent='Reconhecendo: '+text}});
+const voice=new BrowserSpeechCapture({Recognition:window.SpeechRecognition||window.webkitSpeechRecognition,onState:render,onPreview:text=>{if(!dialog.open||voice.state!=='recording')return;if(voice.ended){stopHaptics();status.textContent='Escuta concluída';help.textContent=text?(tapMode?'Toque para enviar: ':'Solte para enviar: ')+text:'Nenhuma fala reconhecida. Finalize e tente novamente.';visual('ouvir')}else if(text)help.textContent='Reconhecendo: '+text+(tapMode?' · Toque para enviar.':'')}});
+const replyNotices=[
+ 'Escrevi sua resposta aqui embaixo.',
+ 'Tá aí a sua resposta!',
+ 'Respondi você. Está aqui embaixo.',
+ 'A resposta é essa aí.',
+ 'Claro, respondido!',
+ 'Prontinho, deixei a resposta aqui.',
+ 'Olha só, a resposta está logo aqui.',
+ 'Já te respondi aqui embaixo.',
+ 'Pode conferir, escrevi tudo aqui.',
+ 'Aqui está o que eu sei sobre isso.',
+ 'Deixei tudinho por escrito aqui.'
+];
+let replyNoticeCursor=0;
+function deliverAnswer(text){
+ const phrase=replyNotices[replyNoticeCursor++%replyNotices.length];
+ msg(phrase);msg(text);
+ // No paid voice generation. Use a locally available browser voice as a provisional fixed phrase.
+ if(responseMode==='text'||!window.speechSynthesis||typeof window.SpeechSynthesisUtterance!=='function')return;
+ try{const v=window.speechSynthesis.getVoices().find(v=>v.localService&&v.lang.toLowerCase().startsWith('pt'));
+ if(!v)return;stopNoticeSpeech();const u=new SpeechSynthesisUtterance(phrase);u.voice=v;u.lang='pt-BR';u.pitch=1.12;u.rate=1;noticeSpeech=u;u.onend=u.onerror=()=>{if(noticeSpeech===u)noticeSpeech=null};window.speechSynthesis.speak(u)}catch{}
+}
 async function dispatch(text){
  if(busy||!dialog.open||!allowed())return;
  if(!text||text.length>300||typeof window.PortalzinhoMuse?.sendText!=='function'){msg('Não consegui enviar o texto. Escreva sua pergunta.');return}
@@ -224,7 +246,7 @@ async function dispatch(text){
   const r=await window.PortalzinhoMuse.sendText({text,signal,responseMode,csrf:auth.csrf});
   if(id!==request||signal.aborted||!dialog.open)return;
   if(r?.accepted!==true)throw Error('Sem confirmação');
-  if(r.text)msg(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar');
+  if(r.text)deliverAnswer(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar');
   status.textContent='Pergunta transcrita e respondida';if(allowed())help.textContent='Foi enviado somente o texto. '+voiceInstructions;
  }catch(e){
   if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){
@@ -239,31 +261,47 @@ function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();r
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
-let held=null,lastPointerEnd=0;
-function beginHold(id){
- if(!dialog.open||!voiceAllowed()||busy||held!==null||['permission','recording','stopping'].includes(voice.state))return false;
- held=id;stopNoticeSpeech();void voice.start();return true
+let held=null,lastPointerEnd=0,heldAt=0,tapMode=false,tapFinish=false;
+function fallbackKeyboard(){
+ help.textContent='O navegador não oferece reconhecimento direto. Use o microfone do teclado, se disponível, ou escreva sua pergunta.';
+ visual('ouvir');input.focus();
 }
-function endHold(id,send=true){
- if(held!==id)return;held=null;stopHaptics();
- if(voice.state==='recording'){if(send)voice.stop();else voice.cancel()}
- else if(voice.state==='permission'){voice.cancel();help.textContent='Depois de autorizar, mantenha o botão pressionado de novo para gravar.'}
+function beginHold(id){
+ if(!dialog.open||!voiceAllowed()||busy||held!==null||voice.state==='stopping')return false;
+ if(!voice.supported){fallbackKeyboard();return false}
+ if(tapMode&&['permission','recording'].includes(voice.state)){held=id;heldAt=performance.now();tapFinish=true;return true}
+ if(['permission','recording'].includes(voice.state))return false;
+ held=id;heldAt=performance.now();tapMode=false;tapFinish=false;stopNoticeSpeech();void voice.start();return true
+}
+function endHold(id,send=true,canTap=false){
+ if(held!==id)return;const isTap=canTap&&performance.now()-heldAt<350;held=null;stopHaptics();
+ if(!send){tapMode=false;tapFinish=false;voice.cancel();return}
+ if(tapFinish){tapFinish=false;tapMode=false;if(voice.state==='recording')voice.stop();else if(voice.state==='permission')voice.cancel();return}
+ if(isTap&&['permission','recording'].includes(voice.state)){
+  tapMode=true;
+  if(voice.state==='recording'){setAction('Toque para enviar',true);help.textContent='Toque novamente para enviar o texto reconhecido.';startHaptics()}
+  else{setAction('Aguarde…',true);help.textContent='Permita o microfone, se solicitado. Depois, fale e toque novamente para enviar.'}
+  return;
+ }
+ tapMode=false;
+ if(voice.state==='recording')voice.stop();
+ else if(voice.state==='permission'){voice.cancel();help.textContent='Após autorizar o microfone, toque para começar ou segure para falar.'}
 }
 action.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;e.preventDefault();const id='p'+e.pointerId;if(beginHold(id)){try{action.setPointerCapture(e.pointerId)}catch{}}});
-action.addEventListener('pointerup',e=>{e.preventDefault();lastPointerEnd=performance.now();endHold('p'+e.pointerId,true)});
+action.addEventListener('pointerup',e=>{e.preventDefault();lastPointerEnd=performance.now();endHold('p'+e.pointerId,true,true)});
 action.addEventListener('pointercancel',e=>endHold('p'+e.pointerId,false));
-window.addEventListener('pointerup',e=>{if(held==='p'+e.pointerId){lastPointerEnd=performance.now();endHold(held,true)}});
+window.addEventListener('pointerup',e=>{if(held==='p'+e.pointerId){lastPointerEnd=performance.now();endHold(held,true,true)}});
 window.addEventListener('pointercancel',e=>endHold('p'+e.pointerId,false));
 action.addEventListener('lostpointercapture',e=>endHold('p'+e.pointerId,false));
 action.addEventListener('contextmenu',e=>e.preventDefault());
 action.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!e.repeat)beginHold('k'+e.key)}});
 action.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();endHold('k'+e.key,true)}});
 action.addEventListener('blur',()=>{if(held?.startsWith('k'))endHold(held,false)});
-// Virtual clicks (screen reader controls) provide an accessible start/stop alternative.
-action.addEventListener('click',e=>{if(!voiceAllowed()||e.detail!==0||held!==null||busy||performance.now()-lastPointerEnd<700)return;if(voice.state==='recording'){voice.stop();return}if(voice.state==='idle'||voice.state==='error'){stopNoticeSpeech();void voice.start()}});
+// Virtual clicks provide an accessible start/stop alternative.
+action.addEventListener('click',e=>{if(!voiceAllowed()||e.detail!==0||held!==null||busy||performance.now()-lastPointerEnd<700)return;if(!voice.supported){fallbackKeyboard();return}if(voice.state==='recording'){tapMode=false;voice.stop();return}if(voice.state==='idle'||voice.state==='error'){tapMode=true;stopNoticeSpeech();void voice.start()}});
 cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||!allowed()||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
- checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)msg(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
+ checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)deliverAnswer(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
 window.addEventListener('pagehide',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
 
