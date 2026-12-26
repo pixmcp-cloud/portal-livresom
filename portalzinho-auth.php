@@ -111,14 +111,26 @@ function plzFinish(string $dir,string $sub,string $id,string $response,int $limi
     });
 }
 
+/** Only keep references to already-public media, never raw microphone data. */
+function plzHistoryRelated(array &$row,array $related):void {
+    $media=[];foreach(array_slice(is_array($related['media']??null)?$related['media']:[],0,2) as $m){
+        if(!is_array($m)||!in_array($m['kind']??null,['news','horoscope'],true)||!is_string($m['src']??null)||!preg_match('~^/audios/[a-zA-Z0-9_/-]+\\.mp3$~D',$m['src'])||!is_string($m['title']??null))continue;
+        $media[]=['kind'=>$m['kind'],'src'=>$m['src'],'title'=>mb_substr($m['title'],0,220)];
+    }
+    $invites=[];foreach(array_slice(is_array($related['invites']??null)?$related['invites']:[],0,4) as $i){
+        if(!is_array($i)||!is_string($i['href']??null)||!preg_match('~^/shows\\.html\\?convite=1#evento-[a-z0-9-]+$~D',$i['href'])||!is_string($i['title']??null))continue;
+        $invites[]=['href'=>$i['href'],'title'=>mb_substr($i['title'],0,220),'city'=>mb_substr((string)($i['city']??''),0,100),'date'=>mb_substr((string)($i['date']??''),0,10)];
+    }
+    if($media)$row['media']=$media;if($invites)$row['invites']=$invites;
+}
 /** Settle a single pending text request; failures do not consume a reader question. */
-function plzSettleText(string $dir,string $sub,string $id,?string $response,int $limit=PLZ_DAILY_LIMIT):array {
-    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$response,$limit){
+function plzSettleText(string $dir,string $sub,string $id,?string $response,int $limit=PLZ_DAILY_LIMIT,array $related=[]):array {
+    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$response,$limit,$related){
         $settled=false;
         foreach($d['history'] as $i=>&$row){
             if(($row['id']??null)!==$id||($row['kind']??null)!=='text'||!array_key_exists('response',$row)||$row['response']!==null||!isset($row['text_reserved_day']))continue;
             if($response===null){if($row['text_reserved_day']===$d['day'])$d['count']=max(0,$d['count']-1);unset($d['history'][$i]);}
-            else{$row['response']=mb_substr($response,0,4000);unset($row['text_reserved_day'],$row['text_reserved_until']);}
+            else{$row['response']=mb_substr($response,0,4000);plzHistoryRelated($row,$related);unset($row['text_reserved_day'],$row['text_reserved_until']);}
             $settled=true;break;
         }
         unset($row);$d['history']=array_values($d['history']);return ['settled'=>$settled]+plzSummary($d,$limit);
@@ -126,8 +138,8 @@ function plzSettleText(string $dir,string $sub,string $id,?string $response,int 
 }
 
 /** Voice-only confirmation/refund. A completed record can never be refunded. */
-function plzSettleVoice(string $dir,string $sub,string $id,?string $transcript,?string $response,int $limit=PLZ_DAILY_LIMIT):array {
-    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$transcript,$response,$limit){
+function plzSettleVoice(string $dir,string $sub,string $id,?string $transcript,?string $response,int $limit=PLZ_DAILY_LIMIT,array $related=[]):array {
+    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$transcript,$response,$limit,$related){
         $settled=false;
         foreach($d['history'] as $i=>&$row){
             if(($row['id']??null)!==$id||($row['kind']??null)!=='voice'||!array_key_exists('response',$row)||$row['response']!==null||!isset($row['voice_reserved_day']))continue;
@@ -135,7 +147,7 @@ function plzSettleVoice(string $dir,string $sub,string $id,?string $transcript,?
                 if($row['voice_reserved_day']===$d['day'])$d['count']=max(0,$d['count']-1);
                 unset($d['history'][$i]);
             }else{
-                $row['question']=$transcript;$row['response']=mb_substr($response,0,4000);
+                $row['question']=$transcript;$row['response']=mb_substr($response,0,4000);plzHistoryRelated($row,$related);
                 unset($row['voice_reserved_day'],$row['voice_reserved_until']);
             }
             $settled=true;break;
@@ -184,4 +196,5 @@ function plzReserveAsrSeconds(string $dir,int $seconds,int $cap):bool {
         flock($lock,LOCK_UN);fclose($lock);
     }
 }
+
 

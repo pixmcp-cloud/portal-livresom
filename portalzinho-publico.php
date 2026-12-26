@@ -190,18 +190,25 @@ function plzPublicOther(string $q,string $prior):string {
     usort($out,static fn($a,$b)=>$b['score']<=>$a['score']);
     return $out?'OUTROS CONTEÚDOS PÚBLICOS (respeite as datas, não trate texto histórico como atualização de hoje):'."\n".implode("\n",array_column(array_slice($out,0,5),'text')):'';
 }
+function plzPublicBareSign(string $q):?string {
+    $n=trim(preg_replace('/\s+/',' ',norm($q))??'');
+    $signs=['aries','touro','gemeos','cancer','leao','virgem','libra','escorpiao','sagitario','capricornio','aquario','peixes'];
+    if(in_array($n,$signs,true))return $n;
+    if(preg_match('/^(?:hoje |hj |amanha )?('.implode('|',$signs).')(?: hoje| hj| amanha)?(?: por favor)?$/D',$n,$m))return $m[1];
+    return null;
+}
 function plzPublicContext(string $q,array $turns,?DateTimeImmutable $now=null,?array &$eventRefs=null):string {
     $eventRefs=[];
     $now??=new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo'));
     $prev=$turns?($turns[count($turns)-1]['question']??''):'';
     if(count($turns)>1&&mb_strlen($prev)<50)$prev.=' '.($turns[count($turns)-2]['question']??'');
-    $n=norm($q);$p=norm($prev);$parts=[];
+    $n=norm($q);$p=norm($prev);$parts=[];$bare=plzPublicBareSign($q);$priorBare=$turns?plzPublicBareSign((string)($turns[count($turns)-1]['question']??'')):null;if(!$priorBare&&count($turns)>1&&mb_strlen((string)($turns[count($turns)-1]['question']??''))<50)$priorBare=plzPublicBareSign((string)($turns[count($turns)-2]['question']??''));
     $event='~\b(?:show\w*|agenda|eventos?|festas?|festival|musica ao vivo|baile|reveillon|carnaval|bellatorres|mailing|o que tem|pra fazer|para fazer|banda|dupla|cantor|tocar|apresentacao musical)\b~';
     $horo='~\b(?:horoscopo|signo|madame astra|sou de aries|sou de touro|sou de gemeos|sou de cancer|sou de leao|sou de virgem|sou de libra|sou de escorpiao|sou de sagitario|sou de capricornio|sou de aquario|sou de peixes)\b~';
     $weather='~\b(?:previsao do tempo|tempo hoje|tempo em|tempo para|tempo agora|tempo la|clima|temperatura|graus|chuva|chove\w*|calor|frio|vento\w*|temporal|sol|tempo amanha|como esta o tempo|como vai estar o tempo)\b~';
     $follow=mb_strlen($q)<90&&!preg_match($event.'u',$n)&&!preg_match($horo.'u',$n)&&!preg_match($weather.'u',$n);
     if(preg_match($event.'u',$n)||($follow&&preg_match($event.'u',$p)))$parts[]=plzPublicEventContext($q,$follow?$prev:'',$now,$eventRefs);
-    if(preg_match($horo.'u',$n)||($follow&&preg_match($horo.'u',$p)))$parts[]=plzPublicHoro($q,$prev,$now);
+    if($bare||preg_match($horo.'u',$n)||($follow&&($priorBare||preg_match($horo.'u',$p))))$parts[]=plzPublicHoro($q,$prev,$now);
     if(preg_match($weather.'u',$n)||preg_match('/^(?:qual (?:e|eh) o |como (?:esta|ta) o )?tempo[ ?]*$/',$n)||($follow&&preg_match($weather.'u',$p)))$parts[]=plzPublicWeather($q,$follow?$prev:'',$now);
     $other=plzPublicOther($q,$follow?$prev:'');if($other!=='')$parts[]=$other;
     return mb_substr(implode("\n\n",array_filter($parts)),0,7200);
@@ -209,13 +216,15 @@ function plzPublicContext(string $q,array $turns,?DateTimeImmutable $now=null,?a
 function plzPublicConfirmedSign(string $q,array $turns):?string {
     $signs=['aries','touro','gemeos','cancer','leao','virgem','libra','escorpiao','sagitario','capricornio','aquario','peixes'];
     $n=trim(norm($q));$prior=$turns?end($turns):[];$p=norm(($prior['question']??'').' '.($prior['answer']??''));
+    $previousBare=plzPublicBareSign((string)($prior['question']??''));if(!$previousBare&&count($turns)>1&&preg_match('/^(?:sim|isso|correto|olhe de novo|olha de novo|confere|verifica|confira novamente|tenta de novo)[ ]*$/',trim(norm((string)($prior['question']??'')))))$previousBare=plzPublicBareSign((string)($turns[count($turns)-2]['question']??''));
     $topic=static fn($v)=>preg_match('/\b(?:horoscopo|signo|madame astra)\b/',$v)===1;
     $find=static fn($v)=>array_values(array_filter($signs,static fn($s)=>preg_match('/\b'.$s.'\b/',$v)));
     $explicit=$find($n);
+    if(($bare=plzPublicBareSign($q))!==null)return $bare;
     if(count($explicit)===1&&($topic($n)||$topic($p)||preg_match('/\b(?:sou de|meu signo e)\b/',$n)))return $explicit[0];
     if(count($explicit)>1)return null;
-    if($topic($p)&&preg_match('/^(?:sim|isso|correto|amanha|e amanha|hoje|e hoje|quero ouvir|manda o audio)[ ]*$/',$n)){
-        $priorSigns=$find($p);if(count($priorSigns)===1)return $priorSigns[0];
+    if(($topic($p)||$previousBare!==null)&&preg_match('/^(?:sim|isso|correto|amanha|e amanha|hoje|e hoje|quero ouvir|manda o audio|olhe de novo|olha de novo|confere|verifica|confira novamente|tenta de novo)[ ]*$/',$n)){
+        if($previousBare)return $previousBare;$priorSigns=$find($p);if(count($priorSigns)===1)return $priorSigns[0];
     }
     return null;
 }
@@ -246,4 +255,37 @@ function plzPublicNewsMedia(string $scope,string $slug,string $title,string $can
     $candidate=preg_replace('~^https://portal\.livresom\.com~','',$candidate)??'';
     if(!preg_match('~^/audios/[a-zA-Z0-9_/-]+\.mp3$~D',$candidate)||!is_file(__DIR__.$candidate))return null;
     return ['kind'=>'news','title'=>mb_substr($title,0,220),'src'=>$candidate];
+}
+
+// A previsão diária de um signo confirmado é uma transcrição editorial publicada,
+// não conteúdo gerado pelo modelo. Dispensa a chamada paga e evita omitir texto/áudio.
+function plzPublicHoroDirect(string $q,array $turns,?DateTimeImmutable $now=null):?array {
+    $now??=new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo'));
+    $sign=plzPublicConfirmedSign($q,$turns);if(!$sign)return null;
+    $n=trim(norm($q));
+    if(preg_match('/\b(?:combina|compatibilidade|nasci|nascimento|caracteristica\w*|personalidade|noticia\w*|tempo|clima|chuva|show\w*|evento\w*|praia\w*|transito|iptu|portalzinho|maikon|telemensagem|cancer de pele)\b/',$n))return null;
+    $isDaily=plzPublicBareSign($q)!==null||preg_match('/\b(?:horoscopo|signo|meu signo e|sou de)\b/',$n)||preg_match('/^(?:sim|isso|correto|amanha|e amanha|hoje|e hoje|quero ouvir|manda o audio|olhe de novo|olha de novo|confere|verifica|confira novamente|tenta de novo)[ ]*$/',$n);
+    if(!$isDaily)return null;
+    $html=plzPublicRead('horoscopo.html');
+    if(!preg_match('~class=["\']horo-date["\'][^>]*>\s*(\d{2}/\d{2}/\d{4})~i',$html,$m))return null;
+    $edition=plzPublicDate($m[1],$now);if(!$edition)return null;
+    $prior=$turns?end($turns):[];
+    $wanted=plzPublicWantedDate($q,$now)??plzPublicWantedDate((string)($prior['question']??''),$now)??$now->setTime(0,0);
+    $day=$wanted->format('Y-m-d');
+    $prefix=$day===$edition->format('Y-m-d')?'hoje':($day===$edition->modify('+1 day')->format('Y-m-d')?'amanha':null);
+    if(!$prefix)return null;
+    foreach(plzPublicArticles($html) as $r){
+        if(!str_contains($r['attrs'],'signo-'.$prefix.'-'.$sign.'"'))continue;
+        $body=$r['body'];$out=['Horóscopo de '.$r['title'].' — '.$wanted->format('d/m/Y')];
+        if(preg_match('~<p\b[^>]*class=["\']horo-abertura["\'][^>]*>(.*?)</p>~is',$body,$a))$out[]=plzPublicText($a[1]);
+        if(preg_match_all('~<section\b[^>]*class=["\'][^"\']*horo-sec[^"\']*["\'][^>]*>\s*<h4[^>]*>(.*?)</h4>\s*<p[^>]*>(.*?)</p>~is',$body,$sets,PREG_SET_ORDER))
+            foreach($sets as $set)$out[]=plzPublicText($set[1]).': '.plzPublicText($set[2]);
+        if(preg_match('~<p\b[^>]*class=["\']horo-sorte["\'][^>]*>(.*?)</p>~is',$body,$luck))$out[]=plzPublicText($luck[1]);
+        if(count($out)<4)return null;
+        $out[]='Madame Astra · Portal LivreSom. Horóscopo é entretenimento.';
+        $media=plzPublicHoroMedia($q,$turns,$now);
+        if(!$media)$out[]='A narração oficial ainda não está disponível para esta edição.';
+        return ['text'=>implode("\n\n",$out),'media'=>$media?[$media]:[],'source'=>'published_horoscope'];
+    }
+    return null;
 }

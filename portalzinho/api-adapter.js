@@ -5,6 +5,7 @@
   // ("e em Sombrio?") herdar o assunto e trocar só a cidade/tempo.
   let turns=[],stylePreference=null,epoch=0;
   function resetContext(){turns=[];stylePreference=null;epoch++}
+  function restoreContext(rows){epoch++;const valid=(Array.isArray(rows)?rows:[]).filter(r=>typeof r?.question==='string'&&typeof r?.response==='string').slice(-5);turns=valid.map(r=>({question:r.question.slice(0,300),answer:r.response.slice(0,600)}));}
   function context(){return turns.length?{...turns[turns.length-1],turns:turns.slice(-5)}:null}
   function remember(question,answer,at){if(at!==epoch||!question||!answer)return;turns.push({question,answer});turns=turns.slice(-5)}
   async function decode(r) {
@@ -75,6 +76,7 @@
     if(at===epoch&&['more','less','none'].includes(d.stylePreference))stylePreference=d.stylePreference;
     remember(d.transcript,d.text,at);return d;
   }
-  window.PortalzinhoMuse={history,sendText:postText,sendVoice:postVoice,resetContext};
+  window.PortalzinhoMuse={history,sendText:postText,sendVoice:postVoice,resetContext,restoreContext};
 })();
+
 

@@ -9,7 +9,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: private, no-store');
 header('X-Content-Type-Options: nosniff');
-header('X-Portalzinho-Revision: ember11-publico-midia-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
+header('X-Portalzinho-Revision: ember11-publico-memoria-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
 function out(int $code, array $data): void { http_response_code($code); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
 $method=($_SERVER['REQUEST_METHOD']??'');
 $historyRequest=$method==='GET'&&($_GET['action']??'')==='history';
@@ -40,18 +40,18 @@ function plzAsk(string $kind,string $question,callable $answer,?string $fixedPhr
     try{$reserved=plzReserve($logDir,$sub,$kind,$question,$plzLimit);}
     catch(Throwable $e){out(503,['accepted'=>false,'text'=>'Histórico temporariamente indisponível.']);}
     if($reserved['id']===null)out(429,['accepted'=>false,'text'=>PLZ_QUOTA_TEXT,'daily_count'=>$reserved['daily_count'],'daily_limit'=>$reserved['daily_limit']]);
-    $ok=true;
+    $ok=true;$source='muse_model';
     try{
         $result=$answer();
-        if(is_array($result)){$text=trim((string)($result['text']??''));if(is_array($result['media']??null)&&$result['media'])$extra['media']=$result['media'];if(is_array($result['invites']??null)&&$result['invites'])$extra['invites']=$result['invites'];}
+        if(is_array($result)){$text=trim((string)($result['text']??''));if(($result['source']??null)==='published_horoscope')$source='published_horoscope';if(is_array($result['media']??null)&&$result['media'])$extra['media']=$result['media'];if(is_array($result['invites']??null)&&$result['invites'])$extra['invites']=$result['invites'];}
         else $text=trim((string)$result);
         if($text==='')throw new RuntimeException('Resposta vazia');
     }catch(Throwable $e){$ok=false;$text=$e instanceof PlzBudgetExceeded?'O limite mensal do Portalzinho foi atingido. Volte no próximo mês. Essa tentativa não descontou pergunta.':'Minha conexão com a inteligência artificial falhou agora. Tente novamente. Essa tentativa não descontou pergunta.';}
-    try{$summary=plzSettleText($logDir,$sub,$reserved['id'],$ok?$text:null,$plzLimit);}
+    try{$summary=plzSettleText($logDir,$sub,$reserved['id'],$ok?$text:null,$plzLimit,$extra);}
     catch(Throwable $e){out(503,['accepted'=>false,'text'=>'Não foi possível salvar sua pergunta e resposta.']);}
     if(!$summary['settled'])out(503,['accepted'=>false,'text'=>'A resposta não foi confirmada. Tente novamente.','daily_count'=>$summary['daily_count'],'daily_limit'=>$summary['daily_limit']]);
     $promo=$ok&&$fixedPhrase===null&&plzPromoSafe($question,$text);
-    out($ok?200:503,['accepted'=>$ok,'text'=>$text,'daily_count'=>$summary['daily_count'],'daily_limit'=>$summary['daily_limit'],'allowPromo'=>$promo]+($ok?['source'=>$fixedPhrase!==null?'fixed_identity':'muse_model']:['code'=>'model_unavailable'])+($ok&&$fixedPhrase!==null?['fixedPhrase'=>$fixedPhrase]:[])+($ok?$extra:[]));
+    out($ok?200:503,['accepted'=>$ok,'text'=>$text,'daily_count'=>$summary['daily_count'],'daily_limit'=>$summary['daily_limit'],'allowPromo'=>$promo]+($ok?['source'=>$fixedPhrase!==null?'fixed_identity':$source]:['code'=>'model_unavailable'])+($ok&&$fixedPhrase!==null?['fixedPhrase'=>$fixedPhrase]:[])+($ok?$extra:[]));
 }
 
 function plzCleanKey(string $k):string {
@@ -391,14 +391,14 @@ function plzVoiceAsk(string $wav,int $seconds,?array $ctx):void {
     }catch(Throwable $e){plzVoiceReject(503,'Não consegui transcrever o áudio. Tente novamente ou escreva sua pergunta.', $id);}
     if($q===null)plzVoiceReject(422,'Não consegui transcrever o que você falou. Tente novamente ou escreva sua pergunta.', $id);
     try{
-        $extra=[];$fixed=null;$media=[];$invites=[];
-        $text=stripLinks(answerText($q,$ctx,$media,$invites));if($media)$extra['media']=$media;if($invites)$extra['invites']=$invites;
+        $extra=[];$fixed=null;$media=[];$invites=[];$source='muse_model';
+        $direct=plzPublicHoroDirect($q,plzTurns($ctx));if($direct){$text=$direct['text'];$media=$direct['media'];$source='published_horoscope';}else $text=stripLinks(answerText($q,$ctx,$media,$invites));if($media)$extra['media']=$media;if($invites)$extra['invites']=$invites;
         if(!is_string($text)||trim($text)==='')throw new RuntimeException('Resposta vazia.');
-        $summary=plzSettleVoice($logDir,$sub,$id,$q,$text,$plzLimit);
+        $summary=plzSettleVoice($logDir,$sub,$id,$q,$text,$plzLimit,$extra);
         if($summary['settled']!==true)throw new RuntimeException('Reserva expirada.');
     }catch(Throwable $e){plzVoiceReject(503,'Não consegui concluir a resposta. Tente escrever sua pergunta.', $id);}
     $promo=plzPromoSafe($q,$text);
-    out(200,['accepted'=>true,'source'=>'muse_model','transcript'=>$q,'text'=>$text,'allowPromo'=>$promo]+plzVoiceQuotaReply($summary)+($fixed!==null?['fixedPhrase'=>$fixed[0]]:[])+$extra);
+    out(200,['accepted'=>true,'source'=>$source,'transcript'=>$q,'text'=>$text,'allowPromo'=>$promo]+plzVoiceQuotaReply($summary)+($fixed!==null?['fixedPhrase'=>$fixed[0]]:[])+$extra);
 }
 // Voz: multipart com campo audio. Texto: JSON {text} ou form text.
 if(isset($_FILES['audio'])){
@@ -420,7 +420,8 @@ if (mb_strlen($q) > 300) $q = mb_substr($q, 0, 300);
 $ctx=is_array($json['context']??null)?$json['context']:null;
 if(plzQuotaQuestion($q))plzAccountQuotaReply();
 if(plzIdentityQuestion($q))plzAsk('text',$q,static fn()=>PLZ_IDENTIDADE_TEXT,'identidade');
-plzAsk('text',$q,static function()use($q,$ctx){$media=[];$invites=[];$text=answerText($q,$ctx,$media,$invites);return ['text'=>$text,'media'=>$media,'invites'=>$invites];});
+plzAsk('text',$q,static function()use($q,$ctx){$direct=plzPublicHoroDirect($q,plzTurns($ctx));if($direct)return $direct;$media=[];$invites=[];$text=answerText($q,$ctx,$media,$invites);return ['text'=>$text,'media'=>$media,'invites'=>$invites];});
+
 
 
 
