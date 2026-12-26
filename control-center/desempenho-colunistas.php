@@ -146,7 +146,7 @@ echo '<!doctype html><html lang="pt-BR"><meta charset="utf-8">'
     . '.legend{font-size:12px;color:#59616c}.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 12px}'
     . 'select,button{font:inherit;padding:8px;border-radius:6px;border:1px solid #bbb}'
     . 'a{color:#a91220}'
-    . '</style><header><a href="/conta.php">← Meu perfil</a> · '
+    . '</style><header><a href="/control-center/administracao.php?secao=audiencia">← Control Center</a> · '
     . '<a href="/control-center/estatisticas.php">Estatísticas do portal</a>'
     . '<h1>Desempenho de colunistas</h1>Controle administrativo · visualizações e cliques na publicidade de cada coluna</header><main>';
 
