@@ -330,59 +330,89 @@ form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.
 document.addEventListener('visibilitychange',()=>{if(document.hidden){stopNoticeSpeech();if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
 window.addEventListener('pagehide',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
 
-// Piscada natural (ordem do Maikon, 26/12/2026): intervalos variando entre 3, 4 e 5
-// segundos, sem repetir o mesmo intervalo em sequência. No banner (imagem estática)
-// troca rápida para a variante de olhos fechados; no painel usa o morph "piscando"
-// do GLB oficial (os clips não piscam: peso zerado nos 8 estados). Não interfere em
-// aceno, giro nem estados; respeita prefers-reduced-motion e pausa com a aba oculta.
+// Movimento decorativo independente do áudio: o painel mantém o GLB real.
 const reducedMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)');
 const bannerImg=banner.querySelector('.plz-art img');
 const bannerOpen=bannerImg?.getAttribute('src');
 const bannerBlink=new URL('./capa-piscando.webp',base).href;
-if(bannerImg){const pre=new Image();pre.src=bannerBlink}
-let blinkBag=[],blinkTimer=0,bannerVisible=true,morphMeshes=null,morphViewer=null,lastBlinkDelay=0;
+const closedEyes=new Image(),openEyes=new Image();
+if(bannerImg){closedEyes.src=bannerBlink;openEyes.src=bannerOpen}
+let blinkBag=[],blinkTimer=0,bannerVisible=true,lastBlinkDelay=0;
+let blinkScene=null,blinkMeshes=[],blinkValue=0,blinkUntil=0,blinkRAF=0;
 function nextBlinkDelay(){
  if(!blinkBag.length){blinkBag=[3000,4000,5000];for(let i=blinkBag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[blinkBag[i],blinkBag[j]]=[blinkBag[j],blinkBag[i]]}
   if(blinkBag[blinkBag.length-1]===lastBlinkDelay)[blinkBag[0],blinkBag[blinkBag.length-1]]=[blinkBag[blinkBag.length-1],blinkBag[0]]}
  lastBlinkDelay=blinkBag.pop();return lastBlinkDelay;
 }
-function findMorphMeshes(){
- if(morphViewer===viewer&&morphMeshes?.length)return morphMeshes;
- morphViewer=viewer;morphMeshes=[];
- if(!viewer)return morphMeshes;
- const seen=new Set(),stack=[];
- const push=v=>{if(v&&typeof v==='object'&&!seen.has(v)){seen.add(v);stack.push(v)}};
- for(const sym of Object.getOwnPropertySymbols(viewer)){try{push(viewer[sym])}catch{}}
- try{push(viewer.model)}catch{}
- let guard=0;
- while(stack.length&&guard++<6000){
-  const o=stack.pop();
-  if(o.morphTargetDictionary&&'piscando' in o.morphTargetDictionary&&Array.isArray(o.morphTargetInfluences)){morphMeshes.push(o);continue}
-  if(Array.isArray(o.children))for(const c of o.children)push(c);
-  for(const k of ['scene','model','_model','pivot','gltf','root'])try{push(o[k])}catch{}
- }
- return morphMeshes;
+function applyBlink(){
+ for(const m of blinkMeshes)m.morphTargetInfluences[m.morphTargetDictionary.piscando]=blinkValue;
 }
+function connectBlink(){
+ if(!viewer)return false;
+ // A versão fixa do model-viewer usa um mixer Three.js que reescreve os morphs
+ // a cada frame. O override somente da pálpebra acontece DEPOIS do mixer.
+ const key=Object.getOwnPropertySymbols(viewer).find(s=>s.description==='scene');
+ const scene=key&&viewer[key];
+ if(!scene||typeof scene.updateAnimation!=='function')return false;
+ if(scene===blinkScene&&blinkMeshes.length)return true;
+ const meshes=[];(scene.model||scene).traverse?.(o=>{if(o.morphTargetDictionary&&'piscando' in o.morphTargetDictionary&&o.morphTargetInfluences)meshes.push(o)});
+ if(!meshes.length)return false;
+ blinkScene=scene;blinkMeshes=meshes;
+ if(!scene.__plzBlinkHook){
+  const original=scene.updateAnimation;
+  scene.updateAnimation=function(...args){const result=original.apply(this,args);if(blinkScene===this&&blinkUntil)applyBlink();return result};
+  scene.__plzBlinkHook=true;
+ }
+ return true;
+}
+function stopBlink3d(){cancelAnimationFrame(blinkRAF);blinkRAF=0;if(blinkUntil){blinkValue=0;applyBlink();blinkScene?.queueRender?.()}blinkUntil=0}
 function blink3d(){
- const meshes=findMorphMeshes();if(!meshes.length)return;
- const start=performance.now(),dur=200;
- const apply=()=>{
-  const t=(performance.now()-start)/dur;
-  const v=t>=1?0:Math.sin(Math.PI*t);
-  for(const m of meshes)m.morphTargetInfluences[m.morphTargetDictionary.piscando]=v;
-  if(t>=1)clearInterval(iv);
- };
- const iv=setInterval(apply,16);apply();
+ if(!connectBlink())return;
+ stopBlink3d();const start=performance.now(),dur=240;blinkUntil=start+dur;
+ function frame(t){
+  if(!dialog.open||document.hidden||reducedMotion?.matches){stopBlink3d();return}
+  const p=Math.min(1,Math.max(0,(t-start)/dur));
+  blinkValue=p<.33?p/.33:p<.67?1:(1-p)/.33;
+  applyBlink();blinkScene.queueRender?.();
+  if(p<1)blinkRAF=requestAnimationFrame(frame);else stopBlink3d();
+ }
+ blinkRAF=requestAnimationFrame(frame);
+}
+let waveCanvas=null,waveRAF=0,waveTimer=0,waving=false,bannerEyesClosed=false,bannerCloseTimer=0;
+function endWave(){cancelAnimationFrame(waveRAF);waveRAF=0;waving=false;if(waveCanvas)waveCanvas.hidden=true;if(bannerImg)bannerImg.style.visibility=''}
+function drawWave(amount){
+ const c=waveCanvas.getContext('2d'),im=bannerEyesClosed&&closedEyes.complete&&closedEyes.naturalWidth?closedEyes:openEyes;
+ c.clearRect(0,0,512,512);c.drawImage(im,0,0,512,512);
+ // Deslocamento localizado da mão levantada, ancorando o pulso; o rosto,
+ // corpo e fundo transparente da arte oficial permanecem byte a byte intactos.
+ c.clearRect(0,108,174,112);
+ for(let y=108;y<220;y++){const strength=Math.min(1,Math.max(0,(220-y)/85));const shift=amount*strength*strength;c.drawImage(im,0,y,174,1,shift,y,174,1)}
+}
+function startWave(){
+ if(!bannerImg||!bannerVisible||dialog.open||document.hidden||reducedMotion?.matches||!openEyes.complete||!openEyes.naturalWidth)return;
+ if(!waveCanvas){waveCanvas=document.createElement('canvas');waveCanvas.width=512;waveCanvas.height=512;waveCanvas.className='plz-wave-canvas';waveCanvas.setAttribute('aria-hidden','true');bannerImg.parentElement.appendChild(waveCanvas)}
+ waving=true;waveCanvas.hidden=false;bannerImg.style.visibility='hidden';
+ const start=performance.now(),dur=1800;
+ function frame(t){
+  if(dialog.open||document.hidden||!bannerVisible||reducedMotion?.matches){endWave();return}
+  const p=Math.min(1,(t-start)/dur);const envelope=Math.sin(Math.PI*p);drawWave(13*envelope*Math.sin(5*Math.PI*p));
+  if(p<1)waveRAF=requestAnimationFrame(frame);else endWave();
+ }
+ waveRAF=requestAnimationFrame(frame);
 }
 function doBlink(){
  if(document.hidden||reducedMotion?.matches)return;
  if(dialog.open){if(modelReady)blink3d()}
- else if(bannerVisible&&bannerImg&&bannerOpen){
-  bannerImg.src=bannerBlink;
-  setTimeout(()=>{if(!dialog.open)bannerImg.src=bannerOpen},140);
+ else if(bannerVisible&&bannerImg&&bannerOpen&&closedEyes.complete&&closedEyes.naturalWidth){
+  bannerEyesClosed=true;bannerImg.src=bannerBlink;
+  clearTimeout(bannerCloseTimer);bannerCloseTimer=setTimeout(()=>{bannerEyesClosed=false;bannerImg.src=bannerOpen},165);
  }
 }
 function scheduleBlink(){clearTimeout(blinkTimer);blinkTimer=setTimeout(()=>{doBlink();scheduleBlink()},nextBlinkDelay())}
-if('IntersectionObserver' in window)new IntersectionObserver(es=>{bannerVisible=es[0].isIntersecting}).observe(banner);
-scheduleBlink();
+function scheduleWave(first=false){clearTimeout(waveTimer);waveTimer=setTimeout(()=>{startWave();scheduleWave()},first?7000:12000+Math.random()*6000)}
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{bannerVisible=es[0].isIntersecting;if(!bannerVisible)endWave()}).observe(banner);
+dialog.addEventListener('close',()=>{stopBlink3d();scheduleWave(true)});
+banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',endWave));
+document.addEventListener('visibilitychange',()=>{if(document.hidden){endWave();stopBlink3d()}});
+scheduleBlink();scheduleWave(true);
 }

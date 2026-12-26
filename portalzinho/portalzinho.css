@@ -87,3 +87,9 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 
 /* Login do Portalzinho: CTA centralizado, sem alterar as outras áreas. */
 #plz-dialog #plz-login{display:flex;width:max-content;max-width:100%;margin:6px auto 0}
+
+
+/* Aceno discreto no banner; canvas transparente preserva a arte original. */
+#pl-portalzinho .plz-art{position:relative}
+#pl-portalzinho .plz-wave-canvas{position:absolute;pointer-events:none;display:block;width:100%;height:auto;max-width:185px;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%) scale(1.22);filter:drop-shadow(0 5px 4px #18324e20)}
+#pl-portalzinho .plz-wave-canvas[hidden]{display:none}
