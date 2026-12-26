@@ -111,3 +111,5 @@ body:has(.qa-dialog[open]){overflow:hidden}
 [data-portal-comments-active] main a.pl-share-clean{display:inline-flex!important;align-items:center;justify-content:center;width:44px!important;height:44px!important;padding:0!important;border:1px solid var(--c-line)!important;border-radius:8px!important;color:var(--c-muted)!important;background:transparent!important;box-shadow:none!important}
 [data-portal-comments-active] main a.pl-share-clean svg{width:22px;height:22px;fill:none;stroke:currentColor}
 [data-portal-comments-active] main[data-pl-column-audio] #pl-audio .ls-favorite,[data-portal-comments-active] main.report #pl-audio .ls-favorite{display:none!important}
+
+.qa-emoji-palette{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0}.qa-emoji-palette button{border:1px solid currentColor;background:transparent;color:inherit;border-radius:8px;padding:5px;min-width:30px;cursor:pointer;font:inherit}.qa-plan-badge{display:inline-block;font-size:.7em;padding:2px 5px;margin-left:5px;border:1px solid currentColor;border-radius:6px;vertical-align:middle}.qa-plan-vip{background:#f9d784;color:#593609;border-color:#ab7d21;font-weight:800}

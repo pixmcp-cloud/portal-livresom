@@ -1,5 +1,7 @@
 (() => {
   const types=[['up','👍','Curtir'],['love','❤️','Amei'],['care','🤗','Força'],['haha','😂','Haha'],['wow','😮','Uau'],['sad','😢','Triste'],['angry','😡','Grr']];
+  let allowed=new Set(['up','love','haha','wow','sad']);
+  function setAllowed(keys){if(Array.isArray(keys))allowed=new Set(keys);}
   let closeActive, clickAudio, clickBuffer;
   function prepareClick(){
     const Audio=window.AudioContext||window.webkitAudioContext;
@@ -63,7 +65,7 @@
       const wrap=document.createElement('div');wrap.className='plc-pick-items';
       const popupEvents=new AbortController(), opts={signal:popupEvents.signal};
       let index=-1,lastClick=-Infinity,lastHaptic=-Infinity,clickPlayed=false,hapticPlayed=false;
-      const targets=types.map(([key,emoji,name])=>{
+      const targets=types.filter(([key])=>allowed.has(key)).map(([key,emoji,name])=>{
         const item=document.createElement('button');item.type='button';item.title=name;
         item.setAttribute('aria-label',name);item.setAttribute('aria-pressed',String(get()===key));
         const glyph=document.createElement('span');glyph.append(art(key));glyph.setAttribute('aria-hidden','true');
@@ -218,5 +220,5 @@
     });
     if(label)button.setAttribute('aria-label',label);
   }
-  window.LivreSomReactions=Object.freeze({types,bind,art,emoji:fallback});
+  window.LivreSomReactions=Object.freeze({types,bind,art,emoji:fallback,setAllowed});
 })();

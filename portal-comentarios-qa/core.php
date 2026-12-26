@@ -4,6 +4,7 @@ if (!defined('PL_COMMENTS_CONTEXT')) { http_response_code(404); exit; }
 
 final class PLCError extends RuntimeException {}
 final class PLComments {
+    public const FREE_REACTIONS=['up','love','haha','wow','sad'];
     public const REACTIONS=['up','love','care','haha','wow','sad','angry'];
     public const PATHS = [
         '/noticias/torres-selo-prata-nacional-compromisso-alfabetizacao-mec.html',
@@ -50,11 +51,13 @@ final class PLComments {
         }
         return $out;
     }
-    private static function view(array $c,string $uid): array {
+    private static function view(array $c,string $uid,array $vipBadges=[]): array {
         $votes=$c['votes']??[];
         return array_intersect_key($c,array_flip(['id','name','body','status','created','parent']))+[
             'mine'=>$uid!==''&&$c['author']===$uid,
             'isAdmin'=>($c['authorAdmin']??false)===true,
+            'isVip'=>isset($vipBadges[hash('sha256',(string)$c['author'])]),
+            'isVipTrial'=>($vipBadges[hash('sha256',(string)$c['author'])]??'')==='trial',
             'canSilence'=>$uid!==''&&$c['author']!==$uid&&($c['authorAdmin']??false)!==true,
             'up'=>count(array_filter($votes,static fn($v)=>in_array(self::direction($v),self::REACTIONS,true))),
             'reactions'=>self::reactions($votes),
@@ -80,7 +83,7 @@ final class PLComments {
             ($column&&preg_match('~<main\b[^>]*\bdata-pl-column-audio\b~',$h)===1)||
             ($special&&str_contains($h,'<main class="report">'));
     }
-    public function route(string $method,array $q,array $post,?array $user,string $csrf): array {
+    public function route(string $method,array $q,array $post,?array $user,string $csrf,array $vipBadges=[]): array {
         if($method==='GET'&&self::string($q,'view')==='counts'){
             return $this->transaction(false,static function(array &$db):array{
                 $counts=[];
@@ -93,6 +96,7 @@ final class PLComments {
         $uid=self::string($user??[],'sub');
         $logged=$uid!=='';
         $admin=$logged && ($user['role']??'')==='admin';
+        $vip=$logged&&($user['vip']??false)===true;$allowed=($vip||$admin)?self::REACTIONS:self::FREE_REACTIONS;
         $op=$method==='GET'?'list':self::string($post,'op');
         self::check(in_array($method,['POST','GET'],true),'Método indisponível.',405);
         if ($method==='POST'){
@@ -101,7 +105,7 @@ final class PLComments {
             self::check(in_array($op,['add','vote','article_vote','report','approve','reject','hide','dismiss','delete','silence','unsilence'],true),'Ação inválida.');
             if(in_array($op,['approve','reject','hide','dismiss','delete','silence','unsilence'],true)) self::check($admin,'Apenas a moderação pode realizar esta ação.',403);
         }
-        return $this->transaction($method==='POST',static function (array &$db) use($path,$uid,$logged,$admin,$csrf,$op,$post,$user): array {
+        return $this->transaction($method==='POST',static function (array &$db) use($path,$uid,$logged,$admin,$csrf,$op,$post,$user,$vip,$allowed,$vipBadges): array {
             $now=time();
             $muted=[];$mutedUntil=0;
             foreach($db as $key=>$row){
@@ -122,7 +126,7 @@ final class PLComments {
             $articleVotes=$db[$articleKey]['votes']??[];
             if($op==='article_vote'){
                 $wanted=self::string($post,'vote');
-                self::check(($wanted===''||in_array($wanted,self::REACTIONS,true)),'Voto inválido.');
+                self::check(($wanted===''||in_array($wanted,$allowed,true)),'Reação exclusiva VIP.',403);
                 if(!isset($articleVotes[$uid]))self::check(count($articleVotes)<1000,'Limite do piloto atingido.',429);
                 if($wanted==='')unset($articleVotes[$uid]);else $articleVotes[$uid]=['direction'=>$wanted,'name'=>self::name($user??[])];
                 $db[$articleKey]=['kind'=>'votes','path'=>$path,'status'=>'votes','author'=>'','created'=>0,'votes'=>$articleVotes];
@@ -168,7 +172,7 @@ final class PLComments {
                 if($op==='vote'){
                     self::check(self::publishedRow($c,$db),'Comentário não encontrado.',404);
                     $wanted=self::string($post,'vote');
-                    self::check(($wanted===''||in_array($wanted,self::REACTIONS,true)),'Voto inválido.');
+                    self::check(($wanted===''||in_array($wanted,$allowed,true)),'Reação exclusiva VIP.',403);
                     if(!isset($c['votes'][$uid]))self::check(count($c['votes']??[])<1000,'Limite do piloto atingido.',429);
                     if($wanted==='')unset($c['votes'][$uid]);else $c['votes'][$uid]=['direction'=>$wanted,'name'=>self::name($user??[])];
                 }elseif($op==='report'){
@@ -193,11 +197,11 @@ final class PLComments {
                 if($admin&&($c['status']==='pending'||($c['status']==='approved'&&($c['reports']??[])!==[])))
                     $globalQueue[$c['path']]=($globalQueue[$c['path']]??0)+1;
                 if($c['path']!==$path) continue;
-                if(self::publishedRow($c,$db)) $visible[]=self::view($c,$uid)+['canReport'=>$logged && $c['author']!==$uid && !isset($c['reports'][$uid])];
-                if($logged && $c['author']===$uid && $c['status']==='pending') $pending[]=self::view($c,$uid);
-                if($admin && ($c['status']==='pending' || ($c['status']==='approved' && $c['reports']!==[]))) $queue[]=self::view($c,$uid)+['reports'=>count($c['reports'])];
+                if(self::publishedRow($c,$db)) $visible[]=self::view($c,$uid,$vipBadges)+['canReport'=>$logged && $c['author']!==$uid && !isset($c['reports'][$uid])];
+                if($logged && $c['author']===$uid && $c['status']==='pending') $pending[]=self::view($c,$uid,$vipBadges);
+                if($admin && ($c['status']==='pending' || ($c['status']==='approved' && $c['reports']!==[]))) $queue[]=self::view($c,$uid,$vipBadges)+['reports'=>count($c['reports'])];
             }
-            return ['logged'=>$logged,'admin'=>$admin,'csrf'=>$logged?$csrf:null,'total'=>count($visible),'articleUp'=>count(array_filter($articleVotes,static fn($v)=>in_array(self::direction($v),self::REACTIONS,true))),'articleVote'=>$logged?self::direction($articleVotes[$uid]??null):null,'articleReactions'=>self::reactions($articleVotes),
+            return ['logged'=>$logged,'admin'=>$admin,'vip'=>$vip,'allowedReactions'=>$allowed,'csrf'=>$logged?$csrf:null,'total'=>count($visible),'articleUp'=>count(array_filter($articleVotes,static fn($v)=>in_array(self::direction($v),self::REACTIONS,true))),'articleVote'=>$logged?self::direction($articleVotes[$uid]??null):null,'articleReactions'=>self::reactions($articleVotes),
                 'me'=>$logged?self::name($user??[]):null,'mutedUntil'=>$mutedUntil,'muted'=>$muted,'globalQueue'=>$globalQueue,'comments'=>array_slice($visible,0,120),'pending'=>$pending,'queue'=>array_slice($queue,0,30)];
         });
     }

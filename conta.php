@@ -42,10 +42,11 @@ if($action==='comments'){
  if(!is_dir($storage)&&!@mkdir($storage,0700)&&!is_dir($storage))ls_json(['error'=>'Armazenamento indisponível.'],503);
  define('PL_COMMENTS_CONTEXT',true);
  require __DIR__.'/portal-comentarios-qa/dispatch.php';
- $viewer=$user?['sub'=>$user['sub'],'role'=>$pilotAdmin?'admin':($user['role']??'reader'),'display'=>trim((string)($profile['name']??''))!==''?$profile['name']:($user['name']??'')]:null;
+ $viewer=$user?['sub'=>$user['sub'],'role'=>$pilotAdmin?'admin':($user['role']??'reader'),'vip'=>$profileVip,'display'=>trim((string)($profile['name']??''))!==''?$profile['name']:($user['name']??'')]:null;
  $commentCsrf=is_string($_SESSION['csrf']??null)?$_SESSION['csrf']:'';
  if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
- pl_comments_dispatch($viewer,$commentCsrf,$storage,__DIR__);
+ $vipBadges=[];try{if(!defined('PLZ_VIP_CONTEXT'))define('PLZ_VIP_CONTEXT',true);require_once __DIR__.'/portalzinho-vip-lib.php';$vipBadges=plzVipBadgeMap($base);}catch(Throwable $e){}
+ pl_comments_dispatch($viewer,$commentCsrf,$storage,__DIR__,$vipBadges);
 }
 try{
  if($action==='photo'){if(!$user||!isset($profile['photo'])){http_response_code(404);exit;} $raw=base64_decode($profile['photo']['data']??'',true);if($raw===false){http_response_code(404);exit;} $img=ls_profile_image($raw);header('Content-Type: '.$img['mime']);header('Content-Disposition: inline');echo $raw;exit;}

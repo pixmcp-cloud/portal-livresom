@@ -110,3 +110,5 @@ function plzVipList(string $base,array $actor):array {
         return $list;
     });
 }
+
+function plzVipBadgeMap(string $base):array {return plzVipRegistry($base,static function(array &$d):array{$out=[];foreach($d['members'] as $m){if(plzVipActive($m)&&is_string($m['subject']??null))$out[$m['subject']]=($m['period']??'')==='24h'?'trial':'vip';}return $out;});}

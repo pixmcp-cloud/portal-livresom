@@ -40,6 +40,7 @@
   $('#plc-close-reactions').addEventListener('click',()=>reactions.close());
   $('#plc-open-reactions').addEventListener('click',()=>showReactions(data.articleReactions,'Reações à matéria'));
   const dateLabel=t=>new Date(t*1000).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
+  function planBadge(c){const b=node('span',c.isVip?(c.isVipTrial?'VIP TESTE':'VIP'):'🆓 FREE','qa-plan-badge'+(c.isVip?' qa-plan-vip':''));return b;}
   function adminBadge(){
     const badge=node('span','🛡️ ADM','qa-admin-badge');badge.title='Administrador do Portal LivreSom';
     badge.style.cssText='display:inline-block;margin-left:6px;padding:2px 6px;border:1px solid currentColor;border-radius:999px;font-size:.72em;font-weight:700;vertical-align:middle';
@@ -57,7 +58,7 @@
     const li=node('li',undefined,'qa-comment'), avatar=node('div',c.name.slice(0,1),'qa-avatar'), main=node('div',undefined,'qa-comment-main'),
       bubble=node('div',undefined,'qa-bubble'), actions=node('div',undefined,'qa-comment-actions');
     li.dataset.id=c.id;avatar.setAttribute('aria-hidden','true');
-    const author=node('strong',c.name);if(c.isAdmin)author.append(adminBadge());bubble.append(author,node('p',c.body));actions.append(node('time',ago(c.created)));
+    const author=node('strong',c.name);if(c.isAdmin)author.append(adminBadge());else author.append(planBadge(c));bubble.append(author,node('p',c.body));actions.append(node('time',ago(c.created)));
     if(c.status==='pending')actions.append(node('span','Aguardando moderação · visível só para você e a moderação'));
     if(c.status==='approved'&&data.logged){
       const b=node('button',undefined,'qa-vote');b.type='button';b.dataset.vote='up';
@@ -84,7 +85,9 @@
     }
     li.append(avatar,main);return li;
   }
+  let paletteMode='';const palette=node('div',undefined,'qa-emoji-palette');palette.setAttribute('aria-label','Emojis para comentar');form.append(palette);
   function composer(){
+    const mode=(data.vip||data.admin)?'vip':'free';if(mode!==paletteMode){paletteMode=mode;palette.replaceChildren();const icons=['👍','❤️','😂','😮','😢',...(mode==='vip'?['🤗','😡','🔥','👏','⭐','🥳','💎']:[])];for(const emoji of icons){const b=node('button',emoji);b.type='button';b.title='Inserir '+emoji;b.addEventListener('click',()=>{if(text.disabled)return;const start=text.selectionStart??text.value.length,end=text.selectionEnd??start;const next=text.value.slice(0,start)+emoji+text.value.slice(end);if(next.length>400)return;text.value=next;text.focus();text.setSelectionRange(start+emoji.length,start+emoji.length);composer();});palette.append(b);}}
     form.hidden=!data.logged;$('#qa-demo-login').hidden=data.logged;
     const me=$('#qa-me');if(me)me.textContent=(data.me||'L').slice(0,1).toUpperCase();
     if(reply&&!data.comments.some(x=>x.id===reply.id)){reply=null;}
@@ -94,6 +97,7 @@
     $('#qa-send').disabled=muted||busy||!text.value.trim()||data.pending.length>0;
   }
   function render(){
+    picker.setAllowed?.(data.allowedReactions);
     const up=$('#qa-up span'), count=$('#qa-open span');
     up.textContent=data.articleUp;up.hidden=!data.articleUp;count.textContent=data.total;count.hidden=!data.total;
     const summary=$('#plc-open-reactions');summary.hidden=!data.articleUp;summary.replaceChildren();
