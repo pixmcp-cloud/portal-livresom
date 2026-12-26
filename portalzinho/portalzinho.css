@@ -25,12 +25,12 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 #plz-dialog .plz-head strong{font-size:19px}
 #plz-dialog .plz-head small{display:block;font-size:12px;color:#d4e4f4}
 #plz-dialog .plz-close{background:#ffffff20;border:0;color:white;width:36px;height:36px;border-radius:100%;font-size:24px;cursor:pointer}
-#plz-dialog .plz-stage{display:grid;place-items:center;position:relative;height:clamp(180px,31dvh,260px);flex:none;background:transparent;overflow:hidden;isolation:isolate}
+#plz-dialog .plz-stage{display:grid;place-items:center;position:relative;height:clamp(180px,31dvh,260px);flex:none;background:radial-gradient(ellipse at 50% 45%,#326879 0%,#204a60 48%,#102b43 100%);overflow:hidden;isolation:isolate}
 #plz-dialog .plz-stage model-viewer{position:absolute;inset:0;width:100%;height:100%;display:block;background:transparent;--poster-color:transparent}
 #plz-dialog .plz-stage model-viewer.plz-loading{opacity:0;pointer-events:none}
 #plz-dialog .plz-stage img{position:absolute;inset:8px 0 15px;width:100%;height:calc(100% - 23px);max-width:none;max-height:none;object-fit:contain;object-position:center;background:transparent;display:block}
 #plz-dialog .plz-stage [hidden]{display:none!important}
-#plz-dialog .plz-recording{background:radial-gradient(ellipse at center,#e01d2e16 0%,transparent 63%)}
+#plz-dialog .plz-stage.plz-recording{background:radial-gradient(ellipse at center,#f12a4238 0%,transparent 65%),radial-gradient(ellipse at 50% 45%,#326879 0%,#204a60 48%,#102b43 100%)}
 #plz-dialog .plz-model-note{position:absolute;bottom:8px;left:10px;background:#fff;color:#244665;border-radius:14px;padding:3px 8px;font-size:11px;pointer-events:none;z-index:2;max-width:calc(100% - 20px)}
 #plz-dialog .plz-messages{flex:1;min-height:0;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:9px}
 #plz-dialog .plz-msg{margin:0;max-width:95%;padding:10px 13px;background:white;border-radius:16px 16px 16px 5px;color:#153354;overflow-wrap:anywhere}
