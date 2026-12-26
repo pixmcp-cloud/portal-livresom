@@ -192,12 +192,14 @@
       '.pl-ad-rotulo{display:block;color:#ffb000!important;font-weight:900;letter-spacing:.08em}' +
       '.pl-ad-titulo,.pl-ad-sub{display:block}' +
       '.pl-ad-tema-claro .pl-ad-cta{background:#ffb000;color:#1a1000}' +
-      '.pl-ad-nav{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;' +
+      /* Flechinhas ACIMA do banner, em faixa própria (Maikon 26/12/2026
+         13:15: "as flechinhas devem ser acima do banner e não em cima"
+         — estavam sobre o banner cobrindo o texto). */
+      '.pl-ad-controles{display:flex;justify-content:flex-end;gap:8px;padding:0 2px 6px}' +
+      '.pl-ad-nav{position:static;transform:none;width:30px;height:30px;flex:none;' +
       'border:0;border-radius:50%;background:rgba(0,0,0,.38);color:#fff;font-size:17px;line-height:1;' +
-      'cursor:pointer;opacity:0;transition:opacity .25s;z-index:3;padding:0}' +
+      'cursor:pointer;opacity:.85;transition:opacity .25s;padding:0}' +
       '.pl-ad-carrossel:hover .pl-ad-nav,.pl-ad-carrossel:focus-within .pl-ad-nav{opacity:1}' +
-      '@media(hover:none){.pl-ad-nav{opacity:.55}}' +
-      '.pl-ad-ant{left:6px}.pl-ad-prox{right:6px}' +
       '.pl-ad-pontos{position:absolute;left:0;right:0;bottom:5px;display:flex;gap:6px;' +
       'justify-content:center;z-index:3}' +
       '.pl-ad-ponto{width:8px;height:8px;border-radius:50%;border:0;padding:0;cursor:pointer;' +
@@ -243,7 +245,7 @@
       '.pl-banner-rodape .pl-ad-pontos{bottom:0;justify-content:flex-start}' +
       '.pl-banner-rodape .pl-ad-ponto{background:rgba(5,5,5,.28)}' +
       '.pl-banner-rodape .pl-ad-ponto[aria-current="true"]{background:#c8102e}' +
-      '.pl-banner-rodape .pl-ad-nav{display:none}' +
+
       '@media(max-width:480px){.pl-banner-rodape .pl-ad-titulo{font-size:15px;line-height:1.25}' +
       /* descrição preta abaixo do nome verde, também no celular (Maikon 15/12/2026 01:05) */
       '.pl-banner-rodape .pl-ad-sub{display:block;font-size:12px;line-height:1.3;color:#222!important}}' +
@@ -423,6 +425,9 @@
         return b;
       });
       caixa.appendChild(pontos);
+      var controles = document.createElement('div');
+      controles.className = 'pl-ad-controles';
+      caixa.insertBefore(controles, trilho);
       function seta(classe, rotulo, delta) {
         var b = document.createElement('button');
         b.type = 'button'; b.className = 'pl-ad-nav ' + classe;
@@ -432,7 +437,7 @@
           ev.preventDefault(); ev.stopPropagation();
           ir(atual + delta); reiniciar();
         });
-        caixa.appendChild(b);
+        controles.appendChild(b);
       }
       seta('pl-ad-ant', 'Anúncio anterior', -1);
       seta('pl-ad-prox', 'Próximo anúncio', 1);
