@@ -96,6 +96,26 @@ WELCOME_GIFT;
  if(($user['role']==='admin'||in_array($user['author']??'',['maikon','maikon-cristian'],true))||(in_array($user['role'],['admin','columnist'],true)&&$user['author']!==null)){echo '<section><h2>Área profissional</h2>';if(($user['role']==='admin'||in_array($user['author']??'',['maikon','maikon-cristian'],true)))echo '<p><a class="btn" href="/control-center/colunistas.php">Control Center</a> <a class="btn" href="/control-center/estatisticas.php">Estatísticas do portal</a> <a class="btn" href="/control-center/desempenho-colunistas.php">Desempenho de colunistas</a> <a class="btn" href="/control-center/recibos.php">Recibos de patrocínio</a> <a class="btn" href="/control-center/vendas.php">VENDAS</a></p>';if(in_array($user['role'],['admin','columnist'],true)&&$user['author']!==null)echo '<p><a class="btn" href="/control-center/editorial.php">Escrever coluna</a> <a class="btn" href="/control-center/colunistas.php?view=mine">Minha coluna e financeiro</a> <a class="btn" href="/control-center/recibos.php">Gerar recibo de patrocínio</a> <a class="btn" href="/control-center/vendas.php">VENDAS</a></p>';elseif(($user['role']==='admin'||in_array($user['author']??'',['maikon','maikon-cristian'],true)))echo '<p><a class="btn" href="/control-center/editorial.php">Fila editorial</a></p>';echo '</section>';}
  echo '<section id="favoritos"><h2>Meus favoritos</h2>';
  try{$favorites=$accounts->favorites($user['sub']);if(!$favorites)echo '<p>Toque no coração de uma matéria para guardá-la aqui.</p>';else{echo '<ul>';foreach($favorites as $a){echo '<li><div class="fav-row"><a href="'.h($a['path']).'">'.h($a['title']).'</a><form method="post" action="/conta.php?action=unfavorite"><input type="hidden" name="csrf" value="'.$csrf.'"><input type="hidden" name="path" value="'.h($a['path']).'"><button type="submit" aria-label="Remover dos favoritos">Remover</button></form></div></li>';}echo '</ul>';}}catch(Throwable $e){echo '<p>Lista temporariamente indisponível.</p>';}
+ echo '</section><section id="portalzinho-historico"><h2>Meu histórico com o Portalzinho (30 dias)</h2>';
+ try{
+  if(!defined('PLZ_AUTH_CONTEXT'))define('PLZ_AUTH_CONTEXT',true);
+  require __DIR__.'/portalzinho-auth.php';
+  $plzHist=plzLogHistory(plzLogDir($base,__DIR__),(string)$user['sub']);
+  $plzRows=is_array($plzHist['history']??null)?$plzHist['history']:[];
+  if(!$plzRows)echo '<p>Suas perguntas ao Portalzinho dos últimos 30 dias aparecerão aqui.</p>';
+  else{
+   echo '<ul>';
+   foreach($plzRows as $row){
+    if(!is_array($row))continue;
+    $when='';$ts=(int)($row['ts']??0);
+    if($ts>0)$when=(new DateTimeImmutable('@'.$ts))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y H:i');
+    $q=(($row['kind']??'')==='voice'?'🎙 ':'').(string)($row['question']??'Pergunta por voz');
+    $a=is_string($row['response']??null)?$row['response']:'Resposta ainda não registrada.';
+    echo '<li><p class="muted">'.h($when).'</p><p><strong>'.h($q).'</strong></p><p>'.h($a).'</p></li>';
+   }
+   echo '</ul>';
+  }
+ }catch(Throwable $e){echo '<p>Histórico temporariamente indisponível.</p>';}
  echo '</section><section><h2>Assinaturas</h2><p>Recurso futuro. Nenhuma assinatura ou cobrança ativa.</p></section><section><form method="post" action="/conta.php?action=logout"><input type="hidden" name="csrf" value="'.$csrf.'"><button>Sair da conta</button></form></section>';
 }
 echo '</main></html>';
