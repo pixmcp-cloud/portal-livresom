@@ -3056,3 +3056,5 @@
 
 ## 2026-12-26 10:40 (Brasília) — Correção postagem Celesc gigante (Muse)
 - Ordem do Maikon: "arrume a postagem gigante ultra gigante da celesc". Diagnóstico: arte da Celesc (25/12 10h30) com número/título desproporcionais e capa 1400×800 fora do 16:9, OG declarado 1200×800 para arquivo 1200×630. Correção na mesma URL defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus: arte refeita equilibrada 1200×675 (arquivo novo energia-celesc-...-corrigida.webp), OG novo 1200×630 com altura declarada corrigida, noticias.json img 1200×675. Card Instagram corrigido 4:5 gerado em instagram/rodada-20261225-11h/carrossel-celesc-corrigido-limpo.jpg. Validações: portal_identity --check PASS, editorial_municipal --check PASS. Sem gastos.
+
+- 26/12/2026 10:44:28 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
