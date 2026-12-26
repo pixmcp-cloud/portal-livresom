@@ -12,7 +12,8 @@ function plzIdentity(mixed $cfg):array {
     $sub=is_array($user)?($user['sub']??null):null;
     $csrf=$_SESSION['csrf']??null;
     if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
-    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null];
+    $name=is_array($user)?($user['name']??null):null;
+    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null,is_string($name)&&trim($name)!==''?trim($name):null];
 }
 function plzDay():string {
     return (new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->format('Y-m-d');
