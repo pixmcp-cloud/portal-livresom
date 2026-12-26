@@ -22,7 +22,7 @@ try{
     foreach(['bootstrap.php','conta.php','google-gis.php'] as $file)if(!is_readable($base.'/'.$file))throw new RuntimeException('Sessão indisponível.');
     require $base.'/bootstrap.php';require $base.'/conta.php';require $base.'/google-gis.php';
     headers_private();ls_session($cfg);
-    [$sub,$csrf,$plzName]=plzIdentity($cfg);
+    [$sub,$csrf,$plzName,$plzLimit]=plzIdentity($cfg);
     // The session bootstrap may set headers. Explicitly preserve private JSON.
     header('Content-Type: application/json; charset=utf-8');
     header('Cache-Control: private, no-store');
@@ -30,18 +30,18 @@ try{
     if($sub===null||$csrf===null)out(401,['accepted'=>false,'logged_in'=>false,'text'=>'Pra conversar comigo, faça o login aqui!']);
     if(!$historyRequest&&(!is_string($_SERVER['HTTP_X_LS_CSRF']??null)||!hash_equals($csrf,$_SERVER['HTTP_X_LS_CSRF'])))out(403,['accepted'=>false,'text'=>'Sessão inválida. Abra o Portalzinho novamente.']);
     $logDir=plzLogDir($base,__DIR__);
-    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf,'name'=>$plzName]+plzLogHistory($logDir,$sub));
+    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf,'name'=>$plzName]+plzLogHistory($logDir,$sub,$plzLimit));
 }catch(Throwable $e){out(503,['accepted'=>false,'text'=>'A conta está temporariamente indisponível.']);}
 function plzAsk(string $kind,string $question,callable $answer,?string $fixedPhrase=null):void {
-    global $logDir,$sub;
-    try{$reserved=plzReserve($logDir,$sub,$kind,$question);}
+    global $logDir,$sub,$plzLimit;
+    try{$reserved=plzReserve($logDir,$sub,$kind,$question,$plzLimit);}
     catch(Throwable $e){out(503,['accepted'=>false,'text'=>'Histórico temporariamente indisponível.']);}
     if($reserved['id']===null)out(429,['accepted'=>false,'text'=>'Hoje eu já contei tudo que eu sabia pra você. Amanhã eu sei mais.','daily_count'=>$reserved['daily_count'],'daily_limit'=>$reserved['daily_limit']]);
     $ok=true;
     try{
         $text=(string)$answer();
     }catch(Throwable $e){$ok=false;$text='Ih, deu um probleminha por aqui. Vamos tentar de novo?';}
-    try{$summary=plzFinish($logDir,$sub,$reserved['id'],$text);}
+    try{$summary=plzFinish($logDir,$sub,$reserved['id'],$text,$plzLimit);}
     catch(Throwable $e){out(503,['accepted'=>false,'text'=>'Não foi possível salvar sua pergunta e resposta.']);}
     out($ok?200:503,['accepted'=>$ok,'text'=>$text,'daily_count'=>$summary['daily_count'],'daily_limit'=>$summary['daily_limit']]+($ok&&$fixedPhrase!==null?['fixedPhrase'=>$fixedPhrase]:[]));
 }
