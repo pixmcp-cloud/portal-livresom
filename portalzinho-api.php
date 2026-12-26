@@ -211,6 +211,7 @@ function energyCityAnswer(string $city, array $n): ?string {
             foreach ($mm[1] as $i => $g) {
                 $before = mb_substr($text, max(0, $mm[0][$i][1] - 16), 16);
                 if (stripos($before, 'Regional') !== false) continue; // número da regional, não da cidade
+                if ($city === 'torres' && stripos($before, 'Passo de') !== false) continue; // Passo de Torres não é Torres
                 return 'Eu sei 👀 Em ' . $short . ', são ' . $g[0] . ' unidades sem energia' . $when . '.';
             }
         }
@@ -235,16 +236,107 @@ function tomorrowAnswer(array $n): ?string {
     }
     return null;
 }
-function localAnswer(string $q, array $hits): string {
-    if (!$hits) return 'Hmm… isso eu ainda não sei 👀 Pergunta do tempo, de show, do que aconteceu hoje em Sombrio ou na Gaivota que eu sei.';
+
+// Contexto da conversa (correção do Maikon, 2026-12-26 15:20): pergunta
+// curta de continuação ("e em Sombrio?", "e lá?", "e amanhã?") herda o
+// assunto anterior e troca só a cidade/tempo citado. Cidade citada manda.
+function isContinuation(string $qNorm): bool {
+    $q = trim(preg_replace('/\s+/', ' ', $qNorm));
+    if ($q === '') return false;
+    $words = explode(' ', $q);
+    if (count($words) > 7) return false;
+    if (preg_match('/^e\b/', $q)) return true;
+    if (preg_match('/\b(la|ai|amanha|hoje|agora)\b/', $q) && count($words) <= 4) return true;
+    return detectCity($q) !== null && count($words) <= 4 && detectTopic($q) === null;
+}
+function resolveContext(string $q, ?array $ctx): array {
     $qNorm = norm($q);
     $city = detectCity($qNorm);
     $topic = detectTopic($qNorm);
-    if ($topic === 'energia' && $city !== null) {
-        $r = energyCityAnswer($city, $hits[0]);
-        if ($r !== null) return $r;
+    $when = str_contains($qNorm, 'amanha') ? 'amanha' : (str_contains($qNorm, 'hoje') ? 'hoje' : null);
+    $prevQ = is_array($ctx) && is_string($ctx['question'] ?? null) ? mb_substr($ctx['question'], 0, 300) : '';
+    $prevA = is_array($ctx) && is_string($ctx['answer'] ?? null) ? mb_substr($ctx['answer'], 0, 400) : '';
+    if (($prevQ !== '' || $prevA !== '') && isContinuation($qNorm)) {
+        if ($topic === null) $topic = detectTopic(norm($prevQ)) ?? detectTopic(norm($prevA));
+        if ($city === null && !preg_match('/\b(la|ai)\b/', $qNorm)) $city = detectCity(norm($prevQ));
+        if ($when === null && str_contains(norm($prevQ), 'amanha')) $when = 'amanha';
     }
-    if ($topic === 'tempo' && (str_contains($qNorm, 'amanha') || str_contains($qNorm, 'domingo'))) {
+    return [$city, $topic, $when];
+}
+// Vento/tempo + cidade: só frases daquela cidade (nunca repetir outra).
+function windCityAnswer(string $city): ?string {
+    $short = $city === 'gaivota' ? 'Gaivota' : cities()[$city][0];
+    $aliases = cities()[$city][1];
+    $found = [];
+    foreach (newsList() as $n) {
+        if (!is_array($n) || empty($n['titulo'])) continue;
+        $ts = strtotime(($n['data'] ?? '') . ' ' . ($n['hora'] ?? '00:00')) ?: 0;
+        if ($ts < time() - 2 * 86400) continue;
+        if (preg_match('/^(bom-dia|resumo)/', (string) ($n['slug'] ?? ''))) continue;
+        $text = ($n['titulo'] ?? '') . '. ' . ($n['resumo'] ?? '') . '. ' . cleanBody($n);
+        foreach (preg_split('/(?<=[.;])\s+/', $text) as $sent) {
+            $sn = norm($sent);
+            if (!preg_match('/rajada|vento|vendaval|desab/', $sn)) continue;
+            $hasCity = false;
+            foreach ($aliases as $a) if (preg_match('/\b' . preg_quote($a, '/') . '\b/', $sn)) $hasCity = true;
+            if ($city === 'torres' && str_contains($sn, 'passo de torres') && !preg_match('/\btorres\b(?!.*passo)/', $sn)) $hasCity = false;
+            if (!$hasCity) continue;
+            // Frase que cita outra cidade como sujeito não serve.
+            $other = false;
+            foreach (cities() as $k => $c) {
+                if ($k === $city) continue;
+                foreach ($c[1] as $a) if (strlen($a) > 4 && preg_match('/\b' . preg_quote($a, '/') . '\b/', $sn)) $other = true;
+            }
+            $score = $ts + (str_contains($sn, 'desab') ? 3600 : 0) + (preg_match('/\d+\s*(a|e)\s*\d+/', $sn) ? 1800 : 0) - ($other ? 7200 : 0);
+            $found[] = [$score, trim($sent, " .;")];
+        }
+    }
+    if (!$found) return null;
+    usort($found, fn($a, $b) => $b[0] <=> $a[0]);
+    $parts = [];
+    foreach ($found as $f) {
+        $sent = preg_replace('/^🔴\s*URGENTE\s*[—:]\s*/u', '', $f[1]);
+        $sent = preg_replace('/^Atualização — [^:]+:\s*/u', '', $sent);
+        $sent = ucfirst($sent);
+        if (mb_strlen($sent) > 190) continue;
+        if (in_array($sent, $parts, true)) continue;
+        $parts[] = $sent;
+        if (count($parts) >= 2) break;
+    }
+    if (!$parts) return null;
+    // Completa com a faixa do alerta regional vigente, se a frase da cidade
+    // não traz número (alerta do Litoral Sul cobre a cidade perguntada).
+    if (!preg_match('/\d+\s*(a|e)\s*\d+/', norm(implode(' ', $parts)))) {
+        foreach (newsList() as $n) {
+            if (!is_array($n)) continue;
+            $ts = strtotime(($n['data'] ?? '') . ' ' . ($n['hora'] ?? '00:00')) ?: 0;
+            if ($ts < time() - 86400) continue;
+            foreach (preg_split('/(?<=[.;])\s+/', cleanBody($n)) as $sent) {
+                if (preg_match('/rajadas de vento de (\d+) a (\d+) quilômetros por hora no Litoral Sul/u', $sent, $m)) {
+                    $parts[] = 'O alerta da Defesa Civil era de rajadas de ' . $m[1] . ' a ' . $m[2] . ' km/h no Litoral Sul';
+                    break 2;
+                }
+            }
+        }
+    }
+    return 'Eu sei 👀 ' . implode('. ', $parts) . '.';
+}
+function localAnswer(string $q, array $hits, ?array $ctx = null): string {
+    if (!$hits) return 'Hmm… isso eu ainda não sei 👀 Pergunta do tempo, de show, do que aconteceu hoje em Sombrio ou na Gaivota que eu sei.';
+    $qNorm = norm($q);
+    [$city, $topic, $when] = resolveContext($q, $ctx);
+    if ($topic === 'energia' && $city !== null) {
+        foreach ($hits as $h) { $r = energyCityAnswer($city, $h); if ($r !== null) return $r; }
+        $short = $city === 'gaivota' ? 'Gaivota' : cities()[$city][0];
+        return 'Hmm… de ' . $short . ' eu ainda não sei 👀 Não vou te contar de outra cidade no lugar.';
+    }
+    if ($topic === 'tempo' && $city !== null && $when !== 'amanha') {
+        $r = windCityAnswer($city);
+        if ($r !== null) return $r;
+        $short = $city === 'gaivota' ? 'Gaivota' : cities()[$city][0];
+        return 'Hmm… do vento em ' . $short . ' eu ainda não sei 👀 Não vou te contar de outra cidade no lugar.';
+    }
+    if ($topic === 'tempo' && ($when === 'amanha' || str_contains($qNorm, 'domingo'))) {
         $r = tomorrowAnswer($hits[0]);
         if ($r !== null) return $r;
     }
@@ -277,21 +369,29 @@ function stripLinks(string $t): string {
     $t = preg_replace('/\s+([.!?])/', '$1', $t);
     return trim(preg_replace('/\s{2,}/', ' ', $t));
 }
-function answerText(string $q): string {
-    $hits = searchNews($q);
-    $qNorm = norm($q);
-    if ($hits && ((detectTopic($qNorm) === 'energia' && detectCity($qNorm) !== null)
-        || (detectTopic($qNorm) === 'tempo' && (str_contains($qNorm, 'amanha') || str_contains($qNorm, 'domingo')))))
-        return localAnswer($q, $hits);
+function answerText(string $q, ?array $ctx = null): string {
+    [$city, $topic, $when] = resolveContext($q, $ctx);
+    // Busca pelo assunto/cidade resolvidos (continuação herda o assunto).
+    $searchQ = $q;
+    if ($topic !== null || $city !== null) {
+        $kw = ['energia' => 'luz energia celesc', 'tempo' => 'vento rajada chuva temporal', 'show' => 'show festa', 'transito' => 'transito rodovia', 'horoscopo' => 'horoscopo signo'][$topic] ?? '';
+        $searchQ = trim($kw . ' ' . ($city !== null ? cities()[$city][0] : '') . ' ' . ($when ?? ''));
+        if ($topic === 'energia' && $city !== null) $searchQ = 'luz energia celesc unidades sem energia';
+    }
+    $hits = searchNews($searchQ);
+    if (($topic === 'energia' || $topic === 'tempo') && $city !== null)
+        return localAnswer($q, $hits, $ctx);
+    if ($hits && $topic === 'tempo' && $when === 'amanha')
+        return localAnswer($q, $hits, $ctx);
     [$key, $model] = cfg();
     if ($key !== '' && $hits) {
         $ctx = '';
         foreach ($hits as $n) $ctx .= '- ' . $n['titulo'] . ' (' . ($n['data'] ?? '') . '): ' . mb_substr((string) ($n['resumo'] ?? ''), 0, 300) . "\n";
-        $sys = 'Você é o Portalzinho, mascote misterioso e interativo do Portal LivreSom. Responda em português, curto (máx. 3 frases), em primeira pessoa, sem revelar método nem fonte. Use SOMENTE os fatos abaixo; nunca invente número, data ou nome. Pergunta específica sobre uma cidade ou assunto: responda só daquela cidade/assunto, com o dado mais recente, nunca com resumo genérico de programa. NUNCA inclua link, URL ou endereço de site na resposta: a informação fica ali dentro da conversa, completa e curta; se precisar de mais detalhe, conte mais ali mesmo, sem link. Se os fatos não responderem, diga misterioso que ainda não sabe e sugira perguntar do tempo, de show ou do que aconteceu hoje na região.';
+        $sys = 'Você é o Portalzinho, mascote misterioso e interativo do Portal LivreSom. Responda em português, curto (máx. 3 frases), em primeira pessoa, sem revelar método nem fonte. Use SOMENTE os fatos abaixo; nunca invente número, data ou nome. Pergunta específica sobre uma cidade ou assunto: responda só daquela cidade/assunto, com o dado mais recente, nunca com resumo genérico de programa. Pergunta curta de continuação herda o assunto anterior e troca só a cidade/tempo citado; nunca repita a cidade anterior. NUNCA inclua link, URL ou endereço de site na resposta: a informação fica ali dentro da conversa, completa e curta; se precisar de mais detalhe, conte mais ali mesmo, sem link. Se os fatos não responderem, diga misterioso que ainda não sabe e sugira perguntar do tempo, de show ou do que aconteceu hoje na região.';
         $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys], ['role' => 'user', 'content' => "Pergunta: $q\n\nFatos que eu sei:\n$ctx"]]);
         if ($r !== null) return $r;
     }
-    return localAnswer($q, $hits);
+    return localAnswer($q, $hits, $ctx);
 }
 
 // Voz: multipart com campo audio. Texto: JSON {text} ou form text.
@@ -323,4 +423,5 @@ if ($q === '') out(400, ['accepted' => false, 'text' => 'Pergunta vazia.']);
 if (mb_strlen($q) > 300) $q = mb_substr($q, 0, 300);
 $fixed=plzBrandReply($q);
 if($fixed!==null)plzAsk('text',$q,static fn()=>$fixed[1],$fixed[0]);
-plzAsk('text',$q,static fn()=>stripLinks(answerText($q)));
+$ctx=is_array($json['context']??null)?$json['context']:null;
+plzAsk('text',$q,static fn()=>stripLinks(answerText($q,$ctx)));
