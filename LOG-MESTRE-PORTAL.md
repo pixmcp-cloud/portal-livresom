@@ -3276,3 +3276,5 @@
 - Retry: se a primeira chamada não devolver texto, segunda chance com fatos mínimos (só títulos); cada tentativa registrada no api-diagnostico.log com attempt=1/2, e o uso de fallback também é registrado com a intenção (novidade_aberta/desconhecido/com_materia), sem chave e sem pergunta do leitor.
 - Fallback local deixou de ser texto fixo: novidade aberta lista as manchetes do dia; desconhecido admite com frase variada e puxa a novidade mais recente. Mesmo com a API fora, nada de resposta robótica.
 - Validações saída 0: portal_identity --check PASS (1.795 páginas) e editorial_municipal PASS (570 registros, 0 regressões). Endpoint ao vivo sem login responde 401 (PHP novo sem erro). Teste logado das três perguntas pendente da sessão do Maikon/navegador.
+
+- 26/12/2026 15:47:40 BRT — TV AMESC automático: 0 novos vídeos; 32 preservados; 4 fontes consultadas; 0 falhas. Catálogo atualizado, matérias intactas. Detalhes em tv-amesc.json. Sem gastos.
