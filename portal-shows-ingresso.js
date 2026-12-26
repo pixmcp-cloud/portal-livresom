@@ -369,6 +369,8 @@
     try {await navigator.clipboard.writeText(url); if(open===version) status.textContent='Link do evento copiado.';}
     catch {if(open===version){manual.hidden=false;const field=manual.querySelector('input');field.value=url;field.focus();field.select();}}
   });
+  const directInvite=new URLSearchParams(location.search).get('convite')==='1';
+  let requested=null;
   for (const card of main.querySelectorAll('article.pl-card, article.pl-show')) {
     const data=info(card);
     if (!data) continue;
@@ -383,8 +385,10 @@
     btn.setAttribute('aria-haspopup','dialog');
     btn.innerHTML='Compartilhar Evento <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/></svg>';
     btn.addEventListener('click',()=>launch(data,btn)); actions.append(btn);
+    if(directInvite&&!data.state&&card.id===location.hash.slice(1))requested={data,btn};
   }
   // Editorial cards created later receive their IDs before following a shared link.
   const anchor=location.hash.slice(1);
-  if(anchor.startsWith('evento-')) requestAnimationFrame(()=>document.getElementById(anchor)?.scrollIntoView({block:'start'}));
+  if(anchor.startsWith('evento-')) requestAnimationFrame(()=>{document.getElementById(anchor)?.scrollIntoView({block:'start'});if(requested)launch(requested.data,requested.btn);});
 })();
+
