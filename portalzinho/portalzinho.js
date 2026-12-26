@@ -9,7 +9,7 @@ const ctx=wave.getContext('2d');let viewer=null,modelReady=false,loading=null,ra
 const base=new URL('./',import.meta.url);
 function msg(text,user=false){const p=document.createElement('p');p.className='plz-msg'+(user?' plz-msg-user':'');p.textContent=text;messages.append(p);messages.scrollTop=messages.scrollHeight;return p}
 const accountText=$('plz-account-text'),login=$('plz-login'),historyDetails=$('plz-history'),historyList=$('plz-history-list');
-const loginMessage='Pra conversar comigo, é só entrar na sua conta do Portal. Vem, é rapidinho!';
+const loginMessage='Pra conversar comigo, faça o login aqui!';
 const quotaMessage='Hoje eu já contei tudo que eu sabia pra você. Amanhã eu sei mais.';
 let auth={state:'loading',csrf:null,count:0,limit:10},authSerial=0;
 function allowed(){return auth.state==='signedin'&&auth.count<auth.limit}

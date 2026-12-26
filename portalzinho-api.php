@@ -27,7 +27,7 @@ try{
     header('Content-Type: application/json; charset=utf-8');
     header('Cache-Control: private, no-store');
     header('X-Content-Type-Options: nosniff');
-    if($sub===null||$csrf===null)out(401,['accepted'=>false,'logged_in'=>false,'text'=>'Pra conversar comigo, é só entrar na sua conta do Portal. Vem, é rapidinho!']);
+    if($sub===null||$csrf===null)out(401,['accepted'=>false,'logged_in'=>false,'text'=>'Pra conversar comigo, faça o login aqui!']);
     if(!$historyRequest&&(!is_string($_SERVER['HTTP_X_LS_CSRF']??null)||!hash_equals($csrf,$_SERVER['HTTP_X_LS_CSRF'])))out(403,['accepted'=>false,'text'=>'Sessão inválida. Abra o Portalzinho novamente.']);
     $logDir=plzLogDir($base,__DIR__);
     if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf]+plzLogHistory($logDir,$sub));
