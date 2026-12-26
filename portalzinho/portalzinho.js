@@ -275,7 +275,7 @@ async function dispatch(text){
   status.textContent='Pergunta transcrita e respondida';if(allowed())help.textContent='Foi enviado somente o texto. '+voiceInstructions;
  }catch(e){
   if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){
-   status.textContent='Texto não enviado';help.textContent='Não consegui enviar o texto reconhecido. Você pode tentar novamente por escrito.';
+   status.textContent='Resposta indisponível';applyQuota(e?.data);help.textContent=e?.data?.code==='model_unavailable'?e.data.text:'Não consegui enviar o texto reconhecido. Você pode tentar novamente por escrito.';
    msg(help.textContent);input.value=text;visual('reflexivo');void syncAuth()
   }
  }finally{
@@ -326,7 +326,7 @@ action.addEventListener('blur',()=>{if(held?.startsWith('k'))endHold(held,false)
 action.addEventListener('click',e=>{if(!voiceAllowed()||e.detail!==0||held!==null||busy||performance.now()-lastPointerEnd<700)return;if(!voice.supported){fallbackKeyboard();return}if(voice.state==='recording'){tapMode=false;voice.stop();return}if(voice.state==='idle'||voice.state==='error'){tapMode=true;++greetingEpoch;stopNoticeSpeech();void voice.start()}});
 cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||!allowed()||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
- ++greetingEpoch;stopNoticeSpeech();checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)deliverAnswer(r);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
+ ++greetingEpoch;stopNoticeSpeech();checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)deliverAnswer(r);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){applyQuota(e?.data);msg(e?.data?.code==='model_unavailable'?e.data.text:'Não consegui consultar o Portal. Tente novamente.');input.value=q;visual('reflexivo');void syncAuth()}}finally{if(id===request){busy=false;abort=null;controls()}}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){stopNoticeSpeech();if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
 window.addEventListener('pagehide',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
 
@@ -381,7 +381,7 @@ function blink3d(){
 let waveCanvas=null,waveRAF=0,waveTimer=0,waving=false,bannerEyesClosed=false,bannerCloseTimer=0;
 function endWave(){cancelAnimationFrame(waveRAF);waveRAF=0;waving=false;if(waveCanvas)waveCanvas.hidden=true;if(bannerImg)bannerImg.style.visibility=''}
 function drawWave(amount){
- const c=waveCanvas.getContext('2d'),im=bannerEyesClosed&&closedEyes.complete&&closedEyes.naturalWidth?closedEyes:openEyes;
+ const c=waveCanvas.getContext('2d'),im=openEyes;
  c.clearRect(0,0,512,512);c.drawImage(im,0,0,512,512);
  // Deslocamento localizado da mão levantada, ancorando o pulso; o rosto,
  // corpo e fundo transparente da arte oficial permanecem byte a byte intactos.
@@ -391,7 +391,7 @@ function drawWave(amount){
 function startWave(){
  if(!bannerImg||!bannerVisible||dialog.open||document.hidden||reducedMotion?.matches||!openEyes.complete||!openEyes.naturalWidth)return;
  if(!waveCanvas){waveCanvas=document.createElement('canvas');waveCanvas.width=512;waveCanvas.height=512;waveCanvas.className='plz-wave-canvas';waveCanvas.setAttribute('aria-hidden','true');bannerImg.parentElement.appendChild(waveCanvas)}
- waving=true;waveCanvas.hidden=false;bannerImg.style.visibility='hidden';
+ clearTimeout(bannerCloseTimer);bannerEyesClosed=false;bannerImg.src=bannerOpen;waving=true;waveCanvas.hidden=false;bannerImg.style.visibility='hidden';
  const start=performance.now(),dur=1800;
  function frame(t){
   if(dialog.open||document.hidden||!bannerVisible||reducedMotion?.matches){endWave();return}
@@ -403,7 +403,7 @@ function startWave(){
 function doBlink(){
  if(document.hidden||reducedMotion?.matches)return;
  if(dialog.open){if(modelReady)blink3d()}
- else if(bannerVisible&&bannerImg&&bannerOpen&&closedEyes.complete&&closedEyes.naturalWidth){
+ else if(!waving&&bannerVisible&&bannerImg&&bannerOpen&&closedEyes.complete&&closedEyes.naturalWidth){
   bannerEyesClosed=true;bannerImg.src=bannerBlink;
   clearTimeout(bannerCloseTimer);bannerCloseTimer=setTimeout(()=>{bannerEyesClosed=false;bannerImg.src=bannerOpen},165);
  }
@@ -416,3 +416,4 @@ banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',endWave)
 document.addEventListener('visibilitychange',()=>{if(document.hidden){endWave();stopBlink3d()}});
 scheduleBlink();scheduleWave(true);
 }
+

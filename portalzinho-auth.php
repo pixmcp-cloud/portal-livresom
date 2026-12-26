@@ -53,12 +53,16 @@ function plzLogTransaction(string $dir,string $sub,callable $fn):mixed {
         }
         if($data['day']!==plzDay()){$data['day']=plzDay();$data['count']=0;}
         $data['count']=max(0,(int)$data['count']);
-        // Reclaim only abandoned voice reservations of the current account/day.
+        // Reclaim abandoned requests of the current account/day.
         foreach($data['history'] as $i=>$row)if(is_array($row)&&($row['kind']??null)==='voice'&&array_key_exists('response',$row)&&$row['response']===null&&isset($row['voice_reserved_day'],$row['voice_reserved_until'])&&(int)$row['voice_reserved_until']<time()){
             if($row['voice_reserved_day']===$data['day'])$data['count']=max(0,$data['count']-1);
             unset($data['history'][$i]);
         }
-        $cutoff=time()-PLZ_RETENTION_DAYS*86400;
+        foreach($data['history'] as $i=>$row)if(is_array($row)&&($row['kind']??null)==='text'&&array_key_exists('response',$row)&&$row['response']===null&&isset($row['text_reserved_day'],$row['text_reserved_until'])&&(int)$row['text_reserved_until']<time()){
+             if($row['text_reserved_day']===$data['day'])$data['count']=max(0,$data['count']-1);
+             unset($data['history'][$i]);
+         }
+         $cutoff=time()-PLZ_RETENTION_DAYS*86400;
         $data['history']=array_values(array_filter($data['history'],fn($v)=>is_array($v)&&is_int($v['ts']??null)&&$v['ts']>=$cutoff));
         $result=$fn($data);
         $data['history']=array_slice($data['history'],-300);
@@ -74,7 +78,7 @@ function plzLogTransaction(string $dir,string $sub,callable $fn):mixed {
     }
 }
 function plzSummary(array $data,int $limit=PLZ_DAILY_LIMIT):array {
-    $history=array_values(array_filter($data['history'],static fn($r)=>!isset($r['voice_reserved_day'])));
+    $history=array_values(array_filter($data['history'],static fn($r)=>!isset($r['voice_reserved_day'])&&!isset($r['text_reserved_day'])));
     return ['daily_count'=>$data['count'],'daily_limit'=>$limit,'history'=>array_reverse($history)];
 }
 function plzLogHistory(string $dir,string $sub,int $limit=PLZ_DAILY_LIMIT):array {
@@ -87,6 +91,7 @@ function plzReserve(string $dir,string $sub,string $kind,string $question,int $l
         $d['count']++;
         $row=['id'=>$id,'ts'=>time(),'kind'=>$kind,'question'=>$question,'response'=>null];
         if($kind==='voice'){$row['voice_reserved_day']=$d['day'];$row['voice_reserved_until']=time()+180;}
+        if($kind==='text'){$row['text_reserved_day']=$d['day'];$row['text_reserved_until']=time()+120;}
         $d['history'][]=$row;
         return ['id'=>$id]+plzSummary($d,$limit);
     });
@@ -96,6 +101,20 @@ function plzFinish(string $dir,string $sub,string $id,string $response,int $limi
         foreach($d['history'] as &$row)if(($row['id']??'')===$id){$row['response']=mb_substr($response,0,4000);break;}
         unset($row);
         return plzSummary($d,$limit);
+    });
+}
+
+/** Settle a single pending text request; failures do not consume a reader question. */
+function plzSettleText(string $dir,string $sub,string $id,?string $response,int $limit=PLZ_DAILY_LIMIT):array {
+    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$response,$limit){
+        $settled=false;
+        foreach($d['history'] as $i=>&$row){
+            if(($row['id']??null)!==$id||($row['kind']??null)!=='text'||!array_key_exists('response',$row)||$row['response']!==null||!isset($row['text_reserved_day']))continue;
+            if($response===null){if($row['text_reserved_day']===$d['day'])$d['count']=max(0,$d['count']-1);unset($d['history'][$i]);}
+            else{$row['response']=mb_substr($response,0,4000);unset($row['text_reserved_day'],$row['text_reserved_until']);}
+            $settled=true;break;
+        }
+        unset($row);$d['history']=array_values($d['history']);return ['settled'=>$settled]+plzSummary($d,$limit);
     });
 }
 
@@ -158,3 +177,4 @@ function plzReserveAsrSeconds(string $dir,int $seconds,int $cap):bool {
         flock($lock,LOCK_UN);fclose($lock);
     }
 }
+

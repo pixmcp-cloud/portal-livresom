@@ -3,8 +3,10 @@
 (function () {
   // Contexto da conversa: última pergunta/resposta vai junto pra continuação
   // ("e em Sombrio?") herdar o assunto e trocar só a cidade/tempo.
-  let lastContext=null,stylePreference=null;
-  function resetContext(){lastContext=null;stylePreference=null}
+  let turns=[],stylePreference=null,epoch=0;
+  function resetContext(){turns=[];stylePreference=null;epoch++}
+  function context(){return turns.length?{...turns[turns.length-1],turns:turns.slice(-5)}:null}
+  function remember(question,answer,at){if(at!==epoch||!question||!answer)return;turns.push({question,answer});turns=turns.slice(-5)}
   async function decode(r) {
     const d=await r.json().catch(()=>null);
     if(!r.ok||!d){const e=new Error(d?.text||'Sem confirmação do servidor');e.status=r.status;e.data=d;throw e}
@@ -14,13 +16,13 @@
     return decode(await fetch('/portalzinho-api.php?action=history',{credentials:'same-origin',cache:'no-store',signal}));
   }
   async function postText({text,signal,csrf,responseMode}) {
-    const r=await fetch('/portalzinho-api.php',{
+    const at=epoch;const r=await fetch('/portalzinho-api.php',{
       method:'POST',signal,credentials:'same-origin',cache:'no-store',
       headers:{'Content-Type':'application/json','X-LS-CSRF':csrf||''},
-      body:JSON.stringify({text,responseMode,context:lastContext,stylePreference})
+      body:JSON.stringify({text,responseMode,context:context(),stylePreference})
     });
-    const d=await decode(r);if(d.accepted!==true)throw Error('Sem confirmação do servidor');if(['more','less','none'].includes(d.stylePreference))stylePreference=d.stylePreference;
-    else if(!['beleza','nao_posso_fazer'].includes(d.fixedPhrase))lastContext={question:text,answer:d.text||''};return d;
+    const d=await decode(r);if(d.accepted!==true)throw Error('Sem confirmação do servidor');if(at===epoch&&['more','less','none'].includes(d.stylePreference))stylePreference=d.stylePreference;
+    remember(text,d.text,at);return d;
   }
   function voiceError(text){const e=Error(text);e.status=422;e.data={accepted:false,text,code:'voice_failed'};return e}
   async function wav16(audio,signal){
@@ -57,20 +59,22 @@
     return new Blob([buffer],{type:'audio/wav'});
   }
   async function postVoice({audio,mimeType,signal,csrf,responseMode}) {
+    const at=epoch;
     const wav=await wav16(audio,signal);
     if(signal?.aborted)throw new DOMException('Cancelado','AbortError');
     const fd=new FormData();
     fd.append('audio',wav,'pergunta.wav');
     fd.append('responseMode',responseMode||'auto');
     if(stylePreference)fd.append('stylePreference',stylePreference);
-    if(lastContext)fd.append('context',JSON.stringify(lastContext));
+    if(context())fd.append('context',JSON.stringify(context()));
     const r=await fetch('/portalzinho-api.php',{method:'POST',signal,credentials:'same-origin',cache:'no-store',headers:{'X-LS-CSRF':csrf||''},body:fd});
     const d=await decode(r);
     if(d.accepted!==true||typeof d.transcript!=='string'||!d.transcript.trim()||typeof d.text!=='string'||!d.text.trim()){
       const e=voiceError('O servidor não confirmou uma transcrição. Tente escrever sua pergunta.');e.data={...e.data,daily_count:d?.daily_count,daily_limit:d?.daily_limit};throw e
     }
-    if(['more','less','none'].includes(d.stylePreference))stylePreference=d.stylePreference;
-    else if(!['beleza','nao_posso_fazer'].includes(d.fixedPhrase))lastContext={question:d.transcript,answer:d.text};return d;
+    if(at===epoch&&['more','less','none'].includes(d.stylePreference))stylePreference=d.stylePreference;
+    remember(d.transcript,d.text,at);return d;
   }
   window.PortalzinhoMuse={history,sendText:postText,sendVoice:postVoice,resetContext};
 })();
+
