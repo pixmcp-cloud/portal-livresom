@@ -35,6 +35,59 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
+    "titulo": "🔴 URGENTE: Sombrio tem 7.125 unidades sem energia e Regional Criciúma soma 11.910 neste sábado (26), diz Celesc",
+    "subtitulo": "Painel Informa Celesc das 11h57, reconferido às 12h00, mostra Santa Rosa do Sul com 4.769 unidades consumidoras sem energia; na Januária são 1.937 e no Centro, 1.259. Causa e previsão de retorno não foram informadas",
+    "resumo": "Sombrio tem 7.125 unidades consumidoras sem energia e a Regional Criciúma soma 11.910 neste sábado (26), segundo o painel Informa Celesc das 11h57 reconferido às 12h00; Santa Rosa do Sul tem 4.769",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "santa-rosa-do-sul",
+      "jacinto-machado",
+      "ararangua",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "imagem": "energia-celesc-regional-criciuma-11910-sombrio-7125-20261226.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Arte Portal LivreSom / fonte Informa Celesc",
+    "imagem_tipo": "original",
+    "img_alt": "Infográfico do Portal LivreSom com dados do painel Informa Celesc das 11h57 de 26/12/2026: Regional Criciúma com 11.910 unidades consumidoras sem energia, Sombrio 7.125, Santa Rosa do Sul 4.769, Jacinto Machado 12, Araranguá 2 e Balneário Gaivota 2",
+    "fonte_nome": "Painel Informa Celesc, Regional Criciúma e Sombrio, atualizado às 11h57 e reconferido às 12h00 de 26/12/2026",
+    "fontes": [
+      {
+        "titulo": "Informa Celesc — painel de interrupções, Regional Criciúma e Sombrio, 26/12/2026 às 11h57, reconferido às 12h00",
+        "slug_curto": "CELESC2026-03"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 468,
+    "label": "Serviço · Sombrio · 26/12, 12:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.mp3",
+    "corpo": [
+      "⏳ Validade deste balanço: painel Informa Celesc deste sábado, 26/12/2026, atualizado às 11h57 e reconferido às 12h00, com os mesmos números na Regional Criciúma e nos municípios. O painel é dinâmico: depois disso, confira a atualização mais recente no Portal LivreSom.",
+      "🔴 URGENTE — Sombrio tem 7.125 unidades consumidoras sem energia neste sábado (26), e a Regional Criciúma da Celesc soma 11.910 unidades sem fornecimento, segundo o painel oficial Informa Celesc atualizado às 11h57 e reconferido às 12h00. Todos os desligamentos da regional são acidentais, sem nenhum programado. Uma hora antes, às 10h57, a regional registrava 71 unidades sem energia.",
+      "Santa Rosa do Sul é o segundo município mais afetado, com 4.769 unidades consumidoras sem energia. Os demais municípios da regional na lista do painel são Jacinto Machado, com 12 unidades, Araranguá, com 2, e Balneário Gaivota, também com 2. Sombrio e Santa Rosa do Sul concentram 11.894 das 11.910 unidades da regional.",
+      "Em Sombrio, os maiores números estão na Januária, com 1.937 unidades sem energia, seguida pelo Centro, com 1.259, pela Vila Boa Esperança, com 752, pela São José, com 627, pela Nova Brasília, com 343, e pela Raizeira, com 334. O painel detalha ainda outras localidades do município, como Vila São Camilo, Morro do Cipó, Cotovelo e Garuva, todas com desligamentos acidentais e nenhum programado.",
+      "Em toda Santa Catarina, o painel das 12h00 mostrava 15.051 unidades consumidoras sem energia, sendo 15.030 por desligamentos acidentais e 21 programados, com 99,62% das unidades do estado com fornecimento normal. A Regional Criciúma responde pela maior parte do total estadual neste recorte.",
+      "A Celesc não informou, no painel, a causa dos desligamentos nem previsão de retorno da energia. O Portal LivreSom atualiza esta matéria assim que a companhia confirmar a causa e o prazo de restabelecimento em Sombrio, Santa Rosa do Sul e nos demais municípios afetados.",
+      "Serviço — onde: Sombrio, Santa Rosa do Sul, Jacinto Machado, Araranguá e Balneário Gaivota; quando: balanço deste sábado (26), atualizado às 11h57 e reconferido às 12h00; como o morador registra a falta de energia: Celesc pelo 0800 048 0196, ligação gratuita e atendimento 24 horas, pelo aplicativo da companhia ou pela agência web. Nunca se aproxime de fio caído ou rompido: em emergência, ligue 193, do Corpo de Bombeiros, ou 199, da Defesa Civil.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do painel Informa Celesc. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "bom-dia-amesc-2026-12-26",
     "titulo": "Bom dia, AMESC: sábado (26) de pico do calor e temporal à tarde em Sombrio e Balneário Gaivota — 26/12",
     "subtitulo": "Defesa Civil SC prevê até 43°C no Litoral e frente fria com temporais do início da tarde; BR-101 Sul tem o dia de maior movimento do Natal, com 240 mil veículos previstos",
