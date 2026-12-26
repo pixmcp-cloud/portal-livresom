@@ -216,28 +216,4 @@
       <news:keywords>Araranguá, Cultura</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00-03:00</news:publication_date>
-      <news:title>Cinema de Sombrio divulga programação de 25 a 30 de dezembro: Vingadores, Duna e Angry Birds; veja sessões e ingressos</news:title>
-      <news:keywords>Sombrio, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/morro-grande-concurso-decoracao-natalina-resultado-premios-3-1-mil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00-03:00</news:publication_date>
-      <news:title>Morro Grande divulga resultado do Concurso de Decoração Natalina; prêmios somam R$ 3,1 mil</news:title>
-      <news:keywords>Morro Grande, Cultura</news:keywords>
-    </news:news>
-  </url>
 </urlset>
