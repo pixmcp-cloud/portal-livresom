@@ -98,6 +98,7 @@ function newsList(): array {
 function cityMatch(array $n, string $key): bool {
     if (($n['cidade_key'] ?? '') === $key) return true;
     $keys = $n['cidades_keys'] ?? '';
+    if (is_array($keys) && in_array($key, $keys, true)) return true;
     if (is_string($keys) && str_contains($keys, "'" . $key . "'")) return true;
     $hay = norm(($n['titulo'] ?? '') . ' ' . ($n['subtitulo'] ?? '') . ' ' . ($n['resumo'] ?? ''));
     foreach (cities()[$key][1] as $alias) if (preg_match('/\b' . preg_quote($alias, '/') . '\b/', $hay)) return true;
