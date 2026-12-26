@@ -9,7 +9,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: private, no-store');
 header('X-Content-Type-Options: nosniff');
-header('X-Portalzinho-Revision: ember11-cotas-perfil-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
+header('X-Portalzinho-Revision: ember11-vip-admin-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
 function out(int $code, array $data): void { http_response_code($code); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
 $method=($_SERVER['REQUEST_METHOD']??'');
 $historyRequest=$method==='GET'&&($_GET['action']??'')==='history';
@@ -24,7 +24,7 @@ try{
     foreach(['bootstrap.php','conta.php','google-gis.php'] as $file)if(!is_readable($base.'/'.$file))throw new RuntimeException('Sessão indisponível.');
     require $base.'/bootstrap.php';require $base.'/conta.php';require $base.'/google-gis.php';
     headers_private();ls_session($cfg);
-    [$sub,$csrf,$plzName,$plzLimit]=plzIdentity($cfg);
+    [$sub,$csrf,$plzName,$plzLimit,$plzVip]=plzIdentity($cfg);
     // The session bootstrap may set headers. Explicitly preserve private JSON.
     header('Content-Type: application/json; charset=utf-8');
     header('Cache-Control: private, no-store');
@@ -32,7 +32,7 @@ try{
     if($sub===null||$csrf===null)out(401,['accepted'=>false,'logged_in'=>false,'text'=>'Pra conversar comigo, faça o login aqui!']);
     if(!$historyRequest&&(!is_string($_SERVER['HTTP_X_LS_CSRF']??null)||!hash_equals($csrf,$_SERVER['HTTP_X_LS_CSRF'])))out(403,['accepted'=>false,'text'=>'Sessão inválida. Abra o Portalzinho novamente.']);
     $logDir=plzLogDir($base,__DIR__);
-    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf,'name'=>$plzName,'voice_available'=>plzVoiceReady()]+plzLogHistory($logDir,$sub,$plzLimit));
+    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf,'name'=>$plzName,'vip'=>$plzVip,'voice_available'=>plzVoiceReady()]+plzLogHistory($logDir,$sub,$plzLimit));
 }catch(Throwable $e){out(503,['accepted'=>false,'text'=>'A conta está temporariamente indisponível.']);}
 function plzAsk(string $kind,string $question,callable $answer,?string $fixedPhrase=null,array $extra=[]):void {
     global $logDir,$sub,$plzLimit;

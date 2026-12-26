@@ -104,14 +104,16 @@ function clearConversation(){messages.replaceChildren();msg('Olá, o que você q
 function authView(){
  account.dataset.state=auth.state;
  login.hidden=auth.state!=='guest';logout.hidden=auth.state!=='signedin';logoutCsrf.value=auth.csrf||'';
- accountText.textContent=auth.state==='signedin'?(auth.name?'👤 '+auth.name+' · ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.':auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
+ if(auth.state==='signedin'){
+  accountText.replaceChildren();if(auth.name)accountText.append(document.createTextNode('👤 '+auth.name+' '));if(auth.vip){const badge=document.createElement('span');badge.className='plz-vip-badge';badge.textContent='VIP';badge.setAttribute('aria-label','Leitor VIP');accountText.append(badge,document.createTextNode(' '))}accountText.append(document.createTextNode((auth.name?'· ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.'));
+ }else accountText.textContent=auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
  if(auth.state==='signedin'&&!allowed())help.textContent=quotaMessage;
  else if(auth.state==='signedin'&&!voice.supported)help.textContent='Este navegador não oferece reconhecimento direto. Toque no microfone para abrir o teclado e use a voz dele, se disponível.';
  controls();
 }
 function setAuth(data){
  if(auth.csrf&&auth.csrf!==data.csrf){window.PortalzinhoMuse?.resetContext?.();clearConversation();repliesThisSession=0;promoShown=false;quotaAnnounced=false}
- auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10};
+ auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,vip:data.vip===true,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10};
  authView();checkConnection();if(!busy)announceQuota();
 }
 async function syncAuth(reset=false){
