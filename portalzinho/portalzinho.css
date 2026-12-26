@@ -74,17 +74,15 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 #plz-dialog .plz-stage.plz-recording::before{content:"";position:absolute;inset:8% 15%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse,#ff2b3b30 0%,#ee1c3330 30%,transparent 70%);animation:plz-stage-halo 1.25s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){#plz-dialog #plz-action[data-recording="true"],#plz-dialog .plz-stage.plz-recording::before{animation:none;box-shadow:0 0 0 5px #ef253b40}}
 
-/* Conta e histórico: componente exclusivo, sem alterar os três temas do portal. */
+/* Conta: componente exclusivo, sem alterar os três temas do portal. Histórico fica no perfil. */
 #plz-dialog .plz-account{padding:8px 12px;background:#e8f1fa;border-bottom:1px solid #c7d9eb;color:#123254;flex-shrink:0}
 #plz-dialog .plz-account p{margin:0 0 4px;font-size:13px;line-height:1.35}
 #plz-dialog .plz-account a{text-decoration:none;font-size:13px;min-height:36px}
 #plz-dialog .plz-account [hidden]{display:none!important}
-#plz-dialog .plz-account details{font-size:13px}
-#plz-dialog .plz-account summary{font-weight:750;cursor:pointer;padding:3px 0}
-#plz-dialog #plz-history-list{max-height:132px;overflow:auto;margin-top:5px;overscroll-behavior:contain}
-#plz-dialog #plz-history-list article{padding:6px 8px;background:#fff;border-radius:7px;margin-bottom:5px;overflow-wrap:anywhere}
-#plz-dialog #plz-history-list time{font-size:11px;color:#526983}
-#plz-dialog #plz-history-list article p:first-of-type{font-weight:700}
+#plz-dialog .plz-account[data-state="signedin"]{display:flex;align-items:center;gap:10px}
+#plz-dialog .plz-account[data-state="signedin"] p{flex:1 1 auto;margin:0}
+#plz-dialog #plz-logout{flex:0 0 auto;margin:0}
+#plz-dialog .plz-logout-btn{font:750 13px/1.2 system-ui,sans-serif;min-height:36px;padding:7px 14px;border-radius:100px;border:1px solid #b90a24;background:#fff;color:#b90a24;cursor:pointer}
 #plz-dialog [disabled]{opacity:.55;cursor:not-allowed}
 
 /* Login do Portalzinho: CTA centralizado, sem alterar as outras áreas. */
