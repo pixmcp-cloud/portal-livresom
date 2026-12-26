@@ -86,3 +86,6 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 #plz-dialog #plz-history-list time{font-size:11px;color:#526983}
 #plz-dialog #plz-history-list article p:first-of-type{font-weight:700}
 #plz-dialog [disabled]{opacity:.55;cursor:not-allowed}
+
+/* Login do Portalzinho: CTA centralizado, sem alterar as outras áreas. */
+#plz-dialog #plz-login{display:flex;width:max-content;max-width:100%;margin:6px auto 0}
