@@ -93,3 +93,18 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 #pl-portalzinho .plz-art{position:relative}
 #pl-portalzinho .plz-wave-canvas{position:absolute;pointer-events:none;display:block;width:100%;height:auto;max-width:185px;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%) scale(1.22);filter:drop-shadow(0 5px 4px #18324e20)}
 #pl-portalzinho .plz-wave-canvas[hidden]{display:none}
+
+
+/* Vida discreta da arte do banner, independente do canvas de aceno. */
+@keyframes plz-banner-life{
+  0%,100%{transform:translateY(0) rotate(0)}
+  12%{transform:translateY(-2px) rotate(-2deg)}
+  26%{transform:translateY(0) rotate(.8deg)}
+  39%{transform:translateY(-3px) rotate(1.8deg)}
+  52%{transform:translateY(0) rotate(0)}
+  67%{transform:translateY(-2px) rotate(-1.4deg)}
+  81%{transform:translateY(-1px) rotate(.6deg)}
+}
+#pl-portalzinho .plz-life-figure{position:relative;display:flex;width:100%;align-items:center;justify-content:center;pointer-events:none;animation:plz-banner-life 9s ease-in-out infinite;transform-origin:50% 87%}
+#pl-portalzinho.plz-motion-paused .plz-life-figure{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#pl-portalzinho .plz-life-figure{animation:none}}

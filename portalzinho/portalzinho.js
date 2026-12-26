@@ -155,6 +155,7 @@ function endLipSync(restore=true){
 }
 function startLipSync(state){
  if(!state||state!==lipActive||!modelReady||!dialog.open||state.audio.paused||state.audio.ended)return;
+ stopAmbient();
  const clip='fala_'+state.key;
  if(!viewer.availableAnimations?.includes(clip))return;
  try{
@@ -205,8 +206,8 @@ function checkConnection(transfer=null,changed=false){
 }
 connection?.addEventListener?.('change',()=>checkConnection(null,true));
 window.addEventListener('online',()=>checkConnection(null,true));
-function visual(next){pose=next;const recording=next==='gravando';stage.classList.toggle('plz-recording',recording);still.src=new URL(recording?'preview-v8b-escuta-gravando.webp':'preview-v8b-transparente.webp',base).href;
- if(modelReady)try{viewer.variantName=recording?'Gravando':null;if(lipActive&&!lipActive.audio.paused&&!lipActive.audio.ended&&!recording){startLipSync(lipActive);return}viewer.animationName=next;viewer.play();}catch(error){console.warn('[Portalzinho] pose:',error?.message||error)}}
+function visual(next){stopAmbient();pose=next;const recording=next==='gravando';stage.classList.toggle('plz-recording',recording);still.src=new URL(recording?'preview-v8b-escuta-gravando.webp':'preview-v8b-transparente.webp',base).href;
+ if(modelReady)try{viewer.variantName=recording?'Gravando':null;if(lipActive&&!lipActive.audio.paused&&!lipActive.audio.ended&&!recording){startLipSync(lipActive);return}viewer.animationCrossfadeDuration=280;viewer.animationName=next;viewer.play();connectBlink();scheduleAmbientForPose(next);}catch(error){console.warn('[Portalzinho] pose:',error?.message||error)}}
 async function model(){
  if(modelReady)return;
  if(loading)return loading;
@@ -285,7 +286,7 @@ async function dispatch(text){
 function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent=voice.supported?voiceInstructions:voiceUnavailable;visual('idle');controls();checkConnection();const welcome=++greetingEpoch;void model().then(()=>{if(welcome===greetingEpoch&&dialog.open&&!busy&&!['permission','recording','stopping'].includes(voice.state))playOfficial('saudacao_curta')})}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>{++greetingEpoch;window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
+dialog.addEventListener('close',()=>{stopAmbient();clearMotionOffsets();++greetingEpoch;window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
 let held=null,lastPointerEnd=0,heldAt=0,tapMode=false,tapFinish=false;
 function fallbackKeyboard(){
  help.textContent='O navegador não oferece reconhecimento direto. Use o microfone do teclado, se disponível, ou escreva sua pergunta.';
@@ -327,8 +328,8 @@ action.addEventListener('click',e=>{if(!voiceAllowed()||e.detail!==0||held!==nul
 cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||!allowed()||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
  ++greetingEpoch;stopNoticeSpeech();checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)deliverAnswer(r);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){applyQuota(e?.data);msg(e?.data?.code==='model_unavailable'?e.data.text:'Não consegui consultar o Portal. Tente novamente.');input.value=q;visual('reflexivo');void syncAuth()}}finally{if(id===request){busy=false;abort=null;controls()}}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){stopNoticeSpeech();if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
-window.addEventListener('pagehide',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAmbient();clearMotionOffsets();stopNoticeSpeech();if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true);if(modelReady)visual(pose)}});
+window.addEventListener('pagehide',()=>{stopAmbient();clearMotionOffsets();window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
 
 // Movimento decorativo independente do áudio: o painel mantém o GLB real.
 const reducedMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)');
@@ -339,6 +340,66 @@ const closedEyes=new Image(),openEyes=new Image();
 if(bannerImg){closedEyes.src=bannerBlink;openEyes.src=bannerOpen}
 let blinkBag=[],blinkTimer=0,bannerVisible=true,lastBlinkDelay=0;
 let blinkScene=null,blinkMeshes=[],blinkValue=0,blinkUntil=0,blinkRAF=0;
+// Vida do rig em espera. Gestos reais existentes, apenas quando livre;
+// ação do leitor, gravação, consulta e fala sempre têm prioridade absoluta.
+let ambientTimer=0,ambientReturn=0,ambientGesture=null,ambientIndex=0;
+let motionBones=new Map(),motionOffsets=new Map();
+const ambientClips=['acenar','apresentar','acenar','ouvir'];
+function stopAmbient(){clearTimeout(ambientTimer);clearTimeout(ambientReturn);ambientTimer=0;ambientReturn=0;ambientGesture=null}
+function ambientAllowed(){return dialog.open&&modelReady&&!document.hidden&&!reducedMotion?.matches&&!busy&&!lipActive&&voice.state==='idle'&&pose==='idle'}
+function scheduleAmbientForPose(next){
+ if(reducedMotion?.matches||document.hidden||!dialog.open)return;
+ if(next==='idle'){
+  ambientTimer=setTimeout(async()=>{
+   if(!ambientAllowed()){if(dialog.open&&pose==='idle'&&!lipActive)scheduleAmbientForPose('idle');return}
+   const clip=ambientClips[ambientIndex++%ambientClips.length];if(!viewer.availableAnimations?.includes(clip)){scheduleAmbientForPose('idle');return}
+   const token={clip};ambientGesture=token;
+   try{
+    viewer.animationCrossfadeDuration=400;viewer.animationName=clip;
+    await viewer.updateComplete;
+    if(ambientGesture!==token||!ambientAllowed())return;
+    viewer.play({repetitions:1});const duration=Math.max(1.7,Math.min(5,Number(viewer.duration)||3));
+    ambientReturn=setTimeout(()=>{if(ambientGesture===token&&ambientAllowed())visual('idle')},duration*1000+300);
+   }catch{if(ambientGesture===token&&ambientAllowed())visual('idle')}
+  },4200+Math.random()*4200);
+ }else if(next==='apresentar'||next==='reflexivo'){
+  ambientReturn=setTimeout(()=>{if(dialog.open&&modelReady&&!document.hidden&&!busy&&!lipActive&&voice.state==='idle'&&pose===next)visual('idle')},next==='reflexivo'?6500:3400)
+ }
+}
+function clearMotionOffsets(){
+ for(const [bone,record] of motionOffsets){
+  // Se outro mixer já reescreveu a transformação, não desfazemos o novo valor.
+  if(Math.abs(bone.quaternion.dot(record.applied))>.9999999)bone.quaternion.copy(record.base);
+ }
+ motionOffsets.clear();
+}
+function overlayRigMotion(){
+ if(!dialog.open||!modelReady||document.hidden||reducedMotion?.matches||pose==='gravando')return;
+ const t=performance.now()/1000,activeSpeech=!!lipActive&&!lipActive.audio.paused&&!lipActive.audio.ended;
+ const subtle=pose==='reflexivo'||pose==='pensar',gesture=!!ambientGesture;
+ const strength=subtle?.35:gesture?.35:activeSpeech?.85:1;
+ const breathe=Math.sin(t*2.05),sway=Math.sin(t*1.16),look=Math.sin(t*.62),accent=Math.sin(t*2.75+.9);
+ const rad=Math.PI/180;
+ function boneMotion(name,x,y,z){
+  const b=motionBones.get(name);if(!b)return;
+  const q=b.quaternion,base=q.clone(),Q=q.constructor;
+  q.multiply(new Q(Math.sin(x*strength*rad/2),0,0,Math.cos(x*strength*rad/2)));
+  q.multiply(new Q(0,Math.sin(y*strength*rad/2),0,Math.cos(y*strength*rad/2)));
+  q.multiply(new Q(0,0,Math.sin(z*strength*rad/2),Math.cos(z*strength*rad/2)));
+  q.normalize();motionOffsets.set(b,{base,applied:q.clone()});
+ }
+ // Microgestos amplificados em repouso, sem deslocar os pés, mudar o
+ // enquadramento, alterar os visemas ou competir com a pose de escuta.
+ boneMotion('Body_Pivot',1.8*breathe,1.6*sway,3.2*sway);
+ boneMotion('Head_Trunk',3.0*accent,7.0*look,4.5*Math.sin(t*1.03+.4));
+ boneMotion('Shoulder_R',2.6*breathe,2.2*look,5.5*Math.sin(t*1.31));
+ boneMotion('Elbow_R',4.1*Math.sin(t*1.9+.5),0,2.1*sway);
+ boneMotion('Wrist_R',4.5*accent,3.0*look,7.0*Math.sin(t*1.72+.7));
+ boneMotion('Shoulder_L',2.5*Math.sin(t*1.7),1.8*sway,4.1*Math.sin(t*1.19+.8));
+ boneMotion('Elbow_L',3.6*Math.sin(t*1.48+.3),0,2.0*sway);
+ boneMotion('Wrist_L',3.8*breathe,2.2*look,5.0*Math.sin(t*1.87+.5));
+}
+
 function nextBlinkDelay(){
  if(!blinkBag.length){blinkBag=[3000,4000,5000];for(let i=blinkBag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[blinkBag[i],blinkBag[j]]=[blinkBag[j],blinkBag[i]]}
   if(blinkBag[blinkBag.length-1]===lastBlinkDelay)[blinkBag[0],blinkBag[blinkBag.length-1]]=[blinkBag[blinkBag.length-1],blinkBag[0]]}
@@ -355,12 +416,12 @@ function connectBlink(){
  const scene=key&&viewer[key];
  if(!scene||typeof scene.updateAnimation!=='function')return false;
  if(scene===blinkScene&&blinkMeshes.length)return true;
- const meshes=[];(scene.model||scene).traverse?.(o=>{if(o.morphTargetDictionary&&'piscando' in o.morphTargetDictionary&&o.morphTargetInfluences)meshes.push(o)});
+ const meshes=[];clearMotionOffsets();motionBones=new Map();(scene.model||scene).traverse?.(o=>{if(o.morphTargetDictionary&&'piscando' in o.morphTargetDictionary&&o.morphTargetInfluences)meshes.push(o);if(o.isBone&&o.name)motionBones.set(o.name,o)});
  if(!meshes.length)return false;
  blinkScene=scene;blinkMeshes=meshes;
  if(!scene.__plzBlinkHook){
   const original=scene.updateAnimation;
-  scene.updateAnimation=function(...args){const result=original.apply(this,args);if(blinkScene===this&&blinkUntil)applyBlink();return result};
+  scene.updateAnimation=function(...args){if(blinkScene===this)clearMotionOffsets();const result=original.apply(this,args);if(blinkScene===this){if(blinkUntil)applyBlink();overlayRigMotion();}return result};
   scene.__plzBlinkHook=true;
  }
  return true;
@@ -410,10 +471,11 @@ function doBlink(){
 }
 function scheduleBlink(){clearTimeout(blinkTimer);blinkTimer=setTimeout(()=>{doBlink();scheduleBlink()},nextBlinkDelay())}
 function scheduleWave(first=false){clearTimeout(waveTimer);waveTimer=setTimeout(()=>{startWave();scheduleWave()},first?7000:12000+Math.random()*6000)}
-if('IntersectionObserver' in window)new IntersectionObserver(es=>{bannerVisible=es[0].isIntersecting;if(!bannerVisible)endWave()}).observe(banner);
-dialog.addEventListener('close',()=>{stopBlink3d();scheduleWave(true)});
-banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',endWave));
-document.addEventListener('visibilitychange',()=>{if(document.hidden){endWave();stopBlink3d()}});
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{bannerVisible=es[0].isIntersecting;banner.classList.toggle('plz-motion-paused',!bannerVisible||dialog.open||document.hidden);if(!bannerVisible)endWave()}).observe(banner);
+dialog.addEventListener('close',()=>{stopBlink3d();banner.classList.toggle('plz-motion-paused',!bannerVisible||document.hidden);scheduleWave(true)});
+banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{endWave();banner.classList.add('plz-motion-paused')}));
+document.addEventListener('visibilitychange',()=>{banner.classList.toggle('plz-motion-paused',document.hidden||dialog.open||!bannerVisible);if(document.hidden){endWave();stopBlink3d()}});
 scheduleBlink();scheduleWave(true);
 }
+
 
