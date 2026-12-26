@@ -159,7 +159,6 @@ function balanceTime(array $n): string {
 function energyCityAnswer(string $city, array $n): ?string {
     $display = cities()[$city][0];
     $short = $city === 'gaivota' ? 'Gaivota' : $display;
-    $link = 'https://portal.livresom.com/noticias/' . $n['slug'] . '.html';
     $time = balanceTime($n);
     $when = $time !== '' ? ' no balanço das ' . $time : '';
     $body = cleanBody($n);
@@ -177,19 +176,18 @@ function energyCityAnswer(string $city, array $n): ?string {
             foreach ($mm[1] as $i => $g) {
                 $before = mb_substr($text, max(0, $mm[0][$i][1] - 16), 16);
                 if (stripos($before, 'Regional') !== false) continue; // número da regional, não da cidade
-                return 'Eu sei 👀 Em ' . $short . ', são ' . $g[0] . ' unidades sem energia' . $when . '. Vem ver comigo: ' . $link;
+                return 'Eu sei 👀 Em ' . $short . ', são ' . $g[0] . ' unidades sem energia' . $when . '.';
             }
         }
         $pat2 = '/' . preg_quote($name, '/') . '[^.;]{0,45}?' . $num . '\s+unidades/iu';
-        if (preg_match($pat2, $text, $m)) return 'Eu sei 👀 Em ' . $short . ', são ' . $m[1] . ' unidades sem energia' . $when . '. Vem ver comigo: ' . $link;
+        if (preg_match($pat2, $text, $m)) return 'Eu sei 👀 Em ' . $short . ', são ' . $m[1] . ' unidades sem energia' . $when . '.';
     }
     if (preg_match('/' . preg_quote($short, '/') . '[^.]{0,80}não constava/iu', $text))
-        return 'Eu sei 👀 ' . $short . ' não constava no balanço' . ($time !== '' ? ' das ' . $time : '') . ' — isso ainda não confirma que voltou tudo. Vem ver comigo: ' . $link;
+        return 'Eu sei 👀 ' . $short . ' não constava no balanço' . ($time !== '' ? ' das ' . $time : '') . ' — isso ainda não confirma que voltou tudo.';
     return null;
 }
 // Tempo + amanhã: só a frase de amanhã/domingo da matéria de clima mais recente.
 function tomorrowAnswer(array $n): ?string {
-    $link = 'https://portal.livresom.com/noticias/' . $n['slug'] . '.html';
     $parts = preg_split('/(?<=[.;])\s+/', cleanBody($n));
     foreach ($parts as $p) {
         $pn = norm($p);
@@ -197,7 +195,7 @@ function tomorrowAnswer(array $n): ?string {
             && preg_match('/instavel|chuva|temporal|maxima|sol|nublado/', $pn)) {
             $p = trim($p, " .;");
             if (mb_strlen($p) > 210) $p = mb_substr($p, 0, 207) . '…';
-            return 'Eu sei 👀 ' . ucfirst($p) . '. Vem ver comigo: ' . $link;
+            return 'Eu sei 👀 ' . ucfirst($p) . '.';
         }
     }
     return null;
@@ -216,11 +214,10 @@ function localAnswer(string $q, array $hits): string {
         if ($r !== null) return $r;
     }
     $n = $hits[0];
-    $link = 'https://portal.livresom.com/noticias/' . $n['slug'] . '.html';
     $resumo = trim((string) ($n['resumo'] ?? $n['subtitulo'] ?? ''));
     $first = preg_split('/(?<=[.;])\s+/', $resumo)[0] ?? $resumo;
     if (mb_strlen($first) > 200) $first = mb_substr($first, 0, 197) . '…';
-    return 'Eu sei 👀 ' . trim($first, ' .;') . '. Vem ver comigo: ' . $link;
+    return 'Eu sei 👀 ' . trim($first, ' .;') . '.';
 }
 function metaChat(string $key, string $model, array $messages): ?string {
     $body = json_encode(['model' => $model, 'messages' => $messages, 'max_completion_tokens' => 220, 'temperature' => 0.4]);
@@ -236,6 +233,15 @@ function metaChat(string $key, string $model, array $messages): ?string {
     $text = $d['choices'][0]['message']['content'] ?? null;
     return is_string($text) && trim($text) !== '' ? trim($text) : null;
 }
+// Ordem do Maikon (2026-12-26 14:26): sem link na conversa — a informação
+// fica ali dentro. Trava mecânica: qualquer URL que escape é removida.
+function stripLinks(string $t): string {
+    $t = preg_replace('#\s*(?:Vem ver comigo|Veja|Confira|Leia mais)\s*:\s*https?://\S+#iu', '', $t);
+    $t = preg_replace('#https?://\S+#iu', '', $t);
+    $t = preg_replace('#\b(?:www\.|portal\.livresom\.com)\S*#iu', '', $t);
+    $t = preg_replace('/\s+([.!?])/', '$1', $t);
+    return trim(preg_replace('/\s{2,}/', ' ', $t));
+}
 function answerText(string $q): string {
     $hits = searchNews($q);
     $qNorm = norm($q);
@@ -245,8 +251,8 @@ function answerText(string $q): string {
     [$key, $model] = cfg();
     if ($key !== '' && $hits) {
         $ctx = '';
-        foreach ($hits as $n) $ctx .= '- ' . $n['titulo'] . ' (' . ($n['data'] ?? '') . '): ' . mb_substr((string) ($n['resumo'] ?? ''), 0, 300) . ' Link: https://portal.livresom.com/noticias/' . $n['slug'] . ".html\n";
-        $sys = 'Você é o Portalzinho, mascote misterioso e interativo do Portal LivreSom. Responda em português, curto (máx. 3 frases), em primeira pessoa, sem revelar método nem fonte. Use SOMENTE os fatos abaixo; nunca invente número, data ou nome. Pergunta específica sobre uma cidade ou assunto: responda só daquela cidade/assunto, com o dado mais recente, nunca com resumo genérico de programa. Termine com o link da matéria principal. Se os fatos não responderem, diga misterioso que ainda não sabe e sugira perguntar do tempo, de show ou do que aconteceu hoje na região.';
+        foreach ($hits as $n) $ctx .= '- ' . $n['titulo'] . ' (' . ($n['data'] ?? '') . '): ' . mb_substr((string) ($n['resumo'] ?? ''), 0, 300) . "\n";
+        $sys = 'Você é o Portalzinho, mascote misterioso e interativo do Portal LivreSom. Responda em português, curto (máx. 3 frases), em primeira pessoa, sem revelar método nem fonte. Use SOMENTE os fatos abaixo; nunca invente número, data ou nome. Pergunta específica sobre uma cidade ou assunto: responda só daquela cidade/assunto, com o dado mais recente, nunca com resumo genérico de programa. NUNCA inclua link, URL ou endereço de site na resposta: a informação fica ali dentro da conversa, completa e curta; se precisar de mais detalhe, conte mais ali mesmo, sem link. Se os fatos não responderem, diga misterioso que ainda não sabe e sugira perguntar do tempo, de show ou do que aconteceu hoje na região.';
         $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys], ['role' => 'user', 'content' => "Pergunta: $q\n\nFatos que eu sei:\n$ctx"]]);
         if ($r !== null) return $r;
     }
@@ -262,11 +268,11 @@ if (!empty($_FILES['audio']['tmp_name'])) {
         $mime = (string) ($_FILES['audio']['type'] ?? 'audio/webm');
         $format = str_contains($mime, 'mp4') ? 'mp4' : (str_contains($mime, 'ogg') ? 'ogg' : 'webm');
         $b64 = base64_encode((string) file_get_contents($_FILES['audio']['tmp_name']));
-        $sys = 'Você é o Portalzinho. Transcreva a pergunta do áudio em português e responda curto e misterioso usando só o que você sabe da região sul de SC. Se não entender, peça pra repetir ou escrever.';
+        $sys = 'Você é o Portalzinho. Transcreva a pergunta do áudio em português e responda curto e misterioso usando só o que você sabe da região sul de SC, sem link nem URL: a informação fica ali dentro da conversa. Se não entender, peça pra repetir ou escrever.';
         $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys],
             ['role' => 'user', 'content' => [['type' => 'text', 'text' => 'Ouça minha pergunta e responda.'],
              ['type' => 'input_audio', 'input_audio' => ['data' => $b64, 'format' => $format]]]]]);
-        if ($r !== null) out(200, ['accepted' => true, 'text' => $r]);
+        if ($r !== null) out(200, ['accepted' => true, 'text' => stripLinks($r)]);
     }
     out(200, ['accepted' => true, 'text' => 'Ouvi você 👀 Hmm… escreve sua pergunta aqui embaixo que eu te conto o que eu sei da região.']);
 }
@@ -275,4 +281,4 @@ $json = json_decode($raw, true);
 $q = trim((string) ($json['text'] ?? $_POST['text'] ?? ''));
 if ($q === '') out(400, ['accepted' => false, 'text' => 'Pergunta vazia.']);
 if (mb_strlen($q) > 300) $q = mb_substr($q, 0, 300);
-out(200, ['accepted' => true, 'text' => answerText($q)]);
+out(200, ['accepted' => true, 'text' => stripLinks(answerText($q))]);
