@@ -95,7 +95,7 @@ const instagramMessage='E aí, já seguiu o Portal LivreSom no Instagram? Segue 
 let repliesThisSession=0,promoShown=false,quotaAnnounced=false;
 function announceQuota(){if(auth.state==='signedin'&&auth.count>=auth.limit&&!quotaAnnounced){quotaAnnounced=true;msg(quotaMessage)}}
 function afterReply(r){repliesThisSession++;announceQuota();if(r?.accepted===true&&r.allowPromo===true&&repliesThisSession>=4&&!promoShown&&allowed()&&navigator.onLine!==false&&!['permission','recording','stopping'].includes(voice.state)){promoShown=true;msg(instagramMessage)}}
-let auth={state:'loading',csrf:null,name:null,count:0,limit:10},authSerial=0;
+let auth={state:'loading',csrf:null,name:null,count:0,limit:25},authSerial=0;
 const voiceUnavailable='Este navegador não oferece reconhecimento de voz. Você pode escrever sua pergunta.';
 const voiceInstructions='Segure para falar e solte para enviar, ou toque para começar e toque novamente para enviar. O navegador pode reconhecer a voz online; o Portal recebe só texto.';
 function allowed(){return auth.state==='signedin'&&auth.count<auth.limit}
@@ -105,7 +105,7 @@ function authView(){
  account.dataset.state=auth.state;
  login.hidden=auth.state!=='guest';logout.hidden=auth.state!=='signedin';logoutCsrf.value=auth.csrf||'';
  if(auth.state==='signedin'){
-  accountText.replaceChildren();if(auth.name)accountText.append(document.createTextNode('👤 '+auth.name+' '));if(auth.vip){const badge=document.createElement('span');badge.className='plz-vip-badge';badge.textContent='VIP';badge.setAttribute('aria-label','Leitor VIP');accountText.append(badge,document.createTextNode(' '))}accountText.append(document.createTextNode((auth.name?'· ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.'));
+  accountText.replaceChildren();if(auth.name)accountText.append(document.createTextNode('👤 '+auth.name+' '));if(auth.vip){const badge=document.createElement('span');badge.className='plz-vip-badge';badge.textContent=auth.vipTrial?'VIP TESTE':'VIP';badge.setAttribute('aria-label',auth.vipTrial?'VIP de teste':'Leitor VIP');accountText.append(badge,document.createTextNode(' '))}else if(auth.limit===25){const badge=document.createElement('span');badge.className='plz-free-badge';badge.textContent='🆓 FREE';accountText.append(badge,document.createTextNode(' '))}accountText.append(document.createTextNode((auth.name?'· ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.'));
  }else accountText.textContent=auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
  if(auth.state==='signedin'&&!allowed())help.textContent=quotaMessage;
  else if(auth.state==='signedin'&&!voice.supported)help.textContent='Este navegador não oferece reconhecimento direto. Toque no microfone para abrir o teclado e use a voz dele, se disponível.';
@@ -113,12 +113,12 @@ function authView(){
 }
 function setAuth(data){
  if(auth.csrf&&auth.csrf!==data.csrf){window.PortalzinhoMuse?.resetContext?.();clearConversation();repliesThisSession=0;promoShown=false;quotaAnnounced=false}
- auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,vip:data.vip===true,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10};
+ auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,vip:data.vip===true,vipTrial:data.vip_trial===true,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||25};
  authView();checkConnection();if(!busy)announceQuota();
 }
 async function syncAuth(reset=false){
  const serial=++authSerial;
- if(reset){auth={state:'loading',csrf:null,count:0,limit:10};authView()}
+ if(reset){auth={state:'loading',csrf:null,count:0,limit:25};authView()}
  try{
   const data=await window.PortalzinhoMuse.history();
   if(!dialog.open||serial!==authSerial)return;
@@ -127,13 +127,13 @@ async function syncAuth(reset=false){
  }catch(e){
   if(!dialog.open||serial!==authSerial)return;
   const old=auth.state;
-  auth={state:e?.status===401?'guest':'error',csrf:null,count:0,limit:10};
+  auth={state:e?.status===401?'guest':'error',csrf:null,count:0,limit:25};
   if(old==='signedin'){window.PortalzinhoMuse?.resetContext?.();clearConversation();}authView();
  }
 }
 function applyQuota(data){if(Number.isFinite(Number(data?.daily_count))){auth.count=Number(data.daily_count);auth.limit=Number(data.daily_limit)||auth.limit;authView()}}
 function handleAuthFailure(e){
- if(e?.status===401||e?.status===403){auth={state:e.status===401?'guest':'error',csrf:null,count:0,limit:10};window.PortalzinhoMuse?.resetContext?.();clearConversation();authView();return true}
+ if(e?.status===401||e?.status===403){auth={state:e.status===401?'guest':'error',csrf:null,count:0,limit:25};window.PortalzinhoMuse?.resetContext?.();clearConversation();authView();return true}
  if(e?.status===429){applyQuota(e.data);announceQuota();visual('reflexivo');return true}
  return false
 }
@@ -299,7 +299,7 @@ async function dispatch(text){
 function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent=voice.supported?voiceInstructions:voiceUnavailable;visual('idle');controls();checkConnection();const welcome=++greetingEpoch;void model().then(()=>{if(welcome===greetingEpoch&&dialog.open&&!busy&&!['permission','recording','stopping'].includes(voice.state))playOfficial('saudacao_curta')})}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>{stopAmbient();clearMotionOffsets();++greetingEpoch;window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
+dialog.addEventListener('close',()=>{stopAmbient();clearMotionOffsets();++greetingEpoch;window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:25};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
 let held=null,lastPointerEnd=0,heldAt=0,tapMode=false,tapFinish=false;
 function fallbackKeyboard(){
  help.textContent='O navegador não oferece reconhecimento direto. Use o microfone do teclado, se disponível, ou escreva sua pergunta.';
@@ -341,8 +341,8 @@ action.addEventListener('click',e=>{if(!voiceAllowed()||e.detail!==0||held!==nul
 cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||!allowed()||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
  ++greetingEpoch;stopNoticeSpeech();checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)deliverAnswer(r);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){applyQuota(e?.data);msg(e?.data?.code==='model_unavailable'?e.data.text:'Não consegui consultar o Portal. Tente novamente.');input.value=q;visual('reflexivo');void syncAuth()}}finally{if(id===request){busy=false;abort=null;controls()}}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAmbient();clearMotionOffsets();stopNoticeSpeech();if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true);if(modelReady)visual(pose)}});
-window.addEventListener('pagehide',()=>{stopAmbient();clearMotionOffsets();window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAmbient();clearMotionOffsets();stopNoticeSpeech();if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:25};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true);if(modelReady)visual(pose)}});
+window.addEventListener('pagehide',()=>{stopAmbient();clearMotionOffsets();window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:25};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
 
 // Movimento decorativo independente do áudio: o painel mantém o GLB real.
 const reducedMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)');

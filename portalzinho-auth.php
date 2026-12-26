@@ -3,7 +3,7 @@ declare(strict_types=1);
 if(!defined('PLZ_AUTH_CONTEXT')){http_response_code(404);exit;}
 if(!defined('PLZ_VIP_CONTEXT'))define('PLZ_VIP_CONTEXT',true);
 require_once __DIR__.'/portalzinho-vip-lib.php';
-const PLZ_DAILY_LIMIT=10;
+const PLZ_DAILY_LIMIT=25;
 // Ordem do Maikon (2026-12-26): administrador tem 1000 perguntas/dia.
 // VIP/assinante autenticado: 100 perguntas por dia; sem cobrança ou promoção automática.
 const PLZ_ADMIN_DAILY_LIMIT=1000;
@@ -25,9 +25,9 @@ function plzIdentity(mixed $cfg):array {
     // (papel admin ou autor titular), sem e-mail no código.
     $isAdmin=is_array($user)&&(($user['role']??'')==='admin'||in_array($user['author']??'',['maikon','maikon-cristian'],true));
     $isEditor=is_array($user)&&(($user['role']??'')==='editor'||(($user['role']??'')==='columnist'&&is_string($user['author']??null)&&trim($user['author'])!==''));
-    $isVip=plzVipEntitled(plzPrivateBase(),$user);
+    $vipInfo=plzVipInfo(plzPrivateBase(),$user);$isVip=$vipInfo['active'];
     $limit=$isAdmin?PLZ_ADMIN_DAILY_LIMIT:($isVip?PLZ_SUBSCRIBER_DAILY_LIMIT:($isEditor?PLZ_EDITOR_DAILY_LIMIT:PLZ_DAILY_LIMIT));
-    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null,is_string($name)&&trim($name)!==''?trim($name):null,$limit,$isVip];
+    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null,is_string($name)&&trim($name)!==''?trim($name):null,$limit,$isVip,$vipInfo['trial'],$vipInfo['expires_at']];
 }
 function plzDay():string {
     return (new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->format('Y-m-d');
