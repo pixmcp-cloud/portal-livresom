@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 25 Dec 2026 18:02:04 -0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 05:04:48 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio e Balneário Gaivota: sábado (26) tem pico do calor, até 43°C no Litoral, e frente fria traz temporal à tarde</title>
+<link>https://portal.livresom.com/noticias/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.html</guid>
+<pubDate>Sat, 26 Dec 2026 05:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Clima</category>
+<category>Sombrio</category>
+<description>Boletim das 5h da Defesa Civil de Santa Catarina mantém risco muito alto para o calor intenso e prevê chuva e temporais começando pela divisa com o Rio Grande do Sul no início da tarde; INMET mantém aviso laranja de tempestade durante todo o sábado. ⏳ Validade deste alerta: sábado, 26/12/2026, com temporais previstos do início da tarde à noite e aviso laranja do Instituto Nacional de Meteorologia (INMET) válido das 0h às 23h59 de hoje; domingo (27) segue instável, com máximas de 25°C a 28°C dos Planaltos ao Litoral, segundo a Defesa Civil de Santa Catarina. Depois de domingo (27), considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-20261226.webp" length="39820" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-20261226.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Carro bate em poste e deixa praias de Passo de Torres sem luz no Natal; Ceprag restabelece energia às 13h33</title>
 <link>https://portal.livresom.com/noticias/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.html</link>
@@ -599,18 +611,6 @@
 <description>De 11 a 31 de janeiro de 2027, atendimento ao público será de segunda a sexta, das 7h às 13h; posse da nova Mesa Diretora é dia 4 de janeiro. A Câmara de Vereadores de Araranguá terá horário especial de funcionamento entre os dias 11 e 31 de janeiro de 2027, conforme estabelece a Portaria nº 074/2026.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-20261223.webp" length="50424" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota e AMESC: 19º BPM atendeu 32.670 ocorrências em 2026 e terá reforço no litoral na temporada</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao.html</guid>
-<pubDate>Wed, 23 Dec 2026 13:08:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Balneário Gaivota</category>
-<description>Balanço foi apresentado pelo comandante Marcelo Bertoncini Zanette em entrevista à Rádio Araranguá; unidade recebeu 37 policiais temporários neste ano e o reforço alcança Gaivota, Arroio do Silva e Passo de Torres. O litoral da AMESC terá reforço de policiamento durante a temporada de verão, inclusive em Balneário Gaivota, Balneário Arroio do Silva e Passo de Torres. O anúncio faz parte do balanço de 2026 do 19º Batalhão da Polícia Militar (19º BPM), apresentado pelo comandante da unidade, tenente-coronel Marcelo Bertoncini Zanette, em entrevista à Rádio Araranguá na segunda-feira (21), publicada pela emissora na terça-feira (22).</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao-20261223.webp" length="107056" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
