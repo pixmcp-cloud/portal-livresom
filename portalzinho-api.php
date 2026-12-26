@@ -143,7 +143,9 @@ function searchNews(string $q): array {
     return array_map(fn($x) => $x[2], array_slice($scored, 0, 4));
 }
 function cleanBody(array $n): string {
-    $c = (string) ($n['corpo'] ?? '');
+    $c = $n['corpo'] ?? '';
+    if (is_array($c)) $c = implode('. ', array_map(fn($x) => is_string($x) ? $x : '', $c));
+    $c = (string) $c;
     $c = str_replace(["['", "']", "', '", '\\n'], [' ', ' ', '. ', ' '], $c);
     return trim(preg_replace('/\s+/', ' ', $c));
 }
