@@ -22,7 +22,7 @@ try{
     foreach(['bootstrap.php','conta.php','google-gis.php'] as $file)if(!is_readable($base.'/'.$file))throw new RuntimeException('Sessão indisponível.');
     require $base.'/bootstrap.php';require $base.'/conta.php';require $base.'/google-gis.php';
     headers_private();ls_session($cfg);
-    [$sub,$csrf]=plzIdentity($cfg);
+    [$sub,$csrf,$plzName]=plzIdentity($cfg);
     // The session bootstrap may set headers. Explicitly preserve private JSON.
     header('Content-Type: application/json; charset=utf-8');
     header('Cache-Control: private, no-store');
@@ -30,7 +30,7 @@ try{
     if($sub===null||$csrf===null)out(401,['accepted'=>false,'logged_in'=>false,'text'=>'Pra conversar comigo, faça o login aqui!']);
     if(!$historyRequest&&(!is_string($_SERVER['HTTP_X_LS_CSRF']??null)||!hash_equals($csrf,$_SERVER['HTTP_X_LS_CSRF'])))out(403,['accepted'=>false,'text'=>'Sessão inválida. Abra o Portalzinho novamente.']);
     $logDir=plzLogDir($base,__DIR__);
-    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf]+plzLogHistory($logDir,$sub));
+    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf,'name'=>$plzName]+plzLogHistory($logDir,$sub));
 }catch(Throwable $e){out(503,['accepted'=>false,'text'=>'A conta está temporariamente indisponível.']);}
 function plzAsk(string $kind,string $question,callable $answer,?string $fixedPhrase=null):void {
     global $logDir,$sub;
