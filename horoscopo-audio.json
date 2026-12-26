@@ -1,224 +1,224 @@
 {
- "edition": "2026-12-25",
+ "edition": "2026-12-26",
  "signs": {
   "aries": {
-   "src": "/audios/horoscopo/2026-12-25/aries.mp3",
-   "seconds": 168.21,
+   "src": "/audios/horoscopo/2026-12-26/aries.mp3",
+   "seconds": 153.99,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/aries-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/aries-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/aries-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/aries-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/aries-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/aries-p3.mp4"
    ]
   },
   "touro": {
-   "src": "/audios/horoscopo/2026-12-25/touro.mp3",
-   "seconds": 173.66,
+   "src": "/audios/horoscopo/2026-12-26/touro.mp3",
+   "seconds": 142.75,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/touro-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/touro-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/touro-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/touro-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/touro-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/touro-p3.mp4"
    ]
   },
   "gemeos": {
-   "src": "/audios/horoscopo/2026-12-25/gemeos.mp3",
-   "seconds": 154.39,
+   "src": "/audios/horoscopo/2026-12-26/gemeos.mp3",
+   "seconds": 158.05,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/gemeos-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/gemeos-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/gemeos-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/gemeos-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/gemeos-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/gemeos-p3.mp4"
    ]
   },
   "cancer": {
-   "src": "/audios/horoscopo/2026-12-25/cancer.mp3",
-   "seconds": 173.42,
+   "src": "/audios/horoscopo/2026-12-26/cancer.mp3",
+   "seconds": 152.35,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/cancer-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/cancer-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/cancer-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/cancer-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/cancer-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/cancer-p3.mp4"
    ]
   },
   "leao": {
-   "src": "/audios/horoscopo/2026-12-25/leao.mp3",
-   "seconds": 157.15,
+   "src": "/audios/horoscopo/2026-12-26/leao.mp3",
+   "seconds": 149.01,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/leao-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/leao-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/leao-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/leao-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/leao-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/leao-p3.mp4"
    ]
   },
   "virgem": {
-   "src": "/audios/horoscopo/2026-12-25/virgem.mp3",
-   "seconds": 156.28,
+   "src": "/audios/horoscopo/2026-12-26/virgem.mp3",
+   "seconds": 156.64,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/virgem-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/virgem-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/virgem-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/virgem-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/virgem-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/virgem-p3.mp4"
    ]
   },
   "libra": {
-   "src": "/audios/horoscopo/2026-12-25/libra.mp3",
-   "seconds": 159.37,
+   "src": "/audios/horoscopo/2026-12-26/libra.mp3",
+   "seconds": 153.54,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/libra-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/libra-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/libra-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/libra-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/libra-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/libra-p3.mp4"
    ]
   },
   "escorpiao": {
-   "src": "/audios/horoscopo/2026-12-25/escorpiao.mp3",
-   "seconds": 162.26,
+   "src": "/audios/horoscopo/2026-12-26/escorpiao.mp3",
+   "seconds": 151.43,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/escorpiao-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/escorpiao-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/escorpiao-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/escorpiao-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/escorpiao-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/escorpiao-p3.mp4"
    ]
   },
   "sagitario": {
-   "src": "/audios/horoscopo/2026-12-25/sagitario.mp3",
-   "seconds": 160.06,
+   "src": "/audios/horoscopo/2026-12-26/sagitario.mp3",
+   "seconds": 150.47,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/sagitario-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/sagitario-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/sagitario-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/sagitario-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/sagitario-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/sagitario-p3.mp4"
    ]
   },
   "capricornio": {
-   "src": "/audios/horoscopo/2026-12-25/capricornio.mp3",
-   "seconds": 165.96,
+   "src": "/audios/horoscopo/2026-12-26/capricornio.mp3",
+   "seconds": 149.68,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/capricornio-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/capricornio-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/capricornio-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/capricornio-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/capricornio-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/capricornio-p3.mp4"
    ]
   },
   "aquario": {
-   "src": "/audios/horoscopo/2026-12-25/aquario.mp3",
-   "seconds": 165.98,
+   "src": "/audios/horoscopo/2026-12-26/aquario.mp3",
+   "seconds": 153.78,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/aquario-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/aquario-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/aquario-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/aquario-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/aquario-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/aquario-p3.mp4"
    ]
   },
   "peixes": {
-   "src": "/audios/horoscopo/2026-12-25/peixes.mp3",
-   "seconds": 160.28,
+   "src": "/audios/horoscopo/2026-12-26/peixes.mp3",
+   "seconds": 143.02,
    "status": [
-    "/videos/horoscopo-status/2026-12-25/peixes-p1.mp4",
-    "/videos/horoscopo-status/2026-12-25/peixes-p2.mp4",
-    "/videos/horoscopo-status/2026-12-25/peixes-p3.mp4"
+    "/videos/horoscopo-status/2026-12-26/peixes-p1.mp4",
+    "/videos/horoscopo-status/2026-12-26/peixes-p2.mp4",
+    "/videos/horoscopo-status/2026-12-26/peixes-p3.mp4"
    ]
   }
  },
  "amanha": {
-  "edition": "2026-12-26",
+  "edition": "2026-12-27",
   "signs": {
    "aries": {
-    "src": "/audios/horoscopo/2026-12-26/aries.mp3",
-    "seconds": 153.99,
+    "src": "/audios/horoscopo/2026-12-27/aries.mp3",
+    "seconds": 163.69,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/aries-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/aries-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/aries-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/aries-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/aries-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/aries-p3.mp4"
     ]
    },
    "touro": {
-    "src": "/audios/horoscopo/2026-12-26/touro.mp3",
-    "seconds": 142.75,
+    "src": "/audios/horoscopo/2026-12-27/touro.mp3",
+    "seconds": 167.14,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/touro-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/touro-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/touro-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/touro-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/touro-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/touro-p3.mp4"
     ]
    },
    "gemeos": {
-    "src": "/audios/horoscopo/2026-12-26/gemeos.mp3",
-    "seconds": 158.05,
+    "src": "/audios/horoscopo/2026-12-27/gemeos.mp3",
+    "seconds": 166.75,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/gemeos-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/gemeos-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/gemeos-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/gemeos-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/gemeos-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/gemeos-p3.mp4"
     ]
    },
    "cancer": {
-    "src": "/audios/horoscopo/2026-12-26/cancer.mp3",
-    "seconds": 152.35,
+    "src": "/audios/horoscopo/2026-12-27/cancer.mp3",
+    "seconds": 164.8,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/cancer-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/cancer-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/cancer-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/cancer-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/cancer-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/cancer-p3.mp4"
     ]
    },
    "leao": {
-    "src": "/audios/horoscopo/2026-12-26/leao.mp3",
-    "seconds": 149.01,
+    "src": "/audios/horoscopo/2026-12-27/leao.mp3",
+    "seconds": 164.04,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/leao-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/leao-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/leao-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/leao-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/leao-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/leao-p3.mp4"
     ]
    },
    "virgem": {
-    "src": "/audios/horoscopo/2026-12-26/virgem.mp3",
-    "seconds": 156.64,
+    "src": "/audios/horoscopo/2026-12-27/virgem.mp3",
+    "seconds": 164.8,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/virgem-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/virgem-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/virgem-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/virgem-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/virgem-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/virgem-p3.mp4"
     ]
    },
    "libra": {
-    "src": "/audios/horoscopo/2026-12-26/libra.mp3",
-    "seconds": 153.54,
+    "src": "/audios/horoscopo/2026-12-27/libra.mp3",
+    "seconds": 155.09,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/libra-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/libra-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/libra-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/libra-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/libra-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/libra-p3.mp4"
     ]
    },
    "escorpiao": {
-    "src": "/audios/horoscopo/2026-12-26/escorpiao.mp3",
-    "seconds": 151.43,
+    "src": "/audios/horoscopo/2026-12-27/escorpiao.mp3",
+    "seconds": 164.76,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/escorpiao-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/escorpiao-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/escorpiao-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/escorpiao-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/escorpiao-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/escorpiao-p3.mp4"
     ]
    },
    "sagitario": {
-    "src": "/audios/horoscopo/2026-12-26/sagitario.mp3",
-    "seconds": 150.47,
+    "src": "/audios/horoscopo/2026-12-27/sagitario.mp3",
+    "seconds": 165.77,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/sagitario-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/sagitario-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/sagitario-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/sagitario-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/sagitario-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/sagitario-p3.mp4"
     ]
    },
    "capricornio": {
-    "src": "/audios/horoscopo/2026-12-26/capricornio.mp3",
-    "seconds": 149.68,
+    "src": "/audios/horoscopo/2026-12-27/capricornio.mp3",
+    "seconds": 155.78,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/capricornio-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/capricornio-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/capricornio-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/capricornio-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/capricornio-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/capricornio-p3.mp4"
     ]
    },
    "aquario": {
-    "src": "/audios/horoscopo/2026-12-26/aquario.mp3",
-    "seconds": 153.78,
+    "src": "/audios/horoscopo/2026-12-27/aquario.mp3",
+    "seconds": 170.3,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/aquario-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/aquario-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/aquario-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/aquario-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/aquario-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/aquario-p3.mp4"
     ]
    },
    "peixes": {
-    "src": "/audios/horoscopo/2026-12-26/peixes.mp3",
-    "seconds": 143.02,
+    "src": "/audios/horoscopo/2026-12-27/peixes.mp3",
+    "seconds": 152.94,
     "status": [
-     "/videos/horoscopo-status/2026-12-26/peixes-p1.mp4",
-     "/videos/horoscopo-status/2026-12-26/peixes-p2.mp4",
-     "/videos/horoscopo-status/2026-12-26/peixes-p3.mp4"
+     "/videos/horoscopo-status/2026-12-27/peixes-p1.mp4",
+     "/videos/horoscopo-status/2026-12-27/peixes-p2.mp4",
+     "/videos/horoscopo-status/2026-12-27/peixes-p3.mp4"
     ]
    }
   }
