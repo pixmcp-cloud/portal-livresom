@@ -9,7 +9,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: private, no-store');
 header('X-Content-Type-Options: nosniff');
-header('X-Portalzinho-Revision: ember11-cota-editor-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
+header('X-Portalzinho-Revision: ember11-cotas-perfil-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
 function out(int $code, array $data): void { http_response_code($code); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
 $method=($_SERVER['REQUEST_METHOD']??'');
 $historyRequest=$method==='GET'&&($_GET['action']??'')==='history';
