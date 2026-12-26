@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T20:05:00-03:00</news:publication_date>
+      <news:title>Araranguá: vendaval deste sábado (26) destelha 6 casas, derruba 3 árvores e deixa moradores sem energia</news:title>
+      <news:keywords>Araranguá, Clima</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.html</loc>
     <news:news>
       <news:publication>
@@ -94,18 +106,6 @@
       <news:publication_date>2026-12-25T06:00:00-03:00</news:publication_date>
       <news:title>Bom dia, AMESC: Natal de sol, calor de até 35°C e temporal isolado à tarde em Sombrio e Balneário Gaivota — 25/12</news:title>
       <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:00:00-03:00</news:publication_date>
-      <news:title>Bombeiros terão ambulância extra no Morro dos Conventos, em Araranguá, de 25 de dezembro a 10 de janeiro</news:title>
-      <news:keywords>Araranguá, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>

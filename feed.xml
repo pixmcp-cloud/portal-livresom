@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:47:10 -0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 20:10:11 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Araranguá: vendaval deste sábado (26) destelha 6 casas, derruba 3 árvores e deixa moradores sem energia</title>
+<link>https://portal.livresom.com/noticias/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil.html</guid>
+<pubDate>Sat, 26 Dec 2026 20:05:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Clima</category>
+<category>Araranguá</category>
+<description>Defesa Civil e Obras atenderam ocorrências no Morro dos Conventos, Sanga da Areia, Sanga da Toca e Coloninha; família que perdeu a casa em incêndio há duas semanas teve o novo imóvel destelhado. A Defesa Civil de Araranguá e a Secretaria Municipal de Obras tiveram um sábado (26) intenso de trabalho após um forte vendaval atingir o município. No litoral, os ventos levantaram uma grande nuvem de areia e atingiram áreas como o Balneário, o Morro dos Conventos e o Paiquerê, arrastando barracas, guarda-sóis e outros objetos da faixa de areia.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp" length="114540" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>EXTRA SC — Içara: homem de cerca de 25 anos morre após passar mal e desmaiar na rua neste sábado (26)</title>
 <link>https://portal.livresom.com/noticias/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>1º termo aditivo à Ata de Registro de Preços nº 28/2026, com a Retroterra, foi assinado em 22 de dezembro e publicado nesta quarta (23) no Diário Oficial; quantitativos originais foram renovados. A Prefeitura de Sombrio prorrogou antecipadamente, por mais 12 meses, a Ata de Registro de Preços nº 28/2026, no valor de R$ 1.500.490,00. O 1º termo aditivo foi assinado na terça-feira, 22 de dezembro, pela prefeita Gislane Dias da Cunha e publicado nesta quarta-feira, 23 de dezembro, no Diário Oficial dos Municípios de Santa Catarina. A detentora da ata é a Retroterra Transporte Rodoviário e Terraplanagem Ltda.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra-20261223.webp" length="116322" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-ata-28-2026-renovada-12-meses-1-5-milhao-seixo-estradas-retroterra-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Criciúma terá 70 encaminhamentos de crédito de até R$ 5 mil para MEIs em 4 de janeiro</title>
-<link>https://portal.livresom.com/noticias/criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027.html</guid>
-<pubDate>Wed, 23 Dec 2026 14:35:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Economia</category>
-<category>Criciúma</category>
-<description>Atendimento do programa Criciúma + Crédito será na Casa do Empreendedor, das 8h às 17h, por ordem de chegada; análise de crédito é da Credisol e o encaminhamento não garante aprovação. Microempreendedores individuais de Criciúma terão 70 novos encaminhamentos para financiamento de até R$ 5 mil pelo programa Criciúma + Crédito. O atendimento será no dia 4 de janeiro de 2027, das 8h às 17h, na Casa do Empreendedor, no segundo piso do Paço Municipal Marcos Rovaris, conforme a Prefeitura de Criciúma. Os encaminhamentos serão destinados aos primeiros interessados que comparecerem, por ordem de chegada.</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027-20261223.webp" length="77824" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -35,6 +35,54 @@
     "fixado": true
   },
   {
+    "slug": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil",
+    "titulo": "Araranguá: vendaval deste sábado (26) destelha 6 casas, derruba 3 árvores e deixa moradores sem energia",
+    "subtitulo": "Defesa Civil e Obras atenderam ocorrências no Morro dos Conventos, Sanga da Areia, Sanga da Toca e Coloninha; família que perdeu a casa em incêndio há duas semanas teve o novo imóvel destelhado",
+    "resumo": "Vendaval deste sábado (26) em Araranguá provocou seis destelhamentos, três quedas de árvores e falta de energia por várias horas, segundo a Defesa Civil municipal",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Clima",
+    "categoria_key": "clima",
+    "data": "2026-12-26",
+    "hora": "20:05",
+    "imagem": "ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto: Defesa Civil de Araranguá/divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Árvore arrancada pelo vendaval caída sobre uma casa em Araranguá, em foto da Defesa Civil municipal",
+    "fonte_nome": "Defesa Civil de Araranguá, 26/12/2026",
+    "fontes": [
+      {
+        "titulo": "Defesa Civil de Araranguá: balanço das ocorrências do vendaval de sábado, 26/12/2026",
+        "slug_curto": "VENTO2026-15"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 472,
+    "label": "🌬️ Araranguá · 26/12, 20:05",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil.mp3",
+    "corpo": [
+      "A Defesa Civil de Araranguá e a Secretaria Municipal de Obras tiveram um sábado (26) intenso de trabalho após um forte vendaval atingir o município. No litoral, os ventos levantaram uma grande nuvem de areia e atingiram áreas como o Balneário, o Morro dos Conventos e o Paiquerê, arrastando barracas, guarda-sóis e outros objetos da faixa de areia.",
+      "Foi o segundo vendaval em três dias na cidade. Ainda na quarta-feira (24), véspera de Natal, um primeiro vendaval já havia causado transtornos e falta de energia em bairros como Sanga da Areia e Morro dos Conventos. Neste sábado (26), o vento voltou a derrubar árvores e postes, deixando moradores sem energia elétrica por várias horas.",
+      "As equipes registraram seis destelhamentos nas comunidades de Morro dos Conventos, Sanga da Areia, Sanga da Toca e Coloninha. Também foram contabilizadas três quedas de árvores, uma delas sobre uma residência, nos bairros Polícia Rodoviária, Santa Bárbara e Vila São José. Na Baixadinha, foram recebidas três solicitações de vistoria por risco de queda de árvores.",
+      "Entre as ocorrências, chamou a atenção o destelhamento de uma casa cuja família havia perdido a antiga residência em um incêndio há pouco mais de duas semanas. O novo imóvel, construído com a ajuda de amigos, foi parcialmente atingido pelo vendaval deste sábado.",
+      "Segundo o coordenador da Defesa Civil de Araranguá, Alexandre Pereira, as equipes seguem de plantão e as ocorrências podem ser comunicadas pelo telefone 199, da Defesa Civil, ou pelo 193, do Corpo de Bombeiros. A orientação é não se aproximar de fio caído, poste inclinado ou árvore com risco de queda e acionar o atendimento de emergência.",
+      "Serviço — onde: Araranguá (SC), com ocorrências no Morro dos Conventos, Sanga da Areia, Sanga da Toca, Coloninha, Polícia Rodoviária, Santa Bárbara, Vila São José e Baixadinha; quando: sábado (26), após vendaval também na véspera de Natal (24); emergência: Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193. Esta matéria será atualizada na mesma página com o balanço final das equipes.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Araranguá. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro",
     "titulo": "EXTRA SC — Içara: homem de cerca de 25 anos morre após passar mal e desmaiar na rua neste sábado (26)",
     "subtitulo": "Ocorrência foi por volta das 11h30 na rua Lúcia de Lucca, no Jardim Silvana, em meio a sensação térmica próxima dos 50°C; identidade e causa da morte ainda não foram confirmadas oficialmente",
