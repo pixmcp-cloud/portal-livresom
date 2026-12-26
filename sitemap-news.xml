@@ -240,40 +240,4 @@
       <news:keywords>Araranguá, Saúde</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/alerta-antes-ligar-carro-verifique-criancas-perto-rodas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:15:00-03:00</news:publication_date>
-      <news:title>⚠️ Alerta: antes de ligar o carro, verifique se há criança perto das rodas</news:title>
-      <news:keywords>Região, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-decreto-reconhece-crise-bananicultura-180-dias-sem-suspender-dividas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:05:00-03:00</news:publication_date>
-      <news:title>São João do Sul: decreto reconhece crise da bananicultura por 180 dias, sem suspender dívidas dos produtores</news:title>
-      <news:keywords>São João do Sul, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-contrato-ampliacao-cafe-colonial-parque-eventos-266-mil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:03:00-03:00</news:publication_date>
-      <news:title>Santa Rosa do Sul: contrato de R$ 266 mil vai ampliar o Café Colonial do Parque Municipal de Eventos</news:title>
-      <news:keywords>Santa Rosa do Sul, Cidade</news:keywords>
-    </news:news>
-  </url>
 </urlset>
