@@ -120,4 +120,60 @@ form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.
  checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)msg(r.text);visual('apresentar')}catch{if(id===request&&dialog.open&&!signal.aborted){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}});
 window.addEventListener('pagehide',()=>{stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
+
+// Piscada natural (ordem do Maikon, 26/12/2026): intervalos variando entre 3, 4 e 5
+// segundos, sem repetir o mesmo intervalo em sequência. No banner (imagem estática)
+// troca rápida para a variante de olhos fechados; no painel usa o morph "piscando"
+// do GLB oficial (os clips não piscam: peso zerado nos 8 estados). Não interfere em
+// aceno, giro nem estados; respeita prefers-reduced-motion e pausa com a aba oculta.
+const reducedMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)');
+const bannerImg=banner.querySelector('.plz-art img');
+const bannerOpen=bannerImg?.getAttribute('src');
+const bannerBlink=new URL('./capa-piscando.webp',base).href;
+if(bannerImg){const pre=new Image();pre.src=bannerBlink}
+let blinkBag=[],blinkTimer=0,bannerVisible=true,morphMeshes=null,morphViewer=null,lastBlinkDelay=0;
+function nextBlinkDelay(){
+ if(!blinkBag.length){blinkBag=[3000,4000,5000];for(let i=blinkBag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[blinkBag[i],blinkBag[j]]=[blinkBag[j],blinkBag[i]]}
+  if(blinkBag[blinkBag.length-1]===lastBlinkDelay)[blinkBag[0],blinkBag[blinkBag.length-1]]=[blinkBag[blinkBag.length-1],blinkBag[0]]}
+ lastBlinkDelay=blinkBag.pop();return lastBlinkDelay;
+}
+function findMorphMeshes(){
+ if(morphViewer===viewer&&morphMeshes?.length)return morphMeshes;
+ morphViewer=viewer;morphMeshes=[];
+ if(!viewer)return morphMeshes;
+ const seen=new Set(),stack=[];
+ const push=v=>{if(v&&typeof v==='object'&&!seen.has(v)){seen.add(v);stack.push(v)}};
+ for(const sym of Object.getOwnPropertySymbols(viewer)){try{push(viewer[sym])}catch{}}
+ try{push(viewer.model)}catch{}
+ let guard=0;
+ while(stack.length&&guard++<6000){
+  const o=stack.pop();
+  if(o.morphTargetDictionary&&'piscando' in o.morphTargetDictionary&&Array.isArray(o.morphTargetInfluences)){morphMeshes.push(o);continue}
+  if(Array.isArray(o.children))for(const c of o.children)push(c);
+  for(const k of ['scene','model','_model','pivot','gltf','root'])try{push(o[k])}catch{}
+ }
+ return morphMeshes;
+}
+function blink3d(){
+ const meshes=findMorphMeshes();if(!meshes.length)return;
+ const start=performance.now(),dur=200;
+ const apply=()=>{
+  const t=(performance.now()-start)/dur;
+  const v=t>=1?0:Math.sin(Math.PI*t);
+  for(const m of meshes)m.morphTargetInfluences[m.morphTargetDictionary.piscando]=v;
+  if(t>=1)clearInterval(iv);
+ };
+ const iv=setInterval(apply,16);apply();
+}
+function doBlink(){
+ if(document.hidden||reducedMotion?.matches)return;
+ if(dialog.open){if(modelReady)blink3d()}
+ else if(bannerVisible&&bannerImg&&bannerOpen){
+  bannerImg.src=bannerBlink;
+  setTimeout(()=>{if(!dialog.open)bannerImg.src=bannerOpen},140);
+ }
+}
+function scheduleBlink(){clearTimeout(blinkTimer);blinkTimer=setTimeout(()=>{doBlink();scheduleBlink()},nextBlinkDelay())}
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{bannerVisible=es[0].isIntersecting}).observe(banner);
+scheduleBlink();
 }
