@@ -248,23 +248,10 @@ function render({state:s,text,reason}){cancelAnimationFrame(raf);if(s!=='recordi
  else {tapMode=false;status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent=voice.supported?voiceInstructions:voiceUnavailable;if(!busy)visual('idle')}
 }
 const voice=new BrowserSpeechCapture({Recognition:window.SpeechRecognition||window.webkitSpeechRecognition,onState:render,onPreview:text=>{if(!dialog.open||voice.state!=='recording')return;if(voice.ended){stopHaptics();status.textContent='Escuta concluída';help.textContent=text?(tapMode?'Toque para enviar: ':'Solte para enviar: ')+text:'Nenhuma fala reconhecida. Finalize e tente novamente.';visual('gravando')}else if(text)help.textContent='Reconhecendo: '+text+(tapMode?' · Toque para enviar.':'')}});
-const replyNotices=[
- 'Escrevi sua resposta aqui embaixo.',
- 'Tá aí a sua resposta!',
- 'Respondi você. Está aqui embaixo.',
- 'A resposta é essa aí.',
- 'Claro, respondido!',
- 'Prontinho, deixei a resposta aqui.',
- 'Olha só, a resposta está logo aqui.',
- 'Já te respondi aqui embaixo.',
- 'Pode conferir, escrevi tudo aqui.',
- 'Aqui está o que eu sei sobre isso.',
- 'Deixei tudinho por escrito aqui.'
-];
-let replyNoticeCursor=0;
+// Sem balao de processo — ordem do Maikon 2026-12-26 17:11: a resposta vai direto no balao.
 function deliverAnswer(reply){
- const text=reply.text,phrase=replyNotices[replyNoticeCursor++%replyNotices.length];
- msg(phrase);msg(text);
+ const text=reply.text;
+ msg(text);
  // Existing approved Tibble Tink recordings only. Do not substitute a generic TTS voice.
  const fixed=reply.fixedPhrase, normalized=normalizeVoice(text);
  if(fixed&&officialClips[fixed]&&normalizeVoice(officialClips[fixed].text)===normalized){playOfficial(fixed);return}
