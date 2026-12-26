@@ -24,7 +24,7 @@ function render({state:s,blob,reason}){cancelAnimationFrame(raf);wave.hidden=s!=
  else if(s==='stopping'){status.textContent='Finalizando…';action.textContent='Aguarde…';visual('pensar')}
  else if(s==='ready'){void dispatch(blob)}
  else if(s==='error'){status.textContent='Microfone desligado';action.textContent='🎙 Gravar novamente';help.textContent=reason;visual('reflexivo')}
- else {status.textContent='Microfone desligado';action.textContent='🎙 Gravar voz';clock.textContent='00:00';help.textContent=window.PortalzinhoMuse?.sendVoice?'Ao parar, a pergunta segue diretamente.':'Modo de demonstração: a API da Muse ainda será conectada; sua voz não será transmitida.';if(!busy)visual('idle')}
+ else {status.textContent='Microfone desligado';action.textContent='🎙 Gravar voz';clock.textContent='00:00';help.textContent='Fala comigo… eu sei 👀 Toque em 🎙 Gravar voz quando quiser falar, ou escreva sua pergunta.';if(!busy)visual('idle')}
 }
 const voice=new VoiceCapture({mediaDevices:navigator.mediaDevices,Recorder:window.MediaRecorder,AudioContext:window.AudioContext||window.webkitAudioContext,onState:render});
 async function dispatch(audio){if(busy||!dialog.open)return;busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;status.textContent='Processando sua pergunta';action.textContent='Aguarde…';visual('pensar');const sent=msg('🎙 Pergunta por voz',true);let result;try{result=await sendVoiceDirect(audio,{transport:window.PortalzinhoMuse?.sendVoice,signal})}catch{result={status:'error'}}
@@ -32,7 +32,7 @@ async function dispatch(audio){if(busy||!dialog.open)return;busy=true;controls()
  if(result.status==='sent'){sent.textContent='🎙 Pergunta enviada';status.textContent='Pergunta enviada';help.textContent='Áudio encaminhado diretamente.';visual('apresentar');if(result.reply?.text)msg(result.reply.text)}
  else {sent.textContent='🎙 Pergunta não enviada';status.textContent=result.status==='not_connected'?'API ainda desconectada':'Falha no envio';help.textContent=result.status==='not_connected'?'Sua voz foi capturada, mas não transmitida. A Muse ainda vai conectar a API.':'Não consegui enviar. Tente novamente.';msg(help.textContent);visual('reflexivo')}
 }
-function open(){if(dialog.open)return;dialog.showModal();if(!window.PortalzinhoMuse?.sendVoice)help.textContent='Demonstração: a API da Muse ainda não está conectada. Nenhuma gravação será transmitida.';void model();void voice.start()}
+function open(){if(dialog.open)return;dialog.showModal();voice.cancel(false);status.textContent='Microfone desligado';action.textContent='🎙 Gravar voz';clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Fala comigo… eu sei 👀 Toque em 🎙 Gravar voz quando quiser falar, ou escreva sua pergunta.';visual('idle');controls();void model()}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
