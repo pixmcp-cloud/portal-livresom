@@ -1,0 +1,737 @@
+{
+  "method": "Provider word alignment with Portuguese viseme approximation and original PCM envelope; synchronized by audio clock",
+  "original_bytes": 2052416,
+  "final_bytes": 2641872,
+  "original_animations": 8,
+  "mouth_animations": 38,
+  "records": [
+    {
+      "key": "saudacao",
+      "file": "01_saudacao.mp3",
+      "duration": 5.1461,
+      "aligned_words": 13,
+      "frames": 212,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 136,
+      "sha256": "630f2af00922187775094510cccd4e9bc3ceadf822f992d4cd46d756f00e24ef"
+    },
+    {
+      "key": "conexao_lenta",
+      "file": "02_conexao_lenta.mp3",
+      "duration": 5.7208,
+      "aligned_words": 15,
+      "frames": 248,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 162,
+      "sha256": "a0228757e0018d11efe202edcfc1bcb2d50ae927f7dda4b84661894a5bc152e8"
+    },
+    {
+      "key": "nao_sabe",
+      "file": "03_nao_sabe.mp3",
+      "duration": 5.2506,
+      "aligned_words": 14,
+      "frames": 211,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 147,
+      "sha256": "aff0df5827b05dc9639bb5e4e3d56037db07200f5f083985171f2b6e68484806"
+    },
+    {
+      "key": "limite_diario",
+      "file": "04_limite_diario.mp3",
+      "duration": 4.6759,
+      "aligned_words": 14,
+      "frames": 190,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 129,
+      "sha256": "fd9662b6eb536fc98cd84165d8236080eff8e17b5ad0e8328e62c08c483a4851"
+    },
+    {
+      "key": "despedida",
+      "file": "05_despedida.mp3",
+      "duration": 3.7094,
+      "aligned_words": 9,
+      "frames": 148,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 80,
+      "sha256": "07e7304341584495910666359adc69033c7499ffd56bdc897015529fa4bfe931"
+    },
+    {
+      "key": "gravacao_encerrada",
+      "file": "07_gravacao_encerrada.mp3",
+      "duration": 1.9592,
+      "aligned_words": 3,
+      "frames": 81,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 39,
+      "sha256": "49255dc795407a03229e7eea6fbaa7f065071355c0ea7bd68fae02b25de08afd"
+    },
+    {
+      "key": "pensando",
+      "file": "08_pensando.mp3",
+      "duration": 3.3959,
+      "aligned_words": 6,
+      "frames": 124,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 86,
+      "sha256": "9fe7dd6c7cad78799e2882d22ea48db3b9c66b3f0300c386499ff420c9f24a79"
+    },
+    {
+      "key": "pesquisando",
+      "file": "09_pesquisando.mp3",
+      "duration": 3.0041,
+      "aligned_words": 7,
+      "frames": 139,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 77,
+      "sha256": "8a6ab71a29e50a971dd3843d455db923d8be4e45ff98ec79cdadf0fe25b3cb75"
+    },
+    {
+      "key": "achou_resposta",
+      "file": "10_achou_resposta.mp3",
+      "duration": 3.0824,
+      "aligned_words": 7,
+      "frames": 116,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 80,
+      "sha256": "5a864d6c04de8fbe6a02f83c69852a95c91379b3febecdd8fbbb72768b102f1c"
+    },
+    {
+      "key": "ainda_pesquisando",
+      "file": "11_ainda_pesquisando.mp3",
+      "duration": 3.0824,
+      "aligned_words": 8,
+      "frames": 128,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 80,
+      "sha256": "5eb24b51936a9d3516ddd877c88ac7f4a1b02c50a7bf5c538d3522c19baebb11"
+    },
+    {
+      "key": "audio_incompreensivel",
+      "file": "12_audio_incompreensivel.mp3",
+      "duration": 4.2841,
+      "aligned_words": 7,
+      "frames": 181,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 104,
+      "sha256": "e78a024e5bcc2a7e8c36eeb94b29f06d1b6800cff2449e1dbd56fc92f13e55f5"
+    },
+    {
+      "key": "gravacao_curta",
+      "file": "13_gravacao_curta.mp3",
+      "duration": 4.5192,
+      "aligned_words": 10,
+      "frames": 180,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 116,
+      "sha256": "856c65a86bd20c4d0c5c57609004a0d68de78dc31e2655c058bcaffe6b994468"
+    },
+    {
+      "key": "microfone_bloqueado",
+      "file": "14_microfone_bloqueado.mp3",
+      "duration": 8.4376,
+      "aligned_words": 21,
+      "frames": 397,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 260,
+      "sha256": "1ed1f829a6deb37e1136fd518cd4ced604d7e6200e86558bb12e65f15318693b"
+    },
+    {
+      "key": "offline",
+      "file": "15_offline.mp3",
+      "duration": 4.9894,
+      "aligned_words": 10,
+      "frames": 203,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 130,
+      "sha256": "1e0f75ebc4092d7d46c7d4cbe26d2962b98172e8ef2bf393b5a5085115914f26"
+    },
+    {
+      "key": "erro_temporario",
+      "file": "16_erro_temporario.mp3",
+      "duration": 3.8661,
+      "aligned_words": 10,
+      "frames": 166,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 105,
+      "sha256": "1d2d007153c2124e642d0a3913610b27c0bfebf4ccbcbfe42ad522410bbaf1e6"
+    },
+    {
+      "key": "conexao_restaurada",
+      "file": "17_conexao_restaurada.mp3",
+      "duration": 2.2727,
+      "aligned_words": 4,
+      "frames": 87,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 54,
+      "sha256": "c4c1b1a528fb332f9fab36301efd868e22a04042a97e840353b4a533d312ec18"
+    },
+    {
+      "key": "pedir_clareza",
+      "file": "18_pedir_clareza.mp3",
+      "duration": 3.5527,
+      "aligned_words": 7,
+      "frames": 134,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 97,
+      "sha256": "0b3773b362b5c6496595e1965028b689e1a878785448b26e6e64760ba3e3b9d9"
+    },
+    {
+      "key": "perguntar_cidade",
+      "file": "19_perguntar_cidade.mp3",
+      "duration": 2.8473,
+      "aligned_words": 8,
+      "frames": 127,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 84,
+      "sha256": "e075b7f7abec3821029c0a5c5645fd4f1ba462818ff7efbb6b362cf800a3bc1d"
+    },
+    {
+      "key": "noticia_positiva",
+      "file": "20_noticia_positiva.mp3",
+      "duration": 2.4294,
+      "aligned_words": 5,
+      "frames": 92,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 56,
+      "sha256": "3a107a913c614417c3a3afdd92e0197a2dcf3194d123fd760bb7dc9a88a5eb58"
+    },
+    {
+      "key": "noticia_delicada",
+      "file": "21_noticia_delicada.mp3",
+      "duration": 3.7094,
+      "aligned_words": 6,
+      "frames": 153,
+      "visemes": [
+        "A",
+        "E",
+        "I",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 100,
+      "sha256": "84b80a8dfbc8a6d5304e1d221dc79ee085c9f445d0180e45736ac1b2f0eefc52"
+    },
+    {
+      "key": "noticia_urgente",
+      "file": "22_noticia_urgente.mp3",
+      "duration": 3.631,
+      "aligned_words": 7,
+      "frames": 158,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 90,
+      "sha256": "51888e7c3a99128cef25428b1478590a51b30ee5ea51203c817c4352fcebe430"
+    },
+    {
+      "key": "sem_confirmacao",
+      "file": "23_sem_confirmacao.mp3",
+      "duration": 3.0824,
+      "aligned_words": 7,
+      "frames": 150,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 98,
+      "sha256": "3b6f8a24c4a06637359de3c32c437d6b101e7ae0bf10882e414dc572c975d10b"
+    },
+    {
+      "key": "agradecimento",
+      "file": "24_agradecimento.mp3",
+      "duration": 3.3176,
+      "aligned_words": 5,
+      "frames": 137,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 85,
+      "sha256": "f03879caa774d567e9349322799059a84202e17a8c21143e29a746eb8b6e3998"
+    },
+    {
+      "key": "outra_pergunta",
+      "file": "25_outra_pergunta.mp3",
+      "duration": 2.6906,
+      "aligned_words": 8,
+      "frames": 101,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 63,
+      "sha256": "43f2975a69c7fc41fa078b068b68d2d2ce5706bf1a998bb0ec5f489840bd07a7"
+    },
+    {
+      "key": "voz_restaurada",
+      "file": "26_voz_restaurada.mp3",
+      "duration": 3.7094,
+      "aligned_words": 9,
+      "frames": 164,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 115,
+      "sha256": "6fd23b5f0874e7109a5f984333ec5d977dbda970ffe576614299eef5194e15b1"
+    },
+    {
+      "key": "gravacao_cancelada",
+      "file": "27_gravacao_cancelada.mp3",
+      "duration": 3.1608,
+      "aligned_words": 8,
+      "frames": 134,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 77,
+      "sha256": "c030d03fe4aa35a562b51021b42e6b4a8c46a4f2b68bde62a9bc39c605888bb2"
+    },
+    {
+      "key": "audio_silencioso",
+      "file": "28_audio_silencioso.mp3",
+      "duration": 3.7878,
+      "aligned_words": 8,
+      "frames": 157,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 114,
+      "sha256": "4635c9289990acd2b194499e06324444ecf22ba08eeb1c8a91d91690bd146f99"
+    },
+    {
+      "key": "limite_gravacao",
+      "file": "29_limite_gravacao.mp3",
+      "duration": 4.5976,
+      "aligned_words": 12,
+      "frames": 203,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 134,
+      "sha256": "57f668c88d22ab408e71303b237c933e9a1601ae9ef85e77f4d7003ab2bc6bb3"
+    },
+    {
+      "key": "sem_noticia_nova",
+      "file": "30_sem_noticia_nova.mp3",
+      "duration": 3.4743,
+      "aligned_words": 8,
+      "frames": 152,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 106,
+      "sha256": "a5d00367641aee4e90c92fc43cdf37b7a9740620b50e218107696e7d7353b1c4"
+    },
+    {
+      "key": "noticia_antiga",
+      "file": "31_noticia_antiga.mp3",
+      "duration": 5.0678,
+      "aligned_words": 12,
+      "frames": 218,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 131,
+      "sha256": "30d503a1ed00b54f1207da38a0eebab2b316ba9641685829cb30eca87520a94d"
+    },
+    {
+      "key": "fonte_materia",
+      "file": "32_fonte_materia.mp3",
+      "duration": 4.4408,
+      "aligned_words": 11,
+      "frames": 195,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 105,
+      "sha256": "8a979fc880ffc5b87f1d0bff52de366a8dd8ed7609feedbf1a10a5dda50b77a5"
+    },
+    {
+      "key": "resposta_interrompida",
+      "file": "33_resposta_interrompida.mp3",
+      "duration": 3.2392,
+      "aligned_words": 6,
+      "frames": 132,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O"
+      ],
+      "nonrest_frames": 79,
+      "sha256": "c689d0f2538af58bc35bbaf69a6d5e14359dc2a0fc936e93445ff04164bc0b21"
+    },
+    {
+      "key": "brasil_mundo",
+      "file": "34_brasil_mundo.mp3",
+      "duration": 7.7061,
+      "aligned_words": 22,
+      "frames": 345,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 227,
+      "sha256": "1abe800017be1136f2780b603057a4397b46f0510778c8946381e625f2db342a"
+    },
+    {
+      "key": "retorno_chat",
+      "file": "35_retorno_chat.mp3",
+      "duration": 3.1608,
+      "aligned_words": 9,
+      "frames": 147,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 88,
+      "sha256": "24d32b54119fd0020cf8ce842f1d9f9ffeaeec6c2835dbfa8a26194c7f8d9e29"
+    },
+    {
+      "key": "melhor_portal",
+      "file": "36_melhor_portal.mp3",
+      "duration": 6.5306,
+      "aligned_words": 17,
+      "frames": 288,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 173,
+      "sha256": "6eb6657a9e792f00c4a9ad5e90d21417a8a6a744ef77ef5b7566836632e09867"
+    },
+    {
+      "key": "concorrencia",
+      "file": "37_concorrencia.mp3",
+      "duration": 7.6278,
+      "aligned_words": 20,
+      "frames": 329,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 223,
+      "sha256": "5efa8b09b9d8482d4714434a85cc3f36b794f1ce35b18c00fb4b63c003b99421"
+    },
+    {
+      "key": "login_obrigatorio",
+      "file": "38_login_obrigatorio.mp3",
+      "duration": 5.4073,
+      "aligned_words": 14,
+      "frames": 223,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "I",
+        "L",
+        "MBP",
+        "O",
+        "SZ",
+        "U"
+      ],
+      "nonrest_frames": 136,
+      "sha256": "504cffebcabc35ac7db5a0425e7c2e84365b632b45a52549ad41212ffc442e96"
+    },
+    {
+      "key": "saudacao_curta",
+      "file": "39_saudacao_curta.mp3",
+      "duration": 2.2727,
+      "aligned_words": 6,
+      "frames": 86,
+      "visemes": [
+        "A",
+        "E",
+        "FV",
+        "L",
+        "MBP",
+        "O",
+        "SZ"
+      ],
+      "nonrest_frames": 55,
+      "sha256": "c0627e524ce2b630f28ac4dc74770ecdf3b090a80af6b17f144e8c84fce1a869"
+    }
+  ]
+}
