@@ -7,7 +7,7 @@ const stage=$('plz-stage'),still=$('plz-still'),note=$('plz-model-note'),message
 const ctx=wave.getContext('2d');let viewer=null,modelReady=false,loading=null,raf=0,request=0,abort=null,busy=false,pose='idle';
 const base=new URL('./',import.meta.url);
 function msg(text,user=false){const p=document.createElement('p');p.className='plz-msg'+(user?' plz-msg-user':'');p.textContent=text;messages.append(p);messages.scrollTop=messages.scrollHeight;return p}
-function visual(next){pose=next;const recording=next==='gravando';stage.classList.toggle('plz-recording',recording);still.src=new URL(recording?'preview-v7-transparente-gravando.webp':'preview-v7-transparente.webp',base).href;
+function visual(next){pose=next;const recording=next==='gravando';stage.classList.toggle('plz-recording',recording);still.src=new URL(recording?'preview-v8b-escuta-gravando.webp':'preview-v8b-transparente.webp',base).href;
  if(modelReady){viewer.variantName=recording?'Gravando':null;viewer.animationName=next;viewer.play();}}
 async function model(){
  if(modelReady)return;
@@ -24,7 +24,7 @@ async function model(){
   // above it until the actual GLB fires load.
   viewer.setAttribute('loading','eager');viewer.setAttribute('reveal','auto');viewer.classList.add('plz-loading');viewer.style.visibility='visible';
   let timeout;const loaded=new Promise((ok,no)=>{viewer.addEventListener('load',ok,{once:true});viewer.addEventListener('error',e=>no(new Error(e.detail?.type||'Falha na malha 3D')),{once:true})});
-  stage.prepend(viewer);viewer.src=new URL('./portalzinho-oficial-v7.glb',base).href;
+  stage.prepend(viewer);viewer.src=new URL('./portalzinho-oficial-v8b.glb',base).href;
   try{await Promise.race([loaded,new Promise((_,reject)=>{timeout=setTimeout(()=>reject(new Error('Tempo de carregamento')),35000)})])}finally{clearTimeout(timeout)}
   await viewer.updateComplete;viewer.jumpCameraToGoal();modelReady=true;viewer.classList.remove('plz-loading');still.hidden=true;note.textContent='3D real · arraste para girar';if(dialog.open)visual(pose);else viewer.pause();
  }catch(error){console.warn('[Portalzinho] Carregamento 3D:',error?.message||error);viewer?.remove();viewer=null;modelReady=false;still.hidden=false;note.textContent='Prévia estática · tentar 3D novamente';note.classList.add('plz-retry');note.setAttribute('role','button');note.setAttribute('tabindex','0')}
