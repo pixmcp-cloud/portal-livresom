@@ -18,7 +18,7 @@ async function model(){
   const probe=document.createElement('canvas');const gl=probe.getContext('webgl2',{failIfMajorPerformanceCaveat:false});if(!gl)throw new Error('WebGL2 não disponível');gl.getExtension('WEBGL_lose_context')?.loseContext();
   await import('./model-viewer.min.js');await customElements.whenDefined('model-viewer');
   const MV=customElements.get('model-viewer');MV.meshoptDecoderLocation=new URL('./meshopt_decoder.js',base).href;
-  viewer=document.createElement('model-viewer');viewer.setAttribute('alt','Portalzinho 3D articulado');viewer.setAttribute('camera-controls','');viewer.setAttribute('interaction-prompt','none');viewer.setAttribute('environment-image','neutral');viewer.setAttribute('shadow-intensity','0');viewer.setAttribute('camera-orbit','0deg 75deg auto');viewer.setAttribute('field-of-view','34deg');
+  viewer=document.createElement('model-viewer');viewer.setAttribute('alt','Portalzinho 3D articulado');viewer.setAttribute('camera-controls','');viewer.setAttribute('interaction-prompt','none');viewer.setAttribute('environment-image','neutral');viewer.setAttribute('shadow-intensity','0');viewer.setAttribute('camera-orbit','0deg 75deg 140%');viewer.setAttribute('min-camera-orbit','auto 65deg 140%');viewer.setAttribute('max-camera-orbit','auto 105deg 180%');viewer.setAttribute('camera-target','auto auto auto');viewer.setAttribute('field-of-view','40deg');viewer.setAttribute('min-field-of-view','40deg');viewer.setAttribute('max-field-of-view','40deg');viewer.setAttribute('disable-zoom','');viewer.setAttribute('disable-pan','');viewer.setAttribute('disable-tap','');
   // A lazy viewer set to display:none cannot become visible to start loading. Give it
   // dimensions immediately and request eager loading; preserve the transparent fallback
   // above it until the actual GLB fires load.
@@ -26,7 +26,7 @@ async function model(){
   let timeout;const loaded=new Promise((ok,no)=>{viewer.addEventListener('load',ok,{once:true});viewer.addEventListener('error',e=>no(new Error(e.detail?.type||'Falha na malha 3D')),{once:true})});
   stage.prepend(viewer);viewer.src=new URL('./portalzinho-oficial-v7.glb',base).href;
   try{await Promise.race([loaded,new Promise((_,reject)=>{timeout=setTimeout(()=>reject(new Error('Tempo de carregamento')),35000)})])}finally{clearTimeout(timeout)}
-  modelReady=true;viewer.classList.remove('plz-loading');still.hidden=true;note.textContent='3D real · arraste para girar';if(dialog.open)visual(pose);else viewer.pause();
+  await viewer.updateComplete;viewer.jumpCameraToGoal();modelReady=true;viewer.classList.remove('plz-loading');still.hidden=true;note.textContent='3D real · arraste para girar';if(dialog.open)visual(pose);else viewer.pause();
  }catch(error){console.warn('[Portalzinho] Carregamento 3D:',error?.message||error);viewer?.remove();viewer=null;modelReady=false;still.hidden=false;note.textContent='Prévia estática · tentar 3D novamente';note.classList.add('plz-retry');note.setAttribute('role','button');note.setAttribute('tabindex','0')}
  finally{loading=null}})();return loading
 }
@@ -54,7 +54,7 @@ async function dispatch(audio){if(busy||!dialog.open)return;busy=true;controls()
  if(result.status==='sent'){sent.textContent='🎙 Pergunta enviada';status.textContent='Pergunta enviada';help.textContent='Áudio encaminhado diretamente.';visual('apresentar');if(result.reply?.text)msg(result.reply.text)}
  else {sent.textContent='🎙 Pergunta não enviada';status.textContent=result.status==='not_connected'?'API ainda desconectada':'Falha no envio';help.textContent=result.status==='not_connected'?'Sua voz foi capturada, mas não transmitida. A Muse ainda vai conectar a API.':'Não consegui enviar. Tente novamente.';msg(help.textContent);visual('reflexivo')}
 }
-function open(){if(dialog.open)return;dialog.showModal();voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';visual('idle');controls();void model()}
+function open(){if(dialog.open)return;dialog.showModal();if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';visual('idle');controls();void model()}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
