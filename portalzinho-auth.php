@@ -2,6 +2,10 @@
 declare(strict_types=1);
 if(!defined('PLZ_AUTH_CONTEXT')){http_response_code(404);exit;}
 const PLZ_DAILY_LIMIT=10;
+// Ordem do Maikon (2026-12-26): administrador tem 1000 perguntas/dia.
+// Futuro assinante: 100/dia — só registrado, sem cobrança implementada.
+const PLZ_ADMIN_DAILY_LIMIT=1000;
+const PLZ_SUBSCRIBER_DAILY_LIMIT=100;
 const PLZ_RETENTION_DAYS=30;
 function plzPrivateBase():string {
     // Identical private account installation used by conta.php (no new login).
@@ -13,7 +17,10 @@ function plzIdentity(mixed $cfg):array {
     $csrf=$_SESSION['csrf']??null;
     if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
     $name=is_array($user)?($user['name']??null):null;
-    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null,is_string($name)&&trim($name)!==''?trim($name):null];
+    // Mesmo reconhecimento de administrador do conta.php/Control Center
+    // (papel admin ou autor titular), sem e-mail no código.
+    $isAdmin=is_array($user)&&(($user['role']??'')==='admin'||in_array($user['author']??'',['maikon','maikon-cristian'],true));
+    return [is_string($sub)&&$sub!==''?$sub:null,is_string($csrf)&&$csrf!==''?$csrf:null,is_string($name)&&trim($name)!==''?trim($name):null,$isAdmin?PLZ_ADMIN_DAILY_LIMIT:PLZ_DAILY_LIMIT];
 }
 function plzDay():string {
     return (new DateTimeImmutable('now',new DateTimeZone('America/Sao_Paulo')))->format('Y-m-d');
@@ -61,25 +68,25 @@ function plzLogTransaction(string $dir,string $sub,callable $fn):mixed {
         flock($lock,LOCK_UN);fclose($lock);
     }
 }
-function plzSummary(array $data):array {
-    return ['daily_count'=>$data['count'],'daily_limit'=>PLZ_DAILY_LIMIT,'history'=>array_values(array_reverse($data['history']))];
+function plzSummary(array $data,int $limit=PLZ_DAILY_LIMIT):array {
+    return ['daily_count'=>$data['count'],'daily_limit'=>$limit,'history'=>array_values(array_reverse($data['history']))];
 }
-function plzLogHistory(string $dir,string $sub):array {
-    return plzLogTransaction($dir,$sub,static fn(array &$d)=>plzSummary($d));
+function plzLogHistory(string $dir,string $sub,int $limit=PLZ_DAILY_LIMIT):array {
+    return plzLogTransaction($dir,$sub,static fn(array &$d)=>plzSummary($d,$limit));
 }
-function plzReserve(string $dir,string $sub,string $kind,string $question):array {
-    return plzLogTransaction($dir,$sub,static function(array &$d)use($kind,$question){
-        if($d['count']>=PLZ_DAILY_LIMIT)return ['id'=>null]+plzSummary($d);
+function plzReserve(string $dir,string $sub,string $kind,string $question,int $limit=PLZ_DAILY_LIMIT):array {
+    return plzLogTransaction($dir,$sub,static function(array &$d)use($kind,$question,$limit){
+        if($d['count']>=$limit)return ['id'=>null]+plzSummary($d,$limit);
         $id=bin2hex(random_bytes(16));
         $d['count']++;
         $d['history'][]=['id'=>$id,'ts'=>time(),'kind'=>$kind,'question'=>$question,'response'=>null];
-        return ['id'=>$id]+plzSummary($d);
+        return ['id'=>$id]+plzSummary($d,$limit);
     });
 }
-function plzFinish(string $dir,string $sub,string $id,string $response):array {
-    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$response){
+function plzFinish(string $dir,string $sub,string $id,string $response,int $limit=PLZ_DAILY_LIMIT):array {
+    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$response,$limit){
         foreach($d['history'] as &$row)if(($row['id']??'')===$id){$row['response']=mb_substr($response,0,4000);break;}
         unset($row);
-        return plzSummary($d);
+        return plzSummary($d,$limit);
     });
 }
