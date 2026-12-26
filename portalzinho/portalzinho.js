@@ -16,18 +16,21 @@ let repliesThisSession=0,promoShown=false,quotaAnnounced=false;
 function announceQuota(){if(auth.state==='signedin'&&auth.count>=auth.limit&&!quotaAnnounced){quotaAnnounced=true;msg(quotaMessage)}}
 function afterReply(r){repliesThisSession++;announceQuota();if(r?.accepted===true&&r.allowPromo===true&&repliesThisSession>=4&&!promoShown&&allowed()&&navigator.onLine!==false&&!['permission','recording','stopping'].includes(voice.state)){promoShown=true;msg(instagramMessage)}}
 let auth={state:'loading',csrf:null,name:null,count:0,limit:10},authSerial=0;
+const voiceUnavailable='O reconhecimento de voz está temporariamente indisponível. Você pode escrever sua pergunta.';
 function allowed(){return auth.state==='signedin'&&auth.count<auth.limit}
+function voiceAllowed(){return allowed()&&auth.voiceAvailable===true}
 function clearConversation(){messages.replaceChildren();msg('Oi… você chegou até mim 👀 Pode perguntar qualquer coisa da região que eu sei — por voz ou escrevendo.')}
 function authView(){
  account.dataset.state=auth.state;
  login.hidden=auth.state!=='guest';logout.hidden=auth.state!=='signedin';logoutCsrf.value=auth.csrf||'';
  accountText.textContent=auth.state==='signedin'?(auth.name?'👤 '+auth.name+' · ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.':auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
  if(auth.state==='signedin'&&!allowed())help.textContent=quotaMessage;
+ else if(auth.state==='signedin'&&!auth.voiceAvailable)help.textContent=voiceUnavailable;
  controls();
 }
 function setAuth(data){
  if(auth.csrf&&auth.csrf!==data.csrf){window.PortalzinhoMuse?.resetContext?.();clearConversation();repliesThisSession=0;promoShown=false;quotaAnnounced=false}
- auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10};
+ auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10,voiceAvailable:data.voice_available===true};
  authView();checkConnection();if(!busy)announceQuota();
 }
 async function syncAuth(reset=false){
@@ -115,7 +118,7 @@ function animate(){if(voice.state!=='recording'||!dialog.open)return;clock.textC
  if(modelReady&&viewer.model){const pulse=.08+.12*(1-Math.cos(performance.now()/300))/2;for(const mat of viewer.model.materials||[])if(mat.name?.includes('| Gravando'))try{mat.setEmissiveFactor([pulse,.005,.009])}catch{}}
  raf=requestAnimationFrame(animate)}
 function setAction(label,recording=false){action.dataset.recording=recording?'true':'false';action.setAttribute('aria-label',label);action.title=label;$('plz-action-label').textContent=label.toLowerCase()}
-function controls(){action.disabled=!allowed()||busy||voice.state==='stopping';textSend.disabled=!allowed()||busy||['permission','recording','stopping'].includes(voice.state);input.disabled=!allowed()}
+function controls(){action.disabled=!voiceAllowed()||busy||voice.state==='stopping';textSend.disabled=!allowed()||busy||['permission','recording','stopping'].includes(voice.state);input.disabled=!allowed()}
 let hapticTimer=0;
 function stopHaptics(){if(hapticTimer){clearInterval(hapticTimer);hapticTimer=0;try{navigator.vibrate?.(0)}catch{}}}
 function startHaptics(){stopHaptics();if(typeof navigator.vibrate!=='function'||(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches))return;const pulse=()=>{if(voice.state==='recording'&&dialog.open&&held!==null)try{navigator.vibrate([16,360,16,360,16])}catch{}};pulse();hapticTimer=setInterval(pulse,1200)}
@@ -128,10 +131,19 @@ function render({state:s,blob,reason}){cancelAnimationFrame(raf);if(s!=='recordi
  else {status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';if(!busy)visual('idle')}
 }
 const voice=new VoiceCapture({mediaDevices:navigator.mediaDevices,Recorder:window.MediaRecorder,AudioContext:window.AudioContext||window.webkitAudioContext,onState:render});
-async function dispatch(audio){if(busy||!dialog.open||!allowed())return;checkConnection();announceSlow();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;status.textContent='Processando sua pergunta';setAction('Aguarde…');visual('pensar');const sent=msg('🎙 Pergunta por voz',true);let result;try{result=await sendVoiceDirect(audio,{transport:typeof window.PortalzinhoMuse?.sendVoice==='function'?req=>window.PortalzinhoMuse.sendVoice({...req,responseMode,csrf:auth.csrf}):undefined,signal})}catch(e){result={status:'error',error:e}}
+async function dispatch(audio){if(busy||!dialog.open||!voiceAllowed())return;checkConnection();announceSlow();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;status.textContent='Processando sua pergunta';setAction('Aguarde…');visual('pensar');const sent=msg('🎙 Transcrevendo sua pergunta…',true);let result;try{result=await sendVoiceDirect(audio,{transport:typeof window.PortalzinhoMuse?.sendVoice==='function'?req=>window.PortalzinhoMuse.sendVoice({...req,responseMode,csrf:auth.csrf}):undefined,signal})}catch(e){result={status:'error',error:e}}
  if(id!==request||signal.aborted||!dialog.open)return;abort=null;busy=false;voice.cancel(false);controls();setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;
- if(result.status==='sent'){applyQuota(result.reply);void syncAuth();sent.textContent='🎙 Pergunta enviada';status.textContent='Pergunta enviada';help.textContent='Áudio encaminhado diretamente.';visual('apresentar');if(result.reply?.text)msg(result.reply.text);authView();afterReply(result.reply)}
- else {if(handleAuthFailure(result.error))return;sent.textContent='🎙 Pergunta não enviada';status.textContent=result.status==='not_connected'?'API ainda desconectada':'Falha no envio';help.textContent=result.status==='not_connected'?'Sua voz foi capturada, mas não transmitida. A Muse ainda vai conectar a API.':'Não consegui enviar. Tente novamente.';msg(help.textContent);visual('reflexivo')}
+ if(result.status==='sent'&&typeof result.reply?.transcript==='string'&&result.reply.transcript.trim()&&typeof result.reply?.text==='string'&&result.reply.text.trim()){
+  applyQuota(result.reply);void syncAuth();sent.textContent='🎙 '+result.reply.transcript;status.textContent='Pergunta por voz transcrita';help.textContent='Pergunta transcrita e respondida.';visual('apresentar');msg(result.reply.text);authView();afterReply(result.reply)
+ }else{
+  if(result.error?.status===429){sent.textContent='🎙 Pergunta não concluída';status.textContent='Limite diário atingido';if(handleAuthFailure(result.error))return}
+  if(handleAuthFailure(result.error))return;
+  const d=result.error?.data;
+  if(d?.voice_available===false)auth.voiceAvailable=false;
+  applyQuota(d);sent.textContent='🎙 Pergunta não transcrita';status.textContent='Pergunta não concluída';
+  const honest=d?.code==='voice_failed'&&typeof d.text==='string'?d.text:'Não consegui confirmar uma transcrição. Tente novamente ou escreva sua pergunta.';
+  help.textContent=honest;msg(honest);visual('reflexivo');controls();void syncAuth();
+ }
 }
 function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';visual('idle');controls();checkConnection();void model()}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
@@ -139,7 +151,7 @@ $('plz-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
 let held=null,lastPointerEnd=0;
 function beginHold(id){
- if(!dialog.open||!allowed()||busy||held!==null||['permission','recording','stopping'].includes(voice.state))return false;
+ if(!dialog.open||!voiceAllowed()||busy||held!==null||['permission','recording','stopping'].includes(voice.state))return false;
  held=id;stopNoticeSpeech();void voice.start();return true
 }
 function endHold(id,send=true){
@@ -158,7 +170,7 @@ action.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.prevent
 action.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();endHold('k'+e.key,true)}});
 action.addEventListener('blur',()=>{if(held?.startsWith('k'))endHold(held,false)});
 // Virtual clicks (screen reader controls) provide an accessible start/stop alternative.
-action.addEventListener('click',e=>{if(!allowed()||e.detail!==0||held!==null||busy||performance.now()-lastPointerEnd<700)return;if(voice.state==='recording'){voice.stop();return}if(voice.state==='idle'||voice.state==='error'){stopNoticeSpeech();void voice.start()}});
+action.addEventListener('click',e=>{if(!voiceAllowed()||e.detail!==0||held!==null||busy||performance.now()-lastPointerEnd<700)return;if(voice.state==='recording'){voice.stop();return}if(voice.state==='idle'||voice.state==='error'){stopNoticeSpeech();void voice.start()}});
 cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||!allowed()||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
  checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)msg(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});

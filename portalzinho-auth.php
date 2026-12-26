@@ -53,6 +53,11 @@ function plzLogTransaction(string $dir,string $sub,callable $fn):mixed {
         }
         if($data['day']!==plzDay()){$data['day']=plzDay();$data['count']=0;}
         $data['count']=max(0,(int)$data['count']);
+        // Reclaim only abandoned voice reservations of the current account/day.
+        foreach($data['history'] as $i=>$row)if(is_array($row)&&($row['kind']??null)==='voice'&&array_key_exists('response',$row)&&$row['response']===null&&isset($row['voice_reserved_day'],$row['voice_reserved_until'])&&(int)$row['voice_reserved_until']<time()){
+            if($row['voice_reserved_day']===$data['day'])$data['count']=max(0,$data['count']-1);
+            unset($data['history'][$i]);
+        }
         $cutoff=time()-PLZ_RETENTION_DAYS*86400;
         $data['history']=array_values(array_filter($data['history'],fn($v)=>is_array($v)&&is_int($v['ts']??null)&&$v['ts']>=$cutoff));
         $result=$fn($data);
@@ -69,7 +74,8 @@ function plzLogTransaction(string $dir,string $sub,callable $fn):mixed {
     }
 }
 function plzSummary(array $data,int $limit=PLZ_DAILY_LIMIT):array {
-    return ['daily_count'=>$data['count'],'daily_limit'=>$limit,'history'=>array_values(array_reverse($data['history']))];
+    $history=array_values(array_filter($data['history'],static fn($r)=>!isset($r['voice_reserved_day'])));
+    return ['daily_count'=>$data['count'],'daily_limit'=>$limit,'history'=>array_reverse($history)];
 }
 function plzLogHistory(string $dir,string $sub,int $limit=PLZ_DAILY_LIMIT):array {
     return plzLogTransaction($dir,$sub,static fn(array &$d)=>plzSummary($d,$limit));
@@ -79,7 +85,9 @@ function plzReserve(string $dir,string $sub,string $kind,string $question,int $l
         if($d['count']>=$limit)return ['id'=>null]+plzSummary($d,$limit);
         $id=bin2hex(random_bytes(16));
         $d['count']++;
-        $d['history'][]=['id'=>$id,'ts'=>time(),'kind'=>$kind,'question'=>$question,'response'=>null];
+        $row=['id'=>$id,'ts'=>time(),'kind'=>$kind,'question'=>$question,'response'=>null];
+        if($kind==='voice'){$row['voice_reserved_day']=$d['day'];$row['voice_reserved_until']=time()+180;}
+        $d['history'][]=$row;
         return ['id'=>$id]+plzSummary($d,$limit);
     });
 }
@@ -89,4 +97,64 @@ function plzFinish(string $dir,string $sub,string $id,string $response,int $limi
         unset($row);
         return plzSummary($d,$limit);
     });
+}
+
+/** Voice-only confirmation/refund. A completed record can never be refunded. */
+function plzSettleVoice(string $dir,string $sub,string $id,?string $transcript,?string $response,int $limit=PLZ_DAILY_LIMIT):array {
+    return plzLogTransaction($dir,$sub,static function(array &$d)use($id,$transcript,$response,$limit){
+        $settled=false;
+        foreach($d['history'] as $i=>&$row){
+            if(($row['id']??null)!==$id||($row['kind']??null)!=='voice'||!array_key_exists('response',$row)||$row['response']!==null||!isset($row['voice_reserved_day']))continue;
+            if($transcript===null||$response===null){
+                if($row['voice_reserved_day']===$d['day'])$d['count']=max(0,$d['count']-1);
+                unset($d['history'][$i]);
+            }else{
+                $row['question']=$transcript;$row['response']=mb_substr($response,0,4000);
+                unset($row['voice_reserved_day'],$row['voice_reserved_until']);
+            }
+            $settled=true;break;
+        }
+        unset($row);
+        $d['history']=array_values($d['history']);
+        return ['settled'=>$settled]+plzSummary($d,$limit);
+    });
+}
+/** Global ASR expense guard, separate from per-reader question quota.
+ * Reserve all rounded-up seconds BEFORE transport, never credit back uncertain provider usage.
+ * No positive default; an explicit approved cap is required alongside the opt-in flag.
+ */
+function plzAsrDailyCap():int {
+    if(getenv('PORTALZINHO_ASR_ENABLED')!=='1')return 0;
+    $raw=getenv('PORTALZINHO_ASR_DAILY_SECONDS');
+    if(!is_string($raw)||!preg_match('/^[1-9][0-9]{0,8}$/D',$raw))return 0;
+    return (int)$raw;
+}
+function plzReserveAsrSeconds(string $dir,int $seconds,int $cap):bool {
+    if($seconds<1||$cap<1||$seconds>$cap)return false;
+    $path=$dir.'/.asr-budget.json';$lockPath=$path.'.lock';
+    if(is_link($path)||is_link($lockPath))throw new RuntimeException('Cota de voz indisponível.');
+    $lock=@fopen($lockPath,'c');
+    if(!$lock)throw new RuntimeException('Cota de voz indisponível.');
+    @chmod($lockPath,0600);$tmp=null;
+    try{
+        if(!flock($lock,LOCK_EX))throw new RuntimeException('Cota de voz indisponível.');
+        $day=plzDay();$used=0;
+        if(is_file($path)){
+            $raw=file_get_contents($path);
+            if($raw===false)throw new RuntimeException('Cota de voz indisponível.');
+            $v=json_decode($raw,true,512,JSON_THROW_ON_ERROR);
+            if(!is_array($v)||!is_string($v['day']??null)||!is_int($v['seconds']??null)||$v['seconds']<0)throw new RuntimeException('Cota de voz inválida.');
+            if($v['day']===$day)$used=$v['seconds'];
+        }
+        if($used>$cap-$seconds)return false;
+        $json=json_encode(['day'=>$day,'seconds'=>$used+$seconds],JSON_THROW_ON_ERROR);
+        $tmp=tempnam($dir,'plz-');
+        if($tmp===false)throw new RuntimeException('Cota de voz indisponível.');
+        @chmod($tmp,0600);
+        if(file_put_contents($tmp,$json)!==strlen($json)||!rename($tmp,$path))throw new RuntimeException('Cota de voz indisponível.');
+        return true;
+    }finally{
+        if(is_string($tmp)&&is_file($tmp))@unlink($tmp);
+        flock($lock,LOCK_UN);fclose($lock);
+    }
 }

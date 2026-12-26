@@ -31,7 +31,7 @@ try{
     if($sub===null||$csrf===null)out(401,['accepted'=>false,'logged_in'=>false,'text'=>'Pra conversar comigo, faça o login aqui!']);
     if(!$historyRequest&&(!is_string($_SERVER['HTTP_X_LS_CSRF']??null)||!hash_equals($csrf,$_SERVER['HTTP_X_LS_CSRF'])))out(403,['accepted'=>false,'text'=>'Sessão inválida. Abra o Portalzinho novamente.']);
     $logDir=plzLogDir($base,__DIR__);
-    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf,'name'=>$plzName]+plzLogHistory($logDir,$sub,$plzLimit));
+    if($historyRequest)out(200,['logged_in'=>true,'csrf'=>$csrf,'name'=>$plzName,'voice_available'=>plzVoiceReady()]+plzLogHistory($logDir,$sub,$plzLimit));
 }catch(Throwable $e){out(503,['accepted'=>false,'text'=>'A conta está temporariamente indisponível.']);}
 function plzAsk(string $kind,string $question,callable $answer,?string $fixedPhrase=null,array $extra=[]):void {
     global $logDir,$sub,$plzLimit;
@@ -514,28 +514,101 @@ function answerText(string $q, ?array $ctx = null, ?string $style=null): string 
     return $ground ?? localFallback($q, $hits, $ctx);
 }
 
-// Voz: multipart com campo audio. Texto: JSON {text} ou form text.
-if (!empty($_FILES['audio']['tmp_name'])) {
-    $size = (int) ($_FILES['audio']['size'] ?? 0);
-    if (!is_uploaded_file((string)$_FILES['audio']['tmp_name']) || $size <= 0 || $size > 4 * 1024 * 1024) out(413, ['accepted' => false, 'text' => 'Áudio muito grande. Tenta de novo, curtinho.']);
-    plzAsk('voice','Pergunta por voz',static function():string {
-    [$key, $model] = cfg();
-    if ($key !== '') {
-        $mime = (string) ($_FILES['audio']['type'] ?? 'audio/webm');
-        $format = str_contains($mime, 'mp4') ? 'mp4' : (str_contains($mime, 'ogg') ? 'ogg' : 'webm');
-        $b64 = base64_encode((string) file_get_contents($_FILES['audio']['tmp_name']));
-        $sys = 'Você é o Portalzinho. Transcreva a pergunta do áudio em português e responda curto e misterioso usando só o que você sabe da região sul de SC, sem link nem URL: a informação fica ali dentro da conversa. Se não entender, peça pra repetir ou escrever.';
-        $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys],
-            ['role' => 'user', 'content' => [['type' => 'text', 'text' => 'Ouça minha pergunta e responda.'],
-             ['type' => 'input_audio', 'input_audio' => ['data' => $b64, 'format' => $format]]]]]);
-        if ($r !== null) return stripLinks($r);
+function plzVoiceReady():bool {
+    if(plzAsrDailyCap()<1)return false;
+    try{[$key]=cfg();return $key!=='';}catch(Throwable $e){return false;}
+}
+function plzWaveSeconds(string $wav):?int {
+    // Aceita unicamente WAV canônico emitido pelo cliente: RIFF, PCM16 LE, mono, 16 kHz.
+    $n=strlen($wav);
+    if($n<46||$n>4*1024*1024||substr($wav,0,4)!=='RIFF'||substr($wav,8,8)!=='WAVEfmt '||substr($wav,36,4)!=='data')return null;
+    $h=unpack('Vriff',substr($wav,4,4));$f=unpack('Vsize/vformat/vchannels/Vrate/Vbytes/valign/vbits',substr($wav,16,20));$d=unpack('Vsize',substr($wav,40,4));
+    if(!$h||!$f||!$d||$h['riff']!==$n-8||$f['size']!==16||$f['format']!==1||$f['channels']!==1||$f['rate']!==16000||$f['bytes']!==32000||$f['align']!==2||$f['bits']!==16||$d['size']!==$n-44||$d['size']%2!==0||$d['size']>61*32000)return null;
+    return (int)ceil($d['size']/32000);
+}
+function plzAsrTransport(string $key,string $wav):array {
+    $boundary='plz-'.bin2hex(random_bytes(20));
+    $request=json_encode(['model'=>'muse-voice-transcribe-1.0','mode'=>'PUSH_TO_TALK','audioEncoding'=>'WAV','languageBias'=>['Portuguese'],'keywords'=>['Portalzinho','Portal LivreSom','Sombrio','Balneário Gaivota','AMESC']],JSON_THROW_ON_ERROR|JSON_UNESCAPED_UNICODE);
+    $body='--'.$boundary."\r\n".'Content-Disposition: form-data; name="request"'."\r\n".'Content-Type: application/json'."\r\n\r\n".$request."\r\n".
+        '--'.$boundary."\r\n".'Content-Disposition: form-data; name="audio"; filename="pergunta.wav"'."\r\n".'Content-Type: audio/wav'."\r\n\r\n".$wav."\r\n--".$boundary."--\r\n";
+    $ch=curl_init('https://api.meta.ai/v1/asr/transcribe');
+    if(!$ch)return [0,null];
+    try{
+        curl_setopt_array($ch,[CURLOPT_POST=>true,CURLOPT_RETURNTRANSFER=>true,CURLOPT_CONNECTTIMEOUT=>10,CURLOPT_TIMEOUT=>60,
+            CURLOPT_FOLLOWLOCATION=>false,CURLOPT_HTTPHEADER=>['Authorization: Bearer '.$key,'Accept: application/json','Content-Type: multipart/form-data; boundary='.$boundary],CURLOPT_POSTFIELDS=>$body]);
+        $raw=curl_exec($ch);$code=(int)curl_getinfo($ch,CURLINFO_RESPONSE_CODE);
+        return [$code,is_string($raw)?$raw:null];
+    }finally{curl_close($ch);}
+}
+function plzAsrTranscript(int $code,?string $raw):?string {
+    if($code!==200||!is_string($raw)||strlen($raw)>65536)return null;
+    $d=json_decode($raw,true);
+    if(!is_array($d)||isset($d['error'])||!is_string($d['sessionId']??null)||trim($d['sessionId'])===''||!is_int($d['audioDurationMs']??null)||$d['audioDurationMs']<1||$d['audioDurationMs']>65000||!is_array($d['turns']??null)||!is_string($d['transcript']??null))return null;
+    $q=trim(preg_replace('/\s+/u',' ',$d['transcript'])??'');
+    if(mb_strlen($q)<2||mb_strlen($q)>300||!preg_match('/\p{L}/u',$q))return null;
+    // ASR may report silence/unclear speech as a tag, not a spoken question.
+    $n=trim(preg_replace('/\s+/',' ',norm($q)));
+    if(in_array($n,['inaudivel','ininteligivel','silencio','sem fala','sem audio','audio mudo','ruido','transcricao indisponivel','pergunta por voz','nao consegui entender','nao entendi','no speech','inaudible','unintelligible','silence','audio not available'],true))return null;
+    if(preg_match('/^\s*[\[\(<{].*[\]\)>}]\s*$/u',$q))return null;
+    return $q;
+}
+function plzVoiceQuotaReply(array $summary):array {
+    return ['daily_count'=>$summary['daily_count'],'daily_limit'=>$summary['daily_limit']];
+}
+function plzVoiceReject(int $status,string $message,?string $id=null,?bool $available=null):never {
+    global $logDir,$sub,$plzLimit;
+    try{
+        $s=$id===null?plzLogHistory($logDir,$sub,$plzLimit):plzSettleVoice($logDir,$sub,$id,null,null,$plzLimit);
+        out($status,['accepted'=>false,'text'=>$message,'code'=>'voice_failed']+plzVoiceQuotaReply($s)+($available===null?[]:['voice_available'=>$available]));
+    }catch(Throwable $e){
+        out(503,['accepted'=>false,'text'=>'Não consegui concluir sua pergunta por voz. Confira a cota ao abrir novamente.','code'=>'voice_failed']);
     }
-    return 'Ouvi você 👀 Hmm… escreve sua pergunta aqui embaixo que eu te conto o que eu sei da região.';
-    });
+}
+function plzVoiceAsk(string $wav,int $seconds,?array $ctx,?string $style=null):void {
+    global $logDir,$sub,$plzLimit;
+    $cap=plzAsrDailyCap();
+    if($cap<1)plzVoiceReject(503,'O reconhecimento de voz ainda não está disponível. Escreva sua pergunta.',null,false);
+    try{[$key]=cfg();}catch(Throwable $e){plzVoiceReject(503,'O reconhecimento de voz ainda não está disponível. Escreva sua pergunta.',null,false);}
+    if($key==='')plzVoiceReject(503,'O reconhecimento de voz ainda não está disponível. Escreva sua pergunta.',null,false);
+    // The recording was explicitly released for processing. Finish/refund even if UI closes.
+    ignore_user_abort(true);
+    try{$reserved=plzReserve($logDir,$sub,'voice','Pergunta por voz',$plzLimit);}
+    catch(Throwable $e){plzVoiceReject(503,'Histórico temporariamente indisponível. Tente escrever sua pergunta.');}
+    $id=$reserved['id'];
+    if($id===null)out(429,['accepted'=>false,'text'=>PLZ_QUOTA_TEXT]+plzVoiceQuotaReply($reserved));
+    try{
+        if(!plzReserveAsrSeconds($logDir,$seconds,$cap))plzVoiceReject(503,'O limite de reconhecimento de voz do Portal foi atingido. Pode escrever sua pergunta.', $id);
+        [$status,$raw]=plzAsrTransport($key,$wav);
+        if($status===402){plzApiLog(['event'=>'asr','http'=>402,'ok'=>false,'error'=>'billing_not_configured']);plzVoiceReject(503,'O reconhecimento de voz está temporariamente indisponível. Escreva sua pergunta.', $id,false);}
+        $q=plzAsrTranscript($status,$raw);
+        plzApiLog(['event'=>'asr','http'=>$status,'ok'=>$q!==null]);
+    }catch(Throwable $e){plzVoiceReject(503,'Não consegui transcrever o áudio. Tente novamente ou escreva sua pergunta.', $id);}
+    if($q===null)plzVoiceReject(422,'Não consegui transcrever o que você falou. Tente novamente ou escreva sua pergunta.', $id);
+    try{
+        $extra=[];$command=plzStyleCommand($q);
+        if($command!==null){$fixed=['beleza','Beleza!'];$extra=['stylePreference'=>$command];}
+        elseif(plzOutsideAction($q))$fixed=['nao_posso_fazer','Isso eu não posso fazer.'];
+        else $fixed=plzBrandReply($q);
+        $text=$fixed!==null?$fixed[1]:plzStyleText(stripLinks(answerText($q,$ctx,$style)),$style,$q);
+        if(!is_string($text)||trim($text)==='')throw new RuntimeException('Resposta vazia.');
+        $summary=plzSettleVoice($logDir,$sub,$id,$q,$text,$plzLimit);
+        if($summary['settled']!==true)throw new RuntimeException('Reserva expirada.');
+    }catch(Throwable $e){plzVoiceReject(503,'Não consegui concluir a resposta. Tente escrever sua pergunta.', $id);}
+    $promo=$fixed===null&&$summary['daily_count']<$summary['daily_limit']&&plzPromoSafe($q,$text);
+    out(200,['accepted'=>true,'transcript'=>$q,'text'=>$text,'allowPromo'=>$promo]+plzVoiceQuotaReply($summary)+($fixed!==null?['fixedPhrase'=>$fixed[0]]:[])+$extra);
+}
+// Voz: multipart com campo audio. Texto: JSON {text} ou form text.
+if(isset($_FILES['audio'])){
+    $f=$_FILES['audio'];
+    if(!is_array($f)||($f['error']??null)!==UPLOAD_ERR_OK||!is_string($f['tmp_name']??null)||!is_uploaded_file($f['tmp_name']))out(400,['accepted'=>false,'text'=>'Áudio inválido.']);
+    if(!is_int($f['size']??null)||$f['size']<46||$f['size']>4*1024*1024)out(413,['accepted'=>false,'text'=>'Áudio inválido ou muito grande. Tente de novo, curtinho.']);
+    $wav=file_get_contents($f['tmp_name']);
+    if(!is_string($wav)||($seconds=plzWaveSeconds($wav))===null)out(415,['accepted'=>false,'text'=>'Não consegui converter o áudio. Tente novamente ou escreva sua pergunta.','code'=>'voice_failed']);
+    $ctx=json_decode(is_string($_POST['context']??null)?$_POST['context']:'',true);
+    plzVoiceAsk($wav,$seconds,is_array($ctx)?$ctx:null,plzStyleValue($_POST['stylePreference']??null));
 }
 $raw = file_get_contents('php://input') ?: '';
 $json = json_decode($raw, true);
-if(isset($_FILES['audio']))out(400,['accepted'=>false,'text'=>'Áudio inválido.']);
 $value=$json['text']??$_POST['text']??'';
 if(!is_string($value))out(400,['accepted'=>false,'text'=>'Pergunta inválida.']);
 $q=trim($value);
