@@ -7,39 +7,82 @@ const stage=$('plz-stage'),still=$('plz-still'),note=$('plz-model-note'),message
 const ctx=wave.getContext('2d');let viewer=null,modelReady=false,loading=null,raf=0,request=0,abort=null,busy=false,pose='idle';
 const base=new URL('./',import.meta.url);
 function msg(text,user=false){const p=document.createElement('p');p.className='plz-msg'+(user?' plz-msg-user':'');p.textContent=text;messages.append(p);messages.scrollTop=messages.scrollHeight;return p}
-function visual(next){pose=next;const recording=next==='gravando';stage.classList.toggle('plz-recording',recording);still.src=new URL(recording?'preview-v7-gravando.png':'preview-v7.png',base).href;
+function visual(next){pose=next;const recording=next==='gravando';stage.classList.toggle('plz-recording',recording);still.src=new URL(recording?'preview-v7-transparente-gravando.webp':'preview-v7-transparente.webp',base).href;
  if(modelReady){viewer.variantName=recording?'Gravando':null;viewer.animationName=next;viewer.play();}}
-async function model(){if(loading)return loading;loading=(async()=>{try{const c=document.createElement('canvas'),gl=c.getContext('webgl2');if(!gl)throw new Error('WebGL2 indisponível');gl.getExtension('WEBGL_lose_context')?.loseContext();await import('./model-viewer.min.js');await customElements.whenDefined('model-viewer');customElements.get('model-viewer').meshoptDecoderLocation=new URL('./meshopt_decoder.js',base).href;
- viewer=document.createElement('model-viewer');viewer.setAttribute('alt','Portalzinho 3D articulado');viewer.setAttribute('camera-controls','');viewer.setAttribute('interaction-prompt','none');viewer.setAttribute('environment-image','neutral');viewer.setAttribute('shadow-intensity','.4');viewer.setAttribute('camera-orbit','0deg 75deg auto');viewer.setAttribute('field-of-view','31deg');viewer.hidden=true;
- const loaded=new Promise((ok,no)=>{viewer.addEventListener('load',ok,{once:true});viewer.addEventListener('error',no,{once:true})});stage.prepend(viewer);viewer.src=new URL('./portalzinho-oficial-v7.glb',base).href;let timeout;try{await Promise.race([loaded,new Promise((_,reject)=>{timeout=setTimeout(()=>reject(new Error('Tempo de carregamento')),25000)})])}finally{clearTimeout(timeout)}
- modelReady=true;viewer.hidden=false;still.hidden=true;note.textContent='3D real · arraste para girar';if(dialog.open)visual(pose);else viewer.pause();
- }catch{viewer?.remove();viewer=null;modelReady=false;still.hidden=false;note.textContent='Visual estático · 3D indisponível neste aparelho'}})();return loading}
+async function model(){
+ if(modelReady)return;
+ if(loading)return loading;
+ note.textContent='Carregando 3D…';note.classList.remove('plz-retry');note.removeAttribute('role');note.removeAttribute('tabindex');
+ loading=(async()=>{try{
+  if(typeof WebGL2RenderingContext==='undefined')throw new Error('WebGL2 não disponível');
+  const probe=document.createElement('canvas');const gl=probe.getContext('webgl2',{failIfMajorPerformanceCaveat:false});if(!gl)throw new Error('WebGL2 não disponível');gl.getExtension('WEBGL_lose_context')?.loseContext();
+  await import('./model-viewer.min.js');await customElements.whenDefined('model-viewer');
+  const MV=customElements.get('model-viewer');MV.meshoptDecoderLocation=new URL('./meshopt_decoder.js',base).href;
+  viewer=document.createElement('model-viewer');viewer.setAttribute('alt','Portalzinho 3D articulado');viewer.setAttribute('camera-controls','');viewer.setAttribute('interaction-prompt','none');viewer.setAttribute('environment-image','neutral');viewer.setAttribute('shadow-intensity','0');viewer.setAttribute('camera-orbit','0deg 75deg auto');viewer.setAttribute('field-of-view','34deg');
+  // A lazy viewer set to display:none cannot become visible to start loading. Give it
+  // dimensions immediately and request eager loading; preserve the transparent fallback
+  // above it until the actual GLB fires load.
+  viewer.setAttribute('loading','eager');viewer.setAttribute('reveal','auto');viewer.classList.add('plz-loading');viewer.style.visibility='visible';
+  let timeout;const loaded=new Promise((ok,no)=>{viewer.addEventListener('load',ok,{once:true});viewer.addEventListener('error',e=>no(new Error(e.detail?.type||'Falha na malha 3D')),{once:true})});
+  stage.prepend(viewer);viewer.src=new URL('./portalzinho-oficial-v7.glb',base).href;
+  try{await Promise.race([loaded,new Promise((_,reject)=>{timeout=setTimeout(()=>reject(new Error('Tempo de carregamento')),35000)})])}finally{clearTimeout(timeout)}
+  modelReady=true;viewer.classList.remove('plz-loading');still.hidden=true;note.textContent='3D real · arraste para girar';if(dialog.open)visual(pose);else viewer.pause();
+ }catch(error){console.warn('[Portalzinho] Carregamento 3D:',error?.message||error);viewer?.remove();viewer=null;modelReady=false;still.hidden=false;note.textContent='Prévia estática · tentar 3D novamente';note.classList.add('plz-retry');note.setAttribute('role','button');note.setAttribute('tabindex','0')}
+ finally{loading=null}})();return loading
+}
+note.addEventListener('click',()=>{if(!modelReady&&!loading)void model()});
+note.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!modelReady&&!loading){e.preventDefault();void model()}});
 function animate(){if(voice.state!=='recording'||!dialog.open)return;clock.textContent='00:'+String(Math.min(59,Math.floor((performance.now()-voice.startedAt)/1000))).padStart(2,'0');const w=wave.width,h=wave.height;ctx.clearRect(0,0,w,h);ctx.fillStyle='#d7193c';const a=voice.analyser;if(a){const data=new Uint8Array(a.fftSize);a.getByteTimeDomainData(data);const n=56,step=Math.floor(data.length/n);for(let i=0;i<n;i++){let s=0;for(let j=0;j<step;j++){const v=(data[i*step+j]-128)/128;s+=v*v}const z=Math.max(2,Math.min(h-5,Math.sqrt(s/step)*h*4));ctx.fillRect(i*w/n+2,(h-z)/2,w/n-4,z)}}
  if(modelReady&&viewer.model){const pulse=.08+.12*(1-Math.cos(performance.now()/300))/2;for(const mat of viewer.model.materials||[])if(mat.name?.includes('| Gravando'))try{mat.setEmissiveFactor([pulse,.005,.009])}catch{}}
  raf=requestAnimationFrame(animate)}
-function controls(){action.disabled=busy||['permission','stopping'].includes(voice.state);textSend.disabled=busy||['permission','recording','stopping'].includes(voice.state)}
-function render({state:s,blob,reason}){cancelAnimationFrame(raf);wave.hidden=s!=='recording';cancel.hidden=!['permission','recording','stopping'].includes(s);controls();
- if(s==='recording'){status.textContent='Gravando sua voz';action.textContent='■ Parar e enviar';help.textContent='Sua pergunta segue automaticamente ao parar, sem player. Limite de 60 segundos.';visual('gravando');raf=requestAnimationFrame(animate)}
- else if(s==='permission'){status.textContent='Autorize o microfone';action.textContent='Aguardando…';clock.textContent='00:00';help.textContent='O navegador solicita acesso ao microfone.';visual('ouvir')}
- else if(s==='stopping'){status.textContent='Finalizando…';action.textContent='Aguarde…';visual('pensar')}
+function setAction(label,recording=false){action.dataset.recording=recording?'true':'false';action.setAttribute('aria-label',label);action.title=label;$('plz-action-label').textContent=label.toLowerCase()}
+function controls(){action.disabled=busy||voice.state==='stopping';textSend.disabled=busy||['permission','recording','stopping'].includes(voice.state)}
+let hapticTimer=0;
+function stopHaptics(){if(hapticTimer){clearInterval(hapticTimer);hapticTimer=0;try{navigator.vibrate?.(0)}catch{}}}
+function startHaptics(){stopHaptics();if(typeof navigator.vibrate!=='function'||(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches))return;const pulse=()=>{if(voice.state==='recording'&&dialog.open&&held!==null)try{navigator.vibrate([16,360,16,360,16])}catch{}};pulse();hapticTimer=setInterval(pulse,1200)}
+function render({state:s,blob,reason}){cancelAnimationFrame(raf);if(s!=='recording')stopHaptics();wave.hidden=s!=='recording';cancel.hidden=!['permission','recording','stopping'].includes(s);controls();
+ if(s==='recording'){status.textContent='Gravando sua voz';setAction('Solte para enviar',true);help.textContent='Solte o botão para enviar automaticamente. Limite de 60 segundos.';visual('gravando');startHaptics();raf=requestAnimationFrame(animate)}
+ else if(s==='permission'){status.textContent='Autorize o microfone';setAction('Aguardando…');clock.textContent='00:00';help.textContent='Autorize o microfone e depois mantenha o botão pressionado para gravar.';visual('ouvir')}
+ else if(s==='stopping'){status.textContent='Finalizando…';setAction('Aguarde…');visual('pensar')}
  else if(s==='ready'){void dispatch(blob)}
- else if(s==='error'){status.textContent='Microfone desligado';action.textContent='🎙 Gravar novamente';help.textContent=reason;visual('reflexivo')}
- else {status.textContent='Microfone desligado';action.textContent='🎙 Gravar voz';clock.textContent='00:00';help.textContent='Fala comigo… eu sei 👀 Toque em 🎙 Gravar voz quando quiser falar, ou escreva sua pergunta.';if(!busy)visual('idle')}
+ else if(s==='error'){status.textContent='Microfone desligado';setAction('Gravar novamente');help.textContent=reason;visual('reflexivo')}
+ else {status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';if(!busy)visual('idle')}
 }
 const voice=new VoiceCapture({mediaDevices:navigator.mediaDevices,Recorder:window.MediaRecorder,AudioContext:window.AudioContext||window.webkitAudioContext,onState:render});
-async function dispatch(audio){if(busy||!dialog.open)return;busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;status.textContent='Processando sua pergunta';action.textContent='Aguarde…';visual('pensar');const sent=msg('🎙 Pergunta por voz',true);let result;try{result=await sendVoiceDirect(audio,{transport:window.PortalzinhoMuse?.sendVoice,signal})}catch{result={status:'error'}}
- if(id!==request||signal.aborted||!dialog.open)return;abort=null;busy=false;voice.cancel(false);controls();action.textContent='🎙 Gravar voz';clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;
+async function dispatch(audio){if(busy||!dialog.open)return;busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;status.textContent='Processando sua pergunta';setAction('Aguarde…');visual('pensar');const sent=msg('🎙 Pergunta por voz',true);let result;try{result=await sendVoiceDirect(audio,{transport:window.PortalzinhoMuse?.sendVoice,signal})}catch{result={status:'error'}}
+ if(id!==request||signal.aborted||!dialog.open)return;abort=null;busy=false;voice.cancel(false);controls();setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;
  if(result.status==='sent'){sent.textContent='🎙 Pergunta enviada';status.textContent='Pergunta enviada';help.textContent='Áudio encaminhado diretamente.';visual('apresentar');if(result.reply?.text)msg(result.reply.text)}
  else {sent.textContent='🎙 Pergunta não enviada';status.textContent=result.status==='not_connected'?'API ainda desconectada':'Falha no envio';help.textContent=result.status==='not_connected'?'Sua voz foi capturada, mas não transmitida. A Muse ainda vai conectar a API.':'Não consegui enviar. Tente novamente.';msg(help.textContent);visual('reflexivo')}
 }
-function open(){if(dialog.open)return;dialog.showModal();voice.cancel(false);status.textContent='Microfone desligado';action.textContent='🎙 Gravar voz';clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Fala comigo… eu sei 👀 Toque em 🎙 Gravar voz quando quiser falar, ou escreva sua pergunta.';visual('idle');controls();void model()}
+function open(){if(dialog.open)return;dialog.showModal();voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';visual('idle');controls();void model()}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>{++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
-action.addEventListener('click',()=>{if(!busy){if(voice.state==='recording')voice.stop();else void voice.start()}});
-cancel.addEventListener('click',()=>voice.cancel());
+dialog.addEventListener('close',()=>{held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
+let held=null,lastPointerEnd=0;
+function beginHold(id){
+ if(!dialog.open||busy||held!==null||['permission','recording','stopping'].includes(voice.state))return false;
+ held=id;void voice.start();return true
+}
+function endHold(id,send=true){
+ if(held!==id)return;held=null;stopHaptics();
+ if(voice.state==='recording'){if(send)voice.stop();else voice.cancel()}
+ else if(voice.state==='permission'){voice.cancel();help.textContent='Depois de autorizar, mantenha o botão pressionado de novo para gravar.'}
+}
+action.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;e.preventDefault();const id='p'+e.pointerId;if(beginHold(id)){try{action.setPointerCapture(e.pointerId)}catch{}}});
+action.addEventListener('pointerup',e=>{e.preventDefault();lastPointerEnd=performance.now();endHold('p'+e.pointerId,true)});
+action.addEventListener('pointercancel',e=>endHold('p'+e.pointerId,false));
+window.addEventListener('pointerup',e=>{if(held==='p'+e.pointerId){lastPointerEnd=performance.now();endHold(held,true)}});
+window.addEventListener('pointercancel',e=>endHold('p'+e.pointerId,false));
+action.addEventListener('lostpointercapture',e=>endHold('p'+e.pointerId,false));
+action.addEventListener('contextmenu',e=>e.preventDefault());
+action.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!e.repeat)beginHold('k'+e.key)}});
+action.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();endHold('k'+e.key,true)}});
+action.addEventListener('blur',()=>{if(held?.startsWith('k'))endHold(held,false)});
+// Virtual clicks (screen reader controls) provide an accessible start/stop alternative.
+action.addEventListener('click',e=>{if(e.detail!==0||held!==null||busy||performance.now()-lastPointerEnd<700)return;if(voice.state==='recording'){voice.stop();return}if(voice.state==='idle'||voice.state==='error')void voice.start()});
+cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
  busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)msg(r.text);visual('apresentar')}catch{if(id===request&&dialog.open&&!signal.aborted){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&['recording','permission','stopping'].includes(voice.state))voice.cancel()});
-window.addEventListener('pagehide',()=>{abort?.abort();voice.cancel()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}});
+window.addEventListener('pagehide',()=>{held=null;abort?.abort();voice.cancel()});
 }
