@@ -179,8 +179,8 @@
   {
     "slug": "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro",
     "titulo": "Sombrio e Balneário Gaivota: sábado (26) tem pico do calor, até 43°C no Litoral, e frente fria traz temporal à tarde",
-    "subtitulo": "Atualização das 12h: Defesa Civil de Santa Catarina renova às 10h45 o aviso de temporais do fim de semana, com fortes rajadas de vento e chuva pontualmente intensa neste sábado (26) e chuvas intensas em curtos períodos no domingo (27); pico do calor segue neste sábado, com até 43°C em áreas do Litoral",
-    "resumo": "Defesa Civil SC atualiza às 10h45 o aviso de temporais para Sombrio, Balneário Gaivota e AMESC: sábado (26) com fortes rajadas, chuva pontualmente intensa e granizo eventual, e domingo (27) com chuvas intensas em curtos períodos e risco de alagamentos pontuais; calor de até 43°C no Litoral neste sábado",
+    "subtitulo": "Atualização das 14h: vendaval esvazia a Praia dos Molhes, em Torres, e Defesa Civil de SC alerta para rajadas de 66 a 89 km/h no Litoral Sul até as 15h50, com temporais isolados até as 18h05 neste sábado (26)",
+    "resumo": "Vendaval esvaziou a Praia dos Molhes, em Torres, por volta das 12h11 deste sábado (26); Defesa Civil de SC alerta para rajadas de 66 a 89 km/h no Litoral Sul, incluindo Sombrio e Balneário Gaivota, até as 15h50, e temporais isolados até as 18h05",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -216,6 +216,14 @@
       {
         "titulo": "Defesa Civil de Santa Catarina — atualização de temporais de sábado (26) e domingo (27), 26/12/2026 às 10h45",
         "slug_curto": "TEMPO2026-15"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — alertas de rajadas de vento no Litoral Sul (12h51, válidas até as 15h50) e de temporais isolados (13h02, válida até as 18h05), 26/12/2026",
+        "slug_curto": "TEMPO2026-17"
+      },
+      {
+        "titulo": "Torres Eu Amo e Eu Cuido (@torreseuamoeucuido) — vídeo do vendaval na Praia dos Molhes, Torres/RS, 26/12/2026",
+        "slug_curto": "TEMPO2026-18"
       }
     ],
     "fonte_url": "",
@@ -225,8 +233,9 @@
     "label": "Clima · Sombrio e Balneário Gaivota · 26/12, 05:00",
     "data_cat": "",
     "data_city": "",
-    "audio": "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.mp3",
+    "audio": "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v4.mp3",
     "corpo": [
+      "Atualização — 26/12/2026 hr14:00: o vendaval da frente fria esvaziou a Praia dos Molhes, em Torres, no começo da tarde deste sábado (26). Por volta das 12h11, nuvens carregadas e ventos fortes chegaram à faixa de areia e banhistas e veranistas desmontaram barracas, recolheram guarda-sóis e gazebos e deixaram a praia em poucos minutos, segundo o registro em vídeo do perfil Torres Eu Amo e Eu Cuido (@torreseuamoeucuido). Até o fechamento desta edição, não havia confirmação oficial de feridos, danos ou interdição em Torres; o Portal LivreSom atualizará esta matéria assim que a Defesa Civil, o Corpo de Bombeiros ou a Prefeitura de Torres confirmarem o desfecho. No Litoral Sul catarinense, que inclui Sombrio e Balneário Gaivota, a Defesa Civil de Santa Catarina emitiu às 12h51 alerta de rajadas de vento de quadrante sudoeste e sul, de intensidade moderada a forte, entre 66 e 89 quilômetros por hora, válido até as 15h50, em nível severo. Às 13h02, o órgão renovou a observação de temporais isolados, com raios, rajadas de vento, granizo e alagamentos pontuais, para áreas do Meio-Oeste, do Planalto Sul, do Litoral Sul, da Grande Florianópolis e do Vale do Itajaí, válida até as 18h05, em nível moderado. Serviço: saia da faixa de areia e de áreas expostas durante o temporal, recolha objetos soltos, não se abrigue debaixo de árvores e não toque em fiação caída. Emergências: em Torres, 153; Corpo de Bombeiros, 193; Defesa Civil, 199.",
       "⏳ Validade deste alerta: sábado, 26/12/2026, com temporais previstos do início da tarde à noite e aviso laranja do Instituto Nacional de Meteorologia (INMET) válido das 0h às 23h59 de hoje; domingo (27) segue instável, com máximas de 25°C a 28°C dos Planaltos ao Litoral, segundo a Defesa Civil de Santa Catarina. Depois de domingo (27), considere encerrado e confira a atualização mais recente.",
       "Quem for à praia em Balneário Gaivota, Passo de Torres, Balneário Arroio do Silva e Torres neste sábado (26) precisa aproveitar a manhã e ficar de olho no céu à tarde. O boletim nº 360/2026 da Defesa Civil de Santa Catarina, elaborado às 5h de hoje pela meteorologista Francine Sacco, confirma a virada do tempo: uma frente fria chega ao estado, aumenta as nuvens ainda pela manhã e provoca chuva e temporais em todas as regiões, começando pelas áreas de divisa com o Rio Grande do Sul no início da tarde — ou seja, o Extremo Sul catarinense, onde ficam Sombrio e Balneário Gaivota, está entre os primeiros a sentir a mudança — e se estendendo para o restante do estado até a noite.",
       "Associados aos temporais, a Defesa Civil prevê raios, rajadas de vento, chuva pontualmente intensa e eventual granizo. O risco é moderado a pontualmente alto para ocorrências como alagamentos, queda de galhos e árvores, atingimento da rede elétrica e destelhamentos. É o mesmo tipo de ocorrência que a ventania da véspera de Natal provocou na região, com postes caídos em Sombrio e moradores da Raizeira relatando mais de 24 horas sem luz no Natal.",
