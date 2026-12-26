@@ -9,7 +9,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: private, no-store');
 header('X-Content-Type-Options: nosniff');
-header('X-Portalzinho-Revision: ember11-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
+header('X-Portalzinho-Revision: ember11-budget-20261226'); // Identificador público para QA de publicação, sem chave ou dados privados.
 function out(int $code, array $data): void { http_response_code($code); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
 $method=($_SERVER['REQUEST_METHOD']??'');
 $historyRequest=$method==='GET'&&($_GET['action']??'')==='history';
@@ -43,7 +43,7 @@ function plzAsk(string $kind,string $question,callable $answer,?string $fixedPhr
     try{
         $text=trim((string)$answer());
         if($text==='')throw new RuntimeException('Resposta vazia');
-    }catch(Throwable $e){$ok=false;$text='Minha conexão com a inteligência artificial falhou agora. Tente novamente. Essa tentativa não descontou pergunta.';}
+    }catch(Throwable $e){$ok=false;$text=$e instanceof PlzBudgetExceeded?'O limite mensal do Portalzinho foi atingido. Volte no próximo mês. Essa tentativa não descontou pergunta.':'Minha conexão com a inteligência artificial falhou agora. Tente novamente. Essa tentativa não descontou pergunta.';}
     try{$summary=plzSettleText($logDir,$sub,$reserved['id'],$ok?$text:null,$plzLimit);}
     catch(Throwable $e){out(503,['accepted'=>false,'text'=>'Não foi possível salvar sua pergunta e resposta.']);}
     if(!$summary['settled'])out(503,['accepted'=>false,'text'=>'A resposta não foi confirmada. Tente novamente.','daily_count'=>$summary['daily_count'],'daily_limit'=>$summary['daily_limit']]);
@@ -137,6 +137,57 @@ function plzApiLog(array $row): void {
     $row = ['ts' => date('c')] + $row;
     @file_put_contents($logDir . '/api-diagnostico.log', json_encode($row, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
 }
+// Proteção independente do alerta da Meta. Valores em nanodólares inteiros.
+// Teto Portalzinho US$1,90/mês; margem de US$0,10 para arredondamentos/testes.
+const PLZ_META_MONTHLY_NANODOLLARS=1900000000;
+class PlzBudgetExceeded extends RuntimeException {}
+function plzBudgetTxn(string $month,callable $fn):mixed {
+    global $logDir;
+    if(!is_string($logDir??null)||$logDir===''||!preg_match('/^\d{4}-\d{2}$/D',$month))throw new RuntimeException('Orçamento indisponível.');
+    $file=$logDir.'/meta-budget-'.$month.'.json';$lockFile=$file.'.lock';
+    if(is_link($file)||is_link($lockFile))throw new RuntimeException('Orçamento indisponível.');
+    $lock=@fopen($lockFile,'c');if(!$lock)throw new RuntimeException('Orçamento indisponível.');
+    @chmod($lockFile,0600);$tmp=null;
+    try{
+        if(!flock($lock,LOCK_EX))throw new RuntimeException('Orçamento indisponível.');
+        $d=['month'=>$month,'committed_nano'=>0,'pending'=>[]];
+        if(is_file($file)){
+            $d=json_decode((string)file_get_contents($file),true,512,JSON_THROW_ON_ERROR);
+            if(!is_array($d)||($d['month']??null)!==$month||!is_int($d['committed_nano']??null)||$d['committed_nano']<0||!is_array($d['pending']??null))throw new RuntimeException('Orçamento indisponível.');
+            foreach($d['pending'] as $amount)if(!is_int($amount)||$amount<0)throw new RuntimeException('Orçamento indisponível.');
+        }
+        $r=$fn($d);
+        $json=json_encode($d,JSON_THROW_ON_ERROR|JSON_UNESCAPED_UNICODE);
+        $tmp=tempnam($logDir,'meta-budget-');if($tmp===false)throw new RuntimeException('Orçamento indisponível.');
+        @chmod($tmp,0600);
+        if(file_put_contents($tmp,$json)!==strlen($json)||!rename($tmp,$file))throw new RuntimeException('Orçamento indisponível.');
+        return $r;
+    }finally{if(is_string($tmp)&&is_file($tmp))@unlink($tmp);flock($lock,LOCK_UN);fclose($lock);}
+}
+function plzBudgetReserve(string $model,string $body,int $maxOutput):array {
+    if($model!=='muse-ember-1.1')throw new PlzBudgetExceeded('Modelo sem orçamento aprovado.');
+    // UTF-8/JSON bytes conservadores + envoltório; 70n input, 350n output.
+    $estimate=(int)ceil(((strlen($body)+512)*70+$maxOutput*350)*1.15);
+    $month=(new DateTimeImmutable('now',new DateTimeZone('UTC')))->format('Y-m');
+    return plzBudgetTxn($month,static function(array &$d)use($estimate,$month){
+        $pending=array_sum($d['pending']);
+        if($d['committed_nano']+$pending+$estimate>PLZ_META_MONTHLY_NANODOLLARS)throw new PlzBudgetExceeded('Limite mensal do Portalzinho atingido.');
+        $id=bin2hex(random_bytes(16));$d['pending'][$id]=$estimate;return ['month'=>$month,'id'=>$id,'estimate'=>$estimate];
+    });
+}
+function plzBudgetSettle(array $reservation,?array $usage,int $http):void {
+    plzBudgetTxn($reservation['month'],static function(array &$d)use($reservation,$usage,$http){
+        $id=$reservation['id'];if(!isset($d['pending'][$id]))return null;
+        $reserved=$d['pending'][$id];$cost=$reserved;
+        // Se a API informa uso, conta entrada integral (sem desconto de cache).
+        // Se rejeita antes da geração, não há consumo de tokens informado.
+        if(is_int($usage['prompt_tokens']??null)&&is_int($usage['completion_tokens']??null)&&$usage['prompt_tokens']>=0&&$usage['completion_tokens']>=0)
+            $cost=(int)ceil(($usage['prompt_tokens']*70+$usage['completion_tokens']*350)*1.05);
+        elseif(in_array($http,[400,401,402,403,404,429],true))$cost=0;
+        // Timeout, erro inesperado ou uso ausente após sucesso: mantém reserva integral.
+        $d['committed_nano']+=$cost;unset($d['pending'][$id]);return null;
+    });
+}
 function metaChat(string $key, string $model, array $messages, int $attempt = 1): ?string {
     // Muse Spark e modelo de raciocinio (padrao "high"): com teto de 220
     // tokens o raciocinio consumia tudo e o conteudo voltava vazio
@@ -146,6 +197,7 @@ function metaChat(string $key, string $model, array $messages, int $attempt = 1)
     // curta e garantida pelo prompt, nao pelo corte de tokens.
     $body = json_encode(['model' => $model, 'messages' => $messages,
         'max_completion_tokens' => 1600, 'reasoning_effort' => 'medium']);
+    $reservation=plzBudgetReserve($model,$body,1600);
     $ch = curl_init('https://api.meta.ai/v1/chat/completions');
     curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_CONNECTTIMEOUT => 8, CURLOPT_TIMEOUT => 35, CURLOPT_FOLLOWLOCATION => false,
         CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'Authorization: Bearer ' . $key],
@@ -157,6 +209,7 @@ function metaChat(string $key, string $model, array $messages, int $attempt = 1)
     curl_close($ch);
     $ms = (int) round((microtime(true) - $t0) * 1000);
     $d = is_string($resp) ? json_decode($resp, true) : null;
+    plzBudgetSettle($reservation,is_array($d['usage']??null)?$d['usage']:null,(int)$code);
     $text = is_array($d) ? ($d['choices'][0]['message']['content'] ?? null) : null;
     $ok = $code === 200 && is_string($text) && trim($text) !== '';
     plzApiLog(['model' => $model, 'attempt' => $attempt, 'http' => $code, 'ms' => $ms, 'ok' => $ok,
@@ -299,4 +352,5 @@ if ($q === '') out(400, ['accepted' => false, 'text' => 'Pergunta vazia.']);
 if (mb_strlen($q) > 300) $q = mb_substr($q, 0, 300);
 $ctx=is_array($json['context']??null)?$json['context']:null;
 plzAsk('text',$q,static fn()=>answerText($q,$ctx));
+
 
