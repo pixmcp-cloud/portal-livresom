@@ -431,6 +431,10 @@
     "seconds": 336.176,
     "src": "/audios/bom-dia-amesc-2026-12-25-v2.mp3"
   },
+  "bom-dia-amesc-2026-12-26": {
+    "seconds": 349.749,
+    "src": "/audios/bom-dia-amesc-2026-12-26.mp3"
+  },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
     "src": "/audios/bom-pastor-ararangua-reabre.mp3"
@@ -1804,8 +1808,8 @@
     "src": "/audios/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.mp3"
   },
   "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro": {
-    "seconds": 156.767,
-    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.mp3"
+    "seconds": 104.524,
+    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v2.mp3"
   },
   "sombrio-grupo-acor-sul-catarinense-serenata-prefeita-gislaine-cunha": {
     "seconds": 87.839,
@@ -2266,9 +2270,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "bom-dia-amesc-2026-12-26": {
-    "seconds": 349.749,
-    "src": "/audios/bom-dia-amesc-2026-12-26.mp3"
   }
 }

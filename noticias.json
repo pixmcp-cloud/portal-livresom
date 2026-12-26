@@ -96,8 +96,8 @@
   {
     "slug": "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro",
     "titulo": "Sombrio e Balneário Gaivota: sábado (26) tem pico do calor, até 43°C no Litoral, e frente fria traz temporal à tarde",
-    "subtitulo": "Boletim das 5h da Defesa Civil de Santa Catarina mantém risco muito alto para o calor intenso e prevê chuva e temporais começando pela divisa com o Rio Grande do Sul no início da tarde; INMET mantém aviso laranja de tempestade durante todo o sábado",
-    "resumo": "Sábado (26) de pico do calor em Sombrio, Balneário Gaivota e AMESC, com até 43°C em áreas do Litoral, e frente fria trazendo temporais a partir do início da tarde pela divisa com o RS, segundo a Defesa Civil SC; INMET mantém aviso laranja até as 23h59",
+    "subtitulo": "Atualização das 12h: Defesa Civil de Santa Catarina renova às 10h45 o aviso de temporais do fim de semana, com fortes rajadas de vento e chuva pontualmente intensa neste sábado (26) e chuvas intensas em curtos períodos no domingo (27); pico do calor segue neste sábado, com até 43°C em áreas do Litoral",
+    "resumo": "Defesa Civil SC atualiza às 10h45 o aviso de temporais para Sombrio, Balneário Gaivota e AMESC: sábado (26) com fortes rajadas, chuva pontualmente intensa e granizo eventual, e domingo (27) com chuvas intensas em curtos períodos e risco de alagamentos pontuais; calor de até 43°C no Litoral neste sábado",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -120,7 +120,7 @@
     "imagem_credito": "Praia de Balneário Gaivota ao fim da tarde, com posto de guarda-vidas. Imagem ilustrativa. Foto: Anselmo Teles Sabino/Wikimedia Commons",
     "imagem_tipo": "ilustrativa",
     "img_alt": "Sol forte sobre a praia de Balneário Gaivota, com posto de guarda-vidas e banhistas na areia. Imagem ilustrativa",
-    "fonte_nome": "Defesa Civil de Santa Catarina, previsão nº 360/2026 de 26/12 às 5h e atualização nº 228/2026 de 25/12; INMET, aviso laranja de tempestade de sábado (26)",
+    "fonte_nome": "Defesa Civil de Santa Catarina, previsão nº 360/2026 de 26/12 às 5h e atualização nº 228/2026 de 25/12; INMET, aviso laranja de tempestade de sábado (26); Defesa Civil de Santa Catarina, atualização de temporais de 26/12 às 10h45",
     "fontes": [
       {
         "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias, nº 360/2026, 26/12/2026 às 5h",
@@ -129,6 +129,10 @@
       {
         "titulo": "Defesa Civil de Santa Catarina — onda de calor com temperaturas extremas persiste até o sábado (26), nº 228/2026",
         "slug_curto": "TEMPO2026-14"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — atualização de temporais de sábado (26) e domingo (27), 26/12/2026 às 10h45",
+        "slug_curto": "TEMPO2026-15"
       }
     ],
     "fonte_url": "",
