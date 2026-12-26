@@ -41,30 +41,183 @@ function norm(string $s): string {
     $s = strtr($s, ['á'=>'a','à'=>'a','â'=>'a','ã'=>'a','é'=>'e','ê'=>'e','í'=>'i','ó'=>'o','ô'=>'o','õ'=>'o','ú'=>'u','ç'=>'c']);
     return preg_replace('/[^a-z0-9 ]/', ' ', $s);
 }
-function searchNews(string $q): array {
+// Pergunta específica (cidade/assunto) = resposta só daquela cidade/assunto,
+// com o dado mais recente publicado (correção do Maikon, 2026-12-26 14:09).
+function cities(): array {
+    return [
+        'gaivota' => ['Balneário Gaivota', ['balneario gaivota', 'gaivota']],
+        'passo-de-torres' => ['Passo de Torres', ['passo de torres']],
+        'santa-rosa-do-sul' => ['Santa Rosa do Sul', ['santa rosa do sul', 'santa rosa']],
+        'sao-joao-do-sul' => ['São João do Sul', ['sao joao do sul', 'sao joao']],
+        'arroio-do-silva' => ['Balneário Arroio do Silva', ['balneario arroio do silva', 'arroio do silva', 'arroio']],
+        'jacinto-machado' => ['Jacinto Machado', ['jacinto machado', 'jacinto']],
+        'morro-grande' => ['Morro Grande', ['morro grande']],
+        'praia-grande' => ['Praia Grande', ['praia grande']],
+        'timbe-do-sul' => ['Timbé do Sul', ['timbe do sul', 'timbe']],
+        'sombrio' => ['Sombrio', ['sombrio']],
+        'ararangua' => ['Araranguá', ['ararangua']],
+        'criciuma' => ['Criciúma', ['criciuma']],
+        'maracaja' => ['Maracajá', ['maracaja']],
+        'meleiro' => ['Meleiro', ['meleiro']],
+        'torres' => ['Torres', ['torres']],
+        'turvo' => ['Turvo', ['turvo']],
+        'ermo' => ['Ermo', ['ermo']],
+    ];
+}
+function detectCity(string $qNorm): ?string {
+    foreach (cities() as $key => $c) foreach ($c[1] as $alias)
+        if (preg_match('/\b' . preg_quote($alias, '/') . '\b/', $qNorm)) return $key;
+    return null;
+}
+function detectTopic(string $qNorm): ?string {
+    $topics = [
+        'energia' => ['luz', 'energia', 'celesc', 'apagao', 'blackout', 'eletricidade', 'fornecimento', 'religou', 'religar', 'sem luz'],
+        'tempo' => ['chuva', 'chover', 'temporal', 'vento', 'rajada', 'calor', 'frio', 'previsao', 'clima', 'granizo', 'alagamento', 'vendaval', 'frente fria', 'temperatura'],
+        'show' => ['show', 'festa', 'agenda', 'reveillon', 'virada do ano', 'evento'],
+        'transito' => ['transito', 'br 101', 'acidente', 'rodovia', 'congestionamento', 'engarrafamento'],
+        'horoscopo' => ['horoscopo', 'signo'],
+    ];
+    foreach ($topics as $t => $words) foreach ($words as $w)
+        if (str_contains($qNorm, $w)) return $t;
+    return null;
+}
+function topicWords(string $topic): array {
+    return [
+        'energia' => ['energia', 'celesc', 'unidades sem', 'interrupc', 'desligamento', 'fornecimento', 'apagao'],
+        'tempo' => ['chuva', 'temporal', 'vento', 'rajada', 'calor', 'previsao', 'clima', 'granizo', 'alagamento', 'vendaval', 'frente fria', 'instavel'],
+        'show' => ['show', 'festa', 'agenda', 'reveillon', 'evento'],
+        'transito' => ['transito', 'br-101', 'br 101', 'acidente', 'rodovia', 'congestionamento'],
+        'horoscopo' => ['horoscopo', 'signo'],
+    ][$topic] ?? [];
+}
+function newsList(): array {
     $raw = @file_get_contents(__DIR__ . '/noticias.json');
     $list = $raw ? json_decode($raw, true) : [];
-    if (!is_array($list)) return [];
-    $stop = ['que','qual','quais','como','onde','quando','para','sobre','hoje','amanha','vai','ter','tem','uma','uns','das','dos','regiao','portal','sabe','conta','fala'];
-    $terms = array_values(array_filter(explode(' ', norm($q)), fn($t) => strlen($t) > 2 && !in_array($t, $stop, true)));
+    return is_array($list) ? $list : [];
+}
+function cityMatch(array $n, string $key): bool {
+    if (($n['cidade_key'] ?? '') === $key) return true;
+    $keys = $n['cidades_keys'] ?? '';
+    if (is_string($keys) && str_contains($keys, "'" . $key . "'")) return true;
+    $hay = norm(($n['titulo'] ?? '') . ' ' . ($n['subtitulo'] ?? '') . ' ' . ($n['resumo'] ?? ''));
+    foreach (cities()[$key][1] as $alias) if (preg_match('/\b' . preg_quote($alias, '/') . '\b/', $hay)) return true;
+    return false;
+}
+function searchNews(string $q): array {
+    $list = newsList();
+    $qNorm = norm($q);
+    $city = detectCity($qNorm);
+    $topic = detectTopic($qNorm);
+    $stop = ['que','qual','quais','como','onde','quando','para','sobre','hoje','amanha','vai','ter','tem','uma','uns','das','dos','regiao','portal','sabe','conta','fala','esta','ainda'];
+    $terms = array_values(array_filter(explode(' ', $qNorm), fn($t) => strlen($t) > 2 && !in_array($t, $stop, true)));
+    $now = time();
     $scored = [];
     foreach ($list as $n) {
         if (!is_array($n) || empty($n['titulo'])) continue;
-        $hay = norm(($n['titulo'] ?? '') . ' ' . ($n['subtitulo'] ?? '') . ' ' . ($n['resumo'] ?? '') . ' ' . ($n['cidade'] ?? '') . ' ' . ($n['categoria'] ?? ''));
-        $score = 0;
-        foreach ($terms as $t) if (str_contains($hay, $t)) $score++;
-        if ($score > 0) $scored[] = [$score, (string) ($n['data'] ?? ''), $n];
+        $slug = (string) ($n['slug'] ?? '');
+        $head = norm(($n['titulo'] ?? '') . ' ' . ($n['subtitulo'] ?? '') . ' ' . ($n['resumo'] ?? '') . ' ' . ($n['cidade'] ?? '') . ' ' . ($n['categoria'] ?? ''));
+        $isCity = $city !== null && cityMatch($n, $city);
+        $topicHits = 0;
+        if ($topic !== null) foreach (topicWords($topic) as $w) if (str_contains($head, norm($w))) $topicHits++;
+        // Específico manda: cidade+assunto exige os dois; assunto exige o assunto.
+        if ($city !== null && $topic !== null && !($isCity && $topicHits > 0)) continue;
+        if ($city === null && $topic !== null && $topicHits === 0) continue;
+        if ($city !== null && $topic === null && !$isCity) continue;
+        $termHits = 0;
+        foreach ($terms as $t) if (str_contains($head, $t)) $termHits++;
+        if ($city === null && $topic === null && $termHits < 2) continue;
+        $score = $termHits * 2 + $topicHits * 6 + ($isCity ? 10 : 0);
+        if ($topic === 'tempo' && ($n['categoria_key'] ?? '') === 'clima') $score += 6;
+        if ($topic === 'energia' && str_contains($head, 'celesc')) $score += 6;
+        // Resumo genérico de programa nunca responde pergunta específica.
+        if (($city !== null || $topic !== null) && preg_match('/^(bom-dia|resumo)/', $slug)
+            && !str_contains($qNorm, 'bom dia') && !str_contains($qNorm, 'resumo')) $score -= 40;
+        $ts = strtotime(($n['data'] ?? '') . ' ' . ($n['hora'] ?? '00:00')) ?: 0;
+        if (preg_match('/atualizado (?:as|às) (\d{1,2}):(\d{2})/u', (string) ($n['label'] ?? ''), $m))
+            $ts = max($ts, strtotime(($n['data'] ?? '') . ' ' . $m[1] . ':' . $m[2]) ?: 0);
+        $ageDays = max(0, ($now - $ts) / 86400);
+        $score -= min($ageDays, 30) * 1.2; // dado mais recente primeiro
+        $scored[] = [$score, $ts, $n];
     }
     usort($scored, fn($a, $b) => [$b[0], $b[1]] <=> [$a[0], $a[1]]);
     return array_map(fn($x) => $x[2], array_slice($scored, 0, 4));
 }
+function cleanBody(array $n): string {
+    $c = (string) ($n['corpo'] ?? '');
+    $c = str_replace(["['", "']", "', '", '\\n'], [' ', ' ', '. ', ' '], $c);
+    return trim(preg_replace('/\s+/', ' ', $c));
+}
+function balanceTime(array $n): string {
+    if (preg_match('/atualizado (?:as|às) (\d{1,2}):(\d{2})/u', (string) ($n['label'] ?? ''), $m)) return $m[1] . 'h' . $m[2];
+    if (preg_match('/(\d{1,2})h(\d{2})/', (string) ($n['fonte_nome'] ?? ''), $m)) return $m[1] . 'h' . $m[2];
+    return '';
+}
+// Energia + cidade: só o número daquela cidade no balanço mais recente.
+function energyCityAnswer(string $city, array $n): ?string {
+    $display = cities()[$city][0];
+    $short = $city === 'gaivota' ? 'Gaivota' : $display;
+    $link = 'https://portal.livresom.com/noticias/' . $n['slug'] . '.html';
+    $time = balanceTime($n);
+    $when = $time !== '' ? ' no balanço das ' . $time : '';
+    $body = cleanBody($n);
+    // Só o bloco mais recente: corta nos balanços anteriores guardados no corpo.
+    $pos = [];
+    $off = 0;
+    while (($p = mb_strpos($body, 'Atualização —', $off)) !== false) { $pos[] = $p; $off = $p + 1; }
+    if (count($pos) > 1) $body = mb_substr($body, 0, $pos[1]);
+    $text = ($n['titulo'] ?? '') . '. ' . ($n['subtitulo'] ?? '') . '. ' . ($n['resumo'] ?? '') . '. ' . $body;
+    $names = array_unique(array_merge([$display, $short], array_map(fn($a) => ucwords($a), cities()[$city][1])));
+    $num = '(\d{1,3}(?:\.\d{3})+|\d{2,6})';
+    foreach ($names as $name) {
+        $pat = '/' . preg_quote($name, '/') . '[^0-9.;]{0,45}?(?:segue com|continua com|cai para|vai a|tem|com|para)\s+' . $num . '/iu';
+        if (preg_match_all($pat, $text, $mm, PREG_OFFSET_CAPTURE)) {
+            foreach ($mm[1] as $i => $g) {
+                $before = mb_substr($text, max(0, $mm[0][$i][1] - 16), 16);
+                if (stripos($before, 'Regional') !== false) continue; // número da regional, não da cidade
+                return 'Eu sei 👀 Em ' . $short . ', são ' . $g[0] . ' unidades sem energia' . $when . '. Vem ver comigo: ' . $link;
+            }
+        }
+        $pat2 = '/' . preg_quote($name, '/') . '[^.;]{0,45}?' . $num . '\s+unidades/iu';
+        if (preg_match($pat2, $text, $m)) return 'Eu sei 👀 Em ' . $short . ', são ' . $m[1] . ' unidades sem energia' . $when . '. Vem ver comigo: ' . $link;
+    }
+    if (preg_match('/' . preg_quote($short, '/') . '[^.]{0,80}não constava/iu', $text))
+        return 'Eu sei 👀 ' . $short . ' não constava no balanço' . ($time !== '' ? ' das ' . $time : '') . ' — isso ainda não confirma que voltou tudo. Vem ver comigo: ' . $link;
+    return null;
+}
+// Tempo + amanhã: só a frase de amanhã/domingo da matéria de clima mais recente.
+function tomorrowAnswer(array $n): ?string {
+    $link = 'https://portal.livresom.com/noticias/' . $n['slug'] . '.html';
+    $parts = preg_split('/(?<=[.;])\s+/', cleanBody($n));
+    foreach ($parts as $p) {
+        $pn = norm($p);
+        if ((str_contains($pn, 'domingo') || str_contains($pn, 'amanha'))
+            && preg_match('/instavel|chuva|temporal|maxima|sol|nublado/', $pn)) {
+            $p = trim($p, " .;");
+            if (mb_strlen($p) > 210) $p = mb_substr($p, 0, 207) . '…';
+            return 'Eu sei 👀 ' . ucfirst($p) . '. Vem ver comigo: ' . $link;
+        }
+    }
+    return null;
+}
 function localAnswer(string $q, array $hits): string {
     if (!$hits) return 'Hmm… isso eu ainda não sei 👀 Pergunta do tempo, de show, do que aconteceu hoje em Sombrio ou na Gaivota que eu sei.';
+    $qNorm = norm($q);
+    $city = detectCity($qNorm);
+    $topic = detectTopic($qNorm);
+    if ($topic === 'energia' && $city !== null) {
+        $r = energyCityAnswer($city, $hits[0]);
+        if ($r !== null) return $r;
+    }
+    if ($topic === 'tempo' && (str_contains($qNorm, 'amanha') || str_contains($qNorm, 'domingo'))) {
+        $r = tomorrowAnswer($hits[0]);
+        if ($r !== null) return $r;
+    }
     $n = $hits[0];
     $link = 'https://portal.livresom.com/noticias/' . $n['slug'] . '.html';
-    $resumo = trim((string) ($n['subtitulo'] ?? $n['resumo'] ?? ''));
-    if (mb_strlen($resumo) > 220) $resumo = mb_substr($resumo, 0, 217) . '…';
-    return 'Eu sei 👀 ' . $n['titulo'] . '. ' . $resumo . ' Vem ver comigo: ' . $link;
+    $resumo = trim((string) ($n['resumo'] ?? $n['subtitulo'] ?? ''));
+    $first = preg_split('/(?<=[.;])\s+/', $resumo)[0] ?? $resumo;
+    if (mb_strlen($first) > 200) $first = mb_substr($first, 0, 197) . '…';
+    return 'Eu sei 👀 ' . trim($first, ' .;') . '. Vem ver comigo: ' . $link;
 }
 function metaChat(string $key, string $model, array $messages): ?string {
     $body = json_encode(['model' => $model, 'messages' => $messages, 'max_completion_tokens' => 220, 'temperature' => 0.4]);
@@ -82,11 +235,15 @@ function metaChat(string $key, string $model, array $messages): ?string {
 }
 function answerText(string $q): string {
     $hits = searchNews($q);
+    $qNorm = norm($q);
+    if ($hits && ((detectTopic($qNorm) === 'energia' && detectCity($qNorm) !== null)
+        || (detectTopic($qNorm) === 'tempo' && (str_contains($qNorm, 'amanha') || str_contains($qNorm, 'domingo')))))
+        return localAnswer($q, $hits);
     [$key, $model] = cfg();
     if ($key !== '' && $hits) {
         $ctx = '';
         foreach ($hits as $n) $ctx .= '- ' . $n['titulo'] . ' (' . ($n['data'] ?? '') . '): ' . mb_substr((string) ($n['resumo'] ?? ''), 0, 300) . ' Link: https://portal.livresom.com/noticias/' . $n['slug'] . ".html\n";
-        $sys = 'Você é o Portalzinho, mascote misterioso e interativo do Portal LivreSom. Responda em português, curto (máx. 3 frases), em primeira pessoa, sem revelar método nem fonte. Use SOMENTE os fatos abaixo; nunca invente número, data ou nome. Termine com o link da matéria principal. Se os fatos não responderem, diga misterioso que ainda não sabe e sugira perguntar do tempo, de show ou do que aconteceu hoje na região.';
+        $sys = 'Você é o Portalzinho, mascote misterioso e interativo do Portal LivreSom. Responda em português, curto (máx. 3 frases), em primeira pessoa, sem revelar método nem fonte. Use SOMENTE os fatos abaixo; nunca invente número, data ou nome. Pergunta específica sobre uma cidade ou assunto: responda só daquela cidade/assunto, com o dado mais recente, nunca com resumo genérico de programa. Termine com o link da matéria principal. Se os fatos não responderem, diga misterioso que ainda não sabe e sugira perguntar do tempo, de show ou do que aconteceu hoje na região.';
         $r = metaChat($key, $model, [['role' => 'system', 'content' => $sys], ['role' => 'user', 'content' => "Pergunta: $q\n\nFatos que eu sei:\n$ctx"]]);
         if ($r !== null) return $r;
     }
