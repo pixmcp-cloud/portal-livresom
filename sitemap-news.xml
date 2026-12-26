@@ -72,28 +72,4 @@
       <news:keywords>Araranguá, Saúde</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:00:00-03:00</news:publication_date>
-      <news:title>Carreta da Alegria fica fora do verão de Torres por altura acima do limite; veja roteiros e horários dos passeios</news:title>
-      <news:keywords>Torres, Verão</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/saida-temporaria-natal-ararangua-13-criciuma-1-sc-1834-presos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:00:00-03:00</news:publication_date>
-      <news:title>Saída temporária de Natal tem 13 presos de Araranguá e 1 de Criciúma; SC soma 1.834 beneficiados</news:title>
-      <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
 </urlset>
