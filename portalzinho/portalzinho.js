@@ -8,37 +8,27 @@ const stage=$('plz-stage'),still=$('plz-still'),note=$('plz-model-note'),message
 const ctx=wave.getContext('2d');let viewer=null,modelReady=false,loading=null,raf=0,request=0,abort=null,busy=false,pose='idle';
 const base=new URL('./',import.meta.url);
 function msg(text,user=false){const p=document.createElement('p');p.className='plz-msg'+(user?' plz-msg-user':'');p.textContent=text;messages.append(p);messages.scrollTop=messages.scrollHeight;return p}
-const accountText=$('plz-account-text'),login=$('plz-login'),historyDetails=$('plz-history'),historyList=$('plz-history-list');
+const account=$('plz-account'),accountText=$('plz-account-text'),login=$('plz-login'),logout=$('plz-logout'),logoutCsrf=$('plz-logout-csrf');
 const loginMessage='Pra conversar comigo, faça o login aqui!';
 const quotaMessage='Hoje eu já contei tudo que eu sabia pra você. Amanhã eu sei mais.';
-let auth={state:'loading',csrf:null,count:0,limit:10},authSerial=0;
+let auth={state:'loading',csrf:null,name:null,count:0,limit:10},authSerial=0;
 function allowed(){return auth.state==='signedin'&&auth.count<auth.limit}
 function clearConversation(){messages.replaceChildren();msg('Oi… você chegou até mim 👀 Pode perguntar qualquer coisa da região que eu sei — por voz ou escrevendo.')}
 function authView(){
- login.hidden=auth.state!=='guest';historyDetails.hidden=auth.state!=='signedin';
- accountText.textContent=auth.state==='signedin'?'Hoje: '+auth.count+' de '+auth.limit+' perguntas.':auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
+ account.dataset.state=auth.state;
+ login.hidden=auth.state!=='guest';logout.hidden=auth.state!=='signedin';logoutCsrf.value=auth.csrf||'';
+ accountText.textContent=auth.state==='signedin'?(auth.name?'👤 '+auth.name+' · ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.':auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
  if(auth.state==='signedin'&&!allowed())help.textContent=quotaMessage;
  controls();
 }
-function showHistory(rows){
- historyList.replaceChildren();
- if(!Array.isArray(rows)||!rows.length){const p=document.createElement('p');p.textContent='Seu histórico dos últimos 30 dias aparecerá aqui.';historyList.append(p);return}
- for(const row of rows){
-  const item=document.createElement('article'),date=document.createElement('time'),q=document.createElement('p'),a=document.createElement('p');
-  const ts=new Date(Number(row.ts)*1000);date.textContent=Number.isFinite(ts.getTime())?new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Sao_Paulo'}).format(ts):'';
-  q.textContent=row.kind==='voice'?'🎙 '+(row.question||'Pergunta por voz'):String(row.question||'');
-  a.textContent=typeof row.response==='string'?row.response:'Resposta ainda não registrada.';
-  item.append(date,q,a);historyList.append(item);
- }
-}
 function setAuth(data){
  if(auth.csrf&&auth.csrf!==data.csrf)clearConversation();
- auth={state:'signedin',csrf:data.csrf,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10};
- showHistory(data.history);authView();checkConnection();
+ auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10};
+ authView();checkConnection();
 }
 async function syncAuth(reset=false){
  const serial=++authSerial;
- if(reset){auth={state:'loading',csrf:null,count:0,limit:10};showHistory([]);authView()}
+ if(reset){auth={state:'loading',csrf:null,count:0,limit:10};authView()}
  try{
   const data=await window.PortalzinhoMuse.history();
   if(!dialog.open||serial!==authSerial)return;
@@ -48,12 +38,12 @@ async function syncAuth(reset=false){
   if(!dialog.open||serial!==authSerial)return;
   const old=auth.state;
   auth={state:e?.status===401?'guest':'error',csrf:null,count:0,limit:10};
-  showHistory([]);if(old==='signedin')clearConversation();authView();
+  if(old==='signedin')clearConversation();authView();
  }
 }
 function applyQuota(data){if(Number.isFinite(Number(data?.daily_count))){auth.count=Number(data.daily_count);auth.limit=Number(data.daily_limit)||auth.limit;authView()}}
 function handleAuthFailure(e){
- if(e?.status===401||e?.status===403){auth={state:e.status===401?'guest':'error',csrf:null,count:0,limit:10};showHistory([]);clearConversation();authView();return true}
+ if(e?.status===401||e?.status===403){auth={state:e.status===401?'guest':'error',csrf:null,count:0,limit:10};clearConversation();authView();return true}
  if(e?.status===429){applyQuota(e.data);msg(quotaMessage);visual('reflexivo');return true}
  return false
 }
@@ -142,7 +132,7 @@ async function dispatch(audio){if(busy||!dialog.open||!allowed())return;checkCon
 function open(){if(dialog.open)return;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';visual('idle');controls();checkConnection();void model()}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>{++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};showHistory([]);historyDetails.open=false;clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
+dialog.addEventListener('close',()=>{++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
 let held=null,lastPointerEnd=0;
 function beginHold(id){
  if(!dialog.open||!allowed()||busy||held!==null||['permission','recording','stopping'].includes(voice.state))return false;
@@ -168,8 +158,8 @@ action.addEventListener('click',e=>{if(!allowed()||e.detail!==0||held!==null||bu
 cancel.addEventListener('click',()=>{held=null;voice.cancel()});
 form.addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q||!allowed()||busy||['permission','recording','stopping'].includes(voice.state))return;msg(q,true);input.value='';if(typeof window.PortalzinhoMuse?.sendText!=='function'){msg('A API da Muse ainda será conectada. Por enquanto, não posso consultar notícias por pergunta.');visual('reflexivo');return}
  checkConnection();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;visual('pensar');try{const r=await window.PortalzinhoMuse.sendText({text:q,signal,responseMode,csrf:auth.csrf});if(id!==request||signal.aborted||!dialog.open)return;if(r?.accepted!==true)throw Error('Sem confirmação');if(r.text)msg(r.text);applyQuota(r);void syncAuth();visual('apresentar')}catch(e){if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){msg('Não consegui consultar o Portal. Tente novamente.');visual('reflexivo')}}finally{if(id===request){busy=false;abort=null;controls()}}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};showHistory([]);clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
-window.addEventListener('pagehide',()=>{++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};showHistory([]);clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(['recording','permission','stopping'].includes(voice.state)){held=null;voice.cancel()}if(dialog.open&&!busy){++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();authView()}}else if(dialog.open&&!busy){void syncAuth(true)}});
+window.addEventListener('pagehide',()=>{++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();stopNoticeSpeech();held=null;abort?.abort();voice.cancel()});
 
 // Piscada natural (ordem do Maikon, 26/12/2026): intervalos variando entre 3, 4 e 5
 // segundos, sem repetir o mesmo intervalo em sequência. No banner (imagem estática)
