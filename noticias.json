@@ -35,6 +35,53 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro",
+    "titulo": "🔴 URGENTE: estrutura da obra do Giassi desaba parcialmente com ventania em Sombrio neste sábado (26)",
+    "subtitulo": "Vídeo do Sombrio Sincero, publicado às 12h08, mostra vigas de madeira e metal caídas sobre a parede de tijolos da ampliação da loja do Centro; Defesa Civil alertou rajadas de 66 a 89 km/h no Litoral Sul e, até as 14h49, nenhum órgão havia se pronunciado",
+    "resumo": "Estrutura de cobertura da obra de ampliação do Giassi de Sombrio desabou parcialmente após a ventania deste sábado (26), em vídeo do Sombrio Sincero das 12h08; feridos e interdição não foram confirmados oficialmente",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "data": "2026-12-26",
+    "hora": "14:49",
+    "imagem": "giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto de arquivo da obra e da fachada do Giassi em 12/12/2026: Maikon Cristian / Portal LivreSom · Vídeo do desabamento: Sombrio Sincero",
+    "imagem_tipo": "foto",
+    "img_alt": "Fachada do Giassi Supermercados de Sombrio e obra de ampliação no pátio, em foto de arquivo de 12/12/2026, com tarja de urgente sobre o desabamento parcial da estrutura neste sábado (26)",
+    "fonte_nome": "Vídeo do Sombrio Sincero no Facebook (26/12/2026, 12h08) e alerta da Defesa Civil de Santa Catarina",
+    "fontes": [
+      {
+        "titulo": "Sombrio Sincero — vídeo da construção do Giassi de Sombrio que desabou após a ventania, Facebook, 26/12/2026 às 12h08",
+        "slug_curto": "GIASSI2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 469,
+    "label": "Polícia · Sombrio · 26/12, 14:49",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.mp3",
+    "corpo": [
+      "🔴 URGENTE — A estrutura de cobertura da obra de ampliação do Giassi Supermercados de Sombrio desabou parcialmente neste sábado (26), após a ventania que atingiu a região. O vídeo publicado pelo Sombrio Sincero no Facebook às 12h08 mostra vigas de madeira e de metal caídas sobre a parede de tijolos da construção, no pátio da loja do Centro, na Rua João José Guimarães, 613.",
+      "Na gravação, feita da rua, a narradora registra o estrago: “caiu tudo a construção que eles estavam fazendo”. As imagens mostram a cobertura em construção tombada sobre a alvenaria, enquanto a fachada da loja aparece ao fundo. A foto de capa desta matéria é de arquivo do Portal LivreSom, da obra e da fachada registradas em 12 de dezembro; o vídeo do desabamento é do Sombrio Sincero, creditado nas Fontes ao fim do texto.",
+      "O desabamento aconteceu no mesmo sábado em que a Defesa Civil de Santa Catarina alertou para rajadas de vento de 66 a 89 quilômetros por hora no Litoral Sul, com validade até as 15h50, e para temporais isolados até as 18h05. A obra é a ampliação da loja no estacionamento, acompanhada pelo Portal LivreSom desde 12 de dezembro, quando pilares, alvenaria e máquinas já movimentavam o pátio com a loja funcionando ao lado do canteiro.",
+      "Até a publicação desta matéria, às 14h49, não havia pronunciamento oficial do Corpo de Bombeiros Militar de Santa Catarina, da Prefeitura de Sombrio ou da Defesa Civil sobre o desabamento. Feridos, mortos e interdição da área não foram confirmados por nenhum órgão, e o Portal LivreSom não afirma nenhuma dessas informações sem confirmação oficial. A matéria será atualizada na mesma página assim que houver posicionamento dos órgãos ou da empresa.",
+      "Serviço — onde: obra de ampliação do Giassi Supermercados, Rua João José Guimarães, 613, Centro, Sombrio; quando: vídeo publicado neste sábado (26), às 12h08, após a ventania; o que fazer: não se aproxime de estrutura caída, telha solta ou fio rompido. Em emergência, ligue 193, do Corpo de Bombeiros, ou 199, da Defesa Civil.",
+      "Por Maikon Cristian — Portal LivreSom, com informações e vídeo do Sombrio Sincero e alerta da Defesa Civil de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
     "titulo": "🔴 URGENTE: Gaivota concentra 87% das interrupções e segue com 14.844 unidades sem energia; Regional Criciúma cai para 17.086 neste sábado (26), diz Celesc",
     "subtitulo": "Painel Informa Celesc das 14h03 mostra a Regional Criciúma com 17.086 unidades consumidoras sem energia, ante 22.793 às 13h27; Balneário Gaivota segue com 14.844, Sombrio com 1.367 e Criciúma cai para 596. Causa e previsão de retorno não foram informadas",

@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 26 Dec 2026 14:12:29 -0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 14:53:00 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>🔴 URGENTE: estrutura da obra do Giassi desaba parcialmente com ventania em Sombrio neste sábado (26)</title>
+<link>https://portal.livresom.com/noticias/sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.html</guid>
+<pubDate>Sat, 26 Dec 2026 14:49:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Sombrio</category>
+<description>Vídeo do Sombrio Sincero, publicado às 12h08, mostra vigas de madeira e metal caídas sobre a parede de tijolos da ampliação da loja do Centro; Defesa Civil alertou rajadas de 66 a 89 km/h no Litoral Sul e, até as 14h49, nenhum órgão havia se pronunciado. 🔴 URGENTE — A estrutura de cobertura da obra de ampliação do Giassi Supermercados de Sombrio desabou parcialmente neste sábado (26), após a ventania que atingiu a região. O vídeo publicado pelo Sombrio Sincero no Facebook às 12h08 mostra vigas de madeira e de metal caídas sobre a parede de tijolos da construção, no pátio da loja do Centro, na Rua João José Guimarães, 613.</description>
+<enclosure url="https://portal.livresom.com/images/giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp" length="118982" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>🔴 URGENTE: Gaivota concentra 87% das interrupções e segue com 14.844 unidades sem energia; Regional Criciúma cai para 17.086 neste sábado (26), diz Celesc</title>
 <link>https://portal.livresom.com/noticias/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Contrato nº 90/2026 estima atendimento de 60 estagiários ativos por mês, de ensino médio, técnico e superior, até 18 de dezembro de 2027; ainda falta o edital com vagas, requisitos e prazos. ⏳ Atenção, estudante: ainda não há edital de inscrições nem calendário de seleção publicado para o Programa de Estágios da Prefeitura de Sombrio. A contratação do CIEE/SC organiza o programa; as inscrições dependem de publicação oficial com vagas, requisitos e prazos.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-contrata-ciee-programa-estagios-20261223.webp" length="63524" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-contrata-ciee-programa-estagios-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Unesc Vôlei vence Chapecó por 3 a 1 e soma a segunda vitória na Superliga B</title>
-<link>https://portal.livresom.com/noticias/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b.html</guid>
-<pubDate>Wed, 23 Dec 2026 13:50:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Esporte</category>
-<category>Criciúma</category>
-<description>Equipe de Criciúma venceu a Prefeitura de Chapecó/ACV na terça-feira (22), no Ginásio José Antônio Carrilho; próximo jogo é dia 8 de janeiro, contra Sorocaba. A Unesc Vôlei venceu a Prefeitura de Chapecó/ACV por 3 sets a 1 na terça-feira (22), no Ginásio José Antônio Carrilho, em Criciúma, pela Superliga B. Parciais: 27x25, 25x16, 21x25 e 25x19.</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b-20261223.webp" length="126358" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/criciuma-unesc-volei-vence-chapeco-3x1-superliga-b-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
