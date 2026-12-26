@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:36:37 -0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:47:10 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>EXTRA SC — Içara: homem de cerca de 25 anos morre após passar mal e desmaiar na rua neste sábado (26)</title>
+<link>https://portal.livresom.com/noticias/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.html</guid>
+<pubDate>Sat, 26 Dec 2026 18:45:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Extra SC</category>
+<category>Içara (SC)</category>
+<description>Ocorrência foi por volta das 11h30 na rua Lúcia de Lucca, no Jardim Silvana, em meio a sensação térmica próxima dos 50°C; identidade e causa da morte ainda não foram confirmadas oficialmente. Um homem de cerca de 25 anos, ainda não identificado, morreu após passar mal e desmaiar em via pública na manhã deste sábado (26), no bairro Jardim Silvana, em Içara, no Sul de Santa Catarina. A ocorrência foi registrada por volta das 11h30, na rua Lúcia de Lucca, segundo apuração do Canal Criciúma, divulgada em conjunto com o perfil Melhores Publicações.</description>
+<enclosure url="https://portal.livresom.com/images/icara-extra-homem-morre-jardim-silvana-20261226.webp" length="114014" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/icara-extra-homem-morre-jardim-silvana-20261226.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota: PM cumpre mandado de prisão civil durante rondas neste sábado (26)</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Atendimento do programa Criciúma + Crédito será na Casa do Empreendedor, das 8h às 17h, por ordem de chegada; análise de crédito é da Credisol e o encaminhamento não garante aprovação. Microempreendedores individuais de Criciúma terão 70 novos encaminhamentos para financiamento de até R$ 5 mil pelo programa Criciúma + Crédito. O atendimento será no dia 4 de janeiro de 2027, das 8h às 17h, na Casa do Empreendedor, no segundo piso do Paço Municipal Marcos Rovaris, conforme a Prefeitura de Criciúma. Os encaminhamentos serão destinados aos primeiros interessados que comparecerem, por ordem de chegada.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027-20261223.webp" length="77824" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-credito-mei-70-encaminhamentos-5-mil-4-janeiro-2027-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Indústria de Morro da Fumaça recupera mais de 2 milhões de litros de solventes em 2026</title>
-<link>https://portal.livresom.com/noticias/morro-da-fumaca-reciclo-quimica-2-milhoes-litros-solventes-2026.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/morro-da-fumaca-reciclo-quimica-2-milhoes-litros-solventes-2026.html</guid>
-<pubDate>Wed, 23 Dec 2026 14:35:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Economia</category>
-<category>Morro da Fumaça</category>
-<description>RECICLO Química investiu R$ 6 milhões no parque fabril, ampliou a capacidade em 40% e passou a atuar em 14 países. A RECICLO Química, indústria de Morro da Fumaça, no sul de Santa Catarina, conclui 2026 com mais de dois milhões de litros de solventes recuperados e 530 toneladas de borra — resíduo gerado na recuperação dos solventes — encaminhadas à reciclagem.</description>
-<enclosure url="https://portal.livresom.com/images/morro-da-fumaca-reciclo-quimica-2-milhoes-litros-solventes-2026-20261223.webp" length="121576" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/morro-da-fumaca-reciclo-quimica-2-milhoes-litros-solventes-2026-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
