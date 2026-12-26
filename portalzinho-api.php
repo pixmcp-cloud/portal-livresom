@@ -3,7 +3,7 @@
 // A chave da Meta Model API NUNCA fica neste arquivo nem no frontend:
 // vem de getenv('PORTALZINHO_API_KEY') ou do arquivo privado FORA do
 // repositório/public_html: /home/u919125494/domains/livresom.com/portalzinho-config.php
-// retornando ['api_key' => '...', 'model' => 'muse-spark-1.3'].
+// retornando ['api_key' => '...'] (modelo do Portal definido no código).
 // Sem chave ou falha do provedor, declara indisponibilidade; não simula resposta.
 declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
@@ -57,13 +57,13 @@ function plzCleanKey(string $k):string {
 function cfg(): array {
     // Configuração privada explicitamente fornecida tem prioridade. Variáveis alternativas
     // só são usadas se o arquivo não estiver disponível; sem credenciais no repositório.
-    $key='';$model=trim((string)(getenv('PORTALZINHO_MODEL')?:'muse-spark-1.3'));
+    $key='';$model='muse-ember-1.1'; // Modelo principal escolhido pelo Maikon em 26/12/2026; mesma chave.
     $priv='/home/u919125494/domains/livresom.com/portalzinho-config.php';
     if(is_readable($priv)){
         $c=include $priv;
         if(is_array($c)){
             $key=plzCleanKey((string)($c['api_key']??''));
-            if(!empty($c['model']))$model=trim((string)$c['model']);
+            // A escolha do modelo é do Portal; configurações privadas antigas não a sobrescrevem.
         }
     }
     if($key==='')$key=plzCleanKey((string)(getenv('PORTALZINHO_API_KEY')?:getenv('MODEL_API_KEY')?:''));
