@@ -298,6 +298,21 @@ async function dispatch(text){
 }
 function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent=voice.supported?voiceInstructions:voiceUnavailable;visual('idle');controls();checkConnection();const welcome=++greetingEpoch;void model().then(()=>{if(welcome===greetingEpoch&&dialog.open&&!busy&&!['permission','recording','stopping'].includes(voice.state))playOfficial('saudacao_curta')})}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
+// Amplia o mesmo diálogo sem fechar, reiniciar a sessão ou tocar no microfone.
+const expand=$('plz-expand');
+function setExpanded(value){
+ if(!expand)return;
+ const atBottom=messages.scrollHeight-messages.scrollTop-messages.clientHeight<32;
+ dialog.classList.toggle('plz-expanded',value);
+ expand.setAttribute('aria-pressed',String(value));
+ expand.setAttribute('aria-label',value?'Restaurar janela do Portalzinho':'Ampliar Portalzinho para tela cheia');
+ expand.title=value?'Restaurar janela':'Tela cheia';
+ if(atBottom)requestAnimationFrame(()=>{messages.scrollTop=messages.scrollHeight});
+}
+if(expand){
+ expand.addEventListener('click',()=>setExpanded(!dialog.classList.contains('plz-expanded')));
+ dialog.addEventListener('close',()=>setExpanded(false));
+}
 $('plz-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{stopAmbient();clearMotionOffsets();++greetingEpoch;window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:25};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
 let held=null,lastPointerEnd=0,heldAt=0,tapMode=false,tapFinish=false;
