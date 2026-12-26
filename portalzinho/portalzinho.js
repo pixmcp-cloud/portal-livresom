@@ -337,7 +337,7 @@ const bannerImg=banner.querySelector('.plz-art img');
 const bannerOpen=bannerImg?.getAttribute('src');
 const bannerBlink=new URL('./capa-piscando.webp',base).href;
 const closedEyes=new Image(),openEyes=new Image();
-if(bannerImg){closedEyes.src=bannerBlink;openEyes.src=bannerOpen}
+if(bannerImg){closedEyes.src=bannerBlink;openEyes.src=bannerOpen;closedEyes.alt='';closedEyes.className='plz-blink-overlay';closedEyes.setAttribute('aria-hidden','true');bannerImg.parentElement.appendChild(closedEyes);closedEyes.decode?.().catch(()=>{});openEyes.decode?.().catch(()=>{})}
 let blinkBag=[],blinkTimer=0,bannerVisible=true,lastBlinkDelay=0;
 let blinkScene=null,blinkMeshes=[],blinkValue=0,blinkUntil=0,blinkRAF=0;
 // Vida do rig em espera. Gestos reais existentes, apenas quando livre;
@@ -440,9 +440,11 @@ function blink3d(){
  blinkRAF=requestAnimationFrame(frame);
 }
 let waveCanvas=null,waveRAF=0,waveTimer=0,waving=false,bannerEyesClosed=false,bannerCloseTimer=0;
-function endWave(){cancelAnimationFrame(waveRAF);waveRAF=0;waving=false;if(waveCanvas)waveCanvas.hidden=true;if(bannerImg)bannerImg.style.visibility=''}
+function setBannerEyes(closed){bannerEyesClosed=closed;closedEyes.classList.toggle('plz-eyes-closed',closed&&!waving);bannerImg?.parentElement?.classList.toggle('plz-blinking',closed&&!waving);if(waving&&waveCanvas)drawWave(lastWaveAmount)}
+ function endWave(){cancelAnimationFrame(waveRAF);waveRAF=0;waving=false;if(waveCanvas)waveCanvas.hidden=true;if(bannerImg)bannerImg.style.visibility='';setBannerEyes(bannerEyesClosed)}
+ let lastWaveAmount=0;
 function drawWave(amount){
- const c=waveCanvas.getContext('2d'),im=openEyes;
+ lastWaveAmount=amount;const c=waveCanvas.getContext('2d'),im=bannerEyesClosed&&closedEyes.complete&&closedEyes.naturalWidth?closedEyes:openEyes;
  c.clearRect(0,0,512,512);c.drawImage(im,0,0,512,512);
  // Deslocamento localizado da mão levantada, ancorando o pulso; o rosto,
  // corpo e fundo transparente da arte oficial permanecem byte a byte intactos.
@@ -452,7 +454,7 @@ function drawWave(amount){
 function startWave(){
  if(!bannerImg||!bannerVisible||dialog.open||document.hidden||reducedMotion?.matches||!openEyes.complete||!openEyes.naturalWidth)return;
  if(!waveCanvas){waveCanvas=document.createElement('canvas');waveCanvas.width=512;waveCanvas.height=512;waveCanvas.className='plz-wave-canvas';waveCanvas.setAttribute('aria-hidden','true');bannerImg.parentElement.appendChild(waveCanvas)}
- clearTimeout(bannerCloseTimer);bannerEyesClosed=false;bannerImg.src=bannerOpen;waving=true;waveCanvas.hidden=false;bannerImg.style.visibility='hidden';
+ waving=true;lastWaveAmount=0;setBannerEyes(bannerEyesClosed);waveCanvas.hidden=false;bannerImg.style.visibility='hidden';drawWave(0);
  const start=performance.now(),dur=1800;
  function frame(t){
   if(dialog.open||document.hidden||!bannerVisible||reducedMotion?.matches){endWave();return}
@@ -462,19 +464,19 @@ function startWave(){
  waveRAF=requestAnimationFrame(frame);
 }
 function doBlink(){
- if(document.hidden||reducedMotion?.matches)return;
- if(dialog.open){if(modelReady)blink3d()}
- else if(!waving&&bannerVisible&&bannerImg&&bannerOpen&&closedEyes.complete&&closedEyes.naturalWidth){
-  bannerEyesClosed=true;bannerImg.src=bannerBlink;
-  clearTimeout(bannerCloseTimer);bannerCloseTimer=setTimeout(()=>{bannerEyesClosed=false;bannerImg.src=bannerOpen},165);
+ if(document.hidden)return;
+ if(dialog.open){if(modelReady&&!reducedMotion?.matches)blink3d()}
+ else if(bannerVisible&&bannerImg&&bannerOpen&&closedEyes.complete&&closedEyes.naturalWidth){
+  setBannerEyes(true);
+  clearTimeout(bannerCloseTimer);bannerCloseTimer=setTimeout(()=>setBannerEyes(false),260);
  }
 }
 function scheduleBlink(){clearTimeout(blinkTimer);blinkTimer=setTimeout(()=>{doBlink();scheduleBlink()},nextBlinkDelay())}
 function scheduleWave(first=false){clearTimeout(waveTimer);waveTimer=setTimeout(()=>{startWave();scheduleWave()},first?7000:12000+Math.random()*6000)}
-if('IntersectionObserver' in window)new IntersectionObserver(es=>{bannerVisible=es[0].isIntersecting;banner.classList.toggle('plz-motion-paused',!bannerVisible||dialog.open||document.hidden);if(!bannerVisible)endWave()}).observe(banner);
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{bannerVisible=es[0].isIntersecting;banner.classList.toggle('plz-motion-paused',!bannerVisible||dialog.open||document.hidden);if(!bannerVisible){endWave();clearTimeout(bannerCloseTimer);setBannerEyes(false)}}).observe(banner);
 dialog.addEventListener('close',()=>{stopBlink3d();banner.classList.toggle('plz-motion-paused',!bannerVisible||document.hidden);scheduleWave(true)});
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{endWave();banner.classList.add('plz-motion-paused')}));
-document.addEventListener('visibilitychange',()=>{banner.classList.toggle('plz-motion-paused',document.hidden||dialog.open||!bannerVisible);if(document.hidden){endWave();stopBlink3d()}});
+document.addEventListener('visibilitychange',()=>{banner.classList.toggle('plz-motion-paused',document.hidden||dialog.open||!bannerVisible);if(document.hidden){endWave();clearTimeout(bannerCloseTimer);setBannerEyes(false);stopBlink3d()}});
 scheduleBlink();scheduleWave(true);
 }
 
