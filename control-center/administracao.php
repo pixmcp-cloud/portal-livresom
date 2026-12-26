@@ -5,7 +5,7 @@ try{
  define('PLZ_VIP_CONTEXT',true);require dirname(__DIR__).'/portalzinho-vip-lib.php';
  define('PLZ_ADMIN_CONTEXT',true);require dirname(__DIR__).'/portal-admin-accounts-lib.php';
 }catch(Throwable $e){http_response_code(503);exit('Administração temporariamente indisponível.');}
-header('Cache-Control: private, no-store');header('Content-Type: text/html; charset=utf-8');plzAdmLoginGate($user,'/control-center/administracao.php');
+header('X-LivreSom-Admin-Revision: premium-20261226-v1');header('Cache-Control: private, no-store');header('Content-Type: text/html; charset=utf-8');plzAdmLoginGate($user,'/control-center/administracao.php');
 $csrf=(string)($_SESSION['csrf']??'');if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
 $section=is_string($_GET['secao']??null)?$_GET['secao']:'inicio';
 if(!in_array($section,['inicio','usuarios','editorial','audiencia','comercial','portalzinho','configuracoes'],true))$section='inicio';
