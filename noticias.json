@@ -244,8 +244,8 @@
   {
     "slug": "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro",
     "titulo": "Sombrio e Balneário Gaivota: sábado (26) tem pico do calor, até 43°C no Litoral, e frente fria traz temporal à tarde",
-    "subtitulo": "Atualização das 15h: rajadas arrastam cadeiras e barracas e esvaziam a praia de Balneário Gaivota neste sábado (26); antes da frente fria, Torres registrou 39,4°C, entre as maiores máximas da história do Litoral Norte, segundo a MetSul",
-    "resumo": "Rajadas de vento arrastaram cadeiras, barracas e toalhas e esvaziaram a praia de Balneário Gaivota no começo da tarde deste sábado (26); em Torres, a máxima de 39,4°C ficou entre as maiores já registradas no Litoral Norte, segundo a MetSul",
+    "subtitulo": "Atualização das 16h: vento destelha borracharia às margens da BR-101 em Sombrio, sem feridos, e casa de família no Morro dos Conventos, em Araranguá; rajadas também esvaziaram a praia de Balneário Gaivota neste sábado (26)",
+    "resumo": "Vento destelhou borracharia às margens da BR-101 em Sombrio, sem feridos, e casa de família no Morro dos Conventos, em Araranguá, neste sábado (26); rajadas também esvaziaram a praia de Balneário Gaivota",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -268,7 +268,7 @@
     "imagem_credito": "Praia de Balneário Gaivota ao fim da tarde, com posto de guarda-vidas. Imagem ilustrativa. Foto: Anselmo Teles Sabino/Wikimedia Commons",
     "imagem_tipo": "ilustrativa",
     "img_alt": "Sol forte sobre a praia de Balneário Gaivota, com posto de guarda-vidas e banhistas na areia. Imagem ilustrativa",
-    "fonte_nome": "Defesa Civil de Santa Catarina, previsão nº 360/2026 de 26/12 às 5h e atualização nº 228/2026 de 25/12; INMET, aviso laranja de tempestade de sábado (26); Defesa Civil de Santa Catarina, atualização de temporais de 26/12 às 10h45; Sombrio Sincero (@sombriosincero), registro da orla de Balneário Gaivota de 26/12 às 14h14, crédito @canalcatarinense; MetSul Meteorologia, máximas históricas no Litoral Norte em 26/12/2026",
+    "fonte_nome": "Defesa Civil de Santa Catarina, previsão nº 360/2026 de 26/12 às 5h e atualização nº 228/2026 de 25/12; INMET, aviso laranja de tempestade de sábado (26); Defesa Civil de Santa Catarina, atualização de temporais de 26/12 às 10h45; Sombrio Sincero (@sombriosincero), registro da orla de Balneário Gaivota de 26/12 às 14h14, crédito @canalcatarinense; MetSul Meteorologia, máximas históricas no Litoral Norte em 26/12/2026; 2linhas.com (@2linhas.comoficial), borracharia destelhada em Sombrio em 26/12 às 14h53; Portal Agora (@portal_agora), casa destelhada no Morro dos Conventos em 26/12",
     "fontes": [
       {
         "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias, nº 360/2026, 26/12/2026 às 5h",
@@ -297,6 +297,14 @@
       {
         "titulo": "MetSul Meteorologia — calor histórico no Litoral Norte: Torres 39,4°C neste sábado, 26/12/2026",
         "slug_curto": "TEMPO2026-20"
+      },
+      {
+        "titulo": "2linhas.com (@2linhas.comoficial) — vento destelha borracharia às margens da BR-101 em Sombrio, 26/12/2026",
+        "slug_curto": "TEMPO2026-21"
+      },
+      {
+        "titulo": "Portal Agora (@portal_agora) — casa de família destelhada pelo vento no Morro dos Conventos, Araranguá, 26/12/2026",
+        "slug_curto": "TEMPO2026-22"
       }
     ],
     "fonte_url": "",
@@ -306,7 +314,7 @@
     "label": "Clima · Sombrio e Balneário Gaivota · 26/12, 05:00 · atualizado às 15:00",
     "data_cat": "",
     "data_city": "",
-    "audio": "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v5.mp3",
+    "audio": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v6.mp3",
     "corpo": [
       "Atualização — 26/12/2026 hr15:00: as rajadas da frente fria chegaram à orla de Balneário Gaivota no começo da tarde deste sábado (26) e esvaziaram a praia. Cadeiras, barracas e toalhas foram arrastadas pelo vento na faixa de areia, segundo registro em vídeo publicado pelo Sombrio Sincero (@sombriosincero) às 14h14, com crédito ao Canal Catarinense (@canalcatarinense). Até o fechamento desta edição, não havia confirmação oficial de feridos, danos ou interdição na orla da Gaivota; o Portal LivreSom atualizará esta matéria assim que a Prefeitura, a Defesa Civil ou o Corpo de Bombeiros confirmarem o desfecho.",
       "Antes da virada, o calor deste sábado (26) entrou para a história do Litoral Norte gaúcho. Segundo levantamento da MetSul Meteorologia, Torres registrou 39,4°C na estação do Instituto Nacional de Meteorologia (INMET), Morrinhos do Sul chegou a 39,6°C e Maquiné, a 39,5°C, entre as maiores máximas já observadas na região. Em Torres, a série de 1961 a 2020 tinha como maior temperatura 39,2°C, em 24 de janeiro de 1971; o recorde citado pela MetSul é de 41,4°C, no Natal de 2012. Com a chegada da frente fria, a temperatura caiu para a casa dos 23°C a 25°C.",

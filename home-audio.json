@@ -1807,13 +1807,17 @@
     "seconds": 114.114,
     "src": "/audios/sombrio-educacao-vaar-fundeb-salas-climatizadas-balanco-2026.mp3"
   },
+  "sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro": {
+    "seconds": 147.403,
+    "src": "/audios/sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.mp3"
+  },
   "sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc": {
     "seconds": 154.97,
     "src": "/audios/sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc.mp3"
   },
   "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro": {
-    "seconds": 530.886,
-    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v5.mp3"
+    "seconds": 769.255,
+    "src": "/audios/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-v6.mp3"
   },
   "sombrio-grupo-acor-sul-catarinense-serenata-prefeita-gislaine-cunha": {
     "seconds": 87.839,
@@ -1900,8 +1904,8 @@
     "src": "/audios/surf-eficiente-dia-nacional-surf-pessoa-deficiencia-balneario-gaivota.mp3"
   },
   "telemensagem-alpha-homenagem-ao-vivo-criancas-amesc": {
-    "seconds": 154.2,
-    "src": "/audios/telemensagem-alpha-homenagem-ao-vivo-criancas-amesc.mp3"
+    "seconds": 136.32,
+    "src": "/audios/telemensagem-alpha-homenagem-ao-vivo-criancas-amesc-v3.mp3"
   },
   "tempo-quarta-16-sol-entre-nuvens-chuva-isolada-litoral-sombrio-gaivota": {
     "seconds": 82.438,
@@ -2274,9 +2278,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro": {
-    "seconds": 147.403,
-    "src": "/audios/sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.mp3"
   }
 }
