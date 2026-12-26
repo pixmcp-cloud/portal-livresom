@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 26 Dec 2026 05:04:48 -0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:11:57 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: sábado (26) de pico do calor e temporal à tarde em Sombrio e Balneário Gaivota — 26/12</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-26.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-26.html</guid>
+<pubDate>Sat, 26 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Defesa Civil SC prevê até 43°C no Litoral e frente fria com temporais do início da tarde; BR-101 Sul tem o dia de maior movimento do Natal, com 240 mil veículos previstos. ⏳ Validade deste serviço: sábado, 26/12/2026. A previsão da Defesa Civil de Santa Catarina nº 360/2026, das 5h de hoje, vale para hoje e os próximos dias; o aviso laranja de tempestade do Instituto Nacional de Meteorologia, o INMET, vale hoje das 0h às 23h59. Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-26.webp" length="49354" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-26.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio e Balneário Gaivota: sábado (26) tem pico do calor, até 43°C no Litoral, e frente fria traz temporal à tarde</title>
 <link>https://portal.livresom.com/noticias/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Registro de preços RPPE23/2026 reúne 24 itens em sete lotes, com mochilas, estojos, cadernos e agendas personalizados; por enquanto são propostas, sem compra realizada nem entrega garantida a cada aluno. ⏳ Validade deste aviso: propostas abertas até segunda-feira, 11/01/2027, às 8h59, com sessão de abertura às 9h (Prefeitura de Balneário Gaivota, Pregão Eletrônico RPPE23/2026). Esclarecimentos e impugnações podem ser apresentados até 06/01/2027, às 23h59.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-20261223.webp" length="117868" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-pregao-materiais-escolares-2027-rppe23-2026-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Câmara de Araranguá terá horário especial de atendimento durante o mês de janeiro</title>
-<link>https://portal.livresom.com/noticias/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora.html</guid>
-<pubDate>Wed, 23 Dec 2026 13:20:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Política</category>
-<category>Araranguá</category>
-<description>De 11 a 31 de janeiro de 2027, atendimento ao público será de segunda a sexta, das 7h às 13h; posse da nova Mesa Diretora é dia 4 de janeiro. A Câmara de Vereadores de Araranguá terá horário especial de funcionamento entre os dias 11 e 31 de janeiro de 2027, conforme estabelece a Portaria nº 074/2026.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-20261223.webp" length="50424" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-26.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: sábado (26) de pico do calor e temporal à tarde em Sombrio e Balneário Gaivota — 26/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.html</loc>
     <news:news>
       <news:publication>
@@ -226,30 +238,6 @@
       <news:publication_date>2026-12-24T08:00:00-03:00</news:publication_date>
       <news:title>Morro Grande divulga resultado do Concurso de Decoração Natalina; prêmios somam R$ 3,1 mil</news:title>
       <news:keywords>Morro Grande, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-24.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: véspera de Natal de calor que pode passar de 40°C em Sombrio e Balneário Gaivota — 24/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-telemedicina-unidades-saude-fechadas-24-25-30-31-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:00:00-03:00</news:publication_date>
-      <news:title>Araranguá mantém telemedicina com unidades de saúde fechadas nos dias 24, 25, 30 e 31 de dezembro; veja como acessar</news:title>
-      <news:keywords>Araranguá, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>

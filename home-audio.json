@@ -364,8 +364,8 @@
     "src": "/audios/balneario-gaivota-saneamento-906-novas-ligacoes-agua-2026-esgoto-2027.mp3"
   },
   "balneario-gaivota-saude-horarios-especiais-fim-de-ano": {
-    "seconds": 79.254,
-    "src": "/audios/balneario-gaivota-saude-horarios-especiais-fim-de-ano-v5.mp3"
+    "seconds": 119.795,
+    "src": "/audios/balneario-gaivota-saude-horarios-especiais-fim-de-ano-v6.mp3"
   },
   "balneario-gaivota-secretario-meio-ambiente-gerson-pimentel-sem-marcacao-hoje-20h": {
     "seconds": 54.458,
@@ -1640,8 +1640,8 @@
     "src": "/audios/sao-joao-do-sul-decretos-tributos-2027.mp3"
   },
   "sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao": {
-    "seconds": 76.24,
-    "src": "/audios/sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao.mp3"
+    "seconds": 81.176,
+    "src": "/audios/sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao-v2.mp3"
   },
   "sao-joao-do-sul-muda-programacao-fim-de-semana-centro-comunitario-frei-adercide": {
     "seconds": 53.925,
@@ -2266,5 +2266,9 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
+  },
+  "bom-dia-amesc-2026-12-26": {
+    "seconds": 349.749,
+    "src": "/audios/bom-dia-amesc-2026-12-26.mp3"
   }
 }
