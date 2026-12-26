@@ -1,5 +1,4 @@
-import {VoiceCapture} from './voice-capture.js';
-import {sendVoiceDirect} from './voice-direct.js';
+import {BrowserSpeechCapture} from './browser-speech.js';
 import {classifyNetwork} from './network-mode.js';
 const banner=document.getElementById('pl-portalzinho'),dialog=document.getElementById('plz-dialog');
 if(banner&&dialog){
@@ -16,21 +15,22 @@ let repliesThisSession=0,promoShown=false,quotaAnnounced=false;
 function announceQuota(){if(auth.state==='signedin'&&auth.count>=auth.limit&&!quotaAnnounced){quotaAnnounced=true;msg(quotaMessage)}}
 function afterReply(r){repliesThisSession++;announceQuota();if(r?.accepted===true&&r.allowPromo===true&&repliesThisSession>=4&&!promoShown&&allowed()&&navigator.onLine!==false&&!['permission','recording','stopping'].includes(voice.state)){promoShown=true;msg(instagramMessage)}}
 let auth={state:'loading',csrf:null,name:null,count:0,limit:10},authSerial=0;
-const voiceUnavailable='O reconhecimento de voz está temporariamente indisponível. Você pode escrever sua pergunta.';
+const voiceUnavailable='Este navegador não oferece reconhecimento de voz. Você pode escrever sua pergunta.';
+const voiceInstructions='Segure para falar e solte para enviar. O navegador pode reconhecer a voz online; o Portal recebe só texto.';
 function allowed(){return auth.state==='signedin'&&auth.count<auth.limit}
-function voiceAllowed(){return allowed()&&auth.voiceAvailable===true}
+function voiceAllowed(){return allowed()&&voice.supported}
 function clearConversation(){messages.replaceChildren();msg('Oi… você chegou até mim 👀 Pode perguntar qualquer coisa da região que eu sei — por voz ou escrevendo.')}
 function authView(){
  account.dataset.state=auth.state;
  login.hidden=auth.state!=='guest';logout.hidden=auth.state!=='signedin';logoutCsrf.value=auth.csrf||'';
  accountText.textContent=auth.state==='signedin'?(auth.name?'👤 '+auth.name+' · ':'')+'Hoje: '+auth.count+' de '+auth.limit+' perguntas.':auth.state==='guest'?loginMessage:auth.state==='loading'?'Conferindo sua conta…':'Não consegui conferir sua conta. Feche e abra para tentar novamente.';
  if(auth.state==='signedin'&&!allowed())help.textContent=quotaMessage;
- else if(auth.state==='signedin'&&!auth.voiceAvailable)help.textContent=voiceUnavailable;
+ else if(auth.state==='signedin'&&!voice.supported)help.textContent=voiceUnavailable;
  controls();
 }
 function setAuth(data){
  if(auth.csrf&&auth.csrf!==data.csrf){window.PortalzinhoMuse?.resetContext?.();clearConversation();repliesThisSession=0;promoShown=false;quotaAnnounced=false}
- auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10,voiceAvailable:data.voice_available===true};
+ auth={state:'signedin',csrf:data.csrf,name:typeof data.name==='string'&&data.name?data.name:null,count:Number(data.daily_count)||0,limit:Number(data.daily_limit)||10};
  authView();checkConnection();if(!busy)announceQuota();
 }
 async function syncAuth(reset=false){
@@ -114,38 +114,47 @@ async function model(){
 }
 note.addEventListener('click',()=>{if(!modelReady&&!loading)void model()});
 note.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!modelReady&&!loading){e.preventDefault();void model()}});
-function animate(){if(voice.state!=='recording'||!dialog.open)return;clock.textContent='00:'+String(Math.min(59,Math.floor((performance.now()-voice.startedAt)/1000))).padStart(2,'0');const w=wave.width,h=wave.height;ctx.clearRect(0,0,w,h);ctx.fillStyle='#d7193c';const a=voice.analyser;if(a){const data=new Uint8Array(a.fftSize);a.getByteTimeDomainData(data);const n=56,step=Math.floor(data.length/n);for(let i=0;i<n;i++){let s=0;for(let j=0;j<step;j++){const v=(data[i*step+j]-128)/128;s+=v*v}const z=Math.max(2,Math.min(h-5,Math.sqrt(s/step)*h*4));ctx.fillRect(i*w/n+2,(h-z)/2,w/n-4,z)}}
+function animate(){if(voice.state!=='recording'||!dialog.open)return;clock.textContent='00:'+String(Math.min(59,Math.floor((performance.now()-voice.startedAt)/1000))).padStart(2,'0');const w=wave.width,h=wave.height;ctx.clearRect(0,0,w,h);ctx.fillStyle='#d7193c';// Browser speech recognition exposes sound/speech events, not a microphone amplitude spectrum.
+ const active=voice.speechDetected&&!voice.ended;ctx.fillStyle=active?'#d7193c':'#afbac6';for(let i=0;i<7;i++){const z=active?h*.58:h*.12;ctx.fillRect((i+1)*w/9,h/2-z/2,w/18,z)}
  if(modelReady&&viewer.model){const pulse=.08+.12*(1-Math.cos(performance.now()/300))/2;for(const mat of viewer.model.materials||[])if(mat.name?.includes('| Gravando'))try{mat.setEmissiveFactor([pulse,.005,.009])}catch{}}
  raf=requestAnimationFrame(animate)}
 function setAction(label,recording=false){action.dataset.recording=recording?'true':'false';action.setAttribute('aria-label',label);action.title=label;$('plz-action-label').textContent=label.toLowerCase()}
 function controls(){action.disabled=!voiceAllowed()||busy||voice.state==='stopping';textSend.disabled=!allowed()||busy||['permission','recording','stopping'].includes(voice.state);input.disabled=!allowed()}
 let hapticTimer=0;
 function stopHaptics(){if(hapticTimer){clearInterval(hapticTimer);hapticTimer=0;try{navigator.vibrate?.(0)}catch{}}}
-function startHaptics(){stopHaptics();if(typeof navigator.vibrate!=='function'||(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches))return;const pulse=()=>{if(voice.state==='recording'&&dialog.open&&held!==null)try{navigator.vibrate([16,360,16,360,16])}catch{}};pulse();hapticTimer=setInterval(pulse,1200)}
-function render({state:s,blob,reason}){cancelAnimationFrame(raf);if(s!=='recording')stopHaptics();wave.hidden=s!=='recording';cancel.hidden=!['permission','recording','stopping'].includes(s);controls();
- if(s==='recording'){status.textContent='Gravando sua voz';setAction('Solte para enviar',true);help.textContent='Solte o botão para enviar automaticamente. Limite de 60 segundos.';visual('gravando');startHaptics();raf=requestAnimationFrame(animate)}
+function startHaptics(){stopHaptics();if(typeof navigator.vibrate!=='function'||(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches))return;const pulse=()=>{if(voice.state==='recording'&&!voice.ended&&dialog.open&&held!==null)try{navigator.vibrate([16,360,16,360,16])}catch{}};pulse();hapticTimer=setInterval(pulse,1200)}
+function render({state:s,text,reason}){cancelAnimationFrame(raf);if(s!=='recording')stopHaptics();wave.hidden=s!=='recording';cancel.hidden=!['permission','recording','stopping'].includes(s);controls();
+ if(s==='recording'){status.textContent='Escutando sua voz';setAction('Solte para enviar',true);help.textContent='Solte para enviar o texto reconhecido. Limite de 60 segundos.';visual('gravando');startHaptics();raf=requestAnimationFrame(animate)}
  else if(s==='permission'){status.textContent='Autorize o microfone';setAction('Aguardando…');clock.textContent='00:00';help.textContent='Autorize o microfone e depois mantenha o botão pressionado para gravar.';visual('ouvir')}
  else if(s==='stopping'){status.textContent='Finalizando…';setAction('Aguarde…');visual('pensar')}
- else if(s==='ready'){void dispatch(blob)}
+ else if(s==='ready'){void dispatch(text)}
  else if(s==='error'){status.textContent='Microfone desligado';setAction('Gravar novamente');help.textContent=reason;visual('reflexivo')}
- else {status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';if(!busy)visual('idle')}
+ else {status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';help.textContent=voice.supported?voiceInstructions:voiceUnavailable;if(!busy)visual('idle')}
 }
-const voice=new VoiceCapture({mediaDevices:navigator.mediaDevices,Recorder:window.MediaRecorder,AudioContext:window.AudioContext||window.webkitAudioContext,onState:render});
-async function dispatch(audio){if(busy||!dialog.open||!voiceAllowed())return;checkConnection();announceSlow();busy=true;controls();const id=++request;const signal=(abort=new AbortController()).signal;status.textContent='Processando sua pergunta';setAction('Aguarde…');visual('pensar');const sent=msg('🎙 Transcrevendo sua pergunta…',true);let result;try{result=await sendVoiceDirect(audio,{transport:typeof window.PortalzinhoMuse?.sendVoice==='function'?req=>window.PortalzinhoMuse.sendVoice({...req,responseMode,csrf:auth.csrf}):undefined,signal})}catch(e){result={status:'error',error:e}}
- if(id!==request||signal.aborted||!dialog.open)return;abort=null;busy=false;voice.cancel(false);controls();setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;
- if(result.status==='sent'&&typeof result.reply?.transcript==='string'&&result.reply.transcript.trim()&&typeof result.reply?.text==='string'&&result.reply.text.trim()){
-  applyQuota(result.reply);void syncAuth();sent.textContent='🎙 '+result.reply.transcript;status.textContent='Pergunta por voz transcrita';help.textContent='Pergunta transcrita e respondida.';visual('apresentar');msg(result.reply.text);authView();afterReply(result.reply)
- }else{
-  if(result.error?.status===429){sent.textContent='🎙 Pergunta não concluída';status.textContent='Limite diário atingido';if(handleAuthFailure(result.error))return}
-  if(handleAuthFailure(result.error))return;
-  const d=result.error?.data;
-  if(d?.voice_available===false)auth.voiceAvailable=false;
-  applyQuota(d);sent.textContent='🎙 Pergunta não transcrita';status.textContent='Pergunta não concluída';
-  const honest=d?.code==='voice_failed'&&typeof d.text==='string'?d.text:'Não consegui confirmar uma transcrição. Tente novamente ou escreva sua pergunta.';
-  help.textContent=honest;msg(honest);visual('reflexivo');controls();void syncAuth();
+const voice=new BrowserSpeechCapture({Recognition:window.SpeechRecognition||window.webkitSpeechRecognition,onState:render,onPreview:text=>{if(!dialog.open||voice.state!=='recording')return;if(voice.ended){stopHaptics();status.textContent='Escuta concluída';help.textContent=text?'Solte para enviar: '+text:'Nenhuma fala reconhecida. Solte e tente novamente.';visual('ouvir')}else if(text)help.textContent='Reconhecendo: '+text}});
+async function dispatch(text){
+ if(busy||!dialog.open||!allowed())return;
+ if(!text||text.length>300||typeof window.PortalzinhoMuse?.sendText!=='function'){msg('Não consegui enviar o texto. Escreva sua pergunta.');return}
+ checkConnection();announceSlow();busy=true;controls();
+ const id=++request,signal=(abort=new AbortController()).signal;
+ status.textContent='Pergunta transcrita';setAction('Aguarde…');visual('pensar');
+ msg('🎙 '+text,true);help.textContent='Enviando somente o texto reconhecido pelo navegador.';
+ try{
+  const r=await window.PortalzinhoMuse.sendText({text,signal,responseMode,csrf:auth.csrf});
+  if(id!==request||signal.aborted||!dialog.open)return;
+  if(r?.accepted!==true)throw Error('Sem confirmação');
+  if(r.text)msg(r.text);applyQuota(r);afterReply(r);void syncAuth();visual('apresentar');
+  status.textContent='Pergunta transcrita e respondida';if(allowed())help.textContent='Foi enviado somente o texto. '+voiceInstructions;
+ }catch(e){
+  if(id===request&&dialog.open&&!signal.aborted&&!handleAuthFailure(e)){
+   status.textContent='Texto não enviado';help.textContent='Não consegui enviar o texto reconhecido. Você pode tentar novamente por escrito.';
+   msg(help.textContent);input.value=text;visual('reflexivo');void syncAuth()
+  }
+ }finally{
+  if(id===request){abort=null;busy=false;voice.cancel(false);controls();setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;authView()}
  }
 }
-function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent='Segure o botão para falar. Solte para enviar, ou escreva sua pergunta.';visual('idle');controls();checkConnection();void model()}
+function open(){if(dialog.open)return;window.PortalzinhoMuse?.resetContext?.();repliesThisSession=0;promoShown=false;quotaAnnounced=false;dialog.showModal();clearConversation();void syncAuth(true);if(modelReady&&viewer){viewer.cameraOrbit='0deg 75deg 140%';viewer.cameraTarget='auto auto auto';viewer.jumpCameraToGoal()}voice.cancel(false);status.textContent='Microfone desligado';setAction('Gravar voz');clock.textContent='00:00';wave.hidden=true;cancel.hidden=true;help.textContent=voice.supported?voiceInstructions:voiceUnavailable;visual('idle');controls();checkConnection();void model()}
 banner.querySelectorAll('button').forEach(b=>b.addEventListener('click',open));
 $('plz-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{window.PortalzinhoMuse?.resetContext?.();++authSerial;auth={state:'loading',csrf:null,count:0,limit:10};clearConversation();input.value='';stopNoticeSpeech();held=null;++request;abort?.abort();abort=null;busy=false;voice.cancel();cancelAnimationFrame(raf);viewer?.pause();controls()});
