@@ -591,7 +591,7 @@ function answerText(string $q, ?array $ctx = null, ?string $style=null): string 
         $r = metaChat($key, $model, $retry, 2);
     }
     if ($r !== null) return $r;
-    plzApiLog(['event' => 'fallback_local', 'intent' => $cityNews ? 'noticias_cidade' : ($openNews ? 'novidade_aberta' : ($hits ? 'com_materia' : 'desconhecido'), 'hits' => count($hits)]);
+    plzApiLog(['event' => 'fallback_local', 'intent' => $cityNews ? 'noticias_cidade' : ($openNews ? 'novidade_aberta' : ($hits ? 'com_materia' : 'desconhecido')), 'hits' => count($hits)]);
     return $ground ?? localFallback($q, $hits, $ctx);
 }
 
