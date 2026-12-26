@@ -337,7 +337,7 @@ const bannerImg=banner.querySelector('.plz-art img');
 const bannerOpen=bannerImg?.getAttribute('src');
 const bannerBlink=new URL('./capa-piscando.webp',base).href;
 const closedEyes=new Image(),openEyes=new Image();
-if(bannerImg){closedEyes.src=bannerBlink;openEyes.src=bannerOpen;closedEyes.alt='';closedEyes.className='plz-blink-overlay';closedEyes.setAttribute('aria-hidden','true');bannerImg.parentElement.appendChild(closedEyes);closedEyes.decode?.().catch(()=>{});openEyes.decode?.().catch(()=>{})}
+if(bannerImg){closedEyes.src=bannerBlink;openEyes.src=bannerOpen;closedEyes.decode?.().catch(()=>{});openEyes.decode?.().catch(()=>{})}
 let blinkBag=[],blinkTimer=0,bannerVisible=true,lastBlinkDelay=0;
 let blinkScene=null,blinkMeshes=[],blinkValue=0,blinkUntil=0,blinkRAF=0;
 // Vida do rig em espera. Gestos reais existentes, apenas quando livre;
@@ -439,22 +439,52 @@ function blink3d(){
  }
  blinkRAF=requestAnimationFrame(frame);
 }
-let waveCanvas=null,waveRAF=0,waveTimer=0,waving=false,bannerEyesClosed=false,bannerCloseTimer=0;
-function setBannerEyes(closed){bannerEyesClosed=closed;closedEyes.classList.toggle('plz-eyes-closed',closed&&!waving);bannerImg?.parentElement?.classList.toggle('plz-blinking',closed&&!waving);if(waving&&waveCanvas)drawWave(lastWaveAmount)}
- function endWave(){cancelAnimationFrame(waveRAF);waveRAF=0;waving=false;if(waveCanvas)waveCanvas.hidden=true;if(bannerImg)bannerImg.style.visibility='';setBannerEyes(bannerEyesClosed)}
- let lastWaveAmount=0;
-function drawWave(amount){
- lastWaveAmount=amount;const c=waveCanvas.getContext('2d'),im=bannerEyesClosed&&closedEyes.complete&&closedEyes.naturalWidth?closedEyes:openEyes;
- c.clearRect(0,0,512,512);c.drawImage(im,0,0,512,512);
- // Deslocamento localizado da mão levantada, ancorando o pulso; o rosto,
- // corpo e fundo transparente da arte oficial permanecem byte a byte intactos.
- c.clearRect(0,108,174,112);
- for(let y=108;y<220;y++){const strength=Math.min(1,Math.max(0,(220-y)/85));const shift=amount*strength*strength;c.drawImage(im,0,y,174,1,shift,y,174,1)}
+// Um único canvas visível depois de carregar a arte: nunca empilhar duas
+// figuras ou duas sombras. A piscada modifica só a região das pálpebras.
+let waveCanvas=null,waveRAF=0,waveTimer=0,waving=false,bannerEyesClosed=false,bannerCloseTimer=0,lastWaveAmount=0;
+function ensureBannerCanvas(){
+ if(!bannerImg||!openEyes.complete||!openEyes.naturalWidth)return false;
+ if(!waveCanvas){waveCanvas=document.createElement('canvas');waveCanvas.width=512;waveCanvas.height=512;waveCanvas.className='plz-wave-canvas';waveCanvas.setAttribute('aria-hidden','true');bannerImg.parentElement.appendChild(waveCanvas);bannerImg.style.visibility='hidden'}
+ return true;
 }
+let baseFrame=null,blinkFrame=null;
+function prepareBannerFrames(context){
+ if(!baseFrame){
+  context.clearRect(0,0,512,512);context.drawImage(openEyes,0,0,512,512);
+  baseFrame=context.getImageData(0,0,512,512);
+ }
+ if(!blinkFrame&&closedEyes.complete&&closedEyes.naturalWidth){
+  // Pixel-level isolation: preserve the original alpha and all pixels beyond the eyes.
+  const patch=document.createElement('canvas');patch.width=118;patch.height=82;
+  const pc=patch.getContext('2d');pc.drawImage(closedEyes,179,102,118,82,0,0,118,82);
+  const pd=pc.getImageData(0,0,118,82).data;
+  const out=new Uint8ClampedArray(baseFrame.data);
+  for(let y=0;y<82;y++)for(let x=0;x<118;x++){
+   const si=(y*118+x)*4,di=((y+102)*512+x+179)*4;
+   const blend=Math.min(1,Math.min(x,y,117-x,81-y)/6)*pd[si+3]/255;
+   for(let k=0;k<3;k++)out[di+k]=Math.round(out[di+k]*(1-blend)+pd[si+k]*blend);
+  }
+  blinkFrame=new ImageData(out,512,512);
+ }
+}
+function drawWave(amount){
+ if(!ensureBannerCanvas())return;
+ lastWaveAmount=amount;const c=waveCanvas.getContext('2d'),im=openEyes;
+ prepareBannerFrames(c);
+ const blinking=!!(bannerEyesClosed&&blinkFrame);
+ c.putImageData(blinking?blinkFrame:baseFrame,0,0);
+ if(amount!==0){
+  c.clearRect(0,108,174,112);
+  for(let y=108;y<220;y++){const strength=Math.min(1,Math.max(0,(220-y)/85));const shift=amount*strength*strength;c.drawImage(im,0,y,174,1,shift,y,174,1)}
+ }
+ waveCanvas.dataset.blink=blinking?'true':'false';
+ waveCanvas.dataset.wave=waving?'true':'false';
+}
+function setBannerEyes(closed){bannerEyesClosed=closed;drawWave(waving?lastWaveAmount:0)}
+function endWave(){cancelAnimationFrame(waveRAF);waveRAF=0;waving=false;drawWave(0)}
 function startWave(){
- if(!bannerImg||!bannerVisible||dialog.open||document.hidden||reducedMotion?.matches||!openEyes.complete||!openEyes.naturalWidth)return;
- if(!waveCanvas){waveCanvas=document.createElement('canvas');waveCanvas.width=512;waveCanvas.height=512;waveCanvas.className='plz-wave-canvas';waveCanvas.setAttribute('aria-hidden','true');bannerImg.parentElement.appendChild(waveCanvas)}
- waving=true;lastWaveAmount=0;setBannerEyes(bannerEyesClosed);waveCanvas.hidden=false;bannerImg.style.visibility='hidden';drawWave(0);
+ if(!bannerImg||!bannerVisible||dialog.open||document.hidden||reducedMotion?.matches||!ensureBannerCanvas())return;
+ waving=true;drawWave(0);
  const start=performance.now(),dur=1800;
  function frame(t){
   if(dialog.open||document.hidden||!bannerVisible||reducedMotion?.matches){endWave();return}
@@ -463,6 +493,7 @@ function startWave(){
  }
  waveRAF=requestAnimationFrame(frame);
 }
+if(bannerImg){openEyes.addEventListener('load',()=>drawWave(0),{once:true});if(openEyes.complete&&openEyes.naturalWidth)drawWave(0)}
 function doBlink(){
  if(document.hidden)return;
  if(dialog.open){if(modelReady&&!reducedMotion?.matches)blink3d()}
