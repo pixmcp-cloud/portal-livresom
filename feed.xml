@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 27 Dec 2026 13:03:01 -0300</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:07:32 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Passo de Torres: aposta acerta os 15 números da Lotofácil 3864 e leva R$ 485,8 mil neste domingo (27)</title>
+<link>https://portal.livresom.com/noticias/passo-de-torres-lotofacil-3864-aposta-15-numeros-485-mil-27-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-de-torres-lotofacil-3864-aposta-15-numeros-485-mil-27-dezembro.html</guid>
+<pubDate>Sun, 27 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Curiosidades</category>
+<category>Passo de Torres</category>
+<description>Jogo simples feito pelos canais eletrônicos dividiu o prêmio principal com apostas de Ipiaú (BA) e São Paulo (SP); dezenas sorteadas foram 01, 02, 04, 05, 06, 07, 08, 10, 11, 12, 18, 19, 20, 22 e 23. Uma aposta registrada em Passo de Torres acertou os 15 números do concurso 3864 da Lotofácil, sorteado neste domingo (27), e vai receber R$ 485.879,88, segundo os dados da Caixa Econômica Federal. O jogo vencedor é uma aposta simples, de 15 dezenas, feita pelos canais eletrônicos das Loterias Caixa.</description>
+<enclosure url="https://portal.livresom.com/images/passo-de-torres-lotofacil-3864-molhes-20261227-limpo.webp" length="114838" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/passo-de-torres-lotofacil-3864-molhes-20261227-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio e Balneário Gaivota: notificação de multa de trânsito vira eletrônica em 1º de janeiro de 2027, veja como consultar no CNH do Brasil</title>
 <link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-notificacao-multa-transito-eletronica-1-janeiro-2027-cnh-brasil.html</link>
@@ -599,18 +611,6 @@
 <description>Parecer Prévio 220/2026, do Tribunal Pleno, trata do primeiro ano do prefeito Anibal Brambila e do vice Rudi Dassoler. O Tribunal de Contas de Santa Catarina (TCE/SC) recomendou à Câmara de Vereadores a aprovação das contas de 2025 da Prefeitura de Maracajá. A recomendação consta do Parecer Prévio número 220 de 2026, do Tribunal Pleno.</description>
 <enclosure url="https://portal.livresom.com/images/maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026-20261223.webp" length="59968" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/maracaja-tce-recomenda-aprovacao-contas-2025-parecer-previo-220-2026-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá: Lira Celeste encerra programação artística do Natal das Avenidas</title>
-<link>https://portal.livresom.com/noticias/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz.html</guid>
-<pubDate>Wed, 23 Dec 2026 16:50:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Cultura</category>
-<category>Araranguá</category>
-<description>Apresentação na noite de terça-feira (22), na Praça Hercílio Luz, reuniu ótimo público. A Lira Celeste encerrou a programação artística do Natal das Avenidas na noite de terça-feira (22), na Praça Hercílio Luz, em Araranguá, com ótimo público. A apresentação fechou a agenda de atrações natalinas no centro da cidade, reunindo moradores e visitantes na praça para a última noite da programação artística.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz-20261223.webp" length="96098" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
