@@ -167,6 +167,10 @@
     "seconds": 133.151,
     "src": "/audios/ararangua-telemedicina-unidades-saude-fechadas-24-25-30-31-dezembro.mp3"
   },
+  "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil": {
+    "seconds": 240.612,
+    "src": "/audios/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v2.mp3"
+  },
   "arroio-do-silva-1-moto-verao-30-janeiro-2027-centro": {
     "seconds": 47.152,
     "src": "/audios/arroio-do-silva-1-moto-verao-30-janeiro-2027-centro-v2.mp3"
@@ -923,6 +927,10 @@
     "seconds": 119.64,
     "src": "/audios/hospital-torres-comissao-saude-assembleia-transicao.mp3"
   },
+  "icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro": {
+    "seconds": 135.877,
+    "src": "/audios/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.mp3"
+  },
   "ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro": {
     "seconds": 48.006,
     "src": "/audios/ifsc-ararangua-criciuma-274-vagas-cursos-tecnicos-inscricoes-12-janeiro.mp3"
@@ -1548,8 +1556,8 @@
     "src": "/audios/reveillon-gaivota-tres-dias.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
-    "seconds": 110.68,
-    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis.mp3"
+    "seconds": 71.338,
+    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v2.mp3"
   },
   "robalo-master-torres-igor-dal-pont-52-atletas-mampituba": {
     "seconds": 110.52,
@@ -2282,13 +2290,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro": {
-    "seconds": 135.877,
-    "src": "/audios/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.mp3"
-  },
-  "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil": {
-    "seconds": 240.612,
-    "src": "/audios/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v2.mp3"
   }
 }
