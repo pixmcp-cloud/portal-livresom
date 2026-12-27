@@ -293,6 +293,24 @@ function appendRelatedAudio(media){
  }
  if(count)messages.scrollTop=messages.scrollHeight;return count;
 }
+let eventTicketLoad=null;
+async function openEventTicket(href,button){
+ if(!dialog.open||button.disabled)return;
+ button.disabled=true;
+ try{
+  if(!window.LivreSomEventTicket){
+   if(!eventTicketLoad)eventTicketLoad=new Promise((resolve,reject)=>{
+    const script=document.createElement('script');script.src='/portal-shows-ingresso.js?v=20261226-dialog-plz';
+    script.onload=()=>{if(window.LivreSomEventTicket)resolve();else{script.remove();reject(new Error('Gerador indisponível'))}};
+    script.onerror=()=>{script.remove();reject(new Error('Gerador indisponível'))};
+    document.head.append(script);
+   }).catch(error=>{eventTicketLoad=null;throw error});
+   await eventTicketLoad;
+  }
+  if(dialog.open&&button.isConnected){button.disabled=false;await window.LivreSomEventTicket.open(href,button)}
+ }catch{if(dialog.open&&button.isConnected)msg('Não consegui abrir o convite agora. Tente novamente.')}
+ finally{button.disabled=false}
+}
 function appendInvites(items){
  if(!Array.isArray(items))return;
  const box=document.createElement('section');box.className='plz-event-list';box.setAttribute('aria-label','Shows relacionados');
@@ -309,7 +327,7 @@ function appendInvites(items){
   if(item.details){const p=document.createElement('p');p.className='plz-event-details';p.textContent=item.details;card.append(p)}
   const footer=document.createElement('div');footer.className='plz-event-footer';
   if(item.price){const price=document.createElement('span');price.className='plz-event-price';price.textContent=item.price;footer.append(price)}
-  const link=document.createElement('a');link.className='plz-primary';link.textContent='Convite';link.href=item.href;link.target='_blank';link.rel='noopener';link.setAttribute('aria-label','Convite: '+item.title);footer.append(link);card.append(footer);box.append(card);count++;
+  const link=document.createElement('button');link.type='button';link.className='plz-primary';link.textContent='Convite';link.setAttribute('aria-label','Convite: '+item.title);link.setAttribute('aria-haspopup','dialog');link.addEventListener('click',()=>openEventTicket(item.href,link));footer.append(link);card.append(footer);box.append(card);count++;
  }
  if(count){const hint=document.createElement('p');hint.className='plz-event-hint';hint.textContent='Que tal convidar alguém?';box.append(hint);messages.append(box);messages.scrollTop=messages.scrollHeight}
 }

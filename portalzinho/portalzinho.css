@@ -200,3 +200,24 @@ html[data-portal-theme="diversity"] #pl-portalzinho{background:linear-gradient(1
 #plz-dialog .plz-event-price{font-size:12px;font-weight:700;color:#176454;margin-right:auto}
 #plz-dialog .plz-event-card .plz-primary{min-height:38px;font-size:13px;text-decoration:none;padding:6px 13px}
 #plz-dialog .plz-event-hint{margin:0 0 3px;padding:0 3px;font-size:12px;color:#49657b}
+
+/* Gerador oficial de convites, diálogo acima do Portalzinho. */
+.pl-ticket-dialog{box-sizing:border-box;width:min(690px,calc(100% - 24px));max-height:calc(100% - 32px);padding:clamp(12px,3vw,23px);overflow:auto;border:1px solid #a6804d;border-radius:17px;background:#171624;color:#fff6e7;font:400 15px/1.42 system-ui,sans-serif;box-shadow:0 16px 65px #0008;z-index:2147483000}
+.pl-ticket-dialog::backdrop{background:#080810c7}
+.pl-ticket-dialog [hidden]{display:none!important}
+.pl-ticket-dialog-top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.pl-ticket-dialog h2{margin:0;color:#ffda98;font:700 clamp(20px,4vw,27px)/1.1 Georgia,serif}
+.pl-ticket-close{min-width:44px;min-height:44px;border:0;background:none;color:#fff6e7;font-size:29px;cursor:pointer}
+.pl-ticket-preview{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:#0a0a11}
+.pl-ticket-status{margin:4px 0 9px;color:#f5deb8}
+.pl-ticket-invite{display:flex;align-items:center;gap:9px;min-height:44px;margin:8px 0;padding:5px 9px;border:1px solid #846b4e;border-radius:9px;color:#fff0d5;font:600 14px/1.25 system-ui,sans-serif;cursor:pointer}
+.pl-ticket-invite input{flex:none;margin:0;width:18px;height:18px;accent-color:#ffda98}
+.pl-ticket-note{margin:10px 0;color:#efddc2}
+.pl-ticket-options{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px}
+.pl-ticket-options>*{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:0;min-height:44px;border:1px solid #c29d68;border-radius:8px;background:#272137;color:#fff6e7;padding:4px 3px;font:750 clamp(10px,2.7vw,13px)/1.15 system-ui,sans-serif;text-align:center;white-space:nowrap;text-decoration:none;cursor:pointer}
+.pl-ticket-options>.pl-ticket-share-file{background:#ffda98;border-color:#ffda98;color:#251b23}
+.pl-ticket-dialog :focus-visible{outline:2px solid #ffda98;outline-offset:2px}
+.pl-ticket-manual{display:block;margin-top:10px}
+.pl-ticket-manual input{display:block;max-width:100%;width:100%;min-height:38px;font:inherit}
+
+.pl-ticket-dialog{position:fixed;inset:0;margin:auto;max-height:calc(100dvh - 24px);max-width:calc(100vw - 24px)}

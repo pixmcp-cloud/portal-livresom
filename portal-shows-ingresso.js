@@ -1,12 +1,12 @@
 (() => {
   'use strict';
   const main = document.querySelector('main[data-pl-event-tickets]');
-  if (!main) return;
+  if (!main && !document.getElementById('plz-dialog')) return;
   const clean = node => (node?.textContent || '').trim().replace(/\s+/g, ' ');
   const slug = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const canonical = document.querySelector('link[rel="canonical"]')?.href || location.href;
-  const season = clean(main.querySelector('.pl-kicker')).match(/(20\d\d)\s*\/\s*(20\d\d)/);
-  const edition = season ? season[1].slice(-2) + ' / ' + season[2].slice(-2) : '';
+  const canonical = main ? (document.querySelector('link[rel="canonical"]')?.href || location.href) : new URL('/shows.html',location.origin).href;
+  const season = clean(main?.querySelector('.pl-kicker')).match(/(20\d\d)\s*\/\s*(20\d\d)/);
+  let edition = season ? season[1].slice(-2) + ' / ' + season[2].slice(-2) : '';
   const W = 1280, H = 720;
 
   function info(card) {
@@ -31,7 +31,7 @@
       const id = 'evento-' + slug([heading, date, city].join(' '));
       anchor = id;
       let n = 2;
-      while (document.getElementById(anchor)) anchor = id + '-' + n++;
+      while (card.ownerDocument.getElementById(anchor)) anchor = id + '-' + n++;
       card.id = anchor;
     }
     card.classList.add('pl-event-share-card');
@@ -309,6 +309,11 @@
     blobURL='';file=null;share.hidden=true;download.hidden=true;preview.hidden=true;preview.removeAttribute('src');
   }
   pick('.pl-ticket-close').addEventListener('click',()=>panel.close());
+  // Close only a backdrop click begun and released outside the card.
+  let outsideDown=false;
+  const outside=event=>{const r=panel.getBoundingClientRect();return event.target===panel&&(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)};
+  panel.addEventListener('pointerdown',event=>{outsideDown=outside(event)});
+  panel.addEventListener('click',event=>{if(outsideDown&&outside(event))panel.close();outsideDown=false});
   panel.addEventListener('close',()=>{if(panel.open) return; version++; dialogId++; dispose(); inputs=null; ticket=null; inviteCheck.checked=false; inviteChoice.hidden=true; if(opener?.isConnected) opener.focus({preventScroll:true}); opener=null;});
   function launch(data, button) {
     const opening=++dialogId;
@@ -316,7 +321,8 @@
     inviteCheck.checked=false;inviteChoice.hidden=true;
     inputs=Promise.all([photoFor(data.actual),ticketBrand()]);
     pick('#pl-ticket-heading').textContent=data.heading;
-    panel.showModal();
+    pick('.pl-ticket-copy').hidden=false;pick('.pl-ticket-note').hidden=false;
+    if(!panel.open)panel.showModal();
     inviteRequest('presence').then(r=>r.ok?r.json():null).then(result=>{
       if(opening===dialogId && panel.open && result?.available===true) inviteChoice.hidden=false;
     }).catch(()=>{});
@@ -369,6 +375,37 @@
     try {await navigator.clipboard.writeText(url); if(open===version) status.textContent='Link do evento copiado.';}
     catch {if(open===version){manual.hidden=false;const field=manual.querySelector('input');field.value=url;field.focus();field.select();}}
   });
+  // Portalzinho: fetch the current, public agenda and use exactly the same
+  // original ticket renderer. No navigation, no model-generated event data.
+  async function openFromPortalzinho(href, button) {
+    if (!/^\/shows\.html\?convite=1#evento-[a-z0-9-]+$/.test(href)) return;
+    const opening=++dialogId;
+    version++; dispose(); ticket=null; inputs=null; opener=button;
+    manual.hidden=true; inviteCheck.checked=false; inviteChoice.hidden=true;
+    pick('.pl-ticket-copy').hidden=true;pick('.pl-ticket-note').hidden=true;
+    pick('#pl-ticket-heading').textContent='Convite do evento';
+    status.textContent='Consultando a programação atual…';
+    if(!panel.open)panel.showModal();
+    try {
+      const response=await fetch('/shows.html',{credentials:'same-origin',cache:'no-store',mode:'same-origin',
+        signal:typeof AbortSignal?.timeout==='function'?AbortSignal.timeout(8000):undefined});
+      if(!response.ok)throw new Error('Agenda indisponível');
+      const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+      if(opening!==dialogId||!panel.open)return;
+      const agenda=doc.querySelector('main[data-pl-event-tickets]');
+      if(!agenda)throw new Error('Agenda indisponível');
+      const anchor=href.split('#')[1];
+      const entry=Array.from(agenda.querySelectorAll('article.pl-card, article.pl-show')).map(info).find(data=>data&&new URL(data.url).hash==='#'+anchor);
+      if(!entry||entry.state){status.textContent='Este evento mudou de situação ou não está mais na agenda atual. Nenhum convite foi gerado.';return}
+      const dates=clean(agenda.querySelector('.pl-kicker')).match(/(20\d\d)\s*\/\s*(20\d\d)/);
+      edition=dates?dates[1].slice(-2)+' / '+dates[2].slice(-2):'';
+      launch(entry,button);
+    } catch {
+      if(opening===dialogId&&panel.open)status.textContent='Não foi possível consultar a agenda agora. Feche e tente novamente, sem sair da conversa.';
+    }
+  }
+  window.LivreSomEventTicket=Object.freeze({open:openFromPortalzinho});
+  if(!main)return;
   const directInvite=new URLSearchParams(location.search).get('convite')==='1';
   let requested=null;
   for (const card of main.querySelectorAll('article.pl-card, article.pl-show')) {
