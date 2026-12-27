@@ -10620,4 +10620,22 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/onda-calor-2257-municipios-alerta-vermelho-domingo-temporal-553-cidades-inmet.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/russia-diz-derrubou-153-drones-ucranianos-noite-sabado-domingo-tregua-natal.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/ira-diz-mais-petroleiros-minas-ormuz-petroleo-brent-9080-reabre-segunda.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

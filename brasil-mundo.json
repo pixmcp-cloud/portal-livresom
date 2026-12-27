@@ -1,5 +1,41 @@
 [
  {
+  "slug": "onda-calor-2257-municipios-alerta-vermelho-domingo-temporal-553-cidades-inmet",
+  "categoria": "brasil",
+  "titulo": "Onda de calor põe 2.257 municípios em alerta vermelho neste domingo, e temporal ameaça 553 cidades do Sul e de São Paulo",
+  "subtitulo": "Aviso de grande perigo do Inmet vale até as 18h de segunda-feira (28) em 16 estados e no Distrito Federal; no Sul, alerta laranja de tempestade vai das 11h às 23h59 de hoje, com vento de até 100 km/h e granizo",
+  "imagem": "/images/brasil-mundo-termometro-37-graus-sao-paulo-calor-20261227-0800.webp",
+  "url": "/brasil-e-mundo/onda-calor-2257-municipios-alerta-vermelho-domingo-temporal-553-cidades-inmet.html",
+  "audio": "/audios/onda-calor-2257-municipios-alerta-vermelho-domingo-temporal-553-cidades-inmet.mp3",
+  "data": "2026-12-27T08:00:00-03:00",
+  "fonte": "Inmet, UOL e Gazeta do Paraná",
+  "fonte_url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/27/domingo-tem-risco-de-temporais-e-baixa-umidade-em-varias-regioes-do-brasil.ghtm"
+ },
+ {
+  "slug": "russia-diz-derrubou-153-drones-ucranianos-noite-sabado-domingo-tregua-natal",
+  "categoria": "mundo",
+  "titulo": "Rússia diz ter derrubado 153 drones ucranianos na noite de sábado para domingo, após o fim da trégua de Natal",
+  "subtitulo": "Ministério da Defesa russo afirma que os drones foram destruídos sobre oito regiões, a Crimeia e o mar Negro; em Krasnodar, autoridades relatam dois feridos e danos a casas",
+  "imagem": "/images/brasil-mundo-drone-ucraniano-soldado-ceu-20261227-0800.webp",
+  "url": "/brasil-e-mundo/russia-diz-derrubou-153-drones-ucranianos-noite-sabado-domingo-tregua-natal.html",
+  "audio": "/audios/russia-diz-derrubou-153-drones-ucranianos-noite-sabado-domingo-tregua-natal.mp3",
+  "data": "2026-12-27T08:00:00-03:00",
+  "fonte": "UOL e agência EFE",
+  "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/27/russia-diz-ter-derrubado-153-drones-apos-tregua-de-natal.ghtm"
+ },
+ {
+  "slug": "ira-diz-mais-petroleiros-minas-ormuz-petroleo-brent-9080-reabre-segunda",
+  "categoria": "economia",
+  "titulo": "Irã diz que mais petroleiros bateram em minas em Ormuz, e petróleo reabre nesta segunda com Brent a US$ 90,80",
+  "subtitulo": "Relatos de novos incêndios em navios no fim de semana ainda não foram confirmados de forma independente; mercado estava fechado no Natal e só reage na reabertura",
+  "imagem": "/images/brasil-mundo-petroleiros-estreito-ormuz-20261227-0800.webp",
+  "url": "/brasil-e-mundo/ira-diz-mais-petroleiros-minas-ormuz-petroleo-brent-9080-reabre-segunda.html",
+  "audio": "/audios/ira-diz-mais-petroleiros-minas-ormuz-petroleo-brent-9080-reabre-segunda.mp3",
+  "data": "2026-12-27T08:00:00-03:00",
+  "fonte": "Reuters e imprensa internacional",
+  "fonte_url": "https://terraworldnews.com/en/news/2026/12/27/energie-oel-hormus-jahresbilanz-2026-12-27"
+ },
+ {
   "slug": "pf-prende-advogado-ameacas-lula-posse-5-janeiro-uberlandia",
   "categoria": "brasil",
   "titulo": "PF prende advogado investigado por incitar atentado contra Lula a dez dias da posse do quarto mandato",
