@@ -1908,6 +1908,30 @@
       "url": "https://celgeoweb.celesc.com.br/desktop.html",
       "materia": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
       "criado": "2026-12-26"
+    },
+    "PF2026-01": {
+      "titulo": "Polícia Federal — FICCO/MG prende advogado investigado por incitação a atentado contra o presidente da República",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/ficco-mg-prende-advogado-investigado-por-incitacao-a-atentado-contra-o-presidente-da-republica",
+      "materia": "pf-prende-advogado-ameacas-lula-posse-5-janeiro-uberlandia",
+      "criado": "2026-12-27"
+    },
+    "PF2026-02": {
+      "titulo": "UOL — PF prende advogado investigado por incitar atentado contra Lula",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.ghtm",
+      "materia": "pf-prende-advogado-ameacas-lula-posse-5-janeiro-uberlandia",
+      "criado": "2026-12-27"
+    },
+    "ODESA2026-01": {
+      "titulo": "Reuters — Rússia diz ter atingido navio de carga perto de Odesa",
+      "url": "https://www.reuters.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa-2026-12-27/",
+      "materia": "russia-diz-atingiu-navio-carga-odesa-madrugada-subestacoes-ucrania",
+      "criado": "2026-12-27"
+    },
+    "CHINA2026-02": {
+      "titulo": "Reuters/Caixin — Ataque com IA atinge mais de 50 empresas de pagamento na China",
+      "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "materia": "ataque-ia-50-empresas-pagamento-china-milhoes-yuan-caixin",
+      "criado": "2026-12-27"
     }
   }
 }

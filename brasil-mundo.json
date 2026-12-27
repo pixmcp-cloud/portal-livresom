@@ -1,5 +1,41 @@
 [
  {
+  "slug": "pf-prende-advogado-ameacas-lula-posse-5-janeiro-uberlandia",
+  "categoria": "brasil",
+  "titulo": "PF prende advogado investigado por incitar atentado contra Lula a dez dias da posse do quarto mandato",
+  "subtitulo": "Matheus Diniz Sathler Garcia foi abordado pela PRF em Minas Gerais e levado à delegacia da Polícia Federal em Uberlândia; inquérito apura vídeos com ameaças e incentivo à violência",
+  "imagem": "/images/brasil-mundo-viatura-policia-federal-20261227-0600.webp",
+  "url": "/brasil-e-mundo/pf-prende-advogado-ameacas-lula-posse-5-janeiro-uberlandia.html",
+  "audio": "/audios/pf-prende-advogado-ameacas-lula-posse-5-janeiro-uberlandia.mp3",
+  "data": "2026-12-27T06:00:00-03:00",
+  "fonte": "Polícia Federal e UOL",
+  "fonte_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/ficco-mg-prende-advogado-investigado-por-incitacao-a-atentado-contra-o-presidente-da-republica"
+ },
+ {
+  "slug": "russia-diz-atingiu-navio-carga-odesa-madrugada-subestacoes-ucrania",
+  "categoria": "mundo",
+  "titulo": "Rússia diz ter atingido navio de carga a 26 km de Odesa e subestações de energia na Ucrânia durante a madrugada",
+  "subtitulo": "Ministério da Defesa russo afirma que embarcação levava carga militar e que ataques alcançaram fábrica de transformadores e duas subestações; Reuters não verificou as alegações de forma independente",
+  "imagem": "/images/brasil-mundo-porto-odesa-navio-cargueiro-20261227-0600.webp",
+  "url": "/brasil-e-mundo/russia-diz-atingiu-navio-carga-odesa-madrugada-subestacoes-ucrania.html",
+  "audio": "/audios/russia-diz-atingiu-navio-carga-odesa-madrugada-subestacoes-ucrania.mp3",
+  "data": "2026-12-27T06:00:00-03:00",
+  "fonte": "Reuters",
+  "fonte_url": "https://www.reuters.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa-2026-12-27/"
+ },
+ {
+  "slug": "ataque-ia-50-empresas-pagamento-china-milhoes-yuan-caixin",
+  "categoria": "economia",
+  "titulo": "Ataque com inteligência artificial invade contas de mais de 50 empresas de pagamento na China, diz Caixin",
+  "subtitulo": "Invasores alteraram códigos e enviaram ordens de transferência a bancos; uma empresa perdeu milhões de yuan, e reguladores alertaram instituições para reforçar defesas",
+  "imagem": "/images/brasil-mundo-pagamento-qr-code-china-20261227-0600.webp",
+  "url": "/brasil-e-mundo/ataque-ia-50-empresas-pagamento-china-milhoes-yuan-caixin.html",
+  "audio": "/audios/ataque-ia-50-empresas-pagamento-china-milhoes-yuan-caixin.mp3",
+  "data": "2026-12-27T06:00:00-03:00",
+  "fonte": "Reuters e Caixin",
+  "fonte_url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+ },
+ {
   "slug": "lula-anuncia-kassab-ministro-cidades-20-ministros-confirmados-quarto-mandato",
   "categoria": "brasil",
   "titulo": "Lula anuncia Gilberto Kassab como ministro das Cidades e chega a 20 nomes confirmados do quarto mandato",
