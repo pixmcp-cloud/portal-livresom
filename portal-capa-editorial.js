@@ -31,7 +31,7 @@
     const title=document.querySelector('#news-grid .card-fixado h3 a[href*="telemensagem-alpha"]');
     const card=title?.closest('.card-fixado');
     if(!card) return;
-    card.classList.add('pl-alpha-editorial');
+    if(!card.classList.contains('pl-alpha-editorial'))card.classList.add('pl-alpha-editorial');
     if(title.textContent!=='Telemensagem Alpha: homenagens ao vivo')title.textContent='Telemensagem Alpha: homenagens ao vivo';
     const summary=card.querySelector('.home-summary');
     const intro='Em Sombrio e Balneário Gaivota, a equipe faz homenagens com música personalizada e carro decorado.';
@@ -43,6 +43,23 @@
     if (share?.textContent === 'Compartilhar notícia') share.textContent = 'Compartilhar';
     if (actions && listen && listen.parentElement !== actions) actions.insertBefore(listen, share);
   };
+  // A fixação e o áudio são montados independentemente do carrossel.
+  // Se chegarem depois (cache/rede lenta, mudança de edição), reaplicar
+  // somente o card Alpha, sem depender da próxima atualização da galeria.
+  const alphaGrid=get('news-grid');
+  let alphaFrame=0;
+  function reconcileAlpha(){
+    if(alphaFrame)return;
+    alphaFrame=requestAnimationFrame(()=>{alphaFrame=0;renameAlpha()});
+  }
+  renameAlpha();
+  if(alphaGrid && window.MutationObserver){
+    const observer=new MutationObserver(records=>{
+      if(records.some(record=>record.target===alphaGrid ||
+        (record.target instanceof Element && record.target.closest('.card-fixado,.pl-alpha-editorial'))))reconcileAlpha();
+    });
+    observer.observe(alphaGrid,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+  }
   const zone = 'America/Sao_Paulo';
   const dateAt = date => {
     const p = new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);
