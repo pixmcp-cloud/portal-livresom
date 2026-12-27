@@ -1,11 +1,99 @@
 {
- "atualizado_em": "2026-12-26T07:50:00-03:00",
- "competicoes": [],
- "data": "2026-12-26",
+ "atualizado_em": "2026-12-27T07:50:00-03:00",
+ "competicoes": [
+  {
+   "jogos": [
+    {
+     "canal": "",
+     "detalhe": "Final em jogo único · 1ª edição · campeão da Série A x campeão da Série B do Maranhense · empate decide nos pênaltis",
+     "estadio": "Estádio Nhozinho Santos · São Luís (MA)",
+     "horario": "16:00",
+     "mandante": "IAPE-MA",
+     "status": "agendado",
+     "visitante": "Olímpia/Araioses-MA"
+    }
+   ],
+   "nome": "Supercopa Maranhense · Final"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada",
+     "estadio": "CT Pereira dos Santos · São José de Ribamar (MA)",
+     "horario": "09:00",
+     "mandante": "Moto Club-MA",
+     "status": "agendado",
+     "visitante": "Luminense-MA"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada · apresentação do elenco",
+     "estadio": "Estádio Lacerdão · Caruaru (PE)",
+     "horario": "15:30",
+     "mandante": "Central-PE",
+     "status": "agendado",
+     "visitante": "Murici-AL"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "Estádio Municipal João Cruz · Barra dos Coqueiros (SE)",
+     "horario": "15:30",
+     "mandante": "Seleção da Barra dos Coqueiros-SE",
+     "status": "agendado",
+     "visitante": "Sergipe"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada",
+     "estadio": "Estádio Felipão · Altos (PI)",
+     "horario": "16:30",
+     "mandante": "Altos-PI",
+     "status": "agendado",
+     "visitante": "Lago Verde-MA"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada · clássico patoense",
+     "estadio": "Estádio José Cavalcanti · Patos (PB)",
+     "horario": "17:00",
+     "mandante": "Esporte de Patos-PB",
+     "status": "agendado",
+     "visitante": "Nacional de Patos-PB"
+    }
+   ],
+   "nome": "Amistosos de pré-temporada 2027"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "sportv e ge tv",
+     "detalhe": "Amistoso festivo · pré-jogo a partir das 15h30",
+     "estadio": "Estádio do Pacaembu · São Paulo (SP)",
+     "horario": "16:00",
+     "mandante": "Jogo das Celebridades",
+     "status": "agendado",
+     "visitante": "Jogo dos Artistas"
+    },
+    {
+     "canal": "sportv e ge tv",
+     "detalhe": "22ª edição do amistoso festivo de Zico",
+     "estadio": "Estádio do Pacaembu · São Paulo (SP)",
+     "horario": "18:00",
+     "mandante": "Jogo das Estrelas",
+     "status": "agendado",
+     "visitante": "Amigos de Zico"
+    }
+   ],
+   "nome": "Jogo das Estrelas de Zico · festivo"
+  }
+ ],
+ "data": "2026-12-27",
  "destaques": [
   {
    "cor": "#f7c948",
-   "texto": "Tigre de volta aos treinos neste sábado (26), após a pausa de Natal. Estreia no Catarinense dia 10/01, às 18h, no Heriberto Hülse, contra o Concórdia.",
+   "texto": "Tigre voltou aos treinos no sábado (26), após a pausa de Natal, e segue na pré-temporada. Estreia no Catarinense dia 10/01, às 18h, no Heriberto Hülse, contra o Concórdia.",
    "time": "Criciúma"
   },
   {
@@ -15,7 +103,7 @@
   },
   {
    "cor": "#d90429",
-   "texto": "Colorado entre os rebaixados da Série A 2026. Sem jogo neste sábado (26); a pré-temporada segue após o Natal.",
+   "texto": "Colorado entre os rebaixados da Série A 2026. Sem jogo neste domingo (27); a pré-temporada segue após o Natal.",
    "time": "Internacional"
   },
   {
@@ -29,8 +117,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "Futebol Hoje Ao Vivo, ge, Futebol Interior, Sampaio Corrêa Futebol Clube, SC Todo Dia e clubes",
- "fonte_url": "https://www.futebolhojeaovivo.com.br/2026/12/jogos-de-futebol-de-hoje-26-de-dezembro.html",
+ "fonte": "ge, ArenaMA, Futebol Hoje Ao Vivo, Central Sport Club e clubes",
+ "fonte_url": "https://www.futebolhojeaovivo.com.br/2026/12/jogos-de-futebol-de-hoje-27-de-dezembro.html",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -70,46 +158,6 @@
   }
  ],
  "proximos": [
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "27/12",
-   "detalhe": "Amistoso de pré-temporada · apresentação do elenco",
-   "estadio": "Estádio Lacerdão · Caruaru (PE)",
-   "horario": "15:30",
-   "mandante": "Central-PE",
-   "visitante": "Murici-AL"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "27/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "Estádio Municipal João Cruz · Barra dos Coqueiros (SE)",
-   "horario": "15:30",
-   "mandante": "Seleção da Barra dos Coqueiros-SE",
-   "visitante": "Sergipe"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "27/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "Estádio Felipão · Altos (PI)",
-   "horario": "16:30",
-   "mandante": "Altos-PI",
-   "visitante": "Lago Verde-MA"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "27/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "Estádio José Cavalcanti · Patos (PB)",
-   "horario": "17:00",
-   "mandante": "Nacional de Patos-PB",
-   "visitante": "Esporte de Patos-PB"
-  },
   {
    "canal": "",
    "competicao": "Amistoso de pré-temporada 2027",
