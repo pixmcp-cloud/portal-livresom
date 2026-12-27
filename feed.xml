@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 27 Dec 2026 12:33:06 -0300</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 13:03:01 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio e Balneário Gaivota: notificação de multa de trânsito vira eletrônica em 1º de janeiro de 2027, veja como consultar no CNH do Brasil</title>
+<link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-notificacao-multa-transito-eletronica-1-janeiro-2027-cnh-brasil.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-balneario-gaivota-notificacao-multa-transito-eletronica-1-janeiro-2027-cnh-brasil.html</guid>
+<pubDate>Sun, 27 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Sombrio</category>
+<description>Adesão ao Sistema de Notificação Eletrônica (SNE) passa a ser automática e a carta pelos Correios vira exceção; consulta é gratuita no aplicativo CNH do Brasil e no Portal de Serviços da Senatran. Motoristas de Sombrio, Balneário Gaivota e de todo o país precisam ficar atentos a uma mudança que começa já na virada do ano: a partir de 1º de janeiro de 2027, as notificações de infrações de trânsito passam a ser emitidas, como padrão, em formato eletrônico, pelo Sistema de Notificação Eletrônica (SNE), no aplicativo CNH do Brasil.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-gaivota-multa-eletronica-br101-20261227-limpo.webp" length="105972" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-gaivota-multa-eletronica-br101-20261227-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota: Celesc avança na recuperação da energia após vendaval de sábado (26) e domingo é de sol e praia cheia</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Apresentação na noite de terça-feira (22), na Praça Hercílio Luz, reuniu ótimo público. A Lira Celeste encerrou a programação artística do Natal das Avenidas na noite de terça-feira (22), na Praça Hercílio Luz, em Araranguá, com ótimo público. A apresentação fechou a agenda de atrações natalinas no centro da cidade, reunindo moradores e visitantes na praça para a última noite da programação artística.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz-20261223.webp" length="96098" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-lira-celeste-encerra-natal-das-avenidas-praca-hercilio-luz-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Arroio do Silva comemora 31 anos dia 29 com show nacional da banda IRA!</title>
-<link>https://portal.livresom.com/noticias/balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central.html</guid>
-<pubDate>Wed, 23 Dec 2026 16:45:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Cultura</category>
-<category>Balneário Arroio do Silva</category>
-<description>Programação na Praça Central tem Ruan Machado às 19h30, solenidade às 20h30 e IRA! às 21h30. Balneário Arroio do Silva comemora 31 anos de emancipação na terça-feira, 29 de dezembro, com programação especial na Praça Central, dentro da Temporada de Verão 2027. A atração principal da noite é o show nacional da banda IRA!, às 21h30.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central-20261223.webp" length="79558" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

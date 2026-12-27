@@ -35,6 +35,58 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-balneario-gaivota-notificacao-multa-transito-eletronica-1-janeiro-2027-cnh-brasil",
+    "titulo": "Sombrio e Balneário Gaivota: notificação de multa de trânsito vira eletrônica em 1º de janeiro de 2027, veja como consultar no CNH do Brasil",
+    "subtitulo": "Adesão ao Sistema de Notificação Eletrônica (SNE) passa a ser automática e a carta pelos Correios vira exceção; consulta é gratuita no aplicativo CNH do Brasil e no Portal de Serviços da Senatran",
+    "resumo": "A partir de 1º/01/2027, notificações de multa de trânsito passam a ser eletrônicas como padrão pelo SNE, no app CNH do Brasil; carta pelos Correios só para quem pedir, sem perder o histórico",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "data": "2026-12-27",
+    "hora": "13:00",
+    "imagem": "sombrio-gaivota-multa-eletronica-br101-20261227-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto: Loco085/Wikimedia Commons (CC BY) — trecho da BR-101 em Santa Catarina",
+    "imagem_tipo": "foto",
+    "img_alt": "Trecho duplicado da BR-101 em Santa Catarina, com caminhões e motocicleta",
+    "fonte_nome": "Detran do Espírito Santo, 23/12/2026, e Detran de Mato Grosso (Senatran/Serpro)",
+    "fontes": [
+      {
+        "titulo": "Detran do Espírito Santo — notificações de trânsito serão automaticamente eletrônicas a partir de 1º/01/2027, 23/12/2026",
+        "slug_curto": "TRANSITO2026-02"
+      },
+      {
+        "titulo": "Detran de Mato Grosso — notificações eletrônicas a partir de janeiro de 2027, implementação da Senatran com o Serpro",
+        "slug_curto": "TRANSITO2026-03"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 477,
+    "label": "Trânsito · Sombrio e Balneário Gaivota · 27/12, 13:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "audio": "sombrio-balneario-gaivota-notificacao-multa-transito-eletronica-1-janeiro-2027-cnh-brasil.mp3",
+    "corpo": [
+      "Motoristas de Sombrio, Balneário Gaivota e de todo o país precisam ficar atentos a uma mudança que começa já na virada do ano: a partir de 1º de janeiro de 2027, as notificações de infrações de trânsito passam a ser emitidas, como padrão, em formato eletrônico, pelo Sistema de Notificação Eletrônica (SNE), no aplicativo CNH do Brasil.",
+      "A mudança vale para todo o Brasil e altera a forma como os órgãos de trânsito se comunicam com condutores e proprietários de veículos, segundo o Detran do Espírito Santo, que divulgou a orientação oficial no dia 23 de dezembro. Com a nova regra, prevista no Código de Trânsito Brasileiro (CTB), os cidadãos elegíveis serão automaticamente inscritos no SNE, e o meio digital se torna o padrão para o envio das notificações de autuação e de penalidade.",
+      "A notificação eletrônica já é prevista no artigo 282-A do CTB e, com a Lei nº 14.440/2022, passa a ser a regra a partir de 2027. O envio de correspondência pelos Correios fica como exceção, só para quem solicitar expressamente. A implementação é da Secretaria Nacional de Trânsito (Senatran), do Ministério dos Transportes, em parceria com o Serpro, conforme o Detran de Mato Grosso.",
+      "Quem já aderiu ao SNE não precisa fazer nada: o recebimento continua normalmente pelos canais digitais. Quem preferir continuar recebendo as notificações pela via postal deverá desativar a adesão ao SNE pelo aplicativo CNH do Brasil ou pelo Portal de Serviços da Senatran, sem perder o histórico de notificações.",
+      "As notificações eletrônicas poderão ser consultadas no aplicativo CNH do Brasil ou no Portal de Serviços da Senatran, onde também dá para acompanhar infrações, penalidades e os prazos para indicação do condutor, apresentação de defesa e recurso. A orientação dos órgãos de trânsito é manter os dados de contato sempre atualizados e as notificações do aplicativo ligadas, para não perder prazos de defesa, recurso ou pagamento.",
+      "Um cuidado importante: a adesão automática ao SNE não significa desconto automático de 40% no pagamento das multas. O desconto continua exigindo as condições previstas em lei, como reconhecer a infração e abrir mão da defesa e dos recursos, pagando dentro do prazo.",
+      "Serviço — onde: aplicativo CNH do Brasil (Android e iOS, com conta gov.br) e Portal de Serviços da Senatran; quando: a partir de 1º de janeiro de 2027; quanto: consulta gratuita; como: entrar com a conta gov.br, abrir a área de infrações e manter as notificações do aplicativo ativadas. Quem quiser a carta pelos Correios deve desativar o eletrônico nos canais oficiais. Nenhuma notificação de multa é enviada por WhatsApp ou SMS — desconfie de links suspeitos.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Detran do Espírito Santo e do Detran de Mato Grosso. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro",
     "titulo": "Balneário Gaivota: Celesc avança na recuperação da energia após vendaval de sábado (26) e domingo é de sol e praia cheia",
     "subtitulo": "Município foi o mais afetado da região no levantamento inicial, com 14.844 unidades sem luz; neste domingo (27), orla cheia e guarda-vidas com bandeira amarela",
