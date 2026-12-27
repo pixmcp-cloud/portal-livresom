@@ -1,5 +1,41 @@
 [
   {
+    "slug": "ebc-72-horas-explicar-show-roger-waters-posse-lula-5-janeiro",
+    "categoria": "brasil",
+    "titulo": "Justiça dá 72 horas para a EBC explicar transmissão do show de Roger Waters na posse de Lula, e empresa diz que só gera o sinal da cerimônia oficial",
+    "subtitulo": "Decisão da Justiça Federal em São Paulo, assinada na sexta-feira (25), não cancela nem suspende a apresentação marcada para 5 de janeiro; neste domingo (27), a EBC esclareceu que não é ré na ação e que avalia exibir o festival na TV Brasil",
+    "imagem": "/images/brasil-mundo-roger-waters-show-posse-lula-ebc-20261227-1800.webp",
+    "url": "/brasil-e-mundo/ebc-72-horas-explicar-show-roger-waters-posse-lula-5-janeiro.html",
+    "audio": "/audios/ebc-72-horas-explicar-show-roger-waters-posse-lula-5-janeiro.mp3",
+    "data": "2026-12-27T18:00:00-03:00",
+    "fonte": "Gazeta do Paraná e Empresa Brasil de Comunicação (EBC)",
+    "fonte_url": "https://gazetadoparana.com.br/publico/justica-cobra-explicacoes-da-ebc-sobre-show-de-roger-waters-na-posse-de-lula"
+  },
+  {
+    "slug": "ucrania-ataca-fabrica-russa-bryansk-so-misseis-nacionais-primeira-vez",
+    "categoria": "mundo",
+    "titulo": "Ucrânia ataca fábrica russa de componentes de mísseis usando só armamento nacional pela primeira vez, afirma Zelenskiy",
+    "subtitulo": "Alvo foi a fábrica Elektrodetal, em Karachev, na região de Bryansk, que produz componentes eletrônicos para os mísseis Kinzhal e Iskander; operação usou mísseis de cruzeiro FP-5 e Neptune e balísticos Sapsan e FP-7, segundo o presidente ucraniano",
+    "imagem": "/images/brasil-mundo-missil-neptune-ucrania-bryansk-20261227-1800.webp",
+    "url": "/brasil-e-mundo/ucrania-ataca-fabrica-russa-bryansk-so-misseis-nacionais-primeira-vez.html",
+    "audio": "/audios/ucrania-ataca-fabrica-russa-bryansk-so-misseis-nacionais-primeira-vez.mp3",
+    "data": "2026-12-27T18:00:00-03:00",
+    "fonte": "Reuters",
+    "fonte_url": "https://www.reuters.com/pt/mundo/NLC3CXWC2JPNTC6YX3G5QG5JYY-2026-12-27/"
+  },
+  {
+    "slug": "bolsa-so-um-ipo-quatro-anos-menor-numero-plano-real-selic",
+    "categoria": "economia",
+    "titulo": "Bolsa brasileira tem só um IPO em quatro anos, o menor número de aberturas de capital desde o início do Plano Real",
+    "subtitulo": "Única estreante na B3 no terceiro mandato de Lula foi a Compass, do grupo Cosan, que captou cerca de R$ 3 bilhões em maio; Selic a 13,75% ao ano trava a janela de ofertas, e mercado espera reabertura gradual em 2027",
+    "imagem": "/images/brasil-mundo-bolsa-valores-sao-paulo-ipo-b3-20261227-1800.webp",
+    "url": "/brasil-e-mundo/bolsa-so-um-ipo-quatro-anos-menor-numero-plano-real-selic.html",
+    "audio": "/audios/bolsa-so-um-ipo-quatro-anos-menor-numero-plano-real-selic.mp3",
+    "data": "2026-12-27T18:00:00-03:00",
+    "fonte": "Folha de S.Paulo",
+    "fonte_url": "https://cadernomercado.com.br/midia/sob-lula-3-bolsa-brasileira-tem-menor-numero-de-aberturas-de-capital-desde-o-inicio-do-plano-real/"
+  },
+  {
     "slug": "senado-ensaia-posse-lula-5-janeiro-espera-1-milhao-esplanada",
     "categoria": "brasil",
     "titulo": "Senado faz ensaio geral da posse de Lula, marcada para 5 de janeiro, e organização espera até 1 milhão de pessoas na Esplanada",
