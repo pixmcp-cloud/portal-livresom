@@ -35,6 +35,60 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro",
+    "titulo": "Balneário Gaivota: Celesc avança na recuperação da energia após vendaval de sábado (26) e domingo é de sol e praia cheia",
+    "subtitulo": "Município foi o mais afetado da região no levantamento inicial, com 14.844 unidades sem luz; neste domingo (27), orla cheia e guarda-vidas com bandeira amarela",
+    "resumo": "Celesc segue mobilizada para normalizar a energia em Balneário Gaivota após o vendaval de sábado (26), que deixou 14.844 unidades sem luz no levantamento inicial; domingo (27) de sol, praia cheia e bandeira amarela",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-27",
+    "hora": "12:29",
+    "imagem": "balneario-gaivota-celesc-vendaval-domingo-praia-cheia-20261227-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto: Jorge Pimentel/Portal LivreSom — praia de Balneário Gaivota neste domingo (27)",
+    "imagem_tipo": "foto",
+    "img_alt": "Praia de Balneário Gaivota cheia de banhistas e guarda-sóis neste domingo (27)",
+    "fonte_nome": "Jorge Pimentel, com informações da Celesc e da Prefeitura de Balneário Gaivota, 27/12/2026",
+    "fontes": [
+      {
+        "titulo": "Celesc — levantamento inicial do vendaval de sábado (26/12/2026) e recuperação da energia, via jornalista Jorge Pimentel",
+        "slug_curto": "CELESC2026-21"
+      },
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — frentes de atendimento após o temporal e domingo de praia, via jornalista Jorge Pimentel, 27/12/2026",
+        "slug_curto": "VENTO2026-20"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 476,
+    "label": "Serviço · Balneário Gaivota · 27/12, 12:29",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Jorge Pimentel",
+    "autor_url": "/pimentel.html",
+    "autor_foto": "/jorge-pimentel-colunista-20261215-480.webp",
+    "audio": "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro.mp3",
+    "corpo": [
+      "Após o vendaval registrado no final da manhã de sábado (26), que pegou banhistas de surpresa no Litoral Sul catarinense e provocou danos à rede elétrica, as equipes seguem mobilizadas para a normalização completa dos serviços em Balneário Gaivota.",
+      "O município foi o mais afetado da região no levantamento inicial da Celesc, com 14.844 unidades consumidoras sem energia elétrica, seguido por Santa Rosa do Sul (4.384), Araranguá (3.793) e Criciúma (1.426).",
+      "De acordo com a companhia, todas as ocorrências foram classificadas como acidentais — ou seja, sem programação prévia. O gerente regional da Celesc em Criciúma, Marcelo de Vila Oliveira, informou que as interrupções foram causadas pelas rajadas de vento e que as equipes vêm sendo acionadas para restabelecer o fornecimento com segurança.",
+      "Em paralelo, a Prefeitura de Balneário Gaivota manteve frentes de atendimento desde as primeiras horas após o temporal. Segundo o secretário de Obras, Jusa Santos, a secretaria atuou na remoção de galhos que caíram sobre vias públicas para liberar o trânsito e garantir a trafegabilidade.",
+      "A Defesa Civil Municipal também prestou suporte em ocorrências pontuais de destelhamento, sem registro de pessoas desalojadas.",
+      "A Administração Municipal manifesta solidariedade aos moradores, veranistas e comerciantes que tiveram transtornos ou prejuízos em decorrência do episódio meteorológico, associado à influência do fenômeno El Niño na região.",
+      "Se o sábado foi marcado por ventania e esvaziamento da orla, o cenário mudou neste domingo (27), último do ano de 2026. O tempo firme e o sol atraíram bom público às praias de Balneário Gaivota, com moradores e visitantes aproveitando o dia. Na faixa de areia, os guarda-vidas atuam com sinalização de bandeira amarela, reforçando a atenção dos banhistas às condições do mar.",
+      "Serviço — falta de energia ou fio caído: Celesc pelo 0800 048 0196; emergência e risco de queda de árvore ou poste: Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193. Na praia, respeite a bandeira amarela e as orientações dos guarda-vidas.",
+      "Por Jorge Pimentel — Portal LivreSom, com informações da Celesc e da Prefeitura de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "criciuma-frentista-assaltado-posto-prospera-madrugada-domingo-27-dezembro",
     "titulo": "Criciúma: frentista é assaltado por quatro homens em posto na Próspera na madrugada deste domingo (27)",
     "subtitulo": "Trabalhador foi ameaçado com arma por volta das 4h10, perdeu cerca de R$ 150 e foi obrigado a completar o tanque do carro; Polícia Militar fez buscas, não encontrou suspeitos e registrou boletim de ocorrência",
