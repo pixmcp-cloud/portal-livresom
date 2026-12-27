@@ -2238,6 +2238,42 @@
       "url": "https://celgeoweb.celesc.com.br/desktop.html",
       "materia": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
       "criado": "2026-12-27"
+    },
+    "POSSE2027-02": {
+      "titulo": "Correio Braziliense — Senado faz ensaio geral para a posse presidencial de 5 de janeiro (27/12/2026)",
+      "url": "https://anacao.com.br/politica/senado-ensaia-posse-lula-5-janeiro-esplanada.html",
+      "materia": "senado-ensaia-posse-lula-5-janeiro-espera-1-milhao-esplanada",
+      "criado": "2026-12-27"
+    },
+    "POSSE2027-03": {
+      "titulo": "Senado Federal — ensaio geral da posse presidencial no Congresso Nacional (27/12/2026)",
+      "url": "http://webforum.com.br/noticias/2026/12/27/senado-em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presiden",
+      "materia": "senado-ensaia-posse-lula-5-janeiro-espera-1-milhao-esplanada",
+      "criado": "2026-12-27"
+    },
+    "CAMAROES2026-01": {
+      "titulo": "Reuters — Pelo menos 21 morrem por esmagamento em estádio em Camarões antes de show (27/12/2026)",
+      "url": "https://www.reuters.com/pt/mundo/Y4KTJ6GLSBMN7IY7DCYF4CZSUU-2026-12-27/",
+      "materia": "camaroes-21-mortos-esmagamento-estadio-show-tiakola-yaounde",
+      "criado": "2026-12-27"
+    },
+    "CAMAROES2026-02": {
+      "titulo": "Gazeta do Paraná — Sobe para 21 o número de mortos em tumulto antes de show em Camarões (27/12/2026)",
+      "url": "https://gazetadoparana.com.br/global/sobe-para-21-o-numero-de-mortos-em-tumulto-antes-de-show-em-camaroes",
+      "materia": "camaroes-21-mortos-esmagamento-estadio-show-tiakola-yaounde",
+      "criado": "2026-12-27"
+    },
+    "BETS2026-01": {
+      "titulo": "Estadão/Ipsos-Ipec — Bets comprometeram o consumo das famílias e varejo vê sinais de recuperação após proibição (21/12/2026)",
+      "url": "https://negociosagora.com.br/2026/12/21/bets-comprometeram-o-consumo-das-familias-e-varejo-ve-sinais-de-recuperacao-apos-proibicao/",
+      "materia": "bets-proibidas-varejo-recuperacao-consumo-lares-supermercados",
+      "criado": "2026-12-27"
+    },
+    "BETS2026-02": {
+      "titulo": "Times Brasil/CNBC — Supermercados aumentam vendas após proibição das bets (Abras/Abrasel)",
+      "url": "https://timesbrasil.com.br/brasil/supermercados-e-restaurantes-aumentam-vendas-apos-proibicao-das-bets/",
+      "materia": "bets-proibidas-varejo-recuperacao-consumo-lares-supermercados",
+      "criado": "2026-12-27"
     }
   }
 }
