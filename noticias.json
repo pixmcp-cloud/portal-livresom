@@ -203,9 +203,9 @@
   },
   {
     "slug": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil",
-    "titulo": "Araranguá: vendaval destelha 6 casas e derruba 3 árvores; leitor doa telhas e R$ 200 a família do Morro dos Conventos",
-    "subtitulo": "Defesa Civil registrou seis destelhamentos e três árvores caídas neste sábado (26); segundo o Portal Agora, leitor identificado como Gustavo entregou telhas, cumeeiras e parafusos e doou R$ 200 à família que perdeu a casa em incêndio há cerca de 20 dias e teve o novo imóvel destelhado",
-    "resumo": "Vendaval deste sábado (26) em Araranguá provocou seis destelhamentos e três quedas de árvores, segundo a Defesa Civil; no Morro dos Conventos, leitor doou telhas, cumeeiras, parafusos e R$ 200 à família destelhada após incêndio, segundo o Portal Agora",
+    "titulo": "Araranguá: limpeza emergencial da orla do Morro dos Conventos começa neste domingo (27) após vendaval",
+    "subtitulo": "Equipes de Obras iniciaram a limpeza da orla por volta das 6h deste domingo (27), segundo o Jornal Volta Grande e o 4oito, com informações da Prefeitura; o vendaval de sábado (26) destelhou 6 casas, derrubou 3 árvores e atingiu a decoração de Natal, segundo a Defesa Civil",
+    "resumo": "A limpeza emergencial da orla do Morro dos Conventos, em Araranguá, começou por volta das 6h deste domingo (27) após o vendaval de sábado, segundo o Jornal Volta Grande e o 4oito, com informações da Prefeitura",
     "cidade": "Araranguá",
     "cidade_key": "ararangua",
     "cidades_keys": [
@@ -221,8 +221,16 @@
     "imagem_credito": "Foto: Defesa Civil de Araranguá/divulgação",
     "imagem_tipo": "foto",
     "img_alt": "Árvore arrancada pelo vendaval caída sobre uma casa em Araranguá, em foto da Defesa Civil municipal",
-    "fonte_nome": "Defesa Civil de Araranguá, 26/12/2026; Portal Agora, 26/12/2026 às 19h45",
+    "fonte_nome": "Jornal Volta Grande e 4oito, 27/12/2026, com informações da Prefeitura de Araranguá; Defesa Civil de Araranguá, 26/12/2026; Portal Agora, 26/12/2026 às 19h45",
     "fontes": [
+      {
+        "titulo": "Jornal Volta Grande: Secretaria de Obras inicia limpeza na orla do Morro dos Conventos após vendaval, 27/12/2026",
+        "slug_curto": "VENTO2026-17"
+      },
+      {
+        "titulo": "4oito: vendaval deixa estragos e orla de praia de SC passa por limpeza emergencial, 27/12/2026",
+        "slug_curto": "VENTO2026-18"
+      },
       {
         "titulo": "Portal Agora: leitor doa telhas e materiais à família atingida por ventania no Morro dos Conventos, em Araranguá, 26/12/2026",
         "slug_curto": "VENTO2026-16"
@@ -236,14 +244,19 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 472,
-    "label": "🌬️ Araranguá · 26/12, 20:05 · atualizado às 21:00",
+    "label": "🌬️ Araranguá · 26/12, 20:05 · atualizado 27/12, 09:33",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v2.mp3",
+    "audio": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v3.mp3",
     "corpo": [
+      "Atualização — 27/12/2026, domingo: a limpeza emergencial da orla do Morro dos Conventos, em Araranguá, começou por volta das 6h deste domingo (27), com equipes da Secretaria de Obras, depois dos estragos do vendaval de sábado (26). A informação foi noticiada pelo Jornal Volta Grande e pelo portal 4oito, ambos atribuindo os dados à Prefeitura de Araranguá.",
+      "O vendaval de sábado provocou seis destelhamentos e três quedas de árvores no município, conforme o balanço da Defesa Civil municipal, com ocorrências no Morro dos Conventos, na Sanga da Areia, na Sanga da Toca e na Coloninha, além da decoração de Natal atingida e da família do Morro dos Conventos que recebeu doação de telhas e R$ 200, conforme as atualizações preservadas abaixo.",
+      "Os trabalhos de limpeza na orla começaram na manhã deste domingo; o andamento e a conclusão do serviço serão atualizados nesta mesma página quando houver novo balanço. Moradores e visitantes devem redobrar o cuidado com galhos, estruturas danificadas e fios caídos na região da praia.",
+      "Serviço — onde: orla do Morro dos Conventos, Araranguá (SC); quando: limpeza iniciada por volta das 6h deste domingo (27), após o vendaval de sábado (26); emergência e risco de queda de árvore ou poste: Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193. Não se aproxime de fio caído ou poste inclinado.",
+      "Atualizações de sábado (26) e matéria original das 20h05, preservadas abaixo:",
       "Atualização — 26/12/2026 hr21:00: a família do Morro dos Conventos, em Araranguá, cuja casa reconstruída após um incêndio foi destelhada pelo vendaval deste sábado (26), recebeu ajuda ainda neste sábado. Segundo o Portal Agora, um leitor identificado como Gustavo comprou telhas, cumeeiras e parafusos e entregou pessoalmente o material à família.",
       "Ainda segundo o Portal Agora, Gustavo também doou R$ 200 em dinheiro para ajudar nas pequenas despesas e preferiu não aparecer no vídeo de agradecimento gravado pela família. A casa havia sido reconstruída depois que a família perdeu a antiga residência em um incêndio há cerca de 20 dias, e foi parcialmente destelhada pelo vendaval de hoje, que provocou seis destelhamentos e três quedas de árvores em Araranguá, conforme o balanço da Defesa Civil municipal publicado abaixo.",
       "Serviço — onde: Morro dos Conventos, Araranguá (SC); quando: vendaval e doação neste sábado (26), divulgada pelo Portal Agora às 19h45; emergência e risco de queda de árvore ou poste: Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193. Não se aproxime de fio caído ou poste inclinado.",
@@ -254,7 +267,7 @@
       "Entre as ocorrências, chamou a atenção o destelhamento de uma casa cuja família havia perdido a antiga residência em um incêndio há pouco mais de duas semanas. O novo imóvel, construído com a ajuda de amigos, foi parcialmente atingido pelo vendaval deste sábado.",
       "Segundo o coordenador da Defesa Civil de Araranguá, Alexandre Pereira, as equipes seguem de plantão e as ocorrências podem ser comunicadas pelo telefone 199, da Defesa Civil, ou pelo 193, do Corpo de Bombeiros. A orientação é não se aproximar de fio caído, poste inclinado ou árvore com risco de queda e acionar o atendimento de emergência.",
       "Serviço — onde: Araranguá (SC), com ocorrências no Morro dos Conventos, Sanga da Areia, Sanga da Toca, Coloninha, Polícia Rodoviária, Santa Bárbara, Vila São José e Baixadinha; quando: sábado (26), após vendaval também na véspera de Natal (24); emergência: Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193. Esta matéria será atualizada na mesma página com o balanço final das equipes.",
-      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Araranguá e do Portal Agora. Narração: repórter do Portal LivreSom."
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Araranguá, do Portal Agora, do Jornal Volta Grande e do 4oito. Narração: repórter do Portal LivreSom."
     ]
   },
   {
@@ -400,9 +413,9 @@
   },
   {
     "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
-    "titulo": "Gaivota recua para 1 unidade sem energia neste domingo (27); Sombrio sobe para 199 e Regional Criciúma tem 447, diz Celesc",
-    "subtitulo": "Painel Informa Celesc das 08h27 mostra Balneário Gaivota caindo de 54 para 1 unidade consumidora sem energia, queda de 98,1% desde as 06h57, com o único registro na Lagoa de Fora; Sombrio sobe de 161 para 199 e a Regional Criciúma recua para 447, todas acidentais. Causa e previsão de retorno não foram informadas",
-    "resumo": "Balneário Gaivota recuou de 54 para 1 unidade consumidora sem energia às 08h27 deste domingo (27), queda de 98,1% desde as 06h57; Sombrio subiu para 199 e a Regional Criciúma tem 447, segundo o painel Informa Celesc",
+    "titulo": "Sombrio concentra 199 das 234 unidades sem energia da Regional Criciúma neste domingo (27), diz Celesc",
+    "subtitulo": "Painel Informa Celesc das 09h27 mostra a Regional Criciúma recuando de 447 para 234 unidades consumidoras sem energia, queda de 47,7% em uma hora, todas acidentais; Sombrio segue com 199, Arroio do Silva com 33, Gaivota e Criciúma com 1 cada, e Araranguá e Forquilhinha não constam na tabela. Causa e previsão de retorno não foram informadas",
+    "resumo": "A Regional Criciúma recuou de 447 para 234 unidades consumidoras sem energia às 09h27 deste domingo (27), queda de 47,7% em uma hora; Sombrio concentra 199 dos registros, segundo o painel Informa Celesc",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -419,14 +432,18 @@
     "categoria_key": "servico",
     "data": "2026-12-26",
     "hora": "12:00",
-    "imagem": "energia-amesc-celesc-gaivota-1-sombrio-199-regional-criciuma-447-20261227-0827.webp",
+    "imagem": "energia-amesc-celesc-regional-criciuma-234-sombrio-199-20261227-0927.webp",
     "img_w": 1200,
     "img_h": 675,
-    "imagem_credito": "Balneário Gaivota recua de 54 para 1 unidade sem energia às 08h27, 27/12/2026 — Portal LivreSom, fonte Informa Celesc",
+    "imagem_credito": "Regional Criciúma recua de 447 para 234 unidades sem energia às 09h27, 27/12/2026 — Portal LivreSom, fonte Informa Celesc",
     "imagem_tipo": "original",
-    "img_alt": "Infográfico do Portal LivreSom com dados do painel Informa Celesc das 08h27 de 27/12/2026: Balneário Gaivota recua de 54 para 1 unidade sem energia, queda de 98,1% desde as 06h57, único registro na Lagoa de Fora; Regional Criciúma com 447 unidades, Sombrio 199, Araranguá 124, Criciúma 75, Balneário Arroio do Silva 33 e Forquilhinha 15",
-    "fonte_nome": "Painel Informa Celesc, Regional Criciúma, atualizado às 08h27 de 27/12/2026 (comparação com as 06h57 e balanços anteriores das 06h27, das 21h57, das 20h57, das 20h27, das 19h57, das 18h27, das 15h27, das 14h03, das 13h27, das 12h57, das 12h27 e das 11h57 de 26/12/2026)",
+    "img_alt": "Infográfico do Portal LivreSom com dados do painel Informa Celesc das 09h27 de 27/12/2026: Regional Criciúma recua de 447 para 234 unidades sem energia, queda de 47,7% desde as 08h27; Sombrio 199, Balneário Arroio do Silva 33, Balneário Gaivota 1 e Criciúma 1; Araranguá e Forquilhinha não constam na tabela atual",
+    "fonte_nome": "Painel Informa Celesc, Regional Criciúma, atualizado às 09h27 de 27/12/2026 (comparação com as 08h27 e balanços anteriores das 06h57, das 06h27, das 21h57, das 20h57, das 20h27, das 19h57, das 18h27, das 15h27, das 14h03, das 13h27, das 12h57, das 12h27 e das 11h57 de 26/12/2026)",
     "fontes": [
+      {
+        "titulo": "Informa Celesc — painel de interrupções, Regional Criciúma, 27/12/2026 às 09h27",
+        "slug_curto": "CELESC2026-17"
+      },
       {
         "titulo": "Informa Celesc — painel de interrupções, Regional Criciúma, 27/12/2026 às 08h27",
         "slug_curto": "CELESC2026-16"
@@ -488,15 +505,22 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 468,
-    "label": "Serviço · Sombrio · 26/12, 12:00 · atualizado 27/12, 08:27",
+    "label": "Serviço · Sombrio · 26/12, 12:00 · atualizado 27/12, 09:27",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v14.mp3",
+    "audio": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v15.mp3",
     "corpo": [
-      "⏳ Validade deste balanço: painel Informa Celesc deste domingo, 27/12/2026, atualizado às 08h27. O painel é dinâmico e restrito à área de concessão da Celesc, sem incluir outras distribuidoras ou cooperativas: depois disso, confira a atualização mais recente no Portal LivreSom.",
+      "⏳ Validade deste balanço: painel Informa Celesc deste domingo, 27/12/2026, atualizado às 09h27. O painel é dinâmico e restrito à área de concessão da Celesc, sem incluir outras distribuidoras ou cooperativas: depois disso, confira a atualização mais recente no Portal LivreSom.",
+      "Atualização — 27/12/2026, às 09h27: a Regional Criciúma recuou para 234 unidades consumidoras sem energia, uma queda de 213 unidades em relação ao painel das 08h27, quando eram 447 — uma redução de 47,7% em uma hora. Todos os 234 registros das 09h27 são de desligamentos acidentais.",
+      "Sombrio concentra a maior parte dos registros: são 199 unidades consumidoras sem energia no município, o mesmo total das 08h27, o equivalente a 85% de toda a Regional Criciúma. O Balneário Arroio do Silva segue com 33 unidades sem fornecimento e Balneário Gaivota, com apenas 1, também sem alteração em relação ao painel anterior.",
+      "Criciúma foi o município com a maior queda no intervalo: recuou de 75 unidades consumidoras sem energia às 08h27 para apenas 1 às 09h27. Somados os registros de Sombrio, Arroio do Silva, Gaivota e Criciúma, fecham-se as 234 unidades da regional. Araranguá e Forquilhinha, que tinham 124 e 15 unidades, respectivamente, às 08h27, não constam na tabela das 09h27 — a ausência na tabela, por si só, não confirma a normalização total do fornecimento nesses municípios.",
+      "Em toda Santa Catarina, o painel das 09h27 mostrava 3.900 unidades consumidoras sem energia, sendo 3.638 por desligamentos acidentais e 262 programados — total estadual bem abaixo das 6.046 unidades registradas às 08h27.",
+      "A comparação é entre retratos do painel, o das 08h27 e o das 09h27: ela mostra a mudança dos registros, mas não confirma a normalização total do fornecimento — ainda há 199 unidades sem energia em Sombrio e 234 na regional — nem informa a causa das interrupções, a duração de cada uma ou o horário individual de restabelecimento de cada unidade. A Celesc não informou, no painel, previsão de retorno da energia. Os números são de unidades consumidoras, não de moradores, e o painel cobre somente a área de concessão da Celesc, sem incluir outras distribuidoras ou cooperativas.",
+      "Serviço — onde: Sombrio, Balneário Arroio do Silva, Balneário Gaivota e Criciúma; quando: balanço deste domingo (27), atualizado às 09h27; como o morador registra a falta de energia: Celesc pelo 0800 048 0196, ligação gratuita e atendimento 24 horas, pelo WhatsApp oficial (48) 99860-0067, pelo aplicativo da companhia ou por SMS para 48196 com as palavras SEM LUZ e o número da unidade consumidora, guardando o número do protocolo. Nunca se aproxime de fio caído ou rompido: em emergência, ligue 193, do Corpo de Bombeiros, ou 199, da Defesa Civil.",
+      "Balanços anteriores — painéis das 08h27 e das 06h57 deste domingo, atualização das 06h00 e painéis de sábado, preservados abaixo:",
       "Atualização — 27/12/2026, às 08h27: Balneário Gaivota recuou para apenas 1 unidade consumidora sem energia, uma queda de 53 unidades em relação ao painel das 06h57, quando eram 54 — uma redução de 98,1%. O único registro do município está no bairro Lagoa de Fora. Na noite de sábado, no balanço das 21h57, a Gaivota tinha 234 unidades sem energia, 180 delas na Praia Sulmar.",
       "A Regional Criciúma passou de 462 unidades consumidoras sem energia às 06h57 para 447 às 08h27, uma queda de 15 unidades, ou 3,2%. Todos os 447 registros das 08h27 são de desligamentos acidentais. Sombrio foi na direção contrária: subiu de 161 para 199 unidades sem fornecimento e segue como o maior registro da regional.",
       "Araranguá, com 124 unidades consumidoras sem energia, Criciúma, com 75, o Balneário Arroio do Silva, com 33, e Forquilhinha, com 15, mantiveram os mesmos totais do painel das 06h57. Somados aos de Sombrio e Balneário Gaivota, os registros fecham as 447 unidades da Regional Criciúma.",
