@@ -5,7 +5,7 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 27 Dec 2026 11:15:54 -0300</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:42:18 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
@@ -97,16 +97,16 @@
 <media:content url="https://portal.livresom.com/images/giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp" medium="image" type="image/webp"/>
 </item>
 <item>
-<title>Regional Criciúma recua 74,1% para 1.761 unidades sem energia neste domingo (27), diz Celesc</title>
+<title>Regional Criciúma recua 83,9% para 284 unidades sem energia; Sombrio tem 182 e Gaivota volta a 54</title>
 <link>https://portal.livresom.com/noticias/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.html</guid>
 <pubDate>Sat, 26 Dec 2026 12:00:00 -0300</pubDate>
 <dc:creator>Maikon Cristian</dc:creator>
 <category>Serviço</category>
-<category>Criciúma</category>
-<description>Painel Informa Celesc das 11h00 mostra a Regional Criciúma caindo de 6.801 para 1.761 unidades consumidoras sem energia em 36 minutos, todas acidentais; Criciúma recuou de 6.571 para 1.427 registros, Sombrio segue com 182, Arroio do Silva subiu para 137, Araranguá tem 14 e Gaivota, 1. Causa e previsão de retorno não foram informadas.</description>
-<enclosure url="https://portal.livresom.com/images/energia-amesc-celesc-regional-criciuma-1761-criciuma-1427-20261227-1100.webp" length="28630" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/energia-amesc-celesc-regional-criciuma-1761-criciuma-1427-20261227-1100.webp" medium="image" type="image/webp"/>
+<category>Sombrio</category>
+<description>Painel Informa Celesc das 11h27 mostra a Regional Criciúma caindo de 1.761 para 284 unidades consumidoras sem energia em 27 minutos, todas acidentais; Criciúma recuou de 1.427 para 1 registro, Sombrio segue com 182 e concentra 64,1% do total regional, Gaivota subiu de 1 para 54, Arroio do Silva tem 33 e Araranguá, 14.</description>
+<enclosure url="https://portal.livresom.com/images/energia-amesc-celesc-regional-criciuma-284-sombrio-182-gaivota-54-20261227-1127.webp" length="28710" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/energia-amesc-celesc-regional-criciuma-284-sombrio-182-gaivota-54-20261227-1127.webp" medium="image" type="image/webp"/>
 </item>
 <item>
 <title>Bom dia, AMESC: sábado (26) de pico do calor e temporal à tarde em Sombrio e Balneário Gaivota — 26/12</title>
