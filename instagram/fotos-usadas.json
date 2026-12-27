@@ -3548,6 +3548,206 @@
       "slug": "fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764",
       "origem": "propria",
       "usado_em": "2026-12-24T13:13:03"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-casa-catarina-20-moradias-contrato-1-98-milhao-20261224.webp",
+      "sha256": "65ff65734db995ae78843559183db7353cb3f0c902686c57c11577be2c040578",
+      "dhash": "2d0d0e8eb6882c2d",
+      "slug": "turvo-casa-catarina-20-moradias-contrato-1-98-milhao",
+      "origem": "propria",
+      "usado_em": "2026-12-24T10:58:46"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/meleiro-apae-servicos-mantidos-2027-aditivo-20261224.webp",
+      "sha256": "2e2c47df724fa07a72f95df804bb16a2e531fb3eebf2ced3b25b81fed93cc0fc",
+      "dhash": "8cacc8a1bfb334fa",
+      "slug": "meleiro-apae-servicos-mantidos-2027-aditivo",
+      "origem": "propria",
+      "usado_em": "2026-12-24T10:58:46"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ermo-lei-637-cisamrec-saude-digital-telemedicina-20261224.webp",
+      "sha256": "50ddf373caa1ed8bc5497cdede17ffd0df11e80184649d69253272a6f79ad880",
+      "dhash": "cac687a337363d0d",
+      "slug": "ermo-lei-637-cisamrec-saude-digital-telemedicina",
+      "origem": "propria",
+      "usado_em": "2026-12-24T10:58:46"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas-20261224.webp",
+      "sha256": "a136120ed9c78377b087b039dea6da2e8b69f4f1c15f6b971b58604fed5e25e7",
+      "dhash": "73bb918ba7e061e7",
+      "slug": "ceia-natal-sombrio-gaivota-anvisa-nao-lavar-peru-sobra-duas-horas",
+      "origem": "propria",
+      "usado_em": "2026-12-24T11:21:03"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon-20261224.webp",
+      "sha256": "4d8d88d07d1dd5f4d276d5da030ae0ede73f997d39197662a4ba2fcf2276d69c",
+      "dhash": "c98fffe111b67319",
+      "slug": "pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon",
+      "origem": "propria",
+      "usado_em": "2026-12-24T11:21:03"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido-20261224.webp",
+      "sha256": "fd578b22872a6e3120df1feb7855ca4bce63867bf69098160b331ce31053fffb",
+      "dhash": "f8f98f312d0c0c83",
+      "slug": "balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido",
+      "origem": "propria",
+      "usado_em": "2026-12-24T12:08:16"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/reveillon-ararangua-dazaranha-morro-conventos-2013-20261224.webp",
+      "sha256": "39f2398ec07582ef7a9edbb8c54ffe5bc7210980a4d5515eaeb743474a4769f3",
+      "dhash": "050d070f0f6de999",
+      "slug": "reveillon-ararangua-dazaranha",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios-20261224.webp",
+      "sha256": "1ec32a40a934d764e210b7e95f0ba331e8e4d455fe33af65246f040ecab23e25",
+      "dhash": "484000000882e080",
+      "slug": "torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios",
+      "origem": "propria",
+      "usado_em": "2026-12-24T14:09:55"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/saida-temporaria-natal-ararangua-13-criciuma-1-sc-1834-presos-20261224.webp",
+      "sha256": "4b68f34d46b10c646cd73bf3d99a7116b00236caaf72aa2d4323628410c0b45b",
+      "dhash": "c374387919779f13",
+      "slug": "saida-temporaria-natal-ararangua-13-criciuma-1-sc-1834-presos",
+      "origem": "propria",
+      "usado_em": "2026-12-24T14:09:55"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro-20261224.webp",
+      "sha256": "31e0bb658aa480dbdff40b8c2d61b20b8811c8bfd6c51acda9767a3375e8eed8",
+      "dhash": "332716f68f78c460",
+      "slug": "ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-24T20:01:37"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-celesc-sombrio-148-regional-227-natal-20261225-1030.webp",
+      "sha256": "530719b6750772725f355c1aaff62eca2affcef902de27c6cde0200a7b51866e",
+      "dhash": "5d7d6b696d6d6f13",
+      "slug": "defesa-civil-aviso-temporais-sexta-sabado-sombrio-gaivota-35-graus",
+      "origem": "propria",
+      "usado_em": "2026-12-25T10:58:35"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal-20261225.webp",
+      "sha256": "53f32bab1a9f2b823e95d80e09aa0b704f362ae57e90e537d2334c0cd45a1754",
+      "dhash": "6e6f6fbb1b1f44cd",
+      "slug": "passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal",
+      "origem": "propria",
+      "usado_em": "2026-12-25T16:01:28"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-20261226.webp",
+      "sha256": "c802945b92868c5e139e9f28f9fb03d87b890a56abb082d1fe1fbf85c6ee809d",
+      "dhash": "0f0f0d0d1f0f0d0d",
+      "slug": "sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-26T06:14:39"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao-v2.webp",
+      "sha256": "7645ea2827950fef28a183dd1392aee93f470e13e4ffa0566837164718c00580",
+      "dhash": "233b3b3b17ce961f",
+      "slug": "sao-joao-do-sul-horario-especial-24-31-feriado-emancipacao",
+      "origem": "propria",
+      "usado_em": "2026-12-26T06:14:39"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-amesc-celesc-regional-criciuma-22793-gaivota-14844-sombrio-1367-20261226-1327.webp",
+      "sha256": "9442ab0ee4123df5410218b236757e9168f2a6ca7fa12f627b8e98dad72a15f9",
+      "dhash": "5e766f6c6c4c4f4f",
+      "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-26T13:59:04"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp",
+      "sha256": "3002bbbbb8ae4a475d8c06dcc9d5e302bc033e78c6710168abd7236690ee120d",
+      "dhash": "b2f2ce63670e3965",
+      "slug": "sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-26T17:54:25"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-pm-mandado-prisao-civil-rondas-20261226.webp",
+      "sha256": "1e07157b1605af9a8ba26f893d120d23249aeae55b8b03a5c41e247e675cb295",
+      "dhash": "1775cdd5d7e56c1e",
+      "slug": "balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-26T20:03:54"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/icara-extra-homem-morre-jardim-silvana-20261226.webp",
+      "sha256": "7fb580d6cbc8eb532d46019580e45789fb49567f24e180535193807600f9578d",
+      "dhash": "5b5b9b1fbf9c9b27",
+      "slug": "icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-26T19:59:56"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-amesc-celesc-gaivota-234-praia-sulmar-180-regional-criciuma-1180-20261226-2157.webp",
+      "sha256": "26b3f024146641884f21ae81acd89e01a9fd5bbcfd9560690d976673813e944f",
+      "dhash": "59764bcb3333575c",
+      "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T06:14:55"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-amesc-celesc-regional-criciuma-462-sombrio-161-gaivota-54-20261227-0657.webp",
+      "sha256": "0e27d21faa9ee7b9d5bc7c484049dcb5b08ae85c0d90b224357e22a86a198773",
+      "dhash": "5e56677c64755f0e",
+      "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T07:59:40"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-frentista-assaltado-posto-prospera-20261227.webp",
+      "sha256": "287093f8ea6209727c56796956b632db928c1576f4904a1cec7b028e40dc8e3c",
+      "dhash": "26242c2e2ac83b13",
+      "slug": "criciuma-frentista-assaltado-posto-prospera-madrugada-domingo-27-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T09:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/resumo-do-dia-2026-12-26.webp",
+      "sha256": "3e2715efa183bcb567c70f1b7e67f0334d224ce5bcf837e6bc47033fa581561d",
+      "dhash": "0d57338e67332723",
+      "slug": "resumo-do-dia-2026-12-26",
+      "origem": "propria",
+      "usado_em": "2026-12-27T09:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp",
+      "sha256": "99652d04365cdcebaec8e919ff64544455872ce335cdceee9763e4ba1d76518b",
+      "dhash": "d3f3bb7971941959",
+      "slug": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil",
+      "origem": "propria",
+      "usado_em": "2026-12-27T09:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas-20261224-real-v2.webp",
+      "sha256": "44e1c5b6ab37e9ee8aa7973d7bef36f61c8105e007241b3d8d9023b0ab59d298",
+      "dhash": "68f0c5e5c2c2d7cc",
+      "slug": "santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas",
+      "origem": "propria",
+      "usado_em": "2026-12-27T09:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao-20261224.webp",
+      "sha256": "8d8159aca8e1414a14c26ea8610e7815c56bcf16d687b57b2297a9b9e755328a",
+      "dhash": "3031b93170689599",
+      "slug": "balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao",
+      "origem": "propria",
+      "usado_em": "2026-12-27T09:12:44"
     }
   ]
 }
