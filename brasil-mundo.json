@@ -1,5 +1,41 @@
 [
  {
+  "slug": "fachin-descarta-acordao-congresso-fixa-marco-decidir-investigacao-ministros-caso-master",
+  "categoria": "brasil",
+  "titulo": "Fachin descarta acordão com o Congresso e fixa março para decidir se STF investiga ministros no caso Master",
+  "subtitulo": "Presidente do Supremo diz que os problemas estão dentro da própria Corte e que a palavra final sobre a relatoria e uma eventual investigação caberá ao plenário, entre fevereiro e o fim de março de 2027",
+  "imagem": "/images/brasil-mundo-fachin-entrevista-stf-caso-master-20261227-1200.webp",
+  "url": "/brasil-e-mundo/fachin-descarta-acordao-congresso-fixa-marco-decidir-investigacao-ministros-caso-master.html",
+  "audio": "/audios/fachin-descarta-acordao-congresso-fixa-marco-decidir-investigacao-ministros-caso-master.mp3",
+  "data": "2026-12-27T12:00:00-03:00",
+  "fonte": "O Globo e Folha de S.Paulo",
+  "fonte_url": "https://360politica.com/rj/rio-de-janeiro/noticia/2026/12/27/fachin-fixa-marco-para-decidir-sobre-investigacao-de-ministros-do-stf-ligados-ao-caso-mast-351b76"
+ },
+ {
+  "slug": "cuba-diz-nao-havera-rendicao-eua-deslocam-22-avioes-tanque-florida",
+  "categoria": "mundo",
+  "titulo": "Cuba diz que não haverá rendição diante dos Estados Unidos, que deslocam 22 aviões-tanque para a Flórida",
+  "subtitulo": "Presidente Miguel Díaz-Canel afirmou no sábado que o país está preparado para uma agressão; navio de guerra americano foi filmado a 12 quilômetros da costa cubana e Trump decide em semanas sobre operação militar",
+  "imagem": "/images/brasil-mundo-malecon-havana-cuba-ameaca-eua-20261227-1200.webp",
+  "url": "/brasil-e-mundo/cuba-diz-nao-havera-rendicao-eua-deslocam-22-avioes-tanque-florida.html",
+  "audio": "/audios/cuba-diz-nao-havera-rendicao-eua-deslocam-22-avioes-tanque-florida.mp3",
+  "data": "2026-12-27T12:00:00-03:00",
+  "fonte": "UOL, El País e AFP",
+  "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/26/presidente-de-cuba-diz-que-nao-havera-rendicao-diante-dos-eua.ghtm"
+ },
+ {
+  "slug": "superavit-comercial-brasil-sobe-336-por-cento-785-bilhoes-novembro-tarifas-trump",
+  "categoria": "economia",
+  "titulo": "Superávit comercial do Brasil sobe 33,6% e chega a US$ 78,5 bilhões até novembro, apesar das tarifas de Trump",
+  "subtitulo": "Exportações somaram US$ 356,8 bilhões de janeiro a novembro, com a China comprando 28,5% do total; vendas aos Estados Unidos caíram 13% no primeiro semestre, mas se recuperaram e cresceram 3,8% no acumulado",
+  "imagem": "/images/brasil-mundo-porto-santos-conteineres-superavit-20261227-1200.webp",
+  "url": "/brasil-e-mundo/superavit-comercial-brasil-sobe-336-por-cento-785-bilhoes-novembro-tarifas-trump.html",
+  "audio": "/audios/superavit-comercial-brasil-sobe-336-por-cento-785-bilhoes-novembro-tarifas-trump.mp3",
+  "data": "2026-12-27T12:00:00-03:00",
+  "fonte": "Folha de S.Paulo, com dados do Mdic",
+  "fonte_url": "https://folhaagora.com.br/economia/superavit-comercial-cresce-novembro-2026.html"
+ },
+ {
   "slug": "sistema-alto-tiete-supera-80-volume-util-primeira-vez-desde-2020-sabesp",
   "categoria": "brasil",
   "titulo": "Sistema Alto Tietê supera 80% do volume útil pela primeira vez desde 2020 e alivia abastecimento da Grande São Paulo",
