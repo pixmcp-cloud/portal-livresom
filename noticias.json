@@ -114,6 +114,10 @@
       {
         "titulo": "Celesc — canais oficiais de atendimento e registro de falta de energia",
         "slug_curto": "CELESC2026-14"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — atualização do aviso de temporais nº 229/2026, 27/12/2026 às 10h30 (domingo 12h–23h; segunda 12h a terça 22h)",
+        "slug_curto": "TEMPO2026-29"
       }
     ],
     "fonte_url": "",
@@ -126,7 +130,7 @@
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "bom-dia-amesc-2026-12-27-v2.mp3",
+    "audio": "bom-dia-amesc-2026-12-27-v3.mp3",
     "corpo": [
       "⏳ Validade deste serviço: domingo, 27/12/2026. A previsão da Defesa Civil de Santa Catarina nº 361/2026, das 5h de hoje, vale para hoje e os próximos dias; o retorno na BR-101 Sul tem pico previsto hoje das 10h às 16h. Depois disso, confira a atualização mais recente.",
       "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para este domingo, 27 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
