@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-prefeitura-atendimento-normal-segunda-28-feriado-emancipacao-29-dezembro",
+    "titulo": "Prefeitura de Balneário Gaivota atende normal na segunda (28); terça (29) é feriado dos 31 anos de emancipação",
+    "subtitulo": "Secretarias e unidades ESF funcionam das 7h30 às 11h30 e das 13h às 17h na segunda; no feriado de terça, só o SHE atende, das 8h às 17h",
+    "resumo": "Serviço: Prefeitura de Balneário Gaivota atende normal na segunda (28), das 7h30 às 11h30 e das 13h às 17h; terça (29), feriado de 31 anos de emancipação, só o SHE das 8h às 17h",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-27",
+    "hora": "14:25",
+    "imagem": "balneario-gaivota-prefeitura-expediente-emancipacao-20261227-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto: Prefeitura de Balneário Gaivota/divulgação — prédio da Administração Municipal",
+    "imagem_tipo": "foto",
+    "img_alt": "Prédio da Prefeitura de Balneário Gaivota, com faixas azul e rosa na fachada e rampa de acesso",
+    "fonte_nome": "Prefeitura de Balneário Gaivota, comunicado de expediente, 27/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — atendimento normal na segunda (28) e feriado de emancipação na terça (29), 27/12/2026",
+        "slug_curto": "GAIVOTA2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 480,
+    "label": "Serviço · Balneário Gaivota · 27/12, 14:25",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-gaivota-prefeitura-atendimento-normal-segunda-28-feriado-emancipacao-29-dezembro.mp3",
+    "corpo": [
+      "A Prefeitura de Balneário Gaivota terá atendimento normal ao público nesta segunda-feira (28), véspera do feriado municipal do Dia da Emancipação Político-Administrativa do município, informou a Administração Municipal neste domingo (27).",
+      "Na segunda-feira, o expediente na Administração Municipal direta e nas secretarias municipais será das 7h30 às 11h30 e das 13h às 17h. As unidades de saúde da Estratégia Saúde da Família, a ESF, também atendem das 7h30 às 11h30 e das 13h às 17h. Já o Serviço de Horário Estendido, o SHE, funciona normalmente, das 6h às 23h59.",
+      "Na terça-feira (29), quando Balneário Gaivota comemora 31 anos de emancipação político-administrativa, será feriado municipal e não haverá atendimento nas repartições públicas. A exceção é o SHE, que atenderá das 8h às 17h.",
+      "A Administração Municipal orienta a população a se programar e, se precisar de atendimento nos serviços públicos municipais, procurar os órgãos na segunda-feira (28), em horário normal, ou o SHE, que mantém funcionamento também no feriado.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "santa-catarina-voa-sc-aviacao-regional-jaguaruna-forquilhinha-retrospectiva-2026",
     "titulo": "Retrospectiva 2026: VOA+SC leva voos regulares a Jaguaruna e Forquilhinha e SC fecha o ano com quase 9 milhões de passageiros",
     "subtitulo": "Programa ligou nove cidades do interior a Florianópolis com passagens de R$ 315 a R$ 815; balanço da SPAF inclui R$ 42 milhões em aeroportos, dragagem da Babitonga, Malha Sul e aquaviário previsto para 2028",
