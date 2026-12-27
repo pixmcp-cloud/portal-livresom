@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "criciuma-frentista-assaltado-posto-prospera-madrugada-domingo-27-dezembro",
+    "titulo": "Criciúma: frentista é assaltado por quatro homens em posto na Próspera na madrugada deste domingo (27)",
+    "subtitulo": "Trabalhador foi ameaçado com arma por volta das 4h10, perdeu cerca de R$ 150 e foi obrigado a completar o tanque do carro; Polícia Militar fez buscas, não encontrou suspeitos e registrou boletim de ocorrência",
+    "resumo": "Frentista foi assaltado por quatro homens armados em posto na região da Próspera, em Criciúma, às 4h10 deste domingo (27); levaram cerca de R$ 150 e exigiram o tanque cheio, segundo a Polícia Militar",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "data": "2026-12-27",
+    "hora": "09:00",
+    "imagem": "criciuma-frentista-assaltado-posto-prospera-20261227.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto de arquivo: Mariordo/Wikimedia Commons (CC BY-SA 3.0) — bomba de posto de combustíveis; não é o posto do assalto",
+    "imagem_tipo": "foto",
+    "img_alt": "Bomba de posto de combustíveis com bicos de gasolina e etanol em primeiro plano, em foto de arquivo",
+    "fonte_nome": "Portal Engeplus, com informações da Polícia Militar, via Vitrine do Sul, 27/12/2026 às 07h58",
+    "fontes": [
+      {
+        "titulo": "Vitrine do Sul — frentista é assaltado em posto de combustíveis em Criciúma (Engeplus/Polícia Militar), 27/12/2026",
+        "slug_curto": "POLICIA2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 475,
+    "label": "Segurança · Criciúma · 27/12, 09:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "criciuma-frentista-assaltado-posto-prospera-madrugada-domingo-27-dezembro.mp3",
+    "corpo": [
+      "Um frentista foi assaltado em um posto de combustíveis na região da Próspera, em Criciúma, por volta das 4h10 da madrugada deste domingo (27). O caso foi divulgado pelo portal Engeplus com informações da Polícia Militar.",
+      "Segundo o relato do trabalhador à Polícia Militar, ele se preparava para abastecer um veículo quando quatro homens anunciaram o assalto e o ameaçaram com uma arma. Os assaltantes levaram cerca de R$ 150 do frentista e ainda exigiram que ele completasse o tanque do carro antes de fugirem.",
+      "A Polícia Militar fez buscas nas proximidades do posto, mas não encontrou nenhum suspeito. Um boletim de ocorrência foi registrado, e o caso segue para investigação. O nome e a idade do trabalhador e o nome do posto não foram divulgados.",
+      "Serviço — onde: posto de combustíveis na região da Próspera, em Criciúma; quando: por volta das 4h10 da madrugada deste domingo (27); o que levaram: cerca de R$ 150 e o tanque do carro completo. Em emergência, ligue 190, da Polícia Militar; denúncias podem ser feitas de forma anônima pelo 181.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do portal Engeplus e da Polícia Militar. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "bom-dia-amesc-2026-12-27",
     "titulo": "Bom dia, AMESC: domingo (27) instável, com temporal à tarde em Sombrio e Balneário Gaivota e pico de retorno na BR-101 — 27/12",
     "subtitulo": "Defesa Civil SC prevê máximas de 25°C a 28°C no Litoral e novos temporais à tarde; Gaivota teve comércio fechando mais cedo sem energia no sábado e BR-101 Sul tem pico de retorno das 10h às 16h",
@@ -80,7 +126,7 @@
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "bom-dia-amesc-2026-12-27.mp3",
+    "audio": "bom-dia-amesc-2026-12-27-v2.mp3",
     "corpo": [
       "⏳ Validade deste serviço: domingo, 27/12/2026. A previsão da Defesa Civil de Santa Catarina nº 361/2026, das 5h de hoje, vale para hoje e os próximos dias; o retorno na BR-101 Sul tem pico previsto hoje das 10h às 16h. Depois disso, confira a atualização mais recente.",
       "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para este domingo, 27 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
