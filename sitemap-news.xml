@@ -180,16 +180,4 @@
       <news:keywords>Sombrio, Clima</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-torres-carro-bate-poste-ceprag-energia-restabelecida-13h33-natal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T16:00:00-03:00</news:publication_date>
-      <news:title>Carro bate em poste e deixa praias de Passo de Torres sem luz no Natal; Ceprag restabelece energia às 13h33</news:title>
-      <news:keywords>Passo de Torres, Trânsito</news:keywords>
-    </news:news>
-  </url>
 </urlset>
