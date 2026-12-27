@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-27.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: domingo (27) instável, com temporal à tarde em Sombrio e Balneário Gaivota e pico de retorno na BR-101 — 27/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/resumo-do-dia-2026-12-26.html</loc>
     <news:news>
       <news:publication>
@@ -68,7 +80,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
-      <news:title>🔴 URGENTE: Gaivota sobe para 234 unidades sem energia, 180 na Praia Sulmar, neste sábado (26), diz Celesc</news:title>
+      <news:title>Balneário Gaivota: restaurantes da Av. Santa Catarina fecham mais cedo sem energia no sábado (26); veja como registrar a falta de luz</news:title>
       <news:keywords>Balneário Gaivota, Serviço</news:keywords>
     </news:news>
   </url>
@@ -106,18 +118,6 @@
       <news:publication_date>2026-12-25T16:00:00-03:00</news:publication_date>
       <news:title>Carro bate em poste e deixa praias de Passo de Torres sem luz no Natal; Ceprag restabelece energia às 13h33</news:title>
       <news:keywords>Passo de Torres, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-25.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: Natal de sol, calor de até 35°C e temporal isolado à tarde em Sombrio e Balneário Gaivota — 25/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>

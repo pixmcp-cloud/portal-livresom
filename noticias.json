@@ -35,6 +35,66 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-27",
+    "titulo": "Bom dia, AMESC: domingo (27) instável, com temporal à tarde em Sombrio e Balneário Gaivota e pico de retorno na BR-101 — 27/12",
+    "subtitulo": "Defesa Civil SC prevê máximas de 25°C a 28°C no Litoral e novos temporais à tarde; Gaivota teve comércio fechando mais cedo sem energia no sábado e BR-101 Sul tem pico de retorno das 10h às 16h",
+    "resumo": "Domingo (27) em Sombrio e Balneário Gaivota: tempo instável com temporal à tarde, energia na Gaivota com canais de registro, retorno do feriado na BR-101, agenda da semana e horóscopo",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "data": "2026-12-27",
+    "hora": "06:00",
+    "imagem": "bom-dia-amesc-2026-12-27.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "imagem_tipo": "arte-programa",
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de domingo, 27 de dezembro de 2026, às 6h",
+    "fonte_nome": "Defesa Civil de Santa Catarina, Celesc, Motiva Costeira, Polícia Rodoviária Federal e prefeituras de Balneário Gaivota e de Sombrio",
+    "fontes": [
+      {
+        "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 361/2026, 27/12/2026 às 5h",
+        "slug_curto": "TEMPO2026-27"
+      },
+      {
+        "titulo": "Motiva Costeira — retorno do feriado de Natal na BR-101 Sul, pico no domingo (27) das 10h às 16h",
+        "slug_curto": "BR1012026-02"
+      },
+      {
+        "titulo": "Celesc — canais oficiais de atendimento e registro de falta de energia",
+        "slug_curto": "CELESC2026-14"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 474,
+    "label": "Serviço · Sombrio · 27/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "bom-dia-amesc-2026-12-27.mp3",
+    "corpo": [
+      "⏳ Validade deste serviço: domingo, 27/12/2026. A previsão da Defesa Civil de Santa Catarina nº 361/2026, das 5h de hoje, vale para hoje e os próximos dias; o retorno na BR-101 Sul tem pico previsto hoje das 10h às 16h. Depois disso, confira a atualização mais recente.",
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para este domingo, 27 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+      "TEMPO: o domingo amanhece instável em Sombrio, Balneário Gaivota e em toda a AMESC, depois do vendaval e do calor extremo do sábado. Segundo a Defesa Civil de Santa Catarina, na previsão nº 361/2026 divulgada hoje às 5h, o sol aparece entre nuvens e há condições para novos temporais, especialmente à tarde, com a frente fria se afastando para o mar na altura de Santa Catarina. As máximas ficam entre 25 e 28 graus dos Planaltos ao Litoral, abaixo do pico de sábado. O risco é moderado a alto para alagamentos e enxurradas, queda de galhos e árvores, atingimento da rede elétrica e destelhamentos. Na segunda-feira (28), voltam as pancadas típicas de verão entre a tarde e o início da noite, com máximas de 24 a 28 graus; na terça-feira (29), chuva a qualquer momento, com temporais isolados entre a tarde e a noite. Quem for à praia aproveita a manhã, acompanha o céu à tarde e mantém distância de árvore e de fiação caída. Em emergência, ligue 193, dos Bombeiros, ou 199, da Defesa Civil.",
+      "ENERGIA: a noite de sábado foi de comércio fechando mais cedo na Avenida Santa Catarina, em Balneário Gaivota, por falta de energia, segundo relatos de moradores e de perfis locais da cidade. O último balanço do painel Informa Celesc, das 21h57 de sábado, mostrava 234 unidades consumidoras sem energia na Gaivota, 180 delas na Praia Sulmar, e 1.180 na Regional Criciúma. Quem segue sem luz deve registrar a ocorrência nos canais oficiais da Celesc: telefone gratuito 0800 048 0196, WhatsApp (48) 99860-0067, aplicativo ou SMS para 48196 com as palavras SEM LUZ e o número da unidade consumidora, guardando o número do protocolo. O passo a passo completo está atualizado na matéria de energia do Portal LivreSom.",
+      "BR-101: hoje é o dia do retorno do feriado de Natal na BR-101 Sul. Segundo a Motiva Costeira, a maior movimentação entre Paulo Lopes e Passo de Torres é esperada neste domingo das 10h às 16h, no acesso a Sombrio, Balneário Gaivota e às praias da região; os melhores horários para trafegar são antes das 7h e depois das 19h. A Operação Natal da Polícia Rodoviária Federal segue até as 23h59 de hoje, e veículos de carga acima dos limites têm restrição nas rodovias federais de pista simples das 16h às 22h. Socorro na rodovia pelo 0800 255 5550 e emergência pelo 191, da Polícia Rodoviária Federal. Saia com tempo e redobre a atenção com os temporais previstos para a tarde.",
+      "AGENDA E SERVIÇO — Sombrio e Balneário Gaivota: em Balneário Gaivota, na segunda-feira (28), as Estratégias de Saúde da Família, as ESFs, o Tratamento Fora de Domicílio, o TFD, e as farmácias funcionam em horário normal; na terça-feira (29), Dia do Município, é feriado, sem expediente administrativo, e o Serviço de Horário Estendido, o SHE, atende das 8h às 17h. Em Sombrio, seguem abertas as inscrições dos processos seletivos da Prefeitura, editais 01 e 02 de 2026, para cadastro reserva na Educação, na Saúde e na Administração, só pela internet, até as 18h de 6 de janeiro, com prova em 24 de janeiro. E em Balneário Arroio do Silva, a contagem é para terça-feira (29): solenidade dos 31 anos do município às 20h30 e show nacional do Ira! às 21h30, no Palco Central. Os detalhes estão nas matérias completas do Portal LivreSom.",
+      "MANCHETES DA MADRUGADA: a madrugada não trouxe ocorrência grave nova confirmada nos 17 municípios da cobertura. O sábado deixou o vendaval com rajadas de 87 quilômetros por hora em Araranguá, destelhamentos e árvores caídas, e em Sombrio a estrutura da obra do Giassi desabou parcialmente com a ventania, sem pronunciamento oficial da empresa até o fechamento desta edição. As matérias completas e as atualizações estão no Portal LivreSom.",
+      "HORÓSCOPO: as previsões deste domingo (27) para os 12 signos, com a taróloga Madame Astra, já estão no ar na página do horóscopo do Portal LivreSom, com áudio para ouvir e compartilhar no Status. Sem pregão no domingo: no último pregão, o de quarta-feira (23), o dólar fechou a 5 reais e 65 centavos, com a bolsa em alta de 0,63 por cento. O financeiro completo volta às 19h, aqui no Portal LivreSom.",
+      "Serviço — onde: Sombrio, Balneário Gaivota e toda a AMESC. Quando: domingo, 27 de dezembro de 2026, instável com temporal à tarde, máximas de 25 a 28 graus no Litoral e pico de retorno na BR-101 das 10h às 16h. Como o morador se protege: praia de manhã, distância de árvores e de fiação caída, registro da falta de energia nos canais oficiais da Celesc e acompanhamento das atualizações do Portal LivreSom ao longo do dia. Bom domingo a todas as famílias da AMESC.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, da Celesc, da Motiva Costeira, da Polícia Rodoviária Federal e das prefeituras de Balneário Gaivota e de Sombrio. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "resumo-do-dia-2026-12-26",
     "titulo": "Resumo do Dia — sábado (26/12/2026): Giassi desaba em Sombrio, vendaval em Araranguá e Gaivota com 234 sem luz",
     "subtitulo": "Edição atualizada das 22h35 com todas as notícias da AMESC deste sábado: estrutura do Giassi, 6 destelhamentos em Araranguá, Celesc na Praia Sulmar, morte em Içara, mandado na Gaivota, tempo de domingo e financeiro",
@@ -294,9 +354,9 @@
   },
   {
     "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
-    "titulo": "🔴 URGENTE: Gaivota sobe para 234 unidades sem energia, 180 na Praia Sulmar, neste sábado (26), diz Celesc",
-    "subtitulo": "Painel Informa Celesc das 21h57 mostra Balneário Gaivota saltando de 54 para 234 unidades consumidoras sem energia, com 180 na Praia Sulmar e 53 na Praia da Lagoinha; Regional Criciúma sobe para 1.180, com Criciúma em 672, Araranguá em 124 e Sombrio em 78. Causa e previsão de retorno não foram informadas",
-    "resumo": "Balneário Gaivota subiu para 234 unidades consumidoras sem energia às 21h57 deste sábado (26), ante 54 às 21h27, com 180 na Praia Sulmar; a Regional Criciúma chegou a 1.180 unidades, todas acidentais, segundo o painel Informa Celesc",
+    "titulo": "Balneário Gaivota: restaurantes da Av. Santa Catarina fecham mais cedo sem energia no sábado (26); veja como registrar a falta de luz",
+    "subtitulo": "Relatos de moradores apontam mais de 12 horas sem energia em bairros da Gaivota; último balanço oficial da Celesc, das 21h57 de sábado, mostra 234 unidades sem luz na cidade, 180 na Praia Sulmar",
+    "resumo": "Comércio da Av. Santa Catarina fechou mais cedo sem energia na noite de sábado (26) em Balneário Gaivota; veja os canais oficiais da Celesc para registrar a falta de luz e guardar o protocolo",
     "cidade": "Balneário Gaivota",
     "cidade_key": "gaivota",
     "cidades_keys": [
@@ -321,6 +381,10 @@
     "img_alt": "Infográfico do Portal LivreSom com dados do painel Informa Celesc das 21h57 de 26/12/2026: Balneário Gaivota sobe de 54 para 234 unidades consumidoras sem energia, com Praia Sulmar 180, Praia da Lagoinha 53 e Lagoa de Fora 1; Regional Criciúma sobe de 922 para 1.180; Sombrio 78 e Araranguá 124",
     "fonte_nome": "Painel Informa Celesc, Regional Criciúma, atualizado às 21h57 de 26/12/2026 (comparação com as 21h27 e balanços anteriores das 20h57, das 20h27, das 19h57, das 18h27, das 15h27, das 14h03, das 13h27, das 12h57, das 12h27 e das 11h57 reconferido às 12h00)",
     "fontes": [
+      {
+        "titulo": "Celesc — canais oficiais de atendimento e registro de falta de energia",
+        "slug_curto": "CELESC2026-14"
+      },
       {
         "titulo": "Informa Celesc — painel de interrupções, Regional Criciúma, 26/12/2026 às 21h57",
         "slug_curto": "CELESC2026-13"
@@ -370,15 +434,16 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 468,
-    "label": "Serviço · Balneário Gaivota · 26/12, 12:00 · atualizado às 21:57",
+    "label": "Serviço · Balneário Gaivota · 26/12, 12:00 · atualizado 27/12, 06:00",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v11.mp3",
+    "audio": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v12.mp3",
     "corpo": [
-      "⏳ Validade deste balanço: painel Informa Celesc deste sábado, 26/12/2026, atualizado às 21h57. O painel é dinâmico e restrito à área de concessão da Celesc, sem incluir cooperativas: depois disso, confira a atualização mais recente no Portal LivreSom.",
+      "⏳ Validade deste serviço: domingo, 27/12/2026, com o último balanço oficial do painel Informa Celesc das 21h57 de sábado, 26/12/2026 (Gaivota com 234 unidades sem energia). Os canais de registro valem a qualquer hora. Confira a atualização mais recente antes de sair de casa.",
+      "Atualização — 27/12/2026 hr06:00: a noite de sábado (26) foi de comércio fechando mais cedo na Avenida Santa Catarina, em Balneário Gaivota, por falta de energia. Segundo relatos de moradores e de perfis locais da cidade, restaurantes e bares da avenida ficaram sem luz em pleno sábado de temporada, e moradores de vários bairros relatavam mais de 12 horas sem energia desde os ventos fortes da manhã, cobrando previsão de retorno. O último balanço oficial segue o do painel Informa Celesc das 21h57 de sábado: 234 unidades consumidoras sem energia em Balneário Gaivota, 180 delas na Praia Sulmar e 53 na Praia da Lagoinha, com 1.180 unidades na Regional Criciúma. O Portal LivreSom atualizará esta matéria assim que a Celesc divulgar um novo balanço. Serviço — como registrar a falta de energia: telefone gratuito 0800 048 0196, com atendimento de emergência 24 horas; WhatsApp oficial (48) 99860-0067; aplicativo Celesc ou agência virtual; ou SMS para 48196 com as palavras SEM LUZ e o número da unidade consumidora, que fica na fatura. Guarde o número do protocolo: sem solução, o próximo passo é a Ouvidoria da Celesc, pelo 0800 048 3232, e depois a Agência Nacional de Energia Elétrica, a ANEEL, pelo telefone 167. Prejuízo com alimentos ou equipamentos: guarde fotos, notas e os horários da queda e do retorno da energia e procure o Procon pelo 151. Comentário em rede social não gera protocolo — o registro formal é o que coloca a sua unidade na fila de atendimento das equipes.",
       "Atualização — 26/12/2026, às 21h57: Balneário Gaivota voltou a subir no painel da Celesc e chegou a 234 unidades consumidoras sem energia, uma alta de 180 em meia hora — às 21h27 eram 54, o mesmo total registrado no balanço das 20h57. A maior parte está na Praia Sulmar, com 180 unidades sem fornecimento; a Praia da Lagoinha registra 53 e a Lagoa de Fora, 1, fechando as 234 unidades do município.",
       "A Regional Criciúma subiu para 1.180 unidades consumidoras sem energia às 21h57, todas em desligamentos acidentais: eram 922 às 21h27 e 940 no balanço publicado das 20h57. O município de Criciúma segue com 672 unidades, o maior registro da regional, seguido por Balneário Gaivota, com 234, Araranguá, com 124, e Sombrio, com 78 — Sombrio tinha 56 unidades às 20h57 e Araranguá, 142.",
       "Completam o balanço regional das 21h57 o Arroio do Silva, com 33 unidades consumidoras sem energia, Santa Rosa do Sul, com 23, Forquilhinha, com 15, e Siderópolis, com 1. Somados aos de Criciúma, Gaivota, Araranguá e Sombrio, os registros fecham as 1.180 unidades da Regional Criciúma.",

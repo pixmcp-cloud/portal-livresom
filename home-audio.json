@@ -1716,8 +1716,8 @@
     "src": "/audios/sombrio-6300-cnpjs-ativos-movimentacao-economica-1184-bilhao-balanco-2026.mp3"
   },
   "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro": {
-    "seconds": 1473.11,
-    "src": "/audios/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v11.mp3"
+    "seconds": 129.811,
+    "src": "/audios/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v12.mp3"
   },
   "sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede": {
     "seconds": 91.388,
@@ -2294,5 +2294,9 @@
   "resumo-do-dia-2026-12-26": {
     "seconds": 218.043,
     "src": "/audios/resumo-do-dia-2026-12-26.mp3"
+  },
+  "bom-dia-amesc-2026-12-27": {
+    "seconds": 344.458,
+    "src": "/audios/bom-dia-amesc-2026-12-27.mp3"
   }
 }

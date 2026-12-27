@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 26 Dec 2026 22:41:43 -0300</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 06:10:39 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: domingo (27) instável, com temporal à tarde em Sombrio e Balneário Gaivota e pico de retorno na BR-101 — 27/12</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-27.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-27.html</guid>
+<pubDate>Sun, 27 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Defesa Civil SC prevê máximas de 25°C a 28°C no Litoral e novos temporais à tarde; Gaivota teve comércio fechando mais cedo sem energia no sábado e BR-101 Sul tem pico de retorno das 10h às 16h. ⏳ Validade deste serviço: domingo, 27/12/2026. A previsão da Defesa Civil de Santa Catarina nº 361/2026, das 5h de hoje, vale para hoje e os próximos dias; o retorno na BR-101 Sul tem pico previsto hoje das 10h às 16h. Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-27.webp" length="51362" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-27.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Resumo do Dia — sábado (26/12/2026): Giassi desaba em Sombrio, vendaval em Araranguá e Gaivota com 234 sem luz</title>
 <link>https://portal.livresom.com/noticias/resumo-do-dia-2026-12-26.html</link>
@@ -73,14 +85,14 @@
 <media:content url="https://portal.livresom.com/images/giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp" medium="image" type="image/webp"/>
 </item>
 <item>
-<title>🔴 URGENTE: Gaivota sobe para 234 unidades sem energia, 180 na Praia Sulmar, neste sábado (26), diz Celesc</title>
+<title>Balneário Gaivota: restaurantes da Av. Santa Catarina fecham mais cedo sem energia no sábado (26); veja como registrar a falta de luz</title>
 <link>https://portal.livresom.com/noticias/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.html</guid>
 <pubDate>Sat, 26 Dec 2026 12:00:00 -0300</pubDate>
 <dc:creator>Maikon Cristian</dc:creator>
 <category>Serviço</category>
 <category>Balneário Gaivota</category>
-<description>Painel Informa Celesc das 21h57 mostra Balneário Gaivota saltando de 54 para 234 unidades consumidoras sem energia, com 180 na Praia Sulmar e 53 na Praia da Lagoinha; Regional Criciúma sobe para 1.180, com Criciúma em 672, Araranguá em 124 e Sombrio em 78. Causa e previsão de retorno não foram informadas.</description>
+<description>Relatos de moradores apontam mais de 12 horas sem energia em bairros da Gaivota; último balanço oficial da Celesc, das 21h57 de sábado, mostra 234 unidades sem luz na cidade, 180 na Praia Sulmar. ⏳ Validade deste serviço: domingo, 27/12/2026, com o último balanço oficial do painel Informa Celesc das 21h57 de sábado, 26/12/2026 (Gaivota com 234 unidades sem energia). Os canais de registro valem a qualquer hora. Confira a atualização mais recente antes de sair de casa.</description>
 <enclosure url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-234-praia-sulmar-180-regional-criciuma-1180-20261226-2157.webp" length="42302" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-234-praia-sulmar-180-regional-criciuma-1180-20261226-2157.webp" medium="image" type="image/webp"/>
 </item>
@@ -599,18 +611,6 @@
 <description>Pelo quarto ano consecutivo, colaboradores doaram e distribuíram as balas nas comunidades, com a presença do Papai Noel. A COOPERJA realizou na quinta-feira, 17 de dezembro, pelo quarto ano consecutivo, a ação solidária de Natal em Jacinto Machado, com a entrega de balas para crianças das comunidades do município.</description>
 <enclosure url="https://portal.livresom.com/images/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas-20261223.webp" length="139812" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/jacinto-machado-cooperja-acao-solidaria-natal-balas-criancas-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres: SCFV leva grupos da Aldeia Nhu Porã ao Parque da Guarita e ao Dino Parque de Araranguá</title>
-<link>https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua.html</guid>
-<pubDate>Wed, 23 Dec 2026 15:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Torres</category>
-<description>Saídas de fim de ano foram nos dias 15 e 18 de dezembro; grupo das mulheres, com as crianças pequenas, também aproveitou a pracinha da Praça Hercílio Luz. O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) de Torres encerrou o ano com duas saídas de campo com os grupos da Aldeia Nhu Porã. Segundo a Prefeitura de Torres, a primeira foi no dia 15 de dezembro, com passeio ao Parque Estadual José Lutzenberger, no Parque da Guarita, para aproveitar a natureza e promover integração, convivência e lazer.</description>
-<enclosure url="https://portal.livresom.com/images/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua-20261223.webp" length="115618" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-scfv-aldeia-nhu-pora-parque-guarita-dino-parque-ararangua-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
