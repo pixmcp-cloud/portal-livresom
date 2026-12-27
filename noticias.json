@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon",
+    "titulo": "Praia movimentada marca o último fim de semana do ano em Balneário Arroio do Silva; veja a programação do aniversário e do Réveillon",
+    "subtitulo": "IRA! toca nos 31 anos da cidade, terça (29); Réveillon tem Jonas & Thiago, fogos e Banda Matusa — shows no Centro, acesso livre, programação até 5 de janeiro",
+    "resumo": "Arroio do Silva: praia cheia no último fim de semana de 2026 e programação de aniversário/Réveillon até 05/01 — IRA! dia 29, Jonas & Thiago e Matusa na virada, acesso livre no Centro",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Cultura",
+    "categoria_key": "cultura",
+    "data": "2026-12-27",
+    "hora": "19:51",
+    "imagem": "balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-20261227-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Foto: Prefeitura de Balneário Arroio do Silva/divulgação — orla movimentada no último fim de semana de 2026",
+    "imagem_tipo": "foto",
+    "img_alt": "Praia de Balneário Arroio do Silva cheia de banhistas e guarda-sóis, com prédios ao fundo e mar à direita",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, Secretaria de Turismo, 27/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — praia movimentada e programação de aniversário, Réveillon e verão, 27/12/2026",
+        "slug_curto": "ARROIOVERAO2026-01"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 482,
+    "label": "Cultura · Balneário Arroio do Silva · 27/12, 19:51",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon.mp3",
+    "corpo": [
+      "O último fim de semana de 2026 foi marcado por grande movimentação na orla de Balneário Arroio do Silva. Com temperaturas favoráveis e clima de verão, moradores e visitantes aproveitaram os dias de sol para curtir a praia, movimentando também o comércio e os serviços do município, informou a Prefeitura neste domingo (27). A expectativa é de movimento ainda maior nas festividades do aniversário da cidade e do Réveillon.",
+      "A programação de fim de ano e início de janeiro conta com atrações musicais, shows nacionais, apresentações culturais e atividades esportivas. Entre os destaques está o show nacional da banda IRA!, na terça-feira (29), aniversário de 31 anos do município. No Réveillon, a virada terá show de Jonas & Thiago, espetáculo de luzes no céu e apresentação da Banda Matusa na chegada de 2027.",
+      "A programação de verão é uma realização da Prefeitura, por meio da Secretaria de Turismo, com patrocínio de De Bem Tintas, Unesc, Rede Furnas, Sicredi e Salvetti. Os shows acontecem no Centro e o acesso é livre. A programação completa da temporada está no site da Prefeitura, arroiodosilva.sc.gov.br.",
+      "Confira a programação dos próximos dias nos cards abaixo, de 29 de dezembro a 5 de janeiro.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-camboriu-agrotaigo-assalto-casa-estaleirinho-policia-militar-27-dezembro",
     "titulo": "EXTRA SC — Balneário Camboriú: AgroTaigo é rendido em assalto com tiros em casa no Estaleirinho e escapa, diz a Polícia Militar",
     "subtitulo": "Polícia Militar confirmou a ocorrência na madrugada deste domingo (27), encontrou marcas de tiros no imóvel e informou que as vítimas foram localizadas em segurança; valor do prejuízo ainda é apurado",
@@ -281,12 +327,17 @@
   {
     "slug": "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro",
     "titulo": "Balneário Gaivota: Celesc avança na recuperação da energia após vendaval de sábado (26) e domingo é de sol e praia cheia",
-    "subtitulo": "Município foi o mais afetado da região no levantamento inicial, com 14.844 unidades sem luz; neste domingo (27), orla cheia e guarda-vidas com bandeira amarela",
-    "resumo": "Celesc segue mobilizada para normalizar a energia em Balneário Gaivota após o vendaval de sábado (26), que deixou 14.844 unidades sem luz no levantamento inicial; domingo (27) de sol, praia cheia e bandeira amarela",
+    "subtitulo": "Às 19h45 deste domingo (27), a Regional Criciúma tinha 179 unidades sem energia; Sombrio tinha 40 e Balneário Gaivota, 1, segundo o painel Informa Celesc",
+    "resumo": "Celesc: Regional Criciúma recua a 179 unidades sem energia às 19h45 deste domingo (27); Sombrio tem 40 e Balneário Gaivota, 1, segundo o painel Informa Celesc. Domingo foi de sol e praia cheia na Gaivota",
     "cidade": "Balneário Gaivota",
     "cidade_key": "gaivota",
     "cidades_keys": [
-      "gaivota"
+      "gaivota",
+      "sombrio",
+      "ararangua",
+      "arroio-do-silva",
+      "maracaja",
+      "criciuma"
     ],
     "categoria": "Serviço",
     "categoria_key": "servico",
@@ -300,6 +351,10 @@
     "img_alt": "Praia de Balneário Gaivota cheia de banhistas e guarda-sóis neste domingo (27)",
     "fonte_nome": "Jorge Pimentel, com informações da Celesc e da Prefeitura de Balneário Gaivota, 27/12/2026",
     "fontes": [
+      {
+        "titulo": "Informa Celesc — painel de interrupções, Regional Criciúma, 27/12/2026 às 19h45",
+        "slug_curto": "CELESC2026-23"
+      },
       {
         "titulo": "Celesc — levantamento inicial do vendaval de sábado (26/12/2026) e recuperação da energia, via jornalista Jorge Pimentel",
         "slug_curto": "CELESC2026-21"
@@ -317,14 +372,15 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 476,
-    "label": "Serviço · Balneário Gaivota · 27/12, 12:29 · atualizado 27/12, 15:00",
+    "label": "Serviço · Balneário Gaivota · 27/12, 12:29 · atualizado 27/12, 20:00",
     "data_cat": "",
     "data_city": "",
     "autor": "Jorge Pimentel",
     "autor_url": "/pimentel.html",
     "autor_foto": "/jorge-pimentel-colunista-20261215-480.webp",
-    "audio": "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro-v2.mp3",
+    "audio": "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro-v3.mp3",
     "corpo": [
+      "Atualização — 27/12/2026 hr20:00: o painel oficial Informa Celesc, marcado às 19h45 deste domingo (27), mostra a Regional Criciúma com 179 unidades consumidoras sem energia, todas em desligamentos acidentais e nenhuma em desligamento programado. Eram 299 às 14h57 — recuo de 40,1% — e 327 às 16h12. Em Balneário Gaivota, segue 1 unidade sem energia, na Lagoa de Fora, mesmo número das 14h57. Em Sombrio, são 40, contra 122 às 14h57: 28 na Januária, 9 no Novo Horizonte, 2 no Campo D’Água e 1 na Lagoa do Caverá. Os demais municípios exibidos no detalhamento regional são Araranguá, com 80; Balneário Arroio do Silva, com 33; Maracajá, com 24; e Criciúma, com 1. Em toda a área de concessão da Celesc, são 15.651 unidades sem energia — 15.650 em desligamentos acidentais e 1 em programado —, o equivalente a 0,40% das 3.912.524 unidades atendidas, com fornecimento normal em 99,60%. O painel cobre a área de concessão da Celesc. Serviço — falta de energia ou fio caído: Celesc pelo 0800 048 0196; emergências: Defesa Civil 199 e Corpo de Bombeiros 193.",
       "Atualização — 27/12/2026 hr15:00: a Prefeitura de Balneário Gaivota reforçou, em pronunciamento publicado às 14h07 deste domingo (27), que as equipes seguem mobilizadas para a normalização completa da energia após o vendaval do fim da manhã de sábado (26). Segundo o secretário de Obras, Jusa Santos, a secretaria removeu galhos caídos sobre vias públicas para liberar o trânsito; a Defesa Civil Municipal atendeu ocorrências pontuais de destelhamento, sem registro de pessoas desalojadas; e o domingo de tempo firme e sol atraiu bom público às praias. Os números citados no pronunciamento são do levantamento inicial de sábado (Gaivota 14.844 unidades sem energia) e não são um balanço novo de domingo: o último balanço publicado pelo Portal LivreSom é o painel da Celesc das 11h27, com 284 unidades sem energia na Regional Criciúma, 54 em Balneário Gaivota e 182 em Sombrio. Serviço — falta de energia ou fio caído: Celesc pelo 0800 048 0196; emergências: Defesa Civil 199 e Corpo de Bombeiros 193.",
       "Após o vendaval registrado no final da manhã de sábado (26), que pegou banhistas de surpresa no Litoral Sul catarinense e provocou danos à rede elétrica, as equipes seguem mobilizadas para a normalização completa dos serviços em Balneário Gaivota.",
       "O município foi o mais afetado da região no levantamento inicial da Celesc, com 14.844 unidades consumidoras sem energia elétrica, seguido por Santa Rosa do Sul (4.384), Araranguá (3.793) e Criciúma (1.426).",
