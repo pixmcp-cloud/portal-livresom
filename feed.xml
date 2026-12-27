@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 27 Dec 2026 15:04:43 -0300</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:03:24 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>EXTRA SC — Balneário Camboriú: AgroTaigo é rendido em assalto com tiros em casa no Estaleirinho e escapa, diz a Polícia Militar</title>
+<link>https://portal.livresom.com/noticias/balneario-camboriu-agrotaigo-assalto-casa-estaleirinho-policia-militar-27-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-camboriu-agrotaigo-assalto-casa-estaleirinho-policia-militar-27-dezembro.html</guid>
+<pubDate>Sun, 27 Dec 2026 18:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Extra SC</category>
+<category>Balneário Camboriú (SC)</category>
+<description>Polícia Militar confirmou a ocorrência na madrugada deste domingo (27), encontrou marcas de tiros no imóvel e informou que as vítimas foram localizadas em segurança; valor do prejuízo ainda é apurado. EXTRA SC — O influenciador e produtor rural AgroTaigo, conhecido nas redes sociais como Cuiúdo, foi vítima de um assalto na madrugada deste domingo (27) em uma casa na região da Praia do Estaleirinho, em Balneário Camboriú, no Litoral Norte de Santa Catarina. A Polícia Militar confirmou o atendimento da ocorrência e informou que as vítimas foram localizadas e estão em segurança. Ninguém se feriu, segundo as informações divulgadas até a tarde deste domingo.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-camboriu-praia-estaleirinho-20261227-limpo.webp" length="107998" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-camboriu-praia-estaleirinho-20261227-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Prefeitura de Balneário Gaivota atende normal na segunda (28); terça (29) é feriado dos 31 anos de emancipação</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-atendimento-normal-segunda-28-feriado-emancipacao-29-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Resolução nº 033/2026 institui homenagem anual, sem prêmio em dinheiro: cada vereador indica um professor e a entrega será em sessão solene no mês de outubro. A Câmara Municipal de Sombrio criou o Prêmio Professor Nota 10 – Educação que Transforma Sombrio, homenagem anual a professores que se destacarem pela dedicação, pelo compromisso, pela qualidade da atuação, pela inovação e pelas práticas pedagógicas. A instituição do prêmio está na Resolução número 033, de 18 de dezembro de 2026, publicada no Diário Oficial dos Municípios na segunda-feira (21).</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma-20261223.webp" length="80438" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-camara-cria-premio-professor-nota-10-educacao-transforma-20261223.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sombrio: Câmara decreta ponto facultativo até 8 de janeiro; expediente normal volta dia 11</title>
-<link>https://portal.livresom.com/noticias/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11.html</guid>
-<pubDate>Wed, 23 Dec 2026 17:05:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Decreto Legislativo nº 16/2026 suspende o expediente interno e externo no recesso de Natal e Ano Novo; setores administrativos trabalham internamente em dias específicos. ⏳ Validade deste aviso: ponto facultativo na Câmara Municipal de Sombrio de 21/12/2026 a 08/01/2027, com retorno do expediente normal em 11/01/2027 (Decreto Legislativo nº 16/2026). Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11-20261223.webp" length="50054" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-camara-ponto-facultativo-21-dezembro-8-janeiro-retorno-11-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
