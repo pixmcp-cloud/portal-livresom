@@ -1,5 +1,41 @@
 [
  {
+  "slug": "sistema-alto-tiete-supera-80-volume-util-primeira-vez-desde-2020-sabesp",
+  "categoria": "brasil",
+  "titulo": "Sistema Alto Tietê supera 80% do volume útil pela primeira vez desde 2020 e alivia abastecimento da Grande São Paulo",
+  "subtitulo": "Reservatórios chegaram a 80,84% em dezembro, nível que não era alcançado desde abril de 2020; recuperação veio depois de quatro meses de chuva forte, com 855,74 milímetros entre setembro e dezembro",
+  "imagem": "/images/brasil-mundo-represa-alto-tiete-volume-20261227-1000.webp",
+  "url": "/brasil-e-mundo/sistema-alto-tiete-supera-80-volume-util-primeira-vez-desde-2020-sabesp.html",
+  "audio": "/audios/sistema-alto-tiete-supera-80-volume-util-primeira-vez-desde-2020-sabesp.mp3",
+  "data": "2026-12-27T10:00:00-03:00",
+  "fonte": "g1 e SP Águas",
+  "fonte_url": "https://sssp.spaguas.sp.gov.br/ssdsp/Sistema/AltoTiete"
+ },
+ {
+  "slug": "israel-lanca-onda-ataques-bekaa-libano-hezbollah-confirma-morte-chefe-militar",
+  "categoria": "mundo",
+  "titulo": "Israel lança nova onda de ataques no Líbano, e Hezbollah confirma morte de seu chefe militar",
+  "subtitulo": "Bombardeios deste domingo atingiram o vale do Bekaa e o norte do país, um dia depois do ataque ao sul de Beirute que matou Bilal Abu Issa; presidente libanês fala em escalada perigosa",
+  "imagem": "/images/brasil-mundo-fumaca-beirute-libano-ataques-20261227-1000.webp",
+  "url": "/brasil-e-mundo/israel-lanca-onda-ataques-bekaa-libano-hezbollah-confirma-morte-chefe-militar.html",
+  "audio": "/audios/israel-lanca-onda-ataques-bekaa-libano-hezbollah-confirma-morte-chefe-militar.mp3",
+  "data": "2026-12-27T10:00:00-03:00",
+  "fonte": "Reuters e CNN",
+  "fonte_url": "https://www.reuters.com/es/mundo/JFK5SNWCWROYRHDXWZ3EPK2VMI-2026-12-27/"
+ },
+ {
+  "slug": "uniao-abre-credito-302-bilhoes-antecipar-precatorios-fundef-sete-estados",
+  "categoria": "economia",
+  "titulo": "União abre crédito de R$ 3,02 bilhões para antecipar precatórios do Fundef a sete estados ainda em 2026",
+  "subtitulo": "Medida provisória publicada na véspera de Natal viabiliza o pagamento da última parcela, prevista para 2027, a Bahia, Alagoas, Pernambuco, Rio Grande do Norte, Ceará, Maranhão e Pará, com desconto de 4%",
+  "imagem": "/images/brasil-mundo-sala-aula-professora-escola-publica-20261227-1000.webp",
+  "url": "/brasil-e-mundo/uniao-abre-credito-302-bilhoes-antecipar-precatorios-fundef-sete-estados.html",
+  "audio": "/audios/uniao-abre-credito-302-bilhoes-antecipar-precatorios-fundef-sete-estados.mp3",
+  "data": "2026-12-27T10:00:00-03:00",
+  "fonte": "Diário Oficial da União e FNNE",
+  "fonte_url": "https://www.in.gov.br/web/dou/-/medida-provisora-n-1.409-de-24-de-dezembro-de-2026-752658138"
+ },
+ {
   "slug": "onda-calor-2257-municipios-alerta-vermelho-domingo-temporal-553-cidades-inmet",
   "categoria": "brasil",
   "titulo": "Onda de calor põe 2.257 municípios em alerta vermelho neste domingo, e temporal ameaça 553 cidades do Sul e de São Paulo",
