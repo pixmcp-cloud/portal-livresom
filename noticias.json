@@ -36,9 +36,9 @@
  },
  {
   "slug": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil",
-  "titulo": "Araranguá: vendaval deste sábado (26) destelha 6 casas, derruba 3 árvores e deixa moradores sem energia",
-  "subtitulo": "Defesa Civil e Obras atenderam ocorrências no Morro dos Conventos, Sanga da Areia, Sanga da Toca e Coloninha; família que perdeu a casa em incêndio há duas semanas teve o novo imóvel destelhado",
-  "resumo": "Vendaval deste sábado (26) em Araranguá provocou seis destelhamentos, três quedas de árvores e falta de energia por várias horas, segundo a Defesa Civil municipal",
+  "titulo": "Araranguá: vendaval destelha 6 casas e derruba 3 árvores; leitor doa telhas e R$ 200 a família do Morro dos Conventos",
+  "subtitulo": "Defesa Civil registrou seis destelhamentos e três árvores caídas neste sábado (26); segundo o Portal Agora, leitor identificado como Gustavo entregou telhas, cumeeiras e parafusos e doou R$ 200 à família que perdeu a casa em incêndio há cerca de 20 dias e teve o novo imóvel destelhado",
+  "resumo": "Vendaval deste sábado (26) em Araranguá provocou seis destelhamentos e três quedas de árvores, segundo a Defesa Civil; no Morro dos Conventos, leitor doou telhas, cumeeiras, parafusos e R$ 200 à família destelhada após incêndio, segundo o Portal Agora",
   "cidade": "Araranguá",
   "cidade_key": "ararangua",
   "cidades_keys": [
@@ -54,8 +54,12 @@
   "imagem_credito": "Foto: Defesa Civil de Araranguá/divulgação",
   "imagem_tipo": "foto",
   "img_alt": "Árvore arrancada pelo vendaval caída sobre uma casa em Araranguá, em foto da Defesa Civil municipal",
-  "fonte_nome": "Defesa Civil de Araranguá, 26/12/2026",
+  "fonte_nome": "Defesa Civil de Araranguá, 26/12/2026; Portal Agora, 26/12/2026 às 19h45",
   "fontes": [
+   {
+    "titulo": "Portal Agora: leitor doa telhas e materiais à família atingida por ventania no Morro dos Conventos, em Araranguá, 26/12/2026",
+    "slug_curto": "VENTO2026-16"
+   },
    {
     "titulo": "Defesa Civil de Araranguá: balanço das ocorrências do vendaval de sábado, 26/12/2026",
     "slug_curto": "VENTO2026-15"
@@ -65,21 +69,25 @@
   "destaque": false,
   "secao": "grid",
   "ordem": 472,
-  "label": "🌬️ Araranguá · 26/12, 20:05",
+  "label": "🌬️ Araranguá · 26/12, 20:05 · atualizado às 21:00",
   "data_cat": "",
   "data_city": "",
   "autor": "Maikon Cristian",
   "autor_url": "/maikon.html",
   "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-  "audio": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil.mp3",
+  "audio": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v2.mp3",
   "corpo": [
+   "Atualização — 26/12/2026 hr21:00: a família do Morro dos Conventos, em Araranguá, cuja casa reconstruída após um incêndio foi destelhada pelo vendaval deste sábado (26), recebeu ajuda ainda neste sábado. Segundo o Portal Agora, um leitor identificado como Gustavo comprou telhas, cumeeiras e parafusos e entregou pessoalmente o material à família.",
+   "Ainda segundo o Portal Agora, Gustavo também doou R$ 200 em dinheiro para ajudar nas pequenas despesas e preferiu não aparecer no vídeo de agradecimento gravado pela família. A casa havia sido reconstruída depois que a família perdeu a antiga residência em um incêndio há cerca de 20 dias, e foi parcialmente destelhada pelo vendaval de hoje, que provocou seis destelhamentos e três quedas de árvores em Araranguá, conforme o balanço da Defesa Civil municipal publicado abaixo.",
+   "Serviço — onde: Morro dos Conventos, Araranguá (SC); quando: vendaval e doação neste sábado (26), divulgada pelo Portal Agora às 19h45; emergência e risco de queda de árvore ou poste: Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193. Não se aproxime de fio caído ou poste inclinado.",
+   "Matéria original das 20h05, preservada abaixo:",
    "A Defesa Civil de Araranguá e a Secretaria Municipal de Obras tiveram um sábado (26) intenso de trabalho após um forte vendaval atingir o município. No litoral, os ventos levantaram uma grande nuvem de areia e atingiram áreas como o Balneário, o Morro dos Conventos e o Paiquerê, arrastando barracas, guarda-sóis e outros objetos da faixa de areia.",
    "Foi o segundo vendaval em três dias na cidade. Ainda na quarta-feira (24), véspera de Natal, um primeiro vendaval já havia causado transtornos e falta de energia em bairros como Sanga da Areia e Morro dos Conventos. Neste sábado (26), o vento voltou a derrubar árvores e postes, deixando moradores sem energia elétrica por várias horas.",
    "As equipes registraram seis destelhamentos nas comunidades de Morro dos Conventos, Sanga da Areia, Sanga da Toca e Coloninha. Também foram contabilizadas três quedas de árvores, uma delas sobre uma residência, nos bairros Polícia Rodoviária, Santa Bárbara e Vila São José. Na Baixadinha, foram recebidas três solicitações de vistoria por risco de queda de árvores.",
    "Entre as ocorrências, chamou a atenção o destelhamento de uma casa cuja família havia perdido a antiga residência em um incêndio há pouco mais de duas semanas. O novo imóvel, construído com a ajuda de amigos, foi parcialmente atingido pelo vendaval deste sábado.",
    "Segundo o coordenador da Defesa Civil de Araranguá, Alexandre Pereira, as equipes seguem de plantão e as ocorrências podem ser comunicadas pelo telefone 199, da Defesa Civil, ou pelo 193, do Corpo de Bombeiros. A orientação é não se aproximar de fio caído, poste inclinado ou árvore com risco de queda e acionar o atendimento de emergência.",
    "Serviço — onde: Araranguá (SC), com ocorrências no Morro dos Conventos, Sanga da Areia, Sanga da Toca, Coloninha, Polícia Rodoviária, Santa Bárbara, Vila São José e Baixadinha; quando: sábado (26), após vendaval também na véspera de Natal (24); emergência: Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193. Esta matéria será atualizada na mesma página com o balanço final das equipes.",
-   "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Araranguá. Narração: repórter do Portal LivreSom."
+   "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Araranguá e do Portal Agora. Narração: repórter do Portal LivreSom."
   ]
  },
  {
