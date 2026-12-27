@@ -1,5 +1,41 @@
 [
  {
+  "slug": "miriam-belchior-secretaria-projetos-estrategicos-minerais-criticos-data-centers",
+  "categoria": "brasil",
+  "titulo": "Miriam Belchior comandará nova secretaria estratégica do Planalto, com minerais críticos, data centers e transição energética",
+  "subtitulo": "Estrutura com status de ministério funcionará dentro do Palácio do Planalto no quarto mandato de Lula, que começa em 5 de janeiro; PAC permanece na Casa Civil, com Camilo Santana",
+  "imagem": "/images/brasil-mundo-miriam-belchior-casa-civil-secretaria-estrategica-20261227-2000.webp",
+  "url": "/brasil-e-mundo/miriam-belchior-secretaria-projetos-estrategicos-minerais-criticos-data-centers.html",
+  "audio": "/audios/miriam-belchior-secretaria-projetos-estrategicos-minerais-criticos-data-centers.mp3",
+  "data": "2026-12-27T20:00:00-03:00",
+  "fonte": "Palácio do Planalto, PT e UOL",
+  "fonte_url": "https://pt.org.br/lula-define-titulares-de-18-ministerios-e-confirma-pasta-de-protecao-ao-idoso/?amp=1"
+ },
+ {
+  "slug": "ataques-russos-12-mortos-ucrania-apos-tregua-natal",
+  "categoria": "mundo",
+  "titulo": "Ataques russos matam pelo menos 12 pessoas na Ucrânia dias após o fim da trégua de Natal",
+  "subtitulo": "Bombardeios atingiram prédios residenciais e instalações de energia em várias regiões; em Kiev, um drone atingiu prédio de cinco andares e deixou um morto e seis feridos, segundo o prefeito",
+  "imagem": "/images/brasil-mundo-predio-destruido-kiev-ataque-ucrania-20261227-2000.webp",
+  "url": "/brasil-e-mundo/ataques-russos-12-mortos-ucrania-apos-tregua-natal.html",
+  "audio": "/audios/ataques-russos-12-mortos-ucrania-apos-tregua-natal.mp3",
+  "data": "2026-12-27T20:00:00-03:00",
+  "fonte": "Associated Press, Reuters e autoridades ucranianas",
+  "fonte_url": "https://www.reuters.com/pt/mundo/CB7ZUD5U3JLNLHNRXERLAZWWUQ-2026-12-27/"
+ },
+ {
+  "slug": "petrobras-yinson-plataforma-p-88-albacora-36-bilhoes-2031",
+  "categoria": "economia",
+  "titulo": "Petrobras contrata Yinson para construir plataforma P-88 em Albacora, em contratos de US$ 3,6 bilhões",
+  "subtitulo": "Unidade substituirá as plataformas P-25 e P-31 na Bacia de Campos, produzirá até 120 mil barris por dia e tem início de produção previsto para 2031, com conteúdo local mínimo de 20%",
+  "imagem": "/images/brasil-mundo-fpso-petrobras-plataforma-mar-p88-20261227-2000.webp",
+  "url": "/brasil-e-mundo/petrobras-yinson-plataforma-p-88-albacora-36-bilhoes-2031.html",
+  "audio": "/audios/petrobras-yinson-plataforma-p-88-albacora-36-bilhoes-2031.mp3",
+  "data": "2026-12-27T20:00:00-03:00",
+  "fonte": "Petrobras e Yinson Holdings",
+  "fonte_url": "https://www.businesstoday.com.my/2026/12/24/yinson-secures-rm15-1-billion-petrobas-fpso-contract-in-brasil/"
+ },
+ {
   "slug": "financeiro-27-dezembro-2026-domingo-sem-pregao-bitcoin-volta-50-mil-b3-reabre-segunda",
   "categoria": "economia",
   "titulo": "Financeiro do dia: domingo sem pregão, Bitcoin volta a passar de US$ 50 mil e B3 reabre segunda para os últimos 3 pregões de 2026",
