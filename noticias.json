@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba",
+    "data": "2026-12-28",
+    "hora": "20:16",
+    "imagem": "gaivota-arena-verao-gwp-praia-20261228-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 506,
+    "label": "Esporte · Balneário Gaivota · 28/12, 20:16",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Jorge Pimentel",
+    "autor_url": "/pimentel.html",
+    "autor_foto": "/jorge-pimentel-colunista-20261215-480.webp",
+    "audio": "balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba.mp3",
+    "titulo": "Arena Verão GWP em Balneário Gaivota: aulas gratuitas de surf, futevôlei, vôlei, muay thai e zumba",
+    "subtitulo": "Dois pontos na Terceira Avenida e na orla, com ginástica para a terceira idade; surf tem inscrições pelo WhatsApp (48) 99695-9813 e vagas limitadas",
+    "resumo": "Arena Verão GWP Empreendimentos em Balneário Gaivota: aulas gratuitas na Terceira Avenida (ginástica 3ª idade, muay thai e zumba, terças e quintas) e na Arena da Praia (surf, futevôlei e vôlei de praia); inscrições do surf pelo (48) 99695-9813",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "imagem_credito": "Arte oficial da Arena Verão GWP Empreendimentos com surf, futevôlei e vôlei de praia. Divulgação",
+    "img_alt": "Arte da Arena Verão GWP Empreendimentos com surf às terças e quintas das 9h às 10h30, futevôlei segundas e quartas das 16h30 às 17h30 e vôlei de praia das 17h30 às 18h30",
+    "fonte_nome": "Secretaria Municipal de Esportes e Prefeitura de Balneário Gaivota, 28/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — Arena Verão GWP Empreendimentos, Temporada 2027, 28/12/2026",
+        "slug_curto": "GAIVOTA2026-08"
+      }
+    ],
+    "corpo": [
+      "O verão em Balneário Gaivota tem esporte, diversão e qualidade de vida na Temporada 2027 com a Arena Verão GWP Empreendimentos. As arenas estão montadas em dois pontos estratégicos da cidade, com aulas gratuitas e atividades para todas as idades.",
+      "Na Arena da Terceira Avenida, próxima à rótula da Terceira Avenida com a Jonatã Imóveis, as aulas gratuitas são às terças e quintas-feiras: ginástica para a terceira idade das 17h15 às 18h, muay thai das 18h às 19h e zumba também das 18h às 19h.",
+      "Na Arena da Praia, na orla, ao final da Terceira Avenida, as atividades são à beira-mar: surf às terças e quintas, das 9h às 10h30; futevôlei às segundas e quartas, das 16h30 às 17h30; e vôlei de praia às segundas e quartas, das 17h30 às 18h30.",
+      "Para as aulas de surf, as inscrições estão abertas pelo WhatsApp (48) 99695-9813, com vagas limitadas. A realização é da Secretaria Municipal de Esportes e da Prefeitura Municipal de Balneário Gaivota, com a Arena Verão GWP Empreendimentos.",
+      "Jorge Pimentel, com informações da Secretaria Municipal de Esportes e da Prefeitura de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia",
     "data": "2026-12-28",
     "hora": "20:14",
