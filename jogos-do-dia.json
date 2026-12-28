@@ -1,114 +1,26 @@
 {
- "atualizado_em": "2026-12-27T07:50:00-03:00",
- "competicoes": [
-  {
-   "jogos": [
-    {
-     "canal": "",
-     "detalhe": "Final em jogo único · 1ª edição · campeão da Série A x campeão da Série B do Maranhense · empate decide nos pênaltis",
-     "estadio": "Estádio Nhozinho Santos · São Luís (MA)",
-     "horario": "16:00",
-     "mandante": "IAPE-MA",
-     "status": "agendado",
-     "visitante": "Olímpia/Araioses-MA"
-    }
-   ],
-   "nome": "Supercopa Maranhense · Final"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "CT Pereira dos Santos · São José de Ribamar (MA)",
-     "horario": "09:00",
-     "mandante": "Moto Club-MA",
-     "status": "agendado",
-     "visitante": "Luminense-MA"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · apresentação do elenco",
-     "estadio": "Estádio Lacerdão · Caruaru (PE)",
-     "horario": "15:30",
-     "mandante": "Central-PE",
-     "status": "agendado",
-     "visitante": "Murici-AL"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Estádio Municipal João Cruz · Barra dos Coqueiros (SE)",
-     "horario": "15:30",
-     "mandante": "Seleção da Barra dos Coqueiros-SE",
-     "status": "agendado",
-     "visitante": "Sergipe"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Estádio Felipão · Altos (PI)",
-     "horario": "16:30",
-     "mandante": "Altos-PI",
-     "status": "agendado",
-     "visitante": "Lago Verde-MA"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · clássico patoense",
-     "estadio": "Estádio José Cavalcanti · Patos (PB)",
-     "horario": "17:00",
-     "mandante": "Esporte de Patos-PB",
-     "status": "agendado",
-     "visitante": "Nacional de Patos-PB"
-    }
-   ],
-   "nome": "Amistosos de pré-temporada 2027"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "sportv e ge tv",
-     "detalhe": "Amistoso festivo · pré-jogo a partir das 15h30",
-     "estadio": "Estádio do Pacaembu · São Paulo (SP)",
-     "horario": "16:00",
-     "mandante": "Jogo das Celebridades",
-     "status": "agendado",
-     "visitante": "Jogo dos Artistas"
-    },
-    {
-     "canal": "sportv e ge tv",
-     "detalhe": "22ª edição do amistoso festivo de Zico",
-     "estadio": "Estádio do Pacaembu · São Paulo (SP)",
-     "horario": "18:00",
-     "mandante": "Jogo das Estrelas",
-     "status": "agendado",
-     "visitante": "Amigos de Zico"
-    }
-   ],
-   "nome": "Jogo das Estrelas de Zico · festivo"
-  }
- ],
- "data": "2026-12-27",
+ "atualizado_em": "2026-12-28T07:48:00-03:00",
+ "competicoes": [],
+ "data": "2026-12-28",
  "destaques": [
   {
    "cor": "#f7c948",
-   "texto": "Tigre voltou aos treinos no sábado (26), após a pausa de Natal, e segue na pré-temporada. Estreia no Catarinense dia 10/01, às 18h, no Heriberto Hülse, contra o Concórdia.",
+   "texto": "Tigre em pré-temporada no CT Antenor Angeloni após a pausa de Natal. Estreia no Catarinense dia 10/01, às 18h, no Heriberto Hülse, contra o Concórdia.",
    "time": "Criciúma"
   },
   {
    "cor": "#e11d2e",
-   "texto": "Campeão brasileiro de 2026 com 82 pontos. Abre 2027 na Supercopa contra o Palmeiras, dia 24/01.",
+   "texto": "Campeão brasileiro de 2026 com 82 pontos. Elenco se reapresenta em 04/01 e abre 2027 na Supercopa contra o Palmeiras, dia 24/01.",
    "time": "Flamengo"
   },
   {
    "cor": "#d90429",
-   "texto": "Colorado entre os rebaixados da Série A 2026. Sem jogo neste domingo (27); a pré-temporada segue após o Natal.",
+   "texto": "Colorado entre os rebaixados da Série A 2026. Estreia no Gauchão contra o São José, no Passo D'Areia, em 09 ou 10/01.",
    "time": "Internacional"
   },
   {
    "cor": "#2f7fd0",
-   "texto": "Vice da Copa do Brasil 2026: perdeu a final para o Palmeiras por 2 a 1, dia 06/12.",
+   "texto": "Vice da Copa do Brasil 2026. Estreia no Gauchão contra o Ypiranga, na Arena, em 09 ou 10/01.",
    "time": "Grêmio"
   },
   {
@@ -117,8 +29,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "ge, ArenaMA, Futebol Hoje Ao Vivo, Central Sport Club e clubes",
- "fonte_url": "https://www.futebolhojeaovivo.com.br/2026/12/jogos-de-futebol-de-hoje-27-de-dezembro.html",
+ "fonte": "ge, UOL, Futebol Hoje Ao Vivo, Central Sport Club e clubes",
+ "fonte_url": "https://www.futebolhojeaovivo.com.br/",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -134,7 +46,7 @@
   },
   {
    "nome": "Copa do Brasil",
-   "nota": "Temporada encerrada · Palmeiras campeão · volta em 06/01/2027"
+   "nota": "Temporada encerrada · Palmeiras campeão · 2027 abre em 05/01/2027"
   },
   {
    "nome": "Libertadores",
@@ -146,7 +58,7 @@
   },
   {
    "nome": "Estaduais",
-   "nota": "Começam em 10/01/2027"
+   "nota": "Começam no início de janeiro · Catarinense em 10/01/2027"
   },
   {
    "nome": "Supercopa do Brasil",
@@ -155,9 +67,43 @@
   {
    "nome": "Copa Maria Bonita · Feminino",
    "nota": "Encerrada em 23/12 · Sport-PE campeão (4 a 0 no Piripiri-PI)"
+  },
+  {
+   "nome": "Supercopa Maranhense",
+   "nota": "Encerrada em 27/12 · IAPE campeão nos pênaltis (2 a 2 e 3 a 1)"
   }
  ],
  "proximos": [
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "29/12",
+   "detalhe": "Jogo-treino de pré-temporada",
+   "estadio": "Estádio Passo D'Areia · Porto Alegre (RS)",
+   "horario": "15:30",
+   "mandante": "São José-RS",
+   "visitante": "Novo Hamburgo-RS"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "29/12",
+   "detalhe": "Amistoso de pré-temporada · primeiro teste do Oeirense",
+   "estadio": "Clube dos Comerciários · Teresina (PI)",
+   "horario": "16:00",
+   "mandante": "Oeirense-PI",
+   "visitante": "Fluminense-PI"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "29/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "",
+   "horario": "10:00",
+   "mandante": "Operário-MS",
+   "visitante": "Londrina-PR"
+  },
   {
    "canal": "",
    "competicao": "Amistoso de pré-temporada 2027",
@@ -310,6 +256,66 @@
   },
   {
    "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Jogo-treino de pré-temporada · pela manhã",
+   "estadio": "CFAC · Caxias do Sul (RS)",
+   "horario": "",
+   "mandante": "Juventude",
+   "visitante": "Hercílio Luz"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Jogo-treino de pré-temporada · à tarde, local em confirmação",
+   "estadio": "Pelotas (RS)",
+   "horario": "",
+   "mandante": "Brasil de Pelotas",
+   "visitante": "Guarany de Bagé-RS"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "",
+   "horario": "",
+   "mandante": "Gama",
+   "visitante": "Goiatuba-GO"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "",
+   "horario": "",
+   "mandante": "Ceilândia",
+   "visitante": "Anápolis-GO"
+  },
+  {
+   "canal": "",
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada",
+   "estadio": "",
+   "horario": "",
+   "mandante": "Brasiliense",
+   "visitante": "Goianésia-GO"
+  },
+  {
+   "canal": "",
+   "competicao": "Copa do Brasil 2027 · 1ª fase",
+   "data": "05/01/2027",
+   "detalhe": "Jogo único · abertura da temporada nacional",
+   "estadio": "Estádio Modelão · Castanhal (PA)",
+   "horario": "19:30",
+   "mandante": "Capitão Poço-PA",
+   "visitante": "Atlético-PI"
+  },
+  {
+   "canal": "",
    "competicao": "Campeonato Catarinense 2027",
    "data": "10/01/2027",
    "detalhe": "1ª rodada · estreia do Tigre na temporada",
@@ -330,6 +336,69 @@
   }
  ],
  "resultados": [
+  {
+   "competicao": "Supercopa Maranhense · Final",
+   "data": "27/12",
+   "detalhe": "Estádio Nhozinho Santos · São Luís (MA) · IAPE campeão da 1ª edição nos pênaltis, por 3 a 1",
+   "mandante": "IAPE-MA",
+   "placar_mandante": 2,
+   "placar_visitante": 2,
+   "visitante": "Olímpia/Araioses-MA"
+  },
+  {
+   "competicao": "Jogo das Estrelas de Zico · festivo",
+   "data": "27/12",
+   "detalhe": "Mercado Livre Arena Pacaembu · São Paulo (SP) · Zico marcou um gol na vitória do time vermelho",
+   "mandante": "Time de Zico",
+   "placar_mandante": 7,
+   "placar_visitante": 5,
+   "visitante": "Time branco"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "Estádio Felipão · Altos (PI)",
+   "mandante": "Altos-PI",
+   "placar_mandante": 2,
+   "placar_visitante": 0,
+   "visitante": "Lago Verde-MA"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "Estádio Lacerdão · Caruaru (PE) · apresentação do elenco do Central",
+   "mandante": "Central-PE",
+   "placar_mandante": 0,
+   "placar_visitante": 0,
+   "visitante": "Murici-AL"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "Estádio Municipal João Cruz · Barra dos Coqueiros (SE)",
+   "mandante": "Seleção da Barra dos Coqueiros-SE",
+   "placar_mandante": 1,
+   "placar_visitante": 1,
+   "visitante": "Sergipe"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "CT Pereira dos Santos · São José de Ribamar (MA) · jogo-treino",
+   "mandante": "Moto Club-MA",
+   "placar_mandante": 0,
+   "placar_visitante": 0,
+   "visitante": "Luminense-MA"
+  },
+  {
+   "competicao": "Amistoso de pré-temporada 2027",
+   "data": "27/12",
+   "detalhe": "Estádio José Cavalcanti · Patos (PB) · clássico patoense",
+   "mandante": "Esporte de Patos-PB",
+   "placar_mandante": 0,
+   "placar_visitante": 0,
+   "visitante": "Nacional de Patos-PB"
+  },
   {
    "competicao": "Amistoso de pré-temporada 2027",
    "data": "24/12",
@@ -554,24 +623,6 @@
    "placar_mandante": 1,
    "placar_visitante": 1,
    "visitante": "Ceará-CE"
-  },
-  {
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "19/12",
-   "detalhe": "Vila Capanema · Curitiba (PR) · 37 anos do Paraná",
-   "mandante": "Paraná Clube",
-   "placar_mandante": 0,
-   "placar_visitante": 0,
-   "visitante": "Hercílio Luz"
-  },
-  {
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "19/12",
-   "detalhe": "Bezerrão · Gama (DF)",
-   "mandante": "Gama",
-   "placar_mandante": 2,
-   "placar_visitante": 1,
-   "visitante": "URT-MG"
   }
  ],
  "tabelas": [
