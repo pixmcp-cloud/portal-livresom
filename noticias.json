@@ -35,6 +35,201 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027",
+    "data": "2026-12-28",
+    "hora": "11:00",
+    "imagem": "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 492,
+    "label": "Serviço · Sombrio · 28/12, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027.mp3",
+    "titulo": "Conta de água em Sombrio e Balneário Gaivota: mudança de impostos da Reforma Tributária só em 1º de março de 2027",
+    "subtitulo": "Em janeiro e fevereiro segue a tabela atual; a partir de março, PIS/Pasep e Cofins saem da tarifa e a CBS aparece separada na fatura, sem o consumidor precisar fazer nada",
+    "resumo": "Mudança de impostos na conta de água e esgoto de Sombrio e Balneário Gaivota foi adiada para 1º de março de 2027; em janeiro e fevereiro vale a tabela atual",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Estação de tratamento da Sombrio Saneamento, em Sombrio. Foto: Sombrio Saneamento/divulgação",
+    "img_alt": "Vista aérea da estação de tratamento de água da Sombrio Saneamento, com reservatório circular e prédios brancos entre árvores",
+    "fonte_nome": "Sombrio Saneamento e Gaivota Saneamento",
+    "fontes": [
+      {
+        "titulo": "Sombrio Saneamento — mudança de impostos na conta de água adiada para 1º de março de 2027 (Deliberação ARIS nº 081/2026)",
+        "slug_curto": "SANEAMENTO2026-01"
+      },
+      {
+        "titulo": "Gaivota Saneamento — mudança de impostos na conta de água adiada para 1º de março de 2027 (Deliberação ARIS nº 080/2026)",
+        "slug_curto": "SANEAMENTO2026-02"
+      }
+    ],
+    "corpo": [
+      "Quem paga conta de água e esgoto em Sombrio e em Balneário Gaivota não precisa fazer nada agora: a mudança de impostos prevista pela Reforma Tributária foi adiada e só passa a valer em 1º de março de 2027. O aviso foi divulgado nesta segunda-feira (28) pela Sombrio Saneamento e pela Gaivota Saneamento, concessionárias dos dois municípios.",
+      "Segundo as concessionárias, uma decisão do Supremo Tribunal Federal (STF), válida para todo o país, adiou o início da nova cobrança. Em Sombrio, a nova data foi fixada pela Deliberação ARIS nº 081/2026; em Balneário Gaivota, pela Deliberação ARIS nº 080/2026.",
+      "Na prática, em janeiro e fevereiro de 2027 continua valendo a tabela tarifária atual, sem mudança na forma de cobrança. A partir de 1º de março, o PIS/Pasep e a Cofins saem da tarifa e a CBS, novo imposto da Reforma Tributária, passa a aparecer separada na conta de água e esgoto.",
+      "Para o morador, o recado das empresas é simples: não é preciso procurar a concessionária nem fazer qualquer cadastro por causa da mudança. A alteração é na composição dos impostos exibida na fatura, e a primeira conta com a CBS separada deve ser a de março de 2027.",
+      "Serviço — onde: contas de água e esgoto de Sombrio e de Balneário Gaivota. Quando: tabela atual em janeiro e fevereiro de 2027; nova cobrança a partir de 1º de março de 2027. Como o morador deve agir: nenhuma providência. Dúvidas em Sombrio: 0800 048 0820 (24 horas) ou (48) 99183-1580. Dúvidas em Balneário Gaivota: 0800 942 5572 ou (48) 99173-5908.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Sombrio Saneamento e da Gaivota Saneamento. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "balneario-gaivota-praiano-futsal-futebol-areia-janeiro-2027",
+    "data": "2026-12-28",
+    "hora": "11:00",
+    "imagem": "balneario-gaivota-praiano-futsal-futebol-areia-janeiro-2027.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 491,
+    "label": "Esporte · Balneário Gaivota · 28/12, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-gaivota-praiano-futsal-futebol-areia-janeiro-2027.mp3",
+    "titulo": "Balneário Gaivota: Praiano de Futsal começa em 4 de janeiro e o de Futebol de Areia em 9 de janeiro",
+    "subtitulo": "Secretaria de Esportes confirmou o calendário do Verão 2027, com abertura do futsal às 19h e três jogos na primeira rodada de cada competição",
+    "resumo": "Praiano de Futsal de Balneário Gaivota abre em 4 de janeiro e o de Futebol de Areia em 9 de janeiro; veja os primeiros jogos e onde acompanhar as tabelas",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "imagem_credito": "Jogo do Praiano de Futsal de Balneário Gaivota em edição anterior. Foto: Banlek/divulgação",
+    "img_alt": "Jogador de futsal de uniforme azul claro tentando uma bicicleta em quadra coberta, com o goleiro ao fundo",
+    "fonte_nome": "Prefeitura de Balneário Gaivota e Secretaria Municipal de Esportes",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — Praiano de Futsal começa em 4 de janeiro e o de Futebol de Areia em 9 de janeiro",
+        "slug_curto": "PRAIANO2027-01"
+      },
+      {
+        "titulo": "Secretaria Municipal de Esportes de Balneário Gaivota — tabelas do Praiano de Futsal e do Futebol de Areia 2027",
+        "slug_curto": "PRAIANO2027-02"
+      }
+    ],
+    "corpo": [
+      "O Verão 2027 de Balneário Gaivota já tem data para a bola rolar: o Praiano de Futsal começa em 4 de janeiro, com abertura oficial às 19h, e o Praiano de Futebol de Areia, na categoria Livre, estreia em 9 de janeiro. O calendário foi confirmado pela Secretaria Municipal de Esportes (SME) e divulgado pela Prefeitura nesta segunda-feira (28). A abertura do futsal foi antecipada em relação à programação do verão divulgada anteriormente, que previa o início em 6 de janeiro.",
+      "No futsal, a Série Ouro tem chave única com B.Gaiva F.C., Made in Japa F.C., Pit Stop, Firo FC, Magnatas Futebol Clube e Amigos da Mika. A Série Prata reúne 15 equipes em quatro grupos, e o feminino tem seis equipes em dois grupos. As competições de futsal de base também têm previsão de início em janeiro, segundo a SME.",
+      "A primeira rodada do futsal, em 4 de janeiro, abre às 19h30 com Amigo do Miko contra Pst. Ltda.; às 20h30, B. Gaiva F.C. enfrenta o Made in Japão Futebol Clube; e às 21h30, Magnus Futebol Clube encara o Firo FC, conforme a tabela divulgada pela Prefeitura.",
+      "No Futebol de Areia, são 13 equipes em três grupos. A estreia, no sábado, 9 de janeiro, tem Cipó City FC contra Associação Atlética Master Gaivota às 15h, Made in Japão Futebol Clube contra Família Saideira às 16h e Santa Fé F.C. contra Turma do Ki Suco/Gaivota E.C. às 17h. No domingo, 10 de janeiro, jogam Resenha/Canto contra Juventus às 15h, Dasantigas contra Guarani EC às 16h e Dínamo Futebol Clube contra Baixadinha FC às 17h.",
+      "Serviço — onde: Balneário Gaivota, nos locais indicados nas tabelas oficiais da Secretaria Municipal de Esportes (a programação do verão previa a Quadra Coberta Turimar para o futsal e a Passarela da 3ª Avenida para o futebol de areia). Quando: futsal a partir de 4 de janeiro de 2027, abertura às 19h; futebol de areia a partir de 9 de janeiro, às 15h. Como acompanhar: tabelas completas, horários, locais e resultados no portal da SME, em balneariogaivota.digital.esp.br.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota e da Secretaria Municipal de Esportes. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "timbe-do-sul-pavimentacao-vila-nova-asfalto-fevereiro-2027",
+    "data": "2026-12-28",
+    "hora": "11:00",
+    "imagem": "timbe-do-sul-pavimentacao-vila-nova-asfalto-fevereiro-2027.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 490,
+    "label": "Cidades · Timbé do Sul · 28/12, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "timbe-do-sul-pavimentacao-vila-nova-asfalto-fevereiro-2027.mp3",
+    "titulo": "Timbé do Sul: pavimentação da Vila Nova avança e asfalto está previsto para fevereiro de 2027",
+    "subtitulo": "Obra de 4,7 quilômetros em direção à Vila Marchesini está na terraplanagem, pelo Programa Estrada Boa Rural, segundo a Prefeitura",
+    "resumo": "Pavimentação da Vila Nova, em Timbé do Sul, está na terraplanagem e o asfalto deve começar no início de fevereiro de 2027, num trecho de 4,7 km",
+    "cidade": "Timbé do Sul",
+    "cidade_key": "timbe-do-sul",
+    "cidades_keys": [
+      "timbe-do-sul"
+    ],
+    "categoria": "Cidades",
+    "categoria_key": "cidades",
+    "imagem_credito": "Estrada da Vila Nova, em Timbé do Sul, em fase anterior da obra de pavimentação. Foto: SC Extremo Sul/divulgação",
+    "img_alt": "Estrada rural de terra em obras na Vila Nova, em Timbé do Sul, com postes e campos dos dois lados",
+    "fonte_nome": "Prefeitura de Timbé do Sul",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Timbé do Sul — pavimentação da Vila Nova avança, asfalto previsto para fevereiro",
+        "slug_curto": "TIMBE2026-01"
+      }
+    ],
+    "corpo": [
+      "A pavimentação asfáltica da comunidade de Vila Nova, em Timbé do Sul, avançou para a fase de terraplanagem, e a previsão da Prefeitura é começar a colocação do asfalto no início de fevereiro de 2027. A atualização da obra foi divulgada nesta segunda-feira (28).",
+      "Executada pela empresa Líder Pavimentação, a obra integra o Programa Estrada Boa Rural e contempla 4,7 quilômetros de pavimentação, ligando a Vila Nova em direção à Vila Marchesini. É um trecho usado no dia a dia por moradores e para o escoamento da produção agrícola das comunidades rurais.",
+      "Segundo a Prefeitura, o investimento deve melhorar a trafegabilidade e a segurança de quem passa pela estrada, além de facilitar o transporte da produção. “Nosso município é um canteiro de obras e estamos muito felizes de poder proporcionar isso à nossa população”, afirmou o prefeito Vilmar Maffiolette.",
+      "Serviço — onde: estrada da Vila Nova em direção à Vila Marchesini, em Timbé do Sul, num trecho de 4,7 quilômetros. Quando: terraplanagem em andamento agora; início do asfalto previsto para o começo de fevereiro de 2027. Como afeta o morador: a estrada segue em obras, com máquinas e movimentação no trecho até a conclusão da pavimentação.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Timbé do Sul. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "torres-operacao-pe-na-areia-carrinhos-comercio-ilegal-orla",
+    "data": "2026-12-28",
+    "hora": "11:00",
+    "imagem": "torres-operacao-pe-na-areia-carrinhos-comercio-ilegal-orla.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 489,
+    "label": "Cidades · Torres · 28/12, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "torres-operacao-pe-na-areia-carrinhos-comercio-ilegal-orla.mp3",
+    "titulo": "Torres: Operação Pé na Areia apreende mais de 10 carrinhos de comércio ilegal na orla",
+    "subtitulo": "Ação integrada da Prefeitura com a Brigada Militar usou drone nos dias 25 e 26 de dezembro e orienta comprar só de vendedor com alvará e Selo Vendedor Legal",
+    "resumo": "Operação Pé na Areia apreendeu mais de 10 carrinhos de comércio ilegal na orla de Torres em 25 e 26 de dezembro, com apoio da Brigada Militar e uso de drone",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Cidades",
+    "categoria_key": "cidades",
+    "imagem_credito": "Fiscalização do comércio na orla de Torres em operação anterior. Foto: Prefeitura de Torres/divulgação",
+    "img_alt": "Agentes da Brigada Militar e da fiscalização abordando carrinho de comércio na orla de Torres, com banhistas ao redor",
+    "fonte_nome": "Prefeitura de Torres",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Torres — Operação Pé na Areia apreende mais de 10 carrinhos de comércio ilegal na orla",
+        "slug_curto": "TORRES2026-06"
+      }
+    ],
+    "corpo": [
+      "A Operação Pé na Areia, da Prefeitura de Torres, apreendeu mais de 10 carrinhos de comércio ilegal na orla nos dias 25 e 26 de dezembro. O balanço da ação, realizada pela Diretoria de Fiscalização à beira-mar, foi divulgado nesta segunda-feira (28).",
+      "A força-tarefa reuniu a Guarda Municipal de Patrimônio, a Vigilância Sanitária, a Secretaria de Obras e a Diretoria de Comunicação, com apoio da Brigada Militar. As equipes usaram drone para identificar com rapidez o comércio irregular na faixa de areia e coibir também a venda de produtos proibidos por lei.",
+      "Segundo a Prefeitura, produtos vendidos sem procedência podem trazer riscos à saúde e à segurança de moradores e visitantes. A orientação para quem compra na praia é procurar vendedores com alvará e com o Selo Vendedor Legal, que identificam o comércio regularizado na orla.",
+      "Serviço — onde: orla de Torres, na faixa de areia e no calçadão. Quando: operação realizada em 25 e 26 de dezembro, com balanço divulgado nesta segunda-feira (28). Como o visitante se protege: comprar apenas de vendedores com alvará e Selo Vendedor Legal; quem vende na orla deve manter a regularização junto à Prefeitura.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "turvo-8124-faltas-consultas-saude-2026-como-desmarcar",
     "titulo": "Turvo registra 8.124 faltas em consultas de saúde em 2026; veja como desmarcar e liberar a vaga",
     "subtitulo": "Foram 5.441 faltas em consultas médicas e 2.683 em odontológicas, segundo a Prefeitura de Turvo, que pede aviso prévio a quem não puder comparecer",
