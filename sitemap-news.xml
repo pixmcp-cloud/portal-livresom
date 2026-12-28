@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-prf-escolta-menino-7-anos-transplante-rim-porto-alegre.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:00:00-03:00</news:publication_date>
+      <news:title>Criciúma: PRF escolta menino de 7 anos até Porto Alegre e ele chega a tempo para transplante de rim</news:title>
+      <news:keywords>Criciúma, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.html</loc>
     <news:news>
       <news:publication>
