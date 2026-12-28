@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 28 Dec 2026 14:14:14 -0300</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:02:57 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres: ESF Rio Verde suspende atendimentos até 3 de janeiro; veja onde buscar atendimento</title>
+<link>https://portal.livresom.com/noticias/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.html</guid>
+<pubDate>Mon, 28 Dec 2026 15:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Torres</category>
+<description>Temporal da véspera de Natal obrigou a desativar o posto para manutenção; moradores devem procurar o ESF Alberto João Miguel, na Vila São João, segundo a Secretaria de Saúde. ⏳ Validade deste aviso: suspensão dos atendimentos do ESF Rio Verde, em Torres, até 3 de janeiro de 2027 (Secretaria Municipal de Saúde de Torres). Depois dessa data, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.webp" length="112476" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota assina ordens de serviço de R$ 1,6 milhão para pavimentar Lagoinha, Jardim Ultramar e Village Dunas</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas.html</link>
@@ -599,18 +611,6 @@
 <description>Videoclipe revive a jornada de Maria e José até Belém; assista ao especial do coral do Santuário Nossa Senhora Mãe dos Homens. O Coral Vozes do Santuário de Nossa Senhora Mãe dos Homens, de Araranguá, lançou o especial de Natal "Céu de Santo Amaro" para marcar os dez anos do grupo. O videoclipe revive a história de Maria e José na jornada até Belém, o nascimento de Jesus, em uma produção feita para renovar a fé de quem assiste neste Natal.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos-20261224.webp" length="31074" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-coral-vozes-santuario-ceu-santo-amaro-especial-natal-10-anos-20261224.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Cinema de Sombrio divulga programação de 25 a 30 de dezembro: Vingadores, Duna e Angry Birds; veja sessões e ingressos</title>
-<link>https://portal.livresom.com/noticias/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds.html</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cultura</category>
-<category>Sombrio</category>
-<description>Cine Mais Arte Sombrio, no Shopping Outlet Japonês, tem sessões já no dia de Natal; inteira custa R$ 28, meia R$ 14, e nas sessões promocionais todos pagam meia. ⏳ Validade deste serviço: Cine Mais Arte Sombrio fechado nesta quinta-feira, 24 de dezembro de 2026, véspera de Natal; reabre na sexta-feira (25) com a programação de 25 a 30 de dezembro de 2026, divulgada pelo cinema. Depois do dia 30, confira a grade da semana seguinte.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds-20261224-real-v2.webp" length="90542" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds-20261224-real-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

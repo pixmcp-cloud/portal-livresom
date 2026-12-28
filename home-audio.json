@@ -484,8 +484,8 @@
     "src": "/audios/br-101-laguna-bloqueio-total-quinta-17-noite-icamento-vigas-passarela.mp3"
   },
   "br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios": {
-    "seconds": 112.784,
-    "src": "/audios/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios.mp3"
+    "seconds": 112.93,
+    "src": "/audios/br-101-sul-2-2-milhoes-veiculos-natal-ano-novo-melhores-horarios-v2.mp3"
   },
   "br101-simulado-acidente-produto-perigoso-criciuma-terca-15-km-389": {
     "seconds": 114.869,
@@ -2394,5 +2394,9 @@
   "balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas": {
     "seconds": 76.73,
     "src": "/audios/balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas.mp3"
+  },
+  "torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento": {
+    "seconds": 114.776,
+    "src": "/audios/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.mp3"
   }
 }
