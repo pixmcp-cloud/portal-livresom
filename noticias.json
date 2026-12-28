@@ -99,7 +99,7 @@
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v2.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
     "subtitulo": "Defesa Civil, Epagri/Ciram e Piter Scheuer concordam no calor forte de quarta, com tetos diferentes; virada deve ser de tempo seco predominante, com pancadas isoladas",
     "resumo": "Calor forte na quarta (30) em Sombrio e Balneário Gaivota, com máximas de até 39°C pela Epagri/Ciram; virada do ano com tempo seco predominante e pancadas isoladas",
@@ -126,11 +126,16 @@
       {
         "titulo": "Sulinfoco — boletim de Piter Scheuer: calor de até 40°C na quarta no sul de SC",
         "slug_curto": "TEMPO2026-33"
+      },
+      {
+        "titulo": "Defesa Civil SC — aviso nº 230/2026: temporais isolados de segunda (28) a quarta (30)",
+        "slug_curto": "TEMPO2026-34"
       }
     ],
     "corpo": [
       "Sombrio e Balneário Gaivota terão uma semana de calor forte, com o pico previsto para a quarta-feira (30), e a virada do ano deve ser de tempo seco na maior parte do tempo, sem descartar pancadas isoladas de chuva. É o que indicam, com números diferentes entre si, a Defesa Civil de Santa Catarina, a Epagri/Ciram e o meteorologista Piter Scheuer, em boletim divulgado pelo Sulinfoco nesta segunda-feira (28), às 11h02.",
       "⏳ Validade desta previsão: de segunda-feira (28) até o fim de semana da virada, conforme os boletins citados. Depois disso, considere encerrada e confira a atualização mais recente. Segue vigente o alerta amarelo de tempestade do INMET até as 23h59 de terça-feira (29).",
+      "Atualização — 28/12/2026, às 13h00: a Defesa Civil de Santa Catarina publicou o aviso nº 230/2026, elaborado às 10h25 desta segunda-feira (28) pelos meteorologistas Pedro Souza e Eduardo Cho-Luck, reforçando os temporais isolados entre segunda (28) e quarta-feira (30). Segundo o aviso, o risco é moderado nas áreas em amarelo do mapa e baixo nas áreas em verde para destelhamentos, danos na rede elétrica, queda de galhos e árvores e alagamentos, com temporais típicos de verão principalmente nas tardes e noites em todas as regiões do estado, incluindo o sul catarinense. O órgão pede que a população acompanhe os boletins diários, diante das atualizações constantes dos modelos. Segue vigente também o alerta amarelo de tempestade do INMET até as 23h59 de terça-feira (29). Em caso de temporal, não fique embaixo de árvores nem perto de fiação caída; para receber alertas por SMS, envie o CEP para 40199. Emergências: Defesa Civil 199 e Bombeiros 193.",
       "Nesta segunda (28), segundo a previsão nº 362/2026 da Defesa Civil, divulgada às 5h, o sol aparece entre nuvens e há chance de temporais isolados à tarde, com máximas de 24 a 28 graus na maior parte do estado. Na terça (29), o céu fica com muitas nuvens, a chuva pode vir a qualquer momento e os temporais ganham força à tarde e à noite, com risco moderado a pontualmente alto; no Litoral, as máximas ficam entre 28 e 32 graus.",
       "Na quarta (30) vem o calor mais forte: a Defesa Civil prevê vento norte e máximas acima de 30 graus em todas as regiões, com temporais isolados à tarde e à noite diante da aproximação de uma frente fria. A Epagri/Ciram, na previsão de cinco dias divulgada no domingo (27), aponta sol e muito calor na quarta, com máximas de 32 a 39 graus no estado. Já Piter Scheuer indica que, no sul catarinense, a temperatura pode chegar a 40 graus na quarta, com temporais entre o fim da tarde e o início da noite. Ou seja: os três boletins concordam no calor forte, mas o teto exato varia conforme a fonte.",
       "Para a quinta (31), dia da virada, a Epagri/Ciram prevê muitas nuvens e pancadas com temporais isolados, com melhora no fim do dia a partir da divisa com o Rio Grande do Sul e máximas de 33 a 40 graus no estado. Piter Scheuer aponta predomínio de tempo seco na virada, sem descartar pancadas isoladas, e aumento da probabilidade de chuva no fim de semana na região.",
