@@ -1,0 +1,6 @@
+exec(open('/home/hatch/workspace/portal-livresom/instagram/materias-1217-20261228/gerar-cards.py').read().split("out=BASE/")[0])
+out=BASE/'instagram/turvo-faltas-20261228'; out.mkdir(parents=True,exist_ok=True)
+card('27/27b449d25559da4f71bab525f41f5142343c5741e84392a35a0f56825ebc72f2.jpg','10.457 FALTAS EM CONSULTAS','Turvo fecha 2026 com mais de 10 mil ausências na saúde',out/'card-01-capa-limpo.jpg')
+texto('OS NÚMEROS DE 2026',['Clínico geral: 5.441 faltas','Odontológicas: 2.683 faltas','Especialistas: 2.333 faltas','Total: 10.457 ausências'],out/'card-02-limpo.jpg')
+texto('NÃO PODE IR? AVISE',['Ligue para a unidade de saúde','onde a consulta foi marcada','Avise com antecedência','e libere a vaga a outro paciente'],out/'card-03-limpo.jpg')
+card('27/27b449d25559da4f71bab525f41f5142343c5741e84392a35a0f56825ebc72f2.jpg','AGENDOU, COMPAREÇA!','Turvo: 10.457 faltas em 2026 · leia no Portal',out/'story-limpo.jpg',1080,1920)
