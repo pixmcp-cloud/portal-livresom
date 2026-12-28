@@ -35,6 +35,57 @@
     "fixado": true
   },
   {
+    "slug": "turvo-8124-faltas-consultas-saude-2026-como-desmarcar",
+    "titulo": "Turvo registra 8.124 faltas em consultas de saúde em 2026; veja como desmarcar e liberar a vaga",
+    "subtitulo": "Foram 5.441 faltas em consultas médicas e 2.683 em odontológicas, segundo a Prefeitura de Turvo, que pede aviso prévio a quem não puder comparecer",
+    "resumo": "Turvo teve 8.124 faltas em consultas médicas e odontológicas em 2026; Prefeitura pede que quem não puder ir avise a unidade e libere a vaga",
+    "cidade": "Turvo",
+    "cidade_key": "turvo",
+    "cidades_keys": [
+      "turvo"
+    ],
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "data": "2026-12-28",
+    "hora": "10:00",
+    "imagem": "turvo-8124-faltas-consultas-saude-2026-como-desmarcar.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Unidade de saúde ESF I São Luís, em Turvo. Foto: Portal Litoral Sul/divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Fachada da unidade de saúde ESF I São Luís, da Secretaria Municipal de Saúde de Turvo, vista da rua em dia nublado",
+    "fonte_nome": "Prefeitura de Turvo e Secretaria Municipal de Saúde de Turvo",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Turvo — faltas em consultas de saúde em 2026: 8.124 registros e pedido de aviso prévio",
+        "slug_curto": "TURVO2026-04"
+      },
+      {
+        "titulo": "Prefeitura de Turvo — Balanço da Saúde 2026: Atenção Primária, consultas, exames e telemedicina",
+        "slug_curto": "TURVO2026-05"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 488,
+    "label": "Saúde · Turvo · 28/12, 10:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "turvo-8124-faltas-consultas-saude-2026-como-desmarcar.mp3",
+    "corpo": [
+      "As unidades de saúde de Turvo registraram 8.124 faltas em consultas médicas e odontológicas ao longo de 2026, segundo balanço divulgado pela Prefeitura de Turvo nesta segunda-feira (28). Foram 5.441 faltas em consultas médicas e 2.683 em consultas odontológicas; a Prefeitura também apresentou, no mesmo balanço, 2.333 faltas em consultas com especialista.",
+      "O recado da campanha municipal é direto: cada falta sem aviso é uma vaga que poderia ter atendido outra pessoa. Quem agenda e não pode comparecer deve avisar a unidade de saúde com antecedência, para que o horário seja liberado a outro paciente que também espera atendimento.",
+      "O número chama atenção porque Turvo fechou 2026 com uma rede de Atenção Primária movimentada: no balanço de 12 meses divulgado pela Secretaria Municipal de Saúde, foram 55.814 consultas médicas com clínico geral e 5.923 consultas odontológicas nas Unidades Básicas de Saúde, além de 74.837 exames laboratoriais e 480 consultas de telemedicina desde 1º de setembro. As faltas, portanto, acontecem numa rede que atende muito — e cada vaga perdida pesa na fila de quem aguarda.",
+      "Para 2027, a Prefeitura pede compromisso de quem agenda: comparecer no dia marcado ou desmarcar com antecedência. O atendimento nas unidades é gratuito pelo SUS, e o aviso prévio é o que permite à equipe reorganizar a agenda e chamar quem está na espera.",
+      "Serviço — onde: unidades de saúde de Turvo. Quando: balanço das faltas de 2026 divulgado nesta segunda-feira (28), com pedido válido para os agendamentos de 2027. Quanto custa: o atendimento é gratuito pelo SUS. Como o morador ajuda: agendou, compareça; se não puder ir, avise a sua unidade de saúde com antecedência para liberar a vaga a outro paciente.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Turvo e da Secretaria Municipal de Saúde de Turvo. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "bom-dia-amesc-2026-12-28",
     "titulo": "Bom dia, AMESC: segunda (28) com sol entre nuvens, temporal à tarde em Sombrio e Balneário Gaivota e alerta amarelo até terça — 28/12",
     "subtitulo": "Defesa Civil SC prevê máximas de 24°C a 28°C e temporais isolados à tarde; Gaivota atende normal hoje e faz 31 anos amanhã, e a BR-101 Sul fecha o período de Natal",
