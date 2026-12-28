@@ -35,6 +35,59 @@
     "fixado": true
   },
   {
+    "slug": "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo",
+    "data": "2026-12-28",
+    "hora": "18:00",
+    "imagem": "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 503,
+    "label": "Polícia · Maracajá · 28/12, 18:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.mp3",
+    "titulo": "Maracajá: dois motoristas de aplicativo são esfaqueados em assaltos durante corridas",
+    "subtitulo": "Crimes foram neste domingo (27), em corridas saídas de Criciúma; um carro foi recuperado pela PM em Içara e o motorista atingido no abdômen foi levado ao Hospital Regional de Araranguá",
+    "resumo": "Dois motoristas de aplicativo foram assaltados e esfaqueados em Maracajá neste domingo (27); um veículo foi recuperado em Içara e os casos estão sob investigação",
+    "cidade": "Maracajá",
+    "cidade_key": "maracaja",
+    "cidades_keys": [
+      "maracaja",
+      "criciuma",
+      "ararangua"
+    ],
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Viatura policial com luzes vermelhas e azuis ligadas no acostamento de rodovia duplicada à noite, com cones de sinalização e policial de costas observando a pista",
+    "fonte_nome": "Polícia Militar, via Portal Conexão Sul e Revista Única (28/12/2026)",
+    "fontes": [
+      {
+        "titulo": "Portal Conexão Sul — motoristas de aplicativo esfaqueados e carros roubados em corridas em Maracajá, 28/12/2026",
+        "slug_curto": "MARACAJA2026-01"
+      },
+      {
+        "titulo": "Revista Única — dois motoristas de aplicativo vítimas de assaltos em menos de 24 horas no Sul de SC, 28/12/2026",
+        "slug_curto": "MARACAJA2026-02"
+      }
+    ],
+    "corpo": [
+      "Dois motoristas de aplicativo foram assaltados e feridos com golpes de faca em Maracajá neste domingo (27), durante corridas com passageiros. Um dos carros levados foi recuperado pela Polícia Militar em Içara, horas depois do primeiro crime. As duas ocorrências foram registradas e encaminhadas para investigação, segundo relatos atribuídos à Polícia Militar divulgados nesta segunda-feira (28).",
+      "O primeiro assalto foi durante a madrugada de domingo. Um motorista de 42 anos transportava três passageiros que embarcaram no bairro Nossa Senhora da Salete, em Criciúma, com destino ao bairro Esplanada, em Içara. A cerca de cinco a sete quilômetros do destino, os ocupantes anunciaram o roubo: segundo o relato da vítima à Polícia Militar, os assaltantes estavam com uma pistola e uma faca, agrediram o condutor e o atingiram com um golpe de faca na perna. Depois de um período sob o poder dos criminosos, ele foi deixado às margens da BR-101, em frente a uma empresa, em Maracajá, e o grupo fugiu com o Renault Kwid branco dele.",
+      "Por volta do meio-dia, guarnições do 29º Batalhão de Polícia Militar localizaram o Kwid abandonado nos fundos de uma empresa na Rodovia Mário Guedin, no bairro Poço Oito, em Içara. Testemunhas disseram ter visto três homens saindo do local em direção à Via Rápida; foram feitas buscas, mas os suspeitos não foram encontrados. O carro foi recuperado e encaminhado à Polícia Civil.",
+      "O segundo crime foi às 23h10 de domingo, também em Maracajá. Um motorista de aplicativo de 37 anos fazia uma corrida de Criciúma para Araranguá quando, nas proximidades de um restaurante, um dos passageiros alegou estar passando mal e pediu que ele parasse. Assim que o veículo parou, um dos ocupantes anunciou o assalto e atingiu o motorista com uma facada na região do abdômen. A vítima conseguiu sair do carro, correr até o estabelecimento e pedir ajuda; os criminosos fugiram com o automóvel pela BR-101, no sentido sul. O motorista recebeu os primeiros atendimentos da equipe de socorro da concessionária da rodovia e foi encaminhado ao Hospital Regional de Araranguá. O estado de saúde dele e o segundo veículo ainda não foram divulgados oficialmente.",
+      "Serviço — em emergência, ligue 190 para a Polícia Militar. Denúncias podem ser feitas à Polícia Civil pelo 181, com sigilo garantido. O Portal LivreSom atualizará esta matéria quando a polícia divulgar o estado de saúde das vítimas, a recuperação do segundo carro ou a identificação de suspeitos — até lá, ninguém é apontado como autor dos crimes.",
+      "Por Maikon Cristian — Portal LivreSom, com informações atribuídas à Polícia Militar. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro",
     "data": "2026-12-28",
     "hora": "17:23",
@@ -6491,9 +6544,9 @@
   },
   {
     "slug": "prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga",
-    "titulo": "Operação Natal da PRF começa quinta (24) na BR-101 Sul; veja horários de pico e restrição para cargas",
-    "subtitulo": "Fiscalização reforçada vai da meia-noite de quinta (24) às 23h59 de domingo (27); concessionária prevê mais de 1 milhão de veículos no trecho sul entre 23 e 28 de dezembro",
-    "resumo": "A PRF inicia à meia-noite de quinta-feira (24) a Operação Natal 2026 nas rodovias federais de SC, até domingo (27); na BR-101 Sul são esperados mais de 1 milhão de veículos",
+    "titulo": "BR-101: Operação Natal fecha com três mortes em SC; veja o reforço da PRF para o Ano Novo",
+    "subtitulo": "Balanço da PRF/SC aponta 84 acidentes e 128 feridos em quatro dias; balanço nacional preliminar traz 98 sinistros e 149 feridos para SC — Operação Ano Novo vai de quinta (31) a domingo (3)",
+    "resumo": "PRF encerrou a Operação Natal em SC com três mortes; Operação Ano Novo começa quinta (31) e vai até domingo (3), com reforço na BR-101",
     "cidade": "Araranguá",
     "cidade_key": "ararangua",
     "cidades_keys": [
@@ -6524,14 +6577,25 @@
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga.mp3",
+    "audio": "prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga-v2.mp3",
     "corpo": [
+      "Atualização — 28/12/2026, às 18h00: a Operação Natal terminou e o foco agora é o Ano Novo. A Polícia Rodoviária Federal encerrou às 23h59 de domingo (27) a Operação Natal 2026 nas rodovias federais de Santa Catarina, depois de quatro dias de fiscalização, de quinta-feira (24) a domingo (27). No balanço da PRF em Santa Catarina, divulgado nesta segunda-feira (28), foram 84 acidentes, 128 pessoas feridas e três mortes no estado — no ano passado, com um dia a mais de operação, foram 149 acidentes, 173 feridos e quatro mortes. As três mortes deste ano aconteceram no domingo, em duas colisões frontais: na BR-116, em Água Doce, e na BR-280, em Rio Negrinho, fora da região do Portal. A fiscalização flagrou ainda 362 excessos de velocidade, 235 ultrapassagens em local proibido, 213 pessoas sem cinto de segurança e 74 motoristas sob efeito de álcool, segundo a PRF/SC. Atenção à divergência entre os balanços oficiais: o balanço nacional preliminar da PRF, também publicado nesta segunda-feira (28), traz números maiores para Santa Catarina — 98 sinistros e 149 feridos, com as mesmas três mortes — e avisa que as estatísticas ainda são preliminares, aguardando a consolidação nos sistemas da corporação. O Portal LivreSom mantém os dois balanços lado a lado e atualizará esta matéria quando a PRF consolidar os números. Para quem vai viajar na virada, a Operação Ano Novo começa à meia-noite desta quinta-feira (31) e segue até as 23h59 de domingo, 3 de janeiro de 2027, com reforço nas rodovias federais, entre elas a BR-101, que corta Sombrio, Balneário Gaivota e toda a região. A orientação da PRF é planejar a viagem, revisar o veículo, não dirigir após beber e, em emergência em rodovia federal, ligar 191.",
       "Quem vai pegar a estrada no Natal precisa se programar. A Polícia Rodoviária Federal (PRF) inicia à meia-noite desta quinta-feira (24) a Operação Natal 2026 nas rodovias federais de Santa Catarina, com reforço de policiamento e fiscalização até as 23h59 de domingo (27). A ação integra a Operação Rodovida, que cobre também o Ano-Novo e o Carnaval.",
       "As equipes vão concentrar a fiscalização nas infrações ligadas a acidentes graves: embriaguez ao volante, excesso de velocidade, ultrapassagens em locais proibidos e uso do celular, além da falta do cinto de segurança e das cadeirinhas para crianças. Em alguns trechos da BR-101, o fluxo pode superar em 75% o movimento de um dia normal.",
       "No trecho sul, entre Paulo Lopes e Passo de Torres, a concessionária Motiva Costeira prevê mais de 1 milhão de veículos entre quarta-feira (23) e segunda-feira (28). O sábado (26) deve ser o dia de maior movimento, com cerca de 240 mil veículos; no domingo (27), o retorno concentra o fluxo entre 10h e 16h. Os horários mais tranquilos, segundo a concessionária, são sexta (25) e segunda (28), antes das 7h e depois das 19h.",
       "Para veículos de carga superdimensionados ou com Autorização Especial de Trânsito, há restrição de circulação em rodovias federais de pista simples: quinta (24) e domingo (27), das 16h às 22h, e sexta (25), das 6h às 12h.",
       "Serviço — onde: rodovias federais de Santa Catarina, com atenção à BR-101 Sul, entre Paulo Lopes e Passo de Torres. Quando: Operação Natal da meia-noite de quinta-feira, 24 de dezembro, às 23h59 de domingo, 27 de dezembro de 2026. Como o motorista se protege: dirigir sem álcool e sem celular, respeitar os limites de velocidade e programar a viagem fora dos horários de pico. Emergência na rodovia: PRF pelo 191 e concessionária pelo 0800 255 5550.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Rodoviária Federal e da Motiva Costeira. Narração: repórter do Portal LivreSom."
+    ],
+    "fontes": [
+      {
+        "titulo": "Polícia Rodoviária Federal — PRF encerra Operação Natal 2026, balanço nacional preliminar, 28/12/2026",
+        "slug_curto": "PRF2026-01"
+      },
+      {
+        "titulo": "Conexão em Pauta, com informações da PRF/SC — balanço da Operação Natal e reforço para o Ano Novo em SC, 28/12/2026",
+        "slug_curto": "PRF2026-02"
+      }
     ]
   },
   {

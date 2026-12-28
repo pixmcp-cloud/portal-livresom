@@ -1556,8 +1556,8 @@
     "src": "/audios/prf-apreende-80-kg-maconha-torres.mp3"
   },
   "prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga": {
-    "seconds": 137.425,
-    "src": "/audios/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga.mp3"
+    "seconds": 127.583,
+    "src": "/audios/prf-operacao-natal-2026-br-101-sul-fluxo-restricao-carga-v2.mp3"
   },
   "processo-seletivo-professores-criciuma-prova-dia-20": {
     "seconds": 54.56,
@@ -2410,5 +2410,9 @@
   "arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro": {
     "seconds": 86.301,
     "src": "/audios/arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro.mp3"
+  },
+  "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo": {
+    "seconds": 171.99,
+    "src": "/audios/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.mp3"
   }
 }
