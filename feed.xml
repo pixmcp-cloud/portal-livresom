@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 28 Dec 2026 20:07:18 -0300</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 20:16:34 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Gaivota reforça coleta de lixo no fim de ano: três caminhões e 40 toneladas por dia</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia.html</guid>
+<pubDate>Mon, 28 Dec 2026 20:14:00 -0300</pubDate>
+<dc:creator>Jorge Pimentel</dc:creator>
+<category>Serviço</category>
+<category>Balneário Gaivota</category>
+<description>SAMAE adicionou terceiro caminhão em terceiro turno, além dos três dias normais de cada rota; serviço segue mesmo com chuva ou feriado e plantão atende pelo (48) 7602-8154. O serviço de coleta de lixo em Balneário Gaivota está reforçado neste final de ano, durante a temporada de festas. Segundo o diretor-presidente do Serviço Autônomo Municipal de Água e Esgoto (SAMAE), responsável pela administração do setor no município, Josias Padilha, a empresa contratada está atuando com três caminhões para atender à demanda de moradores, veranistas, restaurantes, hotéis e pousadas.</description>
+<enclosure url="https://portal.livresom.com/images/gaivota-coleta-lixo-caminhao-fim-ano-20261228-limpo.webp" length="34546" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/gaivota-coleta-lixo-caminhao-fim-ano-20261228-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Celesc registra 139 unidades sem energia em Balneário Gaivota e 58 em Sombrio nesta segunda-feira</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Procon/SC lembra os limites de fila e espera nas praças da BR-101: no trecho sul da Motiva ViaCosteira, que passa pela AMESC, são 400 metros em feriados e vésperas e 15 minutos; passou disso por operação da praça, a passagem é liberada sem tarifa. ⏳ Validade deste serviço: orientação do Procon/SC para as viagens de Natal, Réveillon e toda a temporada de verão nas praças de pedágio da BR-101 em Santa Catarina, incluindo o trecho sul da Motiva ViaCosteira, de Paulo Lopes a Passo de Torres, que passa pela AMESC.</description>
 <enclosure url="https://portal.livresom.com/images/pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon-20261224-real-v2.webp" length="58372" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/pedagio-br-101-sul-sc-fila-cancela-abre-sem-cobranca-procon-20261224-real-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Fogos com estampido são proibidos em Sombrio, Gaivota e em toda SC neste Natal e Réveillon; veja a lei</title>
-<link>https://portal.livresom.com/noticias/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764.html</guid>
-<pubDate>Thu, 24 Dec 2026 10:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Região</category>
-<description>Lei Estadual nº 19.764/2026 proíbe venda, queima e soltura de fogos com efeito de tiro; fogos só visuais continuam permitidos e descumprimento gera apreensão e multa em dobro na reincidência. ⏳ Validade deste serviço: proibição em vigor desde 19 de março de 2026, valendo para o Natal e o Réveillon em todo o território de Santa Catarina, incluindo Sombrio, Balneário Gaivota e os demais municípios da AMESC (Lei Estadual nº 19.764/2026).</description>
-<enclosure url="https://portal.livresom.com/images/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764-20261224-real-v2.webp" length="116692" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/fogos-estampido-proibidos-sombrio-gaivota-sc-natal-reveillon-lei-19764-20261224-real-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

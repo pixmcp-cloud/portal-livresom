@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia",
+    "data": "2026-12-28",
+    "hora": "20:14",
+    "imagem": "gaivota-coleta-lixo-caminhao-fim-ano-20261228-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 505,
+    "label": "Serviço · Balneário Gaivota · 28/12, 20:14",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Jorge Pimentel",
+    "autor_url": "/pimentel.html",
+    "autor_foto": "/jorge-pimentel-colunista-20261215-480.webp",
+    "audio": "balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia.mp3",
+    "titulo": "Balneário Gaivota reforça coleta de lixo no fim de ano: três caminhões e 40 toneladas por dia",
+    "subtitulo": "SAMAE adicionou terceiro caminhão em terceiro turno, além dos três dias normais de cada rota; serviço segue mesmo com chuva ou feriado e plantão atende pelo (48) 7602-8154",
+    "resumo": "Coleta de lixo reforçada em Balneário Gaivota no fim de ano: três caminhões, terceiro turno, média de 40 toneladas por dia e plantão do SAMAE pelo (48) 7602-8154",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Caminhão da coleta de lixo em rua de Balneário Gaivota. Foto: arquivo SAMAE",
+    "img_alt": "Caminhão branco de coleta de lixo em cruzamento de Balneário Gaivota, com coletor caminhando ao lado e prédios ao fundo",
+    "fonte_nome": "SAMAE de Balneário Gaivota, 28/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — coleta de lixo reforçada no fim de ano, SAMAE, 28/12/2026",
+        "slug_curto": "GAIVOTA2026-07"
+      }
+    ],
+    "corpo": [
+      "O serviço de coleta de lixo em Balneário Gaivota está reforçado neste final de ano, durante a temporada de festas. Segundo o diretor-presidente do Serviço Autônomo Municipal de Água e Esgoto (SAMAE), responsável pela administração do setor no município, Josias Padilha, a empresa contratada está atuando com três caminhões para atender à demanda de moradores, veranistas, restaurantes, hotéis e pousadas.",
+      "Além dos três dias normais de atendimento em cada rota, foi adicionado um terceiro caminhão, que faz um terceiro turno. O serviço não para: mantém o funcionamento normal mesmo em dias de chuva ou feriados.",
+      "De acordo com o SAMAE, o volume de resíduos cresce consideravelmente nesta época do ano e atinge uma média de 40 toneladas de lixo coletadas por dia. Por conta da alta demanda, atrasos pontuais podem ocorrer nos horários habituais, mas o órgão reforça que o caminhão não deixa de passar.",
+      "Em caso de dúvidas ou para mais informações, a população pode entrar em contato diretamente com o plantão do SAMAE pelo telefone (48) 7602-8154.",
+      "Jorge Pimentel, com informações do SAMAE de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro",
     "data": "2026-12-28",
     "hora": "20:00",
