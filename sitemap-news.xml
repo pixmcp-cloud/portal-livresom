@@ -384,16 +384,4 @@
       <news:keywords>Araranguá, Clima</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T18:45:00-03:00</news:publication_date>
-      <news:title>EXTRA SC — Içara: homem de cerca de 25 anos morre após passar mal e desmaiar na rua neste sábado (26)</news:title>
-      <news:keywords>Içara (SC), Extra SC</news:keywords>
-    </news:news>
-  </url>
 </urlset>
