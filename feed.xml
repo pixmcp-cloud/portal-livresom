@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 27 Dec 2026 21:01:19 -0300</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:01:52 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Gaivota: Beira-Mar movimentada neste domingo (27) à noite, com passeio no calçadão e música ao vivo</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro.html</guid>
+<pubDate>Sun, 27 Dec 2026 22:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidades</category>
+<category>Balneário Gaivota</category>
+<description>Registro da Gaiva TV mostra calçadão cheio e música ao vivo na orla na noite do último domingo do ano; passeio pela Beira-Mar é aberto ao público. A noite deste domingo (27) foi de Beira-Mar movimentada em Balneário Gaivota, no último fim de semana de 2026. O registro publicado pela Gaiva TV mostra o passeio pelo calçadão e música ao vivo na orla, com moradores e turistas aproveitando a noite de verão.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-noite-domingo-20261227-limpo.webp" length="101606" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-noite-domingo-20261227-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota: lixeira cheia e praia limpa marcam o domingo (27) de sol no último fim de semana do ano</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Decreto nº 151/2026 vale para as repartições públicas municipais; Administração, Planejamento e Finanças trabalham só internamente, das 7h às 13h, e coleta de lixo e vigilância seguem por escala. ⏳ Validade deste aviso: ponto facultativo nas repartições públicas de Sombrio nos dias 24, 30 e 31 de dezembro de 2026 (Decreto nº 151/2026). Depois disso, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona-20261223.jpg" length="106162" type="image/jpeg"/>
 <media:content url="https://portal.livresom.com/images/sombrio-prefeitura-ponto-facultativo-24-30-31-dezembro-o-que-funciona-20261223.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Turvo: equipes externas da Prefeitura passam a trabalhar das 7h às 13h por causa do calor, de 28 de dezembro a 31 de janeiro</title>
-<link>https://portal.livresom.com/noticias/turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro.html</guid>
-<pubDate>Wed, 23 Dec 2026 19:04:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Turvo</category>
-<description>Decreto nº 125/2026 vale só para Transportes, Obras e Serviços Públicos, Agricultura e Meio Ambiente e o Setor de Frotas, de segunda a sexta; os demais serviços seguem no horário normal. ⏳ Validade deste aviso: expediente das 7h às 13h, de segunda a sexta-feira, para as equipes externas da Prefeitura de Turvo de 28/12/2026 a 31/01/2027 (Decreto nº 125/2026), com retorno ao horário normal em 01/02/2027. Depois disso, considere encerrado e confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro-20261223.webp" length="117790" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/turvo-equipes-externas-expediente-7h-13h-calor-28-dezembro-31-janeiro-20261223.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

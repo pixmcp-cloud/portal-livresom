@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro",
+    "titulo": "Balneário Gaivota: Beira-Mar movimentada neste domingo (27) à noite, com passeio no calçadão e música ao vivo",
+    "subtitulo": "Registro da Gaiva TV mostra calçadão cheio e música ao vivo na orla na noite do último domingo do ano; passeio pela Beira-Mar é aberto ao público",
+    "resumo": "Beira-Mar de Balneário Gaivota movimentada na noite deste domingo (27), com passeio pelo calçadão e música ao vivo, em registro da Gaiva TV",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Cidades",
+    "categoria_key": "cidades",
+    "data": "2026-12-27",
+    "hora": "22:00",
+    "imagem": "balneario-gaivota-beira-mar-noite-domingo-20261227-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_credito": "Imagem ilustrativa",
+    "imagem_tipo": "ilustrativa",
+    "img_alt": "Calçadão à beira-mar à noite com famílias passeando, bancos de frente para o mar e músico tocando violão",
+    "fonte_nome": "Gaiva TV, 27/12/2026",
+    "fontes": [
+      {
+        "titulo": "Gaiva TV — noite movimentada na Beira-Mar de Balneário Gaivota, 27/12/2026",
+        "slug_curto": "GAIVOTA2026-03"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 485,
+    "label": "🌙 Balneário Gaivota · 27/12, 22:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro.mp3",
+    "corpo": [
+      "A noite deste domingo (27) foi de Beira-Mar movimentada em Balneário Gaivota, no último fim de semana de 2026. O registro publicado pela Gaiva TV mostra o passeio pelo calçadão e música ao vivo na orla, com moradores e turistas aproveitando a noite de verão.",
+      "Depois de um domingo de sol e praia cheia, o calçadão virou o ponto de encontro de quem ficou na cidade: famílias caminhando, gente sentada nos bancos de frente para o mar e o som ao vivo embalando o passeio. É o retrato da temporada na Gaivota, que recebe visitantes de toda a região da AMESC nesta época do ano.",
+      "Serviço — onde: Beira-Mar e calçadão de Balneário Gaivota; quando: noite de domingo, 27 de dezembro de 2026; como aproveitar: o passeio pela orla é aberto ao público, com quiosques e comércio ao longo da avenida. O Portal LivreSom atualizará esta matéria assim que a programação oficial de verão da Prefeitura confirmar os próximos horários de música ao vivo na orla.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Gaiva TV. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro",
     "titulo": "Balneário Gaivota: lixeira cheia e praia limpa marcam o domingo (27) de sol no último fim de semana do ano",
     "subtitulo": "Registro publicado pela Gaiva TV neste domingo agradece moradores e turistas que cuidaram da orla; descarte nas lixeiras ajuda a manter a faixa de areia limpa na temporada",

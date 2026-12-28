@@ -267,6 +267,10 @@
     "seconds": 147.264,
     "src": "/audios/balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido.mp3"
   },
+  "balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon": {
+    "seconds": 75.064,
+    "src": "/audios/balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon.mp3"
+  },
   "balneario-camboriu-agrotaigo-assalto-casa-estaleirinho-policia-militar-27-dezembro": {
     "seconds": 113.491,
     "src": "/audios/balneario-camboriu-agrotaigo-assalto-casa-estaleirinho-policia-militar-27-dezembro.mp3"
@@ -282,6 +286,10 @@
   "balneario-gaivota-ata-1-35-milhao-manutencao-predios-publicos": {
     "seconds": 122.476,
     "src": "/audios/balneario-gaivota-ata-1-35-milhao-manutencao-predios-publicos.mp3"
+  },
+  "balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro": {
+    "seconds": 72.75,
+    "src": "/audios/balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro.mp3"
   },
   "balneario-gaivota-bocha-bar-nelson-elevadores-castelo-campea-20-mil": {
     "seconds": 126.471,
@@ -304,8 +312,8 @@
     "src": "/audios/balneario-gaivota-campeonato-praiano-bocha-32-equipes-tercas.mp3"
   },
   "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro": {
-    "seconds": 75.683,
-    "src": "/audios/balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro-v2.mp3"
+    "seconds": 84.04,
+    "src": "/audios/balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro-v3.mp3"
   },
   "balneario-gaivota-cidade-multiplica-verao-100-mil-inverno-15-mil": {
     "seconds": 125.81,
@@ -346,6 +354,10 @@
   "balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028": {
     "seconds": 56.286,
     "src": "/audios/balneario-gaivota-jussara-mattos-presidente-camara-bienio-2027-2028-v2.mp3"
+  },
+  "balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro": {
+    "seconds": 64.51,
+    "src": "/audios/balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro.mp3"
   },
   "balneario-gaivota-locacao-espaco-assistencia-social-praia-itapua-prorrogada-33-6-mil": {
     "seconds": 80.106,
@@ -2111,6 +2123,10 @@
     "seconds": 114.032,
     "src": "/audios/torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital.mp3"
   },
+  "torres-motocicleta-sai-pista-estrada-mar-km-79-dois-feridos-26-dezembro": {
+    "seconds": 80.106,
+    "src": "/audios/torres-motocicleta-sai-pista-estrada-mar-km-79-dois-feridos-26-dezembro.mp3"
+  },
   "torres-nova-agencia-fgtas-sine-rua-julio-de-castilhos-horario": {
     "seconds": 90.823,
     "src": "/audios/torres-nova-agencia-fgtas-sine-rua-julio-de-castilhos-horario.mp3"
@@ -2326,9 +2342,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon": {
-    "seconds": 75.064,
-    "src": "/audios/balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon.mp3"
   }
 }
