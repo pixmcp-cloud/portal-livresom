@@ -1,0 +1,6 @@
+exec(open('/home/hatch/workspace/portal-livresom/instagram/materias-1217-20261228/gerar-cards.py').read().split("out=BASE/")[0])
+out=BASE/'instagram/gaivota-ordens-20261228'; out.mkdir(parents=True,exist_ok=True)
+card('c8/c8510066f33c751c79fca789b51ba306321685b8a469b3a67aca4762f9549595.jpg','R$ 1,6 MILHÃO EM OBRAS','Gaivota assina 4 ordens de serviço de pavimentação',out/'card-01-capa-limpo.jpg')
+texto('LAGOINHA + JARDIM ULTRAMAR',['Rua Palmeira: 903,5 m · R$ 218.999,98','Rua Pinto Gomes: 288 m · R$ 77.999,98','Rua J, Raul João Batista: 421 m','R$ 317.500,00 · lajota sextavada'],out/'card-02-limpo.jpg')
+texto('VILLAGE DUNAS',['Avenida Emas: 382,10 metros','Blocos de concreto sextavado','R$ 993.000,00 · TSN Pré-Moldados','Vigência de 8 meses'],out/'card-03-limpo.jpg')
+card('70/7069345d5a44881ab5a0c5044ac316dbcd25044ae6f6229af2056d8a0c5ee585.jpg','ASSINADO NESTA SEGUNDA','Lagoinha, Jardim Ultramar e Village Dunas · leia no Portal',out/'story-limpo.jpg',1080,1920)

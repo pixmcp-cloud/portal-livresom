@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:06:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota assina ordens de serviço de R$ 1,6 milhão para pavimentar Lagoinha, Jardim Ultramar e Village Dunas</news:title>
+      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.html</loc>
     <news:news>
       <news:publication>
