@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:23:00-03:00</news:publication_date>
+      <news:title>Praião da Caçamba: Boralá, Cipó City, Pinheirinho e Unidos da Santa Luzia vencem na rodada de domingo</news:title>
+      <news:keywords>Balneário Arroio do Silva, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.html</loc>
     <news:news>
       <news:publication>
