@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:00:00-03:00</news:publication_date>
+      <news:title>Celesc registra 139 unidades sem energia em Balneário Gaivota e 58 em Sombrio nesta segunda-feira</news:title>
+      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.html</loc>
     <news:news>
       <news:publication>

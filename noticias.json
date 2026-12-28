@@ -35,6 +35,57 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro",
+    "data": "2026-12-28",
+    "hora": "20:00",
+    "imagem": "energia-amesc-celesc-gaivota-139-sombrio-58-regional-1777-20261228-1942.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "grafico",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 504,
+    "label": "Serviço · Balneário Gaivota · 28/12, 20:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.mp3",
+    "titulo": "Celesc registra 139 unidades sem energia em Balneário Gaivota e 58 em Sombrio nesta segunda-feira",
+    "subtitulo": "Painel das 19h42: Regional Criciúma tem 1.777 unidades sem energia, com Araranguá concentrando 1.446; na Gaivota, todas estão na Praia Jardim Ultramar, e em Sombrio, na Vila Boa Esperança",
+    "resumo": "Celesc às 19h42 desta segunda (28): Balneário Gaivota tem 139 unidades sem energia na Praia Jardim Ultramar e Sombrio, 58 na Vila Boa Esperança; Regional Criciúma soma 1.777, com Araranguá em 1.446",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota",
+      "sombrio",
+      "ararangua",
+      "maracaja",
+      "criciuma"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Arte: Portal LivreSom, com dados do painel oficial da Celesc de 28/12/2026 às 19h42",
+    "img_alt": "Card do Portal LivreSom com o balanço da Celesc das 19h42 de 28/12/2026: Regional Criciúma 1.777 unidades sem energia, Sombrio 58 e Balneário Gaivota 139; por município, Araranguá 1.446, Balneário Gaivota 139, Maracajá 99, Sombrio 58 e Criciúma 35",
+    "fonte_nome": "Painel oficial da Celesc (Informa Celesc), consulta de 28/12/2026 às 19h42",
+    "fontes": [
+      {
+        "titulo": "Informa Celesc — painel oficial de interrupções, Regional Criciúma, 28/12/2026 às 19h42",
+        "slug_curto": "CELESC2026-24"
+      }
+    ],
+    "corpo": [
+      "O painel oficial da Celesc, consultado às 19h42 desta segunda-feira (28), registra 139 unidades consumidoras sem energia em Balneário Gaivota, todas na Praia Jardim Ultramar, e 58 em Sombrio, todas na Vila Boa Esperança. Na Regional Criciúma, são 1.777 unidades sem energia, todas em desligamentos acidentais.",
+      "O maior número da regional está em Araranguá, com 1.446 unidades consumidoras sem energia. Na sequência aparecem Balneário Gaivota, com 139; Maracajá, com 99; Sombrio, com 58; e Criciúma, com 35. Somados, os cinco municípios exibidos no detalhamento regional fecham as 1.777 unidades da Regional Criciúma nesta fotografia das 19h42.",
+      "O quadro é bem diferente do boletim da noite de domingo (27), também consultado pelo Portal LivreSom: às 19h45 de domingo, a Regional Criciúma tinha 179 unidades sem energia, com 1 em Balneário Gaivota e 40 em Sombrio. De domingo para esta segunda-feira, o total regional passou de 179 para 1.777, Balneário Gaivota foi de 1 para 139 e Sombrio, de 40 para 58.",
+      "Em toda a área de concessão da Celesc, o painel das 19h42 mostra 5.807 unidades consumidoras sem energia — 5.792 em desligamentos acidentais e 15 em desligamentos programados —, o equivalente a 0,15% das 3.912.511 unidades atendidas pela companhia. Os números são a fotografia do momento da consulta e mudam conforme o fornecimento é restabelecido ou novas ocorrências são registradas.",
+      "Serviço — falta de energia ou fio caído: Celesc pelo 0800 048 0196. Em emergência, com risco de queda de árvore ou poste, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193. O Portal LivreSom atualizará o balanço no próximo boletim do painel oficial.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do painel oficial da Celesc. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo",
     "data": "2026-12-28",
     "hora": "18:00",
