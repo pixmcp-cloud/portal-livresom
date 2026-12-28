@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio",
+    "data": "2026-12-28",
+    "hora": "17:00",
+    "imagem": "ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 501,
+    "label": "Polícia · Araranguá · 28/12, 17:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.mp3",
+    "titulo": "Araranguá: Polícia Civil apreende mais de 400 gramas de cocaína enterrada em terreno baldio",
+    "subtitulo": "Droga fracionada em porções estava enterrada em área de vegetação e foi apreendida na manhã de Natal (25); investigação busca os responsáveis, segundo a Polícia Civil",
+    "resumo": "Polícia Civil de Araranguá apreendeu mais de 400 gramas de cocaína enterrada em terreno baldio na manhã de 25/12; caso foi divulgado nesta segunda (28)",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Terreno baldio com vegetação e terra escavada isolado por fita amarela, com dois agentes de polícia observando a área",
+    "fonte_nome": "Polícia Civil de Araranguá",
+    "fontes": [
+      {
+        "titulo": "Polícia Civil de Araranguá — apreensão de mais de 400 gramas de cocaína enterrada em terreno baldio, manhã de 25/12/2026",
+        "slug_curto": "ARARANGUA2026-02"
+      }
+    ],
+    "corpo": [
+      "A Polícia Civil de Araranguá apreendeu mais de 400 gramas de cocaína que estavam enterradas em um terreno baldio do município. A apreensão foi na manhã do dia de Natal, 25 de dezembro, e só foi divulgada nesta segunda-feira (28) pela Polícia Civil.",
+      "Segundo a Polícia Civil, agentes da Central de Plantão Policial, com coordenação do delegado Jorge Ghiraldo, localizaram a droga fracionada em diversas porções, enterrada em área de vegetação próxima a árvores, no terreno baldio. O bairro e o horário exato da apreensão não foram informados na divulgação oficial.",
+      "As investigações prosseguem para identificar os responsáveis pelo material apreendido, informou a Polícia Civil de Araranguá. Nenhum suspeito foi identificado na divulgação até o momento.",
+      "Serviço — denúncias sobre tráfico de drogas podem ser feitas à Polícia Civil pelo telefone 181, com sigilo garantido. Em emergência, ligue 190. O Portal LivreSom atualizará esta matéria se a Polícia Civil divulgar o bairro da apreensão ou a identificação de responsáveis.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Civil de Araranguá. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "criciuma-prf-escolta-menino-7-anos-transplante-rim-porto-alegre",
     "data": "2026-12-28",
     "hora": "16:00",
@@ -5750,9 +5796,9 @@
   },
   {
     "slug": "torres-justica-edital-ambulantes-orla-63-vagas-sem-cnpj-liminar",
-    "titulo": "Torres: Justiça manda prefeitura abrir edital para 63 vagas de ambulantes da orla sem exigência de CNPJ",
-    "subtitulo": "Liminar do juiz Andre Sühnel Dorneles, de terça-feira (22), dá 5 dias da notificação para o edital suplementar do veraneio, com gratuidade de alvará para MEI",
-    "resumo": "Justiça determina edital suplementar em Torres para 63 vagas remanescentes de ambulantes da orla, aceitando pessoa física sem CNPJ; prazo é de 5 dias da notificação",
+    "titulo": "Torres: 63 vagas para comércio ambulante na praia; veja como se inscrever a partir de terça (29)",
+    "subtitulo": "Edital nº 012/2026 saiu nesta segunda (28) e aceita pessoa física e jurídica; são 56 vagas para o comércio em geral e 7 para sorvetes e picolés, com atuação de 6 de fevereiro a 30 de abril de 2027",
+    "resumo": "Prefeitura de Torres abriu 63 vagas remanescentes para ambulantes na faixa de areia; inscrições online pelo 1Doc de 29/12 às 13h até 13/01 às 17h59, taxa de expediente de R$ 78,77",
     "cidade": "Torres",
     "cidade_key": "torres",
     "cidades_keys": [
@@ -5779,15 +5825,22 @@
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "torres-justica-edital-ambulantes-orla-63-vagas-sem-cnpj-liminar.mp3",
+    "audio": "torres-justica-edital-ambulantes-orla-63-vagas-sem-cnpj-liminar-v2.mp3",
     "corpo": [
-      "⏳ Validade deste serviço: a Prefeitura de Torres tem 5 dias, contados da notificação da liminar de terça-feira, 22/12/2026, para publicar o edital suplementar dos ambulantes da orla. Depois disso, confira a atualização mais recente.",
+      "⏳ Validade deste serviço: inscrições para as 63 vagas de comércio ambulante na faixa de areia de Torres das 13h de 29/12/2026 às 17h59 de 13/01/2027, pelo sistema 1Doc (Prefeitura de Torres). Depois dessa data, considere encerrado e confira a atualização mais recente.",
+      "Atualização — 28/12/2026, às 17h00: o edital saiu. A Prefeitura de Torres publicou nesta segunda-feira (28) o Edital de Chamamento Público nº 012/2026, com as 63 vagas remanescentes dos editais nº 06 e nº 07/2026 para o comércio ambulante itinerante na faixa de areia, cumprindo a determinação da Ação Civil Pública e aceitando pessoas físicas e jurídicas. São 56 vagas para o comércio em geral, com limite de uma vaga por pessoa ou empresa, e 7 vagas para empresas fabricantes de sorvetes e picolés. As autorizações valem de 6 de fevereiro a 30 de abril de 2027. As inscrições são exclusivamente online, pelo sistema 1Doc ou pelo aplicativo 1Doc Atendimento, direcionadas à Secretaria Municipal de Trabalho, Indústria e Comércio, das 13h desta terça-feira (29) até as 17h59 do dia 13 de janeiro de 2027; quem tiver dificuldade com o formato digital pode buscar auxílio presencial na secretaria, no 4º andar do Centro Administrativo, na Rua José Antônio Picoral, nº 79, no Centro. Para validar a participação, é preciso anexar toda a documentação exigida e quitar a taxa de expediente municipal de R$ 78,77 até o último dia do prazo. A análise documental será nos dias 14 e 15 de janeiro, com a lista de habilitados em 15 de janeiro; recursos até as 17h do dia 18, com resposta no mesmo dia; e, se houver mais candidatos habilitados que vagas em um mesmo grupo, o sorteio público será no dia 19 de janeiro, às 14h, com transmissão ao vivo pelo canal oficial da Prefeitura no YouTube. Os classificados pagam a taxa do alvará nos dias 20, 21 e 22 de janeiro — titulares enquadrados como MEI são dispensados das taxas municipais de alvará e licença —, o alvará sanitário e os documentos de funcionários do grupo de sorvetes e picolés devem ser entregues até 29 de janeiro, e a retirada dos alvarás será entre 3 e 5 de fevereiro. O edital completo, com as categorias e atividades contempladas, está no site oficial da Prefeitura, na aba de Editais. Dúvidas pelo telefone (51) 3626-9150, ramal 238, segunda-feira das 8h às 11h30 e das 13h às 19h, e de terça a sexta-feira das 13h às 19h, segundo a Prefeitura de Torres.",
       "A Justiça determinou que a Prefeitura de Torres publique um edital suplementar de chamamento público para preencher 63 vagas remanescentes de trabalhadores ambulantes itinerantes da orla marítima durante o período de veraneio, admitindo a participação de pessoas físicas, sem exigência de CNPJ. A decisão liminar, em regime de plantão, é do juiz de Direito Andre Sühnel Dorneles, de terça-feira (22), e dá prazo de 5 dias a partir da notificação para o cumprimento.",
       "A medida atende parcialmente a pedidos da Defensoria Pública do Estado, que entende que a restrição contraria garantias constitucionais do direito ao trabalho e questões socioeconômicas. As 63 vagas não foram reivindicadas em dois editais anteriores já concluídos — que não são afetados pela ordem judicial — e que traziam a cláusula de exigência de CNPJ dos interessados.",
       "Na decisão, o juiz observa que a lei municipal define comerciante ambulante como a pessoa natural ou jurídica que exerce atividade lícita e geradora de renda nas vias e logradouros públicos do município. Ao exigir exclusivamente CNPJ, o edital estabeleceu uma restrição que a lei não impõe, em aparente conflito com o princípio da legalidade administrativa. O magistrado também delimitou o alcance da liminar: ela não intervém nas vagas já ocupadas por credenciados de boa-fé, apenas nas 63 remanescentes que o próprio município reconheceu existirem após os dois chamamentos encerrados.",
       "O município ainda deve aplicar no edital a gratuidade das taxas de alvará e licença aos inscritos enquadrados como Microempreendedor Individual, o MEI, e fica proibido de apreender mercadorias ou equipamentos de ambulantes sem a lavratura e a entrega imediata de termo em duas vias, com a discriminação detalhada dos bens recolhidos. Cabe recurso da decisão.",
       "Serviço — onde: orla marítima de Torres. Quando: liminar de 22 de dezembro de 2026, com prazo de 5 dias da notificação para a prefeitura publicar o edital suplementar. Quanto: são 63 vagas remanescentes, com gratuidade de alvará e licença para MEI. Como o trabalhador acessa: aguardando a publicação do edital suplementar pela Prefeitura de Torres, que deverá aceitar pessoa física, sem CNPJ. O Portal LivreSom atualiza esta matéria quando o edital for publicado.",
       "Por Maikon Cristian — Portal LivreSom, com informações do Tribunal de Justiça do Rio Grande do Sul. Narração: repórter do Portal LivreSom."
+    ],
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Torres — Edital de Chamamento Público nº 012/2026, 63 vagas remanescentes para comércio ambulante na faixa de areia, 28/12/2026",
+        "slug_curto": "TORRES2026-09"
+      }
     ]
   },
   {

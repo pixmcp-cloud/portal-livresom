@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 28 Dec 2026 16:17:13 -0300</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:02:36 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Araranguá: Polícia Civil apreende mais de 400 gramas de cocaína enterrada em terreno baldio</title>
+<link>https://portal.livresom.com/noticias/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.html</guid>
+<pubDate>Mon, 28 Dec 2026 17:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Polícia</category>
+<category>Araranguá</category>
+<description>Droga fracionada em porções estava enterrada em área de vegetação e foi apreendida na manhã de Natal (25); investigação busca os responsáveis, segundo a Polícia Civil. A Polícia Civil de Araranguá apreendeu mais de 400 gramas de cocaína que estavam enterradas em um terreno baldio do município. A apreensão foi na manhã do dia de Natal, 25 de dezembro, e só foi divulgada nesta segunda-feira (28) pela Polícia Civil.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.webp" length="145622" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Criciúma: PRF escolta menino de 7 anos até Porto Alegre e ele chega a tempo para transplante de rim</title>
 <link>https://portal.livresom.com/noticias/criciuma-prf-escolta-menino-7-anos-transplante-rim-porto-alegre.html</link>
@@ -599,18 +611,6 @@
 <description>Lei nº 637/2026 ratifica alteração do consórcio de saúde e inclui teleatendimento e teleorientação entre as finalidades. Ermo deu um passo para levar a saúde digital aos moradores. A Lei nº 637/2026, sancionada no dia 22 de dezembro e em vigor desde a publicação nesta quinta-feira (24), ratifica a quarta alteração do contrato do CISAMREC, o consórcio intermunicipal de saúde da região. Com a mudança, o consórcio passa a ter entre suas finalidades disponibilizar, operacionalizar, gerenciar e intermediar soluções digitais de saúde para os municípios consorciados.</description>
 <enclosure url="https://portal.livresom.com/images/ermo-lei-637-cisamrec-saude-digital-telemedicina-20261224-real-v2.webp" length="112528" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ermo-lei-637-cisamrec-saude-digital-telemedicina-20261224-real-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Pórtico de Timbé do Sul terá iluminação cênica em 2027; cabeamento começou na véspera de Natal</title>
-<link>https://portal.livresom.com/noticias/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285.html</guid>
-<pubDate>Thu, 24 Dec 2026 09:23:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Cidade</category>
-<category>Timbé do Sul</category>
-<description>Obra na BR-285 custa R$ 119,9 mil, com R$ 100 mil de emenda do deputado Pepê Colaço e R$ 19,9 mil do município. O pórtico de entrada de Timbé do Sul, às margens da BR-285, começou a receber a instalação da iluminação cênica nesta quarta-feira (23), véspera de Natal. Nesta primeira etapa, a empresa Ilustre Materiais Elétricos Ltda. faz a passagem do cabeamento elétrico, acompanhada pela Secretaria Municipal de Turismo, Esporte e Cultura. A previsão da Prefeitura é que o pórtico ganhe o novo visual em 2027.</description>
-<enclosure url="https://portal.livresom.com/images/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285-20261224.webp" length="136906" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/timbe-do-sul-portico-iluminacao-cenica-2027-cabeamento-br-285-20261224.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:00:00-03:00</news:publication_date>
+      <news:title>Araranguá: Polícia Civil apreende mais de 400 gramas de cocaína enterrada em terreno baldio</news:title>
+      <news:keywords>Araranguá, Polícia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/criciuma-prf-escolta-menino-7-anos-transplante-rim-porto-alegre.html</loc>
     <news:news>
       <news:publication>
@@ -358,18 +370,6 @@
       <news:publication_date>2026-12-26T18:45:00-03:00</news:publication_date>
       <news:title>EXTRA SC — Içara: homem de cerca de 25 anos morre após passar mal e desmaiar na rua neste sábado (26)</news:title>
       <news:keywords>Içara (SC), Extra SC</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota: PM cumpre mandado de prisão civil durante rondas neste sábado (26)</news:title>
-      <news:keywords>Balneário Gaivota, Segurança</news:keywords>
     </news:news>
   </url>
 </urlset>

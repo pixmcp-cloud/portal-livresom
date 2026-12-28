@@ -2168,8 +2168,8 @@
     "src": "/audios/torres-jet-waves-sul-americano-praia-dos-molhes-19-20-dezembro-v3.mp3"
   },
   "torres-justica-edital-ambulantes-orla-63-vagas-sem-cnpj-liminar": {
-    "seconds": 167.868,
-    "src": "/audios/torres-justica-edital-ambulantes-orla-63-vagas-sem-cnpj-liminar.mp3"
+    "seconds": 154.855,
+    "src": "/audios/torres-justica-edital-ambulantes-orla-63-vagas-sem-cnpj-liminar-v2.mp3"
   },
   "torres-mediacao-trt-ibsaude-passivo-5-milhoes-medicos-hospital": {
     "seconds": 114.032,
@@ -2402,5 +2402,9 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
+  },
+  "ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio": {
+    "seconds": 77.312,
+    "src": "/audios/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.mp3"
   }
 }
