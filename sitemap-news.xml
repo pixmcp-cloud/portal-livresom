@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-cdl-sorteio-natal-premiado-quarta-30-dezembro-16h-scooters-bikes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:17:00-03:00</news:publication_date>
+      <news:title>Araranguá: CDL sorteia 15 scooters e 10 bicicletas elétricas do Natal Premiado nesta quarta (30), às 16h</news:title>
+      <news:keywords>Araranguá, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo.html</loc>
     <news:news>
       <news:publication>
@@ -104,7 +116,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T06:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota faz 31 anos nesta terça (29) com bolo de 31 metros na Beira-Mar; veja a programação até o Réveillon</news:title>
+      <news:title>Balneário Gaivota celebra 31 anos nesta terça (29) com bolo de 31 metros e show da GDO; veja o balanço de obras</news:title>
       <news:keywords>Balneário Gaivota, Cidades</news:keywords>
     </news:news>
   </url>
