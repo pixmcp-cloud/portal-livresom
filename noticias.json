@@ -20879,6 +20879,10 @@
     "imagem_credito": "Foto: MPRS / divulgação",
     "imagem_tipo": "foto",
     "corpo": [
+      "Atualização — 28/12/2026 hr20:00: a Prefeitura de Torres divulgou nesta segunda-feira (28) o mapa de bloqueios de trânsito na orla e no Centro para o Réveillon 2026/2027. As interdições temporárias começam às 2h de quinta-feira (31 de dezembro) e seguem até as 8h de sexta-feira (1º de janeiro). Durante todo o período, apenas residentes terão permissão para circular de veículo pelas vias bloqueadas, segundo a Prefeitura.",
+      "Os pontos de bloqueio em cruzamentos serão: Rua Firmino Torelli com Avenida Beira-Mar; Rua Dom Pedro II com Avenida Beira-Mar; Rua Aragão Bozano com Avenida Beira-Mar; Rua Osvaldo Aranha com Avenida Beira-Mar; Rua Leonardo Truda com Avenida Beira-Mar; Rua Alexandrino de Alencar com Avenida Beira-Mar; Rua General Firmino Paim com Avenida Beira-Mar; e Rua Almirante Barroso com Avenida Ernesto Alves.",
+      "Também haverá bloqueios de acesso na Rua Desembargador Vieira Pires com Avenida Beira-Mar; na Rua Borges de Medeiros com Rua José Antônio Picoral; na Rua XV de Novembro com Rua José Antônio Picoral; na Rua Marechal Deodoro com Rua XV de Novembro; na Rua XV de Novembro com Avenida Beira-Mar; e no acesso ao Morro do Farol pela Rua Alferes Ferreira Porto.",
+      "Serviço — onde: orla e Centro de Torres (RS), nos cruzamentos e acessos listados acima; quando: das 2h de 31 de dezembro de 2026 às 8h de 1º de janeiro de 2027; quem circula: apenas residentes nas vias bloqueadas; como se deslocar: a Prefeitura orienta consultar o mapa oficial dos bloqueios antes de sair de casa, planejar rotas alternativas e respeitar a sinalização local. A programação completa dos shows dos dias 30 e 31 segue na atualização abaixo.",
       "Atualização — 26/12/2026 hr22:00: a Prefeitura de Torres divulgou neste sábado (26) a programação completa do Réveillon Torres 2027, com dois dias de shows à beira-mar. Na quarta-feira (30 de dezembro), as atrações são Claus e Vanessa, DJ Rômulo Guedes, Go Back, Indústria Nacional e DJ Jeff Dubs. Na quinta-feira (31 de dezembro), o grande show da virada será de Os Paralamas do Sucesso, acompanhado de DJ Henrique Matos, Night Glow com Balões, Banda dos 80 e Cardoso DJ, segundo a Prefeitura de Torres.",
       "Serviço — onde: à beira-mar de Torres (RS), na Praia Grande; quando: quarta-feira (30 de dezembro) e quinta-feira (31 de dezembro); mais informações no site oficial da Prefeitura de Torres, torres.rs.gov.br. A queima de fogos da virada terá 15 minutos, sem estampido e com limite de 100 decibéis, conforme as regras publicadas abaixo.",
       "Matéria original de 11 de dezembro, preservada abaixo:",
@@ -20893,10 +20897,20 @@
     "secao": "grid",
     "ordem": 17.995,
     "img_alt": "Réveillon de Torres terá Paralamas do Sucesso e fogos sem estampido, com limite de 100 decibéis",
-    "label": "Eventos · Torres · 11/12, 18:00 · atualizado às 22:00 de 26/12",
+    "label": "Eventos · Torres · 11/12, 18:00 · atualizado às 20:00 de 28/12",
     "data_cat": "",
     "data_city": "",
-    "audio": "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v2.mp3"
+    "audio": "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v3.mp3",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Torres: programação completa do Réveillon Torres 2027, dias 30 e 31 de dezembro, 26/12/2026",
+        "slug_curto": "REVEILLON2026-04"
+      },
+      {
+        "titulo": "Prefeitura de Torres: mapa de bloqueios de trânsito na orla e no Centro para o Réveillon 2026/2027, 28/12/2026",
+        "slug_curto": "REVEILLON2026-05"
+      }
+    ]
   },
   {
     "slug": "crise-banana-preco-50-centavos-emergencia-extremo-sul",
