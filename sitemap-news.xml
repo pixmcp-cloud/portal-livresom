@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota: lixeira cheia e praia limpa marcam o domingo (27) de sol no último fim de semana do ano</news:title>
+      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-motocicleta-sai-pista-estrada-mar-km-79-dois-feridos-26-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:00:00-03:00</news:publication_date>
+      <news:title>Torres: motocicleta sai da pista na Estrada do Mar (ERS-389) e homem e mulher ficam feridos na madrugada de sábado (26)</news:title>
+      <news:keywords>Torres, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon.html</loc>
     <news:news>
       <news:publication>
