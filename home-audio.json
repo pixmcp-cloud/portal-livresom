@@ -143,13 +143,25 @@
     "seconds": 61.526,
     "src": "/audios/ararangua-museu-historico-exposicao-memorias-que-o-tempo-guardou.mp3"
   },
+  "ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos": {
+    "seconds": 61.704,
+    "src": "/audios/ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos.mp3"
+  },
   "ararangua-operacao-quinta-roda-prf-carretas-adulteradas": {
     "seconds": 84.368,
     "src": "/audios/ararangua-operacao-quinta-roda-prf-carretas-adulteradas.mp3"
   },
+  "ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica": {
+    "seconds": 76.164,
+    "src": "/audios/ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica.mp3"
+  },
   "ararangua-pm-prende-condenado-64-anos-estupro-vulneravel-lagoao": {
     "seconds": 64.595,
     "src": "/audios/ararangua-pm-prende-condenado-64-anos-estupro-vulneravel-lagoao.mp3"
+  },
+  "ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio": {
+    "seconds": 77.312,
+    "src": "/audios/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.mp3"
   },
   "ararangua-policia-civil-alerta-golpe-falso-gerente-banco-como-se-proteger": {
     "seconds": 95.069,
@@ -206,6 +218,10 @@
   "arroio-do-silva-fogos-com-estampido-proibidos-lei-1214-multa-5-mil": {
     "seconds": 130.362,
     "src": "/audios/arroio-do-silva-fogos-com-estampido-proibidos-lei-1214-multa-5-mil-v2.mp3"
+  },
+  "arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro": {
+    "seconds": 86.301,
+    "src": "/audios/arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro.mp3"
   },
   "arroio-do-silva-prefeitura-horarios-fim-de-ano-natal-aniversario": {
     "seconds": 64.985,
@@ -287,9 +303,17 @@
     "seconds": 141.68,
     "src": "/audios/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.mp3"
   },
+  "balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras": {
+    "seconds": 105.409,
+    "src": "/audios/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.mp3"
+  },
   "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro": {
     "seconds": 47.714,
     "src": "/audios/balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v3.mp3"
+  },
+  "balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba": {
+    "seconds": 65.743,
+    "src": "/audios/balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba.mp3"
   },
   "balneario-gaivota-ata-1-35-milhao-manutencao-predios-publicos": {
     "seconds": 122.476,
@@ -330,6 +354,10 @@
   "balneario-gaivota-codigo-sanitario-lei-1490-2026-multas-vigencia-abril-2027": {
     "seconds": 128.8,
     "src": "/audios/balneario-gaivota-codigo-sanitario-lei-1490-2026-multas-vigencia-abril-2027.mp3"
+  },
+  "balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia": {
+    "seconds": 53.733,
+    "src": "/audios/balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia.mp3"
   },
   "balneario-gaivota-dengue-ultima-forca-tarefa-2026-santa-fe-2-criadouros-larvas": {
     "seconds": 143.593,
@@ -423,6 +451,10 @@
     "seconds": 111.117,
     "src": "/audios/balneario-gaivota-sem-marcacao-acibg-comercio-associativismo-quinta-20h-v3.mp3"
   },
+  "balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro": {
+    "seconds": 82.289,
+    "src": "/audios/balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.mp3"
+  },
   "balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027": {
     "seconds": 187.125,
     "src": "/audios/balneario-gaivota-sombrio-minha-casa-minha-vida-juros-menores-teto-maior-2027.mp3"
@@ -490,6 +522,10 @@
   "bom-dia-amesc-2026-12-28": {
     "seconds": 349.851,
     "src": "/audios/bom-dia-amesc-2026-12-28.mp3"
+  },
+  "bom-dia-amesc-2026-12-29": {
+    "seconds": 117.975,
+    "src": "/audios/bom-dia-amesc-2026-12-29.mp3"
   },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
@@ -1047,6 +1083,10 @@
     "seconds": 82.244,
     "src": "/audios/jacinto-machado-orcamento-2027-92-milhoes-lei-1055.mp3"
   },
+  "jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026": {
+    "seconds": 52.55,
+    "src": "/audios/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.mp3"
+  },
   "jacinto-machado-prefeitura-horario-fim-de-ano-7h-13h-fechada-natal-reveillon": {
     "seconds": 96.845,
     "src": "/audios/jacinto-machado-prefeitura-horario-fim-de-ano-7h-13h-fechada-natal-reveillon.mp3"
@@ -1130,6 +1170,10 @@
   "maracaja-leilao-prefeitura": {
     "seconds": 78.297,
     "src": "/audios/maracaja-leilao-prefeitura-v2.mp3"
+  },
+  "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo": {
+    "seconds": 171.99,
+    "src": "/audios/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.mp3"
   },
   "maracaja-pavimentacao-rodovia-esmeraldina-teixeira-simoes-espigao-da-toca": {
     "seconds": 108.018,
@@ -1300,8 +1344,8 @@
     "src": "/audios/natal-sombrio-gaivota-cdl-horario-comercio-programacao-domingo-v4.mp3"
   },
   "natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara": {
-    "seconds": 154.432,
-    "src": "/audios/natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara-v2.mp3"
+    "seconds": 75.996,
+    "src": "/audios/natal-sombrio-gaivota-contratos-decoracao-shows-brusque-capivara-v3.mp3"
   },
   "natal-sombrio-rua-coberta-papai-noel-familias": {
     "seconds": 119.222,
@@ -1318,6 +1362,10 @@
   "nota-fiscal-aluguel-2027-criciuma-orientacao": {
     "seconds": 67.56,
     "src": "/audios/nota-fiscal-aluguel-2027-criciuma-orientacao.mp3"
+  },
+  "nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro": {
+    "seconds": 46.051,
+    "src": "/audios/nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro.mp3"
   },
   "novos-caminhos-60-jovens": {
     "seconds": 34.36,
@@ -1620,8 +1668,8 @@
     "src": "/audios/reveillon-gaivota-tres-dias.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
-    "seconds": 71.338,
-    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v2.mp3"
+    "seconds": 81.907,
+    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v3.mp3"
   },
   "robalo-master-torres-igor-dal-pont-52-atletas-mampituba": {
     "seconds": 110.52,
@@ -1711,6 +1759,10 @@
     "seconds": 62.273,
     "src": "/audios/santa-rosa-do-sul-ponto-facultativo-24-31-dezembro-decreto-188.mp3"
   },
+  "santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro": {
+    "seconds": 45.939,
+    "src": "/audios/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.mp3"
+  },
   "sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam": {
     "seconds": 123.345,
     "src": "/audios/sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam.mp3"
@@ -1790,6 +1842,10 @@
   "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro": {
     "seconds": 165.032,
     "src": "/audios/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro-v19.mp3"
+  },
+  "sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes": {
+    "seconds": 85.569,
+    "src": "/audios/sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.mp3"
   },
   "sombrio-agua-pressao-reduzida-bairros-quinta-sexta-melhorias-rede": {
     "seconds": 91.388,
@@ -1906,6 +1962,10 @@
   "sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro": {
     "seconds": 147.403,
     "src": "/audios/sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.mp3"
+  },
+  "sombrio-fiat-palio-vermelho-furtado-januaria-madrugada-terca-29-dezembro": {
+    "seconds": 46.571,
+    "src": "/audios/sombrio-fiat-palio-vermelho-furtado-januaria-madrugada-terca-29-dezembro.mp3"
   },
   "sombrio-gaivota-prazos-justica-suspensos-20-dezembro-20-janeiro-tjsc": {
     "seconds": 154.97,
@@ -2083,6 +2143,10 @@
     "seconds": 94.543,
     "src": "/audios/timbe-do-sul-tragedia-figueira-bordignon-31-anos-16-vitimas-memorial.mp3"
   },
+  "timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias": {
+    "seconds": 78.991,
+    "src": "/audios/timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias.mp3"
+  },
   "timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias": {
     "seconds": 95.348,
     "src": "/audios/timbe-do-sul-vigilancia-sanitaria-fiscaliza-terrenos-mato-alto-prazo-30-dias.mp3"
@@ -2102,6 +2166,10 @@
   "torres-biblioteca-janela-quatro-pracas-inauguradas-papai-noel": {
     "seconds": 105.497,
     "src": "/audios/torres-biblioteca-janela-quatro-pracas-inauguradas-papai-noel.mp3"
+  },
+  "torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal": {
+    "seconds": 65.667,
+    "src": "/audios/torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal.mp3"
   },
   "torres-camara-aprova-tarifa-zero-onibus-subsidio-2027": {
     "seconds": 107.14,
@@ -2402,73 +2470,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio": {
-    "seconds": 77.312,
-    "src": "/audios/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.mp3"
-  },
-  "arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro": {
-    "seconds": 86.301,
-    "src": "/audios/arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro.mp3"
-  },
-  "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo": {
-    "seconds": 171.99,
-    "src": "/audios/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.mp3"
-  },
-  "balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro": {
-    "seconds": 82.289,
-    "src": "/audios/balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.mp3"
-  },
-  "balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia": {
-    "seconds": 53.733,
-    "src": "/audios/balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia.mp3"
-  },
-  "balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba": {
-    "seconds": 65.743,
-    "src": "/audios/balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba.mp3"
-  },
-  "balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras": {
-    "seconds": 105.409,
-    "src": "/audios/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.mp3"
-  },
-  "ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica": {
-    "seconds": 76.164,
-    "src": "/audios/ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica.mp3"
-  },
-  "santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro": {
-    "seconds": 45.939,
-    "src": "/audios/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.mp3"
-  },
-  "bom-dia-amesc-2026-12-29": {
-    "seconds": 117.975,
-    "src": "/audios/bom-dia-amesc-2026-12-29.mp3"
-  },
-  "torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal": {
-    "seconds": 65.667,
-    "src": "/audios/torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal.mp3"
-  },
-  "jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026": {
-    "seconds": 52.55,
-    "src": "/audios/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.mp3"
-  },
-  "sombrio-fiat-palio-vermelho-furtado-januaria-madrugada-terca-29-dezembro": {
-    "seconds": 46.571,
-    "src": "/audios/sombrio-fiat-palio-vermelho-furtado-januaria-madrugada-terca-29-dezembro.mp3"
-  },
-  "ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos": {
-    "seconds": 61.704,
-    "src": "/audios/ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos.mp3"
-  },
-  "nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro": {
-    "seconds": 46.051,
-    "src": "/audios/nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro.mp3"
-  },
-  "sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes": {
-    "seconds": 85.569,
-    "src": "/audios/sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.mp3"
-  },
-  "timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias": {
-    "seconds": 78.991,
-    "src": "/audios/timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias.mp3"
   }
 }
