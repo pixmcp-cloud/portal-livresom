@@ -528,16 +528,4 @@
       <news:keywords>Passo de Torres, Curiosidades</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-notificacao-multa-transito-eletronica-1-janeiro-2027-cnh-brasil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:00:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota: notificação de multa de trânsito vira eletrônica em 1º de janeiro de 2027, veja como consultar no CNH do Brasil</news:title>
-      <news:keywords>Sombrio, Trânsito</news:keywords>
-    </news:news>
-  </url>
 </urlset>
