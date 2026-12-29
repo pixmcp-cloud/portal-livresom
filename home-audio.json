@@ -172,8 +172,8 @@
     "src": "/audios/ararangua-telemedicina-unidades-saude-fechadas-24-25-30-31-dezembro.mp3"
   },
   "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil": {
-    "seconds": 61.53,
-    "src": "/audios/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v4.mp3"
+    "seconds": 56.772,
+    "src": "/audios/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v5.mp3"
   },
   "arroio-do-silva-1-moto-verao-30-janeiro-2027-centro": {
     "seconds": 47.152,
@@ -288,8 +288,8 @@
     "src": "/audios/balneario-gaivota-2-hard-roia-enduro-19-20-dezembro-estadio-domingos-silva.mp3"
   },
   "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro": {
-    "seconds": 68.971,
-    "src": "/audios/balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v2.mp3"
+    "seconds": 47.714,
+    "src": "/audios/balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v3.mp3"
   },
   "balneario-gaivota-ata-1-35-milhao-manutencao-predios-publicos": {
     "seconds": 122.476,
@@ -1816,8 +1816,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 67.306,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v5.mp3"
+    "seconds": 66.819,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v6.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2438,5 +2438,13 @@
   "santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro": {
     "seconds": 45.939,
     "src": "/audios/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.mp3"
+  },
+  "bom-dia-amesc-2026-12-29": {
+    "seconds": 117.975,
+    "src": "/audios/bom-dia-amesc-2026-12-29.mp3"
+  },
+  "torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal": {
+    "seconds": 65.667,
+    "src": "/audios/torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal.mp3"
   }
 }

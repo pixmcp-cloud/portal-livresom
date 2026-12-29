@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-29.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: terça (29) com temporais de manhã e à tarde/noite em Sombrio e Balneário Gaivota e festa dos 31 anos da Gaivota — 29/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:00:00-03:00</news:publication_date>
+      <news:title>Torres: Brigada Militar apreende R$ 29 milhões em tirzepatida no Posto Fiscal, maior apreensão do RS</news:title>
+      <news:keywords>Torres, Segurança</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html</loc>
     <news:news>
       <news:publication>
@@ -418,30 +442,6 @@
       <news:publication_date>2026-12-27T09:00:00-03:00</news:publication_date>
       <news:title>Criciúma: frentista é assaltado por quatro homens em posto na Próspera na madrugada deste domingo (27)</news:title>
       <news:keywords>Criciúma, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-27.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: domingo (27) instável, com temporal à tarde em Sombrio e Balneário Gaivota e pico de retorno na BR-101 — 27/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/resumo-do-dia-2026-12-26.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T22:35:00-03:00</news:publication_date>
-      <news:title>Resumo do Dia — sábado (26/12/2026): Giassi desaba em Sombrio, vendaval em Araranguá e Gaivota com 234 sem luz</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>

@@ -35,6 +35,108 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-29",
+    "data": "2026-12-29",
+    "hora": "06:00",
+    "imagem": "bom-dia-amesc-2026-12-29.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 511,
+    "label": "Serviço · Sombrio · 29/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "bom-dia-amesc-2026-12-29.mp3",
+    "titulo": "Bom dia, AMESC: terça (29) com temporais de manhã e à tarde/noite em Sombrio e Balneário Gaivota e festa dos 31 anos da Gaivota — 29/12",
+    "subtitulo": "Defesa Civil prevê tempo instável e risco moderado a pontualmente alto hoje, calor perto de 38°C na quarta (30) e frente fria na virada; Gaivota faz 31 anos com bolo de 31 metros às 19h30 na Terceira Avenida",
+    "resumo": "Terça (29) em Sombrio e Balneário Gaivota: temporais de manhã e à tarde/noite, máxima em torno de 30°C, festa dos 31 anos da Gaivota às 19h30, Ira! no Arroio do Silva e horóscopo de Madame Astra",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de terça-feira, 29 de dezembro de 2026, às 6h",
+    "fonte_nome": "Defesa Civil de Santa Catarina e prefeituras de Balneário Gaivota, Balneário Arroio do Silva e Santa Rosa do Sul",
+    "fontes": [
+      {
+        "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 363/2026, 29/12/2026 às 5h",
+        "slug_curto": "TEMPO2026-38"
+      },
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — 31 anos hoje: festa às 19h30 na Terceira Avenida, bolo de 31 metros e GDO & DJ Cardoso, 28/12/2026",
+        "slug_curto": "GAIVOTA2026-10"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste serviço: terça-feira, 29/12/2026. A previsão da Defesa Civil de Santa Catarina nº 363/2026, das 5h de hoje, vale para hoje e os próximos dias; a festa dos 31 anos de Balneário Gaivota é hoje às 19h30, na Terceira Avenida. Depois disso, confira a atualização mais recente.",
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta terça-feira, 29 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+      "Tempo: segundo a Defesa Civil de Santa Catarina, na previsão nº 363/2026 elaborada às 5h de hoje, a terça-feira é de tempo instável em todo o estado, com chuva a qualquer momento e temporais mais intensos no início da manhã e entre a tarde e a noite. O risco é moderado a pontualmente alto para alagamentos, queda de galhos e árvores, danos na rede elétrica e destelhamentos, com máxima em torno de 30°C. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
+      "Na quarta-feira (30), ainda segundo a Defesa Civil, o calor aperta no Litoral Sul, com rajadas de vento de 50 a 70 quilômetros por hora e máxima se aproximando de 38°C. Na quinta-feira (31), uma frente fria traz chuva e temporais, cessando até a metade da noite, com máximas de até 30°C — é o panorama da virada do ano para quem vai passar o Réveillon na praia.",
+      "Agenda de hoje em Balneário Gaivota: o município completa 31 anos e a festa de aniversário é hoje, às 19h30, na Terceira Avenida, com o bolo de 31 metros e show de GDO e DJ Cardoso, gratuito, segundo a Prefeitura. Hoje é feriado municipal: Prefeitura, unidades de saúde da família, transporte de pacientes e farmácias municipais fechados, com a SHE atendendo das 8h às 17h e emergência pelo 192. Como há risco de temporal à tarde e à noite, o Portal LivreSom volta a conferir a manutenção da festa no fim da tarde.",
+      "Também hoje: Balneário Arroio do Silva comemora 31 anos com show nacional da banda Ira! na Praça Central, e Santa Rosa do Sul apresenta a prestação de contas de 2026 às 16h, no auditório da Prefeitura, com entrega de R$ 10 milhões em ordens de serviço. As duas matérias completas estão no Portal LivreSom.",
+      "Manchetes da madrugada: em Torres, a Brigada Militar apreendeu cerca de R$ 29 milhões em tirzepatida no Posto Fiscal, a maior apreensão do produto já registrada no Rio Grande do Sul, segundo a corporação — a matéria completa sai nesta edição. Em Araranguá, a Defesa Civil municipal atualizou o balanço do vendaval de sábado (26) para oito casas destelhadas, com moradores que ficaram até 40 horas sem luz.",
+      "Horóscopo: as previsões de Madame Astra para esta terça-feira, com os 12 signos, já estão na página do horóscopo do Portal LivreSom, junto com as de amanhã, quarta-feira (30).",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina e das prefeituras de Balneário Gaivota, Balneário Arroio do Silva e Santa Rosa do Sul. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal",
+    "data": "2026-12-29",
+    "hora": "06:00",
+    "imagem": "torres-apreensao-tirzepatida-posto-fiscal-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 510,
+    "label": "Segurança · Torres · 29/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal.mp3",
+    "titulo": "Torres: Brigada Militar apreende R$ 29 milhões em tirzepatida no Posto Fiscal, maior apreensão do RS",
+    "subtitulo": "Cerca de 66 mil ampolas e 550 canetas injetáveis de origem paraguaia, sem autorização no Brasil, estavam em caminhão abordado pelo GAFF na manhã de domingo (27); condutor de 43 anos foi preso",
+    "resumo": "Brigada Militar apreende no Posto Fiscal de Torres cerca de 66 mil ampolas de tirzepatida e 550 canetas, avaliadas em cerca de R$ 29 milhões; condutor de 43 anos foi preso e o material foi à Polícia Federal",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Mesa de apreensão com caixas de medicamentos e canetas injetáveis, caminhão baú aberto e scooters elétricas em posto fiscal de rodovia",
+    "fonte_nome": "Brigada Militar do Rio Grande do Sul, 28/12/2026",
+    "fontes": [
+      {
+        "titulo": "Brigada Militar do Rio Grande do Sul — apreensão de aproximadamente R$ 29 milhões em medicamentos para emagrecer em Torres, 28/12/2026",
+        "slug_curto": "TORRES2026-10"
+      }
+    ],
+    "corpo": [
+      "A Brigada Militar apreendeu cerca de R$ 29 milhões em medicamentos para emagrecer no Posto Fiscal de Torres, no Litoral Norte gaúcho, na manhã de domingo (27). Segundo a Brigada Militar, é a maior apreensão de tirzepatida já registrada no Rio Grande do Sul.",
+      "Ao todo, segundo a corporação, foram apreendidas cerca de 66 mil ampolas de tirzepatida e 550 canetas injetáveis. Os produtos são de origem paraguaia e não possuem autorização para comercialização no Brasil. A tirzepatida é um dos princípios ativos presentes nas chamadas canetas emagrecedoras, utilizadas no tratamento do diabetes tipo 2 e da obesidade.",
+      "A ação ocorreu quando policiais militares do Grupamento de Apoio à Fiscalização Fazendária, o GAFF, abordaram um caminhão conduzido por um homem de 43 anos, segundo a Brigada Militar. Durante a fiscalização, os medicamentos foram localizados no compartimento de carga do veículo.",
+      "Além dos medicamentos, segundo a corporação, foram apreendidas 20 scooters elétricas, diversos móveis, um telefone celular e um notebook. O condutor foi preso e o material apreendido foi encaminhado à Polícia Federal para os procedimentos legais. O homem é suspeito e tem direito à presunção de inocência até decisão definitiva da Justiça.",
+      "Alerta ao morador: medicamento sem autorização de comercialização no Brasil não deve ser comprado nem utilizado, pois não há garantia de origem, conservação e segurança do produto.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Brigada Militar do Rio Grande do Sul. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro",
     "data": "2026-12-28",
     "hora": "21:29",
@@ -774,13 +876,13 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 494,
-    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 21:00 de 28/12",
+    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 06:00 de 29/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v5.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v6.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
     "subtitulo": "Defesa Civil, Epagri/Ciram e Piter Scheuer concordam no calor forte de quarta, com tetos diferentes; virada deve ser de tempo seco predominante, com pancadas isoladas",
     "resumo": "Calor forte na quarta (30) em Sombrio e Balneário Gaivota, com máximas de até 39°C pela Epagri/Ciram; virada do ano com tempo seco predominante e pancadas isoladas",
@@ -823,9 +925,16 @@
       {
         "titulo": "INMET — aviso laranja (perigo) de tempestade para terça-feira (29) no Sul e no Oeste de SC, válido das 0h às 23h59",
         "slug_curto": "TEMPO2026-37"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 363/2026, 29/12/2026 às 5h",
+        "slug_curto": "TEMPO2026-38"
       }
     ],
     "corpo": [
+      "Atualização — 29/12/2026 hr06:00: a Defesa Civil de Santa Catarina, na previsão nº 363/2026 elaborada às 5h desta terça-feira (29), prevê tempo instável em todo o estado, com chuva a qualquer momento e temporais mais intensos no início da manhã e entre a tarde e a noite. O risco é moderado a pontualmente alto para alagamentos, queda de galhos e árvores, danos na rede elétrica e destelhamentos, com máxima em torno de 30°C nesta terça-feira.",
+      "Na quarta-feira (30), segundo a previsão nº 363/2026 da Defesa Civil, as rajadas de vento chegam a 50 a 70 quilômetros por hora e a máxima se aproxima de 38°C no Litoral Sul — valor atualizado em relação aos cerca de 39°C citados nas previsões anteriores desta matéria. Na quinta-feira (31), uma frente fria traz chuva e temporais, cessando até a metade da noite, com máximas de até 30°C na virada do ano.",
+      "Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193. O histórico desta matéria, com as previsões anteriores, segue abaixo.",
       "Atualização — 28/12/2026 hr21:00: o Instituto Nacional de Meteorologia (INMET) elevou para laranja (perigo) o alerta de tempestade desta terça-feira (29) para o Sul de Santa Catarina, incluindo Sombrio e Balneário Gaivota, e para o Oeste Catarinense. O alerta laranja vale das 0h às 23h59 de terça-feira (29). Segundo o INMET, são esperados chuva de 30 a 60 milímetros por hora ou de 50 a 100 milímetros no dia, ventos de 60 a 100 quilômetros por hora e queda de granizo, com risco de corte de energia elétrica, queda de árvores e alagamentos.",
       "Nesta segunda-feira (28) e na quarta-feira (30), a região segue em alerta amarelo (perigo potencial) de tempestade, segundo o INMET. A orientação em rajadas de vento é não se abrigar debaixo de árvores, não estacionar veículos perto de torres de transmissão e placas de propaganda e, se possível, desligar aparelhos elétricos. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "A previsão de calor forte para a quarta-feira (30) e o panorama da virada do ano seguem na matéria abaixo.",
@@ -1231,20 +1340,26 @@
       {
         "titulo": "Prefeitura de Balneário Gaivota — 31 anos de emancipação, festa gratuita e balanço de obras de 2026, 28/12/2026",
         "slug_curto": "GAIVOTA2026-05"
+      },
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — 31 anos hoje: festa às 19h30 na Terceira Avenida, bolo de 31 metros e GDO & DJ Cardoso, 28/12/2026",
+        "slug_curto": "GAIVOTA2026-10"
       }
     ],
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
     "ordem": 486,
-    "label": "Cidades · Balneário Gaivota · 28/12, 06:00",
+    "label": "Cidades · Balneário Gaivota · 28/12, 06:00 · atualizado às 06:00 de 29/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v2.mp3",
+    "audio": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v3.mp3",
     "corpo": [
+      "Atualização — 29/12/2026 hr06:00: é hoje. Balneário Gaivota completa 31 anos nesta terça-feira (29) e a festa de aniversário começa às 19h30, na Terceira Avenida, com o bolo de 31 metros e show de GDO e DJ Cardoso, gratuito, segundo a Prefeitura. Divulgações anteriores citavam a Avenida Beira-Mar e apenas a banda GDO; a programação oficial mais recente confirma a Terceira Avenida e GDO e DJ Cardoso.",
+      "A Defesa Civil de Santa Catarina prevê risco de temporal entre a tarde e a noite desta terça-feira. O Portal LivreSom volta a conferir no fim da tarde, por volta das 18h, se a festa está mantida no horário e no local anunciados. Hoje é feriado municipal: Prefeitura, unidades de saúde da família, transporte de pacientes e farmácias municipais fechados, com a SHE atendendo das 8h às 17h e emergência pelo 192.",
       "⏳ Validade deste serviço: festa de aniversário na terça-feira, 29/12/2026, às 19h30, no palco da Terceira Avenida, em Balneário Gaivota, segundo a Prefeitura. Depois disso, confira a atualização mais recente.",
       "Balneário Gaivota comemora nesta terça-feira (29) os 31 anos de emancipação político-administrativa com celebração aberta ao público às 19h30, no palco da Terceira Avenida. A festa, gratuita, terá homenagens, o tradicional bolo de 31 metros — um metro para cada ano do município — e show da banda GDO, informou a Prefeitura nesta segunda-feira (28).",
       "Emancipada de Sombrio em 1995 e instalada em 1997, sob a gestão de Everaldo João Ferreira, a cidade é administrada hoje pelo prefeito Everaldo dos Santos, o Kekinha, e pelo vice-prefeito Jonatã Coelho (gestões 2021–2024 e 2025–2028). São cerca de 20 mil moradores, chegando a 150 mil pessoas no verão. O município ostenta oficialmente o título de “Cidade das Passarelas” (Lei Estadual nº 19.578), com 47 acessos à orla.",
@@ -1958,20 +2073,26 @@
       {
         "titulo": "Defesa Civil de Araranguá: balanço das ocorrências do vendaval de sábado, 26/12/2026",
         "slug_curto": "VENTO2026-15"
+      },
+      {
+        "titulo": "Defesa Civil municipal de Araranguá — balanço atualizado do vendaval de sábado (26): oito casas destelhadas, 28/12/2026",
+        "slug_curto": "VENTO2026-22"
       }
     ],
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
     "ordem": 472,
-    "label": "🌬️ Araranguá · 26/12, 20:05 · atualizado 27/12, 09:33",
+    "label": "🌬️ Araranguá · 26/12, 20:05 · atualizado 29/12, 06:00",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v3.mp3",
+    "audio": "ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil-v5.mp3",
     "corpo": [
+      "Atualização — 29/12/2026 hr06:00: a Defesa Civil municipal de Araranguá atualizou o balanço do vendaval de sábado (26), com rajadas de 87 quilômetros por hora, para oito residências destelhadas — eram seis no balanço inicial desta matéria — e três quedas de árvores, uma delas atingindo uma casa. As ocorrências foram principalmente na Sanga da Areia e no Jardim das Avenidas, e houve moradores que ficaram até 40 horas sem energia elétrica.",
+      "No estado, segundo a Defesa Civil de Santa Catarina, foram registradas ocorrências em 14 municípios e 6.096 habitações afetadas desde o Natal, em balanço até a manhã de segunda-feira (28), com 44 pessoas desalojadas. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 27/12/2026, domingo: a limpeza emergencial da orla do Morro dos Conventos, em Araranguá, começou por volta das 6h deste domingo (27), com equipes da Secretaria de Obras, depois dos estragos do vendaval de sábado (26). A informação foi noticiada pelo Jornal Volta Grande e pelo portal 4oito, ambos atribuindo os dados à Prefeitura de Araranguá.",
       "O vendaval de sábado provocou seis destelhamentos e três quedas de árvores no município, conforme o balanço da Defesa Civil municipal, com ocorrências no Morro dos Conventos, na Sanga da Areia, na Sanga da Toca e na Coloninha, além da decoração de Natal atingida e da família do Morro dos Conventos que recebeu doação de telhas e R$ 200, conforme as atualizações preservadas abaixo.",
       "Os trabalhos de limpeza na orla começaram na manhã deste domingo; o andamento e a conclusão do serviço serão atualizados nesta mesma página quando houver novo balanço. Moradores e visitantes devem redobrar o cuidado com galhos, estruturas danificadas e fios caídos na região da praia.",

@@ -3988,6 +3988,22 @@
       "slug": "ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica",
       "origem": "propria",
       "usado_em": "2026-12-29T00:07:13"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/bom-dia-amesc-2026-12-29.webp",
+      "sha256": "2dcdea37dc14e5367c092408bdf8938e199fa9b2b35b3df8bb8b9ae4c2e331c9",
+      "dhash": "7173691f2383a3ae",
+      "slug": "bom-dia-amesc-2026-12-29",
+      "origem": "propria",
+      "usado_em": "2026-12-29T09:08:49"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-apreensao-tirzepatida-posto-fiscal-20261229-limpo.webp",
+      "sha256": "f909fb3185df86e0c7f9c51a94c98988c1d03df2d333bf8206bc932230d46de1",
+      "dhash": "9013151c54271819",
+      "slug": "torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal",
+      "origem": "propria",
+      "usado_em": "2026-12-29T09:08:49"
     }
   ]
 }
