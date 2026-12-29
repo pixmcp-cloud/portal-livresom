@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 15:03:52 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:58:31 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio: Prefeitura encerra expediente de 2026, faz pausa administrativa e volta em 4 de janeiro</title>
+<link>https://portal.livresom.com/noticias/sombrio-prefeitura-pausa-administrativa-retorno-4-janeiro-servicos-essenciais.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-prefeitura-pausa-administrativa-retorno-4-janeiro-servicos-essenciais.html</guid>
+<pubDate>Tue, 29 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Prefeita Gislaine Cunha informou nesta terça-feira (29) que os serviços essenciais seguem funcionando durante a pausa; atendimentos administrativos retornam na segunda-feira, 4 de janeiro. ⏳ Validade deste aviso: de 29/12/2026 a 04/01/2027 (Prefeitura de Sombrio). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-prefeitura-pausa-administrativa-20261229-limpo.webp" length="108762" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-prefeitura-pausa-administrativa-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Araranguá: PM apreende 19 porções de cocaína na Divineia e conduz adolescente</title>
 <link>https://portal.livresom.com/noticias/ararangua-pm-apreende-19-porcoes-cocaina-divineia-adolescente-conduzido.html</link>
@@ -599,18 +611,6 @@
 <description>Secretarias e unidades ESF funcionam das 7h30 às 11h30 e das 13h às 17h na segunda; no feriado de terça, só o SHE atende, das 8h às 17h. A Prefeitura de Balneário Gaivota terá atendimento normal ao público nesta segunda-feira (28), véspera do feriado municipal do Dia da Emancipação Político-Administrativa do município, informou a Administração Municipal neste domingo (27).</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-prefeitura-expediente-emancipacao-20261227-limpo.webp" length="94410" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-prefeitura-expediente-emancipacao-20261227-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Retrospectiva 2026: VOA+SC leva voos regulares a Jaguaruna e Forquilhinha e SC fecha o ano com quase 9 milhões de passageiros</title>
-<link>https://portal.livresom.com/noticias/santa-catarina-voa-sc-aviacao-regional-jaguaruna-forquilhinha-retrospectiva-2026.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/santa-catarina-voa-sc-aviacao-regional-jaguaruna-forquilhinha-retrospectiva-2026.html</guid>
-<pubDate>Sun, 27 Dec 2026 14:20:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Infraestrutura</category>
-<category>Santa Catarina</category>
-<description>Programa ligou nove cidades do interior a Florianópolis com passagens de R$ 315 a R$ 815; balanço da SPAF inclui R$ 42 milhões em aeroportos, dragagem da Babitonga, Malha Sul e aquaviário previsto para 2028. Jaguaruna e Forquilhinha estão entre os 12 municípios catarinenses com voos regulares em 2026, ano da implantação do programa VOA+SC, do Governo do Estado, por meio da Secretaria de Portos, Aeroportos e Ferrovias (SPAF). O balanço foi divulgado pela secretaria neste domingo (27), na retrospectiva das ações de infraestrutura do ano.</description>
-<enclosure url="https://portal.livresom.com/images/santa-catarina-voa-sc-retrospectiva-2026-azul-decolando-20261227-limpo.webp" length="61590" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/santa-catarina-voa-sc-retrospectiva-2026-azul-decolando-20261227-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

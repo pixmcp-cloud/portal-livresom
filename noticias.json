@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-prefeitura-pausa-administrativa-retorno-4-janeiro-servicos-essenciais",
+    "data": "2026-12-29",
+    "hora": "16:00",
+    "imagem": "sombrio-prefeitura-pausa-administrativa-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 529,
+    "label": "Serviço · Sombrio · 29/12, 16:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "sombrio-prefeitura-pausa-administrativa-retorno-4-janeiro-servicos-essenciais.mp3",
+    "titulo": "Sombrio: Prefeitura encerra expediente de 2026, faz pausa administrativa e volta em 4 de janeiro",
+    "subtitulo": "Prefeita Gislaine Cunha informou nesta terça-feira (29) que os serviços essenciais seguem funcionando durante a pausa; atendimentos administrativos retornam na segunda-feira, 4 de janeiro",
+    "resumo": "Sombrio: Prefeitura encerrou o expediente administrativo de 2026 nesta terça (29), fará uma breve pausa com serviços essenciais mantidos e retoma os atendimentos em 4 de janeiro, informou a prefeita Gislaine Cunha",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Imagem ilustrativa de prédio de prefeitura com portas fechadas e bandeira do Brasil. A imagem não é foto oficial da Prefeitura de Sombrio",
+    "img_alt": "Prédio de prefeitura com entrada envidraçada fechada, calçada vazia e bandeira do Brasil ao lado, em imagem ilustrativa",
+    "fonte_nome": "Prefeita Gislaine Cunha, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeita Gislaine Cunha — encerramento do expediente administrativo de 2026 da Prefeitura de Sombrio em 29/12/2026, breve pausa com serviços essenciais mantidos e retorno dos atendimentos em 04/01/2027",
+        "slug_curto": "SOMBRIO2026-03"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste aviso: de 29/12/2026 a 04/01/2027 (Prefeitura de Sombrio). Depois disso, considere encerrado e confira a atualização mais recente.",
+      "A Prefeitura de Sombrio encerrou nesta terça-feira (29) o último dia de expediente administrativo de 2026. A informação foi divulgada pela prefeita Gislaine Cunha, que anunciou uma breve pausa nas atividades administrativas do município na virada do ano.",
+      "Durante a pausa, os serviços essenciais serão mantidos em funcionamento, segundo a prefeita. O retorno das atividades e dos atendimentos administrativos está marcado para segunda-feira, 4 de janeiro de 2027. Quem precisa resolver assuntos administrativos na Prefeitura deve se programar para essa data.",
+      "O Portal LivreSom atualizará esta matéria assim que a Prefeitura divulgar a lista completa dos serviços essenciais e os horários de funcionamento durante a pausa. Na retomada, segue vigente até 31 de janeiro de 2027 o horário especial de verão das repartições municipais, estabelecido pelo Decreto nº 128/2026: das 7h às 13h na maior parte das secretarias e das 6h às 12h na Agricultura, com unidades de saúde e escolas em suas rotinas habituais.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da prefeita Gislaine Cunha. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "ararangua-pm-apreende-19-porcoes-cocaina-divineia-adolescente-conduzido",
     "data": "2026-12-29",
     "hora": "15:00",
