@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro",
+    "data": "2026-12-29",
+    "hora": "09:11",
+    "imagem": "nova-veneza-bombeiros-rio-mae-luzia-limpeza-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "label": "Segurança · Nova Veneza · 29/12, 09:11",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro.mp3",
+    "titulo": "Bombeiros fazem limpeza preventiva nas margens do Rio Mãe Luzia, em Nova Veneza",
+    "subtitulo": "Trabalho manual nesta segunda-feira (28) retirou galhos, vegetação acumulada e materiais que poderiam dificultar o fluxo da água e obstruir o rio em períodos de chuva intensa",
+    "resumo": "Nova Veneza: Corpo de Bombeiros fez limpeza manual nas margens do Rio Mãe Luzia nesta segunda (28), retirando galhos e vegetação para prevenir obstruções e auxiliar o escoamento em períodos de chuva intensa",
+    "cidade": "Nova Veneza",
+    "cidade_key": "regiao",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "imagem_credito": "Bombeiros em barco durante a limpeza das margens do Rio Mãe Luzia, em Nova Veneza. Foto: Corpo de Bombeiros/divulgação",
+    "img_alt": "Dois bombeiros de uniforme vermelho em barco no Rio Mãe Luzia, em Nova Veneza, junto a galhos e vegetação acumulados na margem, durante limpeza preventiva",
+    "fonte_nome": "Corpo de Bombeiros, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Corpo de Bombeiros — limpeza preventiva nas margens do Rio Mãe Luzia, em Nova Veneza, nesta segunda-feira (28): retirada de galhos, vegetação e materiais",
+        "slug_curto": "BOMBEIROS2026-03"
+      }
+    ],
+    "corpo": [
+      "O Corpo de Bombeiros realizou, nesta segunda-feira (28), um trabalho de limpeza manual nas margens do Rio Mãe Luzia, em Nova Veneza, com a retirada de galhos, vegetação acumulada e outros materiais que poderiam dificultar o fluxo da água.",
+      "A ação contribui para a prevenção de possíveis obstruções, especialmente em períodos de chuva intensa, reduzindo os riscos de acúmulo de água e auxiliando no escoamento natural do rio.",
+      "Segundo a corporação, o trabalho reforça a importância das ações preventivas e do cuidado com os espaços naturais, contribuindo para a segurança da comunidade.",
+      "Redação do Portal LivreSom, com informações do Corpo de Bombeiros. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 515
+  },
+  {
     "slug": "sombrio-fiat-palio-vermelho-furtado-januaria-madrugada-terca-29-dezembro",
     "data": "2026-12-29",
     "hora": "09:00",
