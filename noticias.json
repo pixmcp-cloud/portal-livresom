@@ -35,6 +35,142 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h",
+    "data": "2026-12-29",
+    "hora": "17:00",
+    "imagem": "sombrio-manutencao-agua-guarita-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 530,
+    "label": "Serviço · Sombrio · 29/12, 17:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h.mp3",
+    "titulo": "Sombrio: manutenção emergencial afeta água na Guarita, São Pedro e São Francisco; normalização até as 17h",
+    "subtitulo": "Sombrio Saneamento informou nesta terça-feira (29) que os três bairros podem ter o abastecimento afetado durante o serviço e orienta uso consciente da água até a normalização",
+    "resumo": "Sombrio: manutenção emergencial da Sombrio Saneamento afeta nesta terça (29) o abastecimento de água na Guarita, São Pedro e São Francisco, com normalização prevista até as 17h",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Imagem ilustrativa de manutenção em rede de água em rua residencial. A imagem não é foto oficial da Sombrio Saneamento",
+    "img_alt": "Trabalhadores com coletes de segurança em manutenção de rede de água em rua residencial, em imagem ilustrativa",
+    "fonte_nome": "Sombrio Saneamento, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Sombrio Saneamento — manutenção emergencial no abastecimento de água da Guarita, São Pedro e São Francisco em 29/12/2026, com normalização prevista até as 17h",
+        "slug_curto": "SOMBRIO2026-05"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste aviso: terça-feira, 29/12/2026, com normalização prevista até as 17h (Sombrio Saneamento). Depois disso, considere encerrado e confira a atualização mais recente.",
+      "Moradores da Guarita, de São Pedro e de São Francisco, em Sombrio, podem enfrentar falta de água ou pressão reduzida nesta terça-feira (29). A Sombrio Saneamento informou que realiza uma manutenção emergencial no sistema de abastecimento que atende os três bairros.",
+      "Segundo a concessionária, a previsão é de normalização do abastecimento até as 17h desta terça-feira. Enquanto o serviço não termina, a orientação é fazer uso consciente da água, reservando o consumo para o essencial.",
+      "O Portal LivreSom atualizará esta matéria assim que a Sombrio Saneamento confirmar a normalização completa do abastecimento nos três bairros.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Sombrio Saneamento. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "sombrio-pm-recupera-veiculo-furtado-sao-camilo-condutor-foge-mata",
+    "data": "2026-12-29",
+    "hora": "17:00",
+    "imagem": "sombrio-pm-veiculo-recuperado-sao-camilo-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 529,
+    "label": "Polícia · Sombrio · 29/12, 17:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "sombrio-pm-recupera-veiculo-furtado-sao-camilo-condutor-foge-mata.mp3",
+    "titulo": "Sombrio: PM recupera veículo furtado perto da São Camilo e condutor foge para a mata",
+    "subtitulo": "Automóvel furtado durante a madrugada desta terça-feira (29) foi localizado nas proximidades do bairro São Camilo; proprietário foi comunicado, informou a Polícia Militar",
+    "resumo": "Sombrio: Polícia Militar recuperou nesta terça (29) um veículo furtado na madrugada, localizado perto da São Camilo; o condutor abandonou o carro e fugiu para uma área de mata",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Polícia",
+    "categoria_key": "policia",
+    "imagem_credito": "Imagem ilustrativa de policiais militares ao lado de veículo recuperado em área rural. A imagem não é foto oficial da Polícia Militar",
+    "img_alt": "Policiais militares ao lado de carro recuperado em estrada de terra perto de mata, em imagem ilustrativa",
+    "fonte_nome": "Polícia Militar de Sombrio, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Polícia Militar de Sombrio — recuperação de veículo furtado na madrugada de 29/12/2026, localizado nas proximidades da São Camilo, com fuga do condutor para área de mata",
+        "slug_curto": "SOMBRIO2026-06"
+      }
+    ],
+    "corpo": [
+      "A Polícia Militar recuperou nesta terça-feira (29), em Sombrio, um veículo que havia sido furtado durante a madrugada. O automóvel foi localizado nas proximidades do bairro São Camilo.",
+      "Segundo a PM, ao perceber a presença policial, o condutor abandonou o veículo e fugiu para uma área de mata. O proprietário foi comunicado sobre a recuperação e os procedimentos cabíveis foram adotados.",
+      "O Portal LivreSom atualizará esta matéria assim que a Polícia Militar divulgar o modelo do veículo, o horário exato da recuperação e se o condutor foi identificado.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar de Sombrio. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "ararangua-motorista-sem-cnh-foge-prf-br-101-picape-tomba-sanga-do-marco",
+    "data": "2026-12-29",
+    "hora": "17:00",
+    "imagem": "ararangua-picape-tombada-sanga-do-marco-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 528,
+    "label": "Trânsito · Araranguá · 29/12, 17:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "ararangua-motorista-sem-cnh-foge-prf-br-101-picape-tomba-sanga-do-marco.mp3",
+    "titulo": "Araranguá: motorista sem CNH foge da PRF na BR-101, bate em poste e picape tomba na Sanga do Marco",
+    "subtitulo": "Condutora de 29 anos desobedeceu à ordem de parada na manhã desta terça-feira (29), perdeu o controle na Estrada Geral Sanga do Marco e foi levada ao Hospital Regional com lesões leves, segundo a PRF",
+    "resumo": "Araranguá: motorista de 29 anos sem CNH fugiu de fiscalização da PRF na BR-101 na manhã desta terça (29), bateu em um poste e a picape tombou na Sanga do Marco; ela teve lesões leves",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "imagem_credito": "Imagem ilustrativa de picape tombada em estrada de terra ao lado de poste. A imagem não é foto oficial da ocorrência",
+    "img_alt": "Picape tombada de lado em estrada de terra ao lado de poste inclinado, em imagem ilustrativa",
+    "fonte_nome": "Polícia Rodoviária Federal, via Oeste Mais, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Oeste Mais, com informações da Polícia Rodoviária Federal — motorista sem habilitação bate em poste durante fuga na BR-101 em Araranguá, na manhã de 29/12/2026",
+        "slug_curto": "ARARANGUA2026-08"
+      }
+    ],
+    "corpo": [
+      "Uma motorista de 29 anos ficou ferida após fugir de uma fiscalização da Polícia Rodoviária Federal (PRF) na BR-101, em Araranguá, na manhã desta terça-feira (29). Segundo a PRF, ela desobedeceu à ordem de parada durante a abordagem e acelerou para fugir.",
+      "A condutora deixou a rodovia federal e entrou na Estrada Geral Sanga do Marco, onde perdeu o controle da direção, saiu da pista, bateu contra um poste de energia elétrica e a picape tombou. Durante a abordagem, os policiais constataram que a mulher não possuía Carteira Nacional de Habilitação (CNH). Ela relatou aos agentes que havia retirado o veículo de casa sem o consentimento do marido.",
+      "A motorista foi retirada do veículo pelo Corpo de Bombeiros e encaminhada pelo Samu ao Hospital Regional de Araranguá, com ferimentos leves. O Portal LivreSom atualizará esta matéria assim que a PRF divulgar o horário e o quilômetro exatos da ocorrência e as autuações aplicadas.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Rodoviária Federal, via Oeste Mais. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-prefeitura-pausa-administrativa-retorno-4-janeiro-servicos-essenciais",
     "data": "2026-12-29",
     "hora": "16:00",
