@@ -34,6 +34,21 @@ function pro_stage_column(string $base, array $user, array $authors, string $id,
                     'Já há uma solicitação para esta coluna.');
                 return ['id' => $id, 'revision' => $revision, 'status' => $job['status']];
             }
+            foreach (glob(pro_dir($base).'/publication-*.json') ?: [] as $otherFile) {
+                $other = json_decode((string)@file_get_contents($otherFile), true);
+                if (!is_array($other) || ($other['id'] ?? '') === $id || ($other['author'] ?? '') !== $author) continue;
+                if (mb_strtolower(trim((string)($other['payload']['titulo'] ?? ''))) !== mb_strtolower(trim((string)($d['title'] ?? '')))) continue;
+                $otherReceipt = pro_dir($base).'/receipt-'.$other['id'].'.json';
+                if (is_file($otherReceipt)) {
+                    $r = json_decode((string)file_get_contents($otherReceipt), true);
+                    if (($r['status'] ?? '') === 'published' && is_string($r['url'] ?? null)) {
+                        $job = ['schema'=>1,'id'=>$id,'author'=>$author,'revision'=>$revision,'status'=>'duplicate','requested_at'=>time(),'duplicate_of'=>$other['id'],'url'=>$r['url']];
+                        @file_put_contents(pro_dir($base).'/receipt-'.$id.'.json', json_encode(['schema'=>1,'status'=>'duplicate_of','id'=>$id,'revision'=>$revision,'author'=>$author,'duplicate_of'=>$other['id'],'url'=>$r['url'],'commit_seen'=>$r['commit_seen'] ?? str_repeat('0',40)], JSON_UNESCAPED_UNICODE));
+                        return ['id'=>$other['id'],'revision'=>(int)($other['revision'] ?? $revision),'status'=>'duplicate'];
+                    }
+                }
+                if (($other['status'] ?? '') === 'pending') return ['id'=>$other['id'],'revision'=>(int)($other['revision'] ?? $revision),'status'=>'pending'];
+            }
             pro_need($d['revision'] === $revision && in_array($d['status'], ['draft','returned','submitted','approved'], true),
                 'O rascunho mudou. Reabra antes de publicar.');
             $tema = pro_theme($author, $d['tema'] ?? '', true, pro_admin($user));
@@ -94,8 +109,8 @@ function pro_column_public_url(string $base, array $draft): ?string
     if(!is_string($raw)||strlen($raw)>4096)return null;
     $r=json_decode($raw,true);
     $canonico=pro_author_canonico($author);
-    $expected='https://portal.livresom.com/'.$canonico.'/coluna-'.$id.'.html';
-    if(!is_array($r)||($r['schema']??null)!==1||($r['status']??null)!=='published'||
+    $expected='https://portal.livresom.com/'.$canonico.'/coluna-'.$id.'.html';if(($r['status']??null)==='duplicate_of'&&is_string($r['duplicate_of']??null)&&preg_match('/^[a-f0-9]{32}$/D',$r['duplicate_of']))$expected='https://portal.livresom.com/'.$canonico.'/coluna-'.$r['duplicate_of'].'.html';
+    if(!is_array($r)||($r['schema']??null)!==1||!in_array($r['status']??null,['published','duplicate_of'],true)||
        ($r['revision']??null)!==($draft['revision']??null)||($r['id']??null)!==$id||
        pro_author_canonico((string)($r['author']??''))!==$canonico||($r['url']??null)!==$expected||
        !is_string($r['commit_seen']??null)||!preg_match('/^[a-f0-9]{40}$/D',$r['commit_seen']))return null;
@@ -136,8 +151,39 @@ function pro_request_column_form(string $base, array $user, array $authors, arra
         }
         // Saving uses the same optimistic revision check as the regular editor.
         $entry['saved_id'] = pro_save($base,$user,$authors,$post,$photo);
-        $entry['saved_revision'] = (int)$revision + 1;
+        $entry['saved_revision'] = (int)pro_store($base,'drafts',fn($drafts)=>(int)($drafts[$entry['saved_id']]['revision'] ?? 0));
     }
-    pro_stage_column($base,$user,$authors,$entry['saved_id'],$entry['saved_revision']);
-    return $entry['saved_id'];
+    $staged = pro_stage_column($base,$user,$authors,$entry['saved_id'],$entry['saved_revision']);
+    return $staged['id'];
+}
+
+function pro_column_job(string $base, string $id): ?array
+{
+    if (!preg_match('/^[a-f0-9]{32}$/D', $id)) return null;
+    $path = pro_dir($base).'/publication-'.$id.'.json';
+    if (is_link($path) || !is_readable($path)) return null;
+    $job = json_decode((string)file_get_contents($path), true);
+    return is_array($job) ? $job : null;
+}
+function pro_column_stuck_seconds(string $base, array $draft): int
+{
+    $job = pro_column_job($base, (string)($draft['id'] ?? ''));
+    if (!$job || ($job['status'] ?? '') !== 'pending') return 0;
+    if (pro_column_public_url($base, $draft) !== null) return 0;
+    return max(0, time() - (int)($job['requested_at'] ?? time()));
+}
+function pro_column_requeue(string $base, array $user, array $authors, string $id): void
+{
+    $author = pro_author($user, $authors);
+    pro_need($author !== null || pro_admin($user), 'Conta editorial não autorizada.');
+    pro_need(preg_match('/^[a-f0-9]{32}$/D', $id) === 1, 'Coluna inválida.');
+    pro_store($base, 'publication-'.$id, function (array &$job) use ($author, $user): void {
+        pro_need($job !== [] && ($job['status'] ?? '') === 'pending', 'Esta coluna não está aguardando publicação.');
+        pro_need(pro_admin($user) || ($job['author'] ?? '') === $author, 'Coluna de outro autor.');
+        $job['requested_at'] = time();
+        $job['attempts'] = (int)($job['attempts'] ?? 0) + 1;
+        $job['requeued_at'] = time();
+    }, true);
+    @file_put_contents(pro_dir($base).'/publisher-alert.log',
+        gmdate('c').' requeue '.$id.' author='.($author ?? 'admin')."\n", FILE_APPEND);
 }
