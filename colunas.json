@@ -1,6 +1,16 @@
 {
  "artigos": [
   {
+   "autor": "pimentel",
+   "numero": 5,
+   "slug": "coluna-6d23ecebee0eaf190730489c3c19babf",
+   "titulo": "Feliz Aniversário, Balneário Gaivota!",
+   "subtitulo": "Nestes 31 anos de emancipação e 30 de administração, vejo o quanto a Gaivota voou no crescimento e no desenvolvimento.",
+   "data": "2026-12-29",
+   "foto": "images/pimentel-coluna-6d23ecebee0eaf190730489c3c19babf.jpg",
+   "url": "https://portal.livresom.com/pimentel/coluna-6d23ecebee0eaf190730489c3c19babf.html"
+  },
+  {
    "autor": "franco",
    "numero": 3,
    "slug": "coluna-18d6cc8e8b5d0b2758c02d51f11f332e",
