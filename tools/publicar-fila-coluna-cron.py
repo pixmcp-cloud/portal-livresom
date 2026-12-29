@@ -127,7 +127,7 @@ def process_queue(queue, now=None):
                 ident,rev,author,slug,cover,photo,payload=worker.plan.entrada(original_data)
                 profile=author+".html"
                 # Canonical profile slugs in catalog are maikon.html, franco.html, pimentel.html.
-                if not worker.published(worker.CANON,author+"/"+slug+".html",cover,profile,original_data["image_sha256"],payload):
+                if not worker.published(worker.CANON,author+"/"+slug+".html",cover,profile,original_data["image_sha256"],payload,photo):
                     waiting.add(key)
                     continue
                 dup={"schema":1,"status":"duplicate_of","id":job.name[12:-5],

@@ -80,7 +80,39 @@ def write_once(path,key_data):
         Path(name).unlink(missing_ok=True)
 
 
-def published(origin, article, cover, profile, photo_hash, payload):
+def photo_equivalent(reference, delivered, expected_hash):
+    """Allow CDN recompression/resize only after strict perceptual equivalence.
+    The reference must be the exact verified job image. No public image alone
+    is accepted. Use installed PHP GD; fail closed when unavailable.
+    """
+    if hashlib.sha256(delivered).hexdigest()==expected_hash:
+        return True
+    if not isinstance(reference,bytes) or hashlib.sha256(reference).hexdigest()!=expected_hash:
+        return False
+    code=r"""
+$a=@getimagesize($argv[1]);$b=@getimagesize($argv[2]);if(!$a||!$b)exit(1);
+foreach([$a,$b] as $d)if($d[0]<1||$d[1]<1||$d[0]>4096||$d[1]>4096||$d[0]*$d[1]>12000000)exit(2);
+if(abs(($a[0]/$a[1])/($b[0]/$b[1])-1)>0.02)exit(3);
+function sample($path){$im=@imagecreatefromstring(file_get_contents($path));if(!$im)return null;$d=imagecreatetruecolor(64,64);
+$white=imagecolorallocate($d,255,255,255);imagefilledrectangle($d,0,0,63,63,$white);imagealphablending($d,true);
+imagecopyresampled($d,$im,0,0,0,0,64,64,imagesx($im),imagesy($im));imagedestroy($im);return $d;}
+$x=sample($argv[1]);$y=sample($argv[2]);if(!$x||!$y)exit(4);$sum=0;$out=0;
+for($j=0;$j<64;$j++)for($i=0;$i<64;$i++){
+$c=imagecolorat($x,$i,$j);$d=imagecolorat($y,$i,$j);
+$r=abs((($c>>16)&255)-(($d>>16)&255));$g=abs((($c>>8)&255)-(($d>>8)&255));$b=abs(($c&255)-($d&255));
+$sum+=$r+$g+$b;if(max($r,$g,$b)>20)$out++;}
+exit(($sum/(4096*3)<=4&&$out<=122)?0:5);
+"""
+    try:
+        with tempfile.TemporaryDirectory(prefix="livresom-cover-check-") as tmp:
+            a,b=Path(tmp)/"reference",Path(tmp)/"delivered"
+            a.write_bytes(reference);b.write_bytes(delivered)
+            return subprocess.run(["php","-r",code,str(a),str(b)],timeout=20,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
+    except (OSError,subprocess.SubprocessError):
+        return False
+
+
+def published(origin, article, cover, profile, photo_hash, payload, reference_photo=None):
     opener=build_opener(NoRedirect())
     def get(rel):
         req=Request(origin+rel,headers={"Cache-Control":"no-cache","Accept-Encoding":"identity"})
@@ -94,7 +126,7 @@ def published(origin, article, cover, profile, photo_hash, payload):
             return False
         if html.escape(payload["titulo"],quote=True).encode() not in body:
             return False
-        if hashlib.sha256(get(cover)).hexdigest()!=photo_hash:
+        if not photo_equivalent(reference_photo,get(cover),photo_hash):
             return False
         expected={article,"/"+article,CANON+article}
         if not all(Links(get(page)).hrefs & expected for page in (profile,"colunistas.html")):
@@ -188,7 +220,7 @@ def consume(queue, remote, origin, moment, *, production):
                     raise ValueError("URL já ocupada por conteúdo divergente.")
                 if commit.safe_read(clone,cover)!=photo:
                     raise ValueError("Foto da publicação divergente.")
-            if not published(origin,article,cover,profile,job["image_sha256"],payload):
+            if not published(origin,article,cover,profile,job["image_sha256"],payload,photo):
                 return "awaiting_site"
             status="published" if production else "published_qa"
             write_once(receipt,{"schema":1,"status":status,"id":ident,"revision":rev,"author":author,
