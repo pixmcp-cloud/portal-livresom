@@ -3748,6 +3748,246 @@
       "slug": "balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao",
       "origem": "propria",
       "usado_em": "2026-12-27T09:12:44"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-amesc-celesc-regional-criciuma-6801-criciuma-6571-20261227-1024.webp",
+      "sha256": "252bf787e492389d13df2359603403c19bf45c015dc1bb2b46f95c3a9722a887",
+      "dhash": "5d75733165755766",
+      "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T10:58:48"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-gaivota-multa-eletronica-br101-20261227-limpo.webp",
+      "sha256": "dbe835c5dc5fea28e4f2d440c4c5afa392a7ff73df4debf5c8b1b37c9764a9b2",
+      "dhash": "0e88391496971726",
+      "slug": "sombrio-balneario-gaivota-notificacao-multa-transito-eletronica-1-janeiro-2027-cnh-brasil",
+      "origem": "propria",
+      "usado_em": "2026-12-27T13:04:22"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-celesc-vendaval-domingo-praia-cheia-20261227-limpo.webp",
+      "sha256": "ee0d4d3a5f9df453e804bb9df039d54030467a40e8eb875611dae7df31eaedb1",
+      "dhash": "8acffdcb5055f5fe",
+      "slug": "balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T13:04:22"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-amesc-celesc-regional-criciuma-284-sombrio-182-gaivota-54-20261227-1127.webp",
+      "sha256": "bab8df3a8ce83b743e5d0ed810f74efd5a8363564fb775fbc1147ef9be7eb728",
+      "dhash": "395d47db58d05f57",
+      "slug": "sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T13:59:07"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/passo-de-torres-lotofacil-3864-molhes-20261227-limpo.webp",
+      "sha256": "289f6e760d9b3c6408ce56ea6f3e8f40e41f11feaf38c37643870f6aeabbe6e3",
+      "dhash": "c08001826df0e186",
+      "slug": "passo-de-torres-lotofacil-3864-aposta-15-numeros-485-mil-27-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T17:10:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-camboriu-praia-estaleirinho-20261227-limpo.webp",
+      "sha256": "142737e7cde37c224f9add49a52207a4eaa6ae934b89a59936bffc1410c2b10f",
+      "dhash": "03878e9833de8787",
+      "slug": "balneario-camboriu-agrotaigo-assalto-casa-estaleirinho-policia-militar-27-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T18:07:35"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-lixeira-cheia-praia-limpa-20261227-limpo.webp",
+      "sha256": "7c4f076d70a73031e29796f17db0970adbdf7cd97f2d2162cc5e25e8e3912156",
+      "dhash": "9f832b1958585d7b",
+      "slug": "balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T21:04:30"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-motocicleta-estrada-mar-km79-20261227-limpo.webp",
+      "sha256": "c75e32e4208e62645ac54ab639c6ece46d1448d1556000401bfbfb8930414bd8",
+      "dhash": "c90d030303059b73",
+      "slug": "torres-motocicleta-sai-pista-estrada-mar-km-79-dois-feridos-26-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-27T21:04:30"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro.webp",
+      "sha256": "a2ca5807aa5afbb465acd55a8862c542fde9f6753846b38c359ac185d56c5527",
+      "dhash": "0180b804440e76a3",
+      "slug": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-28T10:03:02"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-beira-mar-noite-domingo-20261227-limpo.webp",
+      "sha256": "9710824318b35d80cb49772f58a1250cb8cc40f59eb195101c0f2da71819a7a1",
+      "dhash": "df4f0fcf07176f7b",
+      "slug": "balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-28T10:03:02"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-8124-faltas-consultas-saude-2026-como-desmarcar.webp",
+      "sha256": "b0518228079007161e4a86db7e1d495357b8fed89509df263ef583a034ffb1a4",
+      "dhash": "f6b6e2f0b07c6088",
+      "slug": "turvo-8124-faltas-consultas-saude-2026-como-desmarcar",
+      "origem": "propria",
+      "usado_em": "2026-12-28T10:06:14"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027.webp",
+      "sha256": "0a4cea264634d7682547e5dc06f6fa2bceca3710be99fc0567caaf3839a80fb8",
+      "dhash": "2f36864e4f377773",
+      "slug": "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-28T11:11:03"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-praiano-futsal-futebol-areia-janeiro-2027.webp",
+      "sha256": "46adef9f39223489f9b95c1821488fc405dd5a38e742497709d35cd2e9a14ed8",
+      "dhash": "0f254d49674f6b6b",
+      "slug": "balneario-gaivota-praiano-futsal-futebol-areia-janeiro-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-28T11:11:03"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/timbe-do-sul-pavimentacao-vila-nova-asfalto-fevereiro-2027.webp",
+      "sha256": "51be3e62c3c7ff70a6e453168a0570af369eb67757cc32f9356b6a5ae884ccec",
+      "dhash": "f0f8f8774f0c0741",
+      "slug": "timbe-do-sul-pavimentacao-vila-nova-asfalto-fevereiro-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-28T11:11:03"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-operacao-pe-na-areia-carrinhos-comercio-ilegal-orla.webp",
+      "sha256": "2df85ac387e94c1cbc4645324bf454a63c1224a171150422b9e1cd4677998509",
+      "dhash": "c6c7ae4a2ea2c28e",
+      "slug": "torres-operacao-pe-na-areia-carrinhos-comercio-ilegal-orla",
+      "origem": "propria",
+      "usado_em": "2026-12-28T11:11:03"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo.webp",
+      "sha256": "38e197ba3030e3bf7de39e686ad1b8636f7fae778dfb1dedf45ed3916e215161",
+      "dhash": "01010308841ec5f0",
+      "slug": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo",
+      "origem": "propria",
+      "usado_em": "2026-12-28T15:13:23"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/santa-catarina-60-feminicidios-2026-como-denunciar-violencia-mulher.webp",
+      "sha256": "0c917ed8f5d1261ae61348d4c4ee6bcbff483ee2c0980f3c0a69cab053909b97",
+      "dhash": "6044cc9cd0161ed9",
+      "slug": "santa-catarina-60-feminicidios-2026-como-denunciar-violencia-mulher",
+      "origem": "propria",
+      "usado_em": "2026-12-28T15:13:23"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.webp",
+      "sha256": "d75f334d951b738216453aaaa456a0618ffb127e45fd987b640b71ab8281cfa1",
+      "dhash": "2c9b3671b73371f4",
+      "slug": "sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc",
+      "origem": "propria",
+      "usado_em": "2026-12-28T17:15:25"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-14-salvamentos-operacao-verao-guaritas-guarita-cal.webp",
+      "sha256": "9ca6e6cb82bfc7ee0b204d0d1b3045af0e975544475fef539c773c5d8bf2fbed",
+      "dhash": "4462b30687612201",
+      "slug": "torres-14-salvamentos-operacao-verao-guaritas-guarita-cal",
+      "origem": "propria",
+      "usado_em": "2026-12-28T17:15:25"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.webp",
+      "sha256": "8bbbf0b3d1811c4775123930a1b73eb279cc596da32e6a1bed6b1997b67d363b",
+      "dhash": "cf4c707cfcec070e",
+      "slug": "torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento",
+      "origem": "propria",
+      "usado_em": "2026-12-28T18:07:56"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/criciuma-prf-escolta-menino-7-anos-transplante-rim-porto-alegre.webp",
+      "sha256": "853a089fc177a890a3d3c365133e4700ba5a88676ea054e332be4ad2db3d6564",
+      "dhash": "1306872793938e17",
+      "slug": "criciuma-prf-escolta-menino-7-anos-transplante-rim-porto-alegre",
+      "origem": "propria",
+      "usado_em": "2026-12-28T16:06:21"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio.webp",
+      "sha256": "e46465ca225c728868d72107a7464026bc589f9afd038d51c636e79e8634973c",
+      "dhash": "34248556a4440709",
+      "slug": "ararangua-policia-civil-400-gramas-cocaina-enterrada-terreno-baldio",
+      "origem": "propria",
+      "usado_em": "2026-12-28T17:05:41"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.webp",
+      "sha256": "537fa09e299deedee379709831de0afca2645bf41d46a71f52436f188caaaa03",
+      "dhash": "4c032f2e36364630",
+      "slug": "maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo",
+      "origem": "propria",
+      "usado_em": "2026-12-28T18:08:54"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/praiao-cacamba-jogo-areia-rodada-domingo-20261228-limpo.webp",
+      "sha256": "19d8512089bd2904aadfb58f38aa9ca978042370fd47f5c83a5f4a288ffa882f",
+      "dhash": "8899b1d4b4280105",
+      "slug": "arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-28T18:08:54"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-ordens-servico-grupo-gabinete-20261228-limpo.webp",
+      "sha256": "64ec224afd4af46fb70c2ec3cab299be338f788df0c5c3c7430f783cb46da367",
+      "dhash": "cccc94c9fbe2c798",
+      "slug": "balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas",
+      "origem": "propria",
+      "usado_em": "2026-12-28T18:08:54"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-cdl-natal-premiado-sorteio-20261228-limpo.webp",
+      "sha256": "04edc9db899e7e10b50925b7768e32ed475e8de18772dd69122d6407b295b0ce",
+      "dhash": "4949474e0e173371",
+      "slug": "ararangua-cdl-sorteio-natal-premiado-quarta-30-dezembro-16h-scooters-bikes",
+      "origem": "propria",
+      "usado_em": "2026-12-28T18:08:54"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-20261227-limpo.webp",
+      "sha256": "167c6e3142be6a4c90009c997c4436bd5a31607fe877400b5d7d64defd4d4788",
+      "dhash": "ce0a23c6ca1265c6",
+      "slug": "balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon",
+      "origem": "propria",
+      "usado_em": "2026-12-28T18:08:54"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/energia-amesc-celesc-gaivota-139-sombrio-58-regional-1777-20261228-1942.webp",
+      "sha256": "81a735973c2068e2704be4bc0049ad4f35f42c25c606bbec64ae1a81317218d5",
+      "dhash": "594d5b5b07b3a323",
+      "slug": "balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-28T19:58:46"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-beira-mar-passarelas-balanco-2026-20261228-limpo.webp",
+      "sha256": "fad9e7710852aa1aac24b15d30a0307ad9dcb964c11358dde961ed6d966a9f9f",
+      "dhash": "8dc83d0980c6f365",
+      "slug": "balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras",
+      "origem": "propria",
+      "usado_em": "2026-12-29T00:07:13"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/ararangua-pm-apreensao-oficina-mecanica-20261228-limpo.webp",
+      "sha256": "d17f95d54372a6a58f97e5867e88b88756f66dfd31c7f6535982fa38858e29b4",
+      "dhash": "8d9c240e2c0b9d38",
+      "slug": "ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica",
+      "origem": "propria",
+      "usado_em": "2026-12-29T00:07:13"
     }
   ]
 }

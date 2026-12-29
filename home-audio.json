@@ -1816,8 +1816,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 75.267,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v4.mp3"
+    "seconds": 67.306,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v5.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2426,5 +2426,13 @@
   "balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba": {
     "seconds": 65.743,
     "src": "/audios/balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba.mp3"
+  },
+  "balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras": {
+    "seconds": 105.409,
+    "src": "/audios/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.mp3"
+  },
+  "ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica": {
+    "seconds": 76.164,
+    "src": "/audios/ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica.mp3"
   }
 }

@@ -35,6 +35,99 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras",
+    "data": "2026-12-28",
+    "hora": "21:00",
+    "imagem": "balneario-gaivota-beira-mar-passarelas-balanco-2026-20261228-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 508,
+    "label": "Cidade · Balneário Gaivota · 28/12, 21:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.mp3",
+    "titulo": "Balneário Gaivota faz 31 anos: Prefeitura divulga balanço de 2026 com 150 km de obras e 120 câmeras",
+    "subtitulo": "Segundo o balanço divulgado pela Prefeitura, município emancipado em 1995 registra mais de 150 km de pavimentação e drenagem, 47 passarelas, posto de guarda-vidas de R$ 464.889,96 e 1.100 castrações",
+    "resumo": "Balneário Gaivota completa 31 anos nesta terça (29): segundo o balanço divulgado pela Prefeitura, são mais de 150 km de pavimentação e drenagem, 47 passarelas, 120 câmeras e 1.100 castrações em 2026",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "imagem_credito": "Avenida Beira-Mar e passarelas de acesso à praia em Balneário Gaivota. Foto: Prefeitura de Balneário Gaivota",
+    "img_alt": "Avenida Beira-Mar de Balneário Gaivota com passarelas de madeira sobre as dunas, posto de guarda-vidas vermelho e praia movimentada ao fundo",
+    "fonte_nome": "Balanço de 2026 divulgado pela Prefeitura de Balneário Gaivota, 28/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — balanço de 2026 nos 31 anos do município, via Assessoria de Comunicação, 28/12/2026",
+        "slug_curto": "GAIVOTA2026-09"
+      }
+    ],
+    "corpo": [
+      "Balneário Gaivota completa 31 anos de emancipação nesta terça-feira (29), e a Prefeitura divulgou nesta segunda-feira (28) um balanço de 2026 com os principais números da gestão. Segundo o balanço divulgado pela Prefeitura, o município, emancipado em 1995 e instalado em 1997, tem cerca de 20 mil moradores e chega a receber cerca de 150 mil pessoas no verão. Os números abaixo são os apresentados pela administração municipal no balanço oficial.",
+      "Na infraestrutura, segundo o balanço divulgado pela Prefeitura, foram mais de 150 quilômetros de intervenções em pavimentação e drenagem, com obras citadas como as ruas Jorge Floriano Borges e Almiro Manoel de Souza, a Caminhos do Mar (Interpraias), a Beira-Mar Sul, a drenagem da Janaína, o Barramares Sul e lajotas na Palmeira, na Lagoinha, na Rua Nova e na Lagoa de Fora, com recursos próprios e emendas parlamentares.",
+      "O balanço também destaca as 47 passarelas de acesso à orla e o título de Cidade das Passarelas, concedido pela Lei Estadual 19.578, além de 120 câmeras de videomonitoramento. Na segurança da praia, segundo a Prefeitura, o novo Posto de Guarda-Vidas Central, na Avenida Beira-Mar, tem 160 metros quadrados, custou R$ 464.889,96 e foi entregue ao Corpo de Bombeiros em dezembro.",
+      "No planejamento e no meio ambiente, o balanço cita o Plano Diretor Participativo, o Termo de Ajustamento de Conduta (TAC) de Lagoinhas, com mais de R$ 13 milhões previstos até 2037, e o TAC da Praia Ouro Verde, firmado com o Ministério Público de Santa Catarina (MPSC). Na educação, a creche de Areias Claras, de cerca de R$ 3,22 milhões com recursos do Fundo Nacional de Desenvolvimento da Educação (FNDE), segue em andamento, segundo a Prefeitura.",
+      "Na saúde e na assistência, o balanço divulgado pela Prefeitura cita a SHE Unidade Central, o programa Família Acolhedora, a Capela Mortuária e o Bem-Estar Animal, com 1.100 castrações realizadas. A programação de aniversário dos 31 anos, nesta terça-feira (29), já foi publicada pelo Portal LivreSom.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do balanço divulgado pela Prefeitura de Balneário Gaivota. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica",
+    "data": "2026-12-28",
+    "hora": "21:00",
+    "imagem": "ararangua-pm-apreensao-oficina-mecanica-20261228-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 507,
+    "label": "Segurança · Araranguá · 28/12, 21:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica.mp3",
+    "titulo": "Araranguá: PM apreende 3,32 kg de maconha, cocaína, ecstasy e revólver .38 em oficina mecânica",
+    "subtitulo": "Cão de faro Argo, do Canil Setorial do 19º BPM, indicou os entorpecentes durante averiguação de denúncia de peças de motocicletas de origem ilícita; uma mulher foi conduzida à Delegacia de Polícia Civil",
+    "resumo": "PM apreende em oficina mecânica de Araranguá 3,32 kg de maconha, 95 g de cocaína, 9,7 g de anfetaminas, 37 comprimidos de ecstasy, revólver .38 e dez munições; uma mulher foi conduzida à Delegacia",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Mesa de oficina mecânica com pacotes prensados, porções embaladas, balanças de precisão, revólver e munições, com cão policial ao fundo",
+    "fonte_nome": "19º Batalhão de Polícia Militar, 28/12/2026",
+    "fontes": [
+      {
+        "titulo": "Polícia Militar de Santa Catarina, 19º BPM — apreensão de drogas e arma de fogo em oficina mecânica de Araranguá, 28/12/2026",
+        "slug_curto": "ARARANGUA2026-03"
+      }
+    ],
+    "corpo": [
+      "A Polícia Militar apreendeu drogas, um revólver e munições em uma oficina mecânica de Araranguá na tarde desta segunda-feira (28). Segundo o 19º Batalhão de Polícia Militar (BPM), a guarnição averiguou uma denúncia de armazenamento de peças de motocicletas de origem ilícita no estabelecimento e contou com o apoio do cão de faro Argo, do Canil Setorial, que indicou a presença de entorpecentes no local.",
+      "Nas buscas, segundo a Polícia Militar, foram apreendidos 3,32 quilos de maconha, 95 gramas de cocaína, 9,7 gramas de anfetaminas, 37 comprimidos de ecstasy, um revólver calibre .38, dez munições, três balanças e materiais utilizados para o acondicionamento de drogas.",
+      "Uma mulher foi conduzida à Delegacia de Polícia Civil, juntamente com os materiais apreendidos, para os procedimentos legais cabíveis, segundo o 19º BPM. O desfecho da condução não foi divulgado até a publicação desta matéria, e a mulher não foi identificada pela Polícia Militar.",
+      "Serviço — em emergência, ligue para a Polícia Militar pelo 190. Denúncias podem ser feitas pelos canais oficiais da Polícia Militar de Santa Catarina.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do 19º Batalhão de Polícia Militar. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba",
     "data": "2026-12-28",
     "hora": "20:16",
@@ -635,13 +728,13 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 494,
-    "label": "Clima · Sombrio · 28/12, 12:00",
+    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 21:00 de 28/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v4.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v5.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
     "subtitulo": "Defesa Civil, Epagri/Ciram e Piter Scheuer concordam no calor forte de quarta, com tetos diferentes; virada deve ser de tempo seco predominante, com pancadas isoladas",
     "resumo": "Calor forte na quarta (30) em Sombrio e Balneário Gaivota, com máximas de até 39°C pela Epagri/Ciram; virada do ano com tempo seco predominante e pancadas isoladas",
@@ -680,9 +773,16 @@
       {
         "titulo": "Defesa Civil SC — canal oficial no WhatsApp e cadastro gratuito de alertas por SMS e WhatsApp, 27/12/2026",
         "slug_curto": "TEMPO2026-36"
+      },
+      {
+        "titulo": "INMET — aviso laranja (perigo) de tempestade para terça-feira (29) no Sul e no Oeste de SC, válido das 0h às 23h59",
+        "slug_curto": "TEMPO2026-37"
       }
     ],
     "corpo": [
+      "Atualização — 28/12/2026 hr21:00: o Instituto Nacional de Meteorologia (INMET) elevou para laranja (perigo) o alerta de tempestade desta terça-feira (29) para o Sul de Santa Catarina, incluindo Sombrio e Balneário Gaivota, e para o Oeste Catarinense. O alerta laranja vale das 0h às 23h59 de terça-feira (29). Segundo o INMET, são esperados chuva de 30 a 60 milímetros por hora ou de 50 a 100 milímetros no dia, ventos de 60 a 100 quilômetros por hora e queda de granizo, com risco de corte de energia elétrica, queda de árvores e alagamentos.",
+      "Nesta segunda-feira (28) e na quarta-feira (30), a região segue em alerta amarelo (perigo potencial) de tempestade, segundo o INMET. A orientação em rajadas de vento é não se abrigar debaixo de árvores, não estacionar veículos perto de torres de transmissão e placas de propaganda e, se possível, desligar aparelhos elétricos. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
+      "A previsão de calor forte para a quarta-feira (30) e o panorama da virada do ano seguem na matéria abaixo.",
       "Sombrio e Balneário Gaivota terão uma semana de calor forte, com o pico previsto para a quarta-feira (30), e a virada do ano deve ser de tempo seco na maior parte do tempo, sem descartar pancadas isoladas de chuva. É o que indicam, com números diferentes entre si, a Defesa Civil de Santa Catarina, a Epagri/Ciram e o meteorologista Piter Scheuer, em boletim divulgado pelo Sulinfoco nesta segunda-feira (28), às 11h02.",
       "⏳ Validade desta previsão: de segunda-feira (28) até o fim de semana da virada, conforme os boletins citados. Depois disso, considere encerrada e confira a atualização mais recente. Segue vigente o alerta amarelo de tempestade do INMET até as 23h59 de terça-feira (29).",
       "Atualização — 28/12/2026, às 16h00: com temporais isolados previstos até quarta-feira (30), a Defesa Civil de Santa Catarina reforçou os canais gratuitos para o morador receber alerta no celular. No WhatsApp, o canal oficial DEFESA CIVIL SANTA CATARINA reúne avisos de chuva intensa, temporais, raios, rajadas de vento, granizo, alagamentos e deslizamentos: basta abrir a aba Atualizações, buscar por DEFESA CIVIL SANTA CATARINA, tocar em Seguir e ativar o sininho. Para alerta da sua localidade, envie o CEP por SMS para 40199 ou pelo WhatsApp para (61) 2034-4611 e siga as instruções do atendimento automático. O Defesa Civil Alerta, por Cell Broadcast, chega sozinho aos celulares compatíveis em área de risco iminente, sem cadastro. Emergências: Defesa Civil 199 e Bombeiros 193.",
