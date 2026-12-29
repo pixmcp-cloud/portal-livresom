@@ -15,7 +15,7 @@ def req(m, u, data=None):
         try: return e.code, read_json_response(e)
         except Exception: return e.code, {}
 st, ref = req("GET", API + "/git/ref/heads/main"); head = ref["object"]["sha"]; print("main", head)
-assert head.startswith("9290564f14af"), "main avancou: reconciliar antes de publicar"
+assert head.startswith("a6b34b1875d2"), "main avancou: reconciliar antes de publicar"
 SLUGS = ["ararangua-pm-apreende-19-porcoes-cocaina-divineia-adolescente-conduzido",
  "torres-morro-do-farol-banheiro-publico-ligacao-agua-esgoto-corsan",
  "praia-grande-hospital-nossa-senhora-fatima-vagas-higienizacao-recepcao-curriculo"]
@@ -23,12 +23,7 @@ files = ["noticias.json","sitemap.xml","sitemap-news.xml","feed.xml","home-audio
  "LOG-MESTRE-PORTAL.md","edicao-1500-20261229.py","artigos-1500-20261229-dados.py","push-edicao-1500-20261229.py","sync-check-edicao-1500-20261229.py",
  "instagram/rotina-log.md",
  "cidades/ararangua.html","cidades/arroio-do-silva.html","cidades/criciuma.html","cidades/ermo.html","cidades/gaivota.html","cidades/jacinto-machado.html","cidades/maracaja.html","cidades/meleiro.html","cidades/morro-grande.html","cidades/passo-de-torres.html","cidades/praia-grande.html","cidades/santa-rosa-do-sul.html","cidades/sao-joao-do-sul.html","cidades/sombrio.html","cidades/timbe-do-sul.html","cidades/torres.html","cidades/turvo.html"]
-for s in SLUGS: files += ["images/ararangua-pm-divineia-apreensao-20261229-limpo.webp",
- "images/ararangua-pm-divineia-apreensao-20261229-og-limpo.jpg",
- "images/torres-morro-do-farol-banheiro-publico-20261229-limpo.webp",
- "images/torres-morro-do-farol-banheiro-publico-20261229-og-limpo.jpg",
- "images/praia-grande-hospital-vagas-higienizacao-recepcao-20261229-limpo.webp",
- "images/praia-grande-hospital-vagas-higienizacao-recepcao-20261229-og-limpo.jpg"]
+for s in SLUGS: files += [f"noticias/{s}.html", f"audios/{s}.mp3"]
 files += ["images/ararangua-pm-divineia-apreensao-20261229-limpo.webp",
  "images/ararangua-pm-divineia-apreensao-20261229-og-limpo.jpg",
  "images/torres-morro-do-farol-banheiro-publico-20261229-limpo.webp",
@@ -44,7 +39,7 @@ for path in files:
     tree.append({"path": path, "mode": "100644", "type": "blob", "sha": blob["sha"]})
     print("blob", path, len(data))
 st, nt = req("POST", API + "/git/trees", {"base_tree": tree_sha, "tree": tree}); assert st in (200, 201), st
-st, commit = req("POST", API + "/git/commits", {"message": "15:00 29/12/2026: Ararangua apreensao Divineia, Torres Morro do Farol banheiro publico, Praia Grande vagas hospital", "tree": nt["sha"], "parents": [head]})
+st, commit = req("POST", API + "/git/commits", {"message": "15:00 29/12/2026 complemento: paginas e audios da edicao das 15h", "tree": nt["sha"], "parents": [head]})
 assert st in (200, 201), st; print("commit", commit["sha"])
 st, upd = req("PATCH", API + "/git/refs/heads/main", {"sha": commit["sha"], "force": False})
 assert st == 200, (st, upd); print("main atualizada", upd["object"]["sha"])
