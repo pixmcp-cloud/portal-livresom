@@ -1,5 +1,41 @@
 [
   {
+    "slug": "onu-condena-ataque-eua-cuba-sem-resolucao-brasil-rejeita-agressao",
+    "categoria": "mundo",
+    "titulo": "Conselho de Segurança da ONU condena ataque dos EUA a Cuba, mas sessão termina sem resolução",
+    "subtitulo": "Rússia, China, Reino Unido e França — quatro dos cinco membros permanentes — disseram que a operação violou o direito internacional; Brasil rejeitou o ataque nos termos mais fortes e Estados Unidos alegaram defesa contra ameaça militar cubana",
+    "imagem": "/images/brasil-mundo-onu-cuba-conselho-seguranca-20261229-2000.webp",
+    "url": "/brasil-e-mundo/onu-condena-ataque-eua-cuba-sem-resolucao-brasil-rejeita-agressao.html",
+    "audio": "/audios/onu-condena-ataque-eua-cuba-sem-resolucao-brasil-rejeita-agressao.mp3",
+    "data": "2026-12-29T20:00:00-03:00",
+    "fonte": "UOL e ONU Noticias",
+    "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-de-seguranca-da-onu.ghtm"
+  },
+  {
+    "slug": "lula-indica-rossano-maranhao-banco-do-brasil-tarciana-medeiros-sai",
+    "categoria": "economia",
+    "titulo": "Lula indica Rossano Maranhão para comandar o Banco do Brasil, e Tarciana Medeiros deixa a presidência",
+    "subtitulo": "Banco confirmou a indicação em fato relevante nesta terça (29); Maranhão, funcionário de carreira que já presidiu o BB entre 2004 e 2006, volta após lucro do banco cair 66,5% no terceiro trimestre",
+    "imagem": "/images/brasil-mundo-banco-do-brasil-rossano-maranhao-20261229-2000.webp",
+    "url": "/brasil-e-mundo/lula-indica-rossano-maranhao-banco-do-brasil-tarciana-medeiros-sai.html",
+    "audio": "/audios/lula-indica-rossano-maranhao-banco-do-brasil-tarciana-medeiros-sai.mp3",
+    "data": "2026-12-29T20:00:00-03:00",
+    "fonte": "UOL Economia e Reuters",
+    "fonte_url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/bb-confirma-indicacao-de-rossano-maranhao-para-substituir-tarciana-medeiros.htm"
+  },
+  {
+    "slug": "senado-camara-reajustam-auxilio-moradia-90-por-cento-fevereiro-2027",
+    "categoria": "brasil",
+    "titulo": "Senado e Câmara reajustam auxílio-moradia de parlamentares em cerca de 90% a partir de fevereiro",
+    "subtitulo": "Benefício de senador pode passar de R$ 5.500 para cerca de R$ 10.480 por mês e o de deputado, de R$ 4.253 para R$ 8.104, segundo cálculo do UOL; cota parlamentar também sobe e senadores poderão pagar serviços de tecnologia com a verba",
+    "imagem": "/images/brasil-mundo-congresso-auxilio-moradia-20261229-2000.webp",
+    "url": "/brasil-e-mundo/senado-camara-reajustam-auxilio-moradia-90-por-cento-fevereiro-2027.html",
+    "audio": "/audios/senado-camara-reajustam-auxilio-moradia-90-por-cento-fevereiro-2027.mp3",
+    "data": "2026-12-29T20:00:00-03:00",
+    "fonte": "UOL e Gazeta Mercantil",
+    "fonte_url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/alcolumbre-e-motta-reajustam-auxilio-moradia-que-pode-subir-mais-de-90.htm"
+  },
+  {
     "slug": "financeiro-29-dezembro-2026-dolar-estavel-567-ibovespa-sobe-074-desemprego-5",
     "categoria": "economia",
     "titulo": "Financeiro do dia: dólar fecha estável a R$ 5,68, Ibovespa sobe 0,74% e desemprego cai ao menor nível da história",
