@@ -35,6 +35,142 @@
     "fixado": true
   },
   {
+    "slug": "passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia",
+    "data": "2026-12-29",
+    "hora": "12:00",
+    "imagem": "passo-torres-postes-bellatorres-ceprag-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 520,
+    "label": "Cidade · Passo de Torres · 29/12, 12:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.mp3",
+    "titulo": "Passo de Torres: carro quebra dois postes na chegada da BellaTorres e Ceprag restabelece a energia",
+    "subtitulo": "Colisão na madrugada desta terça-feira (29), entre 0h30 e 1h, derrubou dois postes; cooperativa diz que trocou as estruturas e concluiu o serviço ainda pela manhã",
+    "resumo": "Passo de Torres: carro colidiu na chegada da BellaTorres na madrugada desta terça (29), entre 0h30 e 1h, e quebrou dois postes; segundo a Ceprag, a energia foi restabelecida e os postes já foram substituídos",
+    "cidade": "Passo de Torres",
+    "cidade_key": "passo-de-torres",
+    "cidades_keys": [
+      "passo-de-torres"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "imagem_credito": "Imagem ilustrativa de equipe de energia trocando poste quebrado em rua de praia ao amanhecer. A imagem não é do serviço na BellaTorres",
+    "img_alt": "Equipe com caminhão cesto aéreo trocando poste de concreto em rua de praia ao amanhecer, com poste quebrado no chão, em imagem ilustrativa",
+    "fonte_nome": "Ceprag, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Ceprag — nota de esclarecimento sobre a colisão na chegada da BellaTorres, em Passo de Torres, na madrugada de 29/12/2026, com dois postes quebrados, energia restabelecida e postes substituídos",
+        "slug_curto": "CEPRAG2026-02"
+      }
+    ],
+    "corpo": [
+      "Um carro colidiu na chegada da BellaTorres, em Passo de Torres, na madrugada desta terça-feira (29), entre 0h30 e 1h, e quebrou dois postes da rede de energia, segundo nota de esclarecimento da Ceprag, a cooperativa que atende a região. O fornecimento de energia na área foi restabelecido e, de acordo com a cooperativa, os dois postes danificados já foram substituídos, com o serviço concluído ainda na manhã desta terça-feira.",
+      "A nota da Ceprag não informa se houve feridos na colisão, quantas unidades ficaram sem energia nem o horário exato em que o fornecimento voltou. O Portal LivreSom segue apurando esses dados com a cooperativa e com os órgãos de segurança e atualiza esta mesma página se houver confirmação oficial.",
+      "Para quem está na BellaTorres e nas praias de Passo de Torres, a orientação segue a de sempre em caso de poste ou fio caído: manter distância, não tocar em cabos no chão e avisar a cooperativa ou o Corpo de Bombeiros pelo telefone 193. Em emergência de trânsito ou risco na via, a Polícia Militar atende pelo 190.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Ceprag. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "ararangua-pm-recupera-honda-biz-furtada-abandonada-sem-placas-barranca",
+    "data": "2026-12-29",
+    "hora": "12:00",
+    "imagem": "ararangua-honda-biz-recuperada-barranca-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 519,
+    "label": "Segurança · Araranguá · 29/12, 12:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "ararangua-pm-recupera-honda-biz-furtada-abandonada-sem-placas-barranca.mp3",
+    "titulo": "Araranguá: PM recupera Honda Biz furtada abandonada sem placas no bairro Barranca",
+    "subtitulo": "Motocicleta com registro de furto desde 10 de dezembro foi achada na noite de segunda-feira (28), danificada, em área de mata às margens do rio; identificação foi pela numeração do motor",
+    "resumo": "Araranguá: PM recuperou na noite de segunda (28), por volta das 22h, uma Honda Biz 100 ES furtada desde 10 de dezembro, abandonada sem placas e danificada na Barranca; moto foi levada à Central de Plantão Policial",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "imagem_credito": "Imagem ilustrativa de motocicleta pequena danificada em área de mata à noite, com policial ao fundo. A imagem não é da Honda Biz recuperada em Araranguá",
+    "img_alt": "Motocicleta pequena danificada em trilha de mata à margem de rio à noite, com policial com lanterna ao fundo, em imagem ilustrativa",
+    "fonte_nome": "Polícia Militar, 19º Batalhão, e 2Linhas, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "2Linhas — Honda Biz furtada desde 10/12/2026 é recuperada pela Polícia Militar na Estrada Geral Volta do Silveira, na Barranca, em Araranguá, na noite de 28/12/2026",
+        "slug_curto": "ARARANGUA2026-06"
+      }
+    ],
+    "corpo": [
+      "A Polícia Militar recuperou, na noite de segunda-feira (28), por volta das 22h, uma Honda Biz 100 ES com registro de furto desde 10 de dezembro. A motocicleta foi localizada abandonada, bastante danificada e sem placas, em área de mata às margens do rio, na Estrada Geral Volta do Silveira, no bairro Barranca, em Araranguá, segundo o 19º Batalhão da Polícia Militar e o 2Linhas.",
+      "Como a moto estava sem placas, a identificação foi feita pela numeração do motor, que confirmou o registro de furto. O veículo foi encaminhado à Central de Plantão Policial de Araranguá, onde fica à disposição para os procedimentos de devolução ao proprietário. Até a manhã desta terça-feira (29), não havia informação oficial sobre se o dono já foi localizado nem sobre suspeitos do furto.",
+      "Quem tiver a moto ou o carro furtado deve registrar o boletim de ocorrência o quanto antes e, ao saber de um veículo abandonado, avisar a Polícia Militar pelo telefone 190, sem mexer no veículo — a preservação do local ajuda na identificação e na investigação.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar e do 2Linhas. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "criciuma-prf-retem-onibus-porto-velho-abs-inoperante-licenciamento-vencido",
+    "data": "2026-12-29",
+    "hora": "12:00",
+    "imagem": "criciuma-onibus-prf-abs-br-101-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 518,
+    "label": "Trânsito · Criciúma · 29/12, 12:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "criciuma-prf-retem-onibus-porto-velho-abs-inoperante-licenciamento-vencido.mp3",
+    "titulo": "Criciúma: PRF retém ônibus de Porto Velho que cruzou o país com freio ABS inoperante e licenciamento vencido",
+    "subtitulo": "Veículo foi parado na segunda-feira (28) na BR-101, em Tubarão, a cerca de 53 quilômetros do destino; passageiros seguiram para Criciúma em carros por aplicativo e o ônibus foi removido ao pátio",
+    "resumo": "Criciúma: PRF reteu na segunda (28), na BR-101 em Tubarão, ônibus que vinha de Porto Velho (RO) com ABS inoperante, licenciamento vencido desde 2024 e para-brisa trincado; passageiros seguiram por aplicativo e o veículo foi ao pátio",
+    "cidade": "Criciúma",
+    "cidade_key": "criciuma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "imagem_credito": "Imagem ilustrativa de ônibus rodoviário fiscalizado por policial em rodovia federal. A imagem não é do ônibus retido em Tubarão",
+    "img_alt": "Ônibus rodoviário branco parado em acostamento de rodovia federal durante fiscalização policial, em imagem ilustrativa",
+    "fonte_nome": "Polícia Rodoviária Federal, 28/12/2026",
+    "fontes": [
+      {
+        "titulo": "Polícia Rodoviária Federal — ônibus Porto Velho–Criciúma retido na BR-101 em Tubarão em 28/12/2026, com ABS inoperante, licenciamento vencido desde 2024, cronotacógrafo sem aferição desde 2025 e para-brisa com seis danos",
+        "slug_curto": "PRF2026-03"
+      }
+    ],
+    "corpo": [
+      "A Polícia Rodoviária Federal (PRF) reteve, na segunda-feira (28), um ônibus de passageiros que fazia a viagem entre Porto Velho, em Rondônia, e Criciúma, no Sul catarinense. A fiscalização foi na BR-101, em Tubarão, já perto do fim do trajeto, e o veículo acabou removido para o pátio credenciado, segundo nota oficial da PRF divulgada na tarde de segunda-feira.",
+      "De acordo com a PRF, o ônibus circulava com o sistema de freios ABS com defeito e inoperante, o cronotacógrafo — equipamento que registra a velocidade e o tempo de direção — sem aferição desde 2025 e o licenciamento atrasado desde 2024. Os policiais encontraram ainda problema no sistema de emissão de poluentes, indicado pela luz de alerta no computador de bordo, e o para-brisa com seis danos estruturais, incluindo duas trincas com mais de 30 centímetros cada uma.",
+      "O mesmo ônibus já tinha sido autuado em outubro de 2026 e recebido prazo legal para corrigir as falhas, mas, segundo a PRF, a empresa não fez os reparos exigidos e manteve o veículo rodando pelas rodovias brasileiras. Para garantir a continuidade da viagem até Criciúma, a empresa responsável providenciou o deslocamento dos passageiros por transporte por aplicativo.",
+      "O ônibus permanece apreendido no pátio e só poderá voltar a circular após a regularização completa da documentação pendente e a comprovação de todos os consertos mecânicos e de segurança exigidos pelo Código de Trânsito Brasileiro. Em emergência nas rodovias federais, a PRF atende pelo telefone 191.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Rodoviária Federal. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias",
     "data": "2026-12-29",
     "hora": "09:23",

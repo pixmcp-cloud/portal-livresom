@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 10:58:30 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:01:36 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Passo de Torres: carro quebra dois postes na chegada da BellaTorres e Ceprag restabelece a energia</title>
+<link>https://portal.livresom.com/noticias/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.html</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Passo de Torres</category>
+<description>Colisão na madrugada desta terça-feira (29), entre 0h30 e 1h, derrubou dois postes; cooperativa diz que trocou as estruturas e concluiu o serviço ainda pela manhã. Um carro colidiu na chegada da BellaTorres, em Passo de Torres, na madrugada desta terça-feira (29), entre 0h30 e 1h, e quebrou dois postes da rede de energia, segundo nota de esclarecimento da Ceprag, a cooperativa que atende a região. O fornecimento de energia na área foi restabelecido e, de acordo com a cooperativa, os dois postes danificados já foram substituídos, com o serviço concluído ainda na manhã desta terça-feira.</description>
+<enclosure url="https://portal.livresom.com/images/passo-torres-postes-bellatorres-ceprag-20261229-limpo.webp" length="87986" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/passo-torres-postes-bellatorres-ceprag-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Araranguá: PM recupera Honda Biz furtada abandonada sem placas no bairro Barranca</title>
+<link>https://portal.livresom.com/noticias/ararangua-pm-recupera-honda-biz-furtada-abandonada-sem-placas-barranca.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-pm-recupera-honda-biz-furtada-abandonada-sem-placas-barranca.html</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Segurança</category>
+<category>Araranguá</category>
+<description>Motocicleta com registro de furto desde 10 de dezembro foi achada na noite de segunda-feira (28), danificada, em área de mata às margens do rio; identificação foi pela numeração do motor. A Polícia Militar recuperou, na noite de segunda-feira (28), por volta das 22h, uma Honda Biz 100 ES com registro de furto desde 10 de dezembro. A motocicleta foi localizada abandonada, bastante danificada e sem placas, em área de mata às margens do rio, na Estrada Geral Volta do Silveira, no bairro Barranca, em Araranguá, segundo o 19º Batalhão da Polícia Militar e o 2Linhas.</description>
+<enclosure url="https://portal.livresom.com/images/ararangua-honda-biz-recuperada-barranca-20261229-limpo.webp" length="115744" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/ararangua-honda-biz-recuperada-barranca-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Criciúma: PRF retém ônibus de Porto Velho que cruzou o país com freio ABS inoperante e licenciamento vencido</title>
+<link>https://portal.livresom.com/noticias/criciuma-prf-retem-onibus-porto-velho-abs-inoperante-licenciamento-vencido.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-prf-retem-onibus-porto-velho-abs-inoperante-licenciamento-vencido.html</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Criciúma</category>
+<description>Veículo foi parado na segunda-feira (28) na BR-101, em Tubarão, a cerca de 53 quilômetros do destino; passageiros seguiram para Criciúma em carros por aplicativo e o ônibus foi removido ao pátio. A Polícia Rodoviária Federal (PRF) reteve, na segunda-feira (28), um ônibus de passageiros que fazia a viagem entre Porto Velho, em Rondônia, e Criciúma, no Sul catarinense. A fiscalização foi na BR-101, em Tubarão, já perto do fim do trajeto, e o veículo acabou removido para o pátio credenciado, segundo nota oficial da PRF divulgada na tarde de segunda-feira.</description>
+<enclosure url="https://portal.livresom.com/images/criciuma-onibus-prf-abs-br-101-20261229-limpo.webp" length="94814" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/criciuma-onibus-prf-abs-br-101-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Verão em Timbé do Sul: cachoeiras, cânions e paleotocas convidam a viver a natureza nas férias</title>
 <link>https://portal.livresom.com/noticias/timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias.html</link>
@@ -575,42 +611,6 @@
 <description>Ocorrência foi por volta das 11h30 na rua Lúcia de Lucca, no Jardim Silvana, em meio a sensação térmica próxima dos 50°C; identidade e causa da morte ainda não foram confirmadas oficialmente. Um homem de cerca de 25 anos, ainda não identificado, morreu após passar mal e desmaiar em via pública na manhã deste sábado (26), no bairro Jardim Silvana, em Içara, no Sul de Santa Catarina. A ocorrência foi registrada por volta das 11h30, na rua Lúcia de Lucca, segundo apuração do Canal Criciúma, divulgada em conjunto com o perfil Melhores Publicações.</description>
 <enclosure url="https://portal.livresom.com/images/icara-extra-homem-morre-jardim-silvana-20261226.webp" length="114014" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/icara-extra-homem-morre-jardim-silvana-20261226.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota: PM cumpre mandado de prisão civil durante rondas neste sábado (26)</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-pm-cumpre-mandado-prisao-civil-rondas-sabado-26-dezembro.html</guid>
-<pubDate>Sat, 26 Dec 2026 17:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Segurança</category>
-<category>Balneário Gaivota</category>
-<description>Homem foi abordado durante rondas na cidade, tinha mandado de prisão civil ativo e foi encaminhado ao Presídio Regional de Araranguá, segundo a Polícia Militar; divulgação oficial saiu às 15h24. A Polícia Militar cumpriu neste sábado (26), em Balneário Gaivota, um mandado de prisão civil durante rondas na cidade. A ocorrência foi divulgada às 15h24 pelo perfil oficial da 2ª Companhia da Polícia Militar de Sombrio, responsável pelo policiamento na região.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-pm-mandado-prisao-civil-rondas-20261226.webp" length="118306" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-pm-mandado-prisao-civil-rondas-20261226.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>🔴 URGENTE: estrutura da obra do Giassi desaba parcialmente com ventania em Sombrio neste sábado (26)</title>
-<link>https://portal.livresom.com/noticias/sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-estrutura-obra-giassi-desaba-ventania-sabado-26-dezembro.html</guid>
-<pubDate>Sat, 26 Dec 2026 14:49:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Sombrio</category>
-<description>Vídeo do Sombrio Sincero, publicado às 12h08, mostra vigas de madeira e metal caídas sobre a parede de tijolos da ampliação da loja do Centro; Defesa Civil alertou rajadas de 66 a 89 km/h no Litoral Sul e, até as 14h49, nenhum órgão havia se pronunciado. 🔴 URGENTE — A estrutura de cobertura da obra de ampliação do Giassi Supermercados de Sombrio desabou parcialmente neste sábado (26), após a ventania que atingiu a região. O vídeo publicado pelo Sombrio Sincero no Facebook às 12h08 mostra vigas de madeira e de metal caídas sobre a parede de tijolos da construção, no pátio da loja do Centro, na Rua João José Guimarães, 613.</description>
-<enclosure url="https://portal.livresom.com/images/giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp" length="118982" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/giassi-sombrio-obra-estrutura-desaba-ventania-20261226.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Gaivota volta a 1 unidade sem energia; Sombrio recua para 122 e Regional Criciúma tem 299</title>
-<link>https://portal.livresom.com/noticias/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-7125-unidades-sem-energia-regional-criciuma-11910-celesc-26-dezembro.html</guid>
-<pubDate>Sat, 26 Dec 2026 12:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Painel Informa Celesc das 14h57 mostra Balneário Gaivota caindo de 54 para 1 unidade consumidora sem energia, na Lagoa de Fora, e Sombrio recuando de 182 para 122; a Regional Criciúma soma 299 registros, todos acidentais, com Araranguá em 92, Arroio do Silva em 33, Santa Rosa do Sul em 26, Maracajá em 24 e Criciúma em 1.</description>
-<enclosure url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-1-sombrio-122-regional-299-20261227-1457.webp" length="39430" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-1-sombrio-122-regional-299-20261227-1457.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
