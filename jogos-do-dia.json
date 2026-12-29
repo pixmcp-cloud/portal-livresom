@@ -1,7 +1,40 @@
 {
- "atualizado_em": "2026-12-28T07:48:00-03:00",
- "competicoes": [],
- "data": "2026-12-28",
+ "atualizado_em": "2026-12-29T07:52:00-03:00",
+ "competicoes": [
+  {
+   "jogos": [
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada · mando corrigido",
+     "estadio": "Estádio Vitorino Gonçalves Dias · Londrina (PR)",
+     "horario": "10:00",
+     "mandante": "Londrina-PR",
+     "status": "agendado",
+     "visitante": "Operário-MS"
+    },
+    {
+     "canal": "",
+     "detalhe": "Jogo-treino de pré-temporada",
+     "estadio": "Estádio Passo D'Areia · Porto Alegre (RS)",
+     "horario": "15:30",
+     "mandante": "São José-RS",
+     "status": "agendado",
+     "visitante": "Novo Hamburgo-RS"
+    },
+    {
+     "canal": "",
+     "detalhe": "Amistoso de pré-temporada · primeiro teste do Oeirense",
+     "estadio": "Clube dos Comerciários · Teresina (PI)",
+     "horario": "16:00",
+     "mandante": "Oeirense-PI",
+     "status": "agendado",
+     "visitante": "Fluminense-PI"
+    }
+   ],
+   "nome": "Amistosos de pré-temporada 2027"
+  }
+ ],
+ "data": "2026-12-29",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -29,8 +62,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "ge, UOL, Futebol Hoje Ao Vivo, Central Sport Club e clubes",
- "fonte_url": "https://www.futebolhojeaovivo.com.br/",
+ "fonte": "Rede Esportiva, ge e clubes",
+ "fonte_url": "https://redeesportiva.com.br/nove-clubes-do-gauchao-tem-jogo-treino-previsto-para-29-e-30-de-dezembro/",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -77,32 +110,12 @@
   {
    "canal": "",
    "competicao": "Amistoso de pré-temporada 2027",
-   "data": "29/12",
-   "detalhe": "Jogo-treino de pré-temporada",
-   "estadio": "Estádio Passo D'Areia · Porto Alegre (RS)",
-   "horario": "15:30",
-   "mandante": "São José-RS",
-   "visitante": "Novo Hamburgo-RS"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "29/12",
-   "detalhe": "Amistoso de pré-temporada · primeiro teste do Oeirense",
-   "estadio": "Clube dos Comerciários · Teresina (PI)",
-   "horario": "16:00",
-   "mandante": "Oeirense-PI",
-   "visitante": "Fluminense-PI"
-  },
-  {
-   "canal": "",
-   "competicao": "Amistoso de pré-temporada 2027",
-   "data": "29/12",
-   "detalhe": "Amistoso de pré-temporada",
-   "estadio": "",
+   "data": "30/12",
+   "detalhe": "Amistoso de pré-temporada · último teste do Operário-MS no ano",
+   "estadio": "Álvares Machado (SP)",
    "horario": "10:00",
-   "mandante": "Operário-MS",
-   "visitante": "Londrina-PR"
+   "mandante": "Grêmio Prudente-SP",
+   "visitante": "Operário-MS"
   },
   {
    "canal": "",
@@ -268,9 +281,9 @@
    "canal": "",
    "competicao": "Amistoso de pré-temporada 2027",
    "data": "30/12",
-   "detalhe": "Jogo-treino de pré-temporada · à tarde, local em confirmação",
-   "estadio": "Pelotas (RS)",
-   "horario": "",
+   "detalhe": "Amistoso de pré-temporada · entrada só para sócios em dia",
+   "estadio": "Estádio Bento Freitas · Pelotas (RS)",
+   "horario": "17:00",
    "mandante": "Brasil de Pelotas",
    "visitante": "Guarany de Bagé-RS"
   },
