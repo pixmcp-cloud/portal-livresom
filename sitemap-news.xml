@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-pm-apreende-19-porcoes-cocaina-divineia-adolescente-conduzido.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00-03:00</news:publication_date>
+      <news:title>Araranguá: PM apreende 19 porções de cocaína na Divineia e conduz adolescente</news:title>
+      <news:keywords>Araranguá, Segurança</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-morro-do-farol-banheiro-publico-ligacao-agua-esgoto-corsan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00-03:00</news:publication_date>
+      <news:title>Torres: Morro do Farol ganha banheiro público para o verão; veja onde fica</news:title>
+      <news:keywords>Torres, Turismo</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/praia-grande-hospital-nossa-senhora-fatima-vagas-higienizacao-recepcao-curriculo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00-03:00</news:publication_date>
+      <news:title>Praia Grande: Hospital Nossa Senhora de Fátima abre vagas de higienização e recepção; veja como enviar currículo</news:title>
+      <news:keywords>Praia Grande, Emprego</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/cersul-internet-sorteio-natal-boas-conexoes-20-premios-4-janeiro.html</loc>
     <news:news>
       <news:publication>
@@ -538,30 +574,6 @@
       <news:publication_date>2026-12-27T18:00:00-03:00</news:publication_date>
       <news:title>EXTRA SC — Balneário Camboriú: AgroTaigo é rendido em assalto com tiros em casa no Estaleirinho e escapa, diz a Polícia Militar</news:title>
       <news:keywords>Balneário Camboriú (SC), Extra SC</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-atendimento-normal-segunda-28-feriado-emancipacao-29-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:25:00-03:00</news:publication_date>
-      <news:title>Prefeitura de Balneário Gaivota atende normal na segunda (28); terça (29) é feriado dos 31 anos de emancipação</news:title>
-      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/santa-catarina-voa-sc-aviacao-regional-jaguaruna-forquilhinha-retrospectiva-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:20:00-03:00</news:publication_date>
-      <news:title>Retrospectiva 2026: VOA+SC leva voos regulares a Jaguaruna e Forquilhinha e SC fecha o ano com quase 9 milhões de passageiros</news:title>
-      <news:keywords>Santa Catarina, Infraestrutura</news:keywords>
     </news:news>
   </url>
 </urlset>
