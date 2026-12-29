@@ -2,6 +2,16 @@
  "artigos": [
   {
    "autor": "pimentel",
+   "numero": 6,
+   "slug": "coluna-f3292b608bace89ca93ef2a2acacd14c",
+   "titulo": "Então é Natal, celebre com o menino Jesus!",
+   "subtitulo": "O mais bonito do Natal é o convite para ser presente na vida de quem você mais ama: no abraço demorado, na palavra que acolhe, na paciência que escuta, no perdão que liberta e no tempo compartilhado sem pressa.",
+   "data": "2026-12-29",
+   "foto": "images/pimentel-coluna-f3292b608bace89ca93ef2a2acacd14c.jpg",
+   "url": "https://portal.livresom.com/pimentel/coluna-f3292b608bace89ca93ef2a2acacd14c.html"
+  },
+  {
+   "autor": "pimentel",
    "numero": 5,
    "slug": "coluna-6d23ecebee0eaf190730489c3c19babf",
    "titulo": "Feliz Aniversário, Balneário Gaivota!",
