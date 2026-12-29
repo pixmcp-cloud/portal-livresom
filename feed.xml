@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:17:15 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:41:29 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Prefeitura de Turvo assina convênio de mais de R$ 1,5 milhão para sete entidades em 2027</title>
+<link>https://portal.livresom.com/noticias/turvo-prefeitura-convenio-15-milhao-sete-entidades-2027.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/turvo-prefeitura-convenio-15-milhao-sete-entidades-2027.html</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Política</category>
+<category>Turvo</category>
+<description>Repasse de R$ 1.510.214,10 apoia ações em saúde, assistência social, inclusão, proteção animal, meio ambiente e agricultura. A Prefeitura Municipal de Turvo assinou o convênio que prevê o repasse de R$ 1.510.214,10, em 2027, a sete entidades e instituições que desenvolvem atividades de interesse público no município. Os recursos têm como objetivo apoiar a manutenção e a continuidade dos serviços prestados à população em diferentes áreas.</description>
+<enclosure url="https://portal.livresom.com/images/turvo-convenio-entidades-grupo-20261229-limpo.webp" length="112158" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/turvo-convenio-entidades-grupo-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Parque Ecológico de Maracajá fecha no Ano-Novo e reabre no sábado, 2 de janeiro</title>
 <link>https://portal.livresom.com/noticias/maracaja-parque-ecologico-fecha-ano-novo-reabre-sabado-2-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Registro da Gaiva TV mostra calçadão cheio e música ao vivo na orla na noite do último domingo do ano; passeio pela Beira-Mar é aberto ao público. A noite deste domingo (27) foi de Beira-Mar movimentada em Balneário Gaivota, no último fim de semana de 2026. O registro publicado pela Gaiva TV mostra o passeio pelo calçadão e música ao vivo na orla, com moradores e turistas aproveitando a noite de verão.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-noite-domingo-20261227-limpo.webp" length="101606" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-noite-domingo-20261227-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota: lixeira cheia e praia limpa marcam o domingo (27) de sol no último fim de semana do ano</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-lixeira-cheia-praia-limpa-domingo-27-dezembro.html</guid>
-<pubDate>Sun, 27 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidades</category>
-<category>Balneário Gaivota</category>
-<description>Registro publicado pela Gaiva TV neste domingo agradece moradores e turistas que cuidaram da orla; descarte nas lixeiras ajuda a manter a faixa de areia limpa na temporada. O domingo (27) de sol em Balneário Gaivota, no último fim de semana de 2026, teve um registro que resume o cuidado com a orla: lixeira cheia e praia limpa. A imagem foi publicada pela Gaiva TV na noite deste domingo, com agradecimento a moradores e turistas que ajudaram a cuidar da praia.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-lixeira-cheia-praia-limpa-20261227-limpo.webp" length="101018" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-lixeira-cheia-praia-limpa-20261227-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
