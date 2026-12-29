@@ -5,13 +5,49 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 13:00:21 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:00:56 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio: PM recupera moto e ciclomotor furtados em lavoura de milho na Januária</title>
+<link>https://portal.livresom.com/noticias/sombrio-pm-recupera-moto-ciclomotor-furtados-lavoura-milho-januaria.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-pm-recupera-moto-ciclomotor-furtados-lavoura-milho-januaria.html</guid>
+<pubDate>Tue, 29 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Segurança</category>
+<category>Sombrio</category>
+<description>Veículos furtados de um pátio de veículos foram localizados na manhã desta terça-feira (29) e restituídos ao responsável pelo pátio. A Polícia Militar recuperou, na manhã desta terça-feira (29), uma motocicleta e um ciclomotor que haviam sido furtados de um pátio de veículos em Sombrio. Os dois veículos foram localizados em uma lavoura de milho na Januária, segundo a Polícia Militar e o 2Linhas.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-moto-ciclomotor-recuperados-januaria-20261229-limpo.webp" length="118576" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-moto-ciclomotor-recuperados-januaria-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Balneário Gaivota: Prefeitura interdita estabelecimento após incidente elétrico; reabertura exige laudo</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-interdita-estabelecimento-incidente-eletrico-laudo-art.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-interdita-estabelecimento-incidente-eletrico-laudo-art.html</guid>
+<pubDate>Tue, 29 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cidade</category>
+<category>Balneário Gaivota</category>
+<description>Nota oficial desta terça-feira (29) diz que o local tinha alvarás, que a manutenção interna cabe ao proprietário ou permissionário e que a retomada depende de Laudo Técnico Elétrico com ART. A Prefeitura de Balneário Gaivota determinou a interdição imediata do estabelecimento licenciado onde ocorreu o incidente elétrico relatado no domingo (27), quando um casal relatou ter levado um choque ao encostar em um trailer de quiosque na praia. A medida foi anunciada nesta terça-feira (29) em nota de esclarecimento dos setores de Fiscalização e Vigilância Sanitária.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-estabelecimento-interditado-incidente-eletrico-20261229-limpo.webp" length="109120" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-estabelecimento-interditado-incidente-eletrico-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+<title>Torres: motociclista de 46 anos morre na BR-101 após ser atingido por veículo que fugiu</title>
+<link>https://portal.livresom.com/noticias/torres-motociclista-46-anos-morre-br-101-veiculo-fugiu-km-9.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-motociclista-46-anos-morre-br-101-veiculo-fugiu-km-9.html</guid>
+<pubDate>Tue, 29 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Torres</category>
+<description>Acidente foi no início da madrugada desta terça-feira (29), no km 9; uma pista do sentido sul ficou bloqueada para o levantamento da perícia e foi liberada por volta das 6h15. Um motociclista de 46 anos, natural de Torres, morreu em um acidente no início da madrugada desta terça-feira (29), no km 9 da BR-101, em Torres, no Litoral Norte gaúcho. Segundo a Polícia Rodoviária Federal, a PRF, a ocorrência começou com uma colisão entre a motocicleta e um veículo ainda não identificado, cujo condutor deixou o local sem prestar socorro.</description>
+<enclosure url="https://portal.livresom.com/images/torres-br-101-motociclista-km-9-20261229-limpo.webp" length="111028" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-br-101-motociclista-km-9-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Meleiro: prefeito Nino transmite o cargo ao vice Jonas por 30 dias na segunda, 4 de janeiro</title>
 <link>https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</link>
@@ -575,42 +611,6 @@
 <description>Trabalhador foi ameaçado com arma por volta das 4h10, perdeu cerca de R$ 150 e foi obrigado a completar o tanque do carro; Polícia Militar fez buscas, não encontrou suspeitos e registrou boletim de ocorrência. Um frentista foi assaltado em um posto de combustíveis na região da Próspera, em Criciúma, por volta das 4h10 da madrugada deste domingo (27). O caso foi divulgado pelo portal Engeplus com informações da Polícia Militar.</description>
 <enclosure url="https://portal.livresom.com/images/criciuma-frentista-assaltado-posto-prospera-20261227.webp" length="81892" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/criciuma-frentista-assaltado-posto-prospera-20261227.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bom dia, AMESC: domingo (27) instável, com temporal à tarde em Sombrio e Balneário Gaivota e pico de retorno na BR-101 — 27/12</title>
-<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-27.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-27.html</guid>
-<pubDate>Sun, 27 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Defesa Civil SC prevê máximas de 25°C a 28°C no Litoral e novos temporais à tarde; Gaivota teve comércio fechando mais cedo sem energia no sábado e BR-101 Sul tem pico de retorno das 10h às 16h. ⏳ Validade deste serviço: domingo, 27/12/2026. A previsão da Defesa Civil de Santa Catarina nº 361/2026, das 5h de hoje, vale para hoje e os próximos dias; o retorno na BR-101 Sul tem pico previsto hoje das 10h às 16h. Depois disso, confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-27.webp" length="51362" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-27.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Resumo do Dia — sábado (26/12/2026): Giassi desaba em Sombrio, vendaval em Araranguá e Gaivota com 234 sem luz</title>
-<link>https://portal.livresom.com/noticias/resumo-do-dia-2026-12-26.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/resumo-do-dia-2026-12-26.html</guid>
-<pubDate>Sat, 26 Dec 2026 22:35:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Edição atualizada das 22h35 com todas as notícias da AMESC deste sábado: estrutura do Giassi, 6 destelhamentos em Araranguá, Celesc na Praia Sulmar, morte em Içara, mandado na Gaivota, tempo de domingo e financeiro. O sábado (26) foi de ventania, calor extremo e falta de energia na região da AMESC. Este é o Resumo do Dia do Portal LivreSom, edição atualizada com tudo o que aconteceu em Sombrio, Balneário Gaivota e nas cidades vizinhas.</description>
-<enclosure url="https://portal.livresom.com/images/resumo-do-dia-2026-12-26.webp" length="78062" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/resumo-do-dia-2026-12-26.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá: limpeza emergencial da orla do Morro dos Conventos começa neste domingo (27) após vendaval</title>
-<link>https://portal.livresom.com/noticias/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-vendaval-sabado-26-dezembro-6-destelhamentos-3-arvores-caidas-defesa-civil.html</guid>
-<pubDate>Sat, 26 Dec 2026 20:05:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Clima</category>
-<category>Araranguá</category>
-<description>Equipes de Obras iniciaram a limpeza da orla por volta das 6h deste domingo (27), segundo o Jornal Volta Grande e o 4oito, com informações da Prefeitura; o vendaval de sábado (26) destelhou 6 casas, derrubou 3 árvores e atingiu a decoração de Natal, segundo a Defesa Civil. Atualização — 29/12/2026 hr06:00: a Defesa Civil municipal de Araranguá atualizou o balanço do vendaval de sábado (26), com rajadas de 87 quilômetros por hora, para oito residências destelhadas — eram seis no balanço inicial desta matéria — e três quedas de árvores, uma delas atingindo uma casa. As ocorrências foram principalmente na Sanga da Areia e no Jardim das Avenidas, e houve moradores que ficaram até 40 horas sem energia elétrica.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp" length="114540" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-pm-recupera-moto-ciclomotor-furtados-lavoura-milho-januaria.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: PM recupera moto e ciclomotor furtados em lavoura de milho na Januária</news:title>
+      <news:keywords>Sombrio, Segurança</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-interdita-estabelecimento-incidente-eletrico-laudo-art.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
+      <news:title>Balneário Gaivota: Prefeitura interdita estabelecimento após incidente elétrico; reabertura exige laudo</news:title>
+      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-motociclista-46-anos-morre-br-101-veiculo-fugiu-km-9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
+      <news:title>Torres: motociclista de 46 anos morre na BR-101 após ser atingido por veículo que fugiu</news:title>
+      <news:keywords>Torres, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</loc>
     <news:news>
       <news:publication>
@@ -514,18 +550,6 @@
       <news:publication_date>2026-12-27T14:20:00-03:00</news:publication_date>
       <news:title>Retrospectiva 2026: VOA+SC leva voos regulares a Jaguaruna e Forquilhinha e SC fecha o ano com quase 9 milhões de passageiros</news:title>
       <news:keywords>Santa Catarina, Infraestrutura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-de-torres-lotofacil-3864-aposta-15-numeros-485-mil-27-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres: aposta acerta os 15 números da Lotofácil 3864 e leva R$ 485,8 mil neste domingo (27)</news:title>
-      <news:keywords>Passo de Torres, Curiosidades</news:keywords>
     </news:news>
   </url>
 </urlset>
