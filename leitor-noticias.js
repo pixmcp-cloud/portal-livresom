@@ -13,7 +13,7 @@ const eligible=articleUrl&&document.querySelector('meta[property="og:type"][cont
  (column&&/^\/[a-z0-9-]+\/coluna-[a-z0-9-]+\.html$/.test(canonicalPath))||
  (canonicalPath==='/salvetti-gaivota.html'&&article.closest('main.report')));
 if(eligible&&!document.querySelector('.qa-social')&&!document.querySelector('script[data-pl-conversa]')){
- const social=document.createElement('script');social.src='/portal-comentarios-qa/mount.js?v=20261222-feedback2';social.dataset.plConversa='1';document.head.append(social);
+ const social=document.createElement('script');social.src='/portal-comentarios-qa/mount.js?v=20261226-vip1';social.dataset.plConversa='1';document.head.append(social);
 }
 const existing=document.getElementById('pl-audio');
 if(existing){
