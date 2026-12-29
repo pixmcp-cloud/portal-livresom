@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 06:08:57 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:33:06 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Pomar Cooperja reúne produtores de maracujá e pitaia em Jacinto Machado para balanço da safra 2026</title>
+<link>https://portal.livresom.com/noticias/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.html</guid>
+<pubDate>Tue, 29 Dec 2026 08:31:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Economia</category>
+<category>Jacinto Machado</category>
+<description>Encontros de final de ano nos dias 9 e 17 de dezembro, no auditório da Sede Administrativa da Cooperja, alinharam estratégias para o ciclo produtivo de 2027. O Pomar Cooperja promoveu, recentemente, dois encontros especiais de final de ano com os produtores de maracujá e de pitaia, em Jacinto Machado. As reuniões apresentaram os balanços das safras das frutas em 2026, avaliaram os resultados alcançados, compartilharam experiências e alinharam estratégias para o próximo ciclo produtivo, em 2027.</description>
+<enclosure url="https://portal.livresom.com/images/jacinto-machado-pomar-cooperja-encontro-produtores-20261229-limpo.webp" length="63740" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/jacinto-machado-pomar-cooperja-encontro-produtores-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: terça (29) com temporais de manhã e à tarde/noite em Sombrio e Balneário Gaivota e festa dos 31 anos da Gaivota — 29/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-29.html</link>
@@ -599,18 +611,6 @@
 <description>Reforço de prontidão no posto do Morro dos Conventos vale das 8h às 20h e atende o litoral de Araranguá e Balneário Arroio do Silva na Estação Verão; emergência é pelo 193. ⏳ Validade deste serviço: ambulância extra de prontidão no posto do Morro dos Conventos, em Araranguá, de 25 de dezembro de 2026 a 10 de janeiro de 2027, das 8h às 20h.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro-20261224.webp" length="111310" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-bombeiros-ambulancia-extra-morro-conventos-25-dezembro-10-janeiro-20261224.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Carreta da Alegria fica fora do verão de Torres por altura acima do limite; veja roteiros e horários dos passeios</title>
-<link>https://portal.livresom.com/noticias/torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios.html</guid>
-<pubDate>Thu, 24 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Verão</category>
-<category>Torres</category>
-<description>Edital da Prefeitura limita veículos turísticos a 3,70 metros de altura; passeios da temporada 2026/2027 têm roteiros pela Orla Central, Lagoa do Violão, Molhes e Itapeva, com som só até as 22h. ⏳ Validade deste serviço: temporada de verão 2026/2027 em Torres; roteiros, pontos e horários de referência do Edital nº 350/2026 da Prefeitura, sujeitos à aprovação final do Departamento de Trânsito.</description>
-<enclosure url="https://portal.livresom.com/images/torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios-20261224-real-v2.webp" length="116814" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-carreta-alegria-fora-verao-altura-3-70-passeios-roteiros-horarios-20261224-real-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
