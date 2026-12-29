@@ -15,7 +15,7 @@ def req(m, u, data=None):
         try: return e.code, read_json_response(e)
         except Exception: return e.code, {}
 st, ref = req("GET", API + "/git/ref/heads/main"); head = ref["object"]["sha"]; print("main", head)
-assert head.startswith("a6b34b1875d2"), "main avancou: reconciliar antes de publicar"
+assert head.startswith("902a70b112d2"), "main avancou: reconciliar antes de publicar"
 SLUGS = ["ararangua-pm-apreende-19-porcoes-cocaina-divineia-adolescente-conduzido",
  "torres-morro-do-farol-banheiro-publico-ligacao-agua-esgoto-corsan",
  "praia-grande-hospital-nossa-senhora-fatima-vagas-higienizacao-recepcao-curriculo"]
@@ -39,7 +39,7 @@ for path in files:
     tree.append({"path": path, "mode": "100644", "type": "blob", "sha": blob["sha"]})
     print("blob", path, len(data))
 st, nt = req("POST", API + "/git/trees", {"base_tree": tree_sha, "tree": tree}); assert st in (200, 201), st
-st, commit = req("POST", API + "/git/commits", {"message": "15:00 29/12/2026 complemento: paginas e audios da edicao das 15h", "tree": nt["sha"], "parents": [head]})
+st, commit = req("POST", API + "/git/commits", {"message": "15:00 29/12/2026: log conferencia ao vivo e IndexNow da edicao das 15h", "tree": nt["sha"], "parents": [head]})
 assert st in (200, 201), st; print("commit", commit["sha"])
 st, upd = req("PATCH", API + "/git/refs/heads/main", {"sha": commit["sha"], "force": False})
 assert st == 200, (st, upd); print("main atualizada", upd["object"]["sha"])
