@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 28 Dec 2026 21:06:01 -0300</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:31:18 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Santa Rosa do Sul apresenta prestação de contas de 2026 e entrega R$ 10 milhões em ordens de serviço nesta terça (29)</title>
+<link>https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html</guid>
+<pubDate>Mon, 28 Dec 2026 21:29:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Cidade</category>
+<category>Santa Rosa do Sul</category>
+<description>Encontro às 16h no auditório da Prefeitura, com Estrada Boa Rural Etapa 1 (Vila Bitencourt, Lageado e Peroba) e Parque Industrial com pavimentação e cinco pavilhões. A Administração Municipal de Santa Rosa do Sul apresenta nesta terça-feira (29), às 16h, no auditório da Prefeitura, a prestação de contas do exercício de 2026 e entrega ordens de serviço que somam R$ 10 milhões em investimentos.</description>
+<enclosure url="https://portal.livresom.com/images/santa-rosa-do-sul-prestacao-contas-2026-convite-20261228-limpo.webp" length="162690" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/santa-rosa-do-sul-prestacao-contas-2026-convite-20261228-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Gaivota faz 31 anos: Prefeitura divulga balanço de 2026 com 150 km de obras e 120 câmeras</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.html</link>
@@ -599,18 +611,6 @@
 <description>Prefeitura anunciou nesta quinta (24) o deferimento do projeto urbanístico na Praia da Meta, junto à divisa com Araranguá; empresa Weber, de Braço do Norte, executará a infraestrutura e, ao final, os proprietários poderão utilizar e comercializar os lotes. A Prefeitura de Balneário Arroio do Silva anunciou nesta quinta-feira (24) que o projeto urbanístico do loteamento Morro dos Conventos Zona Nobre, na Praia da Meta, foi deferido. Com o deferimento, o empreendimento pode avançar para a implantação definitiva, segundo a prefeitura.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido-20261224-real-v2.webp" length="41704" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-arroio-silva-loteamento-morro-conventos-zona-nobre-praia-meta-deferido-20261224-real-v2.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>SJSC denuncia NSC e Grupo ND por redistribuírem horas do sexto dia na escala 5x2</title>
-<link>https://portal.livresom.com/noticias/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas.html</guid>
-<pubDate>Thu, 24 Dec 2026 11:53:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Trabalho</category>
-<category>Região</category>
-<description>Sindicato chama a medida de “atropelo patronal” e anuncia ação na Justiça; entidades patronais defendem a redistribuição com base na Emenda 141/2026. O Sindicato dos Jornalistas de Santa Catarina, o SJSC, denunciou a NSC, afiliada da Globo no estado, e o Grupo ND por redistribuírem as horas do sexto dia de trabalho pelos cinco dias da nova escala 5x2. Na avaliação do sindicato, a medida foi imposta sem diálogo e transforma o segundo dia de descanso em jornada mais longa nos demais dias. O SJSC chama a prática de “atropelo patronal” e anuncia ação na Justiça.</description>
-<enclosure url="https://portal.livresom.com/images/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas-20261224-real-v2.webp" length="107394" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/santa-catarina-sjsc-denuncia-nsc-nd-redistribuicao-horas-escala-5x2-jornalistas-20261224-real-v2.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

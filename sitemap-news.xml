@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:29:00-03:00</news:publication_date>
+      <news:title>Santa Rosa do Sul apresenta prestação de contas de 2026 e entrega R$ 10 milhões em ordens de serviço nesta terça (29)</news:title>
+      <news:keywords>Santa Rosa do Sul, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.html</loc>
     <news:news>
       <news:publication>
