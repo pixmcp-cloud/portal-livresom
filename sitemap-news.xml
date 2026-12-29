@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-fiat-palio-vermelho-furtado-januaria-madrugada-terca-29-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: Fiat Palio vermelho é furtado na Januária na madrugada desta terça (29)</news:title>
+      <news:keywords>Sombrio, Segurança</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:00:00-03:00</news:publication_date>
+      <news:title>Araranguá: ônibus da Lise Turismo pega fogo na BR-101 e 33 ocupantes escapam ilesos</news:title>
+      <news:keywords>Araranguá, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.html</loc>
     <news:news>
       <news:publication>
@@ -442,18 +466,6 @@
       <news:publication_date>2026-12-27T12:29:00-03:00</news:publication_date>
       <news:title>Balneário Gaivota: Celesc avança na recuperação da energia após vendaval de sábado (26) e domingo é de sol e praia cheia</news:title>
       <news:keywords>Balneário Gaivota, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-frentista-assaltado-posto-prospera-madrugada-domingo-27-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:00:00-03:00</news:publication_date>
-      <news:title>Criciúma: frentista é assaltado por quatro homens em posto na Próspera na madrugada deste domingo (27)</news:title>
-      <news:keywords>Criciúma, Segurança</news:keywords>
     </news:news>
   </url>
 </urlset>
