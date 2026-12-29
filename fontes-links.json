@@ -3126,6 +3126,42 @@
       "url": "https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html",
       "materia": "coluna-04-2026-me-ensinou-quem-espera-fica-no-escuro",
       "criado": "2026-12-29"
+    },
+    "GOVERNO2026-01": {
+      "titulo": "O Globo: Lula reúne ministros que deixam pastas antes de nova rodada de anúncios",
+      "url": "https://politica360.net/rj/rio-de-janeiro/noticia/2026/12/29/lula-reune-ministros-que-deixam-pastas-antes-de-nova-rodada-de-anuncios-cf9a6d",
+      "materia": "lula-recebe-ministros-que-saem-anuncia-nova-leva-quarta-governo",
+      "criado": "2026-12-29"
+    },
+    "GOVERNO2026-02": {
+      "titulo": "O Globo: Lula tem 20 ministros anunciados e define a pasta do Empreendedorismo",
+      "url": "https://politica360.net/rj/rio-de-janeiro/noticia/2026/12/29/lula-tem-20-ministros-anunciados-e-define-a-pasta-do-empreendedorismo-fadc57",
+      "materia": "lula-recebe-ministros-que-saem-anuncia-nova-leva-quarta-governo",
+      "criado": "2026-12-29"
+    },
+    "FINLANDIA2026-02": {
+      "titulo": "Reuters: Putin admite incursão de míssil na Finlândia e atribui o ocorrido a uma falha",
+      "url": "https://www.reuters.com/pt/mundo/XJEUOTXTBBLCZCKJKQBLPX2WSQ-2026-12-28/",
+      "materia": "putin-admite-missil-russo-finlandia-otan-pede-desculpas-falha-tecnica",
+      "criado": "2026-12-29"
+    },
+    "FINLANDIA2026-03": {
+      "titulo": "El País: Finlândia e Otan reforçam vigilância após míssil russo",
+      "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
+      "materia": "putin-admite-missil-russo-finlandia-otan-pede-desculpas-falha-tecnica",
+      "criado": "2026-12-29"
+    },
+    "DESEMPREGO2026-01": {
+      "titulo": "IBGE: desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica",
+      "materia": "desemprego-cai-5-por-cento-menor-serie-historica-1038-milhoes-ocupados",
+      "criado": "2026-12-29"
+    },
+    "DESEMPREGO2026-02": {
+      "titulo": "Reuters: desemprego no Brasil cai a 5,0% em novembro, menor nível da série",
+      "url": "https://www.reuters.com/pt/economia/COIFBPNDSRLM7N5XBD2WGI7PMI-2026-12-29/",
+      "materia": "desemprego-cai-5-por-cento-menor-serie-historica-1038-milhoes-ocupados",
+      "criado": "2026-12-29"
     }
   }
 }
