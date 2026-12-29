@@ -3,6 +3,7 @@
 from datetime import datetime
 from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
+import json
 import re
 import subprocess
 
@@ -34,7 +35,33 @@ def main():
                     if re.fullmatch(r"publication-[a-f0-9]{32}\.json",p.name)
                     and not (queue/p.name.replace("publication-","receipt-",1)).is_file()),
                    key=lambda p:p.stat().st_mtime)
-    for job in pending[:4]:
+    # Anti-duplicado/empacar: mesmo autor+título já publicado vira recibo
+    # duplicate_of (sai da fila); pendente repetido espera o primeiro.
+    seen={}
+    for job in list(pending):
+        try:
+            data=json.loads(job.read_text(encoding="utf-8"))
+            key=((data.get("author") or ""),((data.get("payload") or {}).get("titulo") or "").strip().lower())
+        except (OSError,ValueError):
+            continue
+        if key in seen:
+            first=seen[key]
+            receipt=queue/("receipt-"+first.name[12:])
+            if receipt.is_file():
+                try:
+                    r=json.loads(receipt.read_text(encoding="utf-8"))
+                except (OSError,ValueError):
+                    r={}
+                if r.get("status")=="published":
+                    dup={"schema":1,"status":"duplicate_of","id":job.name[12:-5],
+                         "revision":data.get("revision"),"author":data.get("author"),
+                         "duplicate_of":first.name[12:-5],"url":r.get("url"),
+                         "commit_seen":r.get("commit_seen")}
+                    (queue/("receipt-"+job.name[12:])).write_text(json.dumps(dup,ensure_ascii=False),encoding="utf-8")
+                    pending.remove(job); continue
+            pending.remove(job); continue
+        seen[key]=job
+    for job in pending[:10]:
         try:
             status=worker.consume(job,worker.OFFICIAL_REMOTE,worker.CANON,None,production=True)
         except (OSError,ValueError,KeyError,TypeError,subprocess.SubprocessError) as error:
@@ -42,8 +69,8 @@ def main():
             print("column: refused; no confirmation")
             continue
         print("column:",status)
-        if status=="awaiting_git":
-            break
+        # awaiting_git/awaiting_site não empaca a fila: tenta o próximo
+        # e este de novo na próxima rodada do cron.
 
 if __name__=="__main__":
     main()
