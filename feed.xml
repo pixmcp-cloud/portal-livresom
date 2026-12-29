@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 09:13:52 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:25:07 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio completa 73 anos de emancipação nesta quarta-feira (30)</title>
+<link>https://portal.livresom.com/noticias/sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.html</guid>
+<pubDate>Tue, 29 Dec 2026 09:11:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Cidades</category>
+<category>Sombrio</category>
+<description>Criado pela Lei Estadual nº 133, de 30 de dezembro de 1953, e instalado em 4 de abril de 1954, município de mais de 32 mil habitantes celebra uma história que atravessa gerações. Sombrio completa, nesta quarta-feira (30), seus 73 anos de emancipação político-administrativa. Criado pela Lei Estadual nº 133, de 30 de dezembro de 1953, o município conquistou sua autonomia ao se desmembrar de Araranguá, sendo oficialmente instalado em 4 de abril de 1954.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-73-anos-emancipacao-arte-oficial-20261229-limpo.webp" length="163904" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-73-anos-emancipacao-arte-oficial-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bombeiros fazem limpeza preventiva nas margens do Rio Mãe Luzia, em Nova Veneza</title>
 <link>https://portal.livresom.com/noticias/nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Defesa Civil SC prevê até 43°C no Litoral e frente fria com temporais do início da tarde; BR-101 Sul tem o dia de maior movimento do Natal, com 240 mil veículos previstos. ⏳ Validade deste serviço: sábado, 26/12/2026. A previsão da Defesa Civil de Santa Catarina nº 360/2026, das 5h de hoje, vale para hoje e os próximos dias; o aviso laranja de tempestade do Instituto Nacional de Meteorologia, o INMET, vale hoje das 0h às 23h59. Depois disso, confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-26.webp" length="49354" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-26.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sombrio e Balneário Gaivota: sábado (26) tem pico do calor, até 43°C no Litoral, e frente fria traz temporal à tarde</title>
-<link>https://portal.livresom.com/noticias/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro.html</guid>
-<pubDate>Sat, 26 Dec 2026 05:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Clima</category>
-<category>Sombrio</category>
-<description>Atualização das 20h: Defesa Civil confirma rajadas de 87 km/h em Araranguá neste sábado (26) e segundo avanço repentino do mar em Laguna; domingo (27) terá máximas de 30°C a 33°C e novos temporais à tarde. Atualização — 26/12/2026 hr20:00: o balanço oficial da Defesa Civil de Santa Catarina, divulgado às 18h41 deste sábado (26), confirma rajadas de vento de 87 km/h em Araranguá durante a passagem dos temporais da tarde. Antes do meio-dia, os termômetros já haviam passado de 40°C em pontos do Litoral Sul; com a frente de rajada que antecedeu o temporal, a temperatura caiu de forma acentuada nas praias da região. No mesmo balanço, Laguna registrou 79 km/h e Tubarão, 74 km/h.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-20261226.webp" length="39820" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-gaivota-sabado-calor-43-graus-frente-fria-temporal-tarde-26-dezembro-20261226.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

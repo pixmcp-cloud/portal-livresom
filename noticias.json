@@ -35,6 +35,57 @@
     "fixado": true
   },
   {
+    "slug": "sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes",
+    "data": "2026-12-29",
+    "hora": "09:11",
+    "imagem": "sombrio-73-anos-emancipacao-arte-oficial-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "label": "Cidades · Sombrio · 29/12, 09:11",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.mp3",
+    "titulo": "Sombrio completa 73 anos de emancipação nesta quarta-feira (30)",
+    "subtitulo": "Criado pela Lei Estadual nº 133, de 30 de dezembro de 1953, e instalado em 4 de abril de 1954, município de mais de 32 mil habitantes celebra uma história que atravessa gerações",
+    "resumo": "Sombrio completa 73 anos de emancipação nesta quarta (30): Lei Estadual nº 133/1953, instalação em 4/4/1954, história de tropeiros e figueiras, mais de 32 mil habitantes, Furnas e Lagoa de Sombrio",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Cidades",
+    "categoria_key": "cidades",
+    "imagem_credito": "Arte oficial dos 73 anos de emancipação de Sombrio, com a igreja matriz, o monumento aos tropeiros, as Furnas e a Lagoa de Sombrio. Arte: Prefeitura de Sombrio/divulgação, enviada pela assessoria Potyra",
+    "img_alt": "Arte oficial Sombrio 73 anos de emancipação político-administrativa, 30 de dezembro de 1953 a 2026, com igreja matriz, monumento aos tropeiros, Furnas e Lagoa de Sombrio",
+    "fonte_nome": "Prefeitura de Sombrio, via assessoria Potyra, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Sombrio (envio da assessoria Potyra) — Sombrio, 73 anos de emancipação e uma história que atravessa gerações: Lei Estadual nº 133/1953, instalação em 4/4/1954 e fala da prefeita Gislaine Cunha",
+        "slug_curto": "SOMBRIO2026-02"
+      }
+    ],
+    "corpo": [
+      "Sombrio completa, nesta quarta-feira (30), seus 73 anos de emancipação político-administrativa. Criado pela Lei Estadual nº 133, de 30 de dezembro de 1953, o município conquistou sua autonomia ao se desmembrar de Araranguá, sendo oficialmente instalado em 4 de abril de 1954.",
+      "A história sombriense, entretanto, começa muito antes da emancipação. O território, originalmente habitado por povos indígenas, tornou-se passagem de tropeiros que percorriam o litoral entre Santa Catarina e o Rio Grande do Sul. As sombras das grandes figueiras, utilizadas como local de descanso pelos viajantes, estão associadas à origem do nome do município.",
+      "A formação da população recebeu forte influência luso-açoriana, somada à contribuição de famílias de diferentes origens que se estabeleceram na região ao longo dos séculos XIX e XX.",
+      "Durante décadas, a agricultura, a pecuária e os engenhos de farinha de mandioca e de produção de cachaça sustentaram a economia local. O desenvolvimento das atividades comerciais e o surgimento das primeiras indústrias modificaram gradativamente o perfil econômico do município.",
+      "A localização às margens da BR-101 também contribuiu para a expansão urbana e econômica de Sombrio, que se consolidou como referência regional no comércio, na indústria de confecções e em diferentes segmentos de prestação de serviços, mantendo a importância da produção agrícola e das comunidades rurais.",
+      "Com uma população estimada em mais de 32 mil habitantes, Sombrio reúne hoje diferentes realidades, gerações e trajetórias. Sua identidade está presente nas manifestações religiosas e culturais, nas festas comunitárias, no esporte, na arquitetura, nas memórias de seus moradores e em elementos naturais como as Furnas e a Lagoa de Sombrio.",
+      "Celebrar a emancipação é também reconhecer a contribuição dos agricultores, trabalhadores da indústria e do comércio, empreendedores, educadores e tantos outros profissionais que participaram das transformações do município.",
+      "“São 73 anos de emancipação, mas uma história muito mais antiga, construída por pessoas que fizeram de Sombrio o seu lugar. Neste aniversário, nossa homenagem é a todos que contribuíram para o desenvolvimento do município e àqueles que, diariamente, continuam trabalhando e construindo suas vidas aqui, na melhor cidade de Santa Catarina”, destaca a prefeita Gislaine Cunha.",
+      "Parabéns, Sombrio! Parabéns a todos os sombrienses!",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Sombrio, enviadas pela assessoria Potyra. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 516
+  },
+  {
     "slug": "nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro",
     "data": "2026-12-29",
     "hora": "09:11",
