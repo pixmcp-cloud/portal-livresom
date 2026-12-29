@@ -648,16 +648,4 @@
       <news:keywords>Torres, Trânsito</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T19:51:00-03:00</news:publication_date>
-      <news:title>Praia movimentada marca o último fim de semana do ano em Balneário Arroio do Silva; veja a programação do aniversário e do Réveillon</news:title>
-      <news:keywords>Balneário Arroio do Silva, Cultura</news:keywords>
-    </news:news>
-  </url>
 </urlset>
