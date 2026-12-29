@@ -60,22 +60,22 @@ function pro_upload(array $files):?array{
  pro_need(!in_array($f['error']??-1,[UPLOAD_ERR_INI_SIZE,UPLOAD_ERR_FORM_SIZE],true)&&($f['size']??0)<=PRO_PHOTO_MAX_BYTES,'Foto de até 5 MB.');
  pro_need(($f['error']??-1)===UPLOAD_ERR_OK&&is_uploaded_file($f['tmp_name']??''),'Falha no envio da foto.');$raw=file_get_contents($f['tmp_name']);pro_need(is_string($raw),'Foto inválida.');return pro_photo($raw);
 }
-function pro_save(string $base,array $u,array $authors,array $in,?array $photo):string{
+function pro_save(string $base,array $u,array $authors,array $in,?array $photo,?int &$savedRevision=null):string{
  $author=pro_author($u,$authors);pro_need($author!==null,'Conta sem coluna vinculada.');
  $title=pro_text($in['title']??'',240);$body=pro_text($in['body']??'',100000,true);
  $subtitle=trim((string)($in['subtitle']??''));if($subtitle!=='')$subtitle=pro_text($subtitle,400);
  $credit=trim((string)($in['credit']??''));if($credit!=='')$credit=pro_text($credit,240);
  $caption=trim((string)($in['caption']??''));if($caption!=='')$caption=pro_text($caption,400);
  $id=(string)($in['id']??'');$submit=($in['action']??'')==='submit';
- return pro_store($base,'drafts',function(&$s)use($base,$u,$authors,$author,$title,$body,$subtitle,$credit,$caption,$id,$in,$photo,$submit){
-  if($id===''){foreach($s as $x){if(($x['author']??'')===$author&&mb_strtolower(trim((string)($x['title']??'')))===mb_strtolower($title)&&hash('sha256',trim((string)($x['body']??'')))===hash('sha256',$body)){if(!in_array($x['status'],['draft','returned'],true))return $x['id'];$id=$x['id'];break;}}}
+ return pro_store($base,'drafts',function(&$s)use($base,$u,$authors,$author,$title,$body,$subtitle,$credit,$caption,$id,$in,$photo,$submit,&$savedRevision){
+  if($id===''){foreach($s as $x){if(($x['author']??'')===$author&&mb_strtolower(trim((string)($x['title']??'')))===mb_strtolower($title)&&hash('sha256',trim((string)($x['body']??'')))===hash('sha256',$body)){if(!in_array($x['status'],['draft','returned'],true)||(function_exists('pro_draft_public_info')&&pro_draft_public_info($base,$x,pro_catalogo_colunas())!==null)||(function_exists('pro_column_pending')&&pro_column_pending($base,$x['id'],$author))){$savedRevision=(int)$x['revision'];return $x['id'];}$id=$x['id'];break;}}}
   if($id===''){pro_need(count($s)<100&&count(array_filter($s,fn($x)=>$x['author']===$author))<35,'Limite de rascunhos da área profissional atingido.');$id=bin2hex(random_bytes(16));$d=['id'=>$id,'author'=>$author,'created'=>time(),'status'=>'draft','revision'=>0];}
-  else{pro_need(isset($s[$id])&&pro_can_edit($u,$s[$id],$authors),'Rascunho não editável.');$d=$s[$id];if(function_exists('pro_column_pending')&&pro_column_direct_enabled($base))pro_need(!pro_column_pending($base,$id,$author),'Esta coluna já aguarda publicação.');pro_need((string)($in['id']??'')===''||(string)$d['revision']===(string)($in['revision']??''),'Rascunho atualizado em outra sessão. Reabra antes de salvar.');}
+  else{pro_need(isset($s[$id])&&pro_can_edit($u,$s[$id],$authors),'Rascunho não editável.');$d=$s[$id];if(function_exists('pro_draft_public_info'))pro_need(pro_draft_public_info($base,$d,pro_catalogo_colunas())===null,'Esta coluna já está publicada.');if(function_exists('pro_column_pending')&&pro_column_direct_enabled($base))pro_need(!pro_column_pending($base,$id,$author),'Esta coluna já aguarda publicação.');pro_need((string)($in['id']??'')===''||(string)$d['revision']===(string)($in['revision']??''),'Rascunho atualizado em outra sessão. Reabra antes de salvar.');}
   $d['tema']=pro_theme($author,array_key_exists('tema',$in)?$in['tema']:($d['tema']??''),$submit,pro_admin($u));
   $d['title']=$title;$d['subtitle']=$subtitle;$d['body']=$body;$d['credit']=$credit;$d['caption']=$caption;
   if(($in['remove_photo']??'')==='1')unset($d['photo']);if($photo!==null)$d['photo']=$photo;
   if($submit){pro_need(!isset($d['photo'])||$credit!=='','Informe o crédito da foto.');$d['status']='submitted';}else $d['status']='draft';
-  $d['updated']=time();$d['revision']++;$s[$id]=$d;pro_need(strlen(json_encode($s,JSON_THROW_ON_ERROR))<=33554432,'Limite de armazenamento editorial atingido.');return $id;
+  $d['updated']=time();$d['revision']++;$savedRevision=(int)$d['revision'];$s[$id]=$d;pro_need(strlen(json_encode($s,JSON_THROW_ON_ERROR))<=33554432,'Limite de armazenamento editorial atingido.');return $id;
  },true);
 }
 function pro_review(string $base,array $u,string $id,string $action,string $revision,string $note):void{

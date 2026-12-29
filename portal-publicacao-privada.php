@@ -34,21 +34,6 @@ function pro_stage_column(string $base, array $user, array $authors, string $id,
                     'Já há uma solicitação para esta coluna.');
                 return ['id' => $id, 'revision' => $revision, 'status' => $job['status']];
             }
-            foreach (glob(pro_dir($base).'/publication-*.json') ?: [] as $otherFile) {
-                $other = json_decode((string)@file_get_contents($otherFile), true);
-                if (!is_array($other) || ($other['id'] ?? '') === $id || ($other['author'] ?? '') !== $author) continue;
-                if (mb_strtolower(trim((string)($other['payload']['titulo'] ?? ''))) !== mb_strtolower(trim((string)($d['title'] ?? '')))) continue;
-                $otherReceipt = pro_dir($base).'/receipt-'.$other['id'].'.json';
-                if (is_file($otherReceipt)) {
-                    $r = json_decode((string)file_get_contents($otherReceipt), true);
-                    if (($r['status'] ?? '') === 'published' && is_string($r['url'] ?? null)) {
-                        $job = ['schema'=>1,'id'=>$id,'author'=>$author,'revision'=>$revision,'status'=>'duplicate','requested_at'=>time(),'duplicate_of'=>$other['id'],'url'=>$r['url']];
-                        @file_put_contents(pro_dir($base).'/receipt-'.$id.'.json', json_encode(['schema'=>1,'status'=>'duplicate_of','id'=>$id,'revision'=>$revision,'author'=>$author,'duplicate_of'=>$other['id'],'url'=>$r['url'],'commit_seen'=>$r['commit_seen'] ?? str_repeat('0',40)], JSON_UNESCAPED_UNICODE));
-                        return ['id'=>$other['id'],'revision'=>(int)($other['revision'] ?? $revision),'status'=>'duplicate'];
-                    }
-                }
-                if (($other['status'] ?? '') === 'pending') return ['id'=>$other['id'],'revision'=>(int)($other['revision'] ?? $revision),'status'=>'pending'];
-            }
             pro_need($d['revision'] === $revision && in_array($d['status'], ['draft','returned','submitted','approved'], true),
                 'O rascunho mudou. Reabra antes de publicar.');
             $tema = pro_theme($author, $d['tema'] ?? '', true, pro_admin($user));
@@ -113,8 +98,25 @@ function pro_column_public_url(string $base, array $draft): ?string
     if(!is_array($r)||($r['schema']??null)!==1||!in_array($r['status']??null,['published','duplicate_of'],true)||
        ($r['revision']??null)!==($draft['revision']??null)||($r['id']??null)!==$id||
        pro_author_canonico((string)($r['author']??''))!==$canonico||($r['url']??null)!==$expected||
-       !is_string($r['commit_seen']??null)||!preg_match('/^[a-f0-9]{40}$/D',$r['commit_seen']))return null;
-    return $expected;
+       !is_string($r['commit_seen']??null)||!preg_match('/^[a-f0-9]{40}$/D',$r['commit_seen'])||$r['commit_seen']===str_repeat('0',40))return null;
+    if (($r['status']??'')==='duplicate_of') {
+        $target=$r['duplicate_of'];
+        $originalPath=pro_dir($base).'/receipt-'.$target.'.json';
+        if(is_link($originalPath)||!is_readable($originalPath))return null;
+        $originalRaw=file_get_contents($originalPath,false,null,0,4097);
+        if(!is_string($originalRaw)||strlen($originalRaw)>4096)return null;
+        $original=json_decode($originalRaw,true);
+        if(!is_array($original)||($original['schema']??null)!==1||($original['status']??'')!=='published'||($original['id']??'')!==$target||
+           pro_author_canonico((string)($original['author']??''))!==$canonico||($original['url']??'')!==$expected||($original['commit_seen']??'')!==$r['commit_seen'])return null;
+        $first=pro_column_job($base,$target);$second=pro_column_job($base,$id);
+        if(!$first||!$second||($original['revision']??null)!==($first['revision']??null))return null;
+        $key=fn($x)=>[pro_author_canonico((string)($x['author']??'')),mb_strtolower(trim((string)($x['payload']['titulo']??''))),trim(str_replace(["\r\n","\r"],"\n",(string)($x['payload']['texto']??'')))];
+        if($key($first)!==$key($second)||$key($first)[2]==='')return null;
+    }
+    foreach (pro_catalogo_colunas() as $article) {
+        if (($article['autor'] ?? '') === $canonico && ($article['url'] ?? '') === $expected) return $expected;
+    }
+    return null;
 }
 
 function pro_column_pending(string $base, string $id, string $author): bool
@@ -139,9 +141,10 @@ function pro_request_column_form(string $base, array $user, array $authors, arra
     $revision = (string)($post['revision'] ?? '');
     pro_need($entry['actor'] === $actor && $entry['input_id'] === $id && $entry['input_revision'] === $revision,'Formulário inválido.');
     if (!isset($entry['saved_id'])) {
-        pro_text($post['subtitle'] ?? '',400);
-        pro_text($post['caption'] ?? '',400);
-        pro_text($post['credit'] ?? '',240);
+        foreach (['subtitle'=>['Subtítulo',400],'caption'=>['Legenda da foto',400],'credit'=>['Crédito da foto',240]] as $field=>$rule) {
+            try { pro_text($post[$field]??'', $rule[1]); }
+            catch (DomainException $e) { throw new DomainException('Preencha '.$rule[0].' antes de publicar.'); }
+        }
         pro_theme($author,$post['tema'] ?? '',true,pro_admin($user));
         $photo = pro_upload($files);
         if ($photo === null) {
@@ -150,8 +153,10 @@ function pro_request_column_form(string $base, array $user, array $authors, arra
             pro_need($retained,'Envie uma foto para publicar.');
         }
         // Saving uses the same optimistic revision check as the regular editor.
-        $entry['saved_id'] = pro_save($base,$user,$authors,$post,$photo);
-        $entry['saved_revision'] = (int)pro_store($base,'drafts',fn($drafts)=>(int)($drafts[$entry['saved_id']]['revision'] ?? 0));
+        $savedRevision = null;
+        $entry['saved_id'] = pro_save($base,$user,$authors,$post,$photo,$savedRevision);
+        pro_need(is_int($savedRevision) && $savedRevision > 0,'Não foi possível confirmar a versão salva.');
+        $entry['saved_revision'] = $savedRevision;
     }
     $staged = pro_stage_column($base,$user,$authors,$entry['saved_id'],$entry['saved_revision']);
     return $staged['id'];
@@ -180,7 +185,6 @@ function pro_column_requeue(string $base, array $user, array $authors, string $i
     pro_store($base, 'publication-'.$id, function (array &$job) use ($author, $user): void {
         pro_need($job !== [] && ($job['status'] ?? '') === 'pending', 'Esta coluna não está aguardando publicação.');
         pro_need(pro_admin($user) || ($job['author'] ?? '') === $author, 'Coluna de outro autor.');
-        $job['requested_at'] = time();
         $job['attempts'] = (int)($job['attempts'] ?? 0) + 1;
         $job['requeued_at'] = time();
     }, true);
@@ -200,95 +204,58 @@ function pro_catalogo_colunas(): array
     return [];
 }
 
-/** URL pública de um rascunho: recibo publicado ou catálogo (autor+título). */
+/** Confirm legacy manual publication only by canonical ID and exact article body. */
 function pro_draft_public_info(string $base, array $draft, array $catalogo): ?array
 {
     $url = pro_column_public_url($base, $draft);
-    if ($url !== null) return ['url'=>$url,'data'=>null];
+    if ($url !== null) { foreach ($catalogo as $article) if (($article['url']??'')===$url) return ['url'=>$url,'data'=>$article['data']??null]; return ['url'=>$url,'data'=>null]; }
     $autor = pro_author_canonico((string)($draft['author'] ?? ''));
-    $titulo = mb_strtolower(trim((string)($draft['title'] ?? '')));
+    $id = (string)($draft['id'] ?? '');
+    if (!preg_match('/^[a-z0-9-]+$/D',$autor)||!preg_match('/^[a-f0-9]{32}$/D',$id)) return null;
+    $slug = 'coluna-'.$id;
+    // Known exact duplicate removed by the editorial team on 29/12. Preserve its link.
+    if ($autor==='franco' && $id==='18d6cc8e8b5d0b2758c02d51f11f332e') $slug='coluna-6337c2645432733ea3cddc5f9ac4c5cd';
+    $expected='https://portal.livresom.com/'.$autor.'/'.$slug.'.html';
+    $normalize=fn($v)=>trim(preg_replace('/\s+/u',' ',str_replace(["\r\n","\r"],"\n",(string)$v))??'');
     foreach ($catalogo as $a) {
-        if (($a['autor'] ?? '') !== $autor) continue;
-        if (mb_strtolower(trim((string)($a['titulo'] ?? ''))) !== $titulo) continue;
-        if (is_string($a['url'] ?? null)) return ['url'=>$a['url'],'data'=>$a['data'] ?? null,'slug'=>$a['slug'] ?? null];
+        if (($a['autor']??'')!==$autor || ($a['slug']??'')!==$slug || ($a['url']??'')!==$expected) continue;
+        if ($normalize($a['titulo']??'')!==$normalize($draft['title']??'')) continue;
+        $path=__DIR__.'/'.$autor.'/'.$slug.'.html';
+        if (is_link($path)||!is_readable($path)) continue;
+        $html=file_get_contents($path);
+        if (!is_string($html)||!preg_match('~<div class="artigo-corpo"[^>]*>(.*?)</div>~is',$html,$m)) continue;
+        $body=html_entity_decode(strip_tags(preg_replace('~</p>~i','</p> ',$m[1])),ENT_QUOTES|ENT_HTML5,'UTF-8');
+        if ($normalize($body)===''||$normalize($body)!==$normalize($draft['body']??'')) continue;
+        return ['url'=>$expected,'data'=>$a['data']??null];
     }
     return null;
 }
 
-/**
- * Limpeza segura de duplicados (ordem Maikon 29/12/2026): mesmo
- * autor+título+texto => mantém UM (o publicado, se houver; senão o
- * mais recente), arquiva backup privado dos demais, grava recibo
- * duplicate_of, tira job da fila e remove da lista. Nunca apaga
- * único/inédito: grupo de 1 fica intacto (só ganha selo publicado).
- */
-function pro_cleanup_duplicates(string $base): array
+/** Local editorial cutoff, consistent with the worker. */
+function pro_column_due(int $requested): int
 {
-    $catalogo = pro_catalogo_colunas();
-    $removed = [];
-    pro_store($base, 'drafts', function (array &$drafts) use ($base, $catalogo, &$removed): void {
-        $groups = [];
-        foreach ($drafts as $id => $d) {
-            if (!is_array($d)) continue;
-            $key = pro_author_canonico((string)($d['author'] ?? '')).'|'
-                .mb_strtolower(trim((string)($d['title'] ?? ''))).'|'
-                .hash('sha256', trim((string)($d['body'] ?? '')));
-            $groups[$key][] = $id;
-        }
-        foreach ($groups as $ids) {
-            // Marca publicado (selo) mesmo em grupo único.
-            $published = [];
-            foreach ($ids as $id) {
-                $info = pro_draft_public_info($base, $drafts[$id], $catalogo);
-                if ($info !== null) {
-                    $published[$id] = $info;
-                    $drafts[$id]['status'] = 'published';
-                    $drafts[$id]['published_url'] = $info['url'];
-                    if (!empty($info['data'])) $drafts[$id]['published_data'] = $info['data'];
-                }
-            }
-            if (count($ids) < 2) continue;
-            // Mantém: publicado mais antigo (primeira URL) ou mais recente.
-            $keep = null;
-            foreach ($ids as $id) {
-                if (!isset($published[$id])) continue;
-                if ($keep === null || (int)($drafts[$id]['created'] ?? 0) < (int)($drafts[$keep]['created'] ?? 0)) $keep = $id;
-            }
-            if ($keep === null) {
-                foreach ($ids as $id) {
-                    if ($keep === null || (int)($drafts[$id]['updated'] ?? 0) > (int)($drafts[$keep]['updated'] ?? 0)) $keep = $id;
-                }
-            }
-            foreach ($ids as $id) {
-                if ($id === $keep) continue;
-                $d = $drafts[$id];
-                $backup = pro_dir($base).'/backup-duplicado-'.$id.'-'.gmdate('YmdHis').'.json';
-                @file_put_contents($backup, json_encode(
-                    ['removido_em'=>gmdate('c'),'motivo'=>'duplicado','duplicate_of'=>$keep,'draft'=>$d],
-                    JSON_UNESCAPED_UNICODE));
-                @chmod($backup, 0600);
-                $receipt = ['schema'=>1,'status'=>'duplicate_of','id'=>$id,
-                    'revision'=>(int)($d['revision'] ?? 0),
-                    'author'=>pro_author_canonico((string)($d['author'] ?? '')),
-                    'duplicate_of'=>$keep,
-                    'url'=>$published[$keep]['url'] ?? ($drafts[$keep]['published_url'] ?? ''),
-                    'commit_seen'=>str_repeat('0', 40)];
-                @file_put_contents(pro_dir($base).'/receipt-'.$id.'.json',
-                    json_encode($receipt, JSON_UNESCAPED_UNICODE));
-                $jobFile = pro_dir($base).'/publication-'.$id.'.json';
-                if (is_file($jobFile)) {
-                    @rename($jobFile, pro_dir($base).'/backup-job-duplicado-'.$id.'-'.gmdate('YmdHis').'.json');
-                }
-                $removed[] = ['id'=>$id,'title'=>(string)($d['title'] ?? ''),
-                    'author'=>(string)($d['author'] ?? ''),'duplicate_of'=>$keep];
-                unset($drafts[$id]);
-            }
-        }
-    }, true);
-    if ($removed !== []) {
-        @file_put_contents(pro_dir($base).'/publisher-alert.log',
-            gmdate('c').' cleanup-duplicados '.json_encode($removed, JSON_UNESCAPED_UNICODE)."\n",
-            FILE_APPEND);
+    $at=(new DateTimeImmutable('@'.$requested))->setTimezone(new DateTimeZone('America/Sao_Paulo'));
+    $noon=$at->setTime(12,0,0);
+    return ($at>$noon?$noon->modify('+1 day'):$noon)->getTimestamp();
+}
+
+/** Read-only state; unpublished or invalid receipts never become public success. */
+function pro_column_state(string $base,array $draft,array $catalogo,?int $now=null):array
+{
+    $info=pro_draft_public_info($base,$draft,$catalogo);
+    if ($info!==null) return ['state'=>'published','url'=>$info['url'],'date'=>$info['data']];
+    $job=pro_column_job($base,(string)($draft['id']??''));
+    if (($job['status']??'')==='pending') {
+        $now??=time();
+        $requested=$job['requested_at']??0;
+        if (!is_int($requested)||$requested<=0) return ['state'=>'reconcile','elapsed'=>0];
+        $due=pro_column_due($requested);
+        $elapsed=max(0,$now-$due);
+        return ['state'=>$now<$due?'scheduled':($elapsed>=900?'delayed':'pending'),
+                'due_at'=>$due,'due_label'=>(new DateTimeImmutable('@'.$due))->setTimezone(new DateTimeZone('America/Sao_Paulo'))->format('d/m/Y').' às 12h',
+                'elapsed'=>$elapsed,'retry'=>$elapsed>=900,'attempts'=>(int)($job['attempts']??0)];
     }
-    return $removed;
+    if (in_array($job['status']??'', ['duplicate','published'],true)||($draft['status']??'')==='published')
+        return ['state'=>'reconcile','elapsed'=>0];
+    return ['state'=>$draft['status']??'draft','elapsed'=>0];
 }

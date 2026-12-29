@@ -1,2 +1,4 @@
 RewriteEngine On
 RewriteRule ^(?:index\.html)?$ /franco.html [R=301,L,NE]
+# Redirecionamento permanente da copia duplicada removida em 29/12/2026.
+RewriteRule ^coluna-18d6cc8e8b5d0b2758c02d51f11f332e\.html$ /franco/coluna-6337c2645432733ea3cddc5f9ac4c5cd.html [R=301,L,NE]

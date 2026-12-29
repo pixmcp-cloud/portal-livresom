@@ -99,12 +99,12 @@ def main():
                     except OSError: time.sleep(.1)
                 a=client()
                 status,_,body=get(a,url)
-                assert status==200 and "Enviar para revisão" in body and "Publicar Agora</button>" not in body
+                assert status==200 and "ENVIAR PARA REVISÃO" in body and "PUBLICAR COLUNA</button>" not in body
                 assert "Publicação direta ainda indisponível" in post(a,url,{**form(body),"action":"publish"})[2]
                 (private/"column-direct-qa.enabled").touch()
                 assert get(client(),url,"3")[0]==403
                 body=get(a,url)[2]
-                assert "Publicar Agora</button>" in body and "Enviar para revisão" not in body
+                assert "PUBLICAR COLUNA</button>" in body and "ENVIAR PARA REVISÃO" not in body
                 row={**form(body),"title":"Coluna de teste","subtitle":"Subtítulo","body":"Texto de teste","tema":"humor","caption":"Legenda","credit":"Crédito","action":"publish"}
                 generated=private/"professional-v1"
                 assert "Sessão inválida" in post(a,url,{**row,"csrf":"invalid"},photo=FIXTURE_PNG)[2]
@@ -112,7 +112,7 @@ def main():
                 assert "Envie uma foto" in post(a,url,row)[2]
                 assert not list(generated.glob("publication-*.json"))
                 status,location,response=post(a,url,row,photo=FIXTURE_PNG)
-                assert status==200 and "Solicitação registrada no teste" in response and "ainda não foi publicada" in response,(status, response[:400])
+                assert status==200 and "AGENDADA PARA" in response and "Publicado no ar" not in response,(status, response[:400])
                 jobs=list(generated.glob("publication-*.json"))
                 assert len(jobs)==1
                 job=json.loads(jobs[0].read_text())
@@ -124,13 +124,22 @@ def main():
                 assert len(list(generated.glob("publication-*.json")))==1
                 other=client()
                 assert get(other,location,"2")[0]==404
+                code,_,status_body=get(a,location+"&action=status")
+                state=json.loads(status_body)
+                assert code==200 and state["state"] in ("scheduled","pending","delayed") and "12h" in state["due_label"]
+                assert get(other,location+"&action=status","2")[0]==404
+                assert "3 minutos" not in response and "Publicando…" not in response
+                snapshot=(generated/"drafts.json").read_bytes()
+                get(a,location); get(a,location+"&action=status")
+                assert (generated/"drafts.json").read_bytes()==snapshot
+
                 status,_,body=get(a,url)
-                draft_form={**row,**form(body),"action":"save"}
+                draft_form={**row,**form(body),"action":"save","title":"Novo rascunho","body":"Outro texto"}
                 status,preview,_=post(a,url,draft_form,photo=FIXTURE_PNG)
                 assert status==200 and len(list(generated.glob("publication-*.json")))==1
                 p2=form(get(a,preview)[2])
-                old={**row,**p2,"action":"publish"}
-                post(a,url,{**row,**p2,"action":"save","title":"Nova revisão"})
+                old={**draft_form,**p2,"action":"publish"}
+                post(a,url,{**draft_form,**p2,"action":"save","title":"Nova revisão"})
                 assert "Reabra antes de salvar" in post(a,url,old,photo=FIXTURE_PNG)[2]
                 assert len(list(generated.glob("publication-*.json")))==1
                 assert "já aguarda publicação" in post(a,url,{**row,"id":draft_id,"revision":"1","action":"save"})[2]
