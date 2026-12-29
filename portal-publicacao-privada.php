@@ -187,3 +187,108 @@ function pro_column_requeue(string $base, array $user, array $authors, string $i
     @file_put_contents(pro_dir($base).'/publisher-alert.log',
         gmdate('c').' requeue '.$id.' author='.($author ?? 'admin')."\n", FILE_APPEND);
 }
+
+/** Catálogo público de colunas (colunas.json na raiz do site). */
+function pro_catalogo_colunas(): array
+{
+    foreach ([dirname(__FILE__).'/colunas.json', ($_SERVER['DOCUMENT_ROOT'] ?? '').'/colunas.json'] as $p) {
+        if ($p !== '/colunas.json' && is_readable($p)) {
+            $d = json_decode((string)file_get_contents($p), true);
+            if (is_array($d['artigos'] ?? null)) return $d['artigos'];
+        }
+    }
+    return [];
+}
+
+/** URL pública de um rascunho: recibo publicado ou catálogo (autor+título). */
+function pro_draft_public_info(string $base, array $draft, array $catalogo): ?array
+{
+    $url = pro_column_public_url($base, $draft);
+    if ($url !== null) return ['url'=>$url,'data'=>null];
+    $autor = pro_author_canonico((string)($draft['author'] ?? ''));
+    $titulo = mb_strtolower(trim((string)($draft['title'] ?? '')));
+    foreach ($catalogo as $a) {
+        if (($a['autor'] ?? '') !== $autor) continue;
+        if (mb_strtolower(trim((string)($a['titulo'] ?? ''))) !== $titulo) continue;
+        if (is_string($a['url'] ?? null)) return ['url'=>$a['url'],'data'=>$a['data'] ?? null,'slug'=>$a['slug'] ?? null];
+    }
+    return null;
+}
+
+/**
+ * Limpeza segura de duplicados (ordem Maikon 29/12/2026): mesmo
+ * autor+título+texto => mantém UM (o publicado, se houver; senão o
+ * mais recente), arquiva backup privado dos demais, grava recibo
+ * duplicate_of, tira job da fila e remove da lista. Nunca apaga
+ * único/inédito: grupo de 1 fica intacto (só ganha selo publicado).
+ */
+function pro_cleanup_duplicates(string $base): array
+{
+    $catalogo = pro_catalogo_colunas();
+    $removed = [];
+    pro_store($base, 'drafts', function (array &$drafts) use ($base, $catalogo, &$removed): void {
+        $groups = [];
+        foreach ($drafts as $id => $d) {
+            if (!is_array($d)) continue;
+            $key = pro_author_canonico((string)($d['author'] ?? '')).'|'
+                .mb_strtolower(trim((string)($d['title'] ?? ''))).'|'
+                .hash('sha256', trim((string)($d['body'] ?? '')));
+            $groups[$key][] = $id;
+        }
+        foreach ($groups as $ids) {
+            // Marca publicado (selo) mesmo em grupo único.
+            $published = [];
+            foreach ($ids as $id) {
+                $info = pro_draft_public_info($base, $drafts[$id], $catalogo);
+                if ($info !== null) {
+                    $published[$id] = $info;
+                    $drafts[$id]['status'] = 'published';
+                    $drafts[$id]['published_url'] = $info['url'];
+                    if (!empty($info['data'])) $drafts[$id]['published_data'] = $info['data'];
+                }
+            }
+            if (count($ids) < 2) continue;
+            // Mantém: publicado mais antigo (primeira URL) ou mais recente.
+            $keep = null;
+            foreach ($ids as $id) {
+                if (!isset($published[$id])) continue;
+                if ($keep === null || (int)($drafts[$id]['created'] ?? 0) < (int)($drafts[$keep]['created'] ?? 0)) $keep = $id;
+            }
+            if ($keep === null) {
+                foreach ($ids as $id) {
+                    if ($keep === null || (int)($drafts[$id]['updated'] ?? 0) > (int)($drafts[$keep]['updated'] ?? 0)) $keep = $id;
+                }
+            }
+            foreach ($ids as $id) {
+                if ($id === $keep) continue;
+                $d = $drafts[$id];
+                $backup = pro_dir($base).'/backup-duplicado-'.$id.'-'.gmdate('YmdHis').'.json';
+                @file_put_contents($backup, json_encode(
+                    ['removido_em'=>gmdate('c'),'motivo'=>'duplicado','duplicate_of'=>$keep,'draft'=>$d],
+                    JSON_UNESCAPED_UNICODE));
+                @chmod($backup, 0600);
+                $receipt = ['schema'=>1,'status'=>'duplicate_of','id'=>$id,
+                    'revision'=>(int)($d['revision'] ?? 0),
+                    'author'=>pro_author_canonico((string)($d['author'] ?? '')),
+                    'duplicate_of'=>$keep,
+                    'url'=>$published[$keep]['url'] ?? ($drafts[$keep]['published_url'] ?? ''),
+                    'commit_seen'=>str_repeat('0', 40)];
+                @file_put_contents(pro_dir($base).'/receipt-'.$id.'.json',
+                    json_encode($receipt, JSON_UNESCAPED_UNICODE));
+                $jobFile = pro_dir($base).'/publication-'.$id.'.json';
+                if (is_file($jobFile)) {
+                    @rename($jobFile, pro_dir($base).'/backup-job-duplicado-'.$id.'-'.gmdate('YmdHis').'.json');
+                }
+                $removed[] = ['id'=>$id,'title'=>(string)($d['title'] ?? ''),
+                    'author'=>(string)($d['author'] ?? ''),'duplicate_of'=>$keep];
+                unset($drafts[$id]);
+            }
+        }
+    }, true);
+    if ($removed !== []) {
+        @file_put_contents(pro_dir($base).'/publisher-alert.log',
+            gmdate('c').' cleanup-duplicados '.json_encode($removed, JSON_UNESCAPED_UNICODE)."\n",
+            FILE_APPEND);
+    }
+    return $removed;
+}
