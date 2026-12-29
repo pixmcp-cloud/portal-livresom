@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:23:00-03:00</news:publication_date>
+      <news:title>Verão em Timbé do Sul: cachoeiras, cânions e paleotocas convidam a viver a natureza nas férias</news:title>
+      <news:keywords>Timbé do Sul, Turismo</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.html</loc>
     <news:news>
       <news:publication>

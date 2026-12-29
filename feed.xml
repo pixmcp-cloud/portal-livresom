@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 09:25:07 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:29:04 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Verão em Timbé do Sul: cachoeiras, cânions e paleotocas convidam a viver a natureza nas férias</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias.html</guid>
+<pubDate>Tue, 29 Dec 2026 09:23:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Turismo</category>
+<category>Timbé do Sul</category>
+<description>Balneário Poço do Caixão, Cascata do Padre, Poço do Violão, Cachoeira da Cortina e Cânion Rio Fortuna entre os atrativos; BR-285 pavimentada e Secretaria de Turismo no (48) 99180-1605. Entre montanhas, águas cristalinas e paisagens encantadoras, Timbé do Sul é o destino ideal para quem busca descanso, aventura e conexão com a natureza nestas férias. Que tal trocar a correria do dia a dia pelo som das cachoeiras, pelo ar puro das montanhas e por um mergulho em águas cristalinas? O município está de portas abertas para receber turistas que desejam aproveitar o verão de uma maneira especial.</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-verao-cachoeira-turismo-20261229-limpo.webp" length="171398" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-verao-cachoeira-turismo-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio completa 73 anos de emancipação nesta quarta-feira (30)</title>
 <link>https://portal.livresom.com/noticias/sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.html</link>
@@ -599,18 +611,6 @@
 <description>Painel Informa Celesc das 14h57 mostra Balneário Gaivota caindo de 54 para 1 unidade consumidora sem energia, na Lagoa de Fora, e Sombrio recuando de 182 para 122; a Regional Criciúma soma 299 registros, todos acidentais, com Araranguá em 92, Arroio do Silva em 33, Santa Rosa do Sul em 26, Maracajá em 24 e Criciúma em 1.</description>
 <enclosure url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-1-sombrio-122-regional-299-20261227-1457.webp" length="39430" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-1-sombrio-122-regional-299-20261227-1457.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bom dia, AMESC: sábado (26) de pico do calor e temporal à tarde em Sombrio e Balneário Gaivota — 26/12</title>
-<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-26.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-26.html</guid>
-<pubDate>Sat, 26 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Defesa Civil SC prevê até 43°C no Litoral e frente fria com temporais do início da tarde; BR-101 Sul tem o dia de maior movimento do Natal, com 240 mil veículos previstos. ⏳ Validade deste serviço: sábado, 26/12/2026. A previsão da Defesa Civil de Santa Catarina nº 360/2026, das 5h de hoje, vale para hoje e os próximos dias; o aviso laranja de tempestade do Instituto Nacional de Meteorologia, o INMET, vale hoje das 0h às 23h59. Depois disso, confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-26.webp" length="49354" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-26.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
