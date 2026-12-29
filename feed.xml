@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:00:27 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:17:15 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Parque Ecológico de Maracajá fecha no Ano-Novo e reabre no sábado, 2 de janeiro</title>
+<link>https://portal.livresom.com/noticias/maracaja-parque-ecologico-fecha-ano-novo-reabre-sabado-2-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/maracaja-parque-ecologico-fecha-ano-novo-reabre-sabado-2-janeiro.html</guid>
+<pubDate>Tue, 29 Dec 2026 17:15:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Turismo</category>
+<category>Maracajá</category>
+<description>Fechado em 31 de dezembro e 1º de janeiro, parque volta a funcionar sábado e domingo, das 9h às 17h, com trilhas, macacos, quiosques e parque infantil. O Parque Ecológico de Maracajá estará fechado ao público nos dias 31 de dezembro e 1º de janeiro, em razão das celebrações de Ano-Novo. O atendimento será retomado normalmente no sábado, 2 de janeiro, com funcionamento também no domingo, 3 de janeiro, das 9h às 17h.</description>
+<enclosure url="https://portal.livresom.com/images/maracaja-parque-ecologico-aerea-20261229-limpo.webp" length="390436" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/maracaja-parque-ecologico-aerea-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio: manutenção emergencial afeta água na Guarita, São Pedro e São Francisco; normalização até as 17h</title>
 <link>https://portal.livresom.com/noticias/sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h.html</link>
@@ -599,18 +611,6 @@
 <description>Registro publicado pela Gaiva TV neste domingo agradece moradores e turistas que cuidaram da orla; descarte nas lixeiras ajuda a manter a faixa de areia limpa na temporada. O domingo (27) de sol em Balneário Gaivota, no último fim de semana de 2026, teve um registro que resume o cuidado com a orla: lixeira cheia e praia limpa. A imagem foi publicada pela Gaiva TV na noite deste domingo, com agradecimento a moradores e turistas que ajudaram a cuidar da praia.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-lixeira-cheia-praia-limpa-20261227-limpo.webp" length="101018" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-lixeira-cheia-praia-limpa-20261227-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres: motocicleta sai da pista na Estrada do Mar (ERS-389) e homem e mulher ficam feridos na madrugada de sábado (26)</title>
-<link>https://portal.livresom.com/noticias/torres-motocicleta-sai-pista-estrada-mar-km-79-dois-feridos-26-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-motocicleta-sai-pista-estrada-mar-km-79-dois-feridos-26-dezembro.html</guid>
-<pubDate>Sun, 27 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Trânsito</category>
-<category>Torres</category>
-<description>Acidente foi por volta das 4h40, no km 79 da rodovia, segundo o Comando Rodoviário da Brigada Militar; vítimas foram socorridas e levadas a unidades de saúde próximas. Uma motocicleta saiu da pista da Estrada do Mar, em Torres, na madrugada de sábado (26), deixando um homem e uma mulher feridos. O acidente aconteceu por volta das 4h40, no quilômetro 79 da rodovia ERS-389, que corta o Litoral Norte do Rio Grande do Sul.</description>
-<enclosure url="https://portal.livresom.com/images/torres-motocicleta-estrada-mar-km79-20261227-limpo.webp" length="67226" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-motocicleta-estrada-mar-km79-20261227-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

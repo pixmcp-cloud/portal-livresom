@@ -35,6 +35,56 @@
     "fixado": true
   },
   {
+    "slug": "maracaja-parque-ecologico-fecha-ano-novo-reabre-sabado-2-janeiro",
+    "data": "2026-12-29",
+    "hora": "17:15",
+    "imagem": "maracaja-parque-ecologico-aerea-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 531,
+    "label": "Turismo · Maracajá · 29/12, 17:15",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "maracaja-parque-ecologico-fecha-ano-novo-reabre-sabado-2-janeiro.mp3",
+    "titulo": "Parque Ecológico de Maracajá fecha no Ano-Novo e reabre no sábado, 2 de janeiro",
+    "subtitulo": "Fechado em 31 de dezembro e 1º de janeiro, parque volta a funcionar sábado e domingo, das 9h às 17h, com trilhas, macacos, quiosques e parque infantil",
+    "resumo": "Parque Ecológico de Maracajá fecha em 31 de dezembro e 1º de janeiro pelo Ano-Novo e reabre sábado, 2 de janeiro, e domingo, 3, das 9h às 17h. Ingresso R$ 25, moradores R$ 12, até 5 anos grátis",
+    "cidade": "Maracajá",
+    "cidade_key": "maracaja",
+    "cidades_keys": [
+      "maracaja"
+    ],
+    "categoria": "Turismo",
+    "categoria_key": "turismo",
+    "imagem_credito": "Vista aérea do Parque Ecológico de Maracajá. Foto: Prefeitura de Maracajá/divulgação",
+    "img_alt": "Vista aérea do Parque Ecológico de Maracajá, com mata, gramados, quiosques e torre de observação",
+    "fonte_nome": "Prefeitura de Maracajá, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Maracajá — Parque Ecológico fecha em 31 de dezembro e 1º de janeiro pelo Ano-Novo e reabre sábado, 2 de janeiro, das 9h às 17h",
+        "slug_curto": "MARACAJA2026-03"
+      }
+    ],
+    "corpo": [
+      "O Parque Ecológico de Maracajá estará fechado ao público nos dias 31 de dezembro e 1º de janeiro, em razão das celebrações de Ano-Novo. O atendimento será retomado normalmente no sábado, 2 de janeiro, com funcionamento também no domingo, 3 de janeiro, das 9h às 17h.",
+      "Localizado em uma ampla área verde, o Parque Ecológico é uma das opções de lazer e turismo do Extremo Sul catarinense, oferecendo aos moradores e visitantes a oportunidade de desfrutar de momentos de descanso, diversão e contato com a natureza.",
+      "Entre os atrativos estão as trilhas ecológicas, que permitem observar a fauna e a flora local, incluindo a presença de macacos. O espaço também conta com quiosques, mesas e churrasqueiras, além de parque infantil equipado com balanços, cama elástica, gangorra e escorregadores, oferecendo opções de entretenimento para diferentes idades.",
+      "Para o secretário de Meio Ambiente e Turismo de Maracajá, Edinei Pedro Rocha, o parque também tem um papel importante na aproximação das pessoas com o meio ambiente e na divulgação dos atrativos naturais da região. “Além de ser um espaço de lazer, o parque permite que as pessoas tenham contato direto com a natureza e conheçam um pouco mais da fauna e da flora da nossa região. Queremos que esse ambiente continue sendo valorizado e visitado tanto pela população local quanto por turistas de outras cidades”, destaca.",
+      "O prefeito Aníbal Brambila ressalta a importância do espaço para o desenvolvimento do município e para a atração de visitantes. “Investir na valorização dos nossos espaços naturais também é uma forma de incentivar o turismo e movimentar a economia do município. O Parque Ecológico é um patrimônio de Maracajá e queremos que cada vez mais pessoas conheçam esse espaço e aproveitem tudo o que ele oferece”, afirma.",
+      "Com opções que incluem caminhadas, piqueniques e atividades ao ar livre, o Parque Ecológico integra as alternativas de lazer e turismo de Maracajá, incentivando a valorização do patrimônio natural do município.",
+      "Após o feriado, o Parque Ecológico mantém seu horário habitual de funcionamento, de terça-feira a domingo, das 9h às 17h. O ingresso custa R$ 25 por pessoa. Moradores de Maracajá pagam R$ 12, mediante apresentação de comprovante de residência ou título de eleitor. Crianças de até 5 anos têm entrada gratuita.",
+      "Para maior comodidade dos visitantes, são aceitos pagamentos em dinheiro, Pix e cartões de débito e crédito. As transações realizadas com cartões estão sujeitas a acréscimos.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Maracajá. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h",
     "data": "2026-12-29",
     "hora": "17:00",
