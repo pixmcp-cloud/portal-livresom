@@ -2,6 +2,16 @@
  "artigos": [
   {
    "autor": "maikon",
+   "numero": 4,
+   "slug": "coluna-04-2026-me-ensinou-quem-espera-fica-no-escuro",
+   "titulo": "2026 me ensinou uma coisa: quem espera, fica no escuro",
+   "subtitulo": "O Portal entrou no ar, o certificado chegou e a Gaivota faz 31 anos. A lição deste ano é simples: ninguém entrega nada pronto pra nossa região. Ou a gente vai buscar, ou fica esperando.",
+   "data": "2026-12-29",
+   "foto": "images/maikon-coluna-04-virada-2026-20261229.webp",
+   "url": "https://portal.livresom.com/maikon/coluna-04-2026-me-ensinou-quem-espera-fica-no-escuro.html"
+  },
+  {
+   "autor": "maikon",
    "numero": 3,
    "slug": "coluna-03-natal-sem-luz-conta-chega-energia-nem-sempre",
    "titulo": "Natal sem luz: a conta chega todo mês, a energia nem sempre",
