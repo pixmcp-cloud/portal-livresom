@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:00:56 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:04:28 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>CERSUL Internet sorteia 20 prêmios para clientes com faturas em dia no dia 4 de janeiro</title>
+<link>https://portal.livresom.com/noticias/cersul-internet-sorteio-natal-boas-conexoes-20-premios-4-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/cersul-internet-sorteio-natal-boas-conexoes-20-premios-4-janeiro.html</guid>
+<pubDate>Tue, 29 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Economia</category>
+<category>Região</category>
+<description>Campanha Natal de Boas Conexões vai sortear dez celulares, cinco cadeiras de praia e cinco coolers, ao vivo pelo Instagram @cersul.internet. A CERSUL Internet lançou a campanha Natal de Boas Conexões, que vai presentear clientes com 20 prêmios: dez celulares, cinco cadeiras de praia e cinco coolers.</description>
+<enclosure url="https://portal.livresom.com/images/cersul-internet-fachada-sorteio-20261229-limpo.webp" length="60744" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/cersul-internet-fachada-sorteio-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio: PM recupera moto e ciclomotor furtados em lavoura de milho na Januária</title>
 <link>https://portal.livresom.com/noticias/sombrio-pm-recupera-moto-ciclomotor-furtados-lavoura-milho-januaria.html</link>
@@ -599,18 +611,6 @@
 <description>Às 19h45 deste domingo (27), a Regional Criciúma tinha 179 unidades sem energia; Sombrio tinha 40 e Balneário Gaivota, 1, segundo o painel Informa Celesc. Atualização — 27/12/2026 hr20:00: o painel oficial Informa Celesc, marcado às 19h45 deste domingo (27), mostra a Regional Criciúma com 179 unidades consumidoras sem energia, todas em desligamentos acidentais e nenhuma em desligamento programado. Eram 299 às 14h57 — recuo de 40,1% — e 327 às 16h12. Em Balneário Gaivota, segue 1 unidade sem energia, na Lagoa de Fora, mesmo número das 14h57. Em Sombrio, são 40, contra 122 às 14h57: 28 na Januária, 9 no Novo Horizonte, 2 no Campo D’Água e 1 na Lagoa do Caverá. Os demais municípios exibidos no detalhamento regional são Araranguá, com 80; Balneário Arroio do Silva, com 33; Maracajá, com 24; e Criciúma, com 1. Em toda a área de concessão da Celesc, são 15.651 unidades sem energia — 15.650 em desligamentos acidentais e 1 em programado —, o equivalente a 0,40% das 3.912.524 unidades atendidas, com fornecimento normal em 99,60%. O painel cobre a área de concessão da Celesc. Serviço — falta de energia ou fio caído: Celesc pelo 0800 048 0196; emergências: Defesa Civil 199 e Corpo de Bombeiros 193.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-celesc-vendaval-domingo-praia-cheia-20261227-limpo.webp" length="147672" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-celesc-vendaval-domingo-praia-cheia-20261227-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Criciúma: frentista é assaltado por quatro homens em posto na Próspera na madrugada deste domingo (27)</title>
-<link>https://portal.livresom.com/noticias/criciuma-frentista-assaltado-posto-prospera-madrugada-domingo-27-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-frentista-assaltado-posto-prospera-madrugada-domingo-27-dezembro.html</guid>
-<pubDate>Sun, 27 Dec 2026 09:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Segurança</category>
-<category>Criciúma</category>
-<description>Trabalhador foi ameaçado com arma por volta das 4h10, perdeu cerca de R$ 150 e foi obrigado a completar o tanque do carro; Polícia Militar fez buscas, não encontrou suspeitos e registrou boletim de ocorrência. Um frentista foi assaltado em um posto de combustíveis na região da Próspera, em Criciúma, por volta das 4h10 da madrugada deste domingo (27). O caso foi divulgado pelo portal Engeplus com informações da Polícia Militar.</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-frentista-assaltado-posto-prospera-20261227.webp" length="81892" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/criciuma-frentista-assaltado-posto-prospera-20261227.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
