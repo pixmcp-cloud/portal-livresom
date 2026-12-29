@@ -9,8 +9,9 @@ with tempfile.TemporaryDirectory() as tmp:
     b=Path(tmp); q=b/"professional-v1";q.mkdir(mode=0o700);(b/"column-direct-production.enabled").touch(); web=b/"site";web.mkdir();(web/"franco").mkdir();(web/"images").mkdir()
     a,bid,c="a"*32,"b"*32,"c"*32
     slug="coluna-"+a; url=m.worker.CANON+"franco/"+slug+".html"
-    (web/"franco"/(slug+".html")).write_text('<div class="artigo-corpo"><p>Texto &amp; teste</p></div>')
-    cover="images/test.png";(web/cover).write_bytes(b"fixture")
+    (web/"franco"/(slug+".html")).write_text('<link rel="canonical" href="'+url+'"><div class="artigo-corpo"><p>Texto &amp; teste</p></div>')
+    cover="images/test.png";(web/cover).write_bytes(b"\x89PNG\r\n\x1a\n"+b"fixture-image")
+    (web/"franco.html").write_text("<html>QA</html>")
     cat={"artigos":[{"autor":"franco","titulo":"Teste","slug":slug,"url":url,"foto":cover}],"colunistas":{"franco":{"pagina":"franco.html"}}}
     (web/"colunas.json").write_text(json.dumps(cat))
     for ident,body in [(a,"Texto & teste"),(bid,"Texto & teste"),(c,"Texto distinto")]:

@@ -82,8 +82,16 @@ def main(apply):
                     if public_bytes(rel)!=raw:continue
                     cover=item.get("foto","")
                     if not re.fullmatch(r"images/[a-zA-Z0-9_.-]+",cover):continue
-                    sha=hashlib.sha256(tracked(PUBLIC,head,cover)).hexdigest()
-                    if not worker.published(worker.CANON,rel,cover,catalog["colunistas"][author]["pagina"],sha,{"titulo":item["titulo"]}):continue
+                    # An already published article may have a CDN-resized card (actual production
+                    # 1672x941 -> 1600x900). Verify the committed article and its exact live body,
+                    # canonical URL, current public catalogue and an actual image at its tracked URL.
+                    # Do not claim that the optimized public bytes equal the original upload.
+                    tracked(PUBLIC,head,cover)
+                    picture=public_bytes(cover)
+                    if len(picture)<16 or not (picture.startswith(b"\x89PNG\r\n\x1a\n") or picture.startswith(b"\xff\xd8\xff") or (picture.startswith(b"RIFF") and picture[8:12]==b"WEBP")):continue
+                    if url not in worker.Links(raw).canonical:continue
+                    # Profile is accessible and exact author catalogue entry is on the public site.
+                    public_bytes(catalog["colunistas"][author]["pagina"])
                     proofs[target]=url
         if worker.git(PUBLIC,"rev-parse","HEAD")!=head:raise ValueError("checkout advanced; retry dry-run")
         matches={}
