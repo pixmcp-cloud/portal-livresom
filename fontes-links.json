@@ -3288,6 +3288,42 @@
       "url": "https://recebiumalerta.uape.com.br/sc/alerta-moderado-de-tempestade-local-convectiva-206415-2026",
       "materia": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo",
       "criado": "2026-12-29"
+    },
+    "FINANCEIRO2026-30": {
+      "titulo": "UOL Economia — dólar fecha perto da estabilidade e Bolsa sobe com ajuda da Petrobras, 29/12/2026",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-bolsa-ibovespa-fechamento-29-dezembro-2026.ghtm",
+      "materia": "financeiro-29-dezembro-2026-dolar-estavel-567-ibovespa-sobe-074-desemprego-5",
+      "criado": "2026-12-29"
+    },
+    "FINANCEIRO2026-31": {
+      "titulo": "Banco Central — PTAX de 29/12/2026 (dólar, euro e libra)",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-29-2026'",
+      "materia": "financeiro-29-dezembro-2026-dolar-estavel-567-ibovespa-sobe-074-desemprego-5",
+      "criado": "2026-12-29"
+    },
+    "FINANCEIRO2026-32": {
+      "titulo": "IBGE — desocupação cai para 5,0% no trimestre encerrado em novembro, menor taxa da série histórica",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica",
+      "materia": "financeiro-29-dezembro-2026-dolar-estavel-567-ibovespa-sobe-074-desemprego-5",
+      "criado": "2026-12-29"
+    },
+    "FINANCEIRO2026-33": {
+      "titulo": "FGV — IGP-M de dezembro de 2026: 0,43% no mês e 6,73% no ano",
+      "url": "https://marcasemercados.com.br/desemprego-5-igp-m-fecha-2026-673/",
+      "materia": "financeiro-29-dezembro-2026-dolar-estavel-567-ibovespa-sobe-074-desemprego-5",
+      "criado": "2026-12-29"
+    },
+    "FINANCEIRO2026-34": {
+      "titulo": "Agência EFE — Bolsa de São Paulo sobe impulsionada pela Petrobras, 29/12/2026",
+      "url": "https://lado.mx/noticia/22664876/",
+      "materia": "financeiro-29-dezembro-2026-dolar-estavel-567-ibovespa-sobe-074-desemprego-5",
+      "criado": "2026-12-29"
+    },
+    "FINANCEIRO2026-35": {
+      "titulo": "Plantão de mercado — petróleo fecha em queda em 29/12/2026: Brent US$ 89,37 e WTI US$ 78,93",
+      "url": "https://news.pro.gold/pt/n/10974961",
+      "materia": "financeiro-29-dezembro-2026-dolar-estavel-567-ibovespa-sobe-074-desemprego-5",
+      "criado": "2026-12-29"
     }
   }
 }
