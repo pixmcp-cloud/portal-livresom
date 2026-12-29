@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 12:01:36 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:45:15 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Meleiro: prefeito Nino transmite o cargo ao vice Jonas por 30 dias na segunda, 4 de janeiro</title>
+<link>https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</guid>
+<pubDate>Tue, 29 Dec 2026 12:43:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Política</category>
+<category>Meleiro</category>
+<description>Solenidade aberta à comunidade será às 10h, no Gabinete do Prefeito; Anderson Scarduelli (PL) passa temporariamente o comando do Executivo a Jonas Costa Ostetto (Progressistas). O prefeito de Meleiro, Anderson Scarduelli, o Nino, do PL, transmite temporariamente o cargo ao vice-prefeito Jonas Costa Ostetto, do Progressistas, que ficará à frente da Prefeitura pelos próximos 30 dias.</description>
+<enclosure url="https://portal.livresom.com/images/meleiro-transmissao-cargo-convite-20261229-limpo.webp" length="84806" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/meleiro-transmissao-cargo-convite-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Passo de Torres: carro quebra dois postes na chegada da BellaTorres e Ceprag restabelece a energia</title>
 <link>https://portal.livresom.com/noticias/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.html</link>
@@ -599,18 +611,6 @@
 <description>Equipes de Obras iniciaram a limpeza da orla por volta das 6h deste domingo (27), segundo o Jornal Volta Grande e o 4oito, com informações da Prefeitura; o vendaval de sábado (26) destelhou 6 casas, derrubou 3 árvores e atingiu a decoração de Natal, segundo a Defesa Civil. Atualização — 29/12/2026 hr06:00: a Defesa Civil municipal de Araranguá atualizou o balanço do vendaval de sábado (26), com rajadas de 87 quilômetros por hora, para oito residências destelhadas — eram seis no balanço inicial desta matéria — e três quedas de árvores, uma delas atingindo uma casa. As ocorrências foram principalmente na Sanga da Areia e no Jardim das Avenidas, e houve moradores que ficaram até 40 horas sem energia elétrica.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp" length="114540" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-vendaval-arvore-casa-defesa-civil-20261226-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>EXTRA SC — Içara: homem de cerca de 25 anos morre após passar mal e desmaiar na rua neste sábado (26)</title>
-<link>https://portal.livresom.com/noticias/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro.html</guid>
-<pubDate>Sat, 26 Dec 2026 18:45:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Extra SC</category>
-<category>Içara (SC)</category>
-<description>Ocorrência foi por volta das 11h30 na rua Lúcia de Lucca, no Jardim Silvana, em meio a sensação térmica próxima dos 50°C; identidade e causa da morte ainda não foram confirmadas oficialmente. Um homem de cerca de 25 anos, ainda não identificado, morreu após passar mal e desmaiar em via pública na manhã deste sábado (26), no bairro Jardim Silvana, em Içara, no Sul de Santa Catarina. A ocorrência foi registrada por volta das 11h30, na rua Lúcia de Lucca, segundo apuração do Canal Criciúma, divulgada em conjunto com o perfil Melhores Publicações.</description>
-<enclosure url="https://portal.livresom.com/images/icara-extra-homem-morre-jardim-silvana-20261226.webp" length="114014" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/icara-extra-homem-morre-jardim-silvana-20261226.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

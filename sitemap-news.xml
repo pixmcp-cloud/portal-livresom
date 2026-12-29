@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:43:00-03:00</news:publication_date>
+      <news:title>Meleiro: prefeito Nino transmite o cargo ao vice Jonas por 30 dias na segunda, 4 de janeiro</news:title>
+      <news:keywords>Meleiro, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.html</loc>
     <news:news>
       <news:publication>
@@ -526,18 +538,6 @@
       <news:publication_date>2026-12-27T13:00:00-03:00</news:publication_date>
       <news:title>Sombrio e Balneário Gaivota: notificação de multa de trânsito vira eletrônica em 1º de janeiro de 2027, veja como consultar no CNH do Brasil</news:title>
       <news:keywords>Sombrio, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-celesc-recuperacao-energia-vendaval-domingo-sol-praia-27-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:29:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota: Celesc avança na recuperação da energia após vendaval de sábado (26) e domingo é de sol e praia cheia</news:title>
-      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>

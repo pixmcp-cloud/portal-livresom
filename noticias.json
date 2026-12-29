@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro",
+    "data": "2026-12-29",
+    "hora": "12:43",
+    "imagem": "meleiro-transmissao-cargo-convite-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 521,
+    "label": "Política · Meleiro · 29/12, 12:43",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.mp3",
+    "titulo": "Meleiro: prefeito Nino transmite o cargo ao vice Jonas por 30 dias na segunda, 4 de janeiro",
+    "subtitulo": "Solenidade aberta à comunidade será às 10h, no Gabinete do Prefeito; Anderson Scarduelli (PL) passa temporariamente o comando do Executivo a Jonas Costa Ostetto (Progressistas)",
+    "resumo": "Transmissão de cargo em Meleiro: prefeito Anderson Scarduelli, o Nino (PL), passa temporariamente o comando ao vice Jonas Costa Ostetto (Progressistas) por 30 dias, em solenidade aberta segunda, 4 de janeiro de 2027, às 10h, no Gabinete do Prefeito",
+    "cidade": "Meleiro",
+    "cidade_key": "meleiro",
+    "cidades_keys": [
+      "meleiro"
+    ],
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "imagem_credito": "Convite oficial da solenidade de transmissão de cargo em Meleiro. Imagem: Prefeitura de Meleiro/divulgação",
+    "img_alt": "Convite oficial da Prefeitura de Meleiro para a solenidade de transmissão temporária do cargo de prefeito, dia 4 de janeiro de 2027, às 10h, no Gabinete do Prefeito",
+    "fonte_nome": "Prefeitura de Meleiro, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Meleiro — Convite: transmissão temporária do cargo de prefeito de Anderson Scarduelli (Nino) ao vice Jonas Costa Ostetto por 30 dias, segunda 04/01/2027 às 10h no Gabinete do Prefeito",
+        "slug_curto": "MELEIRO2026-02"
+      }
+    ],
+    "corpo": [
+      "O prefeito de Meleiro, Anderson Scarduelli, o Nino, do PL, transmite temporariamente o cargo ao vice-prefeito Jonas Costa Ostetto, do Progressistas, que ficará à frente da Prefeitura pelos próximos 30 dias.",
+      "A solenidade de transmissão de cargo será na segunda-feira, 4 de janeiro de 2027, às 10h, no Gabinete do Prefeito, na Prefeitura de Meleiro. O ato é aberto à comunidade, e a Prefeitura convida autoridades, lideranças e moradores para acompanhar a cerimônia.",
+      "Com a transmissão, Jonas Costa Ostetto assume temporariamente o comando do Executivo municipal durante o período de 30 dias.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Meleiro. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia",
     "data": "2026-12-29",
     "hora": "12:00",
