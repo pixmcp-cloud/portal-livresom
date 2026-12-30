@@ -35,6 +35,98 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio",
+    "data": "2026-12-30",
+    "hora": "15:00",
+    "imagem": "balneario-arroio-silva-celesc-equipes-reveillon-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "label": "Serviço · Balneário Arroio do Silva · 30/12, 15:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio.mp3",
+    "titulo": "Balneário Arroio do Silva: Celesc terá quatro equipes de prontidão no Réveillon; veja os pontos de apoio",
+    "subtitulo": "Equipes ficam mobilizadas do meio-dia de quinta-feira (31) até o fim de 1º de janeiro, com apoio no Arroio lado Norte e lado Sul, Ilhas e Morro dos Conventos",
+    "resumo": "Celesc terá quatro equipes de prontidão no Réveillon em Balneário Arroio do Silva, do meio-dia de 31 de dezembro ao fim de 1º de janeiro; pontos de apoio no Arroio Norte e Sul, Ilhas e Morro dos Conventos",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Equipe de manutenção elétrica em rua litorânea. Imagem ilustrativa",
+    "img_alt": "Dois eletricistas uniformizados ao lado de caminhonete branca de manutenção elétrica em rua litorânea ao entardecer",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — Celesc reforça atendimento para o Réveillon com quatro equipes de prontidão",
+        "slug_curto": "CELESC2026-25"
+      }
+    ],
+    "corpo": [
+      "Quem passar a virada do ano em Balneário Arroio do Silva contará com reforço no atendimento de energia elétrica. A Celesc terá quatro equipes de prontidão para possíveis ocorrências na rede elétrica durante as celebrações de fim de ano, informou a Prefeitura nesta quarta-feira (30).",
+      "Os pontos de apoio serão Arroio do Silva lado Norte, Arroio do Silva lado Sul, Comunidade de Ilhas e Morro dos Conventos. As equipes ficam mobilizadas do meio-dia de quinta-feira, 31 de dezembro, até o fim do dia 1º de janeiro.",
+      "Segundo a Prefeitura, a iniciativa busca dar mais agilidade ao atendimento e proporcionar mais segurança e tranquilidade a moradores, turistas e visitantes durante a virada do ano. O aviso não informa um telefone ou canal específico para registrar ocorrências nesta operação.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 545,
+    "_fonte_url": "https://www.instagram.com/p/DhlI4BXhlsk/"
+  },
+  {
+    "slug": "passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres",
+    "data": "2026-12-30",
+    "hora": "15:00",
+    "imagem": "passo-de-torres-reveillon-abafadores-ruido-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "label": "Saúde · Passo de Torres · 30/12, 15:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres.mp3",
+    "titulo": "Passo de Torres: Réveillon terá abafadores de ruído para quem tem sensibilidade auditiva; veja onde retirar",
+    "subtitulo": "Equipamento ficará na ambulância do evento, no Campo à Beira-Mar Bellatorres; programação começa às 23h de quinta-feira (31), com a Banda Indústria Nacional",
+    "resumo": "Réveillon de Passo de Torres terá abafadores de ruído para pessoas com sensibilidade auditiva, na ambulância do Campo à Beira-Mar Bellatorres; festa começa às 23h de 31 de dezembro",
+    "cidade": "Passo de Torres",
+    "cidade_key": "passo-de-torres",
+    "cidades_keys": [
+      "passo-de-torres"
+    ],
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "imagem_credito": "Abafadores de ruído em evento de Réveillon à beira-mar. Imagem ilustrativa",
+    "img_alt": "Pessoa segurando abafadores de ruído coloridos perto de ambulância em festa de Réveillon à beira-mar",
+    "fonte_nome": "Prefeitura de Passo de Torres, 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Passo de Torres — Secretaria de Saúde disponibilizará abafadores de ruído no Réveillon",
+        "slug_curto": "PASSO2026-01"
+      }
+    ],
+    "corpo": [
+      "A chegada de 2027 em Passo de Torres terá uma ação de cuidado e inclusão. Durante o Réveillon, a Secretaria Municipal de Saúde vai disponibilizar abafadores de ruído para pessoas com sensibilidade auditiva, informou a Prefeitura nesta quarta-feira (30).",
+      "Quem precisar do equipamento poderá procurá-lo diretamente na ambulância que estará no evento, no Campo à Beira-Mar Bellatorres. A programação começa às 23h de quinta-feira, 31 de dezembro, com show da Banda Indústria Nacional.",
+      "Segundo a Prefeitura, a iniciativa é para que mais pessoas possam participar da celebração e aproveitar a virada do ano com conforto e segurança. O aviso não informa a quantidade de abafadores disponíveis.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Passo de Torres. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 546,
+    "_fonte_url": "https://www.instagram.com/p/DhlLFeqTl_C/"
+  },
+  {
     "slug": "maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4",
     "data": "2026-12-30",
     "hora": "14:33",

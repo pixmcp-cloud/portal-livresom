@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva: Celesc terá quatro equipes de prontidão no Réveillon; veja os pontos de apoio</news:title>
+      <news:keywords>Balneário Arroio do Silva, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:00:00-03:00</news:publication_date>
+      <news:title>Passo de Torres: Réveillon terá abafadores de ruído para quem tem sensibilidade auditiva; veja onde retirar</news:title>
+      <news:keywords>Passo de Torres, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4.html</loc>
     <news:news>
       <news:publication>
@@ -586,18 +610,6 @@
       <news:publication_date>2026-12-28T16:00:00-03:00</news:publication_date>
       <news:title>Criciúma: PRF escolta menino de 7 anos até Porto Alegre e ele chega a tempo para transplante de rim</news:title>
       <news:keywords>Criciúma, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:00:00-03:00</news:publication_date>
-      <news:title>Torres: ESF Rio Verde suspende atendimentos até 3 de janeiro; veja onde buscar atendimento</news:title>
-      <news:keywords>Torres, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>
