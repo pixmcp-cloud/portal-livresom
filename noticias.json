@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central",
+    "data": "2026-12-30",
+    "hora": "15:10",
+    "imagem": "arroio-beach-summer-carros-antigos-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 547,
+    "label": "Turismo · Balneário Arroio do Silva · 30/12, 15:10",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.mp3",
+    "titulo": "8º Beach Summer: Balneário Arroio do Silva recebe encontro de carros antigos neste domingo (3)",
+    "subtitulo": "Evento na Praça Central, das 9h às 16h, reúne expositores e visitantes, com atrações musicais e ação solidária de 1 kg de alimento por carro",
+    "resumo": "8º Beach Summer, Encontro de Carros Antigos, neste domingo, 3 de janeiro, das 9h às 16h na Praça Central de Balneário Arroio do Silva; expositores contribuem com 1 kg de alimento não perecível por carro",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Turismo",
+    "categoria_key": "turismo",
+    "imagem_credito": "Encontro de carros antigos do Beach Summer na Praça Central. Foto: Prefeitura de Balneário Arroio do Silva/divulgação",
+    "img_alt": "Carros antigos, entre eles Fuscas amarelo e bege, expostos na Praça Central de Balneário Arroio do Silva durante o Beach Summer, com visitantes ao redor",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — 8º Beach Summer, Encontro de Carros Antigos, domingo, 3 de janeiro, na Praça Central",
+        "slug_curto": "ARROIOBEACH2026-01"
+      }
+    ],
+    "corpo": [
+      "Balneário Arroio do Silva recebe neste domingo, 3 de janeiro, a oitava edição do Beach Summer, o Encontro de Carros Antigos. O evento será realizado na Praça Central, reunindo expositores e admiradores de veículos antigos em um dia de lazer, integração e entretenimento, informou a Prefeitura.",
+      "O encontro acontece das 9h às 16h e é aberto à visitação do público, com atrações musicais ao longo do dia.",
+      "Os expositores interessados em participar deverão contribuir com 1 quilo de alimento não perecível por carro, em uma ação solidária do evento.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio",
     "data": "2026-12-30",
     "hora": "15:00",

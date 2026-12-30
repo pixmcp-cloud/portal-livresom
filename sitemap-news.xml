@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:10:00-03:00</news:publication_date>
+      <news:title>8º Beach Summer: Balneário Arroio do Silva recebe encontro de carros antigos neste domingo (3)</news:title>
+      <news:keywords>Balneário Arroio do Silva, Turismo</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio.html</loc>
     <news:news>
       <news:publication>
