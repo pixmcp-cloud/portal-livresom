@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4",
+    "data": "2026-12-30",
+    "hora": "14:33",
+    "imagem": "maracaja-coleta-seletiva-caminhao-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 544,
+    "label": "Serviço · Maracajá · 30/12, 14:33",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4.mp3",
+    "titulo": "Maracajá: coleta seletiva para no Ano-Novo e retorna na segunda-feira, 4 de janeiro",
+    "subtitulo": "Serviço não será realizado nesta quinta-feira (31) e na sexta-feira (1º); Prefeitura pede sacos em lixeiras ou locais elevados e vidro em caixas de papelão fechadas e identificadas",
+    "resumo": "Coleta seletiva de Maracajá não será realizada em 31 de dezembro e 1º de janeiro pelo Ano-Novo e retorna segunda-feira, 4 de janeiro; vidro deve ir em caixas de papelão fechadas e identificadas",
+    "cidade": "Maracajá",
+    "cidade_key": "maracaja",
+    "cidades_keys": [
+      "maracaja"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Caminhão da coleta seletiva de Maracajá. Foto: Prefeitura de Maracajá/divulgação",
+    "img_alt": "Caminhão vermelho, amarelo e verde da coleta seletiva de Maracajá recolhendo resíduos em rua residencial",
+    "fonte_nome": "Governo do Município de Maracajá, 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Maracajá — coleta seletiva não será realizada em 31 de dezembro e 1º de janeiro e retorna em 4 de janeiro",
+        "slug_curto": "MARACAJA2026-04"
+      }
+    ],
+    "corpo": [
+      "A coleta seletiva de Maracajá não será realizada nesta quinta-feira, 31 de dezembro, e na sexta-feira, 1º de janeiro, em razão das celebrações de Ano-Novo. O serviço será retomado normalmente na segunda-feira, 4 de janeiro, informou o Governo do Município.",
+      "Além da alteração no cronograma, a Prefeitura reforça orientações para manter a cidade limpa e garantir a segurança dos profissionais da coleta. Os sacos de lixo devem ser colocados dentro das lixeiras ou em locais elevados, fora do alcance dos animais. Quando ficam diretamente no chão, podem ser rasgados por cães, espalhando os resíduos pelas ruas e dificultando o trabalho das equipes.",
+      "Nesta época do ano, aumenta também o descarte de embalagens de vidro, principalmente garrafas de cerveja e de espumantes usadas nas confraternizações. A recomendação é colocar garrafas e outros objetos de vidro dentro de caixas de papelão devidamente fechadas e identificadas, evitando que fiquem soltos em sacolas. A medida ajuda a prevenir cortes e outros acidentes durante o manuseio e a coleta.",
+      "O responsável pelo Centro de Triagem de Resíduos Sólidos de Maracajá, Clésio Zadroski Rocha, destaca que pequenas atitudes fazem diferença na rotina dos trabalhadores. “Pedimos que a população tenha esse cuidado na hora de disponibilizar os resíduos para a coleta. Os vidros precisam estar bem acondicionados, de preferência dentro de caixas, para evitar acidentes com os coletores. Também é importante deixar os sacos em locais adequados, protegidos dos animais, para que o lixo não fique espalhado pelas ruas”, orienta.",
+      "Redação do Portal LivreSom, com informações do Governo do Município de Maracajá. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo",
     "data": "2026-12-28",
     "hora": "12:00",

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:33:00-03:00</news:publication_date>
+      <news:title>Maracajá: coleta seletiva para no Ano-Novo e retorna na segunda-feira, 4 de janeiro</news:title>
+      <news:keywords>Maracajá, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro.html</loc>
     <news:news>
       <news:publication>
@@ -586,18 +598,6 @@
       <news:publication_date>2026-12-28T15:00:00-03:00</news:publication_date>
       <news:title>Torres: ESF Rio Verde suspende atendimentos até 3 de janeiro; veja onde buscar atendimento</news:title>
       <news:keywords>Torres, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:06:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota assina ordens de serviço de R$ 1,6 milhão para pavimentar Lagoinha, Jardim Ultramar e Village Dunas</news:title>
-      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
     </news:news>
   </url>
 </urlset>

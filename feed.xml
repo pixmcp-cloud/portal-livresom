@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:00:50 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 14:36:04 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Maracajá: coleta seletiva para no Ano-Novo e retorna na segunda-feira, 4 de janeiro</title>
+<link>https://portal.livresom.com/noticias/maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4.html</guid>
+<pubDate>Wed, 30 Dec 2026 14:33:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Serviço</category>
+<category>Maracajá</category>
+<description>Serviço não será realizado nesta quinta-feira (31) e na sexta-feira (1º); Prefeitura pede sacos em lixeiras ou locais elevados e vidro em caixas de papelão fechadas e identificadas. A coleta seletiva de Maracajá não será realizada nesta quinta-feira, 31 de dezembro, e na sexta-feira, 1º de janeiro, em razão das celebrações de Ano-Novo. O serviço será retomado normalmente na segunda-feira, 4 de janeiro, informou o Governo do Município.</description>
+<enclosure url="https://portal.livresom.com/images/maracaja-coleta-seletiva-caminhao-20261230-limpo.webp" length="161100" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/maracaja-coleta-seletiva-caminhao-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Espumantes Goethe: o que o rótulo diz — e o que ele não diz — na hora de brindar</title>
 <link>https://portal.livresom.com/noticias/sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Temporal da véspera de Natal obrigou a desativar o posto para manutenção; moradores devem procurar o ESF Alberto João Miguel, na Vila São João, segundo a Secretaria de Saúde. ⏳ Validade deste aviso: suspensão dos atendimentos do ESF Rio Verde, em Torres, até 3 de janeiro de 2027 (Secretaria Municipal de Saúde de Torres). Depois dessa data, considere encerrado e confira a atualização mais recente.</description>
 <enclosure url="https://portal.livresom.com/images/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.webp" length="112476" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-esf-rio-verde-suspenso-ate-3-janeiro-onde-buscar-atendimento.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota assina ordens de serviço de R$ 1,6 milhão para pavimentar Lagoinha, Jardim Ultramar e Village Dunas</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-ordens-servico-16-milhao-pavimentacao-lagoinha-jardim-ultramar-village-dunas.html</guid>
-<pubDate>Mon, 28 Dec 2026 14:06:00 -0300</pubDate>
-<dc:creator>Jorge Pimentel</dc:creator>
-<category>Cidades</category>
-<category>Balneário Gaivota</category>
-<description>Quatro contratos somam R$ 1.607.499,96 e 1.994,6 metros de vias; cerimônia foi nesta segunda (28) no gabinete do prefeito Kekinha. A Administração Municipal de Balneário Gaivota assinou e entregou, na manhã desta segunda-feira (28), quatro ordens de serviço de pavimentação urbana que somam R$ 1.607.499,96 em investimentos diretos em mobilidade e urbanização, informou a Prefeitura. As obras contemplam os bairros Lagoinha e Jardim Ultramar e também o Village Dunas.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-ordens-servico-grupo-gabinete-20261228-limpo.webp" length="101326" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-ordens-servico-grupo-gabinete-20261228-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
