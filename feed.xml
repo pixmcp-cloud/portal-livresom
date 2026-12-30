@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:01:10 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:56:44 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Clara, de 5 anos e com deficiência visual, é enviada para servir ao altar em Forquilhinha</title>
+<link>https://portal.livresom.com/noticias/forquilhinha-clara-5-anos-deficiencia-visual-coroinha-diocese-criciuma-campanha-fraternidade-2027.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/forquilhinha-clara-5-anos-deficiencia-visual-coroinha-diocese-criciuma-campanha-fraternidade-2027.html</guid>
+<pubDate>Tue, 29 Dec 2026 21:55:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Comunidade</category>
+<category>Forquilhinha</category>
+<description>Primeira criança com deficiência visual na formação de coroinhas da Diocese de Criciúma, história de Clara expressa o chamado da Campanha da Fraternidade 2027; levantamento apura se é a primeira do Estado. Clara Rodrigues Monsani, de cinco anos, participou da formação de coroinhas da Paróquia Nossa Senhora da Saúde, em Forquilhinha, e foi enviada para o serviço do altar no dia 27 de dezembro, junto de outras 25 crianças. Com deficiência visual, a menina viveu cada etapa da formação ao lado dos colegas, com as adaptações feitas pelas formadoras Eliane e Daiana.</description>
+<enclosure url="https://portal.livresom.com/images/clara-coroinha-forquilhinha-20261229-limpo.webp" length="83754" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/clara-coroinha-forquilhinha-20261229-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Sombrio e Balneário Gaivota na BR-101: Operação Ano Novo da PRF começa quinta (31) e vai até domingo (3)</title>
 <link>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-br-101-operacao-ano-novo-prf-31-dezembro-3-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Foram 10.457 ausências no ano — 5.441 com clínico geral, 2.683 odontológicas e 2.333 com especialistas; Secretaria pede que quem não puder ir avise a unidade. Atualização — 28/12/2026, às 16h15: a Secretaria Municipal de Saúde de Turvo fechou o levantamento de 2026 com 10.457 faltas em consultas médicas, odontológicas e com especialistas. O total soma as 5.441 faltas com clínico geral e as 2.683 odontológicas já divulgadas pela Prefeitura às 10h desta segunda-feira (28), mais 2.333 faltas em consultas com médicos especialistas.</description>
 <enclosure url="https://portal.livresom.com/images/turvo-cemiss-secretaria-saude-faltas-consultas-20261228-limpo.webp" length="125548" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/turvo-cemiss-secretaria-saude-faltas-consultas-20261228-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bom dia, AMESC: segunda (28) com sol entre nuvens, temporal à tarde em Sombrio e Balneário Gaivota e alerta amarelo até terça — 28/12</title>
-<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-28.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-28.html</guid>
-<pubDate>Mon, 28 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Defesa Civil SC prevê máximas de 24°C a 28°C e temporais isolados à tarde; Gaivota atende normal hoje e faz 31 anos amanhã, e a BR-101 Sul fecha o período de Natal. ⏳ Validade deste serviço: segunda-feira, 28/12/2026. A previsão da Defesa Civil de Santa Catarina nº 362/2026, das 5h de hoje, vale para hoje e os próximos dias; o alerta amarelo de tempestade do Instituto Nacional de Meteorologia, o INMET, segue até as 23h59 de terça-feira (29). Depois disso, confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-28.webp" length="52440" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-28.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
