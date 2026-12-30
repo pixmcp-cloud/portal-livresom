@@ -4435,3 +4435,7 @@ Maikon aprovou a capa v3 Gaivota 31 anos (bolo de 31 metros) como MÍNIMO aceit�
 - Instagram somente @portallivresom: atualizações de matérias já publicadas, sem carrossel novo nesta hora (fila/429 das edições anteriores, sem regerar); nada na conta menor nem na Alpha. Conferência ao vivo e IndexNow registrados a seguir.
 - Conferência ao vivo da edição das 23h (29/12, commits até 71ef6bd88c87 sobre a main 291a4a4399ca, sem force push): as duas páginas atualizadas HTTP 200 com MD5 igual ao local (user-agent mobile, cache furado), bloco "Atualização — 29/12 às 23h" e cards no topo, meta portal:audio exatamente 1 em cada, player antigo e código cru = 0 ao vivo; MP3s -v7/-v3 HTTP 200 audio/mpeg com MD5 igual ao local; feed.xml ao vivo idêntico ao local, primeira entrada = matéria da Clara das 21h55 (atualizações não rejuvenescem data).
 - IndexNow da edição das 23h de 29/12: registrado no fechamento da edição (2 URLs atualizadas).
+
+## 2026-12-29 23:59 (Brasília) — Coluna 05 do jornalista Maikon: Aniversário dos balneários gêmeos, destaque no feed no lugar da Coluna 02 conta de luz/Celesc (via Muse)
+
+- Publicada a coluna do jornalista Maikon Cristian (Opinião Crítica) sobre Gaivota e Arroio do Silva criados em 29/12/1995 (Leis 10.054/10.055), instalados em 01/01/1997, 31 anos, bolo de 31 metros e bolo-barco. Capa final enviada pelo Maikon com nomes das duas cidades, legenda imagem ilustrativa, áudio da coluna. Destaque_feed sai da Coluna 02 (URL preservada) e entra na Coluna 05. Fora de noticias.json/RSS regional.

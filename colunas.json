@@ -1,6 +1,17 @@
 {
  "artigos": [
   {
+   "autor": "maikon",
+   "numero": 5,
+   "slug": "coluna-05-aniversario-dos-balnearios-gemeos",
+   "titulo": "Aniversário dos balneários gêmeos",
+   "subtitulo": "Balneário Gaivota e Balneário Arroio do Silva nasceram no mesmo dia, 29 de dezembro de 1995. Nesta terça-feira (29), os vizinhos completaram 31 anos lado a lado — um com bolo de 31 metros, o outro com bolo-barco.",
+   "data": "2026-12-29",
+   "foto": "images/maikon-coluna-05-balnearios-gemeos-20261229-limpo.jpg",
+   "url": "https://portal.livresom.com/maikon/coluna-05-aniversario-dos-balnearios-gemeos.html",
+   "destaque_feed": true
+  },
+  {
    "autor": "pimentel",
    "numero": 6,
    "slug": "coluna-f3292b608bace89ca93ef2a2acacd14c",
@@ -68,8 +79,7 @@
    "subtitulo": "A Tarifa Hora Certa cobra mais caro justamente no começo da noite, quando a família chega em casa. Para mim, é punir a vida normal de quem trabalha.",
    "data": "2026-12-19",
    "foto": "images/maikon-coluna-02-tarifa-hora-certa-20261219.webp",
-   "url": "https://portal.livresom.com/maikon/coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa.html",
-   "destaque_feed": true
+   "url": "https://portal.livresom.com/maikon/coluna-02-conta-de-luz-pedagio-de-horario-tarifa-hora-certa.html"
   },
   {
    "autor": "franco",
