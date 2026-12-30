@@ -600,28 +600,4 @@
       <news:keywords>Balneário Gaivota, Cidades</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:00:00-03:00</news:publication_date>
-      <news:title>Sombrio fica em penúltimo na AMESC em qualidade de vida no IPS Brasil 2026</news:title>
-      <news:keywords>Sombrio, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-14-salvamentos-operacao-verao-guaritas-guarita-cal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:00:00-03:00</news:publication_date>
-      <news:title>Torres registra 14 salvamentos na Operação Verão; veja as guaritas que exigem mais cuidado</news:title>
-      <news:keywords>Torres, Serviço</news:keywords>
-    </news:news>
-  </url>
 </urlset>
