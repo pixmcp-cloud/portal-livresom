@@ -1,0 +1,21 @@
+ARTIGOS=[
+{"slug":"whatsapp-animacoes-ano-novo-2027-confetes-neve-android-iphone","cat":"mundo","cat_label":"Tecnologia",
+"titulo":"WhatsApp libera animações festivas de Ano Novo para Android e iPhone; veja como ativar",
+"subtitulo":"Confetes de 2027 aparecem ao reagir a uma mensagem com 🎉 e a neve cai ao enviar ❄️ sozinho; efeitos em tela cheia são vistos por todos na conversa, chegam em lotes pelo servidor e são temporários",
+"img":"brasil-mundo-whatsapp-animacoes-ano-novo-2027-20261230-limpo.webp","raw":"f6/f6acd3f138455242bba82c444c5c83710a08a4e63be2db58df42649d09fb4f9f.jpg",
+"alt":"Celular com conversa do WhatsApp cercado por confetes coloridos, globo de discoteca dourado e o número 2027",
+"credito":"Foto: celular com conversa do WhatsApp e globo de discoteca de 2027 (imagem ilustrativa)",
+"fonte_nome":"TudoCelular e Oficina da Net, com informações do WABetaInfo",
+"fonte_url":"https://www.tudocelular.com/tech/noticias/n270483/whatsapp-efeito-reveillon-ano-novo-como-ativar.html",
+"fonte_curta":"WHATSAPP2026-01 WHATSAPP2026-02",
+"cards":[("🎉 Chuva de confetes 2027","Toque e segure numa mensagem e reaja com o emoji de lança-confetes 🎉: confetes tomam a tela, com globo de discoteca e o número 2027 no topo"),
+("❄️ Neve na tela","Envie o emoji de floco de neve ❄️ sozinho no chat e os flocos começam a cair do topo da conversa"),
+("👥 Todos veem","Quem dispara a animação mostra o efeito em tempo real para todos os participantes, na conversa individual ou no grupo"),
+("📱 Atualize o aplicativo","Android e iPhone, na versão estável da Google Play Store ou da App Store, sem programa de testes; a ativação chega em lotes pelo servidor"),
+("⏳ Efeito temporário","Recurso comemorativo, deve ser desativado automaticamente na primeira semana de janeiro, sem data oficial anunciada")],
+"corpo":[
+"O WhatsApp começou a liberar, de forma gradual, animações especiais de fim de ano para usuários de Android e iPhone. A novidade adiciona efeitos visuais interativos dentro das conversas para celebrar o Réveillon de 2027 e funciona diretamente na versão estável do mensageiro, sem a necessidade de participar de programas de testes, segundo o TudoCelular e a Oficina da Net, com informações do WABetaInfo, portal que acompanha as novidades do aplicativo.",
+"São duas animações temáticas. A primeira é a chuva de confetes de 2027: basta tocar e segurar sobre qualquer mensagem enviada ou recebida e reagir com o emoji de lança-confetes 🎉, que agora faz parte da barra de reações padrão. Na hora, uma chuva de confetes coloridos toma conta da tela, acompanhada de um adesivo animado com um globo de discoteca e o número 2027 no topo da conversa. A segunda é a neve: ao enviar o emoji de floco de neve ❄️ sozinho no chat, flocos começam a cair continuamente do topo da tela. Sempre que um usuário dispara uma das animações, todos os participantes da conversa individual ou do grupo também visualizam o efeito em tempo real.",
+"Para ter acesso, é preciso manter o aplicativo atualizado na loja oficial do sistema, Google Play Store ou App Store. Como a ativação ocorre pelo servidor, em lotes, o recurso pode levar alguns dias para aparecer em todas as contas — mesmo com o WhatsApp atualizado, o efeito pode ainda não ter chegado ao seu celular. Por ser uma função comemorativa, as animações são temporárias e devem ser desativadas automaticamente pelo aplicativo na primeira semana de janeiro, passado o Réveillon; o WhatsApp não anunciou uma data oficial de retirada."],
+"tts":"WhatsApp libera animações festivas de Ano Novo para Android e iPhone. Por Máikon Cristian. Para a chuva de confetes de dois mil e vinte e sete, toque e segure numa mensagem e reaja com o emoji de lança-confetes: confetes coloridos tomam a tela, com globo de discoteca e o número dois mil e vinte e sete no topo. Para a neve, envie o emoji de floco de neve sozinho no chat. Todos na conversa veem o efeito em tempo real. Atualize o aplicativo na loja oficial; a liberação chega em lotes pelo servidor e o recurso é temporário, só até a primeira semana de janeiro. Por Máikon Cristian, Portal LivreSom, com informações do TudoCelular e da Oficina da Net. Narração: repórter do Portal LivreSom."},
+]
