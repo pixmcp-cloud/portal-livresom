@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "jacinto-machado-homologa-destinacao-final-lixo-veolia-icara-458-mil",
+    "data": "2026-12-30",
+    "hora": "07:00",
+    "imagem": "jacinto-machado-destinacao-final-lixo-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 539,
+    "label": "Cidade · Jacinto Machado · 30/12, 07:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "jacinto-machado-homologa-destinacao-final-lixo-veolia-icara-458-mil.mp3",
+    "titulo": "Jacinto Machado homologa destino final do lixo da cidade por R$ 458,25 mil; veja a empresa vencedora",
+    "subtitulo": "Pregão 31/2026 foi homologado em favor da Veolia Içara Serviços Ambientais Ltda., segundo aviso publicado no Diário Oficial dos Municípios em 22 de dezembro",
+    "resumo": "Prefeitura de Jacinto Machado homologa a Veolia Içara para a destinação final dos resíduos da coleta municipal, por valor total estimado de R$ 458.250,00",
+    "cidade": "Jacinto Machado",
+    "cidade_key": "jacinto-machado",
+    "cidades_keys": [
+      "jacinto-machado"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "imagem_credito": "Foto: Prefeitura de Navegantes/divulgação — imagem ilustrativa",
+    "img_alt": "Caminhão compactador verde de coleta de lixo com coletores carregando sacos de resíduos em rua residencial",
+    "fonte_nome": "Diário Oficial dos Municípios de Santa Catarina, 22/12/2026",
+    "fontes": [
+      {
+        "titulo": "Diário Oficial dos Municípios de Santa Catarina — aviso de homologação e adjudicação do Pregão 31/2026, Prefeitura de Jacinto Machado, 22/12/2026",
+        "slug_curto": "JACINTO2026-01"
+      }
+    ],
+    "corpo": [
+      "A Prefeitura de Jacinto Machado homologou a empresa responsável pela destinação final do lixo recolhido na coleta municipal. O aviso de homologação e adjudicação do Pregão 31/2026, do Processo Administrativo nº 366/2026, foi publicado no Diário Oficial dos Municípios de Santa Catarina em 22 de dezembro, às 12h03, assinado pelo prefeito Sander Just.",
+      "O objeto do pregão é a prestação de serviços de destinação final ambientalmente adequada dos resíduos sólidos urbanos provenientes da coleta municipal. A vencedora foi a Veolia Içara Serviços Ambientais Ltda., com valor total estimado de R$ 458.250,00.",
+      "É a etapa final do caminho do lixo da cidade: depois que o caminhão recolhe os resíduos nas ruas e bairros, o material precisa de um destino ambientalmente adequado, e é esse serviço que a Prefeitura contratou. O aviso publicado não detalha o prazo de vigência do contrato nem mudança nos dias e horários da coleta para o morador.",
+      "O Portal LivreSom acompanha a publicação do contrato e atualiza esta matéria quando houver a vigência e qualquer alteração no serviço para a população.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do Diário Oficial dos Municípios de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "bom-dia-amesc-2026-12-30",
     "data": "2026-12-30",
     "hora": "06:00",
