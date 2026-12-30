@@ -3594,6 +3594,36 @@
       "materia": "balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro",
       "titulo": "Unesc/Agecom — Verão Unesc 2027 leva esporte, lazer e diversão ao Balneário Rincão, de 2 a 31 de janeiro aos sábados e domingos",
       "url": "https://www.unesc.net/noticias/categoria/geral/verao-unesc-2027-leva-esporte-lazer-e-diversao-ao-balneario-rincao"
+    },
+    "DIOGENES2026-01": {
+      "titulo": "UOL Esporte: morre Diógenes, goleiro do Santos, após tragédia com lancha em Búzios",
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/30/diogenes-santos-morre.ghtm",
+      "materia": "diogenes-goleiro-santos-morto-lancha-buzios-quatro-mortos",
+      "criado": "2026-12-30"
+    },
+    "DIOGENES2026-02": {
+      "titulo": "Reuters: corpo de goleiro Diógenes, do Santos, é encontrado após acidente de lancha em Búzios",
+      "url": "https://www.reuters.com/pt/brasil/DMUUELZZMBNUBGFRKYHEHBRWDQ-2026-12-30/",
+      "materia": "diogenes-goleiro-santos-morto-lancha-buzios-quatro-mortos",
+      "criado": "2026-12-30"
+    },
+    "UCRANIA2026-17": {
+      "titulo": "Reuters: Rússia ataca Ucrânia na véspera da trégua de Ano Novo apoiada pelos EUA",
+      "url": "https://www.reuters.com/pt/mundo/5YP335JLIZK4ZEAWV7ZYFWPNTI-2026-12-30/",
+      "materia": "russia-ataca-ucrania-vespera-tregua-ano-novo-55-misseis-350-drones",
+      "criado": "2026-12-30"
+    },
+    "CAGED2026-01": {
+      "titulo": "UOL Economia: Brasil perde 12,7 mil empregos formais no pior novembro desde 2020",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/30/brasil-fecha-127-mil-vagas-de-trabalha-em-novembro-aponta-caged.htm",
+      "materia": "caged-brasil-fecha-12751-vagas-formais-novembro-pior-desde-2020",
+      "criado": "2026-12-30"
+    },
+    "CAGED2026-02": {
+      "titulo": "Reuters: Brasil fecha 12.751 vagas formais de trabalho em novembro",
+      "url": "https://www.reuters.com/pt/economia/2XHGQK4N3ZI65EEQZ7Z4NWATG4-2026-12-30/",
+      "materia": "caged-brasil-fecha-12751-vagas-formais-novembro-pior-desde-2020",
+      "criado": "2026-12-30"
     }
   }
 }
