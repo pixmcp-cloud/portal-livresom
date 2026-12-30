@@ -35,6 +35,53 @@
     "fixado": true
   },
   {
+    "slug": "timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro",
+    "data": "2026-12-30",
+    "hora": "16:14",
+    "imagem": "timbe-do-sul-saude-secretaria-equipe-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 549,
+    "label": "Saúde · Timbé do Sul · 30/12, 16:14",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro.mp3",
+    "titulo": "Saúde de Timbé do Sul encerra dezembro com balanço de atendimentos e retorna em 4 de janeiro",
+    "subtitulo": "Atividades de 2026 foram encerradas nesta quarta-feira (30); em dezembro foram 454 pacientes e acompanhantes transportados, 237 doses de vacinas e 1.342 pacientes atendidos na Farmácia Municipal",
+    "resumo": "Saúde de Timbé do Sul encerrou as atividades de 2026 nesta quarta-feira (30), apresentou o balanço de dezembro e retorna na segunda-feira, 4 de janeiro de 2027",
+    "cidade": "Timbé do Sul",
+    "cidade_key": "timbe-do-sul",
+    "cidades_keys": [
+      "timbe-do-sul"
+    ],
+    "categoria": "Saúde",
+    "categoria_key": "saude",
+    "imagem_credito": "Equipe em frente à Secretaria Municipal de Saúde de Timbé do Sul, em foto de arquivo. Foto: Prefeitura de Timbé do Sul/divulgação",
+    "img_alt": "Equipe reunida em frente ao prédio da Secretaria Municipal de Saúde de Timbé do Sul",
+    "fonte_nome": "Assessoria de Comunicação da Prefeitura Municipal de Timbé do Sul, 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Timbé do Sul — Saúde encerra dezembro com balanço de atendimentos e retorna em 4 de janeiro de 2027",
+        "slug_curto": "TIMBE2026-03"
+      }
+    ],
+    "corpo": [
+      "A Secretaria Municipal de Saúde de Timbé do Sul encerrou nesta quarta-feira, 30 de dezembro, as atividades de 2026 e apresentou o balanço dos serviços prestados à população durante o mês de dezembro. As atividades serão retomadas na segunda-feira, 4 de janeiro de 2027, informou a Assessoria de Comunicação da Prefeitura Municipal de Timbé do Sul.",
+      "Mesmo com as festividades de final de ano, as equipes mantiveram o atendimento aos timbeenses. Em dezembro, foram 454 pacientes e acompanhantes transportados em 88 viagens, 88 atendimentos odontológicos, 21 atendimentos pediátricos, 344 atendimentos de fisioterapia, 29 atendimentos nutricionais e 102 atendimentos psicológicos.",
+      "O balanço também registra 237 doses de vacinas aplicadas. Na Farmácia Municipal, foram 1.342 pacientes atendidos, contabilizando 2.150 receitas. Outros 426 exames e consultas foram agendados por meio do CISAMREC, o consórcio intermunicipal de saúde da região.",
+      "O levantamento aponta ainda 178 faltas aos serviços agendados. Diante disso, a Secretaria Municipal de Saúde reforça a importância do comparecimento aos atendimentos e da comunicação antecipada em caso de impossibilidade, para que outras pessoas possam ser beneficiadas com as vagas disponibilizadas.",
+      "Com o retorno na segunda-feira, 4 de janeiro de 2027, a Saúde de Timbé do Sul inicia mais um ano de trabalho voltado à promoção da saúde, à prevenção de doenças e à qualidade de vida da população.",
+      "Redação do Portal LivreSom, com informações da Assessoria de Comunicação da Prefeitura Municipal de Timbé do Sul. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo",
     "data": "2026-12-28",
     "hora": "12:00",

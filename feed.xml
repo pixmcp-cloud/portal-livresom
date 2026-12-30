@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 15:59:59 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:20:00 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Saúde de Timbé do Sul encerra dezembro com balanço de atendimentos e retorna em 4 de janeiro</title>
+<link>https://portal.livresom.com/noticias/timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro.html</guid>
+<pubDate>Wed, 30 Dec 2026 16:14:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Saúde</category>
+<category>Timbé do Sul</category>
+<description>Atividades de 2026 foram encerradas nesta quarta-feira (30); em dezembro foram 454 pacientes e acompanhantes transportados, 237 doses de vacinas e 1.342 pacientes atendidos na Farmácia Municipal. A Secretaria Municipal de Saúde de Timbé do Sul encerrou nesta quarta-feira, 30 de dezembro, as atividades de 2026 e apresentou o balanço dos serviços prestados à população durante o mês de dezembro. As atividades serão retomadas na segunda-feira, 4 de janeiro de 2027, informou a Assessoria de Comunicação da Prefeitura Municipal de Timbé do Sul.</description>
+<enclosure url="https://portal.livresom.com/images/timbe-do-sul-saude-secretaria-equipe-20261230-limpo.webp" length="93618" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/timbe-do-sul-saude-secretaria-equipe-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Arroio do Silva: aulão gratuito na praia dias 2 e 3 de janeiro; veja os horários</title>
 <link>https://portal.livresom.com/noticias/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.html</link>
@@ -599,18 +611,6 @@
 <description>Painel das 19h42: Regional Criciúma tem 1.777 unidades sem energia, com Araranguá concentrando 1.446; na Gaivota, todas estão na Praia Jardim Ultramar, e em Sombrio, na Vila Boa Esperança. O painel oficial da Celesc, consultado às 19h42 desta segunda-feira (28), registra 139 unidades consumidoras sem energia em Balneário Gaivota, todas na Praia Jardim Ultramar, e 58 em Sombrio, todas na Vila Boa Esperança. Na Regional Criciúma, são 1.777 unidades sem energia, todas em desligamentos acidentais.</description>
 <enclosure url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-139-sombrio-58-regional-1777-20261228-1942.webp" length="50912" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-139-sombrio-58-regional-1777-20261228-1942.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Maracajá: dois motoristas de aplicativo são esfaqueados em assaltos durante corridas</title>
-<link>https://portal.livresom.com/noticias/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.html</guid>
-<pubDate>Mon, 28 Dec 2026 18:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Polícia</category>
-<category>Maracajá</category>
-<description>Crimes foram neste domingo (27), em corridas saídas de Criciúma; um carro foi recuperado pela PM em Içara e o motorista atingido no abdômen foi levado ao Hospital Regional de Araranguá. Dois motoristas de aplicativo foram assaltados e feridos com golpes de faca em Maracajá neste domingo (27), durante corridas com passageiros. Um dos carros levados foi recuperado pela Polícia Militar em Içara, horas depois do primeiro crime. As duas ocorrências foram registradas e encaminhadas para investigação, segundo relatos atribuídos à Polícia Militar divulgados nesta segunda-feira (28).</description>
-<enclosure url="https://portal.livresom.com/images/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.webp" length="112580" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
