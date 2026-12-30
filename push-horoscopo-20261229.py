@@ -23,22 +23,22 @@ st, ref = req("GET", API + "/git/ref/heads/main"); head = ref["object"]["sha"]; 
 # sincronizar/comparar antes: remoto ainda no dia 28, amanhã remoto = 29 (o que viramos)
 rh = json.loads(fetch("horoscopo.json", head)); ra = json.loads(fetch("horoscopo-amanha.json", head))
 print("remoto hoje", rh["data"], "remoto amanha", ra["data"])
-assert rh["data"] == "2026-12-28" and ra["data"] == "2026-12-29", (rh["data"], ra["data"])
+assert rh["data"] == "2026-12-29" and ra["data"] == "2026-12-30", (rh["data"], ra["data"])
 local_hoje = json.loads((BASE/"horoscopo.json").read_text())
 assert local_hoje == ra, "hoje local != amanha remoto (virada)"
 local_amanha = json.loads((BASE/"horoscopo-amanha.json").read_text())
-assert local_amanha["data"] == "2026-12-30" and len(local_amanha["signos"]) == 12
+assert local_amanha["data"] == "2026-12-31" and len(local_amanha["signos"]) == 12
 remote_log = fetch("LOG-MESTRE-PORTAL.md", head).decode("utf-8")
-marker = "## 2026-12-29 06:00 (Brasília) — Horóscopo Madame Astra virado para 29/12, amanhã 30/12 gerado sem áudios (Muse)"
+marker = "## 2026-12-30 06:00 (Brasília) — Horóscopo Madame Astra virado para 30/12, amanhã 31/12 gerado sem áudios (Muse)"
 assert marker not in remote_log
 entry = f"""{marker}
-- Base sincronizada com a main oficial {head[:12]} antes de editar (horoscopo.json remoto 2026-12-28 e horoscopo-amanha.json remoto 2026-12-29 conferidos; sem restaurar local velho, sem force push, Log Mestre mesclado do remoto).
-- Horóscopo de hoje (terça, 29/12/2026) virado do arquivo de amanhã gerado ontem: Lua minguante gibosa em Virgem (62% iluminada), 12 signos distintos conferidos, Madame Astra, amor neutro. Amanhã (30/12/2026) gerado em texto com scripts/buscar-horoscopo.py --data 2026-12-30: Lua minguante gibosa em Libra (51% iluminada), 12 textos distintos.
-- SEM áudios por decisão do Maikon de 28/12 (economia de tokens): nenhum MP3 gerado, nenhum vídeo de Status, nenhum botão Ouvir novo, horoscopo-audio.json e áudios existentes intocados. horoscopo.html regenerado com scripts/gerar-horoscopo-html.py --json horoscopo.json --amanha horoscopo-amanha.json (HOJE 29/12 + AMANHÃ 30/12), travas de player antigo e código cru zeradas no HTML.
+- Base sincronizada com a main oficial {head[:12]} antes de editar (horoscopo.json remoto 2026-12-29 e horoscopo-amanha.json remoto 2026-12-30 conferidos; sem restaurar local velho, sem force push, Log Mestre mesclado do remoto).
+- Horóscopo de hoje (quarta, 30/12/2026) virado do arquivo de amanhã gerado ontem: Lua minguante gibosa em Libra (51% iluminada), 12 signos distintos conferidos, Madame Astra, amor neutro. Amanhã (31/12/2026) gerado em texto com scripts/buscar-horoscopo.py --data 2026-12-31: Lua minguante em Libra, 12 textos distintos.
+- SEM áudios por decisão do Maikon de 28/12 (economia de tokens): nenhum MP3 gerado, nenhum vídeo de Status, nenhum botão Ouvir novo, horoscopo-audio.json e áudios existentes intocados. horoscopo.html regenerado com scripts/gerar-horoscopo-html.py --json horoscopo.json --amanha horoscopo-amanha.json (HOJE 30/12 + AMANHÃ 31/12), travas de player antigo e código cru zeradas no HTML.
 - Validações saída zero antes do push: portal_identity --check PASS (1.896 páginas) e editorial_municipal PASS (610 registros, 0 regressões). Sem mudança de layout/identidade, nada na Telemensagem Alpha, sem gastos. Conferência ao vivo registrada a seguir.
 """
 merged_log = (remote_log.rstrip("\n") + "\n\n" + entry).encode("utf-8")
-files = {}
+files = {"sitemap-news.xml": (BASE/"sitemap-news.xml").read_bytes()}
 for f in ["horoscopo.json", "horoscopo-amanha.json", "horoscopo.html"]:
     files[f] = (BASE / f).read_bytes()
 files["LOG-MESTRE-PORTAL.md"] = merged_log
@@ -52,7 +52,7 @@ for path, data in files.items():
     print("blob", path, len(data))
 st, nt = req("POST", API + "/git/trees", {"base_tree": tree_sha, "tree": tree}); assert st in (200, 201), st
 st, commit = req("POST", API + "/git/commits", {
-    "message": "06:00 29/12/2026: horoscopo Madame Astra 29/12 virado, 30/12 gerado sem audios",
+    "message": "06:00 30/12/2026: horoscopo Madame Astra 30/12 virado, 31/12 gerado sem audios",
     "tree": nt["sha"], "parents": [head]}); assert st in (200, 201), st
 print("commit", commit["sha"])
 st, upd = req("PATCH", API + "/git/refs/heads/main", {"sha": commit["sha"], "force": False})

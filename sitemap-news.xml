@@ -600,28 +600,4 @@
       <news:keywords>Turvo, Saúde</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-28.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: segunda (28) com sol entre nuvens, temporal à tarde em Sombrio e Balneário Gaivota e alerta amarelo até terça — 28/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota celebra 31 anos nesta terça (29) com bolo de 31 metros e show da GDO; veja o balanço de obras</news:title>
-      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
-    </news:news>
-  </url>
 </urlset>
