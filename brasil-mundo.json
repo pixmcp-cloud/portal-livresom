@@ -1,5 +1,41 @@
 [
   {
+    "slug": "lula-liga-diaz-canel-cuba-trump-paciencia-nao-ilimitada",
+    "categoria": "mundo",
+    "titulo": "Lula liga para presidente de Cuba em solidariedade, e Trump avisa que paciência dos EUA “não é ilimitada”",
+    "subtitulo": "Telefonema a Miguel Díaz-Canel ocorreu na terça (29), após a reunião de emergência da ONU; à noite, em Mar-a-Lago, Trump prometeu “uma Cuba livre” diante de líderes latino-americanos",
+    "imagem": "/images/brasil-mundo-lula-telefone-cuba-20261230-0900.webp",
+    "url": "/brasil-e-mundo/lula-liga-diaz-canel-cuba-trump-paciencia-nao-ilimitada.html",
+    "audio": "/audios/lula-liga-diaz-canel-cuba-trump-paciencia-nao-ilimitada.mp3",
+    "data": "2026-12-30T09:00:00-03:00",
+    "fonte": "UOL e HuffPost, com nota do Palácio do Planalto",
+    "fonte_url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm"
+  },
+  {
+    "slug": "inmet-alerta-vermelho-calor-2387-municipios-15-estados-hoje",
+    "categoria": "brasil",
+    "titulo": "Alerta vermelho de calor do Inmet alcança 2.387 municípios de 15 estados e o DF nesta quarta",
+    "subtitulo": "Aviso de grande perigo vale até as 23h59 de hoje (30), com temperaturas pelo menos 5°C acima da média; onda iniciada em 23 de dezembro pode persistir até 7 de janeiro em parte do país",
+    "imagem": "/images/brasil-mundo-termometro-calor-extremo-20261230-0900.webp",
+    "url": "/brasil-e-mundo/inmet-alerta-vermelho-calor-2387-municipios-15-estados-hoje.html",
+    "audio": "/audios/inmet-alerta-vermelho-calor-2387-municipios-15-estados-hoje.mp3",
+    "data": "2026-12-30T09:00:00-03:00",
+    "fonte": "Inmet, via Correio da Manhã e Folha de S.Paulo",
+    "fonte_url": "https://www.cm.com.br/nacional/2026/12/347049-calor-extremo-avanca-e-coloca-15-estados-e-o-df-sob-alerta-maximo-de-perigo.html"
+  },
+  {
+    "slug": "braulio-borges-desiste-equipe-trabuco-fazenda-primeira-baixa",
+    "categoria": "economia",
+    "titulo": "Bráulio Borges desiste de cargo na Fazenda e é a primeira baixa da equipe de Trabuco antes da posse",
+    "subtitulo": "Economista havia sido anunciado há seis dias como secretário-adjunto de Política Econômica; Ministério da Fazenda confirmou a recusa por questões pessoais e da rotina acadêmica",
+    "imagem": "/images/brasil-mundo-ministerio-fazenda-brasilia-20261230-0900.webp",
+    "url": "/brasil-e-mundo/braulio-borges-desiste-equipe-trabuco-fazenda-primeira-baixa.html",
+    "audio": "/audios/braulio-borges-desiste-equipe-trabuco-fazenda-primeira-baixa.mp3",
+    "data": "2026-12-30T09:00:00-03:00",
+    "fonte": "UOL Economia e SpaceMoney, com confirmação do Ministério da Fazenda",
+    "fonte_url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/braulio-borges-desiste-de-integrar-equipe-de-trabuco-na-fazenda.htm"
+  },
+  {
     "slug": "whatsapp-animacoes-ano-novo-2027-confetes-neve-android-iphone",
     "categoria": "mundo",
     "titulo": "WhatsApp libera animações festivas de Ano Novo para Android e iPhone; veja como ativar",
