@@ -35,6 +35,46 @@
     "fixado": true
   },
   {
+    "categoria": "Eventos",
+    "categoria_key": "eventos",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "corpo": [
+      "Atualização — 30/12 às 10:43: Balneário Arroio do Silva se prepara para receber milhares de pessoas na chegada de 2027. A programação do Réveillon, nesta quinta-feira (31), é gratuita, acontece na área central e inicia às 21h30 com o show de Jonas & Thiago, no palco principal. Às 23h59, o espetáculo pirotécnico anuncia a chegada do novo ano e, às 00h20, a Banda Matusa assume o palco para continuar a festa, segundo a Prefeitura. O espetáculo de fogos seguirá a legislação municipal e estadual, com efeitos visuais coloridos e limite de ruído de até 100 decibéis. O show de luzes acontece em quatro pontos: Centro, Plataforma, Jardim Atlântico e Praia da Caçamba. A programação de verão é realizada pela Prefeitura, por meio da Secretaria de Turismo, com patrocínio de Rede Furnas, De Bem Tintas, Unesc, Sicredi e Salvetti Atacadista. A Administração Municipal reforça a Lei Municipal nº 1.214, sancionada em 28 de abril de 2026, que proíbe o uso, a queima, a soltura e a comercialização de fogos de artifício e artefatos pirotécnicos que produzam estampido no município. A orientação é colaborar para uma celebração mais tranquila, inclusiva e respeitosa com as pessoas e os animais. A programação completa está nos cards abaixo.",
+      "A festa da virada em Balneário Arroio do Silva será na Praça Central: Jonas & Thiago se apresentam às 21h30, a queima de fogos acontece às 23h59 e a Banda Matusa sobe ao palco às 00h20. A programação de fim de ano ainda inclui shows nos dias 29 e 30 de dezembro e em 1º de janeiro."
+    ],
+    "data": "2026-12-30",
+    "destaque": false,
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, Secretaria de Turismo, 30/12/2026",
+    "fonte_url": "https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/",
+    "hora": "10:43",
+    "imagem": "balneario-arroio-silva-reveillon-fogos-multidao-20261230-limpo.webp",
+    "imagem_credito": "Multidão acompanha o espetáculo de fogos no Réveillon em Balneário Arroio do Silva. Foto: Prefeitura de Balneário Arroio do Silva/divulgação",
+    "imagem_tipo": "foto",
+    "img_h": 800,
+    "img_w": 1200,
+    "ordem": 34,
+    "resumo": "Réveillon no Arroio do Silva, quinta (31) e gratuito: Jonas & Thiago 21h30, fogos 23h59 em Centro, Plataforma, Jardim Atlântico e Caçamba, Matusa 00h20; estampido proibido por lei",
+    "secao": "grid",
+    "slug": "arroio-silva-reveillon-jonas-thiago",
+    "subtitulo": "Quinta (31), gratuito na área central: Jonas & Thiago às 21h30, fogos em quatro pontos às 23h59 e Banda Matusa às 00h20; lei municipal proíbe fogos com estampido",
+    "titulo": "Réveillon promete noite de festa e celebração em Balneário Arroio do Silva",
+    "img_alt": "Multidão à noite acompanha fogos coloridos no céu de Balneário Arroio do Silva, com prédio e comércio ao fundo",
+    "label": "Eventos · Balneário Arroio do Silva · 30/12, 10:43",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "arroio-silva-reveillon-jonas-thiago-v2.mp3",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — Réveillon com Jonas & Thiago, fogos em quatro pontos, Banda Matusa e proibição de estampido, 30/12/2026",
+        "slug_curto": "ARROIOREVEILLON2026-01"
+      }
+    ]
+  },
+  {
     "slug": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro",
     "titulo": "Balneário Gaivota celebra 31 anos com multidão e abre contagem regressiva para 2027",
     "subtitulo": "Festa desta terça (29) teve bênção, primeiro prefeito Everaldo João Ferreira, bolo de 31 metros, DJ Cardoso e GDÓ; hoje tem Garota Verão 93 e Plano B, e o Réveillon terá fogos sem estampidos",
@@ -25235,35 +25275,6 @@
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
     "audio": "reveillon-ararangua-dazaranha-v2.mp3"
-  },
-  {
-    "categoria": "Eventos",
-    "categoria_key": "eventos",
-    "cidade": "Arroio do Silva",
-    "cidade_key": "arroio-do-silva",
-    "corpo": [
-      "A festa da virada em Balneário Arroio do Silva será na Praça Central: Jonas & Thiago se apresentam às 21h30, a queima de fogos acontece às 23h59 e a Banda Matusa sobe ao palco às 00h20. A programação de fim de ano ainda inclui shows nos dias 29 e 30 de dezembro e em 1º de janeiro."
-    ],
-    "data": "2026-12-10",
-    "destaque": false,
-    "fonte_nome": "Portal Litoral Sul",
-    "fonte_url": "https://reveillonnobrasil.com/reveillon-2027-santa-catarina-festas-gratuitas-prefeituras/",
-    "hora": null,
-    "imagem": "reveillon-arroio-silva-praca-otim.webp",
-    "imagem_credito": "Imagem ilustrativa",
-    "imagem_tipo": "ilustrativa",
-    "img_h": 800,
-    "img_w": 1200,
-    "ordem": 34,
-    "resumo": "Dupla sertaneja, fogos e Banda Matusa na festa de virada na praça central do município.",
-    "secao": "grid",
-    "slug": "arroio-silva-reveillon-jonas-thiago",
-    "subtitulo": "",
-    "titulo": "Arroio do Silva terá Jonas & Thiago, fogos e Banda Matusa na virada",
-    "img_alt": "Festa de Réveillon na Praça Central de Balneário Arroio do Silva",
-    "label": "Balneário Arroio do Silva · 10/12",
-    "data_cat": "",
-    "data_city": ""
   },
   {
     "categoria": "Eventos",
