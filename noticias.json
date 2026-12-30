@@ -35,6 +35,60 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central",
+    "data": "2026-12-23",
+    "hora": "16:45",
+    "titulo": "Balneário Arroio do Silva comemora 31 anos com solenidade, parabéns e show nacional do IRA!",
+    "subtitulo": "Comemoração nesta terça (29) reuniu o público na Praça Central lotada; programação de verão segue até domingo (3), com Réveillon e Beach Summer",
+    "resumo": "Arroio do Silva 31 anos: solenidade, parabéns e IRA! lotando a Praça Central nesta terça (29); programação segue até 3 de janeiro",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Cultura",
+    "categoria_key": "cultura",
+    "imagem": "balneario-arroio-silva-31-anos-ira-multidao-20261229-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Show nacional da banda IRA! lotou a Praça Central nos 31 anos de Balneário Arroio do Silva. Foto: Prefeitura de Balneário Arroio do Silva/divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Multidão à noite em frente ao palco principal durante o show da banda IRA! nos 31 anos de Balneário Arroio do Silva",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — site oficial",
+        "slug_curto": "ARROIO31ANOS2026-01"
+      },
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — noite dos 31 anos: Ruan Machado e abertura oficial, 29/12/2026",
+        "slug_curto": "ARROIO31ANOS2026-02"
+      },
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — 31 anos: solenidade, parabéns, show do IRA! e programação até 03/01, 29/12/2026",
+        "slug_curto": "ARROIO31ANOS2026-03"
+      }
+    ],
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Cultura · Balneário Arroio do Silva · 23/12, 16:45 · atualizado às 00:08 de 30/12",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central-v4.mp3",
+    "corpo": [
+      "Atualização — 30/12 às 00:08: Balneário Arroio do Silva celebrou na noite desta terça-feira (29) os 31 anos de emancipação, com solenidade oficial, o tradicional canto de “Parabéns pra Você” e show nacional da banda IRA!, que lotou a Praça Central. Moradores, autoridades e visitantes participaram da noite de valorização da história do município. A programação começou às 19h30, com show de Ruan Machado. Às 20h30, o palco central recebeu a solenidade de aniversário, e às 21h30 o IRA! levou música e animação ao público. “É uma alegria e uma grande responsabilidade fazer parte da história de Balneário Arroio do Silva. São 31 anos de conquistas, construídos por muitas pessoas que acreditaram no potencial da cidade. Seguimos com o compromisso de trabalhar pelo desenvolvimento do município, cuidar das pessoas e construir um futuro cada vez melhor para todos. Tenho muito orgulho de fazer parte dessa trajetória”, ressaltou o prefeito Jorge Luiz Freitas. A comemoração representa mais do que uma data no calendário: celebra a história construída, as conquistas alcançadas e as perspectivas de crescimento. Ao longo dos anos, o município consolidou sua vocação turística, tornando-se um dos destinos procurados do litoral sul catarinense, especialmente na temporada de verão, com belezas naturais, extensa faixa de areia, hospitalidade e programação diversificada. A programação dos próximos dias está nos cards abaixo.",
+      "Balneário Arroio do Silva comemora 31 anos de emancipação na terça-feira, 29 de dezembro, com programação especial na Praça Central, dentro da Temporada de Verão 2027. A atração principal da noite é o show nacional da banda IRA!, às 21h30.",
+      "A programação começa às 19h30, com apresentação do cantor Ruan Machado. Às 20h30 acontece a solenidade comemorativa pelos 31 anos do município, e às 21h30 a banda IRA! sobe ao palco com os sucessos do rock brasileiro que marcaram gerações.",
+      "O prefeito Jorge Luiz Freitas destacou os 31 anos de história do município e o trabalho para que Balneário Arroio do Silva continue se desenvolvendo e oferecendo um futuro cada vez melhor para a população.",
+      "Redação Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 423
+  },
+  {
     "slug": "forquilhinha-clara-5-anos-deficiencia-visual-coroinha-diocese-criciuma-campanha-fraternidade-2027",
     "data": "2026-12-29",
     "hora": "21:55",
@@ -5974,56 +6028,6 @@
       "Redação Portal LivreSom, com informações da Prefeitura de Araranguá. Narração: repórter do Portal LivreSom."
     ],
     "ordem": 424
-  },
-  {
-    "slug": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central",
-    "data": "2026-12-23",
-    "hora": "16:45",
-    "titulo": "Balneário Arroio do Silva comemora 31 anos dia 29 com show nacional da banda IRA!",
-    "subtitulo": "Ruan Machado abriu a noite desta terça (29) no palco principal; abertura oficial anunciada às 20h19, seguida do show nacional do Ira!, gratuito",
-    "resumo": "Balneário Arroio do Silva 31 anos: Ruan Machado abriu a noite desta terça (29) e abertura oficial precede o show do Ira! na Praça Central",
-    "cidade": "Balneário Arroio do Silva",
-    "cidade_key": "arroio-do-silva",
-    "cidades_keys": [
-      "arroio-do-silva"
-    ],
-    "categoria": "Cultura",
-    "categoria_key": "cultura",
-    "imagem": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central-20261223.webp",
-    "img_w": 1200,
-    "img_h": 675,
-    "imagem_credito": "Orla de Balneário Arroio do Silva. Foto: Prefeitura/divulgação",
-    "imagem_tipo": "foto",
-    "img_alt": "Orla e praia de Balneário Arroio do Silva em dia de sol, com banhistas e calçadão",
-    "fonte_nome": "Prefeitura de Balneário Arroio do Silva",
-    "fontes": [
-      {
-        "titulo": "Prefeitura de Balneário Arroio do Silva — site oficial",
-        "slug_curto": "ARROIO31ANOS2026-01"
-      },
-      {
-        "titulo": "Prefeitura de Balneário Arroio do Silva — noite dos 31 anos: Ruan Machado e abertura oficial, 29/12/2026",
-        "slug_curto": "ARROIO31ANOS2026-02"
-      }
-    ],
-    "fonte_url": "",
-    "destaque": false,
-    "secao": "grid",
-    "data_cat": "",
-    "data_city": "",
-    "label": "Cultura · Balneário Arroio do Silva · 23/12, 16:45 · atualizado às 21:00 de 29/12",
-    "autor": "Redação Portal LivreSom",
-    "autor_url": "/",
-    "autor_foto": "",
-    "audio": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central-v3.mp3",
-    "corpo": [
-      "Atualização — 29/12 às 21h: a noite de aniversário de 31 anos de Balneário Arroio do Silva começou nesta terça-feira (29) no palco principal da Praça Central, com o cantor Ruan Machado abrindo a programação, segundo a Prefeitura. Às 20h19, a Prefeitura anunciou que a abertura oficial das comemorações estava para começar, seguida do show nacional da banda Ira!, já publicado nesta matéria. A festa é gratuita.",
-      "Balneário Arroio do Silva comemora 31 anos de emancipação na terça-feira, 29 de dezembro, com programação especial na Praça Central, dentro da Temporada de Verão 2027. A atração principal da noite é o show nacional da banda IRA!, às 21h30.",
-      "A programação começa às 19h30, com apresentação do cantor Ruan Machado. Às 20h30 acontece a solenidade comemorativa pelos 31 anos do município, e às 21h30 a banda IRA! sobe ao palco com os sucessos do rock brasileiro que marcaram gerações.",
-      "O prefeito Jorge Luiz Freitas destacou os 31 anos de história do município e o trabalho para que Balneário Arroio do Silva continue se desenvolvendo e oferecendo um futuro cada vez melhor para a população.",
-      "Redação Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
-    ],
-    "ordem": 423
   },
   {
     "slug": "criciuma-ceia-natal-supermercados-aves-temperadas-gasto-medio",
