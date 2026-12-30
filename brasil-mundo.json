@@ -1,5 +1,41 @@
 [
   {
+    "slug": "lula-fecha-ministerio-quarto-mandato-21-nomes-hoje-posse-5-janeiro",
+    "categoria": "brasil",
+    "titulo": "Lula fecha o ministério do quarto mandato com 21 nomes anunciados hoje; posse é em 5 de janeiro",
+    "subtitulo": "Planalto divulgou nesta quarta (30) a lista completa do primeiro escalão: Rafael Fonteles vai para a Educação, Jorge Viana para o Meio Ambiente, Marco Aurélio de Carvalho para a Justiça e o general Tomás Paiva para o GSI",
+    "imagem": "/images/brasil-mundo-lula-reuniao-ministros-planalto-20261230-2000.webp",
+    "url": "/brasil-e-mundo/lula-fecha-ministerio-quarto-mandato-21-nomes-hoje-posse-5-janeiro.html",
+    "audio": "/audios/lula-fecha-ministerio-quarto-mandato-21-nomes-hoje-posse-5-janeiro.mp3",
+    "data": "2026-12-30T20:00:00-03:00",
+    "fonte": "Palácio do Planalto e UOL",
+    "fonte_url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/nota-a-imprensa-5"
+  },
+  {
+    "slug": "russia-ucrania-trocam-350-prisioneiros-cada-lado-tregua-ano-novo-trump-putin",
+    "categoria": "mundo",
+    "titulo": "Rússia e Ucrânia trocam 350 prisioneiros de cada lado, e Trump e Putin falam por telefone sobre nova rodada de paz",
+    "subtitulo": "Troca desta quarta (30) ocorreu no mesmo dia dos ataques russos à Ucrânia; trégua de Ano Novo começou às 18h de Brasília e vai até 2 de janeiro, e Kremlin fala em negociações em Abu Dhabi já em janeiro",
+    "imagem": "/images/brasil-mundo-troca-prisioneiros-ucrania-neve-20261230-2000.webp",
+    "url": "/brasil-e-mundo/russia-ucrania-trocam-350-prisioneiros-cada-lado-tregua-ano-novo-trump-putin.html",
+    "audio": "/audios/russia-ucrania-trocam-350-prisioneiros-cada-lado-tregua-ano-novo-trump-putin.mp3",
+    "data": "2026-12-30T20:00:00-03:00",
+    "fonte": "Reuters, com informações do Kremlin",
+    "fonte_url": "https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/"
+  },
+  {
+    "slug": "divida-bruta-brasil-sobe-836-pib-novembro-maior-desde-2021-banco-central",
+    "categoria": "economia",
+    "titulo": "Dívida bruta do Brasil sobe a 83,6% do PIB em novembro, maior nível desde março de 2021",
+    "subtitulo": "Dados do Banco Central divulgados nesta quarta (30) mostram pressão dos juros: despesas somaram R$ 101 bilhões no mês e R$ 1,230 trilhão em 12 meses; Tesouro projeta 83,8% no fechamento do ano",
+    "imagem": "/images/brasil-mundo-banco-central-brasilia-ceu-20261230-2000.webp",
+    "url": "/brasil-e-mundo/divida-bruta-brasil-sobe-836-pib-novembro-maior-desde-2021-banco-central.html",
+    "audio": "/audios/divida-bruta-brasil-sobe-836-pib-novembro-maior-desde-2021-banco-central.mp3",
+    "data": "2026-12-30T20:00:00-03:00",
+    "fonte": "Banco Central, via Reuters",
+    "fonte_url": "https://www.reuters.com/pt/economia/F5NM57I4DZN5NNZ5BQI3VUXBOU-2026-12-30/"
+  },
+  {
     "slug": "financeiro-30-dezembro-2026-dolar-sobe-573-ibovespa-recua-007-ultimo-pregao",
     "categoria": "economia",
     "titulo": "Financeiro do dia: dólar sobe a R$ 5,73 e Ibovespa recua 0,07% no último pregão de 2026",
