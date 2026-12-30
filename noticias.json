@@ -276,6 +276,51 @@
     ]
   },
   {
+    "slug": "torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos",
+    "data": "2026-12-30",
+    "hora": "17:00",
+    "imagem": "torres-cpsinos-reuniao-gabinete-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "label": "Política · Torres · 30/12, 17:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos.mp3",
+    "titulo": "Torres: prefeito Delci Dimer recebe comitiva do CPSinos para troca de experiências de gestão",
+    "subtitulo": "Encontro no gabinete na manhã desta quarta (30) reuniu o presidente do consórcio, Diego Francisco, e a diretora executiva Michele Recktenwald, sem acordo anunciado",
+    "resumo": "Prefeito de Torres, Delci Dimer, recebeu comitiva do CPSinos no gabinete nesta quarta (30) para troca de experiências; nenhum acordo ou adesão foi anunciado",
+    "cidade": "Torres",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "imagem_credito": "Reunião institucional em gabinete de prefeitura. Imagem ilustrativa",
+    "img_alt": "Quatro autoridades municipais genéricas conversando ao redor de mesa de madeira em gabinete, com papéis sobre a mesa",
+    "fonte_nome": "Prefeitura de Torres, 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Torres — prefeito Delci Dimer recebe comitiva do Consórcio Público do Vale do Sinos no gabinete, 30/12/2026",
+        "slug_curto": "TORRES2026-14"
+      }
+    ],
+    "corpo": [
+      "O prefeito de Torres, Delci Dimer, recebeu na manhã desta quarta-feira (30), no gabinete, a comitiva do Consórcio Público do Vale do Sinos, o CPSinos. A visita, segundo a Prefeitura, tratou de troca de experiências, soluções conjuntas e fortalecimento de parcerias institucionais entre municípios.",
+      "A comitiva foi representada pelo presidente do consórcio e prefeito de Estância Velha, Diego Francisco, e pela diretora executiva, Michele Recktenwald. De Torres, participaram também o secretário de Obras e Serviços Públicos, Mauro Marcelo Dias de Jesus, e o secretário de Planejamento e Participação Cidadã, Rubem Enedir Machado Silveira.",
+      "Fundado em agosto de 2016, o CPSinos reúne hoje 18 municípios conveniados no Rio Grande do Sul, como ferramenta de cooperação regional para qualificar serviços e ampliar a capacidade de planejamento e execução de projetos. A Prefeitura não anunciou acordo, adesão de Torres ao consórcio, valor ou prazo; se houver desdobramento, esta matéria será atualizada.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Torres. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 550
+  },
+  {
     "slug": "balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central",
     "data": "2026-12-30",
     "hora": "16:00",

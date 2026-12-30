@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 16:21:34 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:59:18 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Torres: prefeito Delci Dimer recebe comitiva do CPSinos para troca de experiências de gestão</title>
+<link>https://portal.livresom.com/noticias/torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos.html</guid>
+<pubDate>Wed, 30 Dec 2026 17:00:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Política</category>
+<category>Torres</category>
+<description>Encontro no gabinete na manhã desta quarta (30) reuniu o presidente do consórcio, Diego Francisco, e a diretora executiva Michele Recktenwald, sem acordo anunciado. O prefeito de Torres, Delci Dimer, recebeu na manhã desta quarta-feira (30), no gabinete, a comitiva do Consórcio Público do Vale do Sinos, o CPSinos. A visita, segundo a Prefeitura, tratou de troca de experiências, soluções conjuntas e fortalecimento de parcerias institucionais entre municípios.</description>
+<enclosure url="https://portal.livresom.com/images/torres-cpsinos-reuniao-gabinete-20261230-limpo.webp" length="118558" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/torres-cpsinos-reuniao-gabinete-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Saúde de Timbé do Sul encerra dezembro com balanço de atendimentos e retorna em 4 de janeiro</title>
 <link>https://portal.livresom.com/noticias/timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>SAMAE adicionou terceiro caminhão em terceiro turno, além dos três dias normais de cada rota; serviço segue mesmo com chuva ou feriado e plantão atende pelo (48) 7602-8154. O serviço de coleta de lixo em Balneário Gaivota está reforçado neste final de ano, durante a temporada de festas. Segundo o diretor-presidente do Serviço Autônomo Municipal de Água e Esgoto (SAMAE), responsável pela administração do setor no município, Josias Padilha, a empresa contratada está atuando com três caminhões para atender à demanda de moradores, veranistas, restaurantes, hotéis e pousadas.</description>
 <enclosure url="https://portal.livresom.com/images/gaivota-coleta-lixo-caminhao-fim-ano-20261228-limpo.webp" length="34546" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/gaivota-coleta-lixo-caminhao-fim-ano-20261228-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Celesc registra 139 unidades sem energia em Balneário Gaivota e 58 em Sombrio nesta segunda-feira</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.html</guid>
-<pubDate>Mon, 28 Dec 2026 20:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Balneário Gaivota</category>
-<description>Painel das 19h42: Regional Criciúma tem 1.777 unidades sem energia, com Araranguá concentrando 1.446; na Gaivota, todas estão na Praia Jardim Ultramar, e em Sombrio, na Vila Boa Esperança. O painel oficial da Celesc, consultado às 19h42 desta segunda-feira (28), registra 139 unidades consumidoras sem energia em Balneário Gaivota, todas na Praia Jardim Ultramar, e 58 em Sombrio, todas na Vila Boa Esperança. Na Regional Criciúma, são 1.777 unidades sem energia, todas em desligamentos acidentais.</description>
-<enclosure url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-139-sombrio-58-regional-1777-20261228-1942.webp" length="50912" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/energia-amesc-celesc-gaivota-139-sombrio-58-regional-1777-20261228-1942.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
