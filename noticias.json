@@ -2105,16 +2105,16 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 494,
-    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 18:00 de 29/12",
+    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 22:00 de 29/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v8.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v9.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
-    "subtitulo": "Defesa Civil (alerta nº 206415/2026, 16h24) alerta para temporais isolados no Litoral Sul até as 20h30 desta terça (29); calor forte na quarta (30) e virada com tempo seco predominante",
-    "resumo": "Sombrio e Balneário Gaivota: Defesa Civil alerta para temporais isolados no Litoral Sul até as 20h30 desta terça (29), com raios, rajadas, granizo e alagamentos pontuais",
+    "subtitulo": "Defesa Civil renovou o alerta de temporais isolados no Litoral Sul: válido até a 1h de quarta (30), com raios, rajadas, granizo e alagamentos pontuais; calor forte na quarta (30) e virada com tempo seco predominante",
+    "resumo": "Sombrio e Balneário Gaivota: Defesa Civil renova alerta de temporais isolados no Litoral Sul até a 1h de quarta (30), com raios, rajadas de vento, granizo e alagamentos pontuais",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -2162,9 +2162,14 @@
       {
         "titulo": "Defesa Civil de Santa Catarina — alerta nº 206415/2026, enviado em 29/12/2026 às 16h24, válido até as 20h30: temporais isolados no Litoral Sul",
         "slug_curto": "TEMPO2026-40"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — alerta nº 206485/2026, enviado em 29/12/2026 às 20h40, válido até a 1h de 30/12: temporais isolados no Litoral Sul",
+        "slug_curto": "TEMPO2026-41"
       }
     ],
     "corpo": [
+      "Atualização — 29/12 às 22h: a Defesa Civil de Santa Catarina renovou o alerta de temporais isolados para esta noite. O alerta nº 206485/2026, enviado às 20h40 desta terça-feira (29) e válido até a 1h de quarta-feira (30), prevê temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas horas para o Meio-Oeste, o Planalto Sul e o Litoral Sul — faixa que inclui Sombrio e Balneário Gaivota. É a prorrogação do alerta anterior, que valia até as 20h30. Quem estiver na rua nesta noite deve redobrar o cuidado e acompanhar os boletins. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 29/12 às 18h: a Defesa Civil de Santa Catarina enviou às 16h24 desta terça-feira (29) o alerta nº 206415/2026, válido até as 20h30, de temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais no Litoral Sul — incluindo Sombrio e Balneário Gaivota —, no Planalto Sul, na Grande Florianópolis e no Médio e Alto Vale do Itajaí. Quem for sair nesta noite deve acompanhar os boletins antes de sair de casa. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 29/12/2026 hr13:00: a Defesa Civil de Santa Catarina, no aviso nº 231/2026 elaborado às 10h desta terça-feira (29) pelo meteorologista Augusto Pereira, mantém temporais com raios entre a tarde e a noite de hoje, inclusive no Litoral, com risco baixo nas áreas em verde e moderado nas áreas em amarelo do mapa para destelhamentos, danos na rede elétrica, queda de galhos e árvores e alagamentos. Na quarta-feira (30), entre a tarde e a noite, estendendo-se até o início da madrugada de quinta-feira (31), as instabilidades se intensificam com a passagem de uma frente fria: risco moderado nas áreas em amarelo e alto nas áreas em laranja, incluindo enxurradas, com temporais acompanhados de raios, fortes rajadas de vento e queda de granizo; não se descarta tempo severo pontual no Litoral catarinense. Emergência: Defesa Civil 199 e Corpo de Bombeiros 193.",
       "Atualização — 29/12/2026 hr06:00: a Defesa Civil de Santa Catarina, na previsão nº 363/2026 elaborada às 5h desta terça-feira (29), prevê tempo instável em todo o estado, com chuva a qualquer momento e temporais mais intensos no início da manhã e entre a tarde e a noite. O risco é moderado a pontualmente alto para alagamentos, queda de galhos e árvores, danos na rede elétrica e destelhamentos, com máxima em torno de 30°C nesta terça-feira.",

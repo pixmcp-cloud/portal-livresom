@@ -624,16 +624,4 @@
       <news:keywords>Balneário Gaivota, Cidades</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-beira-mar-movimentada-noite-domingo-musica-ao-vivo-27-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T22:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota: Beira-Mar movimentada neste domingo (27) à noite, com passeio no calçadão e música ao vivo</news:title>
-      <news:keywords>Balneário Gaivota, Cidades</news:keywords>
-    </news:news>
-  </url>
 </urlset>
