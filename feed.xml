@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 19:00:50 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:58:51 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Celesc registra 35 unidades sem energia na Regional Criciúma; quatro em Sombrio, no Morro do Cipó</title>
+<link>https://portal.livresom.com/noticias/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.html</guid>
+<pubDate>Wed, 30 Dec 2026 20:00:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Cidade</category>
+<category>Sombrio</category>
+<description>Painel oficial das 19h42 desta quarta (30) mostra 31 unidades sem luz em Criciúma e 4 em Sombrio, todas em interrupções acidentais. O painel oficial Informa Celesc registrou, às 19h42 desta quarta-feira (30), 35 unidades consumidoras sem energia na Regional Criciúma, todas em interrupções acidentais e nenhuma programada. No detalhamento por município, são 31 unidades em Criciúma e 4 em Sombrio, todas no bairro Morro do Cipó.</description>
+<enclosure url="https://portal.livresom.com/images/energia-celesc-regional-criciuma-35-sombrio-4-20261230-1942-limpo.webp" length="62030" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/energia-celesc-regional-criciuma-35-sombrio-4-20261230-1942-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Hugo e Guilherme em Balneário Gaivota: show no Mailing Lagoa dia 23 de janeiro, portões às 15h</title>
 <link>https://portal.livresom.com/noticias/hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027.html</link>
@@ -599,18 +611,6 @@
 <description>Prestação de contas de terça (29) teve assinatura de ordens do Estrada Boa Rural para pavimentar 8,17 km e previsão de R$ 19,5 milhões em investimentos em 2027. Atualização — 30/12/2026 hr16:14: Santa Rosa do Sul encerrou 2026 com cerca de R$ 40 milhões em investimentos, apresentados na tarde de terça-feira (29), durante a prestação de contas do ano. O encontro, conduzido pelo prefeito Almides Roberg Silva da Rosa, reuniu autoridades, servidores municipais e representantes da comunidade, e cada secretário apresentou as principais ações de sua área, informou a Prefeitura.</description>
 <enclosure url="https://portal.livresom.com/images/santa-rosa-prestacao-contas-prefeito-20261230-limpo.webp" length="172478" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/santa-rosa-prestacao-contas-prefeito-20261230-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota faz 31 anos: Prefeitura divulga balanço de 2026 com 150 km de obras e 120 câmeras</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.html</guid>
-<pubDate>Mon, 28 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Gaivota</category>
-<description>Segundo o balanço divulgado pela Prefeitura, município emancipado em 1995 registra mais de 150 km de pavimentação e drenagem, 47 passarelas, posto de guarda-vidas de R$ 464.889,96 e 1.100 castrações. Balneário Gaivota completa 31 anos de emancipação nesta terça-feira (29), e a Prefeitura divulgou nesta segunda-feira (28) um balanço de 2026 com os principais números da gestão. Segundo o balanço divulgado pela Prefeitura, o município, emancipado em 1995 e instalado em 1997, tem cerca de 20 mil moradores e chega a receber cerca de 150 mil pessoas no verão. Os números abaixo são os apresentados pela administração municipal no balanço oficial.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-passarelas-balanco-2026-20261228-limpo.webp" length="110282" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-passarelas-balanco-2026-20261228-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

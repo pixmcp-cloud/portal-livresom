@@ -35,6 +35,53 @@
     "fixado": true
   },
   {
+    "slug": "celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942",
+    "data": "2026-12-30",
+    "hora": "20:00",
+    "imagem": "energia-celesc-regional-criciuma-35-sombrio-4-20261230-1942-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "label": "Cidade · Sombrio · 30/12, 20:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.mp3",
+    "titulo": "Celesc registra 35 unidades sem energia na Regional Criciúma; quatro em Sombrio, no Morro do Cipó",
+    "subtitulo": "Painel oficial das 19h42 desta quarta (30) mostra 31 unidades sem luz em Criciúma e 4 em Sombrio, todas em interrupções acidentais",
+    "resumo": "Às 19h42 desta quarta (30), a Celesc registrava 35 unidades sem energia na Regional Criciúma: 31 em Criciúma e 4 em Sombrio, no Morro do Cipó, todas acidentais",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "criciuma"
+    ],
+    "categoria": "Cidade",
+    "categoria_key": "cidade",
+    "imagem_credito": "Card de utilidade pública com os números do painel Informa Celesc das 19h42 de 30/12/2026",
+    "img_alt": "Card azul de utilidade pública: 35 unidades sem energia na Regional Criciúma, 4 em Sombrio no Morro do Cipó e 31 em Criciúma, às 19h42",
+    "fonte_nome": "Painel oficial Informa Celesc, dados das 19h42 de 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Informa Celesc — painel oficial de unidades sem energia, Regional Criciúma, 30/12/2026 às 19h42",
+        "slug_curto": "CELESC2026-27"
+      }
+    ],
+    "corpo": [
+      "O painel oficial Informa Celesc registrou, às 19h42 desta quarta-feira (30), 35 unidades consumidoras sem energia na Regional Criciúma, todas em interrupções acidentais e nenhuma programada. No detalhamento por município, são 31 unidades em Criciúma e 4 em Sombrio, todas no bairro Morro do Cipó.",
+      "Balneário Gaivota e os demais municípios da AMESC não aparecem na tabela regional nesta consulta, feita entre 19h44 e 19h45. Isso não comprova ausência de interrupções de outras distribuidoras ou cooperativas, e município não exibido no painel não é zero.",
+      "Em toda a área de concessão da Celesc em Santa Catarina, o painel marcava 21.703 unidades sem energia no mesmo horário — 21.628 em interrupções acidentais e 75 programadas — de um total de 3.912.780 unidades consumidoras. A maior concentração era em Lages, com 14.352 unidades, todas acidentais.",
+      "Ontem (29), também às 19h42, a Regional Criciúma tinha 4 unidades sem energia, todas em Sombrio. Hoje o número de Sombrio permanece 4, mas não é possível afirmar que sejam as mesmas unidades ou interrupções contínuas. O retrato é do horário da consulta e pode mudar a cada atualização do painel; causa e prazo de retorno não foram informados.",
+      "Redação do Portal LivreSom, com informações do painel oficial Informa Celesc. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 554
+  },
+  {
     "slug": "hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027",
     "data": "2026-12-30",
     "hora": "19:00",
