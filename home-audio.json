@@ -276,8 +276,8 @@
     "src": "/audios/balneabilidade-ima-200-pontos-proprios-sul-sc-v3.mp3"
   },
   "balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro": {
-    "seconds": 129.937,
-    "src": "/audios/balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro.mp3"
+    "seconds": 50.282,
+    "src": "/audios/balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro-v2.mp3"
   },
   "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central": {
     "seconds": 49.527,
@@ -320,8 +320,8 @@
     "src": "/audios/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.mp3"
   },
   "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro": {
-    "seconds": 28.345,
-    "src": "/audios/balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v7.mp3"
+    "seconds": 43.364,
+    "src": "/audios/balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v8.mp3"
   },
   "balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba": {
     "seconds": 65.743,
@@ -1804,8 +1804,8 @@
     "src": "/audios/santa-rosa-do-sul-ponto-facultativo-24-31-dezembro-decreto-188.mp3"
   },
   "santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro": {
-    "seconds": 45.939,
-    "src": "/audios/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.mp3"
+    "seconds": 40.7,
+    "src": "/audios/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro-v2.mp3"
   },
   "sao-joao-do-sul-65-anos-festival-raizes-domingo-banda-evam": {
     "seconds": 123.345,
@@ -1920,8 +1920,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 48.612,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v9.mp3"
+    "seconds": 65.01,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v10.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2550,5 +2550,21 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
+  },
+  "bom-dia-amesc-2026-12-30": {
+    "seconds": 113.455,
+    "src": "/audios/bom-dia-amesc-2026-12-30.mp3"
+  },
+  "sombrio-pm-apreende-arma-calibre-22-sao-jose-envolvidos-delegacia": {
+    "seconds": 38.921,
+    "src": "/audios/sombrio-pm-apreende-arma-calibre-22-sao-jose-envolvidos-delegacia.mp3"
+  },
+  "sombrio-pm-brigada-militar-recuperam-mercadorias-furtadas-quatro-suspeitos": {
+    "seconds": 43.448,
+    "src": "/audios/sombrio-pm-brigada-militar-recuperam-mercadorias-furtadas-quatro-suspeitos.mp3"
+  },
+  "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido": {
+    "seconds": 50.644,
+    "src": "/audios/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.mp3"
   }
 }

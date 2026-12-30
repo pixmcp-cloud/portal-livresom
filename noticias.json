@@ -35,6 +35,196 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2026-12-30",
+    "data": "2026-12-30",
+    "hora": "06:00",
+    "imagem": "bom-dia-amesc-2026-12-30.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 538,
+    "label": "Serviço · Sombrio · 30/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "bom-dia-amesc-2026-12-30.mp3",
+    "titulo": "Bom dia, AMESC: quarta (30) com calor perto de 38°C e temporais à tarde em Sombrio e Balneário Gaivota — 30/12",
+    "subtitulo": "Defesa Civil prevê rajadas de 50 a 70 km/h, temporais isolados a partir da tarde e frente fria à noite; Sombrio faz 73 anos, Gaivota tem Garota Verão e Plano B e a balneabilidade mantém 6 de 7 pontos próprios",
+    "resumo": "Quarta (30) em Sombrio e Balneário Gaivota: calor perto de 38°C, temporais à tarde, Sombrio 73 anos, Garota Verão na Gaivota, sorteio da CDL de Araranguá às 16h e horóscopo de Madame Astra",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de quarta-feira, 30 de dezembro de 2026, às 6h",
+    "fonte_nome": "Defesa Civil de Santa Catarina, IMA e Polícia Militar",
+    "fontes": [
+      {
+        "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 364/2026, 30/12/2026 às 5h",
+        "slug_curto": "TEMPO2026-42"
+      },
+      {
+        "titulo": "IMA/SC — relatório nº 5 de balneabilidade, 29/12/2026 (coletas de 28/12/2026)",
+        "slug_curto": "BALNEABILIDADE2026-01"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste serviço: quarta-feira, 30/12/2026. A previsão da Defesa Civil de Santa Catarina nº 364/2026, das 5h de hoje, vale para hoje e os próximos dias, incluindo a virada do ano. Depois disso, confira a atualização mais recente.",
+      "Bom dia, AMESC. Este é o serviço da manhã do Portal LivreSom para esta quarta-feira, 30 de dezembro de 2026, com prioridade para Sombrio e Balneário Gaivota.",
+      "Tempo: segundo a Defesa Civil de Santa Catarina, na previsão nº 364/2026 elaborada às 5h de hoje pelo meteorologista Eduardo Cho-Luck, a quarta-feira tem vento norte moderado com rajadas de 50 a 70 quilômetros por hora e máxima se aproximando de 38°C no Litoral Sul. O calor, combinado à umidade, provoca temporais isolados a partir da tarde, e à noite a instabilidade aumenta com a chegada da frente fria às áreas de divisa com o Rio Grande do Sul. O risco é moderado a pontualmente alto para alagamentos e enxurradas pontuais, queda de galhos e árvores, atingimento da rede elétrica e destelhamentos. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
+      "Na quinta-feira (31), ainda segundo a Defesa Civil, a frente fria avança por Santa Catarina com chuva e temporais em todas as regiões, atingindo a divisa com o Rio Grande do Sul já na madrugada. A princípio, a chuva cessa até a metade da noite, o Litoral segue com muitas nuvens e as máximas não passam de 30°C — é o panorama da virada do ano para quem vai passar o Réveillon na praia em Balneário Gaivota, Passo de Torres e Torres.",
+      "Praia: o relatório nº 5 de balneabilidade do Instituto do Meio Ambiente de Santa Catarina, o IMA, datado de terça-feira (29) com coletas de segunda-feira (28), mantém Balneário Gaivota com seis dos sete pontos próprios para banho. O único impróprio é o Ponto 02, em frente à Rua Espírito Santo, lado esquerdo do córrego. Com os temporais previstos para hoje, vale a recomendação do IMA de evitar banho de mar nas 24 a 48 horas após chuva intensa, principalmente perto de saídas de canais e galerias. A lista completa dos pontos está na matéria de balneabilidade do Portal LivreSom.",
+      "Agenda de hoje: Sombrio completa 73 anos de emancipação nesta quarta-feira (30) — a história do município está na matéria especial do Portal LivreSom. Em Balneário Gaivota, a programação de verão segue hoje com a escolha da Garota Verão e show da Banda Plano B, segundo o calendário oficial da Prefeitura; o horário exato a organização confirma ao longo do dia, e o Portal LivreSom atualiza a matéria da agenda. Em Araranguá, a CDL realiza hoje, às 16h, o sorteio da campanha Natal Premiado, com transmissão ao vivo.",
+      "Manchetes da noite de terça-feira: em Sombrio, a Polícia Militar apreendeu uma arma de fogo calibre .22 durante rondas na São José e conduziu os envolvidos à Delegacia; também em Sombrio, em ação integrada com a Brigada Militar do Rio Grande do Sul, a PM recuperou mercadorias furtadas de um comércio e conduziu quatro suspeitos. As duas matérias completas saem nesta edição. E Balneário Gaivota e Balneário Arroio do Silva fecharam os 31 anos com festa na noite de terça-feira: na Gaivota, o bolo de 31 metros, produzido pelo Serviço de Convivência e Fortalecimento de Vínculos, foi distribuído ao público na Terceira Avenida.",
+      "Horóscopo: as previsões de Madame Astra para esta quarta-feira, com os 12 signos, já estão na página do horóscopo do Portal LivreSom, junto com as de amanhã, quinta-feira (31).",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do IMA e da Polícia Militar. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "sombrio-pm-apreende-arma-calibre-22-sao-jose-envolvidos-delegacia",
+    "data": "2026-12-30",
+    "hora": "06:00",
+    "imagem": "sombrio-pm-arma-calibre-22-sao-jose-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 537,
+    "label": "Segurança · Sombrio · 30/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "sombrio-pm-apreende-arma-calibre-22-sao-jose-envolvidos-delegacia.mp3",
+    "titulo": "Sombrio: PM apreende arma calibre .22 na São José e conduz envolvidos à Delegacia",
+    "subtitulo": "Apreensão foi durante rondas na noite de terça-feira (29), segundo a Polícia Militar de Sombrio; envolvidos e armamento foram levados à Delegacia de Polícia Civil",
+    "resumo": "PM apreende arma de fogo calibre .22 durante rondas na São José, em Sombrio, na noite de terça-feira (29); envolvidos foram conduzidos à Delegacia com o armamento",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Revólver apreendido sobre mesa de delegacia à noite, com viatura da Polícia Militar ao fundo",
+    "fonte_nome": "Polícia Militar de Sombrio, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Polícia Militar de Sombrio — apreensão de arma calibre .22 na São José, 29/12/2026",
+        "slug_curto": "SOMBRIO2026-07"
+      }
+    ],
+    "corpo": [
+      "A Polícia Militar apreendeu uma arma de fogo calibre .22 durante rondas no bairro São José, em Sombrio, na noite de terça-feira (29). Segundo o perfil oficial da PM de Sombrio, os envolvidos foram conduzidos à Delegacia de Polícia Civil junto com o armamento apreendido.",
+      "A corporação divulgou a ocorrência na noite de terça-feira e não informou o número de envolvidos nem as circunstâncias da abordagem. Os conduzidos têm direito à presunção de inocência até decisão definitiva da Justiça.",
+      "O Portal LivreSom acompanha o desfecho na Delegacia de Polícia Civil e atualiza esta matéria quando houver novas informações oficiais.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar de Sombrio. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "sombrio-pm-brigada-militar-recuperam-mercadorias-furtadas-quatro-suspeitos",
+    "data": "2026-12-30",
+    "hora": "06:00",
+    "imagem": "sombrio-pm-mercadorias-furtadas-recuperadas-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 536,
+    "label": "Segurança · Sombrio · 30/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "sombrio-pm-brigada-militar-recuperam-mercadorias-furtadas-quatro-suspeitos.mp3",
+    "titulo": "Sombrio: PM e Brigada Militar recuperam mercadorias furtadas de comércio e conduzem quatro suspeitos",
+    "subtitulo": "Ação integrada com a Brigada Militar do Rio Grande do Sul foi na tarde de terça-feira (29), segundo a PM de Sombrio; os quatro foram levados às Delegacias de Polícia Civil",
+    "resumo": "PM de Sombrio e Brigada Militar do RS recuperam mercadorias furtadas de comércio e conduzem quatro suspeitos na tarde de terça-feira (29)",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio"
+    ],
+    "categoria": "Segurança",
+    "categoria_key": "seguranca",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Mercadorias recuperadas em caixas e sacolas dentro de delegacia, com policiais militares ao fundo",
+    "fonte_nome": "Polícia Militar de Sombrio, 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Polícia Militar de Sombrio — mercadorias furtadas recuperadas e quatro suspeitos conduzidos, 29/12/2026",
+        "slug_curto": "SOMBRIO2026-08"
+      }
+    ],
+    "corpo": [
+      "A Polícia Militar recuperou mercadorias furtadas de um estabelecimento comercial de Sombrio e conduziu quatro suspeitos, em ação integrada com a Brigada Militar do Rio Grande do Sul, na tarde de terça-feira (29). Segundo a PM de Sombrio, os quatro foram conduzidos às respectivas Delegacias de Polícia Civil.",
+      "A corporação divulgou a ocorrência na noite de terça-feira e não informou qual é o comércio atingido, o tipo e o valor das mercadorias recuperadas nem onde os suspeitos foram localizados. Os conduzidos são suspeitos e têm direito à presunção de inocência até decisão definitiva da Justiça.",
+      "O Portal LivreSom acompanha o desfecho nas delegacias e atualiza esta matéria quando houver novas informações oficiais.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar de Sombrio. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
+    "slug": "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido",
+    "data": "2026-12-30",
+    "hora": "06:00",
+    "imagem": "morro-grande-colisao-sc-447-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 535,
+    "label": "Trânsito · Morro Grande · 30/12, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.mp3",
+    "titulo": "Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447",
+    "subtitulo": "Colisão transversal foi por volta das 16h30 de terça-feira (29), no km 36,5, perto do acesso ao Morro Chato, com chuva e pista molhada; motorista foi levado pelo SAER ao Hospital São José, em Criciúma",
+    "resumo": "Colisão entre Fiat Punto e caminhão na SC-447, em Morro Grande, deixa motorista gravemente ferido; ele foi levado pelo SAER ao Hospital São José, em Criciúma",
+    "cidade": "Morro Grande",
+    "cidade_key": "morro-grande",
+    "cidades_keys": [
+      "morro-grande"
+    ],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Carro danificado na lateral de rodovia estadual em tarde de chuva, com caminhão baú e cones de sinalização",
+    "fonte_nome": "Polícia Militar Rodoviária (PMRv), 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Revista Única, com dados da PMRv — idoso gravemente ferido em colisão na SC-447, Morro Grande, 29/12/2026",
+        "slug_curto": "MORRO2026-01"
+      }
+    ],
+    "corpo": [
+      "Um motorista ficou gravemente ferido em uma colisão transversal entre um Fiat Punto e um caminhão na tarde de terça-feira (29), por volta das 16h30, no km 36,5 da SC-447, nas proximidades do acesso ao bairro Morro Chato, em Morro Grande. O condutor do carro foi socorrido pelo Serviço Aeropolicial, o SAER, e encaminhado ao Hospital São José, em Criciúma.",
+      "De acordo com a Polícia Militar Rodoviária, a PMRv, nos levantamentos iniciais o automóvel teria acessado a rodovia a partir de uma via secundária, cortando a frente do caminhão, em condições de chuva e pista molhada. O condutor do caminhão, de 24 anos, fez teste do bafômetro com resultado negativo, e a PMRv informou que o motorista do automóvel estava com a Carteira Nacional de Habilitação vencida há mais de 30 dias.",
+      "Não havia interdição vigente da SC-447 localizada na manhã desta quarta-feira (30). O estado de saúde atualizado do motorista não foi divulgado. Com chuva prevista para esta quarta-feira, a recomendação é redobrar a atenção nos acessos secundários das rodovias da região.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar Rodoviária. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central",
     "data": "2026-12-23",
     "hora": "16:45",
@@ -1431,13 +1621,13 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 509,
-    "label": "Cidade · Santa Rosa do Sul · 28/12, 21:29",
+    "label": "Cidade · Santa Rosa do Sul · 28/12, 21:29 · atualizado às 06:00 de 30/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Redação Portal LivreSom",
     "autor_url": "/",
     "autor_foto": "",
-    "audio": "santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.mp3",
+    "audio": "santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro-v2.mp3",
     "titulo": "Santa Rosa do Sul apresenta prestação de contas de 2026 e entrega R$ 10 milhões em ordens de serviço nesta terça (29)",
     "subtitulo": "Encontro às 16h no auditório da Prefeitura, com Estrada Boa Rural Etapa 1 (Vila Bitencourt, Lageado e Peroba) e Parque Industrial com pavimentação e cinco pavilhões",
     "resumo": "Santa Rosa do Sul: prestação de contas de 2026 nesta terça (29), às 16h, no auditório da Prefeitura, com entrega de R$ 10 milhões em ordens de serviço — Estrada Boa Rural Etapa 1 e Parque Industrial",
@@ -1455,9 +1645,15 @@
       {
         "titulo": "Prefeitura de Santa Rosa do Sul — convite à imprensa: prestação de contas de 2026 e entrega de R$ 10 milhões em ordens de serviço, 28/12/2026",
         "slug_curto": "SANTAROSA2026-01"
+      },
+      {
+        "titulo": "2linhas.com — prestação de contas de 2026 de Santa Rosa do Sul, entrevista do prefeito, 29/12/2026",
+        "slug_curto": "SANTAROSA2026-03"
       }
     ],
     "corpo": [
+      "Atualização — 30/12/2026 hr06:00: a Administração Municipal de Santa Rosa do Sul realizou na tarde de terça-feira (29) a prestação de contas de 2026, com apresentação das secretarias e departamentos. Segundo o prefeito, em entrevista ao jornalista Romildo Black, do 2linhas.com, foram mais de R$ 40 milhões investidos em 2026, totalizando R$ 130 milhões desde 2021, além de aproximadamente 60 quilômetros de pavimentação nos últimos seis anos.",
+      "Na ocasião, segundo o prefeito, foram anunciados R$ 10 milhões em novas obras, com previsão de início a partir de 5 de janeiro de 2027, entre elas a primeira etapa do programa Estrada Boa Rural, nas comunidades de Vila Bitencourt, Lageado e Peroba, a pavimentação do Parque Industrial e a construção de cinco pavilhões industriais. O prefeito também citou o crescimento do orçamento municipal, de R$ 31 milhões para previsão de R$ 90 milhões, e lembrou que em 4 de janeiro Santa Rosa do Sul comemora 38 anos de emancipação. O histórico desta matéria segue abaixo.",
       "A Administração Municipal de Santa Rosa do Sul apresenta nesta terça-feira (29), às 16h, no auditório da Prefeitura, a prestação de contas do exercício de 2026 e entrega ordens de serviço que somam R$ 10 milhões em investimentos.",
       "No encontro, aberto aos profissionais e veículos de imprensa da região e à comunidade, serão apresentados os principais investimentos, obras e ações desenvolvidas pela Administração Municipal ao longo do ano.",
       "As ordens de serviço contemplam o Programa Estrada Boa Rural, na Etapa 1, no trecho das comunidades de Vila Bitencourt, Lageado e Peroba, e o Parque Industrial, com obras de pavimentação e a construção de cinco pavilhões.",
@@ -2159,13 +2355,13 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 494,
-    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 22:00 de 29/12",
+    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 06:00 de 30/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v9.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v10.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
     "subtitulo": "Defesa Civil renovou o alerta de temporais isolados no Litoral Sul: válido até a 1h de quarta (30), com raios, rajadas, granizo e alagamentos pontuais; calor forte na quarta (30) e virada com tempo seco predominante",
     "resumo": "Sombrio e Balneário Gaivota: Defesa Civil renova alerta de temporais isolados no Litoral Sul até a 1h de quarta (30), com raios, rajadas de vento, granizo e alagamentos pontuais",
@@ -2220,9 +2416,16 @@
       {
         "titulo": "Defesa Civil de Santa Catarina — alerta nº 206485/2026, enviado em 29/12/2026 às 20h40, válido até a 1h de 30/12: temporais isolados no Litoral Sul",
         "slug_curto": "TEMPO2026-41"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 364/2026, 30/12/2026 às 5h",
+        "slug_curto": "TEMPO2026-42"
       }
     ],
     "corpo": [
+      "Atualização — 30/12/2026 hr06:00: a Defesa Civil de Santa Catarina, na previsão nº 364/2026 elaborada às 5h desta quarta-feira (30) pelo meteorologista Eduardo Cho-Luck, mantém o calor no Litoral Sul, com máxima se aproximando de 38°C e vento norte moderado com rajadas de 50 a 70 quilômetros por hora. O valor de hoje, perto de 38°C, atualiza os cerca de 39°C citados nas previsões anteriores desta matéria.",
+      "O calor, combinado à umidade, provoca temporais isolados a partir da tarde desta quarta-feira, e à noite a instabilidade aumenta com a chegada da frente fria às áreas de divisa com o Rio Grande do Sul. O risco é moderado a pontualmente alto para alagamentos e enxurradas pontuais, queda de galhos e árvores, atingimento da rede elétrica e destelhamentos.",
+      "Na quinta-feira (31), segundo a previsão nº 364/2026, a frente fria avança por Santa Catarina com chuva e temporais em todas as regiões, atingindo a divisa com o Rio Grande do Sul já na madrugada e as demais regiões ao longo da manhã e da tarde. A princípio, a chuva cessa até a metade da noite, o Litoral segue com muitas nuvens, o risco é moderado e as máximas não passam de 30°C — panorama direto para o Réveillon de Balneário Gaivota, Passo de Torres e Torres. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193. O histórico desta matéria, com as previsões anteriores, segue abaixo.",
       "Atualização — 29/12 às 22h: a Defesa Civil de Santa Catarina renovou o alerta de temporais isolados para esta noite. O alerta nº 206485/2026, enviado às 20h40 desta terça-feira (29) e válido até a 1h de quarta-feira (30), prevê temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas horas para o Meio-Oeste, o Planalto Sul e o Litoral Sul — faixa que inclui Sombrio e Balneário Gaivota. É a prorrogação do alerta anterior, que valia até as 20h30. Quem estiver na rua nesta noite deve redobrar o cuidado e acompanhar os boletins. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 29/12 às 18h: a Defesa Civil de Santa Catarina enviou às 16h24 desta terça-feira (29) o alerta nº 206415/2026, válido até as 20h30, de temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais no Litoral Sul — incluindo Sombrio e Balneário Gaivota —, no Planalto Sul, na Grande Florianópolis e no Médio e Alto Vale do Itajaí. Quem for sair nesta noite deve acompanhar os boletins antes de sair de casa. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 29/12/2026 hr13:00: a Defesa Civil de Santa Catarina, no aviso nº 231/2026 elaborado às 10h desta terça-feira (29) pelo meteorologista Augusto Pereira, mantém temporais com raios entre a tarde e a noite de hoje, inclusive no Litoral, com risco baixo nas áreas em verde e moderado nas áreas em amarelo do mapa para destelhamentos, danos na rede elétrica, queda de galhos e árvores e alagamentos. Na quarta-feira (30), entre a tarde e a noite, estendendo-se até o início da madrugada de quinta-feira (31), as instabilidades se intensificam com a passagem de uma frente fria: risco moderado nas áreas em amarelo e alto nas áreas em laranja, incluindo enxurradas, com temporais acompanhados de raios, fortes rajadas de vento e queda de granizo; não se descarta tempo severo pontual no Litoral catarinense. Emergência: Defesa Civil 199 e Corpo de Bombeiros 193.",
@@ -2642,20 +2845,26 @@
       {
         "titulo": "Defesa Civil de Santa Catarina — alerta nº 206415/2026, enviado em 29/12/2026 às 16h24, válido até as 20h30: temporais isolados no Litoral Sul",
         "slug_curto": "TEMPO2026-40"
+      },
+      {
+        "titulo": "Gaiva TV — bolo de 31 metros do SCFV distribuído na festa dos 31 anos de Balneário Gaivota, 29/12/2026",
+        "slug_curto": "GAIVOTA2026-14"
       }
     ],
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
     "ordem": 486,
-    "label": "Cidades · Balneário Gaivota · 28/12, 06:00 · atualizado às 18:00 de 29/12",
+    "label": "Cidades · Balneário Gaivota · 28/12, 06:00 · atualizado às 06:00 de 30/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v7.mp3",
+    "audio": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro-v8.mp3",
     "corpo": [
+      "Atualização — 30/12/2026 hr06:00: Balneário Gaivota fechou os 31 anos com festa na noite de terça-feira (29), na Terceira Avenida. O bolo de 31 metros foi produzido pelo Serviço de Convivência e Fortalecimento de Vínculos, o SCFV, da Assistência Social, levou quase três dias para ficar pronto e foi distribuído ao público durante a festa, segundo a Gaiva TV.",
+      "O prefeito Kekinha desceu do trio elétrico, conversou com moradores e visitantes e agradeceu à equipe do município. Mesmo com a chuva da noite, o público permaneceu na festa, que teve Banda GDO e DJ Cardoso. O histórico da programação, com as divulgações anteriores, segue abaixo.",
       "Atualização — 29/12 às 18h: a festa dos 31 anos de Balneário Gaivota começa às 19h30 desta terça-feira (29), com o bolo de 31 metros e show da banda GDO, gratuito. O local segue com divergência nas divulgações: a Prefeitura anuncia o palco da Terceira Avenida, enquanto divulgações anteriores citavam a Avenida Beira-Mar — o Portal LivreSom não crava um dos dois e atualizará esta matéria com a confirmação. Atenção ao tempo: a Defesa Civil de Santa Catarina enviou às 16h24 o alerta nº 206415/2026, válido até as 20h30, de temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais no Litoral Sul, incluindo Balneário Gaivota. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
       "Atualização — 29/12/2026 hr06:00: é hoje. Balneário Gaivota completa 31 anos nesta terça-feira (29) e a festa de aniversário começa às 19h30, na Terceira Avenida, com o bolo de 31 metros e show de GDO e DJ Cardoso, gratuito, segundo a Prefeitura. Divulgações anteriores citavam a Avenida Beira-Mar e apenas a banda GDO; a programação oficial mais recente confirma a Terceira Avenida e GDO e DJ Cardoso.",
       "A Defesa Civil de Santa Catarina prevê risco de temporal entre a tarde e a noite desta terça-feira. O Portal LivreSom volta a conferir no fim da tarde, por volta das 18h, se a festa está mantida no horário e no local anunciados. Hoje é feriado municipal: Prefeitura, unidades de saúde da família, transporte de pacientes e farmácias municipais fechados, com a SHE atendendo das 8h às 17h e emergência pelo 192.",
@@ -8191,20 +8400,29 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 371,
-    "label": "Serviço · Balneário Gaivota · 22/12, 17:00",
+    "label": "Serviço · Balneário Gaivota · 22/12, 17:00 · atualizado às 06:00 de 30/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro.mp3",
+    "audio": "balneabilidade-ima-relatorio-4-gaivota-6-de-7-pontos-proprios-22-dezembro-v2.mp3",
     "corpo": [
+      "Atualização — 30/12/2026 hr06:00: o relatório nº 5 de balneabilidade do Instituto do Meio Ambiente de Santa Catarina, o IMA, datado de terça-feira (29) com amostragens de segunda-feira (28) em 267 pontos, mantém Balneário Gaivota com seis dos sete pontos próprios para banho. O único impróprio segue sendo o Ponto 02, em frente à Rua Espírito Santo, lado esquerdo do córrego — o mesmo ponto impróprio do relatório nº 4.",
+      "Nos municípios vizinhos, segundo o relatório nº 5 do IMA: em Araranguá, o único ponto, no Morro dos Conventos em frente à Rua do Badejo, está impróprio; em Balneário Arroio do Silva, estão impróprios os Pontos 01, na Rua Apolônio Ireno Cardoso, e 05, na Rua Domingos Campos, e próprios os Pontos 02, 03, 04 e 17; em Passo de Torres, a praia, no Ponto 01 da Rua Blumenau, está própria, e o Braço Morto do Rio Mampituba, Ponto 02 do monitoramento complementar, está impróprio. No estado, são 191 pontos próprios e 72 impróprios, de 263 pontos do programa.",
+      "Com os temporais previstos para esta quarta-feira (30), vale a recomendação do IMA de evitar banho de mar nas 24 a 48 horas após chuva intensa, principalmente perto de saídas de canais e galerias. O histórico desta matéria, com o relatório anterior, segue abaixo.",
       "Quem vai à praia em Balneário Gaivota neste fim de ano encontra a maioria dos pontos liberada para banho. O relatório nº 4 de balneabilidade do Instituto do Meio Ambiente de Santa Catarina (IMA), divulgado nesta terça-feira (22) com coletas de segunda-feira (21), aponta 6 dos 7 pontos monitorados na Praia das Gaivotas como próprios para banho.",
       "O único ponto impróprio na Gaivota é o ponto 02, em frente à Rua Espírito Santo, no lado esquerdo do córrego. Estão próprios os pontos em frente à Avenida Abílio Joaquim da Cunha, à Rua B, à Sétima Avenida, à Avenida Crespim João Pereira, à Avenida Brasília, na Praia Turimar, e à Rua Joinville.",
       "No Balneário Arroio do Silva, 5 dos 6 pontos estão próprios; o impróprio é o ponto 01, em frente à Rua Apolônio Ireno Cardoso. Em Araranguá, o ponto da Praia do Morro dos Conventos, ao lado do posto de guarda-vidas, está próprio. Em Passo de Torres, a praia em frente à Rua Blumenau está própria, enquanto o Braço Morto do Rio Mampituba, ponto de monitoramento complementar, segue impróprio.",
       "No estado, o relatório traz 199 pontos próprios de 263 monitorados, ou 75,7%. O IMA recomenda não tomar banho de mar nas primeiras 24 a 48 horas depois de chuva forte, principalmente perto de saídas de canais e galerias pluviais.",
       "Serviço — onde: praias de Balneário Gaivota, Balneário Arroio do Silva, Araranguá e Passo de Torres. Quando: relatório nº 4 do IMA, divulgado em 22 de dezembro de 2026, com coletas de 21 de dezembro; vale até o próximo relatório semanal. Como o morador usa: prefira os pontos próprios e o banho em frente a posto de guarda-vidas; evite o ponto da Rua Espírito Santo, na Gaivota, e o da Rua Apolônio Ireno Cardoso, no Arroio do Silva.",
       "Por Maikon Cristian — Portal LivreSom, com informações do Instituto do Meio Ambiente de Santa Catarina. Narração: repórter do Portal LivreSom."
+    ],
+    "fontes": [
+      {
+        "titulo": "IMA/SC — relatório nº 5 de balneabilidade, 29/12/2026 (coletas de 28/12/2026)",
+        "slug_curto": "BALNEABILIDADE2026-01"
+      }
     ]
   },
   {

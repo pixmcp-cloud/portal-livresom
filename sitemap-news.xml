@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-30.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: quarta (30) com calor perto de 38°C e temporais à tarde em Sombrio e Balneário Gaivota — 30/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-pm-apreende-arma-calibre-22-sao-jose-envolvidos-delegacia.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: PM apreende arma calibre .22 na São José e conduz envolvidos à Delegacia</news:title>
+      <news:keywords>Sombrio, Segurança</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-pm-brigada-militar-recuperam-mercadorias-furtadas-quatro-suspeitos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: PM e Brigada Militar recuperam mercadorias furtadas de comércio e conduzem quatro suspeitos</news:title>
+      <news:keywords>Sombrio, Segurança</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00-03:00</news:publication_date>
+      <news:title>Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447</news:title>
+      <news:keywords>Morro Grande, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/forquilhinha-clara-5-anos-deficiencia-visual-coroinha-diocese-criciuma-campanha-fraternidade-2027.html</loc>
     <news:news>
       <news:publication>
