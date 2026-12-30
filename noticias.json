@@ -35,6 +35,55 @@
     "fixado": true
   },
   {
+    "slug": "ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta",
+    "data": "2026-12-30",
+    "hora": "18:46",
+    "imagem": "ararangua-coleta-lixo-caminhao-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 552,
+    "label": "Política · Araranguá · 30/12, 18:46",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta.mp3",
+    "titulo": "Araranguá assume a coleta de lixo em 2027 e compra 5 novos caminhões compactadores",
+    "subtitulo": "Município adquire cinco caminhões com recursos próprios, que se somam aos dois atuais; equipes e rotas começam a ser readequadas e a terceirizada segue até o fim do contrato",
+    "resumo": "Araranguá assume a coleta de lixo em 2027: prefeito Cesar Cesa autorizou a compra de 5 caminhões compactadores com recursos próprios, além dos 2 existentes, entrega em cerca de 90 dias, processo seletivo para cerca de 45 funcionários e transição no primeiro semestre de 2027",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "imagem_credito": "Caminhão compactador com a identidade do Município de Araranguá. Imagem ilustrativa: Prefeitura de Araranguá/divulgação",
+    "img_alt": "Caminhão compactador amarelo e azul de coleta de lixo com a identidade Município de Araranguá, Terra nossa, e a frase Cidade limpa é responsabilidade de todos",
+    "fonte_nome": "Prefeitura de Araranguá, 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Araranguá — município assume a coleta de lixo em 2027 e adquire cinco caminhões compactadores",
+        "slug_curto": "ARARANGUA2026-09"
+      }
+    ],
+    "corpo": [
+      "O Município de Araranguá assumirá a coleta de lixo em 2027. A decisão foi tomada pelo prefeito Cesar Cesa após anos consecutivos de descontentamento com os serviços prestados pela empresa terceirizada e reuniões realizadas nas últimas semanas com a comissão de secretários formada por Rony da Silva, João Inácio Barbosa, Sandro Ramos, Odilon Pietch e Fernanda Facin Rosso, além do procurador Daniel de Meneses, informou a Prefeitura.",
+      "Para viabilizar a operação, o prefeito autorizou a compra de cinco caminhões compactadores com recursos próprios, que se juntarão aos dois que a Prefeitura já possui. A entrega dos novos caminhões está prevista para aproximadamente 90 dias.",
+      "Com a aquisição autorizada, o secretário de Administração, Rony da Silva, e o secretário de Obras, Odilon Pietch, encaminham a formação das equipes e a readequação de rotas, dias e horários de coleta. O planejamento antecede a entrada em operação do serviço sob administração direta do município, prevista para 2027.",
+      "Na transição, o atendimento à população segue com a empresa terceirizada até o final do contrato vigente. A coleta passa a ser executada diretamente pelo município no primeiro semestre de 2027.",
+      "Para realizar a coleta, a Prefeitura lançará processo seletivo para a contratação de uma equipe de aproximadamente 45 funcionários.",
+      "Com a frota própria, a administração municipal passa a responder pela estrutura física e pelas equipes que executam o serviço porta a porta, enquanto o destino do lixo permanece licitado.",
+      "“Ter a administração direta dos equipamentos e das equipes de coleta dará maior autonomia na execução dos serviços prestados. Como o destino do lixo já está licitado, isso facilitará a prestação do serviço à comunidade”, afirmou o prefeito Cesar Cesa.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Araranguá. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "ararangua-cdl-sorteio-natal-premiado-quarta-30-dezembro-16h-scooters-bikes",
     "titulo": "Natal Premiado da CDL Araranguá encerra campanha com sorteio de 25 prêmios e R$ 15 mil para empresa participante",
     "subtitulo": "Sorteio desta quarta-feira (30), na sede da CDL e ao vivo no Instagram, premiou consumidores com 15 scooters e 10 bicicletas elétricas; Fretta Home Center levou os R$ 15 mil",

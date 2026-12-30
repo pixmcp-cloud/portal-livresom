@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:46:00-03:00</news:publication_date>
+      <news:title>Araranguá assume a coleta de lixo em 2027 e compra 5 novos caminhões compactadores</news:title>
+      <news:keywords>Araranguá, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz.html</loc>
     <news:news>
       <news:publication>
