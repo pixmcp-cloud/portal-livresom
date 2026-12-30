@@ -1920,8 +1920,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 65.01,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v10.mp3"
+    "seconds": 74.766,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v11.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2570,5 +2570,13 @@
   "jacinto-machado-homologa-destinacao-final-lixo-veolia-icara-458-mil": {
     "seconds": 63.651,
     "src": "/audios/jacinto-machado-homologa-destinacao-final-lixo-veolia-icara-458-mil.mp3"
+  },
+  "meleiro-coleta-lixo-quinta-31-dezembro-horario-especial-10h": {
+    "seconds": 41.031,
+    "src": "/audios/meleiro-coleta-lixo-quinta-31-dezembro-horario-especial-10h.mp3"
+  },
+  "torres-feira-artesanato-praca-getulio-vargas-30-dezembro-3-janeiro": {
+    "seconds": 41.628,
+    "src": "/audios/torres-feira-artesanato-praca-getulio-vargas-30-dezembro-3-janeiro.mp3"
   }
 }
