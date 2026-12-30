@@ -4044,6 +4044,94 @@
       "slug": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro",
       "origem": "propria",
       "usado_em": "2026-12-30T06:09:27"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/jacinto-machado-destinacao-final-lixo-20261230-limpo.webp",
+      "sha256": "a53da5f43209292816d64b56161c29157ef305499218a8c19f50d7040eb70185",
+      "dhash": "0f03353d656d3f34",
+      "slug": "jacinto-machado-homologa-destinacao-final-lixo-veolia-icara-458-mil",
+      "origem": "propria",
+      "usado_em": "2026-12-30T07:02:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-gaivota-br-101-operacao-ano-novo-prf-20261229-limpo.webp",
+      "sha256": "58de530123e6af5cf67de985815b5922c29bf700ab8ef347673fb5eef72675ee",
+      "dhash": "949b7f3f97362d7f",
+      "slug": "sombrio-balneario-gaivota-br-101-operacao-ano-novo-prf-31-dezembro-3-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-30T07:02:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-guarda-municipal-spark-20261229-limpo.webp",
+      "sha256": "ea174104132ebea90b4e2b9e48ae28db9f34c26e158342432935f9539eedca67",
+      "dhash": "93939a90938dbd9b",
+      "slug": "torres-guarda-municipal-dispositivos-spark-95-mil-entrega",
+      "origem": "propria",
+      "usado_em": "2026-12-30T07:02:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/turvo-convenio-entidades-grupo-20261229-limpo.webp",
+      "sha256": "a1b7fc7ded3e8426b7111b2960e561e708689997b46e01aa9d3be7144a89aff9",
+      "dhash": "83028969a094c687",
+      "slug": "turvo-prefeitura-convenio-15-milhao-sete-entidades-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-30T07:02:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/maracaja-parque-ecologico-aerea-20261229-limpo.webp",
+      "sha256": "07a1ce8294acd49c00f0f9792075ae9fe6a86b96450619a3defe75d47d96175c",
+      "dhash": "979697950c6ac0a2",
+      "slug": "maracaja-parque-ecologico-fecha-ano-novo-reabre-sabado-2-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-30T07:02:24"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-arroio-silva-reveillon-fogos-multidao-20261230-limpo.webp",
+      "sha256": "5413820206a712f1b0541b230bada7101f82cc2f06c246d2e3ad11a14c756732",
+      "dhash": "8d1c1c1c8783b05c",
+      "slug": "arroio-silva-reveillon-jonas-thiago",
+      "origem": "historico-log",
+      "nota": "slug já gerado antes do registro fotos-usadas.json"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/torres-feira-artesanato-praca-getulio-vargas-20261230-limpo.webp",
+      "sha256": "0a66a88ad18ea966d65b2949036c9a61c2b5df6beea7b2780aad8d0123361ddb",
+      "dhash": "9f8f9f35311d9883",
+      "slug": "torres-feira-artesanato-praca-getulio-vargas-30-dezembro-3-janeiro",
+      "origem": "propria",
+      "usado_em": "2026-12-30T11:06:47"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/meleiro-coleta-lixo-31-dezembro-20261230-limpo.webp",
+      "sha256": "d84f4ed88f85bc2ccf980a44756359aaecd5c1a2336a8f08999e9e1eeae525ec",
+      "dhash": "cb8bb7b4b2f2c484",
+      "slug": "meleiro-coleta-lixo-quinta-31-dezembro-horario-especial-10h",
+      "origem": "propria",
+      "usado_em": "2026-12-30T11:06:47"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-manutencao-agua-guarita-20261229-limpo.webp",
+      "sha256": "5987557e5f025391684cfb1ed845aa540a56e0f0f586ecf82c177bed77208c01",
+      "dhash": "061f39cdcdf1410a",
+      "slug": "sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h",
+      "origem": "propria",
+      "usado_em": "2026-12-30T11:06:47"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-pm-veiculo-recuperado-sao-camilo-20261229-limpo.webp",
+      "sha256": "2ddf988a99cda6117e56e3e243762f817b85b96bdba82a2d704ecb8043fbaae0",
+      "dhash": "09093109adcbcb93",
+      "slug": "sombrio-pm-recupera-veiculo-furtado-sao-camilo-condutor-foge-mata",
+      "origem": "propria",
+      "usado_em": "2026-12-30T11:06:47"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-prefeitura-pausa-administrativa-20261229-limpo.webp",
+      "sha256": "bcb6dcbafeed2fe8d8c2b9cea1533f1be38e56d091af938a6a5cec96ccd9c532",
+      "dhash": "c3e3efdc9a5ece99",
+      "slug": "sombrio-prefeitura-pausa-administrativa-retorno-4-janeiro-servicos-essenciais",
+      "origem": "propria",
+      "usado_em": "2026-12-30T11:06:47"
     }
   ]
 }
