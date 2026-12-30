@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva: aulão gratuito na praia dias 2 e 3 de janeiro; veja os horários</news:title>
+      <news:keywords>Balneário Arroio do Silva, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.html</loc>
     <news:news>
       <news:publication>
@@ -610,18 +622,6 @@
       <news:publication_date>2026-12-28T17:00:00-03:00</news:publication_date>
       <news:title>Araranguá: Polícia Civil apreende mais de 400 gramas de cocaína enterrada em terreno baldio</news:title>
       <news:keywords>Araranguá, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-prf-escolta-menino-7-anos-transplante-rim-porto-alegre.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T16:00:00-03:00</news:publication_date>
-      <news:title>Criciúma: PRF escolta menino de 7 anos até Porto Alegre e ele chega a tempo para transplante de rim</news:title>
-      <news:keywords>Criciúma, Saúde</news:keywords>
     </news:news>
   </url>
 </urlset>

@@ -1736,8 +1736,8 @@
     "src": "/audios/reveillon-gaivota-tres-dias-v2.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
-    "seconds": 42.642,
-    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v5.mp3"
+    "seconds": 40.614,
+    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v6.mp3"
   },
   "robalo-master-torres-igor-dal-pont-52-atletas-mampituba": {
     "seconds": 110.52,
@@ -1944,8 +1944,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 66.853,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v12.mp3"
+    "seconds": 57.25,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v13.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2602,5 +2602,9 @@
   "balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central": {
     "seconds": 33.805,
     "src": "/audios/balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.mp3"
+  },
+  "balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central": {
+    "seconds": 34.099,
+    "src": "/audios/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.mp3"
   }
 }

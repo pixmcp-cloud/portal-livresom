@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 15:11:46 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:59:59 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Arroio do Silva: aulão gratuito na praia dias 2 e 3 de janeiro; veja os horários</title>
+<link>https://portal.livresom.com/noticias/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.html</guid>
+<pubDate>Wed, 30 Dec 2026 16:00:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Esporte</category>
+<category>Balneário Arroio do Silva</category>
+<description>Aulão na Praia abre o primeiro fim de semana de 2027 na Orla Central, sábado (2) com Drika Munhoz e domingo (3) com Letícia Luiz, às 9h. O primeiro fim de semana de 2027 em Balneário Arroio do Silva começa com exercício ao ar livre. A Prefeitura divulgou o Aulão na Praia, gratuito, na Orla Central, no sábado, 2 de janeiro, e no domingo, 3 de janeiro, sempre às 9h.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-arroio-silva-aulao-praia-20261230-limpo.webp" length="163864" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-arroio-silva-aulao-praia-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>8º Beach Summer: Balneário Arroio do Silva recebe encontro de carros antigos neste domingo (3)</title>
 <link>https://portal.livresom.com/noticias/balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.html</link>
@@ -599,18 +611,6 @@
 <description>Crimes foram neste domingo (27), em corridas saídas de Criciúma; um carro foi recuperado pela PM em Içara e o motorista atingido no abdômen foi levado ao Hospital Regional de Araranguá. Dois motoristas de aplicativo foram assaltados e feridos com golpes de faca em Maracajá neste domingo (27), durante corridas com passageiros. Um dos carros levados foi recuperado pela Polícia Militar em Içara, horas depois do primeiro crime. As duas ocorrências foram registradas e encaminhadas para investigação, segundo relatos atribuídos à Polícia Militar divulgados nesta segunda-feira (28).</description>
 <enclosure url="https://portal.livresom.com/images/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.webp" length="112580" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/maracaja-motoristas-aplicativo-esfaqueados-assaltos-corridas-domingo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Praião da Caçamba: Boralá, Cipó City, Pinheirinho e Unidos da Santa Luzia vencem na rodada de domingo</title>
-<link>https://portal.livresom.com/noticias/arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/arroio-do-silva-praiao-cacamba-rodada-domingo-resultados-proxima-10-janeiro.html</guid>
-<pubDate>Mon, 28 Dec 2026 17:23:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Esporte</category>
-<category>Balneário Arroio do Silva</category>
-<description>Campeonato praiano da Praia da Caçamba, Taça Manoel Mota e Copa Casa do Pintor, teve quatro jogos e 22 gols neste domingo (27); próxima rodada é dia 10 de janeiro. O Praião da Caçamba, em Balneário Arroio do Silva, teve rodada movimentada neste domingo (27), pelo campeonato praiano da Praia da Caçamba — Taça Manoel Mota e Copa Casa do Pintor. Foram quatro jogos: dois pela categoria livre e dois pela categoria veteranos, com 22 gols marcados na tarde.</description>
-<enclosure url="https://portal.livresom.com/images/praiao-cacamba-jogo-areia-rodada-domingo-20261228-limpo.webp" length="142584" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/praiao-cacamba-jogo-areia-rodada-domingo-20261228-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
