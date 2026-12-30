@@ -624,28 +624,4 @@
       <news:keywords>Araranguá, Economia</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano</news:title>
-      <news:keywords>Sombrio, Clima</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/santa-catarina-60-feminicidios-2026-como-denunciar-violencia-mulher.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Santa Catarina registra 60 feminicídios em 2026; saiba como denunciar violência contra a mulher</news:title>
-      <news:keywords>Santa Catarina, Segurança</news:keywords>
-    </news:news>
-  </url>
 </urlset>
