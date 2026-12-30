@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:02:03 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:24:50 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Verão Unesc 2027 leva esporte, lazer e diversão ao Balneário Rincão</title>
+<link>https://portal.livresom.com/noticias/balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro.html</guid>
+<pubDate>Wed, 30 Dec 2026 11:22:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Turismo</category>
+<category>Balneário Rincão</category>
+<description>De 2 a 31 de janeiro, aos sábados e domingos: aulas de ritmos das 10h às 11h, quadras de areia, Área Kids e Container Verão Unesc das 16h às 22h no Centro. Mais uma vez, o verão em Balneário Rincão terá programação especial com a presença da Unesc. De 2 a 31 de janeiro, sempre aos sábados e domingos, o Verão Unesc 2027 oferecerá atividades esportivas, recreativas e de promoção da saúde, com opções para crianças, jovens, adultos e terceira idade.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-rincao-verao-unesc-aula-ritmos-20261230-limpo.webp" length="96192" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-rincao-verao-unesc-aula-ritmos-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres: Feira de Artesanato vai de hoje (30) a domingo (3) na Praça Getúlio Vargas; veja os horários</title>
 <link>https://portal.livresom.com/noticias/torres-feira-artesanato-praca-getulio-vargas-30-dezembro-3-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Com 58,73 pontos, município ficou em 14º entre 15 da região e entre as 38 últimas de SC; oportunidades e inclusão social puxam a nota para baixo, segundo levantamento do XM News. Sombrio ficou em penúltimo lugar entre os 15 municípios da AMESC no Índice de Progresso Social (IPS Brasil) de 2026, com 58,73 pontos em uma escala de zero a 100. É o que mostra levantamento do XM News calculado sobre as notas divulgadas pelo IPS Brasil: Sombrio aparece em 14º na região, à frente apenas de São João do Sul, e entre as 38 últimas cidades de Santa Catarina — só 37 municípios catarinenses tiveram desempenho inferior.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.webp" length="81046" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres registra 14 salvamentos na Operação Verão; veja as guaritas que exigem mais cuidado</title>
-<link>https://portal.livresom.com/noticias/torres-14-salvamentos-operacao-verao-guaritas-guarita-cal.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-14-salvamentos-operacao-verao-guaritas-guarita-cal.html</guid>
-<pubDate>Mon, 28 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Torres</category>
-<description>Balanço do CBMRS soma 75 resgates no RS entre 19 e 27 de dezembro; em Torres, Praia da Guarita e Praia da Cal concentram o maior histórico de salvamentos. Torres registrou 14 salvamentos de banhistas nos primeiros dias da 10ª Operação Verão do Corpo de Bombeiros Militar do Rio Grande do Sul (CBMRS). O balanço, divulgado nesta segunda-feira (28) pela Folha do Litoral Norte, com informações do Da Praia News e do CBMRS, soma 75 salvamentos em todo o estado entre a abertura da operação, em 19 de dezembro, e o domingo (27).</description>
-<enclosure url="https://portal.livresom.com/images/torres-14-salvamentos-operacao-verao-guaritas-guarita-cal.webp" length="98400" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-14-salvamentos-operacao-verao-guaritas-guarita-cal.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

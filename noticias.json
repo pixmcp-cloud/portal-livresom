@@ -35,6 +35,54 @@
     "fixado": true
   },
   {
+    "slug": "balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro",
+    "data": "2026-12-30",
+    "hora": "11:22",
+    "imagem": "balneario-rincao-verao-unesc-aula-ritmos-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 542,
+    "label": "Turismo · Balneário Rincão · 30/12, 11:22",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro.mp3",
+    "titulo": "Verão Unesc 2027 leva esporte, lazer e diversão ao Balneário Rincão",
+    "subtitulo": "De 2 a 31 de janeiro, aos sábados e domingos: aulas de ritmos das 10h às 11h, quadras de areia, Área Kids e Container Verão Unesc das 16h às 22h no Centro",
+    "resumo": "Verão Unesc 2027 no Balneário Rincão, de 2 a 31 de janeiro aos sábados e domingos: ritmos 10h–11h, funcional, vôlei de areia, beach tennis, futebol de areia, Área Kids e container 16h–22h",
+    "cidade": "Balneário Rincão",
+    "cidade_key": "criciuma",
+    "cidades_keys": [
+      "criciuma"
+    ],
+    "categoria": "Turismo",
+    "categoria_key": "turismo",
+    "imagem_credito": "Aula de ritmos do Verão Unesc na orla de Balneário Rincão. Foto: Unesc/Agecom/divulgação",
+    "img_alt": "Participantes acompanham aula de ritmos em tenda do Verão Unesc na areia de Balneário Rincão, com painel verde da Unesc e da Prefeitura ao fundo",
+    "fonte_nome": "Agência de Comunicação da Unesc (Agecom), 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "Unesc/Agecom — Verão Unesc 2027 leva esporte, lazer e diversão ao Balneário Rincão, de 2 a 31 de janeiro aos sábados e domingos",
+        "slug_curto": "UNESC2026-01"
+      }
+    ],
+    "corpo": [
+      "Mais uma vez, o verão em Balneário Rincão terá programação especial com a presença da Unesc. De 2 a 31 de janeiro, sempre aos sábados e domingos, o Verão Unesc 2027 oferecerá atividades esportivas, recreativas e de promoção da saúde, com opções para crianças, jovens, adultos e terceira idade.",
+      "A iniciativa, que integra o projeto de Extensão da Universidade, busca aproximar a Unesc da comunidade e dos veranistas durante a temporada, com espaços destinados à prática de exercícios, diversão e convivência. A programação inclui aulas de ritmos, treinamento funcional, quadras de vôlei de areia, beach tennis e futebol de areia, além de desafios esportivos, brincadeiras e atividades para o público infantil.",
+      "“O Verão Unesc representa a presença da Universidade junto à comunidade, em um ambiente de convivência, alegria e cuidado com as pessoas. Queremos proporcionar experiências que incentivem o movimento, a saúde e o bem-estar, com atividades acessíveis a diferentes faixas etárias. A Instituição também cumpre o papel de estar presente nos espaços de lazer e contribuir para que o verão seja uma oportunidade de integração e qualidade de vida”, ressalta a reitora em exercício da Unesc, Gisele Silveira Coelho Lopes.",
+      "Entre as atrações permanentes estão aulas de ritmos, das 10h às 11h, treinamento funcional, brinquedos infláveis, camas elásticas, oficinas de confecção de brinquedos, Área Kids e espaços de brincadeiras. As quadras esportivas também estarão disponíveis para a prática de vôlei de areia, beach tennis e futebol de areia.",
+      "“Promover atividades esportivas e recreativas também significa investir em educação, saúde e cidadania. O Verão Unesc oferece oportunidades de aprendizado, convivência e desenvolvimento por meio do esporte e da brincadeira. É uma ação que aproxima a Universidade das famílias, valoriza os espaços públicos e reforça o compromisso institucional com o desenvolvimento humano e regional”, afirma a secretária de Estado da Educação e reitora licenciada da Unesc, Luciane Bisognin Ceretta.",
+      "Além das ações na orla, a Universidade leva o Container Verão Unesc para Balneário Rincão, com atividades como a Biblioteca de Verão, jogos de tabuleiro e auriculoterapia, entre outras. A estrutura estará aberta das 16h às 22h, no Container Food Park, no Centro do município. As informações e a programação completa estão disponíveis no site da Unesc, no endereço unesc.net/verao-unesc. A programação completa está nos cards abaixo.",
+      "Redação do Portal LivreSom, com informações da Agência de Comunicação da Unesc (Agecom). Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "torres-feira-artesanato-praca-getulio-vargas-30-dezembro-3-janeiro",
     "data": "2026-12-30",
     "hora": "11:00",
