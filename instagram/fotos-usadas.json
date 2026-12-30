@@ -4004,6 +4004,46 @@
       "slug": "torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal",
       "origem": "propria",
       "usado_em": "2026-12-29T09:08:49"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-pm-arma-calibre-22-sao-jose-20261230-v2-limpo.webp",
+      "sha256": "b2a75cbc9bbcc8552ad293df8d15466df317f065d7298315a1bfcabdeaefb289",
+      "dhash": "c2929c991134d091",
+      "slug": "sombrio-pm-apreende-arma-calibre-22-sao-jose-envolvidos-delegacia",
+      "origem": "propria",
+      "usado_em": "2026-12-30T06:09:27"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/sombrio-pm-mercadorias-furtadas-recuperadas-20261230-limpo.webp",
+      "sha256": "014757f9452132785eed8e643cd6bc55c29057bad7d79a82336ca8b9022315c0",
+      "dhash": "e1e1e8a8d99b1254",
+      "slug": "sombrio-pm-brigada-militar-recuperam-mercadorias-furtadas-quatro-suspeitos",
+      "origem": "propria",
+      "usado_em": "2026-12-30T06:09:27"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/morro-grande-colisao-sc-447-20261230-limpo.webp",
+      "sha256": "fb94efdddd85bdb2c7dc0d8bf3f0945b6a2583089453182cbcfae35a35a38653",
+      "dhash": "0f07076f6d65030d",
+      "slug": "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido",
+      "origem": "propria",
+      "usado_em": "2026-12-30T06:09:27"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/clara-coroinha-forquilhinha-20261229-limpo.webp",
+      "sha256": "499c9cf7d6a01713ed814e9b0bc5b34d0722ef06336e90cf6f6dac4e34c06c6e",
+      "dhash": "93b231559496b3e3",
+      "slug": "forquilhinha-clara-5-anos-deficiencia-visual-coroinha-diocese-criciuma-campanha-fraternidade-2027",
+      "origem": "propria",
+      "usado_em": "2026-12-30T06:09:27"
+    },
+    {
+      "arquivo": "/home/hatch/workspace/portal-livresom/images/balneario-gaivota-orla-aerea-31-anos-20261228-limpo.webp",
+      "sha256": "eb573cf8c930898fdb3cbeeb7eb9900a129c89a93f4f5dfd596e9889f34c407e",
+      "dhash": "878373bfcf473134",
+      "slug": "balneario-gaivota-31-anos-bolo-31-metros-beira-mar-29-dezembro",
+      "origem": "propria",
+      "usado_em": "2026-12-30T06:09:27"
     }
   ]
 }
