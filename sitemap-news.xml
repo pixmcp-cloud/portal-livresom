@@ -648,16 +648,4 @@
       <news:keywords>Torres, Cidades</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/turvo-8124-faltas-consultas-saude-2026-como-desmarcar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:00:00-03:00</news:publication_date>
-      <news:title>Turvo registra mais de 10 mil faltas em consultas na rede municipal de saúde em 2026</news:title>
-      <news:keywords>Turvo, Saúde</news:keywords>
-    </news:news>
-  </url>
 </urlset>
