@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:47:00-03:00</news:publication_date>
+      <news:title>Espumantes Goethe: o que o rótulo diz — e o que ele não diz — na hora de brindar</news:title>
+      <news:keywords>Sul de Santa Catarina, Economia</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro.html</loc>
     <news:news>
       <news:publication>
@@ -610,18 +622,6 @@
       <news:publication_date>2026-12-28T14:00:00-03:00</news:publication_date>
       <news:title>Torres registra 14 salvamentos na Operação Verão; veja as guaritas que exigem mais cuidado</news:title>
       <news:keywords>Torres, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-cdl-sorteio-natal-premiado-quarta-30-dezembro-16h-scooters-bikes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:17:00-03:00</news:publication_date>
-      <news:title>Araranguá: CDL sorteia 15 scooters e 10 bicicletas elétricas do Natal Premiado nesta quarta (30), às 16h</news:title>
-      <news:keywords>Araranguá, Economia</news:keywords>
     </news:news>
   </url>
 </urlset>

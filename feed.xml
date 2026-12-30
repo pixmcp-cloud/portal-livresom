@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 12:02:25 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:49:26 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Espumantes Goethe: o que o rótulo diz — e o que ele não diz — na hora de brindar</title>
+<link>https://portal.livresom.com/noticias/sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro.html</guid>
+<pubDate>Wed, 30 Dec 2026 13:47:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Economia</category>
+<category>Sul de Santa Catarina</category>
+<description>Primeira Denominação de Origem de vinhos de SC teve 15 rótulos aprovados em dezembro, maioria de espumantes; sommelière explica a escala de açúcar e enólogo indica harmonizações e temperatura de serviço. Os espumantes elaborados com a uva Goethe, no Sul de Santa Catarina, chegam ao fim de ano com um reconhecimento recente: em 2025, os Vales da Uva Goethe conquistaram a primeira Denominação de Origem (DO) de vinhos do Estado. A região já havia sido reconhecida, em 2012, como a primeira Indicação Geográfica catarinense.</description>
+<enclosure url="https://portal.livresom.com/images/espumantes-goethe-taca-borbulhas-20261230-limpo.webp" length="55272" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/espumantes-goethe-taca-borbulhas-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Verão Unesc 2027 leva esporte, lazer e diversão ao Balneário Rincão</title>
 <link>https://portal.livresom.com/noticias/balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Quatro contratos somam R$ 1.607.499,96 e 1.994,6 metros de vias; cerimônia foi nesta segunda (28) no gabinete do prefeito Kekinha. A Administração Municipal de Balneário Gaivota assinou e entregou, na manhã desta segunda-feira (28), quatro ordens de serviço de pavimentação urbana que somam R$ 1.607.499,96 em investimentos diretos em mobilidade e urbanização, informou a Prefeitura. As obras contemplam os bairros Lagoinha e Jardim Ultramar e também o Village Dunas.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-ordens-servico-grupo-gabinete-20261228-limpo.webp" length="101326" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-ordens-servico-grupo-gabinete-20261228-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sombrio fica em penúltimo na AMESC em qualidade de vida no IPS Brasil 2026</title>
-<link>https://portal.livresom.com/noticias/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.html</guid>
-<pubDate>Mon, 28 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Sombrio</category>
-<description>Com 58,73 pontos, município ficou em 14º entre 15 da região e entre as 38 últimas de SC; oportunidades e inclusão social puxam a nota para baixo, segundo levantamento do XM News. Sombrio ficou em penúltimo lugar entre os 15 municípios da AMESC no Índice de Progresso Social (IPS Brasil) de 2026, com 58,73 pontos em uma escala de zero a 100. É o que mostra levantamento do XM News calculado sobre as notas divulgadas pelo IPS Brasil: Sombrio aparece em 14º na região, à frente apenas de São João do Sul, e entre as 38 últimas cidades de Santa Catarina — só 37 municípios catarinenses tiveram desempenho inferior.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.webp" length="81046" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-qualidade-vida-ips-brasil-2026-penultimo-amesc.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

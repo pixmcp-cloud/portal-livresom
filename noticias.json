@@ -35,6 +35,52 @@
     "fixado": true
   },
   {
+    "slug": "sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro",
+    "data": "2026-12-30",
+    "hora": "13:47",
+    "imagem": "espumantes-goethe-taca-borbulhas-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 543,
+    "label": "Economia · Sul de Santa Catarina · 30/12, 13:47",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro.mp3",
+    "titulo": "Espumantes Goethe: o que o rótulo diz — e o que ele não diz — na hora de brindar",
+    "subtitulo": "Primeira Denominação de Origem de vinhos de SC teve 15 rótulos aprovados em dezembro, maioria de espumantes; sommelière explica a escala de açúcar e enólogo indica harmonizações e temperatura de serviço",
+    "resumo": "Espumantes Goethe e a primeira DO de vinhos de SC: 15 rótulos aprovados em dezembro, escala Nature a Doce explicada pela sommelière Luiza Mazon, harmonizações de Matheus Damian e XIX Vindima de 8 a 31 de janeiro",
+    "cidade": "Sul de Santa Catarina",
+    "cidade_key": "regiao",
+    "cidades_keys": [],
+    "categoria": "Economia",
+    "categoria_key": "economia",
+    "imagem_credito": "Taça de espumante Goethe. Foto: ProGoethe/divulgação",
+    "img_alt": "Taça de espumante Goethe em detalhe, com borbulhas subindo na bebida clara",
+    "fonte_nome": "ProGoethe, Assessoria de Comunicação (Janine Limas), 30/12/2026",
+    "fontes": [
+      {
+        "titulo": "ProGoethe — Espumantes Goethe, Denominação de Origem dos Vales da Uva Goethe e XIX Vindima de 8 a 31 de janeiro",
+        "slug_curto": "GOETHE2026-01"
+      }
+    ],
+    "corpo": [
+      "Os espumantes elaborados com a uva Goethe, no Sul de Santa Catarina, chegam ao fim de ano com um reconhecimento recente: em 2025, os Vales da Uva Goethe conquistaram a primeira Denominação de Origem (DO) de vinhos do Estado. A região já havia sido reconhecida, em 2012, como a primeira Indicação Geográfica catarinense.",
+      "A Goethe é uma variedade branca cultivada há mais de um século no território e conhecida pelo perfil aromático, com notas frutadas e florais. Na mais recente banca de análise sensorial, realizada em dezembro, os 15 rótulos avaliados foram aprovados para receber o selo da Denominação de Origem — e os espumantes representaram a maioria das amostras, segundo a ProGoethe.",
+      "Para quem vai escolher uma garrafa para a virada do ano ou para acompanhar uma refeição de verão, o rótulo traz a classificação pelo teor de açúcar. A sommelière Luiza Mazon explica que essa classificação não define, por si só, a qualidade nem o método de elaboração. O Nature é o estilo mais seco, com até 3 gramas de açúcar por litro; o Extra Brut tem mais de 3 até 8 gramas; e o Brut, mais de 8 até 15 gramas por litro. A escala segue com o Sec (mais de 15 até 20 gramas), o Demi-sec (mais de 20 até 60) e o Doce (acima de 60 gramas por litro).",
+      "A percepção de doçura, porém, não depende só do número no rótulo. “O açúcar se equilibra com a acidez. Quando percebemos um espumante mais doce do que outro, não necessariamente ele tem mais açúcar. Pode ser que tenha menos acidez. É uma combinação de fatores que influencia essa percepção”, afirma Luiza. Temperatura de serviço e gás carbônico também entram nessa conta.",
+      "Na mesa, o enólogo Matheus Damian, da Vinícola Damian, responsável pela elaboração do primeiro espumante de uva Goethe, cita harmonizações possíveis para a acidez característica da bebida: queijos gordurosos e de massa mole, como brie e camembert, fondue de queijo, frutos do mar como ostras, vieiras e lagostas, e preparações delicadas de carne suína acompanhadas de frutas. Para servir, a referência indicada é entre 6 °C e 8 °C.",
+      "Quem quiser conhecer a produção de perto terá oportunidade em janeiro, época da colheita nos parreirais da região. De 8 a 31 de janeiro, a XIX Vindima Goethe reúne oito vinícolas em programação de enoturismo, degustações, gastronomia, música e atividades culturais. A programação completa está nos cards abaixo.",
+      "Redação do Portal LivreSom, com informações de Janine Limas, da Assessoria de Comunicação da ProGoethe. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "categoria": "Eventos",
     "categoria_key": "eventos",
     "cidade": "Balneário Gaivota",
