@@ -1228,8 +1228,8 @@
     "src": "/audios/maracaja-pavimentacao-rodovia-esmeraldina-teixeira-simoes-espigao-da-toca.mp3"
   },
   "maracaja-ponto-facultativo-24-31-dezembro-ambulancia-24h-pronto-atendimento": {
-    "seconds": 92.424,
-    "src": "/audios/maracaja-ponto-facultativo-24-31-dezembro-ambulancia-24h-pronto-atendimento.mp3"
+    "seconds": 34.0,
+    "src": "/audios/maracaja-ponto-facultativo-24-31-dezembro-ambulancia-24h-pronto-atendimento-v2.mp3"
   },
   "maracaja-processo-seletivo-29-vagas-inscricoes-4-janeiro": {
     "seconds": 147.256,
@@ -1736,8 +1736,8 @@
     "src": "/audios/reveillon-gaivota-tres-dias-v2.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
-    "seconds": 40.614,
-    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v6.mp3"
+    "seconds": 43.044,
+    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v7.mp3"
   },
   "robalo-master-torres-igor-dal-pont-52-atletas-mampituba": {
     "seconds": 110.52,
@@ -2614,5 +2614,9 @@
   "torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos": {
     "seconds": 52.827,
     "src": "/audios/torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos.mp3"
+  },
+  "celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz": {
+    "seconds": 53.247,
+    "src": "/audios/celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz.mp3"
   }
 }
