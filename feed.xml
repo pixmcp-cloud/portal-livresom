@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 18:48:39 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:00:50 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Hugo e Guilherme em Balneário Gaivota: show no Mailing Lagoa dia 23 de janeiro, portões às 15h</title>
+<link>https://portal.livresom.com/noticias/hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027.html</guid>
+<pubDate>Wed, 30 Dec 2026 19:00:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Evento</category>
+<category>Balneário Gaivota</category>
+<description>Dupla sertaneja se apresenta no sábado, 23/01/2027, no Mailing Lagoa; ingressos já estão à venda pelo Guichê Web, com classificação de 16 anos. A dupla Hugo e Guilherme se apresenta no Mailing Lagoa, em Balneário Gaivota, no sábado, 23 de janeiro de 2027. O anúncio foi feito pela casa de shows nesta quarta-feira (30), e os ingressos já estão à venda pelo Guichê Web.</description>
+<enclosure url="https://portal.livresom.com/images/hugo-guilherme-mailing-lagoa-gaivota-20261230-limpo.webp" length="94490" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/hugo-guilherme-mailing-lagoa-gaivota-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Araranguá assume a coleta de lixo em 2027 e compra 5 novos caminhões compactadores</title>
 <link>https://portal.livresom.com/noticias/ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta.html</link>
@@ -599,18 +611,6 @@
 <description>Segundo o balanço divulgado pela Prefeitura, município emancipado em 1995 registra mais de 150 km de pavimentação e drenagem, 47 passarelas, posto de guarda-vidas de R$ 464.889,96 e 1.100 castrações. Balneário Gaivota completa 31 anos de emancipação nesta terça-feira (29), e a Prefeitura divulgou nesta segunda-feira (28) um balanço de 2026 com os principais números da gestão. Segundo o balanço divulgado pela Prefeitura, o município, emancipado em 1995 e instalado em 1997, tem cerca de 20 mil moradores e chega a receber cerca de 150 mil pessoas no verão. Os números abaixo são os apresentados pela administração municipal no balanço oficial.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-passarelas-balanco-2026-20261228-limpo.webp" length="110282" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-beira-mar-passarelas-balanco-2026-20261228-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá: PM apreende 3,32 kg de maconha, cocaína, ecstasy e revólver .38 em oficina mecânica</title>
-<link>https://portal.livresom.com/noticias/ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica.html</guid>
-<pubDate>Mon, 28 Dec 2026 21:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Segurança</category>
-<category>Araranguá</category>
-<description>Cão de faro Argo, do Canil Setorial do 19º BPM, indicou os entorpecentes durante averiguação de denúncia de peças de motocicletas de origem ilícita; uma mulher foi conduzida à Delegacia de Polícia Civil. A Polícia Militar apreendeu drogas, um revólver e munições em uma oficina mecânica de Araranguá na tarde desta segunda-feira (28). Segundo o 19º Batalhão de Polícia Militar (BPM), a guarnição averiguou uma denúncia de armazenamento de peças de motocicletas de origem ilícita no estabelecimento e contou com o apoio do cão de faro Argo, do Canil Setorial, que indicou a presença de entorpecentes no local.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-pm-apreensao-oficina-mecanica-20261228-limpo.webp" length="117990" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-pm-apreensao-oficina-mecanica-20261228-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

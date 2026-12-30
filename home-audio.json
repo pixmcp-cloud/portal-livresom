@@ -1944,8 +1944,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 57.25,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v13.mp3"
+    "seconds": 44.803,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v14.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2622,5 +2622,9 @@
   "ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta": {
     "seconds": 51.835,
     "src": "/audios/ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta.mp3"
+  },
+  "hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027": {
+    "seconds": 36.701,
+    "src": "/audios/hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027.mp3"
   }
 }
