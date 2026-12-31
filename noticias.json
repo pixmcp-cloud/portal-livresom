@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro",
+    "data": "2026-12-31",
+    "hora": "15:00",
+    "imagem": "balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro-20261231.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 565,
+    "label": "Trânsito · Balneário Arroio do Silva · 31/12, 15:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro.mp3",
+    "titulo": "Balneário Arroio do Silva: vias do Centro serão interditadas a partir das 17h desta quinta (31) para o Réveillon",
+    "subtitulo": "Bloqueios temporários na região central são para a segurança do público das festividades da Virada de Ano, segundo a Prefeitura e o DEMUT; motoristas devem sair com antecedência e usar rotas alternativas",
+    "resumo": "Vias da região central de Balneário Arroio do Silva serão temporariamente interditadas a partir das 17h desta quinta-feira (31) para as comemorações da Virada de Ano, segundo a Prefeitura e o DEMUT, que pedem antecedência e rotas alternativas aos motoristas",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Rua litorânea interditada com cones laranja e cavaletes no fim da tarde, com pedestres e palco de festa ao fundo, em imagem ilustrativa",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva/DEMUT, 31/12/2026",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva/DEMUT — interdição temporária de vias da região central a partir das 17h de 31/12/2026",
+        "slug_curto": "ARROIOREVEILLON2026-02"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste alerta: interdição temporária de vias da região central de Balneário Arroio do Silva a partir das 17h desta quinta-feira, 31/12/2026, para as comemorações da Virada de Ano (Prefeitura/DEMUT). A Prefeitura não informou horário de liberação; depois das festividades, considere encerrado e confira a atualização mais recente.",
+      "Quem vai passar a virada em Balneário Arroio do Silva precisa se programar: algumas vias da região central do município estarão temporariamente interditadas a partir das 17h desta quinta-feira (31), por causa das comemorações da Virada de Ano. O aviso foi divulgado pela Prefeitura, pelo DEMUT, órgão municipal de trânsito.",
+      "Segundo a Prefeitura, os bloqueios são necessários para garantir a segurança do grande público que vai participar das festividades do Réveillon na área central. O comunicado não nomeou quais vias serão fechadas nem informou o horário de liberação do trânsito.",
+      "A orientação do DEMUT para os motoristas é sair com antecedência, utilizar rotas alternativas e respeitar as orientações das equipes no local. Quem mora ou vai se hospedar na região central deve considerar o fechamento já no fim da tarde, antes do movimento maior da noite da virada.",
+      "O Portal LivreSom atualizará esta matéria se a Prefeitura divulgar a lista das vias interditadas e o horário de liberação. A programação completa do Réveillon de Balneário Arroio do Silva já foi publicada pelo Portal.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva e do DEMUT. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro",
     "data": "2026-12-31",
     "hora": "14:00",

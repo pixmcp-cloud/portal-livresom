@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva: vias do Centro serão interditadas a partir das 17h desta quinta (31) para o Réveillon</news:title>
+      <news:keywords>Balneário Arroio do Silva, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro.html</loc>
     <news:news>
       <news:publication>
@@ -406,42 +418,6 @@
       <news:publication_date>2026-12-29T16:00:00-03:00</news:publication_date>
       <news:title>Sombrio: Prefeitura encerra expediente de 2026, faz pausa administrativa e volta em 4 de janeiro</news:title>
       <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-pm-apreende-19-porcoes-cocaina-divineia-adolescente-conduzido.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T15:00:00-03:00</news:publication_date>
-      <news:title>Araranguá: PM apreende 19 porções de cocaína na Divineia e conduz adolescente</news:title>
-      <news:keywords>Araranguá, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-morro-do-farol-banheiro-publico-ligacao-agua-esgoto-corsan.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T15:00:00-03:00</news:publication_date>
-      <news:title>Torres: Morro do Farol ganha banheiro público para o verão; veja onde fica</news:title>
-      <news:keywords>Torres, Turismo</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/praia-grande-hospital-nossa-senhora-fatima-vagas-higienizacao-recepcao-curriculo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T15:00:00-03:00</news:publication_date>
-      <news:title>Praia Grande: Hospital Nossa Senhora de Fátima abre vagas de higienização e recepção; veja como enviar currículo</news:title>
-      <news:keywords>Praia Grande, Emprego</news:keywords>
     </news:news>
   </url>
 </urlset>
