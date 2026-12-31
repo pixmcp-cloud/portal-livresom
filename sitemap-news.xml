@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T20:00:00-03:00</news:publication_date>
+      <news:title>Celesc registra 35 unidades sem energia na Regional Criciúma; quatro em Sombrio, no Morro do Cipó</news:title>
+      <news:keywords>Sombrio, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027.html</loc>
     <news:news>
       <news:publication>
@@ -610,42 +622,6 @@
       <news:publication_date>2026-12-28T21:00:00-03:00</news:publication_date>
       <news:title>Araranguá: PM apreende 3,32 kg de maconha, cocaína, ecstasy e revólver .38 em oficina mecânica</news:title>
       <news:keywords>Araranguá, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-arena-verao-gwp-aulas-gratuitas-surf-futevolei-volei-muay-thai-zumba.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T20:16:00-03:00</news:publication_date>
-      <news:title>Arena Verão GWP em Balneário Gaivota: aulas gratuitas de surf, futevôlei, vôlei, muay thai e zumba</news:title>
-      <news:keywords>Balneário Gaivota, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T20:14:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota reforça coleta de lixo no fim de ano: três caminhões e 40 toneladas por dia</news:title>
-      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-sombrio-celesc-139-58-unidades-sem-energia-segunda-28-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T20:00:00-03:00</news:publication_date>
-      <news:title>Celesc registra 139 unidades sem energia em Balneário Gaivota e 58 em Sombrio nesta segunda-feira</news:title>
-      <news:keywords>Balneário Gaivota, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>
