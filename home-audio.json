@@ -387,6 +387,10 @@
     "seconds": 53.733,
     "src": "/audios/balneario-gaivota-coleta-lixo-reforcada-fim-ano-tres-caminhoes-40-toneladas-dia.mp3"
   },
+  "balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes": {
+    "seconds": 76.141,
+    "src": "/audios/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.mp3"
+  },
   "balneario-gaivota-dengue-ultima-forca-tarefa-2026-santa-fe-2-criadouros-larvas": {
     "seconds": 143.593,
     "src": "/audios/balneario-gaivota-dengue-ultima-forca-tarefa-2026-santa-fe-2-criadouros-larvas.mp3"
@@ -1980,8 +1984,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 78.223,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v18.mp3"
+    "seconds": 57.989,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v19.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2638,9 +2642,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes": {
-    "seconds": 76.141,
-    "src": "/audios/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.mp3"
   }
 }
