@@ -181,18 +181,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://portal.livresom.com/noticias/arroio-silva-reveillon-jonas-thiago.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:43:00-03:00</news:publication_date>
-      <news:title>Réveillon promete noite de festa e celebração em Balneário Arroio do Silva</news:title>
-      <news:keywords>Balneário Arroio do Silva, Eventos</news:keywords>
-    </news:news>
-  </url>
-  <url>
     <loc>https://portal.livresom.com/noticias/jacinto-machado-homologa-destinacao-final-lixo-veolia-icara-458-mil.html</loc>
     <news:news>
       <news:publication>
@@ -598,30 +586,6 @@
       <news:publication_date>2026-12-28T21:29:00-03:00</news:publication_date>
       <news:title>Santa Rosa do Sul encerra 2026 com R$ 40 milhões em investimentos e anuncia novas obras</news:title>
       <news:keywords>Santa Rosa do Sul, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-31-anos-balanco-2026-150-km-obras-120-cameras.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T21:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota faz 31 anos: Prefeitura divulga balanço de 2026 com 150 km de obras e 120 câmeras</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-pm-apreende-3-kg-drogas-revolver-oficina-mecanica.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T21:00:00-03:00</news:publication_date>
-      <news:title>Araranguá: PM apreende 3,32 kg de maconha, cocaína, ecstasy e revólver .38 em oficina mecânica</news:title>
-      <news:keywords>Araranguá, Segurança</news:keywords>
     </news:news>
   </url>
 </urlset>

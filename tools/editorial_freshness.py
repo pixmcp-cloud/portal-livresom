@@ -10,17 +10,39 @@ def stamp(row):
     if not row.get('hora'):
         return None
     return datetime.fromisoformat(row['data']+'T'+row['hora']+':00-03:00')
-def eligible(records,now):
-    dated=[(stamp(r),r) for r in records]
+PUBLISHED=re.compile(r'"datePublished":\s*"([^"]+)"')
+def published_stamp(root,row):
+    # Publicação ORIGINAL da página: matéria antiga atualizada não rejuvenesce
+    # no sitemap de notícias (auditoria 30/12/2026, Réveillon do Arroio).
+    if root is None:
+        return None
+    page=root/(row['slug']+'.html' if row.get('pagina_raiz') else 'noticias/'+row['slug']+'.html')
+    if not page.is_file():
+        return None
+    found=PUBLISHED.search(page.read_text(encoding='utf-8'))
+    if not found:
+        return None
+    try:
+        published=datetime.fromisoformat(found.group(1))
+    except ValueError:
+        return None
+    return published if published.utcoffset() is not None else None
+def eligible(records,now,root=None):
+    dated=[]
+    for r in records:
+        t=stamp(r)
+        if t is not None and now-timedelta(hours=48)<=t<=now:
+            t=published_stamp(root,r) or t
+        dated.append((t,r))
     return sorted([(t,r) for t,r in dated if t is not None and now-timedelta(hours=48)<=t<=now],key=lambda p:p[0],reverse=True)[:1000]
 def latest_date(records,now):
     dates=[r['data'] for r in records if not r.get('fixado') and r['data']<=now.astimezone(BRT).date().isoformat()]
     if not dates: raise ValueError('Sem data editorial válida')
     return datetime.fromisoformat(max(dates)).strftime('%d/%m/%Y')
-def sitemap(records,now):
+def sitemap(records,now,base=None):
     ET.register_namespace('',NS[1:-1]);ET.register_namespace('news',NEWS[1:-1])
     root=ET.Element(NS+'urlset')
-    for t,r in eligible(records,now):
+    for t,r in eligible(records,now,base):
         u=ET.SubElement(root,NS+'url')
         ET.SubElement(u,NS+'loc').text=SITE+('/' if r.get('pagina_raiz') else '/noticias/')+r['slug']+'.html'
         n=ET.SubElement(u,NEWS+'news');p=ET.SubElement(n,NEWS+'publication')
@@ -76,7 +98,7 @@ def repair(root,now=None):
     p=root/'index.html';html=p.read_text(encoding='utf-8')
     fixed,count=FOOT.subn('Conteúdo atualizado em '+latest_date(records,now),html)
     if count!=1:raise ValueError('Marcador de data editorial ausente/duplicado')
-    updates={p:fixed,root/'sitemap-news.xml':sitemap(records,now)}
+    updates={p:fixed,root/'sitemap-news.xml':sitemap(records,now,root)}
     bm=root/'brasil-e-mundo.html'
     if bm.is_file():updates[bm]=clean_bm(bm.read_text(encoding='utf-8'))
     for f,s in updates.items():
@@ -92,7 +114,7 @@ def check(root,now=None):
     seen=set()
     for u in rows:
         loc=u.findtext(NS+'loc');t=datetime.fromisoformat(u.findtext(NEWS+'news/'+NEWS+'publication_date') or '')
-        if loc in seen or loc not in lookup or stamp(lookup[loc])!=t or not now-timedelta(hours=48)<=t<=now:
+        if loc in seen or loc not in lookup or (published_stamp(root,lookup[loc]) or stamp(lookup[loc]))!=t or not now-timedelta(hours=48)<=t<=now:
             raise ValueError('URL News vencida, futura, duplicada ou data divergente: '+str(loc))
         seen.add(loc)
     bm=root/'brasil-e-mundo.html'

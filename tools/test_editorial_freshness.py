@@ -51,6 +51,20 @@ class Fresh(unittest.TestCase):
     prune_news_sitemap(p,now)
    self.assertEqual(p.read_bytes(),before)
 
+ def test_updated_old_article_does_not_rejuvenate(self):
+  now=datetime.fromisoformat('2026-12-30T21:00:00-03:00')
+  def r(d,h,s):return dict(data=d,hora=h,slug=s,titulo=s,cidade='Sombrio',categoria='Cidade')
+  rows=[r('2026-12-30','10:43','antiga-atualizada'),r('2026-12-30','09:00','nova'),r('2026-12-30','11:00','atualizada-recente')]
+  with TemporaryDirectory() as tmp:
+   root=Path(tmp);(root/'noticias').mkdir()
+   (root/'noticias/antiga-atualizada.html').write_text('{"datePublished": "2026-12-10T12:00:00-03:00"}',encoding='utf-8')
+   (root/'noticias/nova.html').write_text('{"datePublished": "2026-12-30T09:00:00-03:00"}',encoding='utf-8')
+   (root/'noticias/atualizada-recente.html').write_text('{"datePublished": "2026-12-29T08:00:00-03:00"}',encoding='utf-8')
+   got=eligible(rows,now,root)
+   self.assertEqual([(t.isoformat(),x['slug']) for t,x in got],
+    [('2026-12-30T09:00:00-03:00','nova'),('2026-12-29T08:00:00-03:00','atualizada-recente')])
+   dates=[u.findtext(NEWS+'news/'+NEWS+'publication_date') for u in ET.fromstring(sitemap(rows,now,root))]
+   self.assertEqual(dates,['2026-12-30T09:00:00-03:00','2026-12-29T08:00:00-03:00'])
  def test_duplicate(self):
   a='<article class="bm-card" data-slug="a"><p>A</p></article>\n'
   b='<article class="bm-card" data-slug="b"><p>B</p></article>\n'
