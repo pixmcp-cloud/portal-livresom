@@ -1,6 +1,6 @@
-/* Contagem regressiva para 2027 — ordem do Maikon, 31/12/2026 18h37.
-   Módulo sazonal: entra logo depois do card fixado da Alpha no feed,
-   vira celebração à meia-noite e some sozinho ao meio-dia de 01/01/2027. */
+/* Contagem regressiva para 2027 — ordem do Maikon, 31/12/2026 18h37;
+   posição corrigida às 19h07: imediatamente acima do banner do Portalzinho.
+   Módulo sazonal: vira celebração à meia-noite e some sozinho ao meio-dia de 01/01/2027. */
 (function () {
   'use strict';
   var ALVO = Date.UTC(2027, 0, 1, 3, 0, 0); /* 01/01/2027 00:00 America/Sao_Paulo */
@@ -8,7 +8,7 @@
   if (Date.now() >= FIM) return;
 
   var css = [
-    '#pl-contagem-2027{grid-column:1/-1;position:relative;overflow:hidden;border-radius:18px;padding:22px 16px 18px;text-align:center;color:#fff;background:radial-gradient(120% 160% at 50% -20%,#274b8f 0%,#101d3d 45%,#070d22 100%);border:1px solid rgba(255,199,64,.45);box-shadow:0 14px 34px rgba(3,8,30,.45),inset 0 1px 0 rgba(255,255,255,.18);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}',
+    '#pl-contagem-2027{box-sizing:border-box;width:calc(100% - 40px);max-width:1200px;margin:0 auto 12px;position:relative;overflow:hidden;border-radius:18px;padding:22px 16px 18px;text-align:center;color:#fff;background:radial-gradient(120% 160% at 50% -20%,#274b8f 0%,#101d3d 45%,#070d22 100%);border:1px solid rgba(255,199,64,.45);box-shadow:0 14px 34px rgba(3,8,30,.45),inset 0 1px 0 rgba(255,255,255,.18);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}',
     '#pl-contagem-2027::before{content:"";position:absolute;inset:0;background:radial-gradient(2px 2px at 12% 22%,#ffd766 50%,transparent 51%),radial-gradient(2px 2px at 84% 16%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 68% 78%,#ff5a5a 50%,transparent 51%),radial-gradient(2px 2px at 26% 84%,#7dd3fc 50%,transparent 51%),radial-gradient(2px 2px at 46% 12%,#fff 50%,transparent 51%);opacity:.85;pointer-events:none}',
     '.plc-kicker{position:relative;font-size:12px;font-weight:800;letter-spacing:3px;color:#ffc740;text-transform:uppercase}',
     '.plc-title{position:relative;margin:6px 0 2px;font-size:clamp(24px,6vw,40px);line-height:1.05;font-weight:900;letter-spacing:.2px}',
@@ -24,6 +24,7 @@
     '.plc-label{margin-top:8px;font-size:clamp(10px,2.8vw,13px);font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#ffc740}',
     '.plc-foot{position:relative;margin:14px 0 0;font-size:13px;color:#b9cdf5}',
     '#pl-contagem-2027.plc-feliz .plc-title{font-size:clamp(34px,9vw,58px)}',
+    '@media (max-width:1024px){#pl-contagem-2027{width:calc(100% - 32px);max-width:992px}}',
     '@media (prefers-reduced-motion:reduce){.plc-num.plc-tick{animation:none}}'
   ].join('');
 
@@ -47,12 +48,9 @@
     '<p class="plc-foot">Até 1º de janeiro de 2027, à meia-noite</p>';
 
   function posicionar() {
-    var grid = document.getElementById('news-grid');
-    if (!grid) return false;
-    var alpha = grid.querySelector('.card-fixado, .pl-alpha-editorial');
-    var ref = alpha || grid.firstElementChild;
-    if (!ref) { grid.appendChild(sec); return true; }
-    if (ref.nextElementSibling !== sec) ref.after(sec);
+    var portalzinho = document.getElementById('pl-portalzinho');
+    if (!portalzinho) return false;
+    if (portalzinho.previousElementSibling !== sec) portalzinho.before(sec);
     return true;
   }
 
@@ -103,16 +101,13 @@
   atualizar();
   var timer = setInterval(atualizar, 250);
 
-  /* O feed é remontado pelo app.js: recoloca o módulo depois da Alpha. */
-  var grid = document.getElementById('news-grid');
-  if (grid && 'MutationObserver' in window) {
+  /* Garante a ordem pedida mesmo se a home remontar blocos: contagem, depois Portalzinho. */
+  if ('MutationObserver' in window) {
     var obs = new MutationObserver(function () {
       if (Date.now() >= FIM) { obs.disconnect(); return; }
-      if (!sec.isConnected || (grid.querySelector('.card-fixado, .pl-alpha-editorial') &&
-          grid.querySelector('.card-fixado, .pl-alpha-editorial').nextElementSibling !== sec)) {
-        posicionar();
-      }
+      var portalzinho = document.getElementById('pl-portalzinho');
+      if (portalzinho && portalzinho.previousElementSibling !== sec) posicionar();
     });
-    obs.observe(grid, { childList: true });
+    obs.observe(document.body, { childList: true });
   }
 })();
