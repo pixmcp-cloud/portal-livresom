@@ -127,6 +127,10 @@
     "seconds": 150.514,
     "src": "/audios/ararangua-cidade-das-avenidas-historia-sctraz-gaivota-sexta-sombrio-janeiro.mp3"
   },
+  "ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta": {
+    "seconds": 51.835,
+    "src": "/audios/ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta.mp3"
+  },
   "ararangua-comercio-ate-22h-hoje-vespera-natal-ate-17h-sorteio-natal-premiado-30-dezembro": {
     "seconds": 132.794,
     "src": "/audios/ararangua-comercio-ate-22h-hoje-vespera-natal-ate-17h-sorteio-natal-premiado-30-dezembro.mp3"
@@ -282,6 +286,18 @@
   "balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central": {
     "seconds": 49.527,
     "src": "/audios/balneario-arroio-silva-31-anos-29-dezembro-show-ira-praca-central-v4.mp3"
+  },
+  "balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central": {
+    "seconds": 33.805,
+    "src": "/audios/balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.mp3"
+  },
+  "balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central": {
+    "seconds": 34.099,
+    "src": "/audios/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.mp3"
+  },
+  "balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio": {
+    "seconds": 43.335,
+    "src": "/audios/balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio.mp3"
   },
   "balneario-arroio-silva-credenciamento-artistas-coletivos-ate-dezembro-2027": {
     "seconds": 72.242,
@@ -551,6 +567,10 @@
     "seconds": 113.455,
     "src": "/audios/bom-dia-amesc-2026-12-30.mp3"
   },
+  "bom-dia-amesc-2026-12-31": {
+    "seconds": 125.59,
+    "src": "/audios/bom-dia-amesc-2026-12-31.mp3"
+  },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
     "src": "/audios/bom-pastor-ararangua-reabre.mp3"
@@ -630,6 +650,14 @@
   "celesc-reforca-rede-litoral-sul-verao-viaturas-gaivota-arroio-silva": {
     "seconds": 128.642,
     "src": "/audios/celesc-reforca-rede-litoral-sul-verao-viaturas-gaivota-arroio-silva.mp3"
+  },
+  "celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942": {
+    "seconds": 48.46,
+    "src": "/audios/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.mp3"
+  },
+  "celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz": {
+    "seconds": 53.247,
+    "src": "/audios/celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz.mp3"
   },
   "centro-comunitario-boa-vista-criciuma-reformado-585-mil": {
     "seconds": 76.68,
@@ -1054,6 +1082,10 @@
   "hospital-torres-comissao-saude-assembleia-transicao": {
     "seconds": 119.64,
     "src": "/audios/hospital-torres-comissao-saude-assembleia-transicao.mp3"
+  },
+  "hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027": {
+    "seconds": 36.701,
+    "src": "/audios/hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027.mp3"
   },
   "icara-homem-25-anos-morre-apos-passar-mal-rua-jardim-silvana-sabado-26-dezembro": {
     "seconds": 135.877,
@@ -1503,6 +1535,10 @@
     "seconds": 90.613,
     "src": "/audios/passo-de-torres-reforma-pista-skate-bellatorres-propostas-17-dezembro.mp3"
   },
+  "passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres": {
+    "seconds": 36.868,
+    "src": "/audios/passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres.mp3"
+  },
   "passo-de-torres-saude-88440-atendimentos-98228-exames-2026": {
     "seconds": 99.186,
     "src": "/audios/passo-de-torres-saude-88440-atendimentos-98228-exames-2026.mp3"
@@ -1944,8 +1980,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 56.72,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v17.mp3"
+    "seconds": 78.223,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v18.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -1990,6 +2026,10 @@
   "sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores": {
     "seconds": 110.835,
     "src": "/audios/sombrio-cinema-duna-parte-tres-sessao-sabado-18h-vingadores.mp3"
+  },
+  "sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro": {
+    "seconds": 48.413,
+    "src": "/audios/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.mp3"
   },
   "sombrio-cinema-programacao-25-30-dezembro-vingadores-duna-angry-birds": {
     "seconds": 67.755,
@@ -2231,6 +2271,10 @@
     "seconds": 72.285,
     "src": "/audios/timbe-do-sul-praca-municipal-acabamentos-rua-coberta-chafariz.mp3"
   },
+  "timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro": {
+    "seconds": 84.07,
+    "src": "/audios/timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro.mp3"
+  },
   "timbe-do-sul-saude-recesso-fim-ano-fecha-feriados": {
     "seconds": 80.563,
     "src": "/audios/timbe-do-sul-saude-recesso-fim-ano-fecha-feriados.mp3"
@@ -2390,6 +2434,10 @@
   "torres-praias-proprias-banho-balneabilidade-fepam-verao": {
     "seconds": 141.657,
     "src": "/audios/torres-praias-proprias-banho-balneabilidade-fepam-verao.mp3"
+  },
+  "torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos": {
+    "seconds": 52.827,
+    "src": "/audios/torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos.mp3"
   },
   "torres-prefeitura-horario-fim-de-ano-23-30-dezembro-7h-13h": {
     "seconds": 99.633,
@@ -2590,53 +2638,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio": {
-    "seconds": 43.335,
-    "src": "/audios/balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio.mp3"
-  },
-  "passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres": {
-    "seconds": 36.868,
-    "src": "/audios/passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres.mp3"
-  },
-  "balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central": {
-    "seconds": 33.805,
-    "src": "/audios/balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.mp3"
-  },
-  "balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central": {
-    "seconds": 34.099,
-    "src": "/audios/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.mp3"
-  },
-  "timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro": {
-    "seconds": 84.07,
-    "src": "/audios/timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro.mp3"
-  },
-  "torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos": {
-    "seconds": 52.827,
-    "src": "/audios/torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos.mp3"
-  },
-  "celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz": {
-    "seconds": 53.247,
-    "src": "/audios/celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz.mp3"
-  },
-  "ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta": {
-    "seconds": 51.835,
-    "src": "/audios/ararangua-coleta-lixo-2027-cinco-caminhoes-compactadores-administracao-direta.mp3"
-  },
-  "hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027": {
-    "seconds": 36.701,
-    "src": "/audios/hugo-guilherme-mailing-lagoa-balneario-gaivota-23-janeiro-2027.mp3"
-  },
-  "celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942": {
-    "seconds": 48.46,
-    "src": "/audios/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.mp3"
-  },
-  "sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro": {
-    "seconds": 48.413,
-    "src": "/audios/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.mp3"
-  },
-  "bom-dia-amesc-2026-12-31": {
-    "seconds": 125.59,
-    "src": "/audios/bom-dia-amesc-2026-12-31.mp3"
   }
 }
