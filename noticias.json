@@ -158,10 +158,10 @@
     "imagem": "garota-verao-2026-vencedora-estefany-20261231.webp",
     "img_w": 1200,
     "img_h": 675,
-    "imagem_credito": "Foto: @specknews",
+    "imagem_credito": "Foto: divulgação do concurso",
     "imagem_tipo": "foto",
     "img_alt": "Estefany da Silva Cozza Idalencio, vencedora do Garota Verão 93 FM 2026, de vestido preto em foto oficial do concurso",
-    "fonte_nome": "Rádio 93 FM, Gaiva TV e material de @specknews",
+    "fonte_nome": "Rádio 93 FM e Gaiva TV",
     "fonte_url": "",
     "destaque": false,
     "secao": "grid",
@@ -185,7 +185,7 @@
       "A transmissão ao vivo permite acompanhar a passarela de casa, para quem não estiver na Gaivota na noite do desfile, e também divulga o balneário para o público da região em plena alta temporada, quando a cidade recebe milhares de veranistas.",
       "O Portal LivreSom atualizará esta matéria assim que a organização confirmar o horário, o local exato do desfile em Balneário Gaivota e as informações sobre presença do público e inscrições.",
       "Serviço — onde: Balneário Gaivota, local a confirmar pela organização. Quando: quarta-feira, 30 de dezembro de 2026, horário a confirmar. Como o morador assiste: transmissão ao vivo pelos canais da Gaiva TV.",
-      "Por Maikon Cristian — Portal LivreSom, com informações da Rádio 93 FM e foto de @specknews. Narração: repórter do Portal LivreSom."
+      "Por Maikon Cristian — Portal LivreSom, com informações da Rádio 93 FM. Narração: repórter do Portal LivreSom."
     ],
     "fontes": [
       {
@@ -195,10 +195,6 @@
       {
         "titulo": "Gaivota em Foco — festa do Garota Verão segue na madrugada com a Banda Plano B, 31/12/2026",
         "slug_curto": "GAROTAVERAO2026-02"
-      },
-      {
-        "titulo": "SpeckNews — resultado do Garota Verão 93 FM 2026 em Balneário Gaivota, 31/12/2026 (foto)",
-        "slug_curto": "GAROTAVERAO2026-03"
       }
     ]
   },
