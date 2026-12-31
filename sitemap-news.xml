@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T17:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: CDL divulga ganhadores do Caminhão de Prêmios; veja quem levou TV de 60 polegadas, ar-condicionado e vale-compras</news:title>
+      <news:keywords>Sombrio, Comércio</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro.html</loc>
     <news:news>
       <news:publication>
@@ -370,54 +382,6 @@
       <news:publication_date>2026-12-29T17:15:00-03:00</news:publication_date>
       <news:title>Parque Ecológico de Maracajá fecha no Ano-Novo e reabre no sábado, 2 de janeiro</news:title>
       <news:keywords>Maracajá, Turismo</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: manutenção emergencial afeta água na Guarita, São Pedro e São Francisco; normalização até as 17h</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-pm-recupera-veiculo-furtado-sao-camilo-condutor-foge-mata.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: PM recupera veículo furtado perto da São Camilo e condutor foge para a mata</news:title>
-      <news:keywords>Sombrio, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-motorista-sem-cnh-foge-prf-br-101-picape-tomba-sanga-do-marco.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:00:00-03:00</news:publication_date>
-      <news:title>Araranguá: motorista sem CNH foge da PRF na BR-101, bate em poste e picape tomba na Sanga do Marco</news:title>
-      <news:keywords>Araranguá, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-prefeitura-pausa-administrativa-retorno-4-janeiro-servicos-essenciais.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: Prefeitura encerra expediente de 2026, faz pausa administrativa e volta em 4 de janeiro</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>

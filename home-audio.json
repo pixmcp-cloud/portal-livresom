@@ -408,8 +408,8 @@
     "src": "/audios/balneario-gaivota-furto-baterias-vandalismo-maquinas-caminhos-do-mar.mp3"
   },
   "balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv": {
-    "seconds": 50.431,
-    "src": "/audios/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv-v5.mp3"
+    "seconds": 38.74,
+    "src": "/audios/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv-v6.mp3"
   },
   "balneario-gaivota-inaugura-familia-acolhedora-sexta-turimar": {
     "seconds": 125.612,
@@ -2654,5 +2654,9 @@
   "balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro": {
     "seconds": 53.325,
     "src": "/audios/balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro.mp3"
+  },
+  "sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado": {
+    "seconds": 48.995,
+    "src": "/audios/sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado.mp3"
   }
 }
