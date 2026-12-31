@@ -35,6 +35,55 @@
     "fixado": true
   },
   {
+    "slug": "celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954",
+    "data": "2026-12-31",
+    "hora": "20:00",
+    "imagem": "energia-celesc-regional-criciuma-576-gaivota-313-20261231-1954-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "label": "Serviço · Balneário Gaivota · 31/12, 20:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954.mp3",
+    "titulo": "Celesc registra 576 unidades sem energia na Regional Criciúma; 313 em Balneário Gaivota na noite de Réveillon",
+    "subtitulo": "Painel oficial das 19h54 desta quinta (31) mostra 313 unidades sem luz em Balneário Gaivota, 147 em Passo de Torres, 112 em Criciúma e 4 em Sombrio, todas em desligamentos acidentais",
+    "resumo": "Às 19h54 desta quinta (31), a Celesc registrava 576 unidades sem energia na Regional Criciúma: 313 em Balneário Gaivota, 147 em Passo de Torres, 112 em Criciúma e 4 em Sombrio, todas acidentais",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota",
+      "passo-de-torres",
+      "sombrio",
+      "criciuma"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Card de utilidade pública com os números do painel Informa Celesc das 19h54 de 31/12/2026",
+    "img_alt": "Card azul de utilidade pública: 576 unidades sem energia na Regional Criciúma, 313 em Balneário Gaivota e 464 nos três municípios da AMESC listados, às 19h54 da noite de Réveillon",
+    "fonte_nome": "Painel oficial Informa Celesc, dados das 19h54 de 31/12/2026",
+    "fontes": [
+      {
+        "titulo": "Informa Celesc — painel oficial de unidades sem energia, Regional Criciúma, 31/12/2026 às 19h54",
+        "slug_curto": "CELESC2026-28"
+      }
+    ],
+    "corpo": [
+      "O painel oficial Informa Celesc registrou, às 19h54 desta quinta-feira (31), noite de Réveillon, 576 unidades consumidoras sem energia na Regional Criciúma, todas em desligamentos classificados como acidentais e nenhuma programada. Balneário Gaivota concentra o maior número da região, com 313 unidades sem luz.",
+      "Em Balneário Gaivota, o detalhamento por localidade mostra 151 unidades na Anita Garibaldi, 120 no Rio Novo e 42 na Estiva do Rodrigues. Em Passo de Torres são 147 unidades: 130 em São Francisco/Furacão e 17 na Estiva do Rodrigues. Sombrio aparece com 4 unidades, no Morro do Cipó, e Criciúma com 112, no Bosque do Repouso. Somados, os três municípios da AMESC listados no painel — Balneário Gaivota, Passo de Torres e Sombrio — chegam a 464 unidades sem energia.",
+      "Em toda a área de concessão da Celesc, o painel marcava 25.884 unidades sem energia no mesmo horário — 25.883 em desligamentos acidentais e 1 programada —, o equivalente a 0,66% das 3.913.522 unidades consumidoras atendidas pela companhia.",
+      "Ontem (30), no boletim da noite, a Regional Criciúma tinha 35 unidades sem energia. Hoje são 576. O retrato é do horário da consulta, conferido às 19h57, e pode mudar a cada atualização do painel. Causa dos desligamentos e previsão de retorno não foram informadas, e o painel cobre somente a área da Celesc — não a situação de cooperativas ou de outras distribuidoras.",
+      "Redação do Portal LivreSom, com informações do painel oficial Informa Celesc. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 571
+  },
+  {
     "slug": "balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027",
     "data": "2026-12-31",
     "hora": "19:05",
