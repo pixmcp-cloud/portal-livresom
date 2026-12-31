@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:05:00-03:00</news:publication_date>
+      <news:title>Prefeito Kekinha faz retrospectiva de 2026 e projeta 2027 em Balneário Gaivota</news:title>
+      <news:keywords>Balneário Gaivota, Política</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro.html</loc>
     <news:news>
       <news:publication>

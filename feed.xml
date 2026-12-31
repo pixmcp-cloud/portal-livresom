@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 31 Dec 2026 18:03:23 -0300</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:18:59 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Prefeito Kekinha faz retrospectiva de 2026 e projeta 2027 em Balneário Gaivota</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027.html</guid>
+<pubDate>Thu, 31 Dec 2026 19:05:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Política</category>
+<category>Balneário Gaivota</category>
+<description>Em vídeo pela orla, prefeito fala de ano difícil, passarelas enfeitadas, cidade limpa e segura e promete pé no acelerador nos dois anos restantes de mandato. O prefeito Kekinha fez, nesta quinta-feira (31), uma breve retrospectiva de 2026 em Balneário Gaivota. Em vídeo gravado enquanto percorria a orla, ele definiu o ano como de desafios, superação e entregas, e afirmou que o compromisso de trabalho continua firme para 2027, com dois anos ainda de mandato, informou a Prefeitura.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-kekinha-retrospectiva-2026-20261231-limpo.webp" length="28194" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-kekinha-retrospectiva-2026-20261231-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Torres: Prefeitura fiscaliza venda de fogos e lembra que fogos com estampido são proibidos na virada</title>
 <link>https://portal.livresom.com/noticias/torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro.html</link>
@@ -599,18 +611,6 @@
 <description>Motocicleta com registro de furto desde 10 de dezembro foi achada na noite de segunda-feira (28), danificada, em área de mata às margens do rio; identificação foi pela numeração do motor. A Polícia Militar recuperou, na noite de segunda-feira (28), por volta das 22h, uma Honda Biz 100 ES com registro de furto desde 10 de dezembro. A motocicleta foi localizada abandonada, bastante danificada e sem placas, em área de mata às margens do rio, na Estrada Geral Volta do Silveira, no bairro Barranca, em Araranguá, segundo o 19º Batalhão da Polícia Militar e o 2Linhas.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-honda-biz-recuperada-barranca-20261229-limpo.webp" length="115744" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-honda-biz-recuperada-barranca-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Criciúma: PRF retém ônibus de Porto Velho que cruzou o país com freio ABS inoperante e licenciamento vencido</title>
-<link>https://portal.livresom.com/noticias/criciuma-prf-retem-onibus-porto-velho-abs-inoperante-licenciamento-vencido.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/criciuma-prf-retem-onibus-porto-velho-abs-inoperante-licenciamento-vencido.html</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Trânsito</category>
-<category>Criciúma</category>
-<description>Veículo foi parado na segunda-feira (28) na BR-101, em Tubarão, a cerca de 53 quilômetros do destino; passageiros seguiram para Criciúma em carros por aplicativo e o ônibus foi removido ao pátio. A Polícia Rodoviária Federal (PRF) reteve, na segunda-feira (28), um ônibus de passageiros que fazia a viagem entre Porto Velho, em Rondônia, e Criciúma, no Sul catarinense. A fiscalização foi na BR-101, em Tubarão, já perto do fim do trajeto, e o veículo acabou removido para o pátio credenciado, segundo nota oficial da PRF divulgada na tarde de segunda-feira.</description>
-<enclosure url="https://portal.livresom.com/images/criciuma-onibus-prf-abs-br-101-20261229-limpo.webp" length="94814" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/criciuma-onibus-prf-abs-br-101-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
