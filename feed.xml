@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 31 Dec 2026 13:26:56 -0300</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:01:17 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Sombrio: manutenção emergencial afeta água em seis bairros nesta quinta (31); normalização até as 15h</title>
+<link>https://portal.livresom.com/noticias/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro.html</guid>
+<pubDate>Thu, 31 Dec 2026 14:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Guarita, São Pedro, São Francisco, Centro, Parque das Avenidas e São Luís estão na área afetada, segundo a Sombrio Saneamento; concessionária pede uso consciente da água até a normalização. ⏳ Validade deste alerta: manutenção emergencial no abastecimento de água de Sombrio nesta quinta-feira, 31/12/2026, com previsão de normalização até as 15h (Sombrio Saneamento). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro-20261231.webp" length="116318" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro-20261231.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>EXTRA SC — Laguna decreta emergência após vendaval afetar cerca de 5 mil famílias; decreto vale por 180 dias</title>
 <link>https://portal.livresom.com/noticias/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.html</link>
@@ -599,18 +611,6 @@
 <description>Carro de placas IJY0G59 foi levado por volta das 00h14, segundo o Portal C1; quem souber do paradeiro deve ligar para a Polícia Militar no 190. Um Fiat Palio vermelho, de placas IJY0G59, foi furtado na madrugada desta terça-feira (29) na Januária, em Sombrio, segundo o Portal C1. O registro divulgado pelo veículo aponta o furto por volta das 00h14, e o paradeiro do carro seguia desconhecido até a publicação da informação.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-palio-vermelho-januaria-20261229-limpo.webp" length="93464" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-palio-vermelho-januaria-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Araranguá: ônibus da Lise Turismo pega fogo na BR-101 e 33 ocupantes escapam ilesos</title>
-<link>https://portal.livresom.com/noticias/ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos.html</guid>
-<pubDate>Tue, 29 Dec 2026 09:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Trânsito</category>
-<category>Araranguá</category>
-<description>Incêndio na noite de segunda-feira (28), na marginal da BR-101 na Sanga da Toca, destruiu o ônibus que seguia para Rivera, no Uruguai; causa ainda não foi confirmada oficialmente. Um ônibus de turismo pegou fogo na noite de segunda-feira (28) na marginal da BR-101, no bairro Sanga da Toca, em Araranguá, perto da unidade da Polícia Rodoviária Federal (PRF). Segundo o 2Linhas, o veículo era da empresa Lise Turismo, levava 33 ocupantes e todos conseguiram desembarcar a tempo, sem feridos. O ônibus seguia para Rivera, no Uruguai, segundo o Diário do Transporte e o Vitrine do Sul.</description>
-<enclosure url="https://portal.livresom.com/images/ararangua-onibus-incendio-br-101-sanga-toca-20261229-limpo.webp" length="104024" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/ararangua-onibus-incendio-br-101-sanga-toca-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

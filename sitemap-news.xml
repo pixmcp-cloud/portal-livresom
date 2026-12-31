@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:00:00-03:00</news:publication_date>
+      <news:title>Sombrio: manutenção emergencial afeta água em seis bairros nesta quinta (31); normalização até as 15h</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.html</loc>
     <news:news>
       <news:publication>
@@ -430,54 +442,6 @@
       <news:publication_date>2026-12-29T15:00:00-03:00</news:publication_date>
       <news:title>Praia Grande: Hospital Nossa Senhora de Fátima abre vagas de higienização e recepção; veja como enviar currículo</news:title>
       <news:keywords>Praia Grande, Emprego</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/cersul-internet-sorteio-natal-boas-conexoes-20-premios-4-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
-      <news:title>CERSUL Internet sorteia 20 prêmios para clientes com faturas em dia no dia 4 de janeiro</news:title>
-      <news:keywords>Região, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-pm-recupera-moto-ciclomotor-furtados-lavoura-milho-januaria.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: PM recupera moto e ciclomotor furtados em lavoura de milho na Januária</news:title>
-      <news:keywords>Sombrio, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-interdita-estabelecimento-incidente-eletrico-laudo-art.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
-      <news:title>Balneário Gaivota: Prefeitura interdita estabelecimento após incidente elétrico; reabertura exige laudo</news:title>
-      <news:keywords>Balneário Gaivota, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-motociclista-46-anos-morre-br-101-veiculo-fugiu-km-9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
-      <news:title>Torres: motociclista de 46 anos morre na BR-101 após ser atingido por veículo que fugiu</news:title>
-      <news:keywords>Torres, Trânsito</news:keywords>
     </news:news>
   </url>
 </urlset>
