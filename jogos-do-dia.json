@@ -1,307 +1,31 @@
 {
- "atualizado_em": "2026-12-30T07:52:00-03:00",
+ "atualizado_em": "2026-12-31T07:55:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
-     "canal": "ESPN e Disney+",
-     "detalhe": "18ª rodada",
-     "estadio": "",
-     "horario": "16:30",
-     "mandante": "Fulham",
+     "canal": "Canal GOAT (YouTube)",
+     "detalhe": "17ª rodada",
+     "estadio": "Dammam (Arábia Saudita)",
+     "horario": "10:10",
+     "mandante": "Al-Ettifaq",
      "status": "agendado",
-     "visitante": "Arsenal"
+     "visitante": "Al-Fayha"
     },
     {
-     "canal": "ESPN 2 e Disney+",
-     "detalhe": "18ª rodada",
-     "estadio": "",
-     "horario": "16:30",
-     "mandante": "Manchester United",
+     "canal": "Canal GOAT (YouTube) e sportv",
+     "detalhe": "17ª rodada · principal do dia",
+     "estadio": "Prince Abdullah Al-Faisal · Jeddah (Arábia Saudita)",
+     "horario": "14:00",
+     "mandante": "Al-Ittihad",
      "status": "agendado",
-     "visitante": "Sunderland"
-    },
-    {
-     "canal": "Disney+",
-     "detalhe": "18ª rodada",
-     "estadio": "",
-     "horario": "16:30",
-     "mandante": "Newcastle",
-     "status": "agendado",
-     "visitante": "Nottingham Forest"
-    },
-    {
-     "canal": "YouTube ESPN Brasil e Disney+",
-     "detalhe": "18ª rodada",
-     "estadio": "",
-     "horario": "16:30",
-     "mandante": "Crystal Palace",
-     "status": "agendado",
-     "visitante": "Bournemouth"
-    },
-    {
-     "canal": "Disney+",
-     "detalhe": "18ª rodada",
-     "estadio": "",
-     "horario": "16:30",
-     "mandante": "Coventry City",
-     "status": "agendado",
-     "visitante": "Brentford"
-    },
-    {
-     "canal": "ESPN 4 e Disney+",
-     "detalhe": "18ª rodada",
-     "estadio": "",
-     "horario": "17:15",
-     "mandante": "Aston Villa",
-     "status": "agendado",
-     "visitante": "Liverpool"
-    },
-    {
-     "canal": "CazéTV e Disney+",
-     "detalhe": "18ª rodada",
-     "estadio": "",
-     "horario": "17:15",
-     "mandante": "Ipswich Town",
-     "status": "agendado",
-     "visitante": "Chelsea"
+     "visitante": "Al-Taawoun"
     }
    ],
-   "nome": "Campeonato Inglês · Premier League"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "Canal Gol Brasil (YouTube)",
-     "detalhe": "",
-     "estadio": "",
-     "horario": "16:45",
-     "mandante": "Dundee United",
-     "status": "agendado",
-     "visitante": "Celtic"
-    },
-    {
-     "canal": "Canal Gol Brasil (YouTube)",
-     "detalhe": "",
-     "estadio": "",
-     "horario": "16:45",
-     "mandante": "Rangers",
-     "status": "agendado",
-     "visitante": "Dundee"
-    }
-   ],
-   "nome": "Campeonato Escocês"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "Disney+",
-     "detalhe": "",
-     "estadio": "",
-     "horario": "17:15",
-     "mandante": "Estoril",
-     "status": "agendado",
-     "visitante": "Alverca"
-    }
-   ],
-   "nome": "Campeonato Português"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · último teste do Operário-MS no ano",
-     "estadio": "Álvares Machado (SP)",
-     "horario": "10:00",
-     "mandante": "Grêmio Prudente-SP",
-     "status": "agendado",
-     "visitante": "Operário-MS"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Frasqueirão · Natal (RN)",
-     "horario": "15:00",
-     "mandante": "ABC",
-     "status": "agendado",
-     "visitante": "Campinense-PB"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Estádio Alfredo Leahy · Penedo (AL)",
-     "horario": "15:00",
-     "mandante": "Penedense",
-     "status": "agendado",
-     "visitante": "Confiança"
-    },
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "CT da Maravilha do Contorno · João Pessoa (PB)",
-     "horario": "15:30",
-     "mandante": "Botafogo-PB",
-     "status": "agendado",
-     "visitante": "Santa Cruz-RN"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Erechim (RS)",
-     "horario": "18:30",
-     "mandante": "Ypiranga-RS",
-     "status": "agendado",
-     "visitante": "São Luiz-RS"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "CT do América-RN",
-     "horario": "",
-     "mandante": "América-RN",
-     "status": "agendado",
-     "visitante": "Serra Branca-PB"
-    },
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "CT Baixada Rubra · Caxias do Sul (RS)",
-     "horario": "",
-     "mandante": "Caxias",
-     "status": "agendado",
-     "visitante": "Passo Fundo-RS"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · clássico Samará",
-     "estadio": "Estádio Nhozinho Santos · São Luís (MA)",
-     "horario": "16:00",
-     "mandante": "Sampaio Corrêa-MA",
-     "status": "agendado",
-     "visitante": "Maranhão Atlético"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "CT Dino Guerreiro · Sousa (PB)",
-     "horario": "",
-     "mandante": "Sousa-PB",
-     "status": "agendado",
-     "visitante": "Iguatu-CE"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Estádio Presidente Vargas · Campina Grande (PB)",
-     "horario": "15:00",
-     "mandante": "Treze-PB",
-     "status": "agendado",
-     "visitante": "Palmeira-RN"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Parque do Sabiá · Uberlândia (MG)",
-     "horario": "",
-     "mandante": "Uberlândia",
-     "status": "agendado",
-     "visitante": "CRAC-GO"
-    },
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada",
-     "estadio": "Piracicaba (SP)",
-     "horario": "",
-     "mandante": "XV de Piracicaba",
-     "status": "agendado",
-     "visitante": "Rio Claro-SP"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "CT do QFC (RN)",
-     "horario": "17:00",
-     "mandante": "QFC-RN",
-     "status": "agendado",
-     "visitante": "Cruzeiro-PB"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "Estádio Jacozão · José de Freitas (PI)",
-     "horario": "",
-     "mandante": "Atlético-PI",
-     "status": "agendado",
-     "visitante": "River-PI"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · último teste do ano",
-     "estadio": "Estádio Gerson Amaral · Coruripe (AL)",
-     "horario": "",
-     "mandante": "Coruripe-AL",
-     "status": "agendado",
-     "visitante": "Maruinense-SE"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · jogo da volta",
-     "estadio": "Nova Ipixuna (PA)",
-     "horario": "",
-     "mandante": "Águia de Marabá-PA",
-     "status": "agendado",
-     "visitante": "Imperatriz-MA"
-    },
-    {
-     "canal": "",
-     "detalhe": "Jogo-treino de pré-temporada · pela manhã",
-     "estadio": "CFAC · Caxias do Sul (RS)",
-     "horario": "",
-     "mandante": "Juventude",
-     "status": "agendado",
-     "visitante": "Hercílio Luz"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada · entrada só para sócios em dia",
-     "estadio": "Estádio Bento Freitas · Pelotas (RS)",
-     "horario": "17:00",
-     "mandante": "Brasil de Pelotas",
-     "status": "agendado",
-     "visitante": "Guarany de Bagé-RS"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "",
-     "horario": "",
-     "mandante": "Gama",
-     "status": "agendado",
-     "visitante": "Goiatuba-GO"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "",
-     "horario": "",
-     "mandante": "Ceilândia",
-     "status": "agendado",
-     "visitante": "Anápolis-GO"
-    },
-    {
-     "canal": "",
-     "detalhe": "Amistoso de pré-temporada",
-     "estadio": "",
-     "horario": "",
-     "mandante": "Brasiliense",
-     "status": "agendado",
-     "visitante": "Goianésia-GO"
-    }
-   ],
-   "nome": "Amistosos de pré-temporada 2027 (Brasil)"
+   "nome": "Campeonato Saudita · Saudi Pro League"
   }
  ],
- "data": "2026-12-30",
+ "data": "2026-12-31",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -329,8 +53,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "Premier League/ESPN, agenda esportiva e amistosos de pré-temporada 2027",
- "fonte_url": "https://www.redebrasildenoticias.com.br/2026/12/jogos-de-hoje-3012-arsenal-manchester.html",
+ "fonte": "Canal GOAT (oficial da transmissão) e agenda esportiva de 31/12/2026",
+ "fonte_url": "https://canalgoat.com.br/noticias/liga-saudita/saudi-pro-league-fecha-2026-com-al-ettifaq-x-al-fayha-e-al-ittihad-x-al-taawoun-na-quinta-feira.html",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -374,6 +98,16 @@
   }
  ],
  "proximos": [
+  {
+   "canal": "Paulistão (YouTube)",
+   "competicao": "Copa São Paulo de Futebol Júnior 2027 · abertura",
+   "data": "02/01/2027",
+   "detalhe": "Abertura da Copinha · horário antecipado pela FPF por causa do calor",
+   "estadio": "São José do Rio Preto (SP)",
+   "horario": "08:45",
+   "mandante": "América-SP",
+   "visitante": "Athletic-MG"
+  },
   {
    "canal": "",
    "competicao": "Copa do Brasil 2027 · 1ª fase",
