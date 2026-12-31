@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-31.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: quinta (31) de virada com temporais, BR-101 cheia e Réveillon em Gaivota, Torres, Passo e Arroio — 31/12</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.html</loc>
     <news:news>
       <news:publication>
@@ -562,30 +574,6 @@
       <news:publication_date>2026-12-29T08:31:00-03:00</news:publication_date>
       <news:title>Pomar Cooperja reúne produtores de maracujá e pitaia em Jacinto Machado para balanço da safra 2026</news:title>
       <news:keywords>Jacinto Machado, Economia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-29.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: terça (29) com temporais de manhã e à tarde/noite em Sombrio e Balneário Gaivota e festa dos 31 anos da Gaivota — 29/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-brigada-militar-apreende-29-milhoes-tirzepatida-posto-fiscal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:00:00-03:00</news:publication_date>
-      <news:title>Torres: Brigada Militar apreende R$ 29 milhões em tirzepatida no Posto Fiscal, maior apreensão do RS</news:title>
-      <news:keywords>Torres, Segurança</news:keywords>
     </news:news>
   </url>
 </urlset>

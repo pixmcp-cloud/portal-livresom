@@ -5192,7 +5192,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -10952,7 +10952,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -11294,7 +11294,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-br-101-operacao-ano-novo-prf-31-dezembro-3-janeiro.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -11527,6 +11527,12 @@
   <url>
     <loc>https://portal.livresom.com/noticias/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.html</loc>
     <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-31.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

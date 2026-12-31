@@ -388,8 +388,8 @@
     "src": "/audios/balneario-gaivota-furto-baterias-vandalismo-maquinas-caminhos-do-mar.mp3"
   },
   "balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv": {
-    "seconds": 33.8,
-    "src": "/audios/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv-v3.mp3"
+    "seconds": 47.058,
+    "src": "/audios/balneario-gaivota-garota-verao-93-fm-desfile-30-dezembro-transmissao-gaiva-tv-v4.mp3"
   },
   "balneario-gaivota-inaugura-familia-acolhedora-sexta-turimar": {
     "seconds": 125.612,
@@ -1936,16 +1936,16 @@
     "src": "/audios/sombrio-balneario-gaivota-alerta-laranja-inmet-tempestade-hoje-23-dezembro.mp3"
   },
   "sombrio-balneario-gaivota-br-101-operacao-ano-novo-prf-31-dezembro-3-janeiro": {
-    "seconds": 73.769,
-    "src": "/audios/sombrio-balneario-gaivota-br-101-operacao-ano-novo-prf-31-dezembro-3-janeiro.mp3"
+    "seconds": 54.441,
+    "src": "/audios/sombrio-balneario-gaivota-br-101-operacao-ano-novo-prf-31-dezembro-3-janeiro-v2.mp3"
   },
   "sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria": {
     "seconds": 167.757,
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 55.336,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v16.mp3"
+    "seconds": 56.72,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v17.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2634,5 +2634,9 @@
   "sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro": {
     "seconds": 48.413,
     "src": "/audios/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.mp3"
+  },
+  "bom-dia-amesc-2026-12-31": {
+    "seconds": 125.59,
+    "src": "/audios/bom-dia-amesc-2026-12-31.mp3"
   }
 }
