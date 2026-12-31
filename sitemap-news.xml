@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:00:00-03:00</news:publication_date>
+      <news:title>Cinema de Sombrio fecha dias 31 de dezembro e 1º de janeiro e reabre dia 2; veja como fica a programação</news:title>
+      <news:keywords>Sombrio, Cultura</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.html</loc>
     <news:news>
       <news:publication>
@@ -574,18 +586,6 @@
       <news:publication_date>2026-12-29T06:00:00-03:00</news:publication_date>
       <news:title>Torres: Brigada Militar apreende R$ 29 milhões em tirzepatida no Posto Fiscal, maior apreensão do RS</news:title>
       <news:keywords>Torres, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T21:29:00-03:00</news:publication_date>
-      <news:title>Santa Rosa do Sul encerra 2026 com R$ 40 milhões em investimentos e anuncia novas obras</news:title>
-      <news:keywords>Santa Rosa do Sul, Cidade</news:keywords>
     </news:news>
   </url>
 </urlset>

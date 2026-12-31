@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:59:05 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:00:28 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Cinema de Sombrio fecha dias 31 de dezembro e 1º de janeiro e reabre dia 2; veja como fica a programação</title>
+<link>https://portal.livresom.com/noticias/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.html</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Cultura</category>
+<category>Sombrio</category>
+<description>Cine Mais Arte, no Shopping Outlet Japonês, não funciona na quinta (31) nem na sexta (1º) e volta no sábado, 2 de janeiro, com a programação da semana de 2 a 6 de janeiro. ⏳ Validade deste serviço: Cine Mais Arte Sombrio fechado na quinta-feira, 31 de dezembro de 2026, e na sexta-feira, 1º de janeiro de 2027; reabre no sábado, 2 de janeiro de 2027, com a programação da semana de 2 a 6 de janeiro divulgada nos canais oficiais do cinema.</description>
+<enclosure url="https://portal.livresom.com/images/sombrio-cinema-virada-ano-20261230-limpo.webp" length="86802" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/sombrio-cinema-virada-ano-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Celesc registra 35 unidades sem energia na Regional Criciúma; quatro em Sombrio, no Morro do Cipó</title>
 <link>https://portal.livresom.com/noticias/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.html</link>
@@ -599,18 +611,6 @@
 <description>Cerca de 66 mil ampolas e 550 canetas injetáveis de origem paraguaia, sem autorização no Brasil, estavam em caminhão abordado pelo GAFF na manhã de domingo (27); condutor de 43 anos foi preso. A Brigada Militar apreendeu cerca de R$ 29 milhões em medicamentos para emagrecer no Posto Fiscal de Torres, no Litoral Norte gaúcho, na manhã de domingo (27). Segundo a Brigada Militar, é a maior apreensão de tirzepatida já registrada no Rio Grande do Sul.</description>
 <enclosure url="https://portal.livresom.com/images/torres-apreensao-tirzepatida-posto-fiscal-20261229-limpo.webp" length="111138" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-apreensao-tirzepatida-posto-fiscal-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Santa Rosa do Sul encerra 2026 com R$ 40 milhões em investimentos e anuncia novas obras</title>
-<link>https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/santa-rosa-do-sul-prestacao-contas-2026-ordens-servico-10-milhoes-terca-29-dezembro.html</guid>
-<pubDate>Mon, 28 Dec 2026 21:29:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Cidade</category>
-<category>Santa Rosa do Sul</category>
-<description>Prestação de contas de terça (29) teve assinatura de ordens do Estrada Boa Rural para pavimentar 8,17 km e previsão de R$ 19,5 milhões em investimentos em 2027. Atualização — 30/12/2026 hr16:14: Santa Rosa do Sul encerrou 2026 com cerca de R$ 40 milhões em investimentos, apresentados na tarde de terça-feira (29), durante a prestação de contas do ano. O encontro, conduzido pelo prefeito Almides Roberg Silva da Rosa, reuniu autoridades, servidores municipais e representantes da comunidade, e cada secretário apresentou as principais ações de sua área, informou a Prefeitura.</description>
-<enclosure url="https://portal.livresom.com/images/santa-rosa-prestacao-contas-prefeito-20261230-limpo.webp" length="172478" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/santa-rosa-prestacao-contas-prefeito-20261230-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

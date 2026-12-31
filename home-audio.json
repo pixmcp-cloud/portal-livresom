@@ -1944,8 +1944,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 47.906,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v15.mp3"
+    "seconds": 55.336,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v16.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2630,5 +2630,9 @@
   "celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942": {
     "seconds": 48.46,
     "src": "/audios/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.mp3"
+  },
+  "sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro": {
+    "seconds": 48.413,
+    "src": "/audios/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.mp3"
   }
 }
