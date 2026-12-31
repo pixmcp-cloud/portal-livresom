@@ -1,5 +1,41 @@
 [
   {
+    "slug": "gasolina-desoneracao-prorrogada-31-janeiro-desconto-cai-079-litro",
+    "categoria": "economia",
+    "titulo": "Gasolina: governo prorroga desoneração até 31 de janeiro, mas desconto cai para R$ 0,79 por litro",
+    "subtitulo": "Ministério da Fazenda anunciou a prorrogação nesta quinta (31); etanol segue com imposto federal zerado e impacto fiscal estimado é de R$ 1,78 bilhão",
+    "imagem": "/images/brasil-mundo-bomba-gasolina-posto-20261231-2000.webp",
+    "url": "/brasil-e-mundo/gasolina-desoneracao-prorrogada-31-janeiro-desconto-cai-079-litro.html",
+    "audio": "/audios/gasolina-desoneracao-prorrogada-31-janeiro-desconto-cai-079-litro.mp3",
+    "data": "2026-12-31T20:00:00-03:00",
+    "fonte": "Ministério da Fazenda",
+    "fonte_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor"
+  },
+  {
+    "slug": "guterres-deixa-onu-apos-10-anos-catherine-pollard-primeira-mulher-interina",
+    "categoria": "mundo",
+    "titulo": "Guterres deixa a ONU após 10 anos, e Catherine Pollard assume como primeira mulher no comando",
+    "subtitulo": "Segundo mandato do português termina nesta quinta (31) sem sucessor permanente definido; diplomata da Guiana comanda interinamente a partir de 1º de janeiro, por dois meses",
+    "imagem": "/images/brasil-mundo-guterres-onu-20261231-2000.webp",
+    "url": "/brasil-e-mundo/guterres-deixa-onu-apos-10-anos-catherine-pollard-primeira-mulher-interina.html",
+    "audio": "/audios/guterres-deixa-onu-apos-10-anos-catherine-pollard-primeira-mulher-interina.mp3",
+    "data": "2026-12-31T20:00:00-03:00",
+    "fonte": "The Hindu BusinessLine",
+    "fonte_url": "https://www.thehindubusinessline.com/news/world/un-secretary-general-guterres-wraps-up-his-10-year-tenure-as-worlds-top-diplomat/article71875399.ece/amp/"
+  },
+  {
+    "slug": "o-que-muda-1-janeiro-2027-minimo-1743-mei-110-mil-licenca-paternidade",
+    "categoria": "brasil",
+    "titulo": "O que muda em 1º de janeiro de 2027: mínimo de R$ 1.743, teto do MEI de R$ 110 mil e licença-paternidade de 10 dias",
+    "subtitulo": "Novo piso vale para o trabalho de janeiro, mas o salário de dezembro ainda segue o valor antigo; guia do MEI também fica mais cara",
+    "imagem": "/images/brasil-mundo-carteira-trabalho-minimo-20261231-2000.webp",
+    "url": "/brasil-e-mundo/o-que-muda-1-janeiro-2027-minimo-1743-mei-110-mil-licenca-paternidade.html",
+    "audio": "/audios/o-que-muda-1-janeiro-2027-minimo-1743-mei-110-mil-licenca-paternidade.mp3",
+    "data": "2026-12-31T20:00:00-03:00",
+    "fonte": "Portal S4",
+    "fonte_url": "https://ops4.com.br/novo-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-1o-veja-as-datas-de-pagamento/"
+  },
+  {
     "slug": "financeiro-31-dezembro-2026-b3-fechada-dolar-573-petroleo-dispara-wall-street-cai",
     "categoria": "economia",
     "titulo": "Financeiro do dia: B3 fechada, dólar termina 2026 a R$ 5,73 e petróleo dispara com risco de ataque ao Irã",
