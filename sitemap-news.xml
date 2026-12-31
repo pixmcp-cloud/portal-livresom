@@ -205,6 +205,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://portal.livresom.com/noticias/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00-03:00</news:publication_date>
+      <news:title>Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447</news:title>
+      <news:keywords>Morro Grande, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-30.html</loc>
     <news:news>
       <news:publication>
@@ -238,18 +250,6 @@
       <news:publication_date>2026-12-30T06:00:00-03:00</news:publication_date>
       <news:title>Sombrio: PM e Brigada Militar recuperam mercadorias furtadas de comércio e conduzem quatro suspeitos</news:title>
       <news:keywords>Sombrio, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:00:00-03:00</news:publication_date>
-      <news:title>Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447</news:title>
-      <news:keywords>Morro Grande, Trânsito</news:keywords>
     </news:news>
   </url>
   <url>

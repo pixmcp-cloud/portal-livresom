@@ -35,6 +35,56 @@
     "fixado": true
   },
   {
+    "slug": "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido",
+    "data": "2026-12-30",
+    "hora": "06:00",
+    "imagem": "morro-grande-colisao-sc-447-20261230-limpo.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 535,
+    "label": "Trânsito · Morro Grande · 30/12, 06:00 · atualizado às 23:00 de 30/12",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido-v2.mp3",
+    "titulo": "Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447",
+    "subtitulo": "Motorista recebeu transfusão de sangue no atendimento aeromédico após a colisão de terça-feira (29) na SC-447, em Morro Grande, e foi levado ao Hospital São José, em Criciúma; estado de saúde atualizado não foi divulgado",
+    "resumo": "Morro Grande: motorista gravemente ferido na SC-447 recebeu transfusão de sangue no atendimento aeromédico e foi levado a Criciúma; idade diverge entre fontes (81 x 82 anos)",
+    "cidade": "Morro Grande",
+    "cidade_key": "morro-grande",
+    "cidades_keys": [
+      "morro-grande"
+    ],
+    "categoria": "Trânsito",
+    "categoria_key": "transito",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Carro danificado na lateral de rodovia estadual em tarde de chuva, com caminhão baú e cones de sinalização",
+    "fonte_nome": "Polícia Militar Rodoviária (PMRv), 29/12/2026",
+    "fontes": [
+      {
+        "titulo": "Revista Única, com dados da PMRv — idoso gravemente ferido em colisão na SC-447, Morro Grande, 29/12/2026",
+        "slug_curto": "MORRO2026-01"
+      },
+      {
+        "titulo": "SAMU Criciúma/SAER — transfusão de sangue total na cena da colisão carro x caminhão na SC-447, Morro Grande, publicação de 30/12/2026 (com ND Mais)",
+        "slug_curto": "MORRO2026-03"
+      }
+    ],
+    "corpo": [
+      "Atualização — 30/12/2026 hr23:00: o motorista gravemente ferido na colisão entre carro e caminhão na SC-447, em Morro Grande, recebeu transfusão de sangue ainda durante o atendimento aeromédico, antes de ser levado ao Hospital São José, em Criciúma, segundo o ND Mais. Em publicação nesta quarta-feira (30), o perfil do SAMU de Criciúma informou que a equipe aeromédica, com apoio do Serviço Aeropolicial (SAER), realizou transfusão de sangue total ainda na cena, estabilizou a vítima e a conduziu ao hospital de referência de Criciúma. A idade do motorista segue com divergência entre as fontes: ND Mais e Revista Única informam 81 anos, enquanto o Portal Engeplus registra 82 anos. O estado de saúde atualizado dele não foi divulgado até a noite desta quarta-feira (30). O Portal LivreSom atualizará esta matéria assim que houver boletim oficial sobre a recuperação do motorista.",
+      "Um motorista ficou gravemente ferido em uma colisão transversal entre um Fiat Punto e um caminhão na tarde de terça-feira (29), por volta das 16h30, no km 36,5 da SC-447, nas proximidades do acesso ao bairro Morro Chato, em Morro Grande. O condutor do carro foi socorrido pelo Serviço Aeropolicial, o SAER, e encaminhado ao Hospital São José, em Criciúma.",
+      "De acordo com a Polícia Militar Rodoviária, a PMRv, nos levantamentos iniciais o automóvel teria acessado a rodovia a partir de uma via secundária, cortando a frente do caminhão, em condições de chuva e pista molhada. O condutor do caminhão, de 24 anos, fez teste do bafômetro com resultado negativo, e a PMRv informou que o motorista do automóvel estava com a Carteira Nacional de Habilitação vencida há mais de 30 dias.",
+      "Não havia interdição vigente da SC-447 localizada na manhã desta quarta-feira (30). O estado de saúde atualizado do motorista não foi divulgado. Com chuva prevista para esta quarta-feira, a recomendação é redobrar a atenção nos acessos secundários das rodovias da região.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar Rodoviária. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro",
     "data": "2026-12-30",
     "hora": "22:00",
@@ -1549,51 +1599,6 @@
       "A corporação divulgou a ocorrência na noite de terça-feira e não informou qual é o comércio atingido, o tipo e o valor das mercadorias recuperadas nem onde os suspeitos foram localizados. Os conduzidos são suspeitos e têm direito à presunção de inocência até decisão definitiva da Justiça.",
       "O Portal LivreSom acompanha o desfecho nas delegacias e atualiza esta matéria quando houver novas informações oficiais.",
       "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar de Sombrio. Narração: repórter do Portal LivreSom."
-    ]
-  },
-  {
-    "slug": "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido",
-    "data": "2026-12-30",
-    "hora": "06:00",
-    "imagem": "morro-grande-colisao-sc-447-20261230-limpo.webp",
-    "img_w": 1200,
-    "img_h": 675,
-    "imagem_tipo": "foto",
-    "fonte_url": "",
-    "destaque": false,
-    "secao": "grid",
-    "ordem": 535,
-    "label": "Trânsito · Morro Grande · 30/12, 06:00",
-    "data_cat": "",
-    "data_city": "",
-    "autor": "Maikon Cristian",
-    "autor_url": "/maikon.html",
-    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.mp3",
-    "titulo": "Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447",
-    "subtitulo": "Colisão transversal foi por volta das 16h30 de terça-feira (29), no km 36,5, perto do acesso ao Morro Chato, com chuva e pista molhada; motorista foi levado pelo SAER ao Hospital São José, em Criciúma",
-    "resumo": "Colisão entre Fiat Punto e caminhão na SC-447, em Morro Grande, deixa motorista gravemente ferido; ele foi levado pelo SAER ao Hospital São José, em Criciúma",
-    "cidade": "Morro Grande",
-    "cidade_key": "morro-grande",
-    "cidades_keys": [
-      "morro-grande"
-    ],
-    "categoria": "Trânsito",
-    "categoria_key": "transito",
-    "imagem_credito": "Imagem ilustrativa",
-    "img_alt": "Carro danificado na lateral de rodovia estadual em tarde de chuva, com caminhão baú e cones de sinalização",
-    "fonte_nome": "Polícia Militar Rodoviária (PMRv), 29/12/2026",
-    "fontes": [
-      {
-        "titulo": "Revista Única, com dados da PMRv — idoso gravemente ferido em colisão na SC-447, Morro Grande, 29/12/2026",
-        "slug_curto": "MORRO2026-01"
-      }
-    ],
-    "corpo": [
-      "Um motorista ficou gravemente ferido em uma colisão transversal entre um Fiat Punto e um caminhão na tarde de terça-feira (29), por volta das 16h30, no km 36,5 da SC-447, nas proximidades do acesso ao bairro Morro Chato, em Morro Grande. O condutor do carro foi socorrido pelo Serviço Aeropolicial, o SAER, e encaminhado ao Hospital São José, em Criciúma.",
-      "De acordo com a Polícia Militar Rodoviária, a PMRv, nos levantamentos iniciais o automóvel teria acessado a rodovia a partir de uma via secundária, cortando a frente do caminhão, em condições de chuva e pista molhada. O condutor do caminhão, de 24 anos, fez teste do bafômetro com resultado negativo, e a PMRv informou que o motorista do automóvel estava com a Carteira Nacional de Habilitação vencida há mais de 30 dias.",
-      "Não havia interdição vigente da SC-447 localizada na manhã desta quarta-feira (30). O estado de saúde atualizado do motorista não foi divulgado. Com chuva prevista para esta quarta-feira, a recomendação é redobrar a atenção nos acessos secundários das rodovias da região.",
-      "Por Maikon Cristian — Portal LivreSom, com informações da Polícia Militar Rodoviária. Narração: repórter do Portal LivreSom."
     ]
   },
   {

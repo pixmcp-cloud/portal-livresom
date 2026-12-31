@@ -5,7 +5,7 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 22:00:28 -0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:59:17 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
@@ -229,6 +229,18 @@
 <media:content url="https://portal.livresom.com/images/jacinto-machado-destinacao-final-lixo-20261230-limpo.webp" medium="image" type="image/webp"/>
 </item>
 <item>
+<title>Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447</title>
+<link>https://portal.livresom.com/noticias/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Trânsito</category>
+<category>Morro Grande</category>
+<description>Motorista recebeu transfusão de sangue no atendimento aeromédico após a colisão de terça-feira (29) na SC-447, em Morro Grande, e foi levado ao Hospital São José, em Criciúma; estado de saúde atualizado não foi divulgado. Atualização — 30/12/2026 hr23:00: o motorista gravemente ferido na colisão entre carro e caminhão na SC-447, em Morro Grande, recebeu transfusão de sangue ainda durante o atendimento aeromédico, antes de ser levado ao Hospital São José, em Criciúma, segundo o ND Mais. Em publicação nesta quarta-feira (30), o perfil do SAMU de Criciúma informou que a equipe aeromédica, com apoio do Serviço Aeropolicial (SAER), realizou transfusão de sangue total ainda na cena, estabilizou a vítima e a conduziu ao hospital de referência de Criciúma. A idade do motorista segue com divergência entre as fontes: ND Mais e Revista Única informam 81 anos, enquanto o Portal Engeplus registra 82 anos. O estado de saúde atualizado dele não foi divulgado até a noite desta quarta-feira (30). O Portal LivreSom atualizará esta matéria assim que houver boletim oficial sobre a recuperação do motorista.</description>
+<enclosure url="https://portal.livresom.com/images/morro-grande-colisao-sc-447-20261230-limpo.webp" length="147588" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/morro-grande-colisao-sc-447-20261230-limpo.webp" medium="image" type="image/webp"/>
+</item>
+<item>
 <title>Bom dia, AMESC: quarta (30) com calor perto de 38°C e temporais à tarde em Sombrio e Balneário Gaivota — 30/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-30.html</link>
 <guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-30.html</guid>
@@ -263,18 +275,6 @@
 <description>Ação integrada com a Brigada Militar do Rio Grande do Sul foi na tarde de terça-feira (29), segundo a PM de Sombrio; os quatro foram levados às Delegacias de Polícia Civil. A Polícia Militar recuperou mercadorias furtadas de um estabelecimento comercial de Sombrio e conduziu quatro suspeitos, em ação integrada com a Brigada Militar do Rio Grande do Sul, na tarde de terça-feira (29). Segundo a PM de Sombrio, os quatro foram conduzidos às respectivas Delegacias de Polícia Civil.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-pm-mercadorias-furtadas-recuperadas-20261230-limpo.webp" length="119254" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-pm-mercadorias-furtadas-recuperadas-20261230-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Morro Grande: motorista fica gravemente ferido em colisão entre carro e caminhão na SC-447</title>
-<link>https://portal.livresom.com/noticias/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/morro-grande-colisao-carro-caminhao-sc-447-motorista-gravemente-ferido.html</guid>
-<pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Trânsito</category>
-<category>Morro Grande</category>
-<description>Colisão transversal foi por volta das 16h30 de terça-feira (29), no km 36,5, perto do acesso ao Morro Chato, com chuva e pista molhada; motorista foi levado pelo SAER ao Hospital São José, em Criciúma. Um motorista ficou gravemente ferido em uma colisão transversal entre um Fiat Punto e um caminhão na tarde de terça-feira (29), por volta das 16h30, no km 36,5 da SC-447, nas proximidades do acesso ao bairro Morro Chato, em Morro Grande. O condutor do carro foi socorrido pelo Serviço Aeropolicial, o SAER, e encaminhado ao Hospital São José, em Criciúma.</description>
-<enclosure url="https://portal.livresom.com/images/morro-grande-colisao-sc-447-20261230-limpo.webp" length="147588" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/morro-grande-colisao-sc-447-20261230-limpo.webp" medium="image" type="image/webp"/>
 </item>
 <item>
 <title>Clara, de 5 anos e com deficiência visual, é enviada para servir ao altar em Forquilhinha</title>
