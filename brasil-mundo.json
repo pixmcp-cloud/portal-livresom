@@ -1,5 +1,41 @@
 [
   {
+    "slug": "fies-2027-113-mil-vagas-79-mil-primeiro-semestre-inscricoes-sem-data",
+    "categoria": "brasil",
+    "titulo": "Fies 2027 terá 113 mil vagas, com 79,1 mil no primeiro semestre; inscrições ainda não têm data",
+    "subtitulo": "Resolução do Comitê Gestor prevê aporte de R$ 2,73 bilhões ao fundo garantidor, mas o repasse depende de mudança na lei e o edital de inscrições ainda não foi publicado",
+    "imagem": "/images/brasil-mundo-fies-estudantes-sala-aula-20261231-1200.webp",
+    "url": "/brasil-e-mundo/fies-2027-113-mil-vagas-79-mil-primeiro-semestre-inscricoes-sem-data.html",
+    "audio": "/audios/fies-2027-113-mil-vagas-79-mil-primeiro-semestre-inscricoes-sem-data.mp3",
+    "data": "2026-12-31T12:00:00-03:00",
+    "fonte": "g1",
+    "fonte_url": "https://portal.svn.app.br/page-rss-1/i/cde7d6b07573452d30bdf0f7fdb3337c/fies-2027-tera-113-mil-vagas-e-r-27-bilhoes-em-recursos-veja-quem-pode-participar"
+  },
+  {
+    "slug": "ira-diz-pronto-guerra-trump-avalia-novos-ataques-petroleo-sobe",
+    "categoria": "mundo",
+    "titulo": "Irã diz estar “mais pronto do que nunca” para a guerra, enquanto Trump avalia novos ataques",
+    "subtitulo": "Chanceler Abbas Araghchi fez a advertência nesta quinta (31) em escola atingida no início do conflito; petróleo internacional subiu mais de 5%, para quase US$ 90 o barril",
+    "imagem": "/images/brasil-mundo-araghchi-chanceler-ira-20261231-1200.webp",
+    "url": "/brasil-e-mundo/ira-diz-pronto-guerra-trump-avalia-novos-ataques-petroleo-sobe.html",
+    "audio": "/audios/ira-diz-pronto-guerra-trump-avalia-novos-ataques-petroleo-sobe.mp3",
+    "data": "2026-12-31T12:00:00-03:00",
+    "fonte": "UOL",
+    "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ira-diz-estar-pronto-para-guerra-diante-de-possiveis-ataques-dos-eua.ghtm"
+  },
+  {
+    "slug": "trump-sanciona-lei-proibe-carros-chineses-eua-ate-2042",
+    "categoria": "economia",
+    "titulo": "Trump sanciona lei que proíbe carros chineses nos Estados Unidos até pelo menos 2042",
+    "subtitulo": "Texto permite ao Departamento de Comércio estender o veto por tempo indeterminado e amplia restrições a caminhões e ônibus pesados até 2032; Pequim criticou a medida",
+    "imagem": "/images/brasil-mundo-byd-carros-chineses-loja-20261231-1200.webp",
+    "url": "/brasil-e-mundo/trump-sanciona-lei-proibe-carros-chineses-eua-ate-2042.html",
+    "audio": "/audios/trump-sanciona-lei-proibe-carros-chineses-eua-ate-2042.mp3",
+    "data": "2026-12-31T12:00:00-03:00",
+    "fonte": "UOL Economia",
+    "fonte_url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-2042.ghtm"
+  },
+  {
     "slug": "moraes-nega-dosimetria-bolsonaro-mantem-pena-27-anos-3-meses-defesa-recorre",
     "categoria": "brasil",
     "titulo": "Moraes nega a dosimetria a Bolsonaro e mantém a pena de 27 anos e 3 meses; defesa vai recorrer",
