@@ -480,40 +480,4 @@
       <news:keywords>Meleiro, Política</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres: carro quebra dois postes na chegada da BellaTorres e Ceprag restabelece a energia</news:title>
-      <news:keywords>Passo de Torres, Cidade</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-pm-recupera-honda-biz-furtada-abandonada-sem-placas-barranca.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
-      <news:title>Araranguá: PM recupera Honda Biz furtada abandonada sem placas no bairro Barranca</news:title>
-      <news:keywords>Araranguá, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/criciuma-prf-retem-onibus-porto-velho-abs-inoperante-licenciamento-vencido.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
-      <news:title>Criciúma: PRF retém ônibus de Porto Velho que cruzou o país com freio ABS inoperante e licenciamento vencido</news:title>
-      <news:keywords>Criciúma, Trânsito</news:keywords>
-    </news:news>
-  </url>
 </urlset>
