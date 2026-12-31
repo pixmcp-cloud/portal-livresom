@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:00:00-03:00</news:publication_date>
+      <news:title>EXTRA SC — Laguna decreta emergência após vendaval afetar cerca de 5 mil famílias; decreto vale por 180 dias</news:title>
+      <news:keywords>Laguna (SC), Extra SC</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.html</loc>
     <news:news>
       <news:publication>
@@ -466,18 +478,6 @@
       <news:publication_date>2026-12-29T14:00:00-03:00</news:publication_date>
       <news:title>Torres: motociclista de 46 anos morre na BR-101 após ser atingido por veículo que fugiu</news:title>
       <news:keywords>Torres, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:43:00-03:00</news:publication_date>
-      <news:title>Meleiro: prefeito Nino transmite o cargo ao vice Jonas por 30 dias na segunda, 4 de janeiro</news:title>
-      <news:keywords>Meleiro, Política</news:keywords>
     </news:news>
   </url>
 </urlset>

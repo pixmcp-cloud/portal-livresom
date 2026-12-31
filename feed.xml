@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 31 Dec 2026 12:00:07 -0300</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 13:00:17 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>EXTRA SC — Laguna decreta emergência após vendaval afetar cerca de 5 mil famílias; decreto vale por 180 dias</title>
+<link>https://portal.livresom.com/noticias/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.html</guid>
+<pubDate>Thu, 31 Dec 2026 13:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Extra SC</category>
+<category>Laguna (SC)</category>
+<description>Temporal da noite de quarta-feira (30) destelhou casas, derrubou cerca de 50 postes e deixou entre 30 e 50 pessoas desalojadas; comunidades da Ilha estão entre as mais atingidas e números ainda são preliminares. ⏳ Validade deste alerta: decreto de situação de emergência de Laguna com validade de 180 dias a partir desta quinta-feira, 31/12/2026 (Prefeitura de Laguna, Decreto nº 7.946/2026). Depois disso, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946-20261231.webp" length="120186" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946-20261231.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Dengue em Balneário Gaivota: boletim de 31 de dezembro fecha 2026 com 59 notificações e 1 caso confirmado no município</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.html</link>
@@ -599,18 +611,6 @@
 <description>Incêndio na noite de segunda-feira (28), na marginal da BR-101 na Sanga da Toca, destruiu o ônibus que seguia para Rivera, no Uruguai; causa ainda não foi confirmada oficialmente. Um ônibus de turismo pegou fogo na noite de segunda-feira (28) na marginal da BR-101, no bairro Sanga da Toca, em Araranguá, perto da unidade da Polícia Rodoviária Federal (PRF). Segundo o 2Linhas, o veículo era da empresa Lise Turismo, levava 33 ocupantes e todos conseguiram desembarcar a tempo, sem feridos. O ônibus seguia para Rivera, no Uruguai, segundo o Diário do Transporte e o Vitrine do Sul.</description>
 <enclosure url="https://portal.livresom.com/images/ararangua-onibus-incendio-br-101-sanga-toca-20261229-limpo.webp" length="104024" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/ararangua-onibus-incendio-br-101-sanga-toca-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Pomar Cooperja reúne produtores de maracujá e pitaia em Jacinto Machado para balanço da safra 2026</title>
-<link>https://portal.livresom.com/noticias/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.html</guid>
-<pubDate>Tue, 29 Dec 2026 08:31:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Economia</category>
-<category>Jacinto Machado</category>
-<description>Encontros de final de ano nos dias 9 e 17 de dezembro, no auditório da Sede Administrativa da Cooperja, alinharam estratégias para o ciclo produtivo de 2027. O Pomar Cooperja promoveu, recentemente, dois encontros especiais de final de ano com os produtores de maracujá e de pitaia, em Jacinto Machado. As reuniões apresentaram os balanços das safras das frutas em 2026, avaliaram os resultados alcançados, compartilharam experiências e alinharam estratégias para o próximo ciclo produtivo, em 2027.</description>
-<enclosure url="https://portal.livresom.com/images/jacinto-machado-pomar-cooperja-encontro-produtores-20261229-limpo.webp" length="63740" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/jacinto-machado-pomar-cooperja-encontro-produtores-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

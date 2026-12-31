@@ -35,6 +35,56 @@
     "fixado": true
   },
   {
+    "slug": "laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946",
+    "data": "2026-12-31",
+    "hora": "13:00",
+    "imagem": "laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946-20261231.webp",
+    "img_w": 1200,
+    "img_h": 675,
+    "imagem_tipo": "ilustrativa",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 561,
+    "label": "🔴 EXTRA SC · Laguna · 31/12, 13:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.mp3",
+    "titulo": "EXTRA SC — Laguna decreta emergência após vendaval afetar cerca de 5 mil famílias; decreto vale por 180 dias",
+    "subtitulo": "Temporal da noite de quarta-feira (30) destelhou casas, derrubou cerca de 50 postes e deixou entre 30 e 50 pessoas desalojadas; comunidades da Ilha estão entre as mais atingidas e números ainda são preliminares",
+    "resumo": "Prefeitura de Laguna decretou situação de emergência por 180 dias (Decreto nº 7.946/2026) após o vendaval de quarta-feira (30) afetar cerca de 5 mil famílias, segundo levantamento preliminar municipal",
+    "cidade": "Laguna (SC)",
+    "cidade_key": "regiao",
+    "cidades_keys": [],
+    "categoria": "Extra SC",
+    "categoria_key": "extra-sc",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Rua residencial depois de vendaval, com poste caído, fios no chão, árvore arrancada e telhados destelhados, em imagem ilustrativa",
+    "fonte_nome": "SCTODODIA e Revista Única, com dados da Prefeitura de Laguna",
+    "fontes": [
+      {
+        "titulo": "SCTODODIA — Laguna decreta emergência após vendaval afetar 5 mil famílias, 31/12/2026",
+        "slug_curto": "LAGUNA2026-01"
+      },
+      {
+        "titulo": "Revista Única — possível tornado no Cabo de Santa Marta mobiliza análise da Defesa Civil após temporal em Laguna, 31/12/2026",
+        "slug_curto": "LAGUNA2026-02"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste alerta: decreto de situação de emergência de Laguna com validade de 180 dias a partir desta quinta-feira, 31/12/2026 (Prefeitura de Laguna, Decreto nº 7.946/2026). Depois disso, considere encerrado e confira a atualização mais recente.",
+      "A Prefeitura de Laguna decretou situação de emergência nesta quinta-feira (31), depois do forte temporal da noite de quarta-feira (30) que destelhou casas, derrubou árvores e postes e deixou milhares de imóveis sem energia no município do Litoral Sul catarinense. O Decreto nº 7.946/2026, assinado pelo prefeito Peterson Crippa da Silva, vale por 180 dias e autoriza a mobilização dos órgãos municipais, campanhas de arrecadação, contratação emergencial de serviços e o pedido de auxílio aos governos estadual e federal, segundo o SCTODODIA e a Revista Única.",
+      "O levantamento preliminar da administração municipal aponta cerca de 5 mil famílias afetadas direta ou indiretamente pelo vendaval, aproximadamente 50 postes danificados e entre 30 e 50 pessoas desalojadas. Há relatos de feridos e, até a divulgação desta quinta-feira, nenhuma morte registrada. Os números ainda não estão consolidados, por causa das dificuldades de comunicação provocadas pela falta de energia elétrica.",
+      "Entre as comunidades mais atingidas estão Campos Verdes, Passagem da Barra, Ipuã, Cigana, Galheta, Vila Vitória e Ponta das Pedras, incluindo a região da Ilha, conforme o levantamento municipal divulgado pelo SCTODODIA. Às 23h40 de quarta-feira (30), a Celesc contabilizava 3.377 unidades consumidoras sem energia elétrica na região atingida, segundo a Revista Única. Equipes municipais atuam com apoio do Corpo de Bombeiros Militar e da Defesa Civil Regional, que disponibilizou lonas para o atendimento emergencial das famílias.",
+      "Para quem foi atingido em Laguna, a Defesa Civil municipal disponibilizou um formulário para identificar as famílias, contabilizar os prejuízos e encaminhar as necessidades emergenciais. Em fio caído ou poste danificado, a orientação é manter distância e não tocar na rede. Em emergência, Defesa Civil pelo 199 e Corpo de Bombeiros pelo 193.",
+      "A possibilidade de tornado na região do Cabo de Santa Marta ainda depende de avaliação técnica da Defesa Civil de Santa Catarina e não está confirmada. O Portal LivreSom atualizará esta matéria assim que a Prefeitura de Laguna e a Defesa Civil divulgarem o balanço consolidado dos estragos e o restabelecimento da energia.",
+      "Por Maikon Cristian — Portal LivreSom, com informações do SCTODODIA e da Revista Única. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-iptu-2027-calendario-cobranca-1-janeiro-desconto-cota-unica",
     "data": "2026-12-23",
     "hora": "11:50",
