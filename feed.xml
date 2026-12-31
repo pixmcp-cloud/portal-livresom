@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:00:01 -0300</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 09:00:56 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Dengue em Balneário Gaivota: boletim de 31 de dezembro fecha 2026 com 59 notificações e 1 caso confirmado no município</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.html</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Saúde</category>
+<category>Balneário Gaivota</category>
+<description>Prefeitura divulgou nesta quinta-feira (31) os boletins semanais de dengue e chikungunya: nenhum óbito, 57 casos de dengue descartados e orientação de reservar 10 minutos por dia para eliminar criadouros. Balneário Gaivota fecha 2026 com 59 notificações de dengue, um caso confirmado contraído no próprio município e nenhum óbito pela doença, segundo o boletim epidemiológico semanal divulgado pela Prefeitura nesta quinta-feira, 31 de dezembro. O levantamento é o retrato oficial do ano na cidade e serve de alerta para o verão, quando o calor e a chuva favorecem a proliferação do mosquito Aedes aegypti.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes-20261231.webp" length="117578" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes-20261231.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: quinta (31) de virada com temporais, BR-101 cheia e Réveillon em Gaivota, Torres, Passo e Arroio — 31/12</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-31.html</link>
@@ -599,18 +611,6 @@
 <description>Encontros de final de ano nos dias 9 e 17 de dezembro, no auditório da Sede Administrativa da Cooperja, alinharam estratégias para o ciclo produtivo de 2027. O Pomar Cooperja promoveu, recentemente, dois encontros especiais de final de ano com os produtores de maracujá e de pitaia, em Jacinto Machado. As reuniões apresentaram os balanços das safras das frutas em 2026, avaliaram os resultados alcançados, compartilharam experiências e alinharam estratégias para o próximo ciclo produtivo, em 2027.</description>
 <enclosure url="https://portal.livresom.com/images/jacinto-machado-pomar-cooperja-encontro-produtores-20261229-limpo.webp" length="63740" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/jacinto-machado-pomar-cooperja-encontro-produtores-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Bom dia, AMESC: terça (29) com temporais de manhã e à tarde/noite em Sombrio e Balneário Gaivota e festa dos 31 anos da Gaivota — 29/12</title>
-<link>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-29.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-29.html</guid>
-<pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Serviço</category>
-<category>Sombrio</category>
-<description>Defesa Civil prevê tempo instável e risco moderado a pontualmente alto hoje, calor perto de 38°C na quarta (30) e frente fria na virada; Gaivota faz 31 anos com bolo de 31 metros às 19h30 na Terceira Avenida. ⏳ Validade deste serviço: terça-feira, 29/12/2026. A previsão da Defesa Civil de Santa Catarina nº 363/2026, das 5h de hoje, vale para hoje e os próximos dias; a festa dos 31 anos de Balneário Gaivota é hoje às 19h30, na Terceira Avenida. Depois disso, confira a atualização mais recente.</description>
-<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-29.webp" length="119932" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2026-12-29.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:00:00-03:00</news:publication_date>
+      <news:title>Dengue em Balneário Gaivota: boletim de 31 de dezembro fecha 2026 com 59 notificações e 1 caso confirmado no município</news:title>
+      <news:keywords>Balneário Gaivota, Saúde</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-31.html</loc>
     <news:news>
       <news:publication>
@@ -538,42 +550,6 @@
       <news:publication_date>2026-12-29T09:11:00-03:00</news:publication_date>
       <news:title>Bombeiros fazem limpeza preventiva nas margens do Rio Mãe Luzia, em Nova Veneza</news:title>
       <news:keywords>Nova Veneza, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-fiat-palio-vermelho-furtado-januaria-madrugada-terca-29-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: Fiat Palio vermelho é furtado na Januária na madrugada desta terça (29)</news:title>
-      <news:keywords>Sombrio, Segurança</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/ararangua-onibus-lise-turismo-pega-fogo-br-101-33-ocupantes-ilesos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:00:00-03:00</news:publication_date>
-      <news:title>Araranguá: ônibus da Lise Turismo pega fogo na BR-101 e 33 ocupantes escapam ilesos</news:title>
-      <news:keywords>Araranguá, Trânsito</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-pomar-cooperja-produtores-maracuja-pitaia-balanco-safra-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:31:00-03:00</news:publication_date>
-      <news:title>Pomar Cooperja reúne produtores de maracujá e pitaia em Jacinto Machado para balanço da safra 2026</news:title>
-      <news:keywords>Jacinto Machado, Economia</news:keywords>
     </news:news>
   </url>
 </urlset>
