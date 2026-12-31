@@ -427,16 +427,16 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 494,
-    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 08:00 de 31/12",
+    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 12:00 de 31/12",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v18.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v19.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
-    "subtitulo": "Defesa Civil, no boletim das 5h desta quinta (31), prevê temporais ganhando força à tarde e no início da noite no Litoral, com chuva cessando até a metade da noite; máximas de até 30°C",
-    "resumo": "Tempo na virada em Sombrio e Gaivota: boletim das 5h da Defesa Civil prevê temporais à tarde e no início da noite desta quinta (31), chuva cessando até a metade da noite e máximas de até 30°C — emergência: 199 e 193",
+    "subtitulo": "Defesa Civil, na atualização das 10h25 desta quinta (31), coloca o Litoral Sul entre as áreas de temporais isolados à tarde, com risco moderado; na sexta (1º), chuva intensa no Litoral",
+    "resumo": "Tempo na virada em Sombrio e Gaivota: atualização das 10h25 da Defesa Civil prevê temporais isolados no Litoral Sul na tarde desta quinta (31), risco moderado, e chuva intensa no Litoral na sexta (1º) — emergência: 199 e 193",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -539,6 +539,10 @@
       {
         "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 365/2026, 31/12/2026 às 5h",
         "slug_curto": "TEMPO2026-52"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — atualização nº 233/2026, 31/12/2026 às 10h25: temporais isolados entre quinta (31) e sexta-feira (1º)",
+        "slug_curto": "TEMPO2026-53"
       }
     ],
     "corpo": [
