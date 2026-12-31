@@ -516,40 +516,4 @@
       <news:keywords>Criciúma, Trânsito</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-verao-natureza-cachoeiras-canions-turismo-ferias.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:23:00-03:00</news:publication_date>
-      <news:title>Verão em Timbé do Sul: cachoeiras, cânions e paleotocas convidam a viver a natureza nas férias</news:title>
-      <news:keywords>Timbé do Sul, Turismo</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-73-anos-emancipacao-quarta-30-dezembro-historia-geracoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:11:00-03:00</news:publication_date>
-      <news:title>Sombrio completa 73 anos de emancipação nesta quarta-feira (30)</news:title>
-      <news:keywords>Sombrio, Cidades</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/nova-veneza-bombeiros-limpeza-preventiva-margens-rio-mae-luzia-segunda-28-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:11:00-03:00</news:publication_date>
-      <news:title>Bombeiros fazem limpeza preventiva nas margens do Rio Mãe Luzia, em Nova Veneza</news:title>
-      <news:keywords>Nova Veneza, Segurança</news:keywords>
-    </news:news>
-  </url>
 </urlset>

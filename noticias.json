@@ -35,6 +35,58 @@
     "fixado": true
   },
   {
+    "slug": "ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora",
+    "data": "2026-12-23",
+    "hora": "13:20",
+    "titulo": "Câmara de Araranguá realizará sessão solene de posse da nova Mesa Diretora na segunda-feira (4)",
+    "subtitulo": "Posse do biênio 2027-2028 será às 19h, com Paulinho Souza (MDB) na presidência; atendimento administrativo retorna em 11 de janeiro, das 7h às 13h até o dia 31",
+    "resumo": "Câmara de Araranguá empossa a Mesa Diretora 2027-2028 na segunda-feira, 4 de janeiro, às 19h: Paulinho Souza presidente, Carlos da Funerária e Neno Fontoura vices, Douglas Michels e Samuca secretários; retorno administrativo em 11/01 e sessões ordinárias em 01/02",
+    "cidade": "Araranguá",
+    "cidade_key": "ararangua",
+    "cidades_keys": [
+      "ararangua"
+    ],
+    "categoria": "Política",
+    "categoria_key": "politica",
+    "imagem": "ararangua-camara-mesa-diretora-2027-20261231-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_credito": "Mesa Diretora eleita da Câmara de Vereadores de Araranguá para o biênio 2027-2028. Foto: Câmara de Araranguá/divulgação",
+    "imagem_tipo": "foto",
+    "img_alt": "Cinco vereadores da Mesa Diretora eleita da Câmara de Araranguá posando de terno no plenário",
+    "fonte_nome": "Câmara de Vereadores de Araranguá, 31/12/2026",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "data_cat": "",
+    "data_city": "",
+    "label": "Política · Araranguá · 23/12, 13:20 · atualizado às 09:26 de 31/12",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-v2.mp3",
+    "corpo": [
+      "Atualização — 31/12/2026 hr09:26: a Câmara de Vereadores de Araranguá realizará na segunda-feira, 4 de janeiro de 2027, às 19h, sessão solene para a posse da nova Mesa Diretora, eleita para conduzir os trabalhos do Legislativo no biênio 2027-2028, informou a Câmara.",
+      "A composição eleita é formada pelo vereador Pedro Paulo de Souza, o Paulinho Souza (MDB), na presidência; José Carlos dos Santos, o Carlos da Funerária (Republicanos), como 1º vice-presidente; José Carlos da Rosa, o Neno Fontoura (PSD), como 2º vice-presidente; Douglas Michels (PP), como 1º secretário; e Samuel Duarte Nunes, o Samuca (União Brasil), como 2º secretário.",
+      "O acordo firmado entre as bancadas prevê a alternância entre Carlos da Funerária e Neno Fontoura na vice-presidência em 2028.",
+      "A Câmara está em recesso e retomará o atendimento ao público e as atividades administrativas no dia 11 de janeiro. Até 31 de janeiro, o funcionamento será em horário especial, de segunda a sexta-feira, das 7h às 13h, conforme a Portaria nº 074/2026. As sessões ordinárias de 2027 terão início em 1º de fevereiro, às 19h, no Plenário Altícimo Tournier. O histórico segue abaixo.",
+      "A Câmara de Vereadores de Araranguá terá horário especial de funcionamento entre os dias 11 e 31 de janeiro de 2027, conforme estabelece a Portaria nº 074/2026.",
+      "Durante o período, o atendimento ao público e as atividades administrativas ocorrerão de segunda a sexta-feira, das 7h às 13h.",
+      "O Legislativo está atualmente em recesso e retomará suas atividades no dia 11 de janeiro, já com o horário especial. A medida foi oficializada nesta quarta-feira (23).",
+      "No calendário legislativo de 2027, as sessões ordinárias da Câmara de Vereadores terão início no dia 1º de fevereiro, às 19h, no Plenário Altícimo Tournier.",
+      "Antes disso, no dia 4 de janeiro, às 19h, será realizada sessão solene para a posse da nova Mesa Diretora, responsável pela condução dos trabalhos legislativos no biênio 2027-2028.",
+      "A nova composição da Mesa Diretora será formada por Paulinho Souza, presidente; Carlos da Funerária, 1º vice-presidente; Neno Fontoura, 2º vice-presidente; Douglas Michels, 1º secretário; e Samuca, 2º secretário.",
+      "Redação Portal LivreSom, com informações da Câmara de Vereadores de Araranguá. Narração: repórter do Portal LivreSom."
+    ],
+    "ordem": 558,
+    "fontes": [
+      {
+        "titulo": "Câmara de Vereadores de Araranguá — sessão solene de posse da Mesa Diretora do biênio 2027-2028, segunda-feira, 4 de janeiro, às 19h",
+        "slug_curto": "CAMARAARARANGUA2026-01"
+      }
+    ]
+  },
+  {
     "slug": "balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes",
     "data": "2026-12-31",
     "hora": "09:00",
@@ -7874,48 +7926,6 @@
       "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Gaivota. Narração: repórter do Portal LivreSom."
     ],
     "ordem": 414
-  },
-  {
-    "slug": "ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora",
-    "data": "2026-12-23",
-    "hora": "13:20",
-    "titulo": "Câmara de Araranguá terá horário especial de atendimento durante o mês de janeiro",
-    "subtitulo": "De 11 a 31 de janeiro de 2027, atendimento ao público será de segunda a sexta, das 7h às 13h; posse da nova Mesa Diretora é dia 4 de janeiro",
-    "resumo": "Câmara de Araranguá define horário especial em janeiro de 2027, das 7h às 13h, e sessão solene de posse da Mesa Diretora no dia 4",
-    "cidade": "Araranguá",
-    "cidade_key": "ararangua",
-    "cidades_keys": [
-      "ararangua"
-    ],
-    "categoria": "Política",
-    "categoria_key": "politica",
-    "imagem": "ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora-20261223.webp",
-    "img_w": 1200,
-    "img_h": 675,
-    "imagem_credito": "Recepção e protocolo da Câmara de Vereadores de Araranguá. Foto: Divulgação",
-    "imagem_tipo": "foto",
-    "img_alt": "Balcão de recepção e protocolo da Câmara de Vereadores de Araranguá, com o Balcão da Cidadania ao fundo",
-    "fonte_nome": "Câmara de Vereadores de Araranguá (Portaria nº 074/2026)",
-    "fonte_url": "",
-    "destaque": false,
-    "secao": "grid",
-    "data_cat": "",
-    "data_city": "",
-    "label": "Política · Araranguá · 23/12, 13:20",
-    "autor": "Redação Portal LivreSom",
-    "autor_url": "/",
-    "autor_foto": "",
-    "audio": "ararangua-camara-horario-especial-janeiro-2027-portaria-074-posse-mesa-diretora.mp3",
-    "corpo": [
-      "A Câmara de Vereadores de Araranguá terá horário especial de funcionamento entre os dias 11 e 31 de janeiro de 2027, conforme estabelece a Portaria nº 074/2026.",
-      "Durante o período, o atendimento ao público e as atividades administrativas ocorrerão de segunda a sexta-feira, das 7h às 13h.",
-      "O Legislativo está atualmente em recesso e retomará suas atividades no dia 11 de janeiro, já com o horário especial. A medida foi oficializada nesta quarta-feira (23).",
-      "No calendário legislativo de 2027, as sessões ordinárias da Câmara de Vereadores terão início no dia 1º de fevereiro, às 19h, no Plenário Altícimo Tournier.",
-      "Antes disso, no dia 4 de janeiro, às 19h, será realizada sessão solene para a posse da nova Mesa Diretora, responsável pela condução dos trabalhos legislativos no biênio 2027-2028.",
-      "A nova composição da Mesa Diretora será formada por Paulinho Souza, presidente; Carlos da Funerária, 1º vice-presidente; Neno Fontoura, 2º vice-presidente; Douglas Michels, 1º secretário; e Samuca, 2º secretário.",
-      "Redação Portal LivreSom, com informações da Câmara de Vereadores de Araranguá. Narração: repórter do Portal LivreSom."
-    ],
-    "ordem": 413
   },
   {
     "slug": "balneario-gaivota-19-bpm-balanco-2026-32670-ocorrencias-reforco-verao",
