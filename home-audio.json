@@ -1776,8 +1776,8 @@
     "src": "/audios/reveillon-gaivota-tres-dias-v2.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
-    "seconds": 43.044,
-    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v7.mp3"
+    "seconds": 38.442,
+    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v8.mp3"
   },
   "robalo-master-torres-igor-dal-pont-52-atletas-mampituba": {
     "seconds": 110.52,
@@ -2658,5 +2658,13 @@
   "sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado": {
     "seconds": 48.995,
     "src": "/audios/sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado.mp3"
+  },
+  "torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro": {
+    "seconds": 49.556,
+    "src": "/audios/torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro.mp3"
+  },
+  "policia-civil-sc-daniel-regis-delegado-geral-marcelo-nogueira-adjunto": {
+    "seconds": 54.943,
+    "src": "/audios/policia-civil-sc-daniel-regis-delegado-geral-marcelo-nogueira-adjunto.mp3"
   }
 }
