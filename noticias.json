@@ -35,6 +35,49 @@
     "fixado": true
   },
   {
+    "slug": "garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro",
+    "data": "2027-01-01",
+    "hora": "10:00",
+    "imagem": "garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro-20270101.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 573,
+    "label": "Eventos · Balneário Arroio do Silva · 01/01, 10:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.mp3",
+    "titulo": "Garota Arroio 2027: inscrições abertas em Balneário Arroio do Silva até 15 de janeiro",
+    "subtitulo": "Concurso voltado a moradoras de 18 a 30 anos recebe inscrições no CAT até o dia 15; escolha será no dia 23 de janeiro, às 19h, no palco central, segundo a Prefeitura",
+    "resumo": "Garota Arroio 2027: inscrições abertas em Balneário Arroio do Silva de 1º a 15 de janeiro no CAT, para moradoras de 18 a 30 anos; concurso dia 23, às 19h, no palco central",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "categoria": "Eventos",
+    "categoria_key": "eventos",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Palco central de verão com passarela vazia ao entardecer, coqueiros e mar ao fundo, em imagem ilustrativa do concurso Garota Arroio 2027",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — inscrições abertas para o concurso Garota Arroio, de 1º a 15 de janeiro no CAT, concurso dia 23 de janeiro às 19h no palco central, 01/01/2027",
+        "slug_curto": "GAROTAARROIO2027-01"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste serviço: inscrições de sexta-feira, 01/01/2027, até sexta-feira, 15/01/2027, no Centro de Apoio ao Turista (CAT) de Balneário Arroio do Silva; concurso no sábado, 23/01/2027, às 19h, no palco central (Prefeitura de Balneário Arroio do Silva). Depois dessas datas, considere encerrado e confira a atualização mais recente.",
+      "Estão abertas as inscrições para o concurso Garota Arroio 2027, em Balneário Arroio do Silva. O anúncio foi feito pela Prefeitura nesta sexta-feira (1º), primeiro dia do ano, como parte da programação da temporada de verão do município.",
+      "Quem pode participar: moradoras de Balneário Arroio do Silva com idade entre 18 e 30 anos. Onde se inscrever: no Centro de Apoio ao Turista, o CAT. Quando: de 1º a 15 de janeiro. O concurso será realizado no dia 23 de janeiro, às 19h, no palco central. Para mais informações, a Prefeitura divulga o WhatsApp (48) 99637-0097.",
+      "O Garota Arroio integra o calendário de verão do município, que segue com atrações na orla e na praça central ao longo de janeiro, depois da Festa da Virada que movimentou a cidade na chegada de 2027. O Portal LivreSom atualizará esta matéria com o resultado do concurso no dia 23 de janeiro.",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "bom-dia-amesc-2027-01-01",
     "data": "2027-01-01",
     "hora": "06:00",

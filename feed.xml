@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 01 Jan 2027 06:07:10 -0300</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:01:01 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Garota Arroio 2027: inscrições abertas em Balneário Arroio do Silva até 15 de janeiro</title>
+<link>https://portal.livresom.com/noticias/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.html</guid>
+<pubDate>Fri, 01 Jan 2027 10:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Eventos</category>
+<category>Balneário Arroio do Silva</category>
+<description>Concurso voltado a moradoras de 18 a 30 anos recebe inscrições no CAT até o dia 15; escolha será no dia 23 de janeiro, às 19h, no palco central, segundo a Prefeitura. ⏳ Validade deste serviço: inscrições de sexta-feira, 01/01/2027, até sexta-feira, 15/01/2027, no Centro de Apoio ao Turista (CAT) de Balneário Arroio do Silva; concurso no sábado, 23/01/2027, às 19h, no palco central (Prefeitura de Balneário Arroio do Silva). Depois dessas datas, considere encerrado e confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro-20270101.webp" length="99314" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro-20270101.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Bom dia, AMESC: sexta (1º) de Ano-Novo com virada lotada na orla, manhã de praia e temporal à tarde em Sombrio e Gaivota — 01/01</title>
 <link>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-01.html</link>
@@ -599,18 +611,6 @@
 <description>Acidente foi no início da madrugada desta terça-feira (29), no km 9; uma pista do sentido sul ficou bloqueada para o levantamento da perícia e foi liberada por volta das 6h15. Um motociclista de 46 anos, natural de Torres, morreu em um acidente no início da madrugada desta terça-feira (29), no km 9 da BR-101, em Torres, no Litoral Norte gaúcho. Segundo a Polícia Rodoviária Federal, a PRF, a ocorrência começou com uma colisão entre a motocicleta e um veículo ainda não identificado, cujo condutor deixou o local sem prestar socorro.</description>
 <enclosure url="https://portal.livresom.com/images/torres-br-101-motociclista-km-9-20261229-limpo.webp" length="111028" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/torres-br-101-motociclista-km-9-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Meleiro: prefeito Nino transmite o cargo ao vice Jonas por 30 dias na segunda, 4 de janeiro</title>
-<link>https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/meleiro-transmissao-cargo-prefeito-nino-vice-jonas-30-dias-4-janeiro.html</guid>
-<pubDate>Tue, 29 Dec 2026 12:43:00 -0300</pubDate>
-<dc:creator>Redação Portal LivreSom</dc:creator>
-<category>Política</category>
-<category>Meleiro</category>
-<description>Solenidade aberta à comunidade será às 10h, no Gabinete do Prefeito; Anderson Scarduelli (PL) passa temporariamente o comando do Executivo a Jonas Costa Ostetto (Progressistas). O prefeito de Meleiro, Anderson Scarduelli, o Nino, do PL, transmite temporariamente o cargo ao vice-prefeito Jonas Costa Ostetto, do Progressistas, que ficará à frente da Prefeitura pelos próximos 30 dias.</description>
-<enclosure url="https://portal.livresom.com/images/meleiro-transmissao-cargo-convite-20261229-limpo.webp" length="84806" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/meleiro-transmissao-cargo-convite-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

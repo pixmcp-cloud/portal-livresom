@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:00:00-03:00</news:publication_date>
+      <news:title>Garota Arroio 2027: inscrições abertas em Balneário Arroio do Silva até 15 de janeiro</news:title>
+      <news:keywords>Balneário Arroio do Silva, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-01.html</loc>
     <news:news>
       <news:publication>
@@ -322,18 +334,6 @@
       <news:publication_date>2026-12-30T11:00:00-03:00</news:publication_date>
       <news:title>Meleiro: coleta de lixo na quinta-feira (31) começa às 10h; veja o horário especial da véspera de Ano Novo</news:title>
       <news:keywords>Meleiro, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/jacinto-machado-homologa-destinacao-final-lixo-veolia-icara-458-mil.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:00:00-03:00</news:publication_date>
-      <news:title>Jacinto Machado homologa destino final do lixo da cidade por R$ 458,25 mil; veja a empresa vencedora</news:title>
-      <news:keywords>Jacinto Machado, Cidade</news:keywords>
     </news:news>
   </url>
 </urlset>
