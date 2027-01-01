@@ -1,31 +1,100 @@
 {
- "atualizado_em": "2026-12-31T07:55:00-03:00",
+ "atualizado_em": "2027-01-01T07:55:00-03:00",
  "competicoes": [
   {
    "jogos": [
     {
-     "canal": "Canal GOAT (YouTube)",
-     "detalhe": "17ª rodada",
-     "estadio": "Dammam (Arábia Saudita)",
-     "horario": "10:10",
-     "mandante": "Al-Ettifaq",
+     "canal": "Sem transmissão confirmada no Brasil",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "09:50",
+     "mandante": "Abha",
      "status": "agendado",
-     "visitante": "Al-Fayha"
+     "visitante": "Al-Fateh"
     },
     {
-     "canal": "Canal GOAT (YouTube) e sportv",
-     "detalhe": "17ª rodada · principal do dia",
-     "estadio": "Prince Abdullah Al-Faisal · Jeddah (Arábia Saudita)",
-     "horario": "14:00",
-     "mandante": "Al-Ittihad",
+     "canal": "Canal GOAT, XSports e BandSports",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "11:00",
+     "mandante": "NEOM",
      "status": "agendado",
-     "visitante": "Al-Taawoun"
+     "visitante": "Al-Ahli"
+    },
+    {
+     "canal": "Band, BandSports, Canal GOAT e XSports",
+     "detalhe": "Dérbi de Riad · principal do dia",
+     "estadio": "",
+     "horario": "13:30",
+     "mandante": "Al-Nassr",
+     "status": "agendado",
+     "visitante": "Al-Hilal"
     }
    ],
    "nome": "Campeonato Saudita · Saudi Pro League"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "ESPN e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "17:00",
+     "mandante": "Leeds United",
+     "status": "agendado",
+     "visitante": "Everton"
+    }
+   ],
+   "nome": "Premier League · Inglaterra"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "09:30",
+     "mandante": "Millwall",
+     "status": "agendado",
+     "visitante": "Wolverhampton"
+    },
+    {
+     "canal": "ESPN e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "14:30",
+     "mandante": "Burnley",
+     "status": "agendado",
+     "visitante": "Sheffield United"
+    }
+   ],
+   "nome": "Championship · Inglaterra (2ª divisão)"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "YouTube da A-Leagues",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "01:00",
+     "mandante": "Auckland FC",
+     "status": "agendado",
+     "visitante": "Adelaide United"
+    },
+    {
+     "canal": "YouTube da A-Leagues",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "05:00",
+     "mandante": "Western Sydney Wanderers",
+     "status": "agendado",
+     "visitante": "Macarthur FC"
+    }
+   ],
+   "nome": "A-League · Austrália"
   }
  ],
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -53,8 +122,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "Canal GOAT (oficial da transmissão) e agenda esportiva de 31/12/2026",
- "fonte_url": "https://canalgoat.com.br/noticias/liga-saudita/saudi-pro-league-fecha-2026-com-al-ettifaq-x-al-fayha-e-al-ittihad-x-al-taawoun-na-quinta-feira.html",
+ "fonte": "Agenda esportiva de 01/01/2027 (Trivela e guias de onde assistir, conferidos entre si)",
+ "fonte_url": "https://trivela.com.br/onde-assistir/futebol-ao-vivo-os-jogos-de-hoje-na-tv/",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
