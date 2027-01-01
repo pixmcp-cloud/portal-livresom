@@ -4242,6 +4242,54 @@
       "materia": "balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas",
       "titulo": "Prefeitura de Balneário Arroio do Silva — inscrições abertas para o II Torneio de Arremesso de Tarrafa, 31 de janeiro às 9h na Orla Central",
       "url": "https://arroiodosilva.sc.gov.br/calendario-oficial-2026-2027/"
+    },
+    "TEMPO2027-03": {
+      "titulo": "Defesa Civil de Santa Catarina — alerta moderado nº 206868/2027, enviado em 01/01/2027 às 15h55, válido até as 20h55: temporais isolados no Litoral Sul",
+      "url": "https://recebiumalerta.uape.com.br/sc/alerta-moderado-de-tempestade-local-convectiva-206868-2027",
+      "materia": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo",
+      "criado": "2027-01-01"
+    },
+    "FINANCEIRO2027-01": {
+      "titulo": "Bora Investir/B3 — Ibovespa e dólar no último pregão de 2026 (30/12)",
+      "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-fica-perto-da-estabilidade-no-ultimo-pregao-do-ano-e-fecha-2026-com-valorizacao-de-471-dolar-vai-a-r-572/",
+      "materia": "financeiro-1-janeiro-2027-feriado-sem-pregao-dolar-573-salario-minimo-1743-petroleo-90",
+      "criado": "2027-01-01"
+    },
+    "FINANCEIRO2027-02": {
+      "titulo": "Banco Central — cotações PTAX de 30/12/2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/cotacoesmoedas?modalAberto=ptax-aviso",
+      "materia": "financeiro-1-janeiro-2027-feriado-sem-pregao-dolar-573-salario-minimo-1743-petroleo-90",
+      "criado": "2027-01-01"
+    },
+    "FINANCEIRO2027-03": {
+      "titulo": "Febraban e B3 — bancos e bolsa fechados no feriado, volta em 4/01",
+      "url": "https://arenadodinheiro.com.br/noticias/banco-abre-dia-2-de-janeiro-2027/",
+      "materia": "financeiro-1-janeiro-2027-feriado-sem-pregao-dolar-573-salario-minimo-1743-petroleo-90",
+      "criado": "2027-01-01"
+    },
+    "FINANCEIRO2027-04": {
+      "titulo": "Times Brasil/CNBC — salário mínimo de R$ 1.743 em 2027",
+      "url": "https://timesbrasil.com.br/brasil/salario-minimo-sobe-para-r-1-743-em-2027-veja-o-que-muda-nos-beneficios/",
+      "materia": "financeiro-1-janeiro-2027-feriado-sem-pregao-dolar-573-salario-minimo-1743-petroleo-90",
+      "criado": "2027-01-01"
+    },
+    "FINANCEIRO2027-05": {
+      "titulo": "Bora Investir/B3 e Agência Brasil — Caged de novembro de 2026",
+      "url": "https://borainvestir.b3.com.br/noticias/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo/",
+      "materia": "financeiro-1-janeiro-2027-feriado-sem-pregao-dolar-573-salario-minimo-1743-petroleo-90",
+      "criado": "2027-01-01"
+    },
+    "FINANCEIRO2027-06": {
+      "titulo": "MetalAPI — fechamento de petróleo, ouro e Bitcoin em 31/12/2026",
+      "url": "https://metalapi.com/pt/news/metals-market-close-december-31-2026",
+      "materia": "financeiro-1-janeiro-2027-feriado-sem-pregao-dolar-573-salario-minimo-1743-petroleo-90",
+      "criado": "2027-01-01"
+    },
+    "FINANCEIRO2027-07": {
+      "titulo": "FGV e IBGE — IGP-M de dezembro e IPCA até novembro de 2026",
+      "url": "https://www.soleoconsultoria.com.br/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/",
+      "materia": "financeiro-1-janeiro-2027-feriado-sem-pregao-dolar-573-salario-minimo-1743-petroleo-90",
+      "criado": "2027-01-01"
     }
   }
 }

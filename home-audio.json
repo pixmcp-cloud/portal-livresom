@@ -307,6 +307,10 @@
     "seconds": 69.466,
     "src": "/audios/balneario-arroio-silva-empresa-retorna-concluir-pavilhao-farroupilha-obra-1-28-milhao.mp3"
   },
+  "balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas": {
+    "seconds": 44.523,
+    "src": "/audios/balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.mp3"
+  },
   "balneario-arroio-silva-leva-e-traz-sem-atendimento-natal-ano-novo": {
     "seconds": 83.376,
     "src": "/audios/balneario-arroio-silva-leva-e-traz-sem-atendimento-natal-ano-novo.mp3"
@@ -402,6 +406,10 @@
   "balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias": {
     "seconds": 42.5,
     "src": "/audios/balneario-gaivota-farmacias-antonelli-nova-unidade-avenida-interpraias.mp3"
+  },
+  "balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida": {
+    "seconds": 42.823,
+    "src": "/audios/balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida.mp3"
   },
   "balneario-gaivota-furgao-adaptado-transporte-animais-contrato-23-2026": {
     "seconds": 114.02,
@@ -582,6 +590,10 @@
   "bom-dia-amesc-2026-12-31": {
     "seconds": 125.59,
     "src": "/audios/bom-dia-amesc-2026-12-31.mp3"
+  },
+  "bom-dia-amesc-2027-01-01": {
+    "seconds": 97.636,
+    "src": "/audios/bom-dia-amesc-2027-01-01.mp3"
   },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
@@ -1054,6 +1066,10 @@
   "gaivota-31-anos-tres-dias-festa": {
     "seconds": 34.04,
     "src": "/audios/gaivota-31-anos-tres-dias-festa.mp3"
+  },
+  "garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro": {
+    "seconds": 51.51,
+    "src": "/audios/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.mp3"
   },
   "geovana-benedet-zanette-presidente-camara-criciuma-2027-mesa-diretora": {
     "seconds": 75.247,
@@ -2004,8 +2020,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 76.964,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v20.mp3"
+    "seconds": 84.869,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v22.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2674,21 +2690,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "bom-dia-amesc-2027-01-01": {
-    "seconds": 97.636,
-    "src": "/audios/bom-dia-amesc-2027-01-01.mp3"
-  },
-  "garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro": {
-    "seconds": 51.51,
-    "src": "/audios/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.mp3"
-  },
-  "balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida": {
-    "seconds": 42.823,
-    "src": "/audios/balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida.mp3"
-  },
-  "balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas": {
-    "seconds": 44.523,
-    "src": "/audios/balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.mp3"
   }
 }

@@ -1145,16 +1145,16 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 494,
-    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 12:00 de 01/01",
+    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 19:00 de 01/01",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v21.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v22.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
     "subtitulo": "Defesa Civil, na atualização das 10h25 desta quinta (31), coloca o Litoral Sul entre as áreas de temporais isolados à tarde, com risco moderado; na sexta (1º), chuva intensa no Litoral",
-    "resumo": "Tempo em Sombrio e Balneário Gaivota: Defesa Civil, no aviso nº 001/2027 das 10h desta sexta (1º), prevê chuva intensa e persistente da noite de hoje ao sábado (2), com risco moderado a alto de alagamentos no Litoral Sul; aviso amarelo do INMET até as 23h59 — emergência: 199 e 193",
+    "resumo": "Tempo em Sombrio e Balneário Gaivota: Defesa Civil mantém alerta moderado de temporais isolados no Litoral Sul até as 20h55 desta sexta-feira (1º), com raios, rajadas de vento, granizo e alagamentos pontuais; à noite, chuva intensa e persistente no litoral, podendo seguir no sábado (2) — emergência: 199 e 193",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -1265,6 +1265,10 @@
       {
         "titulo": "Defesa Civil de Santa Catarina — previsão para os próximos 5 dias nº 001/2027, 01/01/2027 às 5h: temporais isolados e risco moderado a pontualmente alto nesta sexta-feira (1º)",
         "slug_curto": "TEMPO2027-01"
+      },
+      {
+        "titulo": "Defesa Civil de Santa Catarina — alerta moderado nº 206868/2027, enviado em 01/01/2027 às 15h55, válido até as 20h55: temporais isolados no Litoral Sul",
+        "slug_curto": "TEMPO2027-03"
       }
     ],
     "corpo": [
