@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:32:00-03:00</news:publication_date>
+      <news:title>Festa continua em Balneário Gaivota nesta sexta (1º) com Primeira Dama e Hugo Oliveira às 21h</news:title>
+      <news:keywords>Balneário Gaivota, Eventos</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.html</loc>
     <news:news>
       <news:publication>

@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 01 Jan 2027 12:06:45 -0300</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:33:42 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Festa continua em Balneário Gaivota nesta sexta (1º) com Primeira Dama e Hugo Oliveira às 21h</title>
+<link>https://portal.livresom.com/noticias/balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida.html</guid>
+<pubDate>Fri, 01 Jan 2027 13:32:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Eventos</category>
+<category>Balneário Gaivota</category>
+<description>Depois da virada, programação de verão segue no palco da Terceira Avenida, ao lado da Praça de Alimentação. A festa continua em Balneário Gaivota nesta sexta-feira, 1º de janeiro, depois da virada de ano. A programação de verão segue a partir das 21h, no palco da Terceira Avenida, ao lado da Praça de Alimentação, informou a Prefeitura.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-gaivota-verao-1-janeiro-primeira-dama-hugo-oliveira-cartaz-20270101-limpo.webp" length="142774" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-gaivota-verao-1-janeiro-primeira-dama-hugo-oliveira-cartaz-20270101-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Garota Arroio 2027: inscrições abertas em Balneário Arroio do Silva até 15 de janeiro</title>
 <link>https://portal.livresom.com/noticias/garota-arroio-2027-inscricoes-abertas-balneario-arroio-silva-15-janeiro.html</link>
@@ -599,18 +611,6 @@
 <description>Nota oficial desta terça-feira (29) diz que o local tinha alvarás, que a manutenção interna cabe ao proprietário ou permissionário e que a retomada depende de Laudo Técnico Elétrico com ART. A Prefeitura de Balneário Gaivota determinou a interdição imediata do estabelecimento licenciado onde ocorreu o incidente elétrico relatado no domingo (27), quando um casal relatou ter levado um choque ao encostar em um trailer de quiosque na praia. A medida foi anunciada nesta terça-feira (29) em nota de esclarecimento dos setores de Fiscalização e Vigilância Sanitária.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-gaivota-estabelecimento-interditado-incidente-eletrico-20261229-limpo.webp" length="109120" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-gaivota-estabelecimento-interditado-incidente-eletrico-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Torres: motociclista de 46 anos morre na BR-101 após ser atingido por veículo que fugiu</title>
-<link>https://portal.livresom.com/noticias/torres-motociclista-46-anos-morre-br-101-veiculo-fugiu-km-9.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/torres-motociclista-46-anos-morre-br-101-veiculo-fugiu-km-9.html</guid>
-<pubDate>Tue, 29 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Trânsito</category>
-<category>Torres</category>
-<description>Acidente foi no início da madrugada desta terça-feira (29), no km 9; uma pista do sentido sul ficou bloqueada para o levantamento da perícia e foi liberada por volta das 6h15. Um motociclista de 46 anos, natural de Torres, morreu em um acidente no início da madrugada desta terça-feira (29), no km 9 da BR-101, em Torres, no Litoral Norte gaúcho. Segundo a Polícia Rodoviária Federal, a PRF, a ocorrência começou com uma colisão entre a motocicleta e um veículo ainda não identificado, cujo condutor deixou o local sem prestar socorro.</description>
-<enclosure url="https://portal.livresom.com/images/torres-br-101-motociclista-km-9-20261229-limpo.webp" length="111028" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/torres-br-101-motociclista-km-9-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
