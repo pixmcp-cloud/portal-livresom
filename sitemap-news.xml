@@ -312,28 +312,4 @@
       <news:keywords>Balneário Rincão, Turismo</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-feira-artesanato-praca-getulio-vargas-30-dezembro-3-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T11:00:00-03:00</news:publication_date>
-      <news:title>Torres: Feira de Artesanato vai de hoje (30) a domingo (3) na Praça Getúlio Vargas; veja os horários</news:title>
-      <news:keywords>Torres, Eventos</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/meleiro-coleta-lixo-quinta-31-dezembro-horario-especial-10h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T11:00:00-03:00</news:publication_date>
-      <news:title>Meleiro: coleta de lixo na quinta-feira (31) começa às 10h; veja o horário especial da véspera de Ano Novo</news:title>
-      <news:keywords>Meleiro, Serviço</news:keywords>
-    </news:news>
-  </url>
 </urlset>
