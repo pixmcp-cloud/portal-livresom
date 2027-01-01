@@ -228,28 +228,4 @@
       <news:keywords>Balneário Arroio do Silva, Cidade</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/torres-prefeito-delci-dimer-recebe-comitiva-cpsinos-consorcio-vale-sinos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T17:00:00-03:00</news:publication_date>
-      <news:title>Torres: prefeito Delci Dimer recebe comitiva do CPSinos para troca de experiências de gestão</news:title>
-      <news:keywords>Torres, Política</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/timbe-do-sul-saude-balanco-dezembro-encerra-30-retorna-4-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:14:00-03:00</news:publication_date>
-      <news:title>Saúde de Timbé do Sul encerra dezembro com balanço de atendimentos e retorna em 4 de janeiro</news:title>
-      <news:keywords>Timbé do Sul, Saúde</news:keywords>
-    </news:news>
-  </url>
 </urlset>
