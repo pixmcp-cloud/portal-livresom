@@ -1,5 +1,41 @@
 [
   {
+    "slug": "mei-dividas-previdencia-perdoadas-automaticamente-1-janeiro-2027",
+    "categoria": "brasil",
+    "titulo": "MEI: dívidas de Previdência são perdoadas automaticamente a partir desta sexta (1º)",
+    "subtitulo": "Remissão vale para débitos vencidos até 13 de outubro de 2026, sem pedido nem taxa; orientação é conferir a baixa no Portal Regularize até 10 de janeiro",
+    "imagem": "/images/brasil-mundo-mei-pequeno-negocio-20270101-0900.webp",
+    "url": "/brasil-e-mundo/mei-dividas-previdencia-perdoadas-automaticamente-1-janeiro-2027.html",
+    "audio": "/audios/mei-dividas-previdencia-perdoadas-automaticamente-1-janeiro-2027.mp3",
+    "data": "2027-01-01T09:00:00-03:00",
+    "fonte": "Agência Brasil",
+    "fonte_url": "https://correiopetropolitano.com.br/2027/01/01/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta/"
+  },
+  {
+    "slug": "uniao-europeia-proibe-gas-liquefeito-russo-contratos-longo-prazo-1-janeiro-2027",
+    "categoria": "mundo",
+    "titulo": "União Europeia proíbe de vez o gás liquefeito russo, inclusive dos contratos de longo prazo",
+    "subtitulo": "Proibição completa entra em vigor nesta sexta (1º); gás por gasoduto segue permitido até 30 de setembro de 2027",
+    "imagem": "/images/brasil-mundo-navio-gnl-terminal-20270101-0900.webp",
+    "url": "/brasil-e-mundo/uniao-europeia-proibe-gas-liquefeito-russo-contratos-longo-prazo-1-janeiro-2027.html",
+    "audio": "/audios/uniao-europeia-proibe-gas-liquefeito-russo-contratos-longo-prazo-1-janeiro-2027.mp3",
+    "data": "2027-01-01T09:00:00-03:00",
+    "fonte": "EU Insider",
+    "fonte_url": "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027"
+  },
+  {
+    "slug": "lci-lca-novas-aplicacoes-pagam-imposto-renda-5-por-cento-2027",
+    "categoria": "economia",
+    "titulo": "LCI e LCA novas passam a pagar Imposto de Renda de 5% a partir desta sexta (1º)",
+    "subtitulo": "Alíquota fixa incide só sobre o rendimento de aplicações feitas em 2027; títulos de até 31 de dezembro de 2026 seguem isentos até o vencimento",
+    "imagem": "/images/brasil-mundo-aplicativo-renda-fixa-20270101-0900.webp",
+    "url": "/brasil-e-mundo/lci-lca-novas-aplicacoes-pagam-imposto-renda-5-por-cento-2027.html",
+    "audio": "/audios/lci-lca-novas-aplicacoes-pagam-imposto-renda-5-por-cento-2027.mp3",
+    "data": "2027-01-01T09:00:00-03:00",
+    "fonte": "Bora Investir (B3)",
+    "fonte_url": "http://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/"
+  },
+  {
     "slug": "gasolina-desoneracao-prorrogada-31-janeiro-desconto-cai-079-litro",
     "categoria": "economia",
     "titulo": "Gasolina: governo prorroga desoneração até 31 de janeiro, mas desconto cai para R$ 0,79 por litro",
