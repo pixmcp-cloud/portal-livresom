@@ -260,8 +260,8 @@
     "src": "/audios/arroio-do-silva-tarifa-agua-pode-subir-26-17.mp3"
   },
   "arroio-silva-reveillon-jonas-thiago": {
-    "seconds": 61.207,
-    "src": "/audios/arroio-silva-reveillon-jonas-thiago-v2.mp3"
+    "seconds": 28.414,
+    "src": "/audios/arroio-silva-reveillon-jonas-thiago-v3.mp3"
   },
   "arvore-croche-passo-torres": {
     "seconds": 22.56,
@@ -318,6 +318,10 @@
   "balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon": {
     "seconds": 75.064,
     "src": "/audios/balneario-arroio-silva-praia-movimentada-ultimo-fim-semana-ano-programacao-aniversario-reveillon.mp3"
+  },
+  "balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro": {
+    "seconds": 53.325,
+    "src": "/audios/balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro.mp3"
   },
   "balneario-camboriu-agrotaigo-assalto-casa-estaleirinho-policia-militar-27-dezembro": {
     "seconds": 113.491,
@@ -450,6 +454,10 @@
   "balneario-gaivota-praiano-futsal-futebol-areia-janeiro-2027": {
     "seconds": 164.038,
     "src": "/audios/balneario-gaivota-praiano-futsal-futebol-areia-janeiro-2027.mp3"
+  },
+  "balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027": {
+    "seconds": 59.178,
+    "src": "/audios/balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027.mp3"
   },
   "balneario-gaivota-prefeitura-atendimento-normal-segunda-28-feriado-emancipacao-29-dezembro": {
     "seconds": 53.329,
@@ -658,6 +666,10 @@
   "celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942": {
     "seconds": 48.46,
     "src": "/audios/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.mp3"
+  },
+  "celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954": {
+    "seconds": 54.998,
+    "src": "/audios/celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954.mp3"
   },
   "celesc-sul-sc-vendavais-23-26-dezembro-15-mil-37-mil-unidades-sem-luz": {
     "seconds": 53.247,
@@ -1207,6 +1219,10 @@
     "seconds": 63.844,
     "src": "/audios/kiria-finger-garcia-secretaria-desenvolvimento-social-arroio-silva.mp3"
   },
+  "laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946": {
+    "seconds": 83.893,
+    "src": "/audios/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.mp3"
+  },
   "lei-sombrio-nomes-placas-inauguracao-obras-publicas": {
     "seconds": 50.2,
     "src": "/audios/lei-sombrio-nomes-placas-inauguracao-obras-publicas.mp3"
@@ -1615,6 +1631,10 @@
     "seconds": 97.6,
     "src": "/audios/policia-civil-roubos-residencias-criciuma-suspeito-preso.mp3"
   },
+  "policia-civil-sc-daniel-regis-delegado-geral-marcelo-nogueira-adjunto": {
+    "seconds": 54.943,
+    "src": "/audios/policia-civil-sc-daniel-regis-delegado-geral-marcelo-nogueira-adjunto.mp3"
+  },
   "policia-federal-prende-investigado-sombrio-estupro-vulneravel": {
     "seconds": 86.196,
     "src": "/audios/policia-federal-prende-investigado-sombrio-estupro-vulneravel.mp3"
@@ -1776,8 +1796,8 @@
     "src": "/audios/reveillon-gaivota-tres-dias-v2.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
-    "seconds": 35.087,
-    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v9.mp3"
+    "seconds": 32.898,
+    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v10.mp3"
   },
   "robalo-master-torres-igor-dal-pont-52-atletas-mampituba": {
     "seconds": 110.52,
@@ -2019,6 +2039,10 @@
     "seconds": 74.724,
     "src": "/audios/sombrio-caps-aniversario-paciente-rock-vinil-cuidado.mp3"
   },
+  "sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado": {
+    "seconds": 48.995,
+    "src": "/audios/sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado.mp3"
+  },
   "sombrio-chamada-publica-agricultura-familiar-merenda-escolar": {
     "seconds": 62.6,
     "src": "/audios/sombrio-chamada-publica-agricultura-familiar-merenda-escolar.mp3"
@@ -2126,6 +2150,10 @@
   "sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h": {
     "seconds": 36.172,
     "src": "/audios/sombrio-manutencao-emergencial-agua-guarita-sao-pedro-sao-francisco-normalizacao-17h.mp3"
+  },
+  "sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro": {
+    "seconds": 49.425,
+    "src": "/audios/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro.mp3"
   },
   "sombrio-orcamento-2027-196-milhoes-saude-41-milhoes": {
     "seconds": 147.926,
@@ -2374,6 +2402,10 @@
   "torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao": {
     "seconds": 68.471,
     "src": "/audios/torres-fiscaliza-15-quiosques-calcadao-praia-grande-verao.mp3"
+  },
+  "torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro": {
+    "seconds": 49.556,
+    "src": "/audios/torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro.mp3"
   },
   "torres-formatura-bombeiro-mirim-santa-rita-manoel-oliveira-carneiro": {
     "seconds": 86.469,
@@ -2642,37 +2674,5 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
-  },
-  "laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946": {
-    "seconds": 83.893,
-    "src": "/audios/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.mp3"
-  },
-  "sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro": {
-    "seconds": 49.425,
-    "src": "/audios/sombrio-manutencao-emergencial-agua-seis-bairros-normalizacao-15h-31-dezembro.mp3"
-  },
-  "balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro": {
-    "seconds": 53.325,
-    "src": "/audios/balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro.mp3"
-  },
-  "sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado": {
-    "seconds": 48.995,
-    "src": "/audios/sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado.mp3"
-  },
-  "torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro": {
-    "seconds": 49.556,
-    "src": "/audios/torres-fiscalizacao-venda-fogos-estampido-proibido-virada-31-dezembro.mp3"
-  },
-  "policia-civil-sc-daniel-regis-delegado-geral-marcelo-nogueira-adjunto": {
-    "seconds": 54.943,
-    "src": "/audios/policia-civil-sc-daniel-regis-delegado-geral-marcelo-nogueira-adjunto.mp3"
-  },
-  "balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027": {
-    "seconds": 59.178,
-    "src": "/audios/balneario-gaivota-prefeito-kekinha-retrospectiva-2026-desafios-entregas-compromisso-2027.mp3"
-  },
-  "celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954": {
-    "seconds": 54.998,
-    "src": "/audios/celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954.mp3"
   }
 }
