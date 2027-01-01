@@ -2,6 +2,16 @@
  "artigos": [
   {
    "autor": "pimentel",
+   "numero": 8,
+   "slug": "coluna-4804b5d3bb3f683c536eb4adb9bf0831",
+   "titulo": "Que o sucesso te acompanhe em 2027",
+   "subtitulo": "Hoje muita gente vai lhe desejar feliz ano novo, saúde, paz, felicidade e talvez sucesso.",
+   "data": "2027-01-01",
+   "foto": "images/pimentel-coluna-4804b5d3bb3f683c536eb4adb9bf0831.jpg",
+   "url": "https://portal.livresom.com/pimentel/coluna-4804b5d3bb3f683c536eb4adb9bf0831.html"
+  },
+  {
+   "autor": "pimentel",
    "numero": 7,
    "slug": "coluna-15cbc8242f13b02faa172ef3508786e1",
    "titulo": "Kekinha nos braços do povo!",
