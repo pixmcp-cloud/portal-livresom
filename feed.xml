@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 31 Dec 2026 22:59:50 -0300</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:07:10 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: sexta (1º) de Ano-Novo com virada lotada na orla, manhã de praia e temporal à tarde em Sombrio e Gaivota — 01/01</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-01.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-01.html</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Gaivota, Arroio do Silva e Torres receberam 2027 com multidão mesmo com chuva; Defesa Civil prevê manhã firme e temporais a partir do início da tarde, e a BR-101 Sul tem pico de movimento hoje. ⏳ Validade deste serviço: sexta-feira, 01/01/2027. O quadro do tempo segue os boletins da Defesa Civil de Santa Catarina nº 365/2026 e a atualização nº 233/2026, ambos de quinta-feira (31), e o aviso amarelo de tempestade do INMET para esta sexta-feira (1º). Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2027-01-01.webp" length="108606" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2027-01-01.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Celesc registra 576 unidades sem energia na Regional Criciúma; 313 em Balneário Gaivota na noite de Réveillon</title>
 <link>https://portal.livresom.com/noticias/celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954.html</link>
@@ -332,7 +344,7 @@
 <dc:creator>Maikon Cristian</dc:creator>
 <category>Eventos</category>
 <category>Balneário Arroio do Silva</category>
-<description>Quinta (31), gratuito na área central: Jonas &amp; Thiago às 21h30, fogos em quatro pontos às 23h59 e Banda Matusa às 00h20; lei municipal proíbe fogos com estampido. Atualização — 30/12 às 10:43: Balneário Arroio do Silva se prepara para receber milhares de pessoas na chegada de 2027. A programação do Réveillon, nesta quinta-feira (31), é gratuita, acontece na área central e inicia às 21h30 com o show de Jonas &amp; Thiago, no palco principal. Às 23h59, o espetáculo pirotécnico anuncia a chegada do novo ano e, às 00h20, a Banda Matusa assume o palco para continuar a festa, segundo a Prefeitura. O espetáculo de fogos seguirá a legislação municipal e estadual, com efeitos visuais coloridos e limite de ruído de até 100 decibéis. O show de luzes acontece em quatro pontos: Centro, Plataforma, Jardim Atlântico e Praia da Caçamba. A programação de verão é realizada pela Prefeitura, por meio da Secretaria de Turismo, com patrocínio de Rede Furnas, De Bem Tintas, Unesc, Sicredi e Salvetti Atacadista. A Administração Municipal reforça a Lei Municipal nº 1.214, sancionada em 28 de abril de 2026, que proíbe o uso, a queima, a soltura e a comercialização de fogos de artifício e artefatos pirotécnicos que produzam estampido no município. A orientação é colaborar para uma celebração mais tranquila, inclusiva e respeitosa com as pessoas e os animais. A programação completa está nos cards abaixo.</description>
+<description>Quinta (31), gratuito na área central: Jonas &amp; Thiago às 21h30, fogos em quatro pontos às 23h59 e Banda Matusa às 00h20; lei municipal proíbe fogos com estampido. Atualização — 01/01/2027 hr06:00: Balneário Arroio do Silva recebeu 2027 em clima de festa. Segundo a Prefeitura, mesmo com chuva, moradores, turistas e visitantes marcaram presença na Festa da Virada, que movimentou a praça central e a orla, com os shows da programação já publicada nesta matéria — Jonas &amp; Thiago a partir das 21h30, fogos às 23h59 e Banda Matusa a partir das 00h20. Sem intercorrência relatada até o início desta manhã.</description>
 <enclosure url="https://portal.livresom.com/images/balneario-arroio-silva-reveillon-fogos-multidao-20261230-limpo.webp" length="185206" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/balneario-arroio-silva-reveillon-fogos-multidao-20261230-limpo.webp" medium="image" type="image/webp"/>
 </item>
@@ -599,18 +611,6 @@
 <description>Solenidade aberta à comunidade será às 10h, no Gabinete do Prefeito; Anderson Scarduelli (PL) passa temporariamente o comando do Executivo a Jonas Costa Ostetto (Progressistas). O prefeito de Meleiro, Anderson Scarduelli, o Nino, do PL, transmite temporariamente o cargo ao vice-prefeito Jonas Costa Ostetto, do Progressistas, que ficará à frente da Prefeitura pelos próximos 30 dias.</description>
 <enclosure url="https://portal.livresom.com/images/meleiro-transmissao-cargo-convite-20261229-limpo.webp" length="84806" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/meleiro-transmissao-cargo-convite-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Passo de Torres: carro quebra dois postes na chegada da BellaTorres e Ceprag restabelece a energia</title>
-<link>https://portal.livresom.com/noticias/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.html</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Passo de Torres</category>
-<description>Colisão na madrugada desta terça-feira (29), entre 0h30 e 1h, derrubou dois postes; cooperativa diz que trocou as estruturas e concluiu o serviço ainda pela manhã. Um carro colidiu na chegada da BellaTorres, em Passo de Torres, na madrugada desta terça-feira (29), entre 0h30 e 1h, e quebrou dois postes da rede de energia, segundo nota de esclarecimento da Ceprag, a cooperativa que atende a região. O fornecimento de energia na área foi restabelecido e, de acordo com a cooperativa, os dois postes danificados já foram substituídos, com o serviço concluído ainda na manhã desta terça-feira.</description>
-<enclosure url="https://portal.livresom.com/images/passo-torres-postes-bellatorres-ceprag-20261229-limpo.webp" length="87986" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/passo-torres-postes-bellatorres-ceprag-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

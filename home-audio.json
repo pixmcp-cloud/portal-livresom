@@ -260,8 +260,8 @@
     "src": "/audios/arroio-do-silva-tarifa-agua-pode-subir-26-17.mp3"
   },
   "arroio-silva-reveillon-jonas-thiago": {
-    "seconds": 28.414,
-    "src": "/audios/arroio-silva-reveillon-jonas-thiago-v3.mp3"
+    "seconds": 32.481,
+    "src": "/audios/arroio-silva-reveillon-jonas-thiago-v4.mp3"
   },
   "arvore-croche-passo-torres": {
     "seconds": 22.56,
@@ -1792,12 +1792,12 @@
     "src": "/audios/reveillon-ararangua-dazaranha-v2.mp3"
   },
   "reveillon-gaivota-tres-dias": {
-    "seconds": 46.007,
-    "src": "/audios/reveillon-gaivota-tres-dias-v2.mp3"
+    "seconds": 45.005,
+    "src": "/audios/reveillon-gaivota-tres-dias-v3.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
-    "seconds": 32.898,
-    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v10.mp3"
+    "seconds": 34.77,
+    "src": "/audios/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v11.mp3"
   },
   "robalo-master-torres-igor-dal-pont-52-atletas-mampituba": {
     "seconds": 110.52,
@@ -2674,5 +2674,9 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
+  },
+  "bom-dia-amesc-2027-01-01": {
+    "seconds": 97.636,
+    "src": "/audios/bom-dia-amesc-2027-01-01.mp3"
   }
 }

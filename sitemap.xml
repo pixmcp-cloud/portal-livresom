@@ -2438,7 +2438,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2822,7 +2822,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/reveillon-gaivota-tres-dias.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2846,7 +2846,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/arroio-silva-reveillon-jonas-thiago.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -11647,6 +11647,12 @@
   <url>
     <loc>https://portal.livresom.com/noticias/celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-01.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

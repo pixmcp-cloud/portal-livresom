@@ -35,6 +35,66 @@
     "fixado": true
   },
   {
+    "slug": "bom-dia-amesc-2027-01-01",
+    "data": "2027-01-01",
+    "hora": "06:00",
+    "imagem": "bom-dia-amesc-2027-01-01.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 572,
+    "label": "Serviço · Sombrio · 01/01, 06:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Maikon Cristian",
+    "autor_url": "/maikon.html",
+    "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
+    "audio": "bom-dia-amesc-2027-01-01.mp3",
+    "titulo": "Bom dia, AMESC: sexta (1º) de Ano-Novo com virada lotada na orla, manhã de praia e temporal à tarde em Sombrio e Gaivota — 01/01",
+    "subtitulo": "Gaivota, Arroio do Silva e Torres receberam 2027 com multidão mesmo com chuva; Defesa Civil prevê manhã firme e temporais a partir do início da tarde, e a BR-101 Sul tem pico de movimento hoje",
+    "resumo": "Sexta (1º), Ano-Novo, em Sombrio e Balneário Gaivota: virada lotada na orla, manhã de praia, temporais à tarde, pico na BR-101 Sul, IPTU da Gaivota e horóscopo de Madame Astra",
+    "cidade": "Sombrio",
+    "cidade_key": "sombrio",
+    "cidades_keys": [
+      "sombrio",
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Arte do programa Bom dia AMESC — Portal LivreSom",
+    "img_alt": "Arte premium do programa Bom dia AMESC do Portal LivreSom, edição de sexta-feira, 1º de janeiro de 2027, às 6h",
+    "fonte_nome": "Defesa Civil de Santa Catarina, INMET, Motiva Costeira, PRF, IMA, Celesc e prefeituras da região",
+    "fontes": [
+      {
+        "titulo": "Defesa Civil de Santa Catarina — previsão nº 365/2026 e atualização nº 233/2026, de 31/12/2026",
+        "slug_curto": "TEMPO2026-53"
+      },
+      {
+        "titulo": "Motiva Costeira — operação de Natal sem vítimas fatais e orientações para o Ano Novo na BR-101 Sul",
+        "slug_curto": "BR1012026-05"
+      },
+      {
+        "titulo": "Gaiva TV — virada de 2026 para 2027 com multidão na Terceira Avenida, em Balneário Gaivota, 01/01/2027",
+        "slug_curto": "GAIVOTA2026-18"
+      }
+    ],
+    "corpo": [
+      "⏳ Validade deste serviço: sexta-feira, 01/01/2027. O quadro do tempo segue os boletins da Defesa Civil de Santa Catarina nº 365/2026 e a atualização nº 233/2026, ambos de quinta-feira (31), e o aviso amarelo de tempestade do INMET para esta sexta-feira (1º). Depois disso, confira a atualização mais recente.",
+      "Bom dia, AMESC, e feliz 2027. Este é o serviço da manhã do Portal LivreSom para esta sexta-feira, 1º de janeiro de 2027, feriado de Ano-Novo, com prioridade para Sombrio e Balneário Gaivota.",
+      "A virada na orla: em Balneário Gaivota, a multidão tomou a Terceira Avenida e a Avenida Beira-Mar na chegada de 2027, mesmo com chuva, segundo os registros da Gaiva TV e do colunista Jorge Pimentel, que anunciou a festa com o prefeito Kekinha e o vice-prefeito Jonatã Coelho presentes. A estimativa oficial de público ainda não foi divulgada pela Prefeitura — o número que circula em veículo local não tem confirmação oficial, e o Portal LivreSom atualiza a matéria do Réveillon assim que sair o balanço. Em Balneário Arroio do Silva, a Prefeitura informou que a Festa da Virada movimentou a praça central e a orla mesmo com chuva. Em Torres, o perfil oficial de turismo registrou a chegada de 2027 com espetáculo de luzes à beira-mar da Praia Grande. Sem intercorrência relatada nos três municípios até o início desta manhã.",
+      "Tempo hoje: a sexta-feira (1º) começa com manhã de tempo firme em boa parte de Santa Catarina, boa para a praia nas primeiras horas, e os temporais voltam a partir do início da tarde, com risco moderado e pontualmente alto, segundo a Defesa Civil de Santa Catarina. O INMET mantém aviso amarelo de tempestade para hoje. Quem for para a areia deve ficar de olho no céu a partir do meio-dia e sair da água ao primeiro sinal de trovão. Em emergência, ligue para a Defesa Civil pelo 199 ou para o Corpo de Bombeiros pelo 193.",
+      "Praia: o relatório nº 5 de balneabilidade do Instituto do Meio Ambiente de Santa Catarina, o IMA, com coletas de segunda-feira (28), mantém Balneário Gaivota com seis dos sete pontos próprios para banho; o único impróprio é o Ponto 02, em frente à Rua Espírito Santo. Como choveu na virada, vale a recomendação do IMA de evitar banho de mar nas 24 a 48 horas após chuva intensa, principalmente perto de saídas de canais e galerias.",
+      "Estrada: hoje é um dos dias de pico de movimento na BR-101 Sul. A concessionária Motiva Costeira estima mais de 1 milhão de passagens entre Paulo Lopes e Passo de Torres de quarta-feira (30) a segunda-feira (4), com picos em quinta-feira (31), nesta sexta-feira (1º) e no domingo (3). A Operação Ano Novo da Polícia Rodoviária Federal, a PRF, segue até domingo (3), com fiscalização reforçada. Até o início desta manhã, não havia registro de acidente, fila ou interdição novos no trecho da AMESC. O atendimento da Motiva Costeira funciona 24 horas pelo telefone gratuito 0800 255 5550; emergência na rodovia federal é com a PRF pelo 191.",
+      "Sombrio e Gaivota hoje: feriado de Ano-Novo, com serviços públicos em regime de feriado. Em Sombrio, o cinema segue fechado nesta sexta-feira (1º) e reabre no sábado (2). Em Balneário Gaivota, quem tem imóvel na cidade já pode se programar: o IPTU 2027 tem desconto na cota única até 29 de janeiro, e a Taxa de Coleta de Lixo 2027 do SAMAE começa a ser cobrada a partir de segunda-feira (4), conforme divulgado pela Prefeitura. Em Torres, os bloqueios de trânsito da orla valem até as 8h de hoje e a ponte pênsil entre Torres e Passo de Torres reabre às 7h.",
+      "Energia: no último boletim da Celesc divulgado na noite de quinta-feira (31), às 19h54, a Regional Criciúma registrava 576 unidades sem energia, sendo 313 em Balneário Gaivota, em plena noite de Réveillon. Até o início desta manhã não havia boletim novo localizado; quem segue sem luz deve registrar a ocorrência nos canais oficiais da Celesc. A matéria completa está no Portal LivreSom e será atualizada com o próximo boletim.",
+      "Horóscopo: as previsões de Madame Astra para esta sexta-feira (1º), primeiro dia de 2027, com os 12 signos, já estão na página do horóscopo do Portal LivreSom, junto com as de amanhã, sábado (2).",
+      "Por Maikon Cristian — Portal LivreSom, com informações da Defesa Civil de Santa Catarina, do INMET, da Motiva Costeira, da PRF, do IMA, da Celesc e das prefeituras da região. Narração: repórter do Portal LivreSom."
+    ]
+  },
+  {
     "slug": "celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954",
     "data": "2026-12-31",
     "hora": "20:00",
@@ -227,13 +287,15 @@
     "categoria_key": "eventos",
     "data": "2026-12-11",
     "hora": "18:00",
-    "resumo": "Réveillon de Torres: Praia Grande ganha movimento para a virada nesta quinta (31), em registro das 20h57; fogos sem estampido à meia-noite e Paralamas do Sucesso à 00h15",
+    "resumo": "Réveillon de Torres: Praia Grande recebe 2027 com espetáculo de luzes à beira-mar, segundo o turismo oficial; bloqueios até as 8h e ponte pênsil reabre às 7h",
     "imagem": "reveillon-torres-fogos-sem-estampido.jpg",
     "img_w": 1024,
     "img_h": 768,
     "imagem_credito": "Foto: MPRS / divulgação",
     "imagem_tipo": "foto",
     "corpo": [
+      "Atualização — 01/01/2027 hr06:00: Torres recebeu 2027 com festa, alegria e espetáculo de luzes à beira-mar da Praia Grande, segundo o perfil oficial de turismo do município, em registro da madrugada desta sexta-feira (1º). A programação seguiu a já publicada nesta matéria, com fogos sem estampido à meia-noite e Os Paralamas do Sucesso a partir das 00h15, com acesso livre e gratuito à orla. Sem intercorrência relatada até o início desta manhã.",
+      "Os bloqueios de trânsito na orla e no Centro valem até as 8h de hoje, e a ponte pênsil entre Torres e Passo de Torres reabre às 7h. A estimativa oficial de público ainda não foi divulgada; esta matéria será atualizada com o balanço oficial, se sair. O histórico desta matéria, com a programação completa, segue abaixo.",
       "Atualização — 31/12/2026 hr22:00: a Praia Grande, em Torres, ganha movimento para a virada nesta quinta-feira (31). Em registro das 20h57 divulgado pelo perfil @torreseuamoeucuido, moradores e turistas começam a ocupar a orla para a celebração da chegada de 2027. A programação da noite segue a já publicada nesta matéria: Cardoso DJ às 20h, Night Glow com Balões às 21h, Banda dos 80 às 22h, fogos sem estampido à meia-noite e Os Paralamas do Sucesso à 00h15, com acesso livre e gratuito à orla. Os bloqueios de trânsito na orla e no Centro, válidos até as 8h de sexta-feira (1º), também seguem como publicado abaixo.",
       "Atualização — 31/12/2026 hr18:00: a Praia Grande, em Torres, já recebe o público para a festa da virada nesta quinta-feira (31). Segundo o perfil @torreseuamoeucuido, moradores e visitantes já garantem espaço no calçadão e na beira-mar, as barracas e tendas estão montadas e a passagem de som prepara a noite de shows, que começa às 20h e tem Os Paralamas do Sucesso à 00h15, com fogos sem estampido na virada. As orientações para quem vai à festa seguem as mesmas: recolher o próprio lixo, beber com moderação e não dirigir após beber.",
       "Atualização — 30/12/2026 hr18:00: a Prefeitura de Torres e o Corpo de Bombeiros fizeram nesta quarta-feira (30) vistoria técnica na estrutura do Réveillon na Praia Grande para a aprovação do Plano de Prevenção e Proteção Contra Incêndios, o PPCI. Participaram o secretário municipal de Turismo, Gabriel de Mello, o secretário de Planejamento e Participação Cidadã, Rubem Enedir Machado Silveira, a diretora de Captação de Recursos e Projetos, Giane Farias, o 1º Sargento Da Costa e a Soldado Mayra. Segundo a Prefeitura, a inspeção conjunta verifica a segurança do público para a festa de hoje (30), a partir das 19h, e da virada de quinta-feira (31), a partir das 20h, gratuita, com Os Paralamas do Sucesso às 00h15. A aprovação final do PPCI ainda não foi anunciada; o Portal LivreSom atualiza esta matéria quando houver confirmação.",
@@ -258,10 +320,10 @@
     "secao": "grid",
     "ordem": 567.5,
     "img_alt": "Réveillon de Torres terá Paralamas do Sucesso e fogos sem estampido, com limite de 100 decibéis",
-    "label": "Eventos · Torres · 11/12, 18:00 · atualizado às 22:00 de 31/12",
+    "label": "Eventos · Torres · 11/12, 18:00 · atualizado às 06:00 de 01/01",
     "data_cat": "",
     "data_city": "",
-    "audio": "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v9.mp3",
+    "audio": "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v11.mp3",
     "fontes": [
       {
         "titulo": "Prefeitura de Torres: programação completa do Réveillon Torres 2027, dias 30 e 31 de dezembro, 26/12/2026",
@@ -298,6 +360,10 @@
       {
         "titulo": "@torreseuamoeucuido — Praia Grande de Torres ganha movimento para a virada, registro das 20h57 de 31/12/2026",
         "slug_curto": "REVEILLON2026-12"
+      },
+      {
+        "titulo": "Turismo oficial de Torres — cidade recebe 2027 com festa e espetáculo de luzes à beira-mar da Praia Grande, 01/01/2027",
+        "slug_curto": "REVEILLON2026-14"
       }
     ]
   },
@@ -1760,6 +1826,8 @@
     "cidade": "Balneário Gaivota",
     "cidade_key": "gaivota",
     "corpo": [
+      "Atualização — 01/01/2027 hr06:00: Balneário Gaivota recebeu 2027 com multidão na Terceira Avenida e na Avenida Beira-Mar, mesmo com chuva. A Gaiva TV registrou a virada com shows, fogos vistos do alto e do solo e mensagens do prefeito Kekinha, do vice-prefeito Jonatã Coelho e do vereador Leonardo Dornelles. O colunista Jorge Pimentel, que anunciou a festa, publicou registros da multidão na Avenida Beira-Mar com o prefeito e o vice presentes. A programação seguiu a divulgada pela Prefeitura: DJ Marlon Borges às 21h, Novos Garotos às 22h, fogos sem estampidos à meia-noite e Elton & Éverton a partir das 00h10.",
+      "A estimativa oficial de público ainda não foi divulgada pela Prefeitura nem pela Polícia Militar até o início desta manhã — o número de mais de 150 mil pessoas que circula em veículo local não tem confirmação oficial, e esta matéria será atualizada com o balanço oficial de público e de ocorrências assim que for divulgado. O histórico desta matéria, com a programação e as divulgações anteriores, segue abaixo.",
       "Atualização — 30/12/2026 hr12:00: a Prefeitura de Balneário Gaivota divulgou nesta quarta-feira (30) a programação oficial do Réveillon 2027, na quinta-feira (31), na Terceira Avenida. A festa começa às 21h com o DJ Marlon Borges; às 22h sobe ao palco o show Novos Garotos; à meia-noite acontece a queima de fogos sem estampidos; e às 00h10 começa o show de Elton & Éverton. É na Terceira Avenida, a mesma via da festa dos 31 anos do município, que o morador e o visitante devem chegar cedo pelo movimento da virada. A divulgação oficial desta quarta não informa cobrança de entrada.",
       "Balneário Gaivota confirmou a festa da virada na orla: na noite de 31 de dezembro, os Novos Garotos sobem ao palco às 22h, a queima de fogos acontece à meia-noite — com show pirotécnico de no mínimo 7 minutos — e Elton & Everton se apresentam a partir das 00h10, com duas horas de show. A festa celebra os 31 anos do município e continua na pré-virada: em 29/12, às 19h30, cerimonial da emancipação com bolo de 31 metros e Banda GDO; em 30/12, a escolha da Garota Verão Rádio 93 FM e show da Banda Plano B."
     ],
@@ -1774,21 +1842,25 @@
     "img_h": 800,
     "img_w": 1200,
     "ordem": 20,
-    "resumo": "Réveillon em Balneário Gaivota na quinta (31) será na Terceira Avenida: DJ às 21h, Novos Garotos às 22h, fogos sem estampidos à meia-noite e Elton & Éverton às 00h10",
+    "resumo": "Réveillon em Balneário Gaivota: multidão toma a Terceira Avenida e a beira-mar na virada para 2027 mesmo com chuva; estimativa oficial de público ainda não foi divulgada",
     "secao": "grid",
     "slug": "reveillon-gaivota-tres-dias",
     "subtitulo": "Programação oficial divulgada nesta quarta-feira (30): DJ Marlon Borges às 21h, Novos Garotos às 22h, fogos sem estampidos à meia-noite e Elton & Éverton às 00h10, na Terceira Avenida",
     "titulo": "Réveillon de Balneário Gaivota terá três dias de festa, com Novos Garotos, Elton & Everton e fogos à meia-noite",
     "img_alt": "Festa de Réveillon na beira-mar de Balneário Gaivota",
-    "label": "Litoral · Balneário Gaivota · 10/12 · atualizado às 12:00 de 30/12",
+    "label": "Litoral · Balneário Gaivota · 10/12 · atualizado às 06:00 de 01/01",
     "data_cat": "",
     "data_city": "",
     "fonte": "Jornalista Jorge Pimentel",
-    "audio": "reveillon-gaivota-tres-dias-v2.mp3",
+    "audio": "reveillon-gaivota-tres-dias-v3.mp3",
     "fontes": [
       {
         "titulo": "Prefeitura de Balneário Gaivota — programação oficial do Réveillon 2027 na Terceira Avenida, 30/12/2026",
         "slug_curto": "GAIVOTA2026-16"
+      },
+      {
+        "titulo": "Gaiva TV — virada de 2026 para 2027 com multidão na Terceira Avenida, em Balneário Gaivota, 01/01/2027",
+        "slug_curto": "GAIVOTA2026-18"
       }
     ]
   },
@@ -1980,6 +2052,8 @@
     "cidade": "Balneário Arroio do Silva",
     "cidade_key": "arroio-do-silva",
     "corpo": [
+      "Atualização — 01/01/2027 hr06:00: Balneário Arroio do Silva recebeu 2027 em clima de festa. Segundo a Prefeitura, mesmo com chuva, moradores, turistas e visitantes marcaram presença na Festa da Virada, que movimentou a praça central e a orla, com os shows da programação já publicada nesta matéria — Jonas & Thiago a partir das 21h30, fogos às 23h59 e Banda Matusa a partir das 00h20. Sem intercorrência relatada até o início desta manhã.",
+      "A estimativa oficial de público e o balanço de ocorrências ainda não foram divulgados; esta matéria será atualizada se a Prefeitura divulgar os números. O histórico desta matéria, com a programação completa, segue abaixo.",
       "Atualização — 30/12 às 10:43: Balneário Arroio do Silva se prepara para receber milhares de pessoas na chegada de 2027. A programação do Réveillon, nesta quinta-feira (31), é gratuita, acontece na área central e inicia às 21h30 com o show de Jonas & Thiago, no palco principal. Às 23h59, o espetáculo pirotécnico anuncia a chegada do novo ano e, às 00h20, a Banda Matusa assume o palco para continuar a festa, segundo a Prefeitura. O espetáculo de fogos seguirá a legislação municipal e estadual, com efeitos visuais coloridos e limite de ruído de até 100 decibéis. O show de luzes acontece em quatro pontos: Centro, Plataforma, Jardim Atlântico e Praia da Caçamba. A programação de verão é realizada pela Prefeitura, por meio da Secretaria de Turismo, com patrocínio de Rede Furnas, De Bem Tintas, Unesc, Sicredi e Salvetti Atacadista. A Administração Municipal reforça a Lei Municipal nº 1.214, sancionada em 28 de abril de 2026, que proíbe o uso, a queima, a soltura e a comercialização de fogos de artifício e artefatos pirotécnicos que produzam estampido no município. A orientação é colaborar para uma celebração mais tranquila, inclusiva e respeitosa com as pessoas e os animais. A programação completa está nos cards abaixo.",
       "A festa da virada em Balneário Arroio do Silva será na Praça Central: Jonas & Thiago se apresentam às 21h30, a queima de fogos acontece às 23h59 e a Banda Matusa sobe ao palco às 00h20. A programação de fim de ano ainda inclui shows nos dias 29 e 30 de dezembro e em 1º de janeiro."
     ],
@@ -1994,23 +2068,27 @@
     "img_h": 800,
     "img_w": 1200,
     "ordem": 34,
-    "resumo": "Réveillon no Arroio do Silva, quinta (31) e gratuito: Jonas & Thiago 21h30, fogos 23h59 em Centro, Plataforma, Jardim Atlântico e Caçamba, Matusa 00h20; estampido proibido por lei",
+    "resumo": "Réveillon no Arroio do Silva: festa da virada movimenta praça central e orla mesmo com chuva, segundo a Prefeitura; balanço oficial de público ainda não saiu",
     "secao": "grid",
     "slug": "arroio-silva-reveillon-jonas-thiago",
     "subtitulo": "Quinta (31), gratuito na área central: Jonas & Thiago às 21h30, fogos em quatro pontos às 23h59 e Banda Matusa às 00h20; lei municipal proíbe fogos com estampido",
     "titulo": "Réveillon promete noite de festa e celebração em Balneário Arroio do Silva",
     "img_alt": "Multidão à noite acompanha fogos coloridos no céu de Balneário Arroio do Silva, com prédio e comércio ao fundo",
-    "label": "Eventos · Balneário Arroio do Silva · 30/12, 10:43",
+    "label": "Eventos · Balneário Arroio do Silva · 30/12, 10:43 · atualizado às 06:00 de 01/01",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "arroio-silva-reveillon-jonas-thiago-v2.mp3",
+    "audio": "arroio-silva-reveillon-jonas-thiago-v4.mp3",
     "fontes": [
       {
         "titulo": "Prefeitura de Balneário Arroio do Silva — Réveillon com Jonas & Thiago, fogos em quatro pontos, Banda Matusa e proibição de estampido, 30/12/2026",
         "slug_curto": "ARROIOREVEILLON2026-01"
+      },
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — município recebe 2027 com festa na praça central e na orla mesmo com chuva, 01/01/2027",
+        "slug_curto": "ARROIOREVEILLON2026-04"
       }
     ]
   },
