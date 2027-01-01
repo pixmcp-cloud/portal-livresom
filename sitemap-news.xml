@@ -300,16 +300,4 @@
       <news:keywords>Sul de Santa Catarina, Economia</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-rincao-verao-unesc-2027-esporte-lazer-2-31-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T11:22:00-03:00</news:publication_date>
-      <news:title>Verão Unesc 2027 leva esporte, lazer e diversão ao Balneário Rincão</news:title>
-      <news:keywords>Balneário Rincão, Turismo</news:keywords>
-    </news:news>
-  </url>
 </urlset>
