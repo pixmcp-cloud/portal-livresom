@@ -227,13 +227,14 @@
     "categoria_key": "eventos",
     "data": "2026-12-11",
     "hora": "18:00",
-    "resumo": "Réveillon de Torres: Prefeitura e Corpo de Bombeiros fizeram vistoria nesta quarta (30) para aprovar o PPCI da Praia Grande; aprovação final ainda não foi anunciada",
+    "resumo": "Réveillon de Torres: Praia Grande ganha movimento para a virada nesta quinta (31), em registro das 20h57; fogos sem estampido à meia-noite e Paralamas do Sucesso à 00h15",
     "imagem": "reveillon-torres-fogos-sem-estampido.jpg",
     "img_w": 1024,
     "img_h": 768,
     "imagem_credito": "Foto: MPRS / divulgação",
     "imagem_tipo": "foto",
     "corpo": [
+      "Atualização — 31/12/2026 hr22:00: a Praia Grande, em Torres, ganha movimento para a virada nesta quinta-feira (31). Em registro das 20h57 divulgado pelo perfil @torreseuamoeucuido, moradores e turistas começam a ocupar a orla para a celebração da chegada de 2027. A programação da noite segue a já publicada nesta matéria: Cardoso DJ às 20h, Night Glow com Balões às 21h, Banda dos 80 às 22h, fogos sem estampido à meia-noite e Os Paralamas do Sucesso à 00h15, com acesso livre e gratuito à orla. Os bloqueios de trânsito na orla e no Centro, válidos até as 8h de sexta-feira (1º), também seguem como publicado abaixo.",
       "Atualização — 31/12/2026 hr18:00: a Praia Grande, em Torres, já recebe o público para a festa da virada nesta quinta-feira (31). Segundo o perfil @torreseuamoeucuido, moradores e visitantes já garantem espaço no calçadão e na beira-mar, as barracas e tendas estão montadas e a passagem de som prepara a noite de shows, que começa às 20h e tem Os Paralamas do Sucesso à 00h15, com fogos sem estampido na virada. As orientações para quem vai à festa seguem as mesmas: recolher o próprio lixo, beber com moderação e não dirigir após beber.",
       "Atualização — 30/12/2026 hr18:00: a Prefeitura de Torres e o Corpo de Bombeiros fizeram nesta quarta-feira (30) vistoria técnica na estrutura do Réveillon na Praia Grande para a aprovação do Plano de Prevenção e Proteção Contra Incêndios, o PPCI. Participaram o secretário municipal de Turismo, Gabriel de Mello, o secretário de Planejamento e Participação Cidadã, Rubem Enedir Machado Silveira, a diretora de Captação de Recursos e Projetos, Giane Farias, o 1º Sargento Da Costa e a Soldado Mayra. Segundo a Prefeitura, a inspeção conjunta verifica a segurança do público para a festa de hoje (30), a partir das 19h, e da virada de quinta-feira (31), a partir das 20h, gratuita, com Os Paralamas do Sucesso às 00h15. A aprovação final do PPCI ainda não foi anunciada; o Portal LivreSom atualiza esta matéria quando houver confirmação.",
       "Atualização — 30/12/2026 hr16:00: a Prefeitura de Torres divulgou nesta quarta-feira (30) os horários completos do Réveillon Torres 2027, gratuito, na Praia Grande. Hoje (30): DJ Rômulo Guedes às 19h, Go Back às 20h, Claus e Vanessa às 21h, Indústria Nacional às 22h30 e encerramento com DJ Jeff Dubs. Na quinta-feira (31): Cardoso DJ às 20h, Night Glow com Balões às 21h, Banda dos 80 às 22h, Os Paralamas do Sucesso às 00h15 e encerramento com DJ Henrique Matos. A Prefeitura avisa que os horários podem sofrer alterações e orienta acompanhar os canais oficiais, também por causa dos avisos de temporais desta tarde e noite já informados pelo Portal LivreSom.",
@@ -257,10 +258,10 @@
     "secao": "grid",
     "ordem": 567.5,
     "img_alt": "Réveillon de Torres terá Paralamas do Sucesso e fogos sem estampido, com limite de 100 decibéis",
-    "label": "Eventos · Torres · 11/12, 18:00 · atualizado às 18:00 de 31/12",
+    "label": "Eventos · Torres · 11/12, 18:00 · atualizado às 22:00 de 31/12",
     "data_cat": "",
     "data_city": "",
-    "audio": "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v8.mp3",
+    "audio": "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis-v9.mp3",
     "fontes": [
       {
         "titulo": "Prefeitura de Torres: programação completa do Réveillon Torres 2027, dias 30 e 31 de dezembro, 26/12/2026",
@@ -293,6 +294,10 @@
       {
         "titulo": "@torreseuamoeucuido — Praia Grande de Torres já recebe público para a virada, 31/12/2026",
         "slug_curto": "REVEILLON2026-11"
+      },
+      {
+        "titulo": "@torreseuamoeucuido — Praia Grande de Torres ganha movimento para a virada, registro das 20h57 de 31/12/2026",
+        "slug_curto": "REVEILLON2026-12"
       }
     ]
   },
