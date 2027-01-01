@@ -35,6 +35,51 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas",
+    "data": "2027-01-01",
+    "hora": "16:00",
+    "imagem": "balneario-arroio-silva-torneio-arremesso-tarrafa-20270101-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 576,
+    "label": "Esporte · Balneário Arroio do Silva · 01/01, 16:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.mp3",
+    "titulo": "Balneário Arroio do Silva: II Torneio de Arremesso de Tarrafa dia 31 de janeiro, inscrições abertas",
+    "subtitulo": "Competição da programação de verão será às 9h na Orla Central; informações pelo telefone (48) 99637-0097",
+    "resumo": "Inscrições abertas para o II Torneio de Arremesso de Tarrafa de Balneário Arroio do Silva, domingo, 31 de janeiro, às 9h, na Orla Central. Informações pelo telefone (48) 99637-0097 e regulamento no site da Prefeitura.",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Pescador arremessa tarrafa aberta sobre a areia da orla de Balneário Arroio do Silva em manhã de verão",
+    "fonte_nome": "Prefeitura de Balneário Arroio do Silva, 01/01/2027",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Arroio do Silva — inscrições abertas para o II Torneio de Arremesso de Tarrafa, 31 de janeiro às 9h na Orla Central",
+        "slug_curto": "ARROIO2026-02"
+      }
+    ],
+    "corpo": [
+      "Estão abertas as inscrições para o II Torneio de Arremesso de Tarrafa de Balneário Arroio do Silva, anunciou a Prefeitura nesta sexta-feira, 1º de janeiro. A competição integra a programação de verão do município e valoriza a tradição da pesca na região.",
+      "O torneio será realizado no domingo, 31 de janeiro, às 9h, na Orla Central, conforme o calendário oficial de verão 2026/2027 da Prefeitura. No mesmo dia, a programação prevê ainda a Festa em Honra a Nossa Senhora dos Navegantes, às 10h.",
+      "Quem quiser participar já pode se inscrever. Mais informações pelo telefone (48) 99637-0097, e o regulamento está disponível no site da Prefeitura de Balneário Arroio do Silva.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Balneário Arroio do Silva."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida",
     "data": "2027-01-01",
     "hora": "13:32",

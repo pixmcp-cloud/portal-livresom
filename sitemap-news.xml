@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva: II Torneio de Arremesso de Tarrafa dia 31 de janeiro, inscrições abertas</news:title>
+      <news:keywords>Balneário Arroio do Silva, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida.html</loc>
     <news:news>
       <news:publication>
@@ -238,66 +250,6 @@
       <news:publication_date>2026-12-30T16:14:00-03:00</news:publication_date>
       <news:title>Saúde de Timbé do Sul encerra dezembro com balanço de atendimentos e retorna em 4 de janeiro</news:title>
       <news:keywords>Timbé do Sul, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-aulao-praia-gratuito-2-3-janeiro-orla-central.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:00:00-03:00</news:publication_date>
-      <news:title>Balneário Arroio do Silva: aulão gratuito na praia dias 2 e 3 de janeiro; veja os horários</news:title>
-      <news:keywords>Balneário Arroio do Silva, Esporte</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-8-beach-summer-carros-antigos-domingo-3-janeiro-praca-central.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:10:00-03:00</news:publication_date>
-      <news:title>8º Beach Summer: Balneário Arroio do Silva recebe encontro de carros antigos neste domingo (3)</news:title>
-      <news:keywords>Balneário Arroio do Silva, Turismo</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-celesc-quatro-equipes-prontidao-reveillon-pontos-apoio.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:00:00-03:00</news:publication_date>
-      <news:title>Balneário Arroio do Silva: Celesc terá quatro equipes de prontidão no Réveillon; veja os pontos de apoio</news:title>
-      <news:keywords>Balneário Arroio do Silva, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/passo-de-torres-reveillon-abafadores-ruido-ambulancia-campo-beira-mar-bellatorres.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:00:00-03:00</news:publication_date>
-      <news:title>Passo de Torres: Réveillon terá abafadores de ruído para quem tem sensibilidade auditiva; veja onde retirar</news:title>
-      <news:keywords>Passo de Torres, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/maracaja-coleta-seletiva-ano-novo-31-dezembro-1-janeiro-retorna-4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T14:33:00-03:00</news:publication_date>
-      <news:title>Maracajá: coleta seletiva para no Ano-Novo e retorna na segunda-feira, 4 de janeiro</news:title>
-      <news:keywords>Maracajá, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>

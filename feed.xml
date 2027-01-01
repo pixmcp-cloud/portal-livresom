@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 01 Jan 2027 13:33:42 -0300</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 16:00:13 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Balneário Arroio do Silva: II Torneio de Arremesso de Tarrafa dia 31 de janeiro, inscrições abertas</title>
+<link>https://portal.livresom.com/noticias/balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.html</guid>
+<pubDate>Fri, 01 Jan 2027 16:00:00 -0300</pubDate>
+<dc:creator>Redação Portal LivreSom</dc:creator>
+<category>Esporte</category>
+<category>Balneário Arroio do Silva</category>
+<description>Competição da programação de verão será às 9h na Orla Central; informações pelo telefone (48) 99637-0097. Estão abertas as inscrições para o II Torneio de Arremesso de Tarrafa de Balneário Arroio do Silva, anunciou a Prefeitura nesta sexta-feira, 1º de janeiro. A competição integra a programação de verão do município e valoriza a tradição da pesca na região.</description>
+<enclosure url="https://portal.livresom.com/images/balneario-arroio-silva-torneio-arremesso-tarrafa-20270101-limpo.webp" length="93336" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/balneario-arroio-silva-torneio-arremesso-tarrafa-20270101-limpo.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Festa continua em Balneário Gaivota nesta sexta (1º) com Primeira Dama e Hugo Oliveira às 21h</title>
 <link>https://portal.livresom.com/noticias/balneario-gaivota-festa-continua-sexta-1-janeiro-21h-primeira-dama-hugo-oliveira-terceira-avenida.html</link>
@@ -599,18 +611,6 @@
 <description>Veículos furtados de um pátio de veículos foram localizados na manhã desta terça-feira (29) e restituídos ao responsável pelo pátio. A Polícia Militar recuperou, na manhã desta terça-feira (29), uma motocicleta e um ciclomotor que haviam sido furtados de um pátio de veículos em Sombrio. Os dois veículos foram localizados em uma lavoura de milho na Januária, segundo a Polícia Militar e o 2Linhas.</description>
 <enclosure url="https://portal.livresom.com/images/sombrio-moto-ciclomotor-recuperados-januaria-20261229-limpo.webp" length="118576" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/sombrio-moto-ciclomotor-recuperados-januaria-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Balneário Gaivota: Prefeitura interdita estabelecimento após incidente elétrico; reabertura exige laudo</title>
-<link>https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-interdita-estabelecimento-incidente-eletrico-laudo-art.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/balneario-gaivota-prefeitura-interdita-estabelecimento-incidente-eletrico-laudo-art.html</guid>
-<pubDate>Tue, 29 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Cidade</category>
-<category>Balneário Gaivota</category>
-<description>Nota oficial desta terça-feira (29) diz que o local tinha alvarás, que a manutenção interna cabe ao proprietário ou permissionário e que a retomada depende de Laudo Técnico Elétrico com ART. A Prefeitura de Balneário Gaivota determinou a interdição imediata do estabelecimento licenciado onde ocorreu o incidente elétrico relatado no domingo (27), quando um casal relatou ter levado um choque ao encostar em um trailer de quiosque na praia. A medida foi anunciada nesta terça-feira (29) em nota de esclarecimento dos setores de Fiscalização e Vigilância Sanitária.</description>
-<enclosure url="https://portal.livresom.com/images/balneario-gaivota-estabelecimento-interditado-incidente-eletrico-20261229-limpo.webp" length="109120" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/balneario-gaivota-estabelecimento-interditado-incidente-eletrico-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
