@@ -300,16 +300,4 @@
       <news:keywords>Maracajá, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sul-sc-espumantes-goethe-denominacao-origem-vindima-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:47:00-03:00</news:publication_date>
-      <news:title>Espumantes Goethe: o que o rótulo diz — e o que ele não diz — na hora de brindar</news:title>
-      <news:keywords>Sul de Santa Catarina, Economia</news:keywords>
-    </news:news>
-  </url>
 </urlset>
