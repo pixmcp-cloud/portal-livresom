@@ -168,28 +168,4 @@
       <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-cinema-fecha-31-dezembro-1-janeiro-reabre-2-janeiro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T22:00:00-03:00</news:publication_date>
-      <news:title>Cinema de Sombrio fecha dias 31 de dezembro e 1º de janeiro e reabre dia 2; veja como fica a programação</news:title>
-      <news:keywords>Sombrio, Cultura</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/celesc-regional-criciuma-35-unidades-sem-energia-sombrio-4-morro-cipo-30-dezembro-1942.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T20:00:00-03:00</news:publication_date>
-      <news:title>Celesc registra 35 unidades sem energia na Regional Criciúma; quatro em Sombrio, no Morro do Cipó</news:title>
-      <news:keywords>Sombrio, Cidade</news:keywords>
-    </news:news>
-  </url>
 </urlset>
