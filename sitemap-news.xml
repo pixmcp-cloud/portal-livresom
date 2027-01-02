@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-02.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:00:00-03:00</news:publication_date>
+      <news:title>Bom dia, AMESC: sábado (2) de chuva persistente no Litoral Sul, cinema de Sombrio reabre e aulão na praia do Arroio — 02/01</news:title>
+      <news:keywords>Sombrio, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.html</loc>
     <news:news>
       <news:publication>
@@ -154,18 +166,6 @@
       <news:publication_date>2026-12-31T09:00:00-03:00</news:publication_date>
       <news:title>Dengue em Balneário Gaivota: boletim de 31 de dezembro fecha 2026 com 59 notificações e 1 caso confirmado no município</news:title>
       <news:keywords>Balneário Gaivota, Saúde</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2026-12-31.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:00:00-03:00</news:publication_date>
-      <news:title>Bom dia, AMESC: quinta (31) de virada com temporais, BR-101 cheia e Réveillon em Gaivota, Torres, Passo e Arroio — 31/12</news:title>
-      <news:keywords>Sombrio, Serviço</news:keywords>
     </news:news>
   </url>
 </urlset>
