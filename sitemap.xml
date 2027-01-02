@@ -10952,7 +10952,7 @@
   </url>
   <url>
     <loc>https://portal.livresom.com/noticias/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -11647,6 +11647,12 @@
   <url>
     <loc>https://portal.livresom.com/noticias/celesc-regional-criciuma-576-unidades-sem-energia-balneario-gaivota-313-reveillon-31-dezembro-1954.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-02.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
