@@ -35,6 +35,97 @@
     "fixado": true
   },
   {
+    "slug": "torres-falta-luz-litoral-norte-15042-unidades-sabado-ceee-equatorial",
+    "data": "2027-01-02",
+    "hora": "16:00",
+    "imagem": "torres-falta-luz-equipe-reparo-rede-20270102-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 583,
+    "label": "Serviço · Torres/RS · 02/01, 16:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "torres-falta-luz-litoral-norte-15042-unidades-sabado-ceee-equatorial.mp3",
+    "titulo": "Torres entre as mais afetadas pela falta de luz no Litoral Norte neste sábado",
+    "subtitulo": "Pouco antes das 9h, 15.042 unidades estavam sem energia em 23 municípios; CEEE Equatorial segue com 530 equipes e sem previsão precisa de normalização",
+    "resumo": "Falta de luz em Torres e no Litoral Norte gaúcho neste sábado (2): 15.042 unidades sem energia em 23 municípios pouco antes das 9h, com Torres entre as mais afetadas. CEEE Equatorial mantém 530 equipes e ainda não tem previsão precisa de normalização completa.",
+    "cidade": "Torres/RS",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Equipe de concessionária em caminhão cesto reparando poste e fios em rua com galhos caídos após temporal",
+    "fonte_nome": "Folha do Litoral Norte, com Litoral na Rede, e CEEE Equatorial, 02/01/2027",
+    "fontes": [
+      {
+        "titulo": "Folha do Litoral Norte, com informações de Litoral na Rede — primeiro sábado de 2027 começa sem luz para mais de 15 mil consumidores no Litoral Norte",
+        "slug_curto": "TORRES2027-02"
+      }
+    ],
+    "corpo": [
+      "Torres está entre os municípios mais afetados pela falta de luz no Litoral Norte gaúcho neste sábado (2), quarto dia após o temporal de quarta-feira (30). Pouco antes das 9h, 15.042 unidades consumidoras estavam sem energia elétrica em 23 municípios da região, segundo levantamento do Litoral na Rede reproduzido pela Folha do Litoral Norte. Arroio do Sal, Caraá, Torres e Mostardas concentram o maior número de unidades interrompidas.",
+      "Em toda a sua área de concessão no estado, a CEEE Equatorial informou que às 9h deste sábado ainda havia 43,5 mil clientes sem energia. No pico da ocorrência, registrado às 19h50 de quarta-feira (30), eram 485,5 mil consumidores afetados. A distribuidora mantém 530 equipes mobilizadas, com reforço de profissionais de outras distribuidoras do grupo, e informou que ainda não há previsão precisa para a normalização completa do fornecimento.",
+      "A orientação para quem está sem luz em Torres é registrar a falta pelos canais oficiais da CEEE Equatorial e manter distância de fios rompidos, postes danificados e árvores sobre a fiação. O Portal LivreSom atualizará esta matéria assim que a concessionária divulgar um novo balanço com a situação do município.",
+      "Redação do Portal LivreSom, com informações da Folha do Litoral Norte, do Litoral na Rede e da CEEE Equatorial."
+    ]
+  },
+  {
+    "slug": "torres-banho-mar-assistido-tercas-janeiro-guaritas-praia-acessivel",
+    "data": "2027-01-02",
+    "hora": "16:00",
+    "imagem": "torres-banho-assistido-praia-acessivel-20270102-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 582,
+    "label": "Serviço · Torres/RS · 02/01, 16:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "torres-banho-mar-assistido-tercas-janeiro-guaritas-praia-acessivel.mp3",
+    "titulo": "Torres: banho de mar assistido às terças de janeiro; veja datas e guaritas",
+    "subtitulo": "Programa Rede Praia Acessível 2027 atende das 9h30 às 15h30 nos Molhes, Praia da Cal, Parque da Guarita e Itapeva",
+    "resumo": "Banho de mar assistido em Torres às terças de janeiro, das 9h30 às 15h30: dia 5 nos Molhes, dia 12 na Praia da Cal, dia 19 no Parque da Guarita e dia 26 em Itapeva, pelo Programa Rede Praia Acessível 2027.",
+    "cidade": "Torres/RS",
+    "cidade_key": "torres",
+    "cidades_keys": [
+      "torres"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Idosa sorrindo em cadeira anfíbia azul entrando no mar raso acompanhada por guarda-vidas e profissional de apoio, com guarita ao fundo",
+    "fonte_nome": "Prefeitura de Torres, 02/01/2027",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Torres — Programa Rede Praia Acessível 2027 garante banho assistido em Torres, cronograma de janeiro",
+        "slug_curto": "TORRES2027-01"
+      }
+    ],
+    "corpo": [
+      "Quem precisa de apoio para entrar no mar em Torres tem atendimento marcado em janeiro: o Programa Rede Praia Acessível 2027 oferece banho assistido todas as terças-feiras, das 9h30 às 15h30, em quatro pontos da orla, informou a Prefeitura neste sábado (2). O atendimento é voltado a pessoas com deficiência, pessoas com mobilidade reduzida, idosos e a quem necessitar de apoio para aproveitar a praia com segurança.",
+      "O cronograma de janeiro é o seguinte: na terça-feira, dia 5, o atendimento é na Guarita 04, nos Molhes; no dia 12, na Guarita 10, na Praia da Cal; no dia 19, na Guarita 11, no Parque da Guarita; e no dia 26, na Guarita 17, em Itapeva. Em todos os dias, o horário é o mesmo, das 9h30 às 15h30.",
+      "Para participar, basta comparecer à guarita do dia dentro do horário de atendimento. A Prefeitura apresenta o programa como uma ação de inclusão para que ninguém fique apenas olhando o mar de longe, com lazer e qualidade de vida à beira-mar durante a temporada.",
+      "O Portal LivreSom atualizará esta matéria com o primeiro dia de atendimento, na terça-feira (5), nos Molhes.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Torres."
+    ]
+  },
+  {
     "slug": "balneario-gaivota-shows-gratuitos-sabado-2-domingo-3-janeiro-vanera-vanerah-terceira-avenida",
     "data": "2027-01-02",
     "hora": "14:00",
