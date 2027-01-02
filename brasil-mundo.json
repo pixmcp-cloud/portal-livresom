@@ -1,5 +1,41 @@
 [
   {
+    "slug": "inmet-tempestade-21-estados-sabado-litoral-sc-pr-sp-100-mm-calor-norte",
+    "categoria": "brasil",
+    "titulo": "Inmet coloca 21 estados sob aviso de tempestade neste sábado, com até 100 mm no litoral de SC, PR e SP",
+    "subtitulo": "Aviso amarelo vale até as 23h59 de hoje (2); litoral catarinense, paranaense e sul paulista estão em alerta laranja, e o Norte segue em calor vermelho até 5 de janeiro",
+    "imagem": "/images/brasil-mundo-inmet-tempestade-21-estados-20270102-0900.webp",
+    "url": "/brasil-e-mundo/inmet-tempestade-21-estados-sabado-litoral-sc-pr-sp-100-mm-calor-norte.html",
+    "audio": "/audios/inmet-tempestade-21-estados-sabado-litoral-sc-pr-sp-100-mm-calor-norte.mp3",
+    "data": "2027-01-02T09:00:00-03:00",
+    "fonte": "Agência Brasil/EBC, com avisos do Inmet",
+    "fonte_url": "https://www.agroinformativos.com.br/2027/01/alerta-de-tempestade-do-inmet-21.html"
+  },
+  {
+    "slug": "ira-lanca-misseis-drones-seis-paises-golfo-israel-resposta-eua-israel",
+    "categoria": "mundo",
+    "titulo": "Irã lança mísseis e drones contra seis países do Golfo e Israel após novos ataques dos EUA e de Israel",
+    "subtitulo": "Retaliação deixou ao menos quatro mortos nesta manhã de sábado (2); ofensiva conjunta na madrugada atingiu Teerã e outras cidades e deixou mais de 80 mortos, segundo levantamento preliminar",
+    "imagem": "/images/brasil-mundo-teera-ira-20270102-0900.webp",
+    "url": "/brasil-e-mundo/ira-lanca-misseis-drones-seis-paises-golfo-israel-resposta-eua-israel.html",
+    "audio": "/audios/ira-lanca-misseis-drones-seis-paises-golfo-israel-resposta-eua-israel.mp3",
+    "data": "2027-01-02T09:00:00-03:00",
+    "fonte": "UOL",
+    "fonte_url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ira-lanca-misseis-e-drones-contra-alvos-dos-eua-e-de-israel.ghtm"
+  },
+  {
+    "slug": "petroleo-rumo-100-dolares-ira-proibe-petroleiros-terminais-golfo-oman",
+    "categoria": "economia",
+    "titulo": "Petróleo rumo a US$ 100: Irã proíbe atracação de petroleiros nos terminais do Golfo a partir de hoje",
+    "subtitulo": "Brent fechou 2026 a US$ 90,33, alta de 7,1% no último pregão; analistas ouvidos pela Reuters esperam abertura em forte alta na segunda-feira (4), com reflexo nos combustíveis",
+    "imagem": "/images/brasil-mundo-petroleo-ira-grafico-20270102-0900.webp",
+    "url": "/brasil-e-mundo/petroleo-rumo-100-dolares-ira-proibe-petroleiros-terminais-golfo-oman.html",
+    "audio": "/audios/petroleo-rumo-100-dolares-ira-proibe-petroleiros-terminais-golfo-oman.mp3",
+    "data": "2027-01-02T09:00:00-03:00",
+    "fonte": "Reuters e AFP, via g1/Rádio Aratu",
+    "fonte_url": "https://radioaratu.com.br/news/viewAuto/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100"
+  },
+  {
     "slug": "fux-propoe-fim-turmas-stf-limitar-decisoes-individuais-oito-votos-liminar",
     "categoria": "brasil",
     "titulo": "Fux propõe acabar com as Turmas do STF e exigir oito votos para liminar",

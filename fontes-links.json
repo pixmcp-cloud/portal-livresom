@@ -4320,6 +4320,24 @@
       "url": "https://recebiumalerta.uape.com.br/sc/alerta-moderado-de-tempestade-local-convectiva-206989-2027",
       "materia": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo",
       "criado": "2027-01-02"
+    },
+    "INMET2027-01": {
+      "titulo": "Agência Brasil/EBC — avisos do Inmet para sábado (2)",
+      "url": "https://www.agroinformativos.com.br/2027/01/alerta-de-tempestade-do-inmet-21.html",
+      "materia": "inmet-tempestade-21-estados-sabado-litoral-sc-pr-sp-100-mm-calor-norte",
+      "criado": "2027-01-02"
+    },
+    "IRA2027-01": {
+      "titulo": "UOL — Irã lança mísseis e drones contra países do Golfo",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ira-lanca-misseis-e-drones-contra-alvos-dos-eua-e-de-israel.ghtm",
+      "materia": "ira-lanca-misseis-drones-seis-paises-golfo-israel-resposta-eua-israel",
+      "criado": "2027-01-02"
+    },
+    "PETROLEO2027-01": {
+      "titulo": "Reuters/AFP via g1 — petróleo rumo a US$ 100",
+      "url": "https://radioaratu.com.br/news/viewAuto/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100",
+      "materia": "petroleo-rumo-100-dolares-ira-proibe-petroleiros-terminais-golfo-oman",
+      "criado": "2027-01-02"
     }
   }
 }

@@ -156,16 +156,4 @@
       <news:keywords>Laguna (SC), Extra SC</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-gaivota-dengue-boletim-31-dezembro-2026-59-notificacoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:00:00-03:00</news:publication_date>
-      <news:title>Dengue em Balneário Gaivota: boletim de 31 de dezembro fecha 2026 com 59 notificações e 1 caso confirmado no município</news:title>
-      <news:keywords>Balneário Gaivota, Saúde</news:keywords>
-    </news:news>
-  </url>
 </urlset>

@@ -11740,4 +11740,22 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/inmet-tempestade-21-estados-sabado-litoral-sc-pr-sp-100-mm-calor-norte.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/ira-lanca-misseis-drones-seis-paises-golfo-israel-resposta-eua-israel.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/brasil-e-mundo/petroleo-rumo-100-dolares-ira-proibe-petroleiros-terminais-golfo-oman.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
