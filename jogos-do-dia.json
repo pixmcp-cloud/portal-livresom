@@ -1,34 +1,248 @@
 {
- "atualizado_em": "2027-01-01T07:55:00-03:00",
+ "atualizado_em": "2027-01-02T07:48:35-03:00",
  "competicoes": [
+  {
+   "jogos": [
+    {
+     "canal": "YouTube do Paulistão",
+     "detalhe": "Grupo 3 · abertura da Copinha, horário antecipado pela FPF por causa do calor",
+     "estadio": "Estádio Benedito Teixeira (Teixeirão) · São José do Rio Preto (SP)",
+     "horario": "08:45",
+     "mandante": "América-SP",
+     "status": "agendado",
+     "visitante": "Athletic-MG"
+    },
+    {
+     "canal": "YouTube do Paulistão",
+     "detalhe": "Grupo 3 · estreia do Grêmio, em busca do título inédito",
+     "estadio": "Estádio Benedito Teixeira (Teixeirão) · São José do Rio Preto (SP)",
+     "horario": "15:00",
+     "mandante": "Grêmio",
+     "status": "agendado",
+     "visitante": "Araucária-PR"
+    },
+    {
+     "canal": "CazéTV",
+     "detalhe": "Grupo 9 · duelo de campeões da Copinha, principal do dia",
+     "estadio": "Estádio Dr. José Lancha Filho (Lanchão) · Franca (SP)",
+     "horario": "19:00",
+     "mandante": "Atlético-MG",
+     "status": "agendado",
+     "visitante": "Ponte Preta"
+    },
+    {
+     "canal": "YouTube do Paulistão",
+     "detalhe": "Grupo 9",
+     "estadio": "Estádio Dr. José Lancha Filho (Lanchão) · Franca (SP)",
+     "horario": "21:15",
+     "mandante": "Francana",
+     "status": "agendado",
+     "visitante": "União-TO"
+    }
+   ],
+   "nome": "Copa São Paulo de Futebol Júnior 2027 · Copinha (abertura)"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "TV Pernambuco (TV aberta e YouTube)",
+     "detalhe": "Abertura do Pernambucano · Sport busca o pentacampeonato seguido",
+     "estadio": "Ilha do Retiro · Recife (PE)",
+     "horario": "16:30",
+     "mandante": "Sport",
+     "status": "agendado",
+     "visitante": "Decisão"
+    }
+   ],
+   "nome": "Campeonato Pernambucano 2027"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "ESPN e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "09:30",
+     "mandante": "Brighton",
+     "status": "agendado",
+     "visitante": "Manchester United"
+    },
+    {
+     "canal": "CazéTV e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "12:00",
+     "mandante": "Arsenal",
+     "status": "agendado",
+     "visitante": "Ipswich Town"
+    },
+    {
+     "canal": "ESPN 4 e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "12:00",
+     "mandante": "Brentford",
+     "status": "agendado",
+     "visitante": "Crystal Palace"
+    },
+    {
+     "canal": "ESPN e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "12:00",
+     "mandante": "Liverpool",
+     "status": "agendado",
+     "visitante": "Coventry City"
+    },
+    {
+     "canal": "YouTube da ESPN Brasil e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "12:00",
+     "mandante": "Nottingham Forest",
+     "status": "agendado",
+     "visitante": "Fulham"
+    },
+    {
+     "canal": "Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "12:00",
+     "mandante": "Sunderland",
+     "status": "agendado",
+     "visitante": "Hull City"
+    },
+    {
+     "canal": "ESPN e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "14:30",
+     "mandante": "Bournemouth",
+     "status": "agendado",
+     "visitante": "Aston Villa"
+    }
+   ],
+   "nome": "Premier League · Inglaterra"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "CazéTV",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "10:00",
+     "mandante": "Rayo Vallecano",
+     "status": "agendado",
+     "visitante": "Atlético de Madrid"
+    },
+    {
+     "canal": "CazéTV",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "12:15",
+     "mandante": "Levante",
+     "status": "agendado",
+     "visitante": "Valencia"
+    },
+    {
+     "canal": "CazéTV",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "14:30",
+     "mandante": "Real Sociedad",
+     "status": "agendado",
+     "visitante": "Osasuna"
+    },
+    {
+     "canal": "CazéTV",
+     "detalhe": "Dérbi catalão",
+     "estadio": "",
+     "horario": "17:00",
+     "mandante": "Espanyol",
+     "status": "agendado",
+     "visitante": "Barcelona"
+    }
+   ],
+   "nome": "La Liga · Espanha"
+  },
+  {
+   "jogos": [
+    {
+     "canal": "Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "08:30",
+     "mandante": "Cagliari",
+     "status": "agendado",
+     "visitante": "Genoa"
+    },
+    {
+     "canal": "",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "11:00",
+     "mandante": "Fiorentina",
+     "status": "agendado",
+     "visitante": "Lazio"
+    },
+    {
+     "canal": "",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "11:00",
+     "mandante": "Torino",
+     "status": "agendado",
+     "visitante": "Venezia"
+    },
+    {
+     "canal": "",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "14:00",
+     "mandante": "Roma",
+     "status": "agendado",
+     "visitante": "Frosinone"
+    },
+    {
+     "canal": "SportyNet e Disney+",
+     "detalhe": "",
+     "estadio": "",
+     "horario": "16:45",
+     "mandante": "Monza",
+     "status": "agendado",
+     "visitante": "Milan"
+    }
+   ],
+   "nome": "Serie A · Itália"
+  },
   {
    "jogos": [
     {
      "canal": "Sem transmissão confirmada no Brasil",
      "detalhe": "",
      "estadio": "",
-     "horario": "09:50",
-     "mandante": "Abha",
+     "horario": "10:30",
+     "mandante": "Al-Faisaly",
      "status": "agendado",
-     "visitante": "Al-Fateh"
+     "visitante": "Al-Riyadh"
     },
     {
-     "canal": "Canal GOAT, XSports e BandSports",
+     "canal": "Canal GOAT",
      "detalhe": "",
      "estadio": "",
-     "horario": "11:00",
-     "mandante": "NEOM",
+     "horario": "11:55",
+     "mandante": "Al-Diriyah",
      "status": "agendado",
-     "visitante": "Al-Ahli"
+     "visitante": "Al-Shabab"
     },
     {
-     "canal": "Band, BandSports, Canal GOAT e XSports",
-     "detalhe": "Dérbi de Riad · principal do dia",
+     "canal": "Band, BandSports e Canal GOAT",
+     "detalhe": "",
      "estadio": "",
      "horario": "13:30",
-     "mandante": "Al-Nassr",
+     "mandante": "Al-Qadsiah",
      "status": "agendado",
-     "visitante": "Al-Hilal"
+     "visitante": "Al-Khaleej"
     }
    ],
    "nome": "Campeonato Saudita · Saudi Pro League"
@@ -39,62 +253,16 @@
      "canal": "ESPN e Disney+",
      "detalhe": "",
      "estadio": "",
-     "horario": "17:00",
-     "mandante": "Leeds United",
+     "horario": "17:30",
+     "mandante": "Sporting",
      "status": "agendado",
-     "visitante": "Everton"
+     "visitante": "Santa Clara"
     }
    ],
-   "nome": "Premier League · Inglaterra"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "Disney+",
-     "detalhe": "",
-     "estadio": "",
-     "horario": "09:30",
-     "mandante": "Millwall",
-     "status": "agendado",
-     "visitante": "Wolverhampton"
-    },
-    {
-     "canal": "ESPN e Disney+",
-     "detalhe": "",
-     "estadio": "",
-     "horario": "14:30",
-     "mandante": "Burnley",
-     "status": "agendado",
-     "visitante": "Sheffield United"
-    }
-   ],
-   "nome": "Championship · Inglaterra (2ª divisão)"
-  },
-  {
-   "jogos": [
-    {
-     "canal": "YouTube da A-Leagues",
-     "detalhe": "",
-     "estadio": "",
-     "horario": "01:00",
-     "mandante": "Auckland FC",
-     "status": "agendado",
-     "visitante": "Adelaide United"
-    },
-    {
-     "canal": "YouTube da A-Leagues",
-     "detalhe": "",
-     "estadio": "",
-     "horario": "05:00",
-     "mandante": "Western Sydney Wanderers",
-     "status": "agendado",
-     "visitante": "Macarthur FC"
-    }
-   ],
-   "nome": "A-League · Austrália"
+   "nome": "Campeonato Português"
   }
  ],
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "destaques": [
   {
    "cor": "#f7c948",
@@ -113,7 +281,7 @@
   },
   {
    "cor": "#2f7fd0",
-   "texto": "Vice da Copa do Brasil 2026. Estreia no Gauchão contra o Ypiranga, na Arena, em 09 ou 10/01.",
+   "texto": "Estreia hoje na Copinha, às 15h, contra o Araucária-PR em São José do Rio Preto (YouTube do Paulistão). No Gauchão, estreia contra o Ypiranga, na Arena, em 09 ou 10/01.",
    "time": "Grêmio"
   },
   {
@@ -122,8 +290,8 @@
    "time": "Amador regional"
   }
  ],
- "fonte": "Agenda esportiva de 01/01/2027 (Trivela e guias de onde assistir, conferidos entre si)",
- "fonte_url": "https://trivela.com.br/onde-assistir/futebol-ao-vivo-os-jogos-de-hoje-na-tv/",
+ "fonte": "Agenda esportiva de 02/01/2027 (guias de onde assistir conferidos entre si; Copinha e Pernambucano nas tabelas das federações/clubes)",
+ "fonte_url": "https://edmaisesporte.com.br/2027/01/01/jogos-de-hoje-02-01-2027/",
  "pausa": [
   {
    "nome": "Brasileirão Série A",
@@ -151,7 +319,7 @@
   },
   {
    "nome": "Estaduais",
-   "nota": "Começam no início de janeiro · Catarinense em 10/01/2027"
+   "nota": "Pernambucano abre hoje (Sport x Decisão) · Catarinense em 10/01/2027"
   },
   {
    "nome": "Supercopa do Brasil",
@@ -167,16 +335,6 @@
   }
  ],
  "proximos": [
-  {
-   "canal": "Paulistão (YouTube)",
-   "competicao": "Copa São Paulo de Futebol Júnior 2027 · abertura",
-   "data": "02/01/2027",
-   "detalhe": "Abertura da Copinha · horário antecipado pela FPF por causa do calor",
-   "estadio": "São José do Rio Preto (SP)",
-   "horario": "08:45",
-   "mandante": "América-SP",
-   "visitante": "Athletic-MG"
-  },
   {
    "canal": "",
    "competicao": "Copa do Brasil 2027 · 1ª fase",
