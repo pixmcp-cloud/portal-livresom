@@ -595,6 +595,10 @@
     "seconds": 97.636,
     "src": "/audios/bom-dia-amesc-2027-01-01.mp3"
   },
+  "bom-dia-amesc-2027-01-02": {
+    "seconds": 92.246,
+    "src": "/audios/bom-dia-amesc-2027-01-02.mp3"
+  },
   "bom-pastor-ararangua-reabre": {
     "seconds": 38.56,
     "src": "/audios/bom-pastor-ararangua-reabre.mp3"
@@ -1808,8 +1812,8 @@
     "src": "/audios/reveillon-ararangua-dazaranha-v2.mp3"
   },
   "reveillon-gaivota-tres-dias": {
-    "seconds": 45.005,
-    "src": "/audios/reveillon-gaivota-tres-dias-v3.mp3"
+    "seconds": 34.375,
+    "src": "/audios/reveillon-gaivota-tres-dias-v4.mp3"
   },
   "reveillon-torres-paralamas-fogos-sem-estampido-100-decibeis": {
     "seconds": 45.515,
@@ -2020,8 +2024,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 84.869,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v22.mp3"
+    "seconds": 87.059,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v23.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
