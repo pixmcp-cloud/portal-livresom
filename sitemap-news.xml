@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-futebol-areia-taca-unesc-jogos-hoje-2-janeiro-15h-16h.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:00-03:00</news:publication_date>
+      <news:title>Balneário Arroio do Silva: futebol de areia Taça UNESC tem jogos hoje (2) às 15h e 16h na Arena Sobre as Ondas</news:title>
+      <news:keywords>Balneário Arroio do Silva, Esporte</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/meleiro-coleta-lixo-janeiro-comeca-4h-manha.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:00-03:00</news:publication_date>
+      <news:title>Meleiro: coleta de lixo começa às 4h da manhã em janeiro; veja como se programar</news:title>
+      <news:keywords>Meleiro, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-02.html</loc>
     <news:news>
       <news:publication>
@@ -142,18 +166,6 @@
       <news:publication_date>2026-12-31T14:00:00-03:00</news:publication_date>
       <news:title>Sombrio: manutenção emergencial afeta água em seis bairros nesta quinta (31); normalização até as 15h</news:title>
       <news:keywords>Sombrio, Serviço</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/laguna-decreta-emergencia-vendaval-5-mil-familias-decreto-7946.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:00:00-03:00</news:publication_date>
-      <news:title>EXTRA SC — Laguna decreta emergência após vendaval afetar cerca de 5 mil famílias; decreto vale por 180 dias</news:title>
-      <news:keywords>Laguna (SC), Extra SC</news:keywords>
     </news:news>
   </url>
 </urlset>
