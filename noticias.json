@@ -35,6 +35,94 @@
     "fixado": true
   },
   {
+    "slug": "balneario-arroio-silva-futebol-areia-taca-unesc-jogos-hoje-2-janeiro-15h-16h",
+    "data": "2027-01-02",
+    "hora": "11:00",
+    "imagem": "balneario-arroio-silva-futebol-areia-taca-unesc-20270102-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 579,
+    "label": "Esporte · Balneário Arroio do Silva · 02/01, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-arroio-silva-futebol-areia-taca-unesc-jogos-hoje-2-janeiro-15h-16h.mp3",
+    "titulo": "Balneário Arroio do Silva: futebol de areia Taça UNESC tem jogos hoje (2) às 15h e 16h na Arena Sobre as Ondas",
+    "subtitulo": "Categoria livre: Braslowa x Marcelo Soluções/VM/UC às 15h e Ermo x Amigos do Bereta às 16h, com transmissão anunciada da AVM Live",
+    "resumo": "Futebol de areia Taça UNESC hoje (2) na Arena Sobre as Ondas, em Balneário Arroio do Silva: Braslowa x Marcelo Soluções/VM/UC às 15h e Ermo x Amigos do Bereta às 16h, categoria livre.",
+    "cidade": "Balneário Arroio do Silva",
+    "cidade_key": "arroio-do-silva",
+    "cidades_keys": [
+      "arroio-do-silva"
+    ],
+    "categoria": "Esporte",
+    "categoria_key": "esporte",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Jogadores disputando bola em partida de futebol de areia em arena de praia, com torcida e mar ao fundo",
+    "fonte_nome": "Divulgação da rodada do Campeonato de Futebol de Areia – Taça UNESC, 02/01/2027",
+    "fontes": [
+      {
+        "titulo": "Rádio Verdes Mares — Campeonato de Futebol de Areia Taça UNESC, jogos de sábado, 02/01/2027, na Arena Sobre as Ondas",
+        "slug_curto": "ARROIOVERAO2027-01"
+      }
+    ],
+    "corpo": [
+      "O Campeonato de Futebol de Areia – Taça UNESC, categoria livre, tem dois jogos neste sábado (2) na Arena Sobre as Ondas, em Balneário Arroio do Silva. Às 15h, Braslowa enfrenta Marcelo Soluções/VM/UC; às 16h, Ermo encara Amigos do Bereta.",
+      "Os confrontos abrem a programação esportiva do primeiro sábado de 2027 na arena da orla. Para quem não puder ir, a divulgação da rodada anuncia transmissão da AVM Live pelo YouTube e pelo Instagram.",
+      "Redação do Portal LivreSom, com informações da divulgação da rodada."
+    ]
+  },
+  {
+    "slug": "meleiro-coleta-lixo-janeiro-comeca-4h-manha",
+    "data": "2027-01-02",
+    "hora": "11:00",
+    "imagem": "meleiro-coleta-lixo-janeiro-4h-20270102-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 578,
+    "label": "Serviço · Meleiro · 02/01, 11:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "meleiro-coleta-lixo-janeiro-comeca-4h-manha.mp3",
+    "titulo": "Meleiro: coleta de lixo começa às 4h da manhã em janeiro; veja como se programar",
+    "subtitulo": "Prefeitura orienta colocar os resíduos com antecedência, na noite anterior, durante todo o mês",
+    "resumo": "Coleta de lixo em Meleiro começa às 4h da manhã durante janeiro, avisou a Prefeitura neste sábado (2). Moradores devem colocar os resíduos com antecedência, na noite anterior.",
+    "cidade": "Meleiro",
+    "cidade_key": "meleiro",
+    "cidades_keys": [
+      "meleiro"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Caminhão de coleta de lixo trabalhando de madrugada em rua residencial, com coletor colocando sacos na caçamba",
+    "fonte_nome": "Prefeitura de Meleiro, 02/01/2027",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Meleiro — coleta de lixo com início às 4h da manhã durante janeiro, 02/01/2027",
+        "slug_curto": "MELEIRO2027-01"
+      }
+    ],
+    "corpo": [
+      "A coleta de lixo em Meleiro começa às 4h da manhã durante o mês de janeiro, avisou a Prefeitura neste sábado (2). A orientação aos moradores é colocar os resíduos com antecedência, na noite anterior, para não perder a passagem do caminhão.",
+      "O aviso vale para o mês de janeiro. Quem costumava colocar o lixo pela manhã precisa se programar: com o início da coleta às 4h, o resíduo colocado depois desse horário pode ficar para a próxima passagem.",
+      "Redação do Portal LivreSom, com informações da Prefeitura de Meleiro."
+    ]
+  },
+  {
     "slug": "bom-dia-amesc-2027-01-02",
     "data": "2027-01-02",
     "hora": "06:00",
@@ -1205,16 +1293,16 @@
     "destaque": false,
     "secao": "grid",
     "ordem": 494,
-    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 10:00 de 02/01",
+    "label": "Clima · Sombrio · 28/12, 12:00 · atualizado às 11:00 de 02/01",
     "data_cat": "",
     "data_city": "",
     "autor": "Maikon Cristian",
     "autor_url": "/maikon.html",
     "autor_foto": "/maikon-cristian-colunista-20261216-480.webp",
-    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v24.mp3",
+    "audio": "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v25.mp3",
     "titulo": "Sombrio e Balneário Gaivota: calor de até 39°C na quarta (30) e como fica o tempo na virada do ano",
     "subtitulo": "Defesa Civil, na atualização das 10h25 desta quinta (31), coloca o Litoral Sul entre as áreas de temporais isolados à tarde, com risco moderado; na sexta (1º), chuva intensa no Litoral",
-    "resumo": "Tempo em Sombrio e Balneário Gaivota: INMET mantém aviso amarelo de tempestade neste sábado (2) até as 23h59, com chuva de até 50 mm no dia e ventos de 40 a 60 km/h; Defesa Civil mantém risco moderado a alto de alagamentos em parte do Litoral Sul — emergência: 199 e 193",
+    "resumo": "Tempo em Sombrio e Balneário Gaivota: aviso amarelo de tempestade do INMET vale neste sábado (2) e no domingo (3), até as 23h59, com chuva de até 50 mm no dia e ventos de 40 a 60 km/h — emergência: 199 e 193",
     "cidade": "Sombrio",
     "cidade_key": "sombrio",
     "cidades_keys": [
@@ -1341,6 +1429,10 @@
       {
         "titulo": "INMET — aviso amarelo de tempestade (perigo potencial) para sábado, 02/01/2027, até as 23h59, incluindo Sombrio e Balneário Gaivota",
         "slug_curto": "TEMPO2027-06"
+      },
+      {
+        "titulo": "INMET — aviso amarelo de tempestade (perigo potencial) para domingo, 03/01/2027, até as 23h59, incluindo Sombrio e Balneário Gaivota",
+        "slug_curto": "TEMPO2027-07"
       }
     ],
     "corpo": [
@@ -26989,16 +27081,22 @@
     "img_h": 800,
     "img_w": 1200,
     "ordem": 35,
-    "resumo": "Réveillon de Passo de Torres: Banda Indústria Nacional se apresenta na quinta-feira (31), a partir das 23h, no campo à beira-mar de Bellatorres; contrato oficial publicado no Diário Oficial é de R$ 10 mil.",
+    "resumo": "Réveillon 2027 de Passo de Torres reuniu cerca de 2.500 pessoas em Bellatorres, informou a Prefeitura: show da Banda Indústria Nacional, vídeo institucional do Turismo e atrações gratuitas na virada.",
     "secao": "grid",
     "slug": "passo-torres-reveillon-industria-nacional",
     "subtitulo": "Show da Banda Indústria Nacional na quinta-feira (31), a partir das 23h, no campo à beira-mar de Bellatorres; contrato oficial é de R$ 10 mil",
     "titulo": "Passo de Torres terá Banda Indústria Nacional na virada, na beira-mar",
     "img_alt": "Show de Réveillon na beira-mar de Passo de Torres",
-    "label": "Passo de Torres · 23/12, 08:00",
+    "label": "Cidades · Passo de Torres · 23/12 · atualizado às 11:00 de 02/01",
     "data_cat": "",
     "data_city": "",
-    "audio": "passo-torres-reveillon-industria-nacional.mp3"
+    "audio": "passo-torres-reveillon-industria-nacional-v2.mp3",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Passo de Torres — Réveillon 2027 reúne cerca de 2.500 pessoas em Bellatorres, 02/01/2027",
+        "slug_curto": "PASSO2027-01"
+      }
+    ]
   },
   {
     "categoria": "Polícia",
