@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/torres-falta-luz-litoral-norte-15042-unidades-sabado-ceee-equatorial.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:00:00-03:00</news:publication_date>
+      <news:title>Torres entre as mais afetadas pela falta de luz no Litoral Norte neste sábado</news:title>
+      <news:keywords>Torres/RS, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/torres-banho-mar-assistido-tercas-janeiro-guaritas-praia-acessivel.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:00:00-03:00</news:publication_date>
+      <news:title>Torres: banho de mar assistido às terças de janeiro; veja datas e guaritas</news:title>
+      <news:keywords>Torres/RS, Serviço</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/balneario-gaivota-shows-gratuitos-sabado-2-domingo-3-janeiro-vanera-vanerah-terceira-avenida.html</loc>
     <news:news>
       <news:publication>
@@ -166,18 +190,6 @@
       <news:publication_date>2026-12-31T17:00:00-03:00</news:publication_date>
       <news:title>Sombrio: CDL divulga ganhadores do Caminhão de Prêmios; veja quem levou TV de 60 polegadas, ar-condicionado e vale-compras</news:title>
       <news:keywords>Sombrio, Comércio</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/balneario-arroio-silva-vias-centro-interditadas-17h-reveillon-31-dezembro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:00:00-03:00</news:publication_date>
-      <news:title>Balneário Arroio do Silva: vias do Centro serão interditadas a partir das 17h desta quinta (31) para o Réveillon</news:title>
-      <news:keywords>Balneário Arroio do Silva, Trânsito</news:keywords>
     </news:news>
   </url>
 </urlset>
