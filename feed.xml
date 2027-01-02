@@ -5,13 +5,25 @@
 <link>https://portal.livresom.com/</link>
 <description>As principais notícias do sul de Santa Catarina, região da AMESC — Sombrio, Balneário Gaivota, Araranguá, Criciúma e vizinhos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 01 Jan 2027 18:59:05 -0300</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:03:38 -0300</lastBuildDate>
 <atom:link href="https://portal.livresom.com/feed.xml" rel="self" type="application/rss+xml"/>
 <image>
 <url>https://portal.livresom.com/logo-quadrado.webp</url>
 <title>Portal LivreSom</title>
 <link>https://portal.livresom.com/</link>
 </image>
+<item>
+<title>Bom dia, AMESC: sábado (2) de chuva persistente no Litoral Sul, cinema de Sombrio reabre e aulão na praia do Arroio — 02/01</title>
+<link>https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-02.html</link>
+<guid isPermaLink="true">https://portal.livresom.com/noticias/bom-dia-amesc-2027-01-02.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 -0300</pubDate>
+<dc:creator>Maikon Cristian</dc:creator>
+<category>Serviço</category>
+<category>Sombrio</category>
+<description>Defesa Civil mantém risco moderado a alto de alagamentos em parte do Litoral Sul; ponte pênsil Torres–Passo de Torres reabre às 7h e a Operação Ano Novo da PRF segue até domingo (3) na BR-101 Sul. ⏳ Validade deste serviço: sábado, 02/01/2027. O quadro do tempo segue a previsão da Defesa Civil de Santa Catarina elaborada às 5h de hoje pelo meteorologista Fernando Rafael e o alerta moderado nº 206989/2027, válido até as 06h50. Depois disso, confira a atualização mais recente.</description>
+<enclosure url="https://portal.livresom.com/images/bom-dia-amesc-2027-01-02.webp" length="101472" type="image/webp"/>
+<media:content url="https://portal.livresom.com/images/bom-dia-amesc-2027-01-02.webp" medium="image" type="image/webp"/>
+</item>
 <item>
 <title>Balneário Arroio do Silva: II Torneio de Arremesso de Tarrafa dia 31 de janeiro, inscrições abertas</title>
 <link>https://portal.livresom.com/noticias/balneario-arroio-silva-ii-torneio-arremesso-tarrafa-31-janeiro-inscricoes-abertas.html</link>
@@ -599,18 +611,6 @@
 <description>Campanha Natal de Boas Conexões vai sortear dez celulares, cinco cadeiras de praia e cinco coolers, ao vivo pelo Instagram @cersul.internet. A CERSUL Internet lançou a campanha Natal de Boas Conexões, que vai presentear clientes com 20 prêmios: dez celulares, cinco cadeiras de praia e cinco coolers.</description>
 <enclosure url="https://portal.livresom.com/images/cersul-internet-fachada-sorteio-20261229-limpo.webp" length="60744" type="image/webp"/>
 <media:content url="https://portal.livresom.com/images/cersul-internet-fachada-sorteio-20261229-limpo.webp" medium="image" type="image/webp"/>
-</item>
-<item>
-<title>Sombrio: PM recupera moto e ciclomotor furtados em lavoura de milho na Januária</title>
-<link>https://portal.livresom.com/noticias/sombrio-pm-recupera-moto-ciclomotor-furtados-lavoura-milho-januaria.html</link>
-<guid isPermaLink="true">https://portal.livresom.com/noticias/sombrio-pm-recupera-moto-ciclomotor-furtados-lavoura-milho-januaria.html</guid>
-<pubDate>Tue, 29 Dec 2026 14:00:00 -0300</pubDate>
-<dc:creator>Maikon Cristian</dc:creator>
-<category>Segurança</category>
-<category>Sombrio</category>
-<description>Veículos furtados de um pátio de veículos foram localizados na manhã desta terça-feira (29) e restituídos ao responsável pelo pátio. A Polícia Militar recuperou, na manhã desta terça-feira (29), uma motocicleta e um ciclomotor que haviam sido furtados de um pátio de veículos em Sombrio. Os dois veículos foram localizados em uma lavoura de milho na Januária, segundo a Polícia Militar e o 2Linhas.</description>
-<enclosure url="https://portal.livresom.com/images/sombrio-moto-ciclomotor-recuperados-januaria-20261229-limpo.webp" length="118576" type="image/webp"/>
-<media:content url="https://portal.livresom.com/images/sombrio-moto-ciclomotor-recuperados-januaria-20261229-limpo.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>
