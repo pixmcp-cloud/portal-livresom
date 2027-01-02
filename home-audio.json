@@ -1604,8 +1604,8 @@
     "src": "/audios/passo-torres-carro-quebra-dois-postes-bellatorres-ceprag-restabelece-energia.mp3"
   },
   "passo-torres-reveillon-industria-nacional": {
-    "seconds": 52.772,
-    "src": "/audios/passo-torres-reveillon-industria-nacional.mp3"
+    "seconds": 32.377,
+    "src": "/audios/passo-torres-reveillon-industria-nacional-v2.mp3"
   },
   "patrick-teixeira-sombrio-volta-ringue-domingo-binho-de-jesus-mercadao-sp": {
     "seconds": 246.365,
@@ -2024,8 +2024,8 @@
     "src": "/audios/sombrio-balneario-gaivota-brinquedo-seguro-natal-selo-inmetro-faixa-etaria.mp3"
   },
   "sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo": {
-    "seconds": 87.059,
-    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v24.mp3"
+    "seconds": 61.802,
+    "src": "/audios/sombrio-balneario-gaivota-calor-39-graus-quarta-30-virada-ano-tempo-v25.mp3"
   },
   "sombrio-balneario-gaivota-conta-agua-esgoto-impostos-marco-2027": {
     "seconds": 123.065,
@@ -2694,5 +2694,13 @@
   "ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis": {
     "seconds": 150.789,
     "src": "/audios/ze-milton-tiago-zilli-diplomacao-64-eleitos-sc-florianopolis-v3.mp3"
+  },
+  "meleiro-coleta-lixo-janeiro-comeca-4h-manha": {
+    "seconds": 27.058,
+    "src": "/audios/meleiro-coleta-lixo-janeiro-comeca-4h-manha.mp3"
+  },
+  "balneario-arroio-silva-futebol-areia-taca-unesc-jogos-hoje-2-janeiro-15h-16h": {
+    "seconds": 33.675,
+    "src": "/audios/balneario-arroio-silva-futebol-areia-taca-unesc-jogos-hoje-2-janeiro-15h-16h.mp3"
   }
 }
