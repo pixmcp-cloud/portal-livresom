@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://portal.livresom.com/noticias/sao-joao-do-sul-br-101-filas-dois-sentidos-pedagio-sabado-2-janeiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T17:00:00-03:00</news:publication_date>
+      <news:title>São João do Sul: BR-101 tem filas nos dois sentidos perto do pedágio neste sábado</news:title>
+      <news:keywords>São João do Sul, Trânsito</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://portal.livresom.com/noticias/criciuma-morre-beto-barata-ex-vice-prefeito-acic-79-anos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Portal LivreSom</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T17:00:00-03:00</news:publication_date>
+      <news:title>Criciúma: morre Beto Barata, ex-vice-prefeito e ex-presidente da Acic, aos 79 anos</news:title>
+      <news:keywords>Criciúma, Cidade</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://portal.livresom.com/noticias/torres-falta-luz-litoral-norte-15042-unidades-sabado-ceee-equatorial.html</loc>
     <news:news>
       <news:publication>
@@ -178,18 +202,6 @@
       <news:publication_date>2026-12-31T18:00:00-03:00</news:publication_date>
       <news:title>Polícia Civil de SC tem novo delegado-geral: Daniel Régis assume o comando e Marcelo Nogueira vira adjunto</news:title>
       <news:keywords>Santa Catarina, Polícia</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://portal.livresom.com/noticias/sombrio-cdl-caminhao-de-premios-ganhadores-tv-60-polegadas-ar-condicionado.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Portal LivreSom</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T17:00:00-03:00</news:publication_date>
-      <news:title>Sombrio: CDL divulga ganhadores do Caminhão de Prêmios; veja quem levou TV de 60 polegadas, ar-condicionado e vale-compras</news:title>
-      <news:keywords>Sombrio, Comércio</news:keywords>
     </news:news>
   </url>
 </urlset>
