@@ -35,6 +35,106 @@
     "fixado": true
   },
   {
+    "slug": "balneario-gaivota-shows-gratuitos-sabado-2-domingo-3-janeiro-vanera-vanerah-terceira-avenida",
+    "data": "2027-01-02",
+    "hora": "14:00",
+    "imagem": "balneario-gaivota-verao-2-janeiro-banda-vanera-dj-carlos-becker-cartaz-20270102-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 580,
+    "label": "Eventos · Balneário Gaivota · 02/01, 14:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-gaivota-shows-gratuitos-sabado-2-domingo-3-janeiro-vanera-vanerah-terceira-avenida.mp3",
+    "titulo": "Shows gratuitos em Balneário Gaivota neste sábado (2) e domingo (3) na Terceira Avenida às 21h",
+    "subtitulo": "Banda Vanera e DJ Carlos Becker no sábado; Grupo Vanerah e DJ Carlos Becker no domingo, com entrada franca e segurança privada",
+    "resumo": "Balneário Gaivota segue com shows gratuitos na Terceira Avenida neste fim de semana: sábado, 2 de janeiro, Banda Vanera e DJ Carlos Becker; domingo, 3 de janeiro, Grupo Vanerah e DJ Carlos Becker, sempre às 21h",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Eventos",
+    "categoria_key": "eventos",
+    "imagem_credito": "Cartaz do Verão Balneário Gaivota com Banda Vanera e DJ Carlos Becker. Imagem: Prefeitura de Balneário Gaivota/divulgação",
+    "img_alt": "Cartaz do Verão Balneário Gaivota anuncia Banda Vanera e DJ Carlos Becker neste sábado, 2 de janeiro, às 21h",
+    "fonte_nome": "Prefeitura de Balneário Gaivota, Secretaria de Turismo, 02/01/2027",
+    "fontes": [
+      {
+        "titulo": "Prefeitura de Balneário Gaivota — shows gratuitos sábado, 2 de janeiro, e domingo, 3 de janeiro, às 21h na Terceira Avenida",
+        "slug_curto": "GAIVOTA2026-20"
+      }
+    ],
+    "corpo": [
+      "A festa não para em Balneário Gaivota. Depois da virada para 2027, o palco da Terceira Avenida, esquina com a Avenida Beira-Mar, segue com shows gratuitos neste fim de semana, com música, gastronomia local e segurança privada, informou a Prefeitura.",
+      "Neste sábado, 2 de janeiro, a programação começa às 21h com a Banda Vanera e o DJ Carlos Becker, conforme o cartaz oficial do Verão Balneário Gaivota. No domingo, 3 de janeiro, também às 21h, sobem ao palco o Grupo Vanerah e o DJ Carlos Becker.",
+      "A Secretaria de Turismo preparou a programação para estender o clima de festa durante todo o primeiro fim de semana do ano. Mesmo se chover, a orientação da Prefeitura é aproveitar a noite de verão na Terceira Avenida.",
+      "Os shows têm entrada franca. A orientação é chamar a família e os amigos e se programar para curtir a noite na Terceira Avenida, esquina com a Avenida Beira-Mar, em Balneário Gaivota.",
+      "Redação do Portal LivreSom, com informações e cartazes da Prefeitura de Balneário Gaivota."
+    ]
+  },
+  {
+    "slug": "balneario-gaivota-cinco-perigos-praia-verao-como-se-proteger",
+    "data": "2027-01-02",
+    "hora": "14:00",
+    "imagem": "balneario-gaivota-cinco-perigos-praia-verao-20270102-limpo.webp",
+    "img_w": 1200,
+    "img_h": 800,
+    "imagem_tipo": "foto",
+    "fonte_url": "",
+    "destaque": false,
+    "secao": "grid",
+    "ordem": 581,
+    "label": "Serviço · Balneário Gaivota · 02/01, 14:00",
+    "data_cat": "",
+    "data_city": "",
+    "autor": "Redação Portal LivreSom",
+    "autor_url": "/",
+    "autor_foto": "",
+    "audio": "balneario-gaivota-cinco-perigos-praia-verao-como-se-proteger.mp3",
+    "titulo": "Balneário Gaivota: cinco perigos na praia neste verão e o que fazer para se proteger",
+    "subtitulo": "Afogamentos, águas-vivas, temporais, crianças desaparecidas e insolação: orientações do CBMSC e do Ministério da Saúde para quem vai à orla",
+    "resumo": "Praia em Balneário Gaivota neste verão: cinco perigos exigem atenção — afogamentos, águas-vivas, temporais, crianças desaparecidas e insolação. Veja as orientações do CBMSC e do Ministério da Saúde e os telefones 193 e 192.",
+    "cidade": "Balneário Gaivota",
+    "cidade_key": "gaivota",
+    "cidades_keys": [
+      "gaivota"
+    ],
+    "categoria": "Serviço",
+    "categoria_key": "servico",
+    "imagem_credito": "Imagem ilustrativa",
+    "img_alt": "Posto de guarda-vidas de madeira com bandeira vermelha e amarela em praia larga de verão, com guarda-vidas observando o mar e famílias na areia",
+    "fonte_nome": "CBMSC, Ministério da Saúde e Gaiva TV, 02/01/2027",
+    "fontes": [
+      {
+        "titulo": "Corpo de Bombeiros Militar de SC (CBMSC) — alta temporada da Operação Estação Verão 2026/2027: guarda-vidas, aplicativo CBMSC Cidadão, pulseiras de identificação e emergência 193",
+        "slug_curto": "GAIVOTA2027-01"
+      },
+      {
+        "titulo": "Ministério da Saúde — insolação: prevenção, primeiros socorros e SAMU 192",
+        "slug_curto": "GAIVOTA2027-02"
+      },
+      {
+        "titulo": "Gaiva TV — cinco situações de perigo na praia em Balneário Gaivota neste verão, 02/01/2027",
+        "slug_curto": "GAIVOTA2027-03"
+      }
+    ],
+    "corpo": [
+      "Quem vai à praia em Balneário Gaivota neste verão precisa ficar atento a cinco situações de perigo: afogamentos, águas-vivas, temporais, crianças desaparecidas e insolação. O alerta foi reunido neste sábado (2) pela Gaiva TV, e o Portal LivreSom conferiu as orientações nas fontes oficiais do Corpo de Bombeiros Militar de Santa Catarina (CBMSC) e do Ministério da Saúde. O serviço é gratuito: em emergência na praia, acione o guarda-vidas mais próximo ou ligue para o Corpo de Bombeiros pelo 193; em emergência de saúde, o SAMU atende pelo 192.",
+      "Contra afogamento, a orientação do CBMSC é escolher praia com guarda-vidas e entrar na água sempre em frente aos postos, no horário de atuação das equipes, respeitando as bandeiras e a sinalização. Antes de sair de casa, o banhista pode consultar no aplicativo CBMSC Cidadão, gratuito para Android e iOS, as condições do mar, as bandeiras e os postos ativos mais próximos. A alta temporada da Operação Estação Verão 2026/2027 segue até 14 de fevereiro, com postos a cada 400 metros nas praias protegidas.",
+      "Se houver águas-vivas, saia da água e procure o posto de guarda-vidas, que faz o primeiro atendimento e orienta os próximos passos; não volte ao mar no mesmo ponto enquanto houver animais na água. Com temporal se aproximando, com raios ou ventania, saia do mar e da faixa de areia e aguarde em local abrigado até o tempo firmar — neste sábado (2) e no domingo (3) vale aviso amarelo de tempestade do INMET para a região até as 23h59, como já publicado nesta página do Portal.",
+      "Para as crianças, todos os postos de guarda-vidas distribuem gratuitamente pulseiras de identificação, que ajudam no reencontro com os responsáveis em caso de criança perdida: basta procurar o posto ativo mais próximo ao chegar à praia. Contra a insolação, o Ministério da Saúde orienta evitar o sol entre as 10h e as 16h, beber muitos líquidos, usar protetor solar com FPS 30 ou mais, roupas leves e procurar sombra nos horários mais quentes. Em caso de mal-estar pelo calor, leve a pessoa para local fresco e à sombra e, em situação grave, acione o SAMU pelo 192.",
+      "Redação do Portal LivreSom, com informações do CBMSC, do Ministério da Saúde e da Gaiva TV."
+    ]
+  },
+  {
     "slug": "balneario-arroio-silva-futebol-areia-taca-unesc-jogos-hoje-2-janeiro-15h-16h",
     "data": "2027-01-02",
     "hora": "11:00",
